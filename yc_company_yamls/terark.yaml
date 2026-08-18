@@ -1,0 +1,53 @@
+slug: terark
+name: Terark
+url: https://www.ycombinator.com/companies/terark
+tagline: Fastest Storage Engine with the Best Compression, we enables direct…
+description: Terark built a new storage engine for Database and Data Systems. Our technology enables direct search on highly compressed data, with 200X faster read performance and more than 10X storage savings (better than Google's LevelDB, Facebook's RocksDB), getting larger scalability with lower cost for big data applications. Alibaba is our paying customer, and we are a YCombinator company.
+batch: W17
+batch_name: Winter 2017
+status: Acquired
+year_founded: null
+team_size: 2
+location: Beijing, China
+city: Beijing
+country: CN
+industries:
+  - Big Data
+  - Cloud Computing
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: Databases, Storage & Data Engineering Infrastructure
+    confidence: 0.95
+    rationale: Terark built a novel storage engine for databases with superior compression and direct-search on compressed data, outperforming LevelDB and RocksDB — a pure database and storage infrastructure product for engineers.
+tags: null
+links:
+  website: http://www.terark.com
+  linkedin: null
+  twitter: null
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/terark
+  github: null
+founders:
+  - name: Sean Fu
+    role: Founder/CEO
+    bio: null
+    twitter: null
+    linkedin: https://cn.linkedin.com/in/xinyuanfu
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ba7fc5a72ed09bb9d6a28b8afe7dd7f60a4fbb56.jpg
+  - name: Peng Lei
+    role: Founder
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/peng-lei-b2599535
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/19055c89c912137a10c1a005252636367b77bb5d.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 1536
+  small_logo_url: null
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

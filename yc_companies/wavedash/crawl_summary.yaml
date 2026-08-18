@@ -1,0 +1,58 @@
+slug: wavedash
+name: Wavedash
+website: https://wavedash.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://wavedash.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://wavedash.com/browse
+    route: /browse
+    file: browse.md
+    status: success
+    images_saved: 0
+  - url: https://wavedash.com/developers
+    route: /developers
+    file: developers.md
+    status: success
+    images_saved: 0
+  - url: https://wavedash.com/games/tokyo-42
+    route: /games/tokyo-42
+    file: games/tokyo-42.md
+    status: success
+    images_saved: 0
+  - url: https://wavedash.com/games/calico
+    route: /games/calico
+    file: games/calico.md
+    status: success
+    images_saved: 0
+  - url: https://wavedash.com/games/teacup
+    route: /games/teacup
+    file: games/teacup.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://wavedash.com/images/other/faq-header.svg
+    file: 01_faq-header.svg
+  - url: https://wavedash.com/images/icons/glyph.svg
+    file: 02_glyph.svg
+  - url: https://wavedash.com/images/icons/glyph.svg
+    file: 03_glyph.svg
+  - url: https://wavedash.com/images/icons/glyph.svg
+    file: 04_glyph.svg
+  - url: https://wavedash.com/images/icons/glyph.svg
+    file: 05_glyph.svg
+  - url: https://wavedash.com/images/icons/glyph.svg
+    file: 06_glyph.svg
+  - url: https://wavedash.com/images/icons/glyph.svg
+    file: 07_glyph.svg
+  - url: https://wavedash.com/images/browsers/chrome.svg
+    file: 08_chrome.svg

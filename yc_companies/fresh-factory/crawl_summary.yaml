@@ -1,0 +1,70 @@
+slug: fresh-factory
+name: Fresh Factory
+website: http://freshfactory.id/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 1
+images_downloaded: 8
+error: null
+pages:
+  - url: http://freshfactory.id/
+    route: /
+    file: index.md
+    status: success
+    images: 0
+  - url: http://freshfactory.id/small-medium-enterprise
+    route: /small-medium-enterprise
+    file: small-medium-enterprise.md
+    status: success
+    images: 8
+  - url: http://freshfactory.id/large-enterprise
+    route: /large-enterprise
+    file: large-enterprise.md
+    status: success
+    images: 0
+  - url: https://freshfactory.id/produk-layanan/fulfillment#pricelist
+    route: /produk-layanan/fulfillment
+    file: produk-layanan/fulfillment.md
+    status: success
+    images: 0
+  - url: https://freshfactory.id/faq
+    status: failed
+    error: |-
+      page.evaluate: TypeError: Cannot read properties of undefined (reading 'trim')
+          at eval (eval at 
+  - url: https://freshfactory.id/small-medium-enterprise
+    route: /small-medium-enterprise
+    file: small-medium-enterprise.md
+    status: success
+    images: 0
+  - url: https://freshfactory.id/large-enterprise
+    route: /large-enterprise
+    file: large-enterprise.md
+    status: success
+    images: 0
+images:
+  - url: https://freshfactory.id/images/logo-white.svg
+    file: 01_logo-white.svg
+    alt: Fresh Factory
+  - url: https://freshfactory.id/media/public/banners/small-business-desktop-16012023-112907.jpg
+    file: 02_small-business-desktop-16012023-112907.jpg
+    alt: Small Medium Enterprise
+  - url: https://freshfactory.id/media/public/banners/small-business-desktop-16012023-112907.jpg
+    file: 03_small-business-desktop-16012023-112907.jpg
+    alt: Small Medium Enterprise
+  - url: https://freshfactory.id/media/public/banners/small-business-desktop-16012023-112907.jpg
+    file: 04_small-business-desktop-16012023-112907.jpg
+    alt: Small Medium Enterprise
+  - url: https://freshfactory.id/media/public/page/new-title-16012023-113022.jpg
+    file: 05_new-title-16012023-113022.jpg
+    alt: Small Medium Enterprise
+  - url: https://freshfactory.id/images/snow.svg
+    file: 06_snow.svg
+    alt: Snow
+  - url: https://freshfactory.id/images/snow.svg
+    file: 07_snow.svg
+    alt: Snow
+  - url: https://freshfactory.id/images/logo-ff.svg
+    file: 08_logo-ff.svg
+    alt: Fresh Factory

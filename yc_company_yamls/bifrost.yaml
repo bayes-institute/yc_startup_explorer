@@ -1,0 +1,60 @@
+slug: bifrost
+name: Bifrost
+url: https://www.ycombinator.com/companies/bifrost
+tagline: Wills and Estate Management for Crypto
+description: "We write smart contracts that can automatically transfer assets during end-of-life events.\r\nWhen you hold your own keys to your own wallet, your funds are lost in worst-case-scenarios. We make an on-chain dead-mans-switch to help your loved ones claim your holdings."
+batch: W22
+batch_name: Winter 2022
+status: Inactive
+year_founded: 2021
+team_size: 4
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Crypto / Web3
+  - Finance
+  - Cryptography
+market_industries:
+  primary: Financial Services
+  secondary: null
+  segment:
+    l1: Crypto & Digital Assets
+    l2: Web3 Financial Infrastructure & Security
+    confidence: 0.78
+    adjacent: Crypto & Digital Assets > Wallets & Self-Custody
+    rationale: Bifrost writes smart contracts for estate management and automated crypto asset transfer on death — on-chain infrastructure for crypto custody succession. It fits Web3 Financial Infrastructure & Security as a smart-contract utility, with adjacency to wallets/self-custody.
+tags: null
+links:
+  website: https://www.hapi.finance/
+  linkedin: null
+  twitter: https://twitter.com/0xMysterious
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Kartik Sathappan
+    role: Founder
+    bio: GP at Families Fund. Invest with SGV and Yap on Pirate Wires. Previously bifrost (yc w22), panda, neighborly, intuit, apple, hbo.
+    twitter: https://twitter.com/sathaxe
+    linkedin: https://www.linkedin.com/in/kartiksathappan/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6650e9087fb34995388f4e904afb82097f822494.jpg
+  - name: Samraaj Bath
+    role: Founder
+    bio: |-
+      CEO @ ion design.
+      2x YC founder. ex CTO, PM, design team manager, full stack engineer. 
+      obsessed w/ making it easier to build beautiful products.
+
+      I previously founded an ice cream company, bootstrapped a birthday wishing app, danced professionally, and rebuilt a 1981 motorcycle.
+    twitter: https://twitter.com/samraaj
+    linkedin: https://linkedin.com/in/samraajbath
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9082d26518ac83af8a93212228a3de1b2b71bcad.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 25569
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/b47da1b763d2eab543c7295fad8d3fdfe9a6ceeb.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

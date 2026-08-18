@@ -1,0 +1,36 @@
+slug: coval
+name: Coval
+website: https://coval.dev
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 3
+pages_failed: 1
+images_downloaded: 2
+skipped: null
+error: null
+pages:
+  - url: https://coval.dev
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://docs.coval.dev/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 2
+  - url: https://www.coval.dev/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://app.coval.dev/
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://app.coval.dev/\", waiti"
+images:
+  - url: >-
+      https://mintcdn.com/coval-2e18a559/gQB5RrGRU8GdC1in/images/overview-coval-light.png?fit=max&auto=format&n=gQB5RrGRU8GdC1in&q=85&s=3c229fa5cfcc3003c37abbe67815ac48
+    file: 01_overview-coval-light.png
+  - url: >-
+      https://mintcdn.com/coval-2e18a559/gQB5RrGRU8GdC1in/images/overview-coval-dark.png?fit=max&auto=format&n=gQB5RrGRU8GdC1in&q=85&s=4100150d879f9d6c349d498a9539d182
+    file: 02_overview-coval-dark.png

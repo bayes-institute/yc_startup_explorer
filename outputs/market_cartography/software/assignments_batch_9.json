@@ -1,0 +1,713 @@
+[
+  {
+    "slug": "together-software",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "HR, People Operations & Workforce Management",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Business Operations & Productivity Software > Collaboration, Productivity & Knowledge Management",
+    "rationale": "Together Software runs structured employee mentoring and L&D programs for companies with 500+ employees, targeting HR and Learning & Development teams. The product is a people-operations workflow tool squarely in the HR/people ops category."
+  },
+  {
+    "slug": "totalis",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Fintech & Financial Services Infrastructure",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Totalis builds a derivative layer for prediction markets, placing it firmly in financial services infrastructure with regulatory and domain context native to trading and prediction markets."
+  },
+  {
+    "slug": "trackingplan",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Data Quality, Governance & Pipeline Operations",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": "Data Analytics & Intelligence Software > Product & Digital Analytics",
+    "rationale": "Trackingplan provides automated QA and monitoring for digital analytics implementations, catching data quality issues in tracking plans before they corrupt downstream analytics. This is a data quality and governance tool bought by data engineering and analytics teams."
+  },
+  {
+    "slug": "traversal-networks",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Security, Identity & Access Infrastructure",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Developer Platform & Infrastructure > Observability, Reliability & DevOps Operations",
+    "rationale": "Traversal Networks provides enterprise threat detection including tuning, triage, and expert analysis, sold to security teams as infrastructure for identifying and responding to threats."
+  },
+  {
+    "slug": "tremor",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Data Analytics & Intelligence Software > Business Intelligence & Self-Service Analytics",
+    "rationale": "Tremor is a UI component toolkit for dashboards, targeting frontend developers building data visualization interfaces. As a developer-facing component library, it lives in the developer experience/tooling space."
+  },
+  {
+    "slug": "triplebyte",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "HR, People Operations & Workforce Management",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Triplebyte is an intelligent technical hiring platform that matches engineers with companies through skill assessments, serving HR and talent acquisition teams."
+  },
+  {
+    "slug": "triplit",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Databases, Storage & Data Engineering Infrastructure",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Triplit is a database product explicitly positioned as 'the best database for app developers,' a clear fit for the databases and data infrastructure category."
+  },
+  {
+    "slug": "truevault",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Security, Identity & Access Infrastructure",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Business Operations & Productivity Software > Legal, Compliance & Document Automation",
+    "rationale": "TrueVault builds privacy software for SMBs, providing secure data storage and privacy compliance APIs sold as infrastructure primitives to engineering and compliance teams."
+  },
+  {
+    "slug": "tsenta",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "HR, People Operations & Workforce Management",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": null,
+    "rationale": "Tsenta automates job matching and application submission for job seekers, placing it in the HR and workforce space even though it targets individual users rather than enterprise HR teams."
+  },
+  {
+    "slug": "tumult",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "No-Code, Low-Code & Internal Tools Platforms",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": "Developer Platform & Infrastructure > Build, Test & Developer Experience",
+    "rationale": "Tumult (maker of Hype) builds visual web design and animation tools for creating HTML5 content without code. It straddles no-code tools and developer experience, but its primary orientation is visual/no-code creation."
+  },
+  {
+    "slug": "uiflow",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "No-Code, Low-Code & Internal Tools Platforms",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Uiflow is explicitly a no-code platform for enterprise software companies to build internal tools and workflows, a direct fit for the no-code/low-code segment."
+  },
+  {
+    "slug": "ultralight",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Ultralight is a Universal, Pure-GPU HTML renderer — a developer infrastructure primitive for embedding a lightweight browser engine in native applications. The buyer is a software developer or platform engineer."
+  },
+  {
+    "slug": "unflow",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": "Developer Platform & Infrastructure > APIs, Integration & Communication Infrastructure",
+    "rationale": "Unflow is a CMS built specifically for mobile app developers, giving product teams a way to update in-app content without deployments. Its developer-facing SDK positioning puts it in developer tooling, though it borders on content delivery infrastructure."
+  },
+  {
+    "slug": "upcall",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Sales Enablement, Coaching & Revenue Intelligence",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Revenue & Customer Engagement Software > Customer Support, Success & Onboarding",
+    "rationale": "Upcall provides outbound call professionals as a service for sales outreach, fitting in the sales enablement and revenue execution category where the output is improved pipeline and conversion."
+  },
+  {
+    "slug": "upkeep",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Real Estate, Construction & Field Operations",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Business Operations & Productivity Software > HR, People Operations & Workforce Management",
+    "rationale": "UpKeep is a mobile-first CMMS (Computerized Maintenance Management System) for maintenance teams managing physical assets and facilities, natively serving the built-environment and field operations sector."
+  },
+  {
+    "slug": "uplink",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Legal, Compliance & Document Automation",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Business Operations & Productivity Software > Finance, Accounting & Procurement Software",
+    "rationale": "Uplink provides document collection software for accountants, auditors, and lawyers, automating the secure gathering of client documents — a legal and compliance workflow tool."
+  },
+  {
+    "slug": "user-hero",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Product & Digital Analytics",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Revenue & Customer Engagement Software > Customer Support, Success & Onboarding",
+    "rationale": "User Hero is a user research hub that consolidates insights from user studies and interviews, helping product teams understand user behavior and needs — squarely in the product analytics and insight category."
+  },
+  {
+    "slug": "userfox",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Marketing Automation, Email & Growth",
+    "l3": null,
+    "confidence": 0.87,
+    "adjacent": "Revenue & Customer Engagement Software > Customer Support, Success & Onboarding",
+    "rationale": "Userfox offers drip email campaigns and user retention automation — lifecycle marketing tooling for improving engagement and reducing churn."
+  },
+  {
+    "slug": "utilityscore",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "APIs, Integration & Communication Infrastructure",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": "Vertical & Industry-Specific Software > Real Estate, Construction & Field Operations",
+    "rationale": "UtilityScore provides an API that estimates utility costs for homes, serving as a data delivery API primitive for real estate and energy applications. Its developer-facing API model fits infrastructure, though the underlying data is real estate-specific."
+  },
+  {
+    "slug": "valctrl",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Fintech & Financial Services Infrastructure",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "ValCtrl builds infrastructure for intelligent prediction markets, a domain native to financial services with specific regulatory and trading-system requirements."
+  },
+  {
+    "slug": "vanta",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Security, Identity & Access Infrastructure",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Business Operations & Productivity Software > Legal, Compliance & Document Automation",
+    "rationale": "Vanta automates security compliance (SOC 2, ISO 27001, HIPAA), primarily sold to engineering and security teams as an infrastructure layer that continuously monitors systems against security controls. While compliance documentation is involved, the core product is security posture automation."
+  },
+  {
+    "slug": "vectrix",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Security, Identity & Access Infrastructure",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Vectrix scans SaaS applications for misconfigurations and security issues, a cloud security posture management tool sold to security and DevOps teams."
+  },
+  {
+    "slug": "vellum",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": "Data Analytics & Intelligence Software > Data Quality, Governance & Pipeline Operations",
+    "rationale": "Vellum (vellum.ai, W23) is an LLM engineering platform for building, testing, and monitoring AI-powered features, targeting developers and ML engineers — fitting in developer tooling and experience."
+  },
+  {
+    "slug": "venue-ink",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Hospitality, Food & Retail Operations",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Business Operations & Productivity Software > Finance, Accounting & Procurement Software",
+    "rationale": "Venue.ink is software purpose-built for tattoo artists and studios — appointment booking, client management, and operations native to a specialized personal services vertical, closest to the hospitality/retail operations segment."
+  },
+  {
+    "slug": "view3",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Scientific, Media & Specialized Domain Software",
+    "l3": null,
+    "confidence": 0.50,
+    "adjacent": null,
+    "rationale": "View3's fiber fusion splicer product serves highly specialized optical fiber infrastructure work, placing it in the scientific and specialized domain software/hardware category despite being predominantly hardware."
+  },
+  {
+    "slug": "vimcal",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Vimcal is a fast, elegantly designed calendar application for remote knowledge workers, a clear fit for the collaboration and productivity software category."
+  },
+  {
+    "slug": "vinebox",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Hospitality, Food & Retail Operations",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": null,
+    "rationale": "VINEBOX is a wine-by-the-glass subscription delivery service, operating in the food and beverage retail vertical; while it is primarily a consumer brand, its operations platform fits Hospitality, Food & Retail Operations."
+  },
+  {
+    "slug": "virtualmin",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Cloud, Hosting & Deployment Infrastructure",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Virtualmin is a web hosting control panel and server administration platform (competing with Plesk/cPanel), targeting hosting providers and site administrators who manage server infrastructure."
+  },
+  {
+    "slug": "visly",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": "Business Operations & Productivity Software > No-Code, Low-Code & Internal Tools Platforms",
+    "rationale": "Visly enables developers to build React components visually, a developer productivity and UI tooling product clearly aimed at frontend engineers."
+  },
+  {
+    "slug": "vizy",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Vizy is an all-in-one virtual office for remote teams, providing communication and collaboration infrastructure for distributed knowledge workers."
+  },
+  {
+    "slug": "vizzly",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Business Intelligence & Self-Service Analytics",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Developer Platform & Infrastructure > APIs, Integration & Communication Infrastructure",
+    "rationale": "Vizzly provides customer-facing embedded analytics for SaaS products, letting end customers explore their own data — a business intelligence and embedded analytics platform."
+  },
+  {
+    "slug": "voiceos",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": "Developer Platform & Infrastructure > Build, Test & Developer Experience",
+    "rationale": "VoiceOS is a voice-based productivity interface that works across applications to let users dictate, edit, and write text faster, positioning it as a knowledge worker productivity tool. It borders developer tooling but its primary value proposition is productivity for all users."
+  },
+  {
+    "slug": "vorticity",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Scientific, Media & Specialized Domain Software",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": "Developer Platform & Infrastructure > Cloud, Hosting & Deployment Infrastructure",
+    "rationale": "Vorticity is the fastest scientific computing platform, purpose-built for HPC workloads in scientific research — a domain-specific compute platform serving the scientific R&D vertical."
+  },
+  {
+    "slug": "wakemate",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Healthcare, Life Sciences & Regulated Industries",
+    "l3": null,
+    "confidence": 0.58,
+    "adjacent": null,
+    "rationale": "WakeMate is a sleep tracking wristband and analytics platform that uses actigraphy to analyze sleep cycles, placing it in digital health and life sciences, though it is primarily a consumer wellness product."
+  },
+  {
+    "slug": "warrant",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Security, Identity & Access Infrastructure",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Warrant provides authorization and access control as a service via API, a textbook security infrastructure primitive for engineering teams implementing fine-grained permissions."
+  },
+  {
+    "slug": "wasmer",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Cloud, Hosting & Deployment Infrastructure",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Developer Platform & Infrastructure > Build, Test & Developer Experience",
+    "rationale": "Wasmer is a WebAssembly runtime positioned as the operating system for edge computing, enabling developers to run code across cloud edges — a deployment and runtime infrastructure platform."
+  },
+  {
+    "slug": "wasp",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.87,
+    "adjacent": null,
+    "rationale": "Wasp is a configuration language and framework for building enterprise web applications faster, targeting developers who want to reduce boilerplate in full-stack app development."
+  },
+  {
+    "slug": "wavelength",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Customer Support, Success & Onboarding",
+    "l3": null,
+    "confidence": 0.68,
+    "adjacent": "Revenue & Customer Engagement Software > Marketing Automation, Email & Growth",
+    "rationale": "Wavelength focuses on building magical customer experiences, positioning it in the customer engagement and success space where teams manage post-sale relationships and onboarding journeys."
+  },
+  {
+    "slug": "waypoint",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "APIs, Integration & Communication Infrastructure",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Revenue & Customer Engagement Software > Marketing Automation, Email & Growth",
+    "rationale": "Waypoint is an email API built for product teams, providing transactional and notification email delivery infrastructure — a developer-facing communication API product."
+  },
+  {
+    "slug": "weav",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "APIs, Integration & Communication Infrastructure",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Vertical & Industry-Specific Software > Fintech & Financial Services Infrastructure",
+    "rationale": "Weav is a universal API for commerce platforms, abstracting away the complexity of connecting to multiple commerce and payments systems — a developer-facing integration API."
+  },
+  {
+    "slug": "weave",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Customer Support, Success & Onboarding",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": "Vertical & Industry-Specific Software > Healthcare, Life Sciences & Regulated Industries",
+    "rationale": "Weave is a customer communication and payments platform that threads together data and communication tools to strengthen patient/customer relationships. While it is heavily adopted by dental and medical practices, its core offering is customer communications."
+  },
+  {
+    "slug": "webapp-io",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": "Developer Platform & Infrastructure > Cloud, Hosting & Deployment Infrastructure",
+    "rationale": "webapp.io provides faster CI/CD pipelines and preview environments for web applications, a developer experience tool targeting engineering teams who want faster deployment feedback loops."
+  },
+  {
+    "slug": "webcake",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Marketing Automation, Email & Growth",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": "Business Operations & Productivity Software > No-Code, Low-Code & Internal Tools Platforms",
+    "rationale": "WebCake enables marketing teams to make site modifications without engineering help, primarily serving growth and marketing workflows to improve landing pages and conversion rates."
+  },
+  {
+    "slug": "webiny",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": "Developer Platform & Infrastructure > Cloud, Hosting & Deployment Infrastructure",
+    "rationale": "Webiny is an open-source framework for building serverless applications, targeting developers who want to build full-stack apps on serverless infrastructure — primarily a development framework and tooling product."
+  },
+  {
+    "slug": "weebly",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "No-Code, Low-Code & Internal Tools Platforms",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Developer Platform & Infrastructure > Cloud, Hosting & Deployment Infrastructure",
+    "rationale": "Weebly is a no-code website builder that lets non-technical users create and host websites without writing code, fitting cleanly in the no-code/low-code platform category."
+  },
+  {
+    "slug": "welcome",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Events, Community & Lifecycle Engagement",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Welcome is a virtual event platform enabling marketing and community teams to create high-production virtual events, directly in the events and lifecycle engagement space."
+  },
+  {
+    "slug": "weweb-io",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "No-Code, Low-Code & Internal Tools Platforms",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "WeWeb is explicitly a no-code front-end builder that connects with any back-end, enabling non-developers to build web applications visually — a textbook no-code platform."
+  },
+  {
+    "slug": "whalesync",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "APIs, Integration & Communication Infrastructure",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": "Business Operations & Productivity Software > No-Code, Low-Code & Internal Tools Platforms",
+    "rationale": "Whalesync provides two-way data sync between tools like Airtable and Notion and websites, functioning as a data integration and pipeline product. It lives at the boundary of integration infrastructure and no-code tooling."
+  },
+  {
+    "slug": "whaly",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Business Intelligence & Self-Service Analytics",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Whaly is a self-service analytics platform enabling business users to query and visualize data independently — a direct fit for business intelligence and self-service analytics."
+  },
+  {
+    "slug": "windmill",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "No-Code, Low-Code & Internal Tools Platforms",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": "Developer Platform & Infrastructure > Build, Test & Developer Experience",
+    "rationale": "Windmill turns scripts into internal apps and workflows without requiring production-grade engineering, serving operations teams who need internal tooling — a fit for the no-code/internal tools platform category."
+  },
+  {
+    "slug": "wingback",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Finance, Accounting & Procurement Software",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": "Revenue & Customer Engagement Software > CRM, Sales Intelligence & Deal Execution",
+    "rationale": "Wingback provides SaaS pricing and packaging tools and APIs, helping companies configure their billing plans and entitlements. While it touches revenue, its primary output is pricing infrastructure and billing configuration, closer to finance/procurement than CRM."
+  },
+  {
+    "slug": "wingman",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Sales Enablement, Coaching & Revenue Intelligence",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Wingman delivers real-time AI coaching to inside sales reps during live calls, a prototypical sales enablement and conversation intelligence product."
+  },
+  {
+    "slug": "wireover",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Developer Platform & Infrastructure > Security, Identity & Access Infrastructure",
+    "rationale": "WireOver enables secure transfer of large files, serving knowledge workers and teams that need to collaborate on large assets — a collaboration and file-sharing productivity tool with a security emphasis."
+  },
+  {
+    "slug": "workbase",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "CRM, Sales Intelligence & Deal Execution",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": "Revenue & Customer Engagement Software > Customer Support, Success & Onboarding",
+    "rationale": "Workbase is a data and workflow platform for B2B account teams, serving account executives and customer success managers who manage ongoing client relationships — fitting in CRM/account management."
+  },
+  {
+    "slug": "workclout",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Real Estate, Construction & Field Operations",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": "Business Operations & Productivity Software > HR, People Operations & Workforce Management",
+    "rationale": "WorkClout provides safety and quality software for industrial sectors including on-the-job training, troubleshooting procedures, and performance management — it serves field and industrial operations teams with domain-specific workflows closest to field operations."
+  },
+  {
+    "slug": "worklife",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "WorkLife helps teams run more productive meetings through agendas, real-time facilitation, and follow-up — a collaboration and productivity tool for knowledge workers."
+  },
+  {
+    "slug": "workpay",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "HR, People Operations & Workforce Management",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Workpay provides payroll, compliance, benefits administration, and Employer of Record services, covering the full HR and people operations stack."
+  },
+  {
+    "slug": "worksphere",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "HR, People Operations & Workforce Management",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": "Business Operations & Productivity Software > Collaboration, Productivity & Knowledge Management",
+    "rationale": "Worksphere manages hybrid workplace logistics including desk reservations and office scheduling, sitting between HR/people ops and collaboration tools; its workforce-coordination focus puts it closer to HR and workforce management."
+  },
+  {
+    "slug": "wufoo",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "No-Code, Low-Code & Internal Tools Platforms",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Developer Platform & Infrastructure > APIs, Integration & Communication Infrastructure",
+    "rationale": "Wufoo is an online form builder that lets non-technical users create web forms without code, a classic no-code tool for capturing data and automating simple workflows."
+  },
+  {
+    "slug": "wundrbar",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.60,
+    "adjacent": null,
+    "rationale": "Wundrbar is a browser search bar enhancement that adds inline commands for web search and managing personal online accounts, functioning as a browser productivity and information access tool."
+  },
+  {
+    "slug": "wuri",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Scientific, Media & Specialized Domain Software",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": null,
+    "rationale": "Wuri is an app for reading fiction stories as visual novels with multimedia — a specialized media consumption platform serving creative content formats distinct from general SaaS."
+  },
+  {
+    "slug": "xkit",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "APIs, Integration & Communication Infrastructure",
+    "l3": null,
+    "confidence": 0.87,
+    "adjacent": null,
+    "rationale": "Xkit provides a universal CRM integration framework for B2B SaaS apps, an embedded integration platform that developers use to connect their products to CRM systems — a clear developer-facing integration infrastructure product."
+  },
+  {
+    "slug": "xobni",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "CRM, Sales Intelligence & Deal Execution",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": "Business Operations & Productivity Software > Collaboration, Productivity & Knowledge Management",
+    "rationale": "Xobni makes inboxes and address books smarter by surfacing contact intelligence and communication history, serving as a CRM-adjacent contact and relationship intelligence tool embedded in email."
+  },
+  {
+    "slug": "xtraffic",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Government, Nonprofit & Social Impact",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "XTraffic provides technology for cities to automate and manage traffic lights — a government and civic infrastructure software product with a public-sector buyer."
+  },
+  {
+    "slug": "y-combinator",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.50,
+    "adjacent": null,
+    "rationale": "Y Combinator itself is a startup accelerator and knowledge platform; as a corpus entry it most loosely fits knowledge management and business operations, though it is not a conventional SaaS product."
+  },
+  {
+    "slug": "youlicit",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.52,
+    "adjacent": "Data Analytics & Intelligence Software > Product & Digital Analytics",
+    "rationale": "Youlicit is a web content recommendation engine delivered as a browser plugin that surfaces relevant sites based on user interests — a personal productivity and content discovery tool."
+  },
+  {
+    "slug": "zaam",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Customer Support, Success & Onboarding",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Business Operations & Productivity Software > Legal, Compliance & Document Automation",
+    "rationale": "Zaam is an end-to-end SaaS solution for business onboarding, automating the process of collecting information and documents from new business customers — a customer onboarding and success platform."
+  },
+  {
+    "slug": "zapier",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "No-Code, Low-Code & Internal Tools Platforms",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": "Developer Platform & Infrastructure > APIs, Integration & Communication Infrastructure",
+    "rationale": "Zapier is the leading no-code workflow automation platform, enabling non-technical users to connect apps and automate work without code — the defining product of the no-code/low-code internal tools category."
+  },
+  {
+    "slug": "zaraz",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Marketing Automation, Email & Growth",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": "Developer Platform & Infrastructure > APIs, Integration & Communication Infrastructure",
+    "rationale": "Zaraz is a third-party tag manager that loads marketing scripts (analytics, pixels, chat widgets) efficiently — a marketing operations tool for managing growth tech stack performance."
+  },
+  {
+    "slug": "zenbox",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "APIs, Integration & Communication Infrastructure",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": "Business Operations & Productivity Software > No-Code, Low-Code & Internal Tools Platforms",
+    "rationale": "Zenbox integrates multiple SaaS tools (Mailchimp, Stripe, Shopify, Salesforce) into unified workflows, functioning as an integration middleware platform."
+  },
+  {
+    "slug": "zencoder",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "APIs, Integration & Communication Infrastructure",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Vertical & Industry-Specific Software > Scientific, Media & Specialized Domain Software",
+    "rationale": "Zencoder provides a Video Encoding API and open-source video player (video.js), serving developers who need media processing infrastructure — a developer-facing API product in the media/streaming infrastructure space."
+  },
+  {
+    "slug": "zenedy",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Scientific, Media & Specialized Domain Software",
+    "l3": null,
+    "confidence": 0.55,
+    "adjacent": null,
+    "rationale": "Zenedy is a content aggregation platform showcasing information about obscure topics, fitting loosely as a specialized media/publishing domain tool rather than any core horizontal SaaS category."
+  },
+  {
+    "slug": "zenter",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Zenter is a presentation tool positioned as the 'Gmail of slides,' a collaboration and knowledge sharing product for teams creating and sharing presentations."
+  },
+  {
+    "slug": "zenysis",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Government, Nonprofit & Social Impact",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": "Data Analytics & Intelligence Software > Business Intelligence & Self-Service Analytics",
+    "rationale": "Zenysis builds data integration and analysis software specifically for governments to respond to pandemics, crises, and humanitarian emergencies — the buyer and mission are squarely in the government and social impact sector."
+  },
+  {
+    "slug": "zeplin",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Zeplin is a design handoff and collaboration tool connecting designers and developers, a standard part of the software development lifecycle bought by engineering and design teams."
+  },
+  {
+    "slug": "zeromailer",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Marketing Automation, Email & Growth",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "ZeroMailer provides easy mailing list management for email marketing campaigns, a direct fit for the email marketing and growth automation category."
+  },
+  {
+    "slug": "zillabyte",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Business Intelligence & Self-Service Analytics",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": "Revenue & Customer Engagement Software > CRM, Sales Intelligence & Deal Execution",
+    "rationale": "Zillabyte is a cloud platform for data analysis that helps build data apps without managing infrastructure. Despite the 'Palantir for sales' positioning, the actual product is a data analytics and query platform."
+  },
+  {
+    "slug": "zuddl",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Events, Community & Lifecycle Engagement",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Zuddl is a modular events and webinars platform for marketing and community teams, a direct fit for the events and lifecycle engagement segment."
+  },
+  {
+    "slug": "zynq",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "HR, People Operations & Workforce Management",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": "Business Operations & Productivity Software > Collaboration, Productivity & Knowledge Management",
+    "rationale": "Zynq is a hybrid workplace office management platform for desk booking and space optimization, serving HR and facilities teams managing how employees use physical office space."
+  }
+]

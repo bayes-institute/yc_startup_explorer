@@ -1,0 +1,22 @@
+slug: okibi
+name: Okibi
+website: https://okibi.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 2
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://okibi.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://okibi.ai/security
+    route: /security
+    file: security.md
+    status: success
+    images_saved: 0
+images: []

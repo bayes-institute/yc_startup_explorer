@@ -1,0 +1,50 @@
+slug: rendalomaq
+name: RendaloMaq
+website: https://www.rendalomaq.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 4
+skipped: null
+error: null
+pages:
+  - url: https://www.rendalomaq.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 2
+  - url: https://rendalomaq.com/es-CL
+    route: /es-CL
+    file: es-CL.md
+    status: success
+    images_saved: 2
+  - url: https://rcm.rendalomaq.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://rendalomaq.com/es-CL/catalog/all?kind=lease&lat=-33.44257902802083&lng=-70.6736763&address=undefined
+    route: /es-CL/catalog/all
+    file: es-CL/catalog/all.md
+    status: success
+    images_saved: 0
+  - url: https://rendalomaq.com/es-CL/catalog/143/elevadores-tijera
+    route: /es-CL/catalog/143/elevadores-tijera
+    file: es-CL/catalog/143/elevadores-tijera.md
+    status: success
+    images_saved: 0
+  - url: https://rendalomaq.com/es-CL/catalog/144/brazos-articulados
+    route: /es-CL/catalog/144/brazos-articulados
+    file: es-CL/catalog/144/brazos-articulados.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://rendalomaq.com/svg/background-hero-2.svg
+    file: 01_background-hero-2.svg
+  - url: https://rendalomaq.com/svg/background-hero-mobile.svg
+    file: 02_background-hero-mobile.svg
+  - url: https://rendalomaq.com/svg/background-hero-2.svg
+    file: 03_background-hero-2.svg
+  - url: https://rendalomaq.com/svg/background-hero-mobile.svg
+    file: 04_background-hero-mobile.svg

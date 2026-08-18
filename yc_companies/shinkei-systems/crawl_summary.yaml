@@ -1,0 +1,57 @@
+slug: shinkei-systems
+name: Shinkei Systems
+website: http://www.shinkei.systems
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://www.shinkei.systems
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://shinkei.systems/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://shinkei.systems/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://shinkei.systems/technology
+    route: /technology
+    file: technology.md
+    status: success
+    images_saved: 0
+  - url: https://shinkei.systems/partners
+    route: /partners
+    file: partners.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://cdn.sanity.io/images/pkyzzo94/production/3614b3aa1568f53e71f75406a9f7d17345e006cd-1418x1506.webp?auto=format&fit=max&q=100&w=1418
+    file: 01_3614b3aa1568f53e71f75406a9f7d17345e0.webp
+  - url: https://shinkei.systems/_next/static/media/engineers_bg.0a999fd3.webp
+    file: 02_engineers_bg_0a999fd3.webp
+  - url: https://shinkei.systems/_next/static/media/engineers_bg.0a999fd3.webp
+    file: 03_engineers_bg_0a999fd3.webp
+  - url: >-
+      https://cdn.sanity.io/images/pkyzzo94/production/93e6efcf85c5163e9eff17d0663925fd17d7d8bb-3000x2250.webp?auto=format&fit=max&q=75&w=2000
+    file: 04_93e6efcf85c5163e9eff17d0663925fd17d7.webp
+  - url: >-
+      https://cdn.sanity.io/images/pkyzzo94/production/6f12ba37e6bcc553baf8fd62bee640b5f462eab9-3000x1577.webp?auto=format&fit=max&q=100&w=2000
+    file: 05_6f12ba37e6bcc553baf8fd62bee640b5f462.webp
+  - url: >-
+      https://cdn.sanity.io/images/pkyzzo94/production/604adcc60ad8153f5878680b7a59130f62952f82-1840x808.webp?auto=format&fit=max&q=75&w=1200
+    file: 06_604adcc60ad8153f5878680b7a59130f6295.webp
+  - url: https://shinkei.systems/_next/static/media/engineer-asset.f5a3f37b.webp
+    file: 07_engineer-asset_f5a3f37b.webp
+  - url: https://shinkei.systems/_next/static/media/engineer-asset.f5a3f37b.webp
+    file: 08_engineer-asset_f5a3f37b.webp

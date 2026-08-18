@@ -1,0 +1,35 @@
+slug: cutr
+name: CUTR
+website: https://www.cutr.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.cutr.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+images:
+  - url: https://cdn.prod.website-files.com/648c888f1b1e76aef47364f1/6a32a1691b99730bd05e9a3d_tiny-space.png
+    file: 01_6a32a1691b99730bd05e9a3d_tiny-space.png
+  - url: https://cdn.prod.website-files.com/648c888f1b1e76aef47364f1/6a32a1695275b5bd7180b206_cutr-mediamarkt.jpg
+    file: 02_6a32a1695275b5bd7180b206_cutr-mediam.jpg
+  - url: >-
+      https://cdn.prod.website-files.com/648c888f1b1e76aef47364f1/67b4b48f972e0f8b3cc750f6_Copy%20of%20Copy%20of%20DSCF2916.webp
+    file: 03_67b4b48f972e0f8b3cc750f6_Copy_20of_2.webp
+  - url: https://cdn.prod.website-files.com/648c888f1b1e76aef47364f1/67b4b490bb98491f85b4fb8c_CUTR_MediaMarkt_Kuip2895.webp
+    file: 04_67b4b490bb98491f85b4fb8c_CUTR_MediaM.webp
+  - url: >-
+      https://cdn.prod.website-files.com/648c888f1b1e76aef47364f1/67b4b48e2a506ee97b6371e7_CUTR_DaCostastraat3021%20(1).webp
+    file: 05_67b4b48e2a506ee97b6371e7_CUTR_DaCost.webp
+  - url: https://cdn.prod.website-files.com/648c888f1b1e76aef47364f1/67b4b48f60f6b0bcbd8d884f_CUTR_Valeriusstraat4360.webp
+    file: 06_67b4b48f60f6b0bcbd8d884f_CUTR_Valeri.webp
+  - url: https://cdn.prod.website-files.com/648c888f1b1e76aef47364f1/67b4b48ff7c3c85b9ff1449c_CUTR_Weesp_0894.webp
+    file: 07_67b4b48ff7c3c85b9ff1449c_CUTR_Weesp_.webp
+  - url: https://cdn.prod.website-files.com/648c888f1b1e76aef47364f1/67b4b48fbde5c45c1495729b_CUTR_Valeriusstraat4263.webp
+    file: 08_67b4b48fbde5c45c1495729b_CUTR_Valeri.webp

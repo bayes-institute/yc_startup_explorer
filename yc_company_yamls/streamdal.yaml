@@ -1,0 +1,63 @@
+slug: streamdal
+name: Streamdal
+url: https://www.ycombinator.com/companies/streamdal
+tagline: Data Quality & Playback Platform
+description: SaaS data platform for observing, repairing and replaying data in streaming systems.
+batch: S20
+batch_name: Summer 2020
+status: Inactive
+year_founded: 2020
+team_size: 9
+location: Portland, OR
+city: Portland
+country: US
+industries:
+  - Developer Tools
+  - Data Engineering
+  - DevOps
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Data Analytics & Intelligence Software
+    l2: Data Quality, Governance & Pipeline Operations
+    confidence: 0.85
+    adjacent: Developer Platform & Infrastructure > Databases, Storage & Data Engineering Infrastructure
+    rationale: Streamdal is a data quality and playback platform for observing, repairing, and replaying data in streaming systems, targeting data engineering teams who need real-time data quality management in event pipelines.
+tags: null
+links:
+  website: https://streamdal.com
+  linkedin: https://www.linkedin.com/company/streamdal
+  twitter: https://twitter.com/streamdal
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/streamdal
+  github: https://github.com/streamdal
+founders:
+  - name: Ustin Zarubin
+    role: Founder
+    bio: 'Physicist turned Computer Scientist. I really enjoy working on distributed systems, hardware, and product design. In my spare time, I teach my two children about the world of science. '
+    twitter: null
+    linkedin: https://www.linkedin.com/in/ustin-zarubin-319659a2/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f2039b803ce28a30cee22b9d7e6556d47e053436.jpg
+  - name: Daniel Selans
+    role: Founder
+    bio: |-
+      CTO & Co-founder at Streamdal -- working on improving pipelines in the data engineering world!
+
+      I'm all about high-throughput systems, Go, cheap beer and metal \m/
+
+      Previously at: New Relic, Digital Ocean, InVision, Community and various data centers on the East coast.
+    twitter: https://twitter.com/skey
+    linkedin: https://www.linkedin.com/in/dselans
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/cc6e2e3a87c517679e2848bdb8498df60ce7f09a.jpg
+news:
+  - title: Streamdal wants to bring greater visibility to streaming data architectures • TechCrunch
+    url: https://techcrunch.com/2023/02/08/streamdal-wants-to-bring-greater-visibility-to-streaming-data-architectures/
+    date: Feb 08, 2023
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 21985
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/905df51a88d30785af526f036fcac3fcad730bb2.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

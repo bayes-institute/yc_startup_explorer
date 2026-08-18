@@ -1,0 +1,58 @@
+slug: knowlify
+name: Knowlify
+website: https://www.knowlify.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.knowlify.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.knowlify.com/use-cases/customer-literacy
+    route: /use-cases/customer-literacy
+    file: use-cases/customer-literacy.md
+    status: success
+    images_saved: 0
+  - url: https://www.knowlify.com/use-cases/internal-communications
+    route: /use-cases/internal-communications
+    file: use-cases/internal-communications.md
+    status: success
+    images_saved: 0
+  - url: https://www.knowlify.com/use-cases/onboarding
+    route: /use-cases/onboarding
+    file: use-cases/onboarding.md
+    status: success
+    images_saved: 0
+  - url: https://www.knowlify.com/use-cases/learning-and-development
+    route: /use-cases/learning-and-development
+    file: use-cases/learning-and-development.md
+    status: success
+    images_saved: 0
+  - url: https://www.knowlify.com/use-cases/training
+    route: /use-cases/training
+    file: use-cases/training.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.knowlify.com/logos/bytedance-wordmark.svg
+    file: 01_bytedance-wordmark.svg
+  - url: https://www.knowlify.com/logos/bytedance-wordmark.svg
+    file: 02_bytedance-wordmark.svg
+  - url: https://www.knowlify.com/logos/bytedance-wordmark.svg
+    file: 03_bytedance-wordmark.svg
+  - url: https://www.knowlify.com/logos/bytedance-wordmark.svg
+    file: 04_bytedance-wordmark.svg
+  - url: https://www.knowlify.com/testimonials/fady-ebeid.webp
+    file: 05_fady-ebeid.webp
+  - url: https://www.knowlify.com/testimonials/fady-ebeid.webp
+    file: 06_fady-ebeid.webp
+  - url: https://www.knowlify.com/testimonials/fady-ebeid.webp
+    file: 07_fady-ebeid.webp
+  - url: https://www.knowlify.com/testimonials/gareth-luke.webp
+    file: 08_gareth-luke.webp

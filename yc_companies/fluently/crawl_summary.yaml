@@ -1,0 +1,32 @@
+slug: fluently
+name: Fluently
+website: https://getfluently.app/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 4
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://getfluently.app/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://getfluently.app/for-teams
+    route: /for-teams
+    file: for-teams.md
+    status: success
+    images_saved: 0
+  - url: https://getfluently.app/tos
+    route: /tos
+    file: tos.md
+    status: success
+    images_saved: 0
+  - url: https://app.getfluently.app/business
+    route: /business
+    file: business.md
+    status: success
+    images_saved: 0
+images: []

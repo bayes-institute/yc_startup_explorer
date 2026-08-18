@@ -1,0 +1,59 @@
+slug: fogbender
+name: Fogbender
+website: https://fogbender.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://fogbender.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://fogbender.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://fogbender.com/demo
+    route: /demo
+    file: demo.md
+    status: success
+    images_saved: 0
+  - url: https://fogbender.com/security
+    route: /security
+    file: security.md
+    status: success
+    images_saved: 0
+  - url: https://fogbender.com/docs
+    route: /docs
+    file: docs.md
+    status: success
+    images_saved: 0
+  - url: https://fogbender.com/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://fogbender.com/_astro/omnichannel-in-b2b-sucks.CdNSnjji_1U0L8D.svg
+    file: 01_omnichannel-in-b2b-sucks_CdNSnjji_1U.svg
+  - url: https://fogbender.com/_astro/omnichannel-in-b2b-sucks-dark.ChqFiTED_1U0L8D.svg
+    file: 02_omnichannel-in-b2b-sucks-dark_ChqFiT.svg
+  - url: https://fogbender.com/_astro/slack-connect-for-support-is-a-job.DGfBe8fW_1U0L8D.svg
+    file: 03_slack-connect-for-support-is-a-job_D.svg
+  - url: https://fogbender.com/_astro/slack-connect-for-support-is-a-job-dark.DZd4WUrP_1U0L8D.svg
+    file: 04_slack-connect-for-support-is-a-job-d.svg
+  - url: https://fogbender.com/_astro/the-heart-of-b2b-support-is-triage.BiOMvSr6_1U0L8D.svg
+    file: 05_the-heart-of-b2b-support-is-triage_B.svg
+  - url: https://fogbender.com/_astro/the-heart-of-b2b-support-is-triage-dark.zeplX8Nm_1U0L8D.svg
+    file: 06_the-heart-of-b2b-support-is-triage-d.svg
+  - url: https://fogbender.com/_astro/rethinking-horrible-embedded-messaging-experience-for-end-users.BhBt6vC1_1U0L8D.svg
+    file: 07_rethinking-horrible-embedded-messagi.svg
+  - url: >-
+      https://fogbender.com/_astro/rethinking-horrible-embedded-messaging-experience-for-end-users-dark.BJ_SGlb1_1U0L8D.svg
+    file: 08_rethinking-horrible-embedded-messagi.svg

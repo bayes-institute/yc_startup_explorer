@@ -1,0 +1,58 @@
+slug: hello-chair
+name: Hello Chair
+url: https://www.ycombinator.com/companies/hello-chair
+tagline: null
+description: |-
+  Hello, Chair Inc. was founded in 2006 by Luke Iannini, Mike Jacobs and Kevin Corcoran to explore opportunities in applied machine learning and internet advertising. After receiving funding from Y-Combinator in 2007, we produced Adpinion, one of the first advertising networks to utilize user feedback to drive personalized targeting.
+
+  Our core technology — the recommendation engine called SparseReduce — has since proved infinitely adaptable in such diverse problem domains as Amazon product recommendation, eBay auction discovery, image and language comprehension, and Twitter stream exploration.
+
+  The latest application of SparseReduce is Appsaurus, an app discovery platform which was released on the eve of 2010 to overwhelming critical acclaim.
+
+  We're backed by some pretty incredible investors: Harrison Metal, Mitch Kapor, Chris Sacca, Y-Combinator and David Parker to name a few. We're also proud to have Alexis Ohanian as an advisor.
+batch: S07
+batch_name: Summer 2007
+status: Inactive
+year_founded: null
+team_size: null
+location: San Francisco
+city: San Francisco
+country: US
+industries: null
+market_industries:
+  primary: Financial Services
+  secondary: null
+  segment:
+    l1: Financial Infrastructure & Developer Tools
+    l2: Identity, KYC/AML & Compliance
+    confidence: 0.5
+    rationale: Hello Chair is an applied machine learning and advertising technology company — it is not a financial services company and appears miscategorized in this corpus. No taxonomy segment fits accurately; Financial Infrastructure is assigned as the least-wrong category given ML/data technology, but confidence is minimal.
+tags: null
+links:
+  website: http://hellochair.com
+  linkedin: null
+  twitter: null
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/hello-chair
+  github: null
+founders:
+  - name: Kevin Corcoran
+    role: Founder
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/kecorcoran
+    avatar: /avatars/thumb/missing.png
+  - name: Michael Jacobs
+    role: Founder
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/michael-n-jacobs
+    avatar: /avatars/thumb/missing.png
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 329
+  small_logo_url: null
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

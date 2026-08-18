@@ -1,0 +1,46 @@
+slug: foxpass
+name: Foxpass
+url: https://www.ycombinator.com/companies/foxpass
+tagline: Making enterprise security practices available for all companies.
+description: "Foxpass increases your organization's server and network security by ensuring employee accounts have access only to what they need.\r\n\r\nOur cloud-hosted LDAP and RADIUS systems help you bring best-practices to your infrastructure. And they're backed by your existing Google Apps accounts."
+batch: S15
+batch_name: Summer 2015
+status: Acquired
+year_founded: 2015
+team_size: 10
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - DevSecOps
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: Security, Identity & Access Infrastructure
+    confidence: 0.88
+    rationale: Foxpass offers cloud-hosted LDAP and RADIUS systems for server and network access control, backed by Google Apps accounts—canonical identity and access infrastructure for engineering and IT teams. There is no meaningful adjacent category.
+tags: null
+links:
+  website: https://www.foxpass.com
+  linkedin: https://www.linkedin.com/company/foxpass
+  twitter: http://twitter.com/foxpass
+  facebook: http://facebook.com/foxpass
+  crunchbase: https://www.crunchbase.com/organization/foxpass
+  github: https://github.com/foxpass
+founders:
+  - name: Aren Sandersen
+    role: Founder
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/arens
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/35f502b495393c53a0090a6a6364b6ef94bd3340.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 894
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/3c5bf5efdae9a1f09f6bf09d6ac33cf2461c3698.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

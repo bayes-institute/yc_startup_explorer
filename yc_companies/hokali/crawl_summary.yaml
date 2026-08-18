@@ -1,0 +1,42 @@
+slug: hokali
+name: HOKALI
+website: https://www.hokali.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.hokali.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.hokali.com/platform
+    route: /platform
+    file: platform.md
+    status: success
+    images_saved: 0
+  - url: https://www.hokali.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.hokali.com/faqs
+    route: /faqs
+    file: faqs.md
+    status: success
+    images_saved: 0
+  - url: https://www.hokali.com/summer-camps
+    route: /summer-camps
+    file: summer-camps.md
+    status: success
+    images_saved: 0
+  - url: https://www.hokali.com/after-school
+    route: /after-school
+    file: after-school.md
+    status: success
+    images_saved: 0
+images: []

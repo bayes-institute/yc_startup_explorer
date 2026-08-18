@@ -1,0 +1,67 @@
+slug: crowdai
+name: CrowdAI
+url: https://www.ycombinator.com/companies/crowdai
+tagline: CrowdAI is the world's leading no-code platform for vision AI
+description: "CrowdAI equips enterprises of all sizes with the power of deep learning and the approachability and speed of no-code software.  Our easy-to-master platform allows users of all technical abilities, from business operators to data scientists, to power real-time decisions from their visual world.\r\n\r\nRecognizing data as the new code, CrowdAI is the only vision AI platform to truly provide organizations with the infrastructure for the entire AI-lifecycle, empowering you to label data systematically, train models efficiently, scale models iteratively, and power decisions continuously."
+batch: S16
+batch_name: Summer 2016
+status: Acquired
+year_founded: 2016
+team_size: 32
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Machine Learning
+  - Computer Vision
+market_industries:
+  primary: AI
+  secondary: null
+  segment:
+    l1: Enabling AI
+    l2: Build & Orchestrate
+    l3: AI App Builders & APIs
+    confidence: 0.8
+    adjacent: Enabling AI > Data & Context > Data Acquisition & Labeling
+    rationale: CrowdAI is a no-code platform for vision AI that allows users of all technical abilities to train and deploy computer vision models — an AI application builder for vision use cases, enabling non-technical teams to build vision AI.
+tags: null
+links:
+  website: https://crowdai.com/
+  linkedin: https://www.linkedin.com/company/crowdai/
+  twitter: https://twitter.com/CrowdAIinc
+  facebook: https://www.facebook.com/crowdai1
+  crunchbase: https://www.crunchbase.com/organization/crowdai
+  github: null
+founders:
+  - name: Devaki Raj
+    role: Founder/CEO
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/devaki-raj-31205826
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7cc344149f790992ade0ff7f388b67f7393cb514.jpg
+  - name: Nic Borensztein
+    role: Founder/CTO
+    bio: |-
+      Director of Solution Architecture at NVIDIA
+      former Founder/CTO of CrowdAI S16
+      GenAI at NVIDIA 2023-present
+    twitter: null
+    linkedin: https://www.linkedin.com/in/nicbor
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/46f24257e76a839bc7c387484879e2ae1c425b49.jpg
+  - name: Pablo Garcia
+    role: Founder
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/pablogarciaortiz
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1add7360bbc99911b150ce492464cad9eadf7e2b.jpg
+news:
+  - title: Saab completes acquisition of CrowdAI in the U.S.
+    url: https://www.saab.com/markets/united-states/us-newsroom/news-and-press-releases/2023/saab-completes-acquisition-of-crowdai-in-the-u.s
+    date: Sep 07, 2023
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 1285
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/65641ddd8516f01cc3bf87dd2c876cd999d398f0.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

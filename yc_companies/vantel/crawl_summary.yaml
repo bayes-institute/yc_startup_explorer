@@ -1,0 +1,42 @@
+slug: vantel
+name: Vantel
+website: https://vantel.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://vantel.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.vantel.com/platform/client-overview
+    route: /platform/client-overview
+    file: platform/client-overview.md
+    status: success
+    images_saved: 0
+  - url: https://www.vantel.com/demo
+    route: /demo
+    file: demo.md
+    status: success
+    images_saved: 0
+  - url: https://www.vantel.com/platform/coverage-review
+    route: /platform/coverage-review
+    file: platform/coverage-review.md
+    status: success
+    images_saved: 0
+  - url: https://www.vantel.com/platform/portfolio-intelligence
+    route: /platform/portfolio-intelligence
+    file: platform/portfolio-intelligence.md
+    status: success
+    images_saved: 0
+  - url: https://www.vantel.com/security
+    route: /security
+    file: security.md
+    status: success
+    images_saved: 0
+images: []

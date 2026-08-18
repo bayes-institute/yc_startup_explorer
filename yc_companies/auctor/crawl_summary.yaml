@@ -1,0 +1,58 @@
+slug: auctor
+name: Auctor
+website: https://getauctor.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://getauctor.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 7
+  - url: https://www.getauctor.com/product#integrations
+    route: /product
+    file: product.md
+    status: success
+    images_saved: 1
+  - url: https://www.getauctor.com/customers
+    route: /customers
+    file: customers.md
+    status: success
+    images_saved: 0
+  - url: https://www.getauctor.com/security
+    route: /security
+    file: security.md
+    status: success
+    images_saved: 0
+  - url: https://www.getauctor.com/book-demo
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.getauctor.com/book"
+  - url: >-
+      https://www.getauctor.com/blog/myers-holum-expands-its-partnership-with-auctor-to-scale-expertise-across-the-customer-lifecycle
+    route: /blog/myers-holum-expands-its-partnership-with-auctor-to-scale-expertise-across-the-customer-lifecycle
+    file: blog/myers-holum-expands-its-partnership-with-auctor-to-scale-expertise-across-the-customer-lifecycle.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/69b764d93123336d5bf1d7c5/69de98d0ade80c84363f19f8_PostSale_ScopeCreep_1.png
+    file: 01_69de98d0ade80c84363f19f8_PostSale_Sc.png
+  - url: https://cdn.prod.website-files.com/69b764d93123336d5bf1d7c5/69de98d0a1540c120aeb9bed_Pillar_auctor_bubbles_v2.png
+    file: 02_69de98d0a1540c120aeb9bed_Pillar_auct.png
+  - url: https://cdn.prod.website-files.com/69b764d93123336d5bf1d7c5/69de98cf1d1b9007b247aba6_Homepage_Mobile%202.png
+    file: 03_69de98cf1d1b9007b247aba6_Homepage_Mo.png
+  - url: >-
+      https://cdn.prod.website-files.com/69b764d93123336d5bf1d7c5/69de98d0149766032b22e5c3_Presale_LiveMeetingAgent_3.png
+    file: 04_69de98d0149766032b22e5c3_Presale_Liv.png
+  - url: https://cdn.prod.website-files.com/69b764d93123336d5bf1d7c5/69de98d04bfc4e788ca9e666_Presale_Notifications.png
+    file: 05_69de98d04bfc4e788ca9e666_Presale_Not.png
+  - url: https://cdn.prod.website-files.com/69b764d93123336d5bf1d7c5/69de98cfa198fd24905a57e2_Presale_Templates.png
+    file: 06_69de98cfa198fd24905a57e2_Presale_Tem.png
+  - url: https://cdn.prod.website-files.com/69b764d93123336d5bf1d7c5/69de98cf8bbfa7a6d1cfd7c7_Pillar_BetterHandoffs.png
+    file: 07_69de98cf8bbfa7a6d1cfd7c7_Pillar_Bett.png
+  - url: https://cdn.prod.website-files.com/69b764d93123336d5bf1d7c5/69cea804d0951f56aabdd891_ColorBlack.svg
+    file: 08_69cea804d0951f56aabdd891_ColorBlack.svg

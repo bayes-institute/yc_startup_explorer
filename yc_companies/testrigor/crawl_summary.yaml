@@ -1,0 +1,60 @@
+slug: testrigor
+name: testRigor
+website: https://testrigor.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://testrigor.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://testrigor.com/blog/how-to-automate-testing-of-ai-features/
+    route: /blog/how-to-automate-testing-of-ai-features/
+    file: blog/how-to-automate-testing-of-ai-features.md
+    status: success
+    images_saved: 0
+  - url: https://testrigor.com/features/
+    route: /features/
+    file: features.md
+    status: success
+    images_saved: 0
+  - url: https://testrigor.com/blog/how-to-do-captcha-resolution-using-testrigor/
+    route: /blog/how-to-do-captcha-resolution-using-testrigor/
+    file: blog/how-to-do-captcha-resolution-using-testrigor.md
+    status: success
+    images_saved: 0
+  - url: >-
+      https://testrigor.com/how-to-articles/how-to-do-captcha-resolution-using-testrigor/#section-pre-requisites_to_writing_the_test_case
+    route: /how-to-articles/how-to-do-captcha-resolution-using-testrigor/
+    file: how-to-articles/how-to-do-captcha-resolution-using-testrigor.md
+    status: success
+    images_saved: 0
+  - url: https://testrigor.com/how-to-articles/how-to-create-linear-test-cases-that-are-easier-to-build-debug-and-maintain/
+    route: /how-to-articles/how-to-create-linear-test-cases-that-are-easier-to-build-debug-and-maintain/
+    file: how-to-articles/how-to-create-linear-test-cases-that-are-easier-to-build-debug-and-maintain.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://testrigor.com/wp-content/uploads/2024/03/Cisco-logo.png
+    file: 01_Cisco-logo.png
+  - url: https://testrigor.com/wp-content/uploads/2025/08/Inc.-5000-Color-Medallion-Logo.png
+    file: 02_Inc_-5000-Color-Medallion-Logo.png
+  - url: https://testrigor.com/wp-content/uploads/2023/01/cool_vendor_2023_rgb.png
+    file: 03_cool_vendor_2023_rgb.png
+  - url: https://testrigor.com/wp-content/uploads/2022/01/testRigor_Gif_Animated1024x560.gif
+    file: 04_testRigor_Gif_Animated1024x560.gif
+  - url: >-
+      https://testrigor.com/wp-content/uploads/2024/09/Kieth-Powe-VP-Of-Engineering-at-IDT-testRigor-Testimonial-Thum_1000.jpeg
+    file: 05_Kieth-Powe-VP-Of-Engineering-at-IDT-.jpeg
+  - url: https://testrigor.com/wp-content/uploads/2025/09/code-gen-icon_1.png
+    file: 06_code-gen-icon_1.png
+  - url: https://testrigor.com/wp-content/uploads/2025/09/code-gen-icon_2.png
+    file: 07_code-gen-icon_2.png
+  - url: https://testrigor.com/wp-content/uploads/2025/09/code-gen-icon_4.png
+    file: 08_code-gen-icon_4.png

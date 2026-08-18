@@ -1,0 +1,62 @@
+slug: wave
+name: Wave
+website: https://wave.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://wave.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 5
+  - url: https://www.wave.com/en/about/
+    route: /en/about/
+    file: en/about.md
+    status: success
+    images_saved: 3
+  - url: https://www.wave.com/en/security/responsible_disclosure
+    route: /en/security/responsible_disclosure
+    file: en/security/responsible_disclosure.md
+    status: success
+    images_saved: 0
+  - url: https://www.wave.com/fr/about/
+    route: /fr/about/
+    file: fr/about.md
+    status: success
+    images_saved: 0
+  - url: https://www.wave.com/security/wave.pgp.txt
+    route: /security/wave.pgp.txt
+    file: security/wave.pgp.txt.md
+    status: success
+    images_saved: 0
+  - url: https://www.wave.com/security/wave_security.txt.sig.txt
+    route: /security/wave_security.txt.sig.txt
+    file: security/wave_security.txt.sig.txt.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://www.wave.com/en/testimonials/aita/photo_hu73f5f37460e9715a05872d8d3c134dbb_1251255_510x510_resize_q90_bgffffff_box_2.jpg
+    file: 01_photo_hu73f5f37460e9715a05872d8d3c13.jpg
+  - url: >-
+      https://www.wave.com/en/testimonials/firmin/photo_hu6457daaf7fe5220dc93497a2065b631c_1471637_510x510_resize_q90_bgffffff_box_2.jpg
+    file: 02_photo_hu6457daaf7fe5220dc93497a2065b.jpg
+  - url: https://www.wave.com/img/en/homepage.svg
+    file: 03_homepage.svg
+  - url: https://www.wave.com/img/en/google-play-badge.png
+    file: 04_google-play-badge.png
+  - url: https://www.wave.com/img/en/app-store-badge.svg
+    file: 05_app-store-badge.svg
+  - url: >-
+      https://www.wave.com/img/about/man-scanning-agent_hued0fdf3db7592fa860b8c5e72bf36b65_8334351_1000x666_resize_q75_box.b46d31a507d9c6be798c67b1a675191f0d3aa1db21f71393583ddab483a27b6e.jpg
+    file: 06_man-scanning-agent_hued0fdf3db7592fa.jpg
+  - url: https://www.wave.com/img/support-qr.png
+    file: 07_support-qr.png
+  - url: >-
+      https://www.wave.com/img/exec-team/drew-headshot_hu26e580986edb815a810b42dc2193d8ab_653879_400x400_resize_q75_box.b26520ddeabfae69be32b04f93792e0e74838aa20d1b6d6fd1b5828df4e801e6.jpg
+    file: 08_drew-headshot_hu26e580986edb815a810b.jpg

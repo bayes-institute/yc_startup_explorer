@@ -1,0 +1,57 @@
+slug: armory
+name: Armory
+url: https://www.ycombinator.com/companies/armory
+tagline: Continuous Deployment at any scale, for all developers.
+description: Your software is your competitive advantage, and your customer experience is everything. Armory Continuous Deployment solutions empower you and your teams to confidently deploy every application, every time; safely and securely, so you can accelerate your time-to-market, increase stability, and decrease customer-impacting issues.
+batch: W17
+batch_name: Winter 2017
+status: Acquired
+year_founded: 2016
+team_size: 90
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Developer Tools
+  - DevSecOps
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: Build, Test & Developer Experience
+    confidence: 0.88
+    adjacent: Developer Platform & Infrastructure > Cloud, Hosting & Deployment Infrastructure
+    rationale: Armory provides continuous deployment solutions that let teams safely and confidently deploy every application — a CD platform in the developer experience and CI/CD tooling space.
+tags: null
+links:
+  website: http://armory.io
+  linkedin: https://www.linkedin.com/company/armory.io/
+  twitter: https://twitter.com/cloudarmory
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/armory
+  github: https://github.com/armory
+founders:
+  - name: Isaac Mosquera
+    role: Founder/CTO
+    bio: My experience has been focused on building startups from the ground up, where I have served as CTO, with 4 successful exits/acquisitions. In my past I've enjoyed building software products across multiple domains (e.g., adtech, big data, mobile, social, DevOps tooling) that bring joy to the people who use them. Although my title has mostly been CTO, I am passionate about product development, organizational psychology, and a penchant for gummy bears.
+    twitter: https://twitter.com/imosquera
+    linkedin: https://www.linkedin.com/in/isaacmosquera
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/fd207be6b73f632c76eacee16495b9ca470e2a4d.jpg
+  - name: Ben Mappen
+    role: Founder/CPO
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/bmappen
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/bde9ca39424f61feb1acbe571790d4bf4b87eaf3.jpg
+news:
+  - title: Harness acquires Armory | TechCrunch
+    url: https://techcrunch.com/2024/01/11/harness-acquires-the-assets-of-continuous-deployment-service-armory/
+    date: Jan 11, 2024
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 1486
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/a277dff0e01ae8e2d167bb45110ee91451328cae.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

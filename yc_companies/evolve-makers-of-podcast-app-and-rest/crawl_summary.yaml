@@ -1,0 +1,42 @@
+slug: evolve-makers-of-podcast-app-and-rest
+name: Evolve (makers of Podcast App & Rest)
+website: https://getrest.app
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://getrest.app
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://getrest.app/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://getrest.app/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://getrest.app/blog/what-is-sleep-restriction-therapy-and-how-it-fights-insomnia
+    route: /blog/what-is-sleep-restriction-therapy-and-how-it-fights-insomnia
+    file: blog/what-is-sleep-restriction-therapy-and-how-it-fights-insomnia.md
+    status: success
+    images_saved: 0
+  - url: https://getrest.app/blog/the-worry-window-how-to-stop-nighttime-rumination
+    route: /blog/the-worry-window-how-to-stop-nighttime-rumination
+    file: blog/the-worry-window-how-to-stop-nighttime-rumination.md
+    status: success
+    images_saved: 0
+  - url: https://getrest.app/blog/why-lying-awake-in-bed-feels-worse
+    route: /blog/why-lying-awake-in-bed-feels-worse
+    file: blog/why-lying-awake-in-bed-feels-worse.md
+    status: success
+    images_saved: 0
+images: []

@@ -1,0 +1,64 @@
+slug: flutter
+name: Flutter
+url: https://www.ycombinator.com/companies/flutter
+tagline: Flutter combined computer vision technology with the built-in webcams…
+description: |-
+  Flutter is recreating the magic of seeing someone in real-life for the first time, on your phone.
+
+  Flutter lets you record short, ephemeral videos to express yourself and capture the attention of potential matches nearby. Users browse through nearby videos and, just like Tinder, like or pass on each one before moving on to the next.
+
+  Here’s the catch: to actually match with someone, you have to be on the app at the same time and look into each other’s eyes for 15 seconds to see if there’s a spark. We help users play this game by sending push notifications when people they like are online.
+
+  Video is so powerful. We've seen this with YouTube, Snapchat, Meerkat. And 15 seconds of live, two-way video can tell you so much more about a person than hand-picked photos and bios.
+batch: W12
+batch_name: Winter 2012
+status: Acquired
+year_founded: null
+team_size: 2
+location: Los Angeles, CA
+city: Los Angeles
+country: US
+industries:
+  - Computer Vision
+market_industries:
+  primary: AI
+  secondary: null
+  segment:
+    l1: Personal AI
+    l2: Relate & Belong
+    l3: Social, Companionship & Communication
+    confidence: 0.65
+    adjacent: Personal AI > Create & Produce > Personal Creation & Productivity
+    rationale: Flutter describes itself as recreating the magic of seeing someone for the first time on your phone using computer vision, suggesting a social discovery or dating-adjacent consumer product. Low confidence due to a sparse description, but the social-connection framing best fits Relate & Belong.
+tags: null
+links:
+  website: http://flutterapp.com
+  linkedin: null
+  twitter: null
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/flutter-io-2
+  github: null
+founders:
+  - name: Navneet Dalal
+    role: Founder/CEO
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/ndalal
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/83a647aba6b97da043b730efa90f4e43027cbc22.jpg
+  - name: Mehul Nariyawala
+    role: Founder/Product Management
+    bio: |-
+      Co-founder Matic - Fully autonomous indoor robots starting with the most advanced floor cleaning robot. Your home’s best helper! Fighting the bumbling tyranny of the disc robots.  (Use code MATICVIP - YC Fam Deal)
+      Past: PM Lead @ Nest. Shipped Nest Cam Outdoor, IQ, and the Hello Doorbell 
+      Co-founder @flutterapp (YCW12) (acq Google)
+    twitter: https://twitter.com/home
+    linkedin: https://www.linkedin.com/in/mehulnariyawala/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/e95961359d7cd5732c1e1e0ba5198ec849996f10.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 50
+  small_logo_url: null
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

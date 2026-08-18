@@ -1,0 +1,250 @@
+{
+  "industry": "Manufacturing",
+  "slug": "manufacturing",
+  "company_count": 240,
+  "depth": "L1/L2",
+  "primary_axis": "Technology domain — the fundamental class of physical or digital system a company builds or enables, which determines capital requirements, regulatory regime, buyer persona, talent pool, and competitive moat.",
+  "candidate_axes": [
+    {
+      "axis": "Buyer type (B2B vs. consumer vs. government)",
+      "structure": "Consumer products → commercial enterprise buyers → government/defense procurement",
+      "why_works": "Cleanly separates distribution model, sales cycle, and margin profile; government buyers impose ITAR and compliance constraints absent elsewhere.",
+      "why_fails": "Too coarse — a robotics company and a satellite company both sell to enterprise buyers but compete in entirely different markets with different regulatory bodies, capital structures, and talent pools."
+    },
+    {
+      "axis": "Physical vs. digital (hardware vs. software)",
+      "structure": "Physical products/systems → software tools for physical production → hybrid hardware+software",
+      "why_works": "Separates capital-intensive fabrication businesses from SaaS-margin software tools; explains funding requirements and burn profiles.",
+      "why_fails": "Collapses critical distinctions — a defense interceptor and a consumer speaker are both physical products but compete in entirely different universes. Ignores that aerospace hardware and robotics hardware have different science bases and buyer ecosystems."
+    },
+    {
+      "axis": "Industry vertical served (aerospace, automotive, food, construction…)",
+      "structure": "Companies grouped by the end industry their technology primarily serves.",
+      "why_works": "Aligns with regulatory bodies (FAA, FDA, DoD), existing sales channels, and customer procurement processes.",
+      "why_fails": "Many companies intentionally position as horizontal (robotics platforms, supply chain tools) and resist single-vertical classification; also mixes application companies with infrastructure companies that serve the same vertical."
+    },
+    {
+      "axis": "Value chain stage (design → fabrication → integration → operations → supply chain)",
+      "structure": "Engineering design tools → production/fabrication → systems integration → runtime operations and monitoring → procurement and sourcing services.",
+      "why_works": "Exposes where each company captures value in the production lifecycle; useful for identifying bundling opportunities and competitive overlaps.",
+      "why_fails": "Stage alone does not create competitive boundaries — a quoting tool for aerospace shops and a quoting tool for food manufacturers occupy the same stage but face entirely different domain knowledge and regulatory requirements."
+    },
+    {
+      "axis": "Technology domain (chosen)",
+      "structure": "Aerospace & Space → Defense & Security → Robotics & Autonomy → Advanced Manufacturing Technology → Manufacturing Intelligence & Software → Supply Chain & Services → Consumer & Peripheral Hardware",
+      "why_works": "Each domain cluster shares a science base, regulatory environment, talent pool, capital structure, and set of direct competitors. Aerospace companies compete for launch slots, satellite spectrum, and airspace certification. Defense companies navigate ITAR, FMS, and classified procurement. Robotics companies compete on AI perception and physical deployment. Manufacturing technology companies compete on process IP and unit economics at scale. Software companies compete on workflow integration and data network effects. These boundaries are real and persistent.",
+      "why_fails": "Edge between aerospace and defense is fuzzy for dual-use systems (high-altitude surveillance aircraft, military satellites); several companies explicitly straddle both. Consumer hardware is a residual category for companies tagged 'manufacturing' that are primarily product companies."
+    }
+  ],
+  "taxonomy": [
+    {
+      "l1": "Aerospace & Space Systems",
+      "definition": "Companies that design, manufacture, or operate vehicles and systems intended for atmospheric flight, orbital operations, or deep-space missions — from launch vehicles and satellites to electric aircraft and space infrastructure.",
+      "boundary_in": "Rocket engines, orbital launch services, satellites and constellations, electric and supersonic aircraft, eVTOL air taxis, in-space propulsion, space ground stations, and high-altitude platforms.",
+      "boundary_out": "Military-primary drones and weapons systems (Defense segment); commercial surveillance drones without space/aerospace ambition (Robotics segment); aviation software that does not involve vehicle design or operations (Manufacturing Intelligence).",
+      "children": [
+        {
+          "l2": "Launch Vehicles & Orbital Access",
+          "definition": "Companies developing rockets, propulsion systems, and reentry vehicles to place payloads into orbit or sub-orbital trajectories. Includes both launch services and the propulsion hardware supply chain.",
+          "companies_sample": ["Stoke Space", "Velontra", "Inversion Space", "Bagaveev Corporation", "Reebeez"]
+        },
+        {
+          "l2": "Satellite Systems & Constellations",
+          "definition": "Companies that design, manufacture, and operate satellites for communication, Earth observation, positioning, or on-orbit services. Includes both vertically integrated operators and satellite hardware suppliers.",
+          "companies_sample": ["Astranis", "Albedo", "Alba Orbital", "Array Labs", "Care Weather", "Exosat", "Dispatch", "Reditus Space", "Wyvern", "Apolink", "Hubble Network", "Farcast", "Epic Aerospace", "Instinct Space", "Turion Space", "Orbital Operations", "Tesseract", "AstroForge", "Spaceium", "Kyten Technologies"]
+        },
+        {
+          "l2": "Manned & Cargo Aircraft",
+          "definition": "Companies building the next generation of piloted or cargo aircraft, including electric, hydrogen, supersonic, and VTOL form factors. Distinct from drones in that they carry passengers, crew, or high-value freight and require civil aviation certification.",
+          "companies_sample": ["Boom", "Airhart Aeronautics", "Beyond Aero", "Heart Aerospace", "JetPack Aviation", "Astro Mechanica", "Odys Aviation", "Seaflight Technologies", "H3X Technologies"]
+        },
+        {
+          "l2": "High-Altitude & Stratospheric Platforms",
+          "definition": "Autonomous aircraft that operate in the stratosphere (15–50 km) to provide persistent ISR, connectivity, or scientific coverage at lower cost than satellites and higher endurance than conventional drones.",
+          "companies_sample": ["Icarus", "Radical"]
+        },
+        {
+          "l2": "Space Infrastructure & Ground Systems",
+          "definition": "Companies building the enabling infrastructure for the space economy: ground station networks, mission operations software, in-space refueling, space-based power, and support systems that are not themselves spacecraft.",
+          "companies_sample": ["Cascade Space", "Quindar", "General Astronautics", "General Aviation", "Zephyr Fusion", "Elodin", "Zymbly"]
+        }
+      ]
+    },
+    {
+      "l1": "Defense & Security Hardware",
+      "definition": "Companies building kinetic weapons, counter-weapon systems, military surveillance platforms, and security sensing hardware primarily for government defense customers, subject to ITAR and classified procurement constraints.",
+      "boundary_in": "Counter-drone systems, missiles and munitions, interceptor platforms, military surveillance drones, through-wall sensors, GPS-denied navigation for military drones, defense simulation and electronic warfare.",
+      "boundary_out": "Dual-use satellites with both commercial and defense customers (Aerospace segment); commercial security cameras or industrial sensing (Manufacturing Intelligence); robotics deployed in defense but designed as general-purpose robots (Robotics segment).",
+      "children": [
+        {
+          "l2": "Counter-UAS & Integrated Air Defense",
+          "definition": "Systems that detect, track, classify, and defeat hostile drones and aerial threats, ranging from kinetic interceptors to electronic warfare and swarm-based defenders.",
+          "companies_sample": ["9 Mothers", "Earendil Robotics", "Arlo Industries", "Surtr Defense Systems", "Singularity", "Wardstone"]
+        },
+        {
+          "l2": "Strike & Autonomous Offensive Systems",
+          "definition": "Kinetic weapons, cruise missiles, loitering munitions, and autonomous strike drones intended for offensive military operations.",
+          "companies_sample": ["Ares Industries", "Greypoint Industries"]
+        },
+        {
+          "l2": "ISR, Sensing & Electronic Systems",
+          "definition": "Intelligence, surveillance, and reconnaissance hardware: covert platforms, through-wall sensors, GPS-denied navigation, and electronic signature detection for military and security applications.",
+          "companies_sample": ["Ornadyne", "Null Labs", "Palitronica", "Lumineye", "Applied Electrodynamics", "Theseus", "Exosonic"]
+        }
+      ]
+    },
+    {
+      "l1": "Robotics & Autonomous Systems",
+      "definition": "Companies that build robots, autonomous machines, and the enabling software infrastructure (perception, simulation, OS, training data) that makes robots function reliably in physical environments.",
+      "boundary_in": "Industrial robot arms, agricultural harvesting robots, logistics and warehouse robots, service robots, humanoid robots, autonomous vehicles, commercial drones, and the OS/simulation/training-data stack that underlies them.",
+      "boundary_out": "Military-primary autonomous systems (Defense segment); satellite and aircraft hardware (Aerospace segment); robotics-adjacent software that primarily serves as a factory monitoring dashboard without a robot hardware component (Manufacturing Intelligence).",
+      "children": [
+        {
+          "l2": "Industrial, Agricultural & Specialty Robots",
+          "definition": "Robots deployed in fixed or semi-fixed production environments to automate hazardous, repetitive, or physically demanding tasks — including welding, harvesting, pharmaceutical assembly, wind turbine maintenance, and construction.",
+          "companies_sample": ["Advanced Metal Research", "Forge Robotics", "Loombotic", "Four Growers", "Synphony", "Shinkei Systems", "Aerones", "Cosmic Robotics", "Roin Technologies", "Multiply Labs", "Morphle Labs", "Salem Robotics"]
+        },
+        {
+          "l2": "Logistics, Service & Maintenance Robots",
+          "definition": "Robots operating in commercial spaces — warehouses, airports, offices, roads, and vehicles — to automate tasks like picking, baggage handling, cleaning, road repair, and vehicle servicing.",
+          "companies_sample": ["InLoop Robotics", "Azalea Robotics", "Lucid Bots", "SOMATIC", "RoboDock", "Aseon Labs", "Pave Robotics", "Teleo", "RoboTire", "Hermes Robotics", "Taobotics", "Revise Robotics"]
+        },
+        {
+          "l2": "Humanoid & Home Robots",
+          "definition": "General-purpose robots designed for unstructured human environments — homes, offices, and care settings — that learn from demonstration and handle diverse household tasks.",
+          "companies_sample": ["Nori", "Weave Robotics", "Vassar Robotics", "Eden Robotics", "Mirabelle", "Double Robotics"]
+        },
+        {
+          "l2": "Robotics Platform & Enabling Infrastructure",
+          "definition": "Software, hardware components, simulation environments, and training-data pipelines that enable other robotics teams to develop and deploy capable robots faster — the 'picks and shovels' of the robotics wave.",
+          "companies_sample": ["Cerulion", "Fern", "One Robot", "Autumn Labs", "Asimov", "Intelligence Factory", "Origami Robotics", "Lightberry", "Aktoria Robotics", "Hlabs", "Avea Robotics", "Mobot", "Zendar", "Auro Robotics"]
+        },
+        {
+          "l2": "Commercial Drones & UAVs",
+          "definition": "Unmanned aerial vehicles built for civilian commercial applications — infrastructure inspection, earth observation, advertising, and pest control — as distinct from military drones (Defense) or full aircraft (Aerospace).",
+          "companies_sample": ["Voltair", "Buoyant Aero", "Airware", "Tornyol", "Arc"]
+        }
+      ]
+    },
+    {
+      "l1": "Advanced Manufacturing Technology",
+      "definition": "Companies that invent new ways to fabricate physical objects or create novel materials — from additive manufacturing and precision metalworking to advanced electronics production, specialty chemistry, and lab-scale biotech manufacturing.",
+      "boundary_in": "3D printing machines and services, CNC and precision machining services, metal processing, semiconductor fabrication equipment, photonic and flexible electronics, specialty polymers, functional coatings, biomaterials, medical devices, and instruments for life science research.",
+      "boundary_out": "Software tools for manufacturing (Manufacturing Intelligence segment); procurement services for standard parts (Supply Chain segment); robots used inside manufacturing (Robotics segment when the robot is the product).",
+      "children": [
+        {
+          "l2": "Additive Manufacturing & 3D Printing",
+          "definition": "Companies that build 3D printing machines, expand printable material sets, or operate 3D printing as-a-service — enabling faster prototyping and low-volume production of complex geometries.",
+          "companies_sample": ["AON3D", "Voodoo Manufacturing", "MadeSolid", "Mighty Buildings", "Dreamforge", "Prototyping.io", "Atum Works"]
+        },
+        {
+          "l2": "Precision Fabrication & Metalworking",
+          "definition": "Companies that produce custom metal parts via CNC machining, casting, welding, or novel metallurgical processes, often with software-enabled quoting and scheduling to compress lead times.",
+          "companies_sample": ["Forge Automation", "RMFG", "Ultrasonium", "Foundation Industries", "Nox Metals", "Duranium", "Daedalus"]
+        },
+        {
+          "l2": "Electronics & Semiconductor Manufacturing",
+          "definition": "Companies building PCBs, semiconductor chips, radio hardware, optical components, and flexible displays — covering both manufacturing services and the machines and materials that enable next-generation electronics.",
+          "companies_sample": ["CircuitHub", "ProvenMetal", "Axal", "Enlightra", "Sinovia Technologies", "Inversion Semiconductor", "Per Vices", "Steinmetz", "Logiblock", "Nine Fives"]
+        },
+        {
+          "l2": "Advanced Materials & Specialty Science",
+          "definition": "Companies creating novel materials with superior performance characteristics — functional coatings, smart polymers, high-purity crystals, carbon-capture feedstocks, DNA synthesis, and nano-materials — that serve as enabling inputs to other manufacturing sectors.",
+          "companies_sample": ["AesculaTech", "Alchemy", "Kara", "Maple Materials", "Skyscrape", "spotLESS Materials", "SRTX", "AirMyne", "Kern Systems", "Kilobaser", "AuroraQ", "GTRACK Technologies"]
+        },
+        {
+          "l2": "Life Sciences & Medical Device Manufacturing",
+          "definition": "Companies producing diagnostic instruments, medical devices, genomics tools, and biological assay systems — where FDA regulation and clinical validation define competitive timelines rather than product-market fit iteration.",
+          "companies_sample": ["SiPhox Health", "Clip Health", "VedaBio", "Nomic Bio", "Volta Labs", "VenoStent", "Revolve Surgical", "Shift Labs", "Aurabeat"]
+        }
+      ]
+    },
+    {
+      "l1": "Manufacturing Intelligence & Software",
+      "definition": "Software and AI tools that improve how physical products are designed, simulated, tested, and produced — including factory operations platforms, engineering design tools, quality assurance systems, and industrial data infrastructure.",
+      "boundary_in": "Factory execution and monitoring software, ERP for manufacturers, CAD/EDA tools, hardware simulation, firmware development tools, quality and compliance platforms, industrial IoT and sensor data systems.",
+      "boundary_out": "Robots physically operating on factory floors (Robotics segment); physical test equipment sold as hardware (Advanced Manufacturing); parts procurement marketplaces (Supply Chain).",
+      "children": [
+        {
+          "l2": "Factory Operations & Production Monitoring",
+          "definition": "Software platforms that give factory operators visibility into production line status, machine health, workforce activity, and process compliance — functioning as the operating system of the plant floor.",
+          "companies_sample": ["AiSupervision", "Control Seat", "Arzana", "HERA", "Blockstamp", "GreaseBoss", "Pashi", "SmartSite"]
+        },
+        {
+          "l2": "Engineering Design & Simulation Tools",
+          "definition": "Software that enables mechanical, electrical, and systems engineers to design hardware faster — including PCB/schematic tools, mechanical CAD automation, and physics-based simulation for batteries, chips, and electromechanical systems.",
+          "companies_sample": ["atopile", "REV1", "F4 Industries", "Partcl", "CircuitLab", "Upverter", "Ionworks", "BootLoop"]
+        },
+        {
+          "l2": "Test, Verification & Compliance",
+          "definition": "Tools and platforms for validating that hardware and software meet specifications before production — covering firmware testing, hardware data acquisition, RF measurement, and regulatory certification workflows.",
+          "companies_sample": ["Synnax", "Fuchsia", "Zelos Cloud", "Mobot", "Complir", "Sculpt"]
+        },
+        {
+          "l2": "Industrial Data & Connectivity",
+          "definition": "Infrastructure that connects physical assets — machines, sensors, and devices — to software systems, including positioning systems, file-transfer accelerators for large hardware datasets, and printable IoT tags.",
+          "companies_sample": ["Juxta", "Byteport", "Arylla"]
+        }
+      ]
+    },
+    {
+      "l1": "Supply Chain & Manufacturing Services",
+      "definition": "Companies that help manufacturers find, qualify, and transact with suppliers or that operate contract manufacturing capacity on behalf of hardware teams — reducing friction in the sourcing and production process.",
+      "boundary_in": "Parts sourcing marketplaces and procurement brokers, spot markets for electronic components, on-demand custom manufacturing services, contract manufacturing management, and packaging production.",
+      "boundary_out": "Factories that design and produce their own proprietary products (Advanced Manufacturing); software analytics for procurement decisions made inside the enterprise (Manufacturing Intelligence).",
+      "children": [
+        {
+          "l2": "Parts Sourcing & Procurement Platforms",
+          "definition": "Platforms and brokers that help engineers and procurement teams find, evaluate, and buy components and custom parts from qualified manufacturers — reducing search cost and quality risk.",
+          "companies_sample": ["Jiga", "Vendra", "Andustry", "Anchorhead", "Octopart", "Mobius Materials", "Hexa"]
+        },
+        {
+          "l2": "Contract Manufacturing & Managed Production Services",
+          "definition": "Companies that take on the complexity of manufacturing execution on behalf of product companies — managing factory selection, quality inspection, and logistics so that brands and hard-tech startups can focus on design and sales.",
+          "companies_sample": ["Assembly", "Sourcify", "Maderight", "CUTR", "Pakible", "Forge Automation", "CircuitHub"]
+        }
+      ]
+    },
+    {
+      "l1": "Consumer & Peripheral Hardware",
+      "definition": "Consumer products, automotive services, and software tools tangentially related to manufacturing — included in this corpus due to their hardware or physical-product nature but not primarily competing as manufacturing companies.",
+      "boundary_in": "Consumer electronics, wearables, apparel, smart-home devices, automotive marketplaces, on-demand repair services, and general-purpose software tools that happen to be built by hardware-adjacent companies.",
+      "boundary_out": "All segments above. This is the residual classification for companies mis-categorized as 'manufacturing' when they primarily target consumer markets or are unrelated service businesses.",
+      "children": [
+        {
+          "l2": "Consumer Hardware & Wearables",
+          "definition": "Physical products sold directly to end consumers — fitness trackers, smart speakers, pet tech, apparel, and recording devices.",
+          "companies_sample": ["FightCamp", "Fort", "SOUNDBOKS", "Petcube", "Pocket", "North", "Honeylove", "Vastrm", "Anoria", "Senic", "Lockitron", "Enflux", "Silver", "Penta Medical"]
+        },
+        {
+          "l2": "Automotive Services & Adjacent Platforms",
+          "definition": "Marketplaces, on-demand service platforms, and software tools serving car owners or dealerships — adjacent to automotive manufacturing but primarily operating in the service or retail layer.",
+          "companies_sample": ["CarWoo", "Carsabi", "Automatic", "Drive Pulse", "YourMechanic", "Fiix", "Flai", "Doblet"]
+        },
+        {
+          "l2": "Miscellaneous & Unrelated",
+          "definition": "Companies included in the manufacturing corpus that are operating in unrelated markets — email clients, food ordering, urban planning software, crypto exchanges, GPU infrastructure — likely mis-tagged.",
+          "companies_sample": ["MailTime", "StrideQ", "Mobydish", "Modern", "Eze", "RightNow", "PAX Markets", "Waypoint Transit", "KubeSail", "Swish", "Whereoscope", "Protonet", "Light Table/Eve", "Synthetic Minds", "Pearl", "Jupe", "Graft Concepts", "Ixiplay", "Portal Entryways"]
+        }
+      ]
+    }
+  ],
+  "crowded_areas": [
+    "Robotics Platform & Enabling Infrastructure — robot OS, simulation environments, and training-data pipelines have attracted a dense cluster of YC companies all selling to the same early robotics labs",
+    "Counter-UAS & Air Defense — the proliferation of cheap drone threats has generated at least six distinct YC companies building overlapping detection-and-defeat systems",
+    "Satellite Systems & Constellations — LEO broadband, Earth observation, and satellite IoT connectivity have attracted more than 20 companies, many competing for the same spectrum, launch rideshares, and government anchor contracts",
+    "Factory Operations & Production Monitoring — factory OS / manufacturing ERP is a crowded wedge with multiple players (Arzana, Control Seat, HERA, AiSupervision) chasing identical mid-market factory operators",
+    "Humanoid & Home Robots — at least five YC-backed companies are building general-purpose home robots targeting near-identical initial use cases (laundry, tidying, dishwasher loading)"
+  ],
+  "white_spaces": [
+    "In-space manufacturing at industrial scale — only Dispatch and Reditus Space address reentry logistics for space-manufactured products; the actual in-space fabrication layer is essentially absent",
+    "Pharmaceutical and bioprocess manufacturing automation — Multiply Labs is the only dedicated company; the $500B+ global pharma manufacturing market has almost no YC representation",
+    "Chemical and specialty process manufacturing — continuous-flow chemical production, fine chemicals, and industrial fermentation have zero representation despite massive scale",
+    "Food and beverage production automation at the primary-processing layer — Shinkei and Synphony are niche; large-scale grain, dairy, and packaged-food processing automation is unaddressed",
+    "OT/ICS cybersecurity for manufacturing — Palitronica is the only entrant; factory control networks are a distinct and growing attack surface separate from IT security",
+    "Textile and apparel manufacturing automation — SRTX creates new materials and Loombotic does wire harnesses, but end-to-end garment production automation is absent",
+    "Supply chain financing and inventory intelligence for manufacturers — procurement platforms exist but working-capital and inventory-optimization tools for SME manufacturers are missing",
+    "Nuclear and hazardous-environment manufacturing — Salem Robotics is a narrow-market entrant; decommissioning, refurbishment, and precision work in radioactive environments is largely unaddressed"
+  ],
+  "market_synthesis": "The YC manufacturing corpus reveals a sector organized around three mega-trends: the commercialization of space (aerospace and defense together account for roughly 25% of companies, reflecting the outsized capital and talent flowing toward launch, satellites, and defense hardware since 2020), the embodied-AI wave (robotics is the single largest segment by company count, with particular density in platform infrastructure as the industry bets that the AI layer will be more valuable than any specific robot form factor), and a domestic reshoring moment (advanced fabrication, precision metalworking, and electronics manufacturing companies are explicitly positioning around supply-chain resilience and onshoring). Manufacturing intelligence software is thinner than expected relative to the hardware density, pointing to an underbuilt 'factory OS' layer — which is the most likely next area of consolidation. The recurring presence of dual-use technologies straddling aerospace and defense underscores that government contract vehicles and ITAR compliance have become structural competitive moats that define entire business models rather than just regulatory overhead."
+}

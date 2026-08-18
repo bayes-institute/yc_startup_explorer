@@ -1,0 +1,66 @@
+slug: hydra
+name: Hydra
+url: https://www.ycombinator.com/companies/hydra
+tagline: Serverless Analytics on Postgres
+description: "Hydra is a real-time analytics database management system for Postgres. We seperate compute from storage to offer software engineers serverless analytics with autoscale, write isolation, automatic caching, and more.\r\n\r\nShipping scalable projects on time series and event data has never been easier. Hydra is available for local development, cloud, and bare metal deployment."
+batch: W22
+batch_name: Winter 2022
+status: Acquired
+year_founded: 2021
+team_size: 6
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Developer Tools
+  - Analytics
+  - Open Source
+  - Data Engineering
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: Databases, Storage & Data Engineering Infrastructure
+    confidence: 0.83
+    adjacent: Data Analytics & Intelligence Software > Business Intelligence & Self-Service Analytics
+    rationale: Hydra is a serverless analytics database built on Postgres with compute-storage separation, autoscale, and automatic caching for time-series and event data—a specialized database product for software engineers building analytics systems. The primary buyer is a backend or data engineer managing a database, not a business analyst seeking insights.
+tags: null
+links:
+  website: https://hydra.so
+  linkedin: https://www.linkedin.com/company/hydradatabase
+  twitter: https://twitter.com/hydradatabase
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/hydra-7681
+  github: https://github.com/HydrasDB
+founders:
+  - name: Joseph Sciarrino
+    role: Founder
+    bio: |-
+      CEO, Hydra
+      Former PM @ MSFT Azure Open-Source Databases team.
+      Heroku (W08) and Citus Data (S11) alum
+    twitter: https://twitter.com/JoeSciarrino
+    linkedin: https://www.linkedin.com/in/jsciarrino12/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4f798def8e78bebf37b918e014a9a4d933b47fc2.jpg
+news:
+  - title: Microsoft backs open source PostgreSQL analytics extension • The Register
+    url: https://www.theregister.com/2024/08/20/postgresql_duckdb_extension/
+    date: Aug 20, 2024
+  - title: Hydra aims to be the open cloud data warehouse alternative to Snowflake – TechCrunch
+    url: https://techcrunch.com/2022/07/01/hydra-aims-to-be-the-open-cloud-data-warehouse-alternative-to-snowflake/
+    date: Jul 01, 2022
+launches:
+  - title: 'Hydra: Serverless Realtime Analytics on Postgres'
+    url: https://www.ycombinator.com/launches/N0V-hydra-serverless-realtime-analytics-on-postgres
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 25738
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/87c0954c151aa7067e034d8de33b3174d43f5ff0.png
+  primary_group_partner:
+    id: 24083
+    full_name: Tom Blomfield
+    avatar_thumb_url: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9ab7bdb23ee93545fc44ab122a4e3a59baa2619c.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAQC4NIECAFD7WTEAK%2F20260809%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20260809T070454Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjELf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJHMEUCIBVkyxvBxs4BAyXWMOfoVpGN%2B%2BXvas1WkN9BzELGFCuUAiEApsI0TW5g%2BO%2Fe82JxV0RdmIJv%2Byag2PVpySNhb4sXAD0q7gMIgP%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgwwMDYyMDE4MTEwNzIiDK1BNJtyXlhqv0R9wirCAxl9xHIXqwlCNgwirkPYBngm8nDslWRQhVlGLmQNM3ttf5BNzvVHYNUQq%2B8KZDd6fzebx4P8%2BoGegSbFVm5FGP%2Fk%2F36qZo3Twnhzd39b2JyKPZu19JCqKaIc4Rp%2F7k%2FOdWXPfJiaf1iR3vehFz8n0lKhM3Mx6mYyQeFPn3U9haVKZ9troa2XTPM6H28TCcNXy2gPcH4Dh3qW51dTeaER0tkU3KwxSrq9knQlPzj1od1X2olFSfO2bdRHYCR%2FzZiXiqKTK76Vxk7y5DBREFiB6DBfBZHwGZj6k7iBz42nrFPmp7mWjqv69BMLzYIssiXUxMnCkU8C30C7KxJlzTeb3Qjl0Rb4J5vIIZBwVAYvrS2jLntcJZRMHLPBCZnmMzUuzVvL3EVP5qUx%2FDyAVBOgyGxKd45EfJnQaUyCpq90c8HIMtNVGMmmoscBKLzT7SPkCVYih6qoabHME84GKLByrQtBX4Y9r669dHA1Y%2FsQbl5ogHJlfsO1Yk68BCDoBkXkd4kjdwYoEtCktzmkW6Y96e5382I%2BFmDc0OlOcZysNo%2BlcP3cZLq4J5KIct8VWMR3F05nexPF%2F9fw%2FR%2F2GGNTLTs6BjC3xuDTBjqlARIe8q6TX7h4Z6hcwPh%2Fs%2F5fhQVdTiL%2BMuBYXK4K3xxyGAlSysP8i2Hr7bIVHafhvV1wQ8xE4R3t9ue2uc%2FKDE4nGE7md6xCxkMTFRO9Axm1Fvcz2zCNYzObX8x43dutOugLSE6GOtByjLNvr9M0FC2CgIXNNieQ39VBmVegKLJNNFWtDpHTH6w%2Bx%2FFrrauTln7RsU161NdxttmqwfpA7azix42jcg%3D%3D&X-Amz-SignedHeaders=host&X-Amz-Signature=88d9df80aa49d851186ac20eca7e01a363e126ec2a3efc5f39fdfaa278a855f9
+    url: https://www.ycombinator.com/people/tom-blomfield
+  scraped_at: '2026-08-09'

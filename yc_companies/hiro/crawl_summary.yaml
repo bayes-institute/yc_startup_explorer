@@ -1,0 +1,38 @@
+slug: hiro
+name: Hiro
+website: https://hirosecure.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 4
+pages_failed: 2
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://hirosecure.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://hirosecure.com/solutions/enterprise-ready
+    route: /solutions/enterprise-ready
+    file: solutions/enterprise-ready.md
+    status: success
+    images_saved: 0
+  - url: https://hirosecure.com/platform/autonomy
+    route: /platform/autonomy
+    file: platform/autonomy.md
+    status: success
+    images_saved: 0
+  - url: https://hirosecure.com/solutions/soc2
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://hirosecure.com/solutio"
+  - url: https://hirosecure.com/solutions/vulnerability-management
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://hirosecure.com/solutio"
+  - url: https://hirosecure.com/integrations
+    route: /integrations
+    file: integrations.md
+    status: success
+    images_saved: 0
+images: []

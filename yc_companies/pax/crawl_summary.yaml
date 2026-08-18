@@ -1,0 +1,58 @@
+slug: pax
+name: Pax
+website: https://paxai.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://paxai.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.paxai.com/customers
+    route: /customers
+    file: customers.md
+    status: success
+    images_saved: 0
+  - url: https://www.paxai.com/product
+    route: /product
+    file: product.md
+    status: success
+    images_saved: 0
+  - url: https://www.paxai.com/product/duty-drawback
+    route: /product/duty-drawback
+    file: product/duty-drawback.md
+    status: success
+    images_saved: 0
+  - url: https://www.paxai.com/product/ieepa-refund-assist
+    route: /product/ieepa-refund-assist
+    file: product/ieepa-refund-assist.md
+    status: success
+    images_saved: 0
+  - url: https://www.paxai.com/product/audits
+    route: /product/audits
+    file: product/audits.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.paxai.com/hero/hero-poster.webp
+    file: 01_hero-poster.webp
+  - url: https://www.paxai.com/landing/our-vision/vision.webp
+    file: 02_vision.webp
+  - url: https://www.paxai.com/landing/customer-stories/customer-story-verkada-848.webp
+    file: 03_customer-story-verkada-848.webp
+  - url: https://www.paxai.com/landing/hero/logos/plexus.svg
+    file: 04_plexus.svg
+  - url: https://www.paxai.com/landing/hero/logos/plexus.svg
+    file: 05_plexus.svg
+  - url: https://www.paxai.com/landing/hero/logos/plexus.svg
+    file: 06_plexus.svg
+  - url: https://www.paxai.com/landing/hero/logos/plexus.svg
+    file: 07_plexus.svg
+  - url: https://www.paxai.com/landing/hero/logos/verkada.svg
+    file: 08_verkada.svg

@@ -1,0 +1,61 @@
+slug: indexical
+name: Indexical
+url: https://www.ycombinator.com/companies/indexical
+tagline: AI-powered data extraction engine
+description: null
+batch: W23
+batch_name: Winter 2023
+status: Inactive
+year_founded: 2022
+team_size: 2
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Developer Tools
+  - Generative AI
+  - SaaS
+  - B2B
+  - Enterprise
+market_industries:
+  primary: AI
+  secondary: null
+  segment:
+    l1: Enabling AI
+    l2: Data & Context
+    l3: Data Pipelines & Transformation
+    confidence: 0.68
+    adjacent: Enabling AI > Data & Context > Retrieval, Memory & Knowledge
+    rationale: Indexical is described as an AI-powered data extraction engine with no further description. Data extraction is a core ETL and data pipeline function for AI workloads, suggesting Data Pipelines & Transformation; limited information reduces confidence.
+tags: null
+links:
+  website: https://indexical.dev/
+  linkedin: https://www.linkedin.com/company/trynebula/
+  twitter: https://twitter.com/try_nebula
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Shanelle Roman
+    role: Founder
+    bio: 'Shanelle is the cofounder and CEO of Nebula. Shanelle was previously a PM at Google, working on the buying experience for a new $XB line of Google ads. Originally from Minnesota, she graduated from Yale with a degree in Computer Science.  '
+    twitter: null
+    linkedin: https://www.linkedin.com/in/shanelle-roman-37baa6103/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7744ee9edab1ac4841d2e98aa20cb7ad96d1f1cd.jpg
+  - name: Vishnu Menon
+    role: Founder
+    bio: Vishnu Menon is the Co-founder & CTO of Nebula, where he builds tools that help engineers be productive in microservice architectures. Previously, he was co-founder at an ML startup (Toucan AI) and lead data & platform projects at a MarTech software provider (AddShoppers). He earned a degree in Computer Science from Duke University.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/vishnu-menon/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/43cfe0169faff62896e4e955bd9629ab03810ee5.jpg
+news: []
+launches:
+  - title: Nebula 🌌 - Understand & debug enterprise-scale codebases
+    url: https://www.ycombinator.com/launches/IB7-nebula-understand-debug-enterprise-scale-codebases
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 27705
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/ffb7d7237c04ef91841ffa6c06007d8d606413a2.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

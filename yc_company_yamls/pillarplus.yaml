@@ -1,0 +1,62 @@
+slug: pillarplus
+name: PillarPlus
+url: https://www.ycombinator.com/companies/pillarplus
+tagline: Software to automatically create construction blueprints
+description: We put life into a building by designing it’s mechanical, fire, electrical, plumbing services. Architects and contractors hire consultants, who still design the building manually. Our software automates this design step and even calculates the bill of materials with project cost estimates.
+batch: W20
+batch_name: Winter 2020
+status: Inactive
+year_founded: 2019
+team_size: 30
+location: India
+city: null
+country: IN
+industries:
+  - Artificial Intelligence
+  - Construction
+  - B2B
+market_industries:
+  primary: AI
+  secondary: Real Estate & Construction
+  segment:
+    l1: Vertical Intelligence
+    l2: Built World
+    l3: Construction & Field Operations
+    confidence: 0.88
+    adjacent: Vertical Intelligence > Built World > Real Estate, Architecture & Property
+    rationale: PillarPlus automates MEP (mechanical, fire, electrical, plumbing) design for buildings and generates bill-of-materials and cost estimates, targeting architecture and construction consultants. The product requires deep construction-domain knowledge.
+tags: null
+links:
+  website: https://pillarplus.com
+  linkedin: https://www.linkedin.com/company/pillarplushq
+  twitter: https://twitter.com/pillarplushq
+  facebook: https://www.facebook.com/pillarpluss
+  crunchbase: https://www.crunchbase.com/organization/pillarplus
+  github: null
+founders:
+  - name: Naman Kasliwal
+    role: Founder
+    bio: |-
+      -Founder, PillarPlus
+      -IIT Bombay alumnus (Bachelors and Masters in Electrical engineering and Operations Research)
+      -Research paper in Optimisation and Industrial Engineering published in Germany
+      -Delivered projects for Indian Army (landmine detection system), Mumbai Railways (crew scheduling optimisation software), Bihar government (decentralised solar plant model)
+
+      Now building www.kaptured.ai
+    twitter: https://twitter.com/namankas
+    linkedin: https://www.linkedin.com/in/namankas/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ba01c5ca104730f4dfcbbe10527b2137dd8a1030.jpg
+  - name: Rushil Mathur
+    role: Founder
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/rushil-mathur-77059611b/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a8955f03371fca02a3b1c64830719fd7efcfc231.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 13348
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/b019dc9df86b0e3d7418198422cddd4c458d87a6.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

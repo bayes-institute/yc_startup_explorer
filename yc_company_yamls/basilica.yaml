@@ -1,0 +1,55 @@
+slug: basilica
+name: Basilica
+url: https://www.ycombinator.com/companies/basilica
+tagline: Basilica is an API that embeds high-dimensional data like images and…
+description: null
+batch: W19
+batch_name: Winter 2019
+status: Inactive
+year_founded: null
+team_size: 2
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Machine Learning
+  - API
+market_industries:
+  primary: AI
+  secondary: null
+  segment:
+    l1: Enabling AI
+    l2: Data & Context
+    l3: Retrieval, Memory & Knowledge
+    confidence: 0.7
+    adjacent: Enabling AI > Build & Orchestrate > AI App Builders & APIs
+    rationale: Basilica provides an API for generating embeddings from high-dimensional data like images, serving retrieval and similarity-search use cases for ML engineers. The embedding functionality is core to retrieval infrastructure, though the pure API delivery also overlaps with the AI App Builders segment.
+tags: null
+links:
+  website: https://www.basilica.ai
+  linkedin: null
+  twitter: null
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/basilica
+  github: https://github.com/basilica-ai
+founders:
+  - name: Michael Lucy
+    role: Founder
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/michael-lucy-b59534171
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a62b61c67415ff54fbec80bd44f9cff270d10a73.jpg
+  - name: Jorge Silva
+    role: Founder
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/jorgesilvajetter/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/3bd773d6832ac20d06a5e7e47af12183abbe3f31.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 11992
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/f116850261b9a5e03cfc2d394c7f0b382eaabeb4.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

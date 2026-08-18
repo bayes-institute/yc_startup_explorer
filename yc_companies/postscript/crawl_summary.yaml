@@ -1,0 +1,65 @@
+slug: postscript
+name: Postscript
+website: https://postscript.io
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://postscript.io
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://postscript.io/features
+    route: /features
+    file: features.md
+    status: success
+    images_saved: 0
+  - url: https://postscript.io/schedule-a-demo
+    route: /schedule-a-demo
+    file: schedule-a-demo.md
+    status: success
+    images_saved: 0
+  - url: https://postscript.io/case-study-trueclassic
+    route: /case-study-trueclassic
+    file: case-study-trueclassic.md
+    status: success
+    images_saved: 0
+  - url: https://postscript.io/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://postscript.io/customer-service
+    route: /customer-service
+    file: customer-service.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://images.ctfassets.net/mpv16aisnpdx/7ePBUvAK4efBbqKK0XOHgW/e4ffe9e8fc853c17ddc5329587c7dac6/Meet-Your-Postscript-Team.webp?w=1600&fm=webp
+    file: 01_Meet-Your-Postscript-Team.webp
+  - url: https://images.ctfassets.net/mpv16aisnpdx/1L1QcWFTN7fEiWn1sW179w/8a8682475463e5c535033a74229d5970/danae.webp
+    file: 02_danae.webp
+  - url: >-
+      https://images.ctfassets.net/mpv16aisnpdx/65KxeJPoBXg7RYw2ZHlNyL/635894facc88c7b6d86ffec720929c9f/Shopper-Badge-With-Glow.webp?w=1600&fm=webp
+    file: 03_Shopper-Badge-With-Glow.webp
+  - url: >-
+      https://images.ctfassets.net/mpv16aisnpdx/3xCMvEClpUbFyUqsUkrlmW/6779b1b4c40f1eae778597556f1cc980/1688672917263.webp
+    file: 04_1688672917263.webp
+  - url: >-
+      https://images.ctfassets.net/mpv16aisnpdx/2l15YNQMQrDoVwjwol2nS7/9eb2a4587b2e49fa8ef55698ce889a1a/cofounder-headshot-alex-4x-q95.webp?w=1600&fm=webp
+    file: 05_cofounder-headshot-alex-4x-q95.webp
+  - url: >-
+      https://images.ctfassets.net/mpv16aisnpdx/6T0OA3WOxkaP5AcVS1wMgs/4550e791cb82dbfb085a76d2dae1b50d/cofounder-headshot-adam-4x-q95.webp?w=1600&fm=webp
+    file: 06_cofounder-headshot-adam-4x-q95.webp
+  - url: >-
+      https://images.ctfassets.net/mpv16aisnpdx/ojB6nPFh0Hx0SW1XZLCV5/899379350a9fb1a8f7f7a872fac7ca59/cofounder-headshot-colin-4x-q95.webp?w=1600&fm=webp
+    file: 07_cofounder-headshot-colin-4x-q95.webp
+  - url: >-
+      https://images.ctfassets.net/mpv16aisnpdx/2l15YNQMQrDoVwjwol2nS7/9eb2a4587b2e49fa8ef55698ce889a1a/cofounder-headshot-alex-4x-q95.webp?w=1600&fm=webp
+    file: 08_cofounder-headshot-alex-4x-q95.webp

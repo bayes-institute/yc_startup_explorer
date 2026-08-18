@@ -1,0 +1,71 @@
+slug: korrai
+name: KorrAI
+website: https://www.korrai.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 7
+pages_failed: 0
+images_downloaded: 8
+error: null
+pages:
+  - url: https://www.korrai.com
+    route: /
+    file: index.md
+    status: success
+    images: 8
+  - url: https://www.korrai.com/platform/features
+    route: /platform/features
+    file: platform/features.md
+    status: success
+    images: 0
+  - url: https://www.korrai.com/es/platform/features
+    route: /es/platform/features
+    file: es/platform/features.md
+    status: success
+    images: 0
+  - url: https://www.korrai.com/fr-ca/platform/features
+    route: /fr-ca/platform/features
+    file: fr-ca/platform/features.md
+    status: success
+    images: 0
+  - url: https://www.korrai.com/use-cases/infrastructure-insurance
+    route: /use-cases/infrastructure-insurance
+    file: use-cases/infrastructure-insurance.md
+    status: success
+    images: 0
+  - url: https://www.korrai.com/platform/features-old
+    route: /platform/features-old
+    file: platform/features-old.md
+    status: success
+    images: 0
+  - url: https://www.korrai.com/use-cases/infrastructure-and-mining
+    route: /use-cases/infrastructure-and-mining
+    file: use-cases/infrastructure-and-mining.md
+    status: success
+    images: 0
+images:
+  - url: https://cdn.prod.website-files.com/67947824a127eb60feba22f2/67976bccde8363e09bef9b37_iconPngImage.webp
+    file: 01_67976bccde8363e09bef9b37_iconPngImage.webp
+    alt: ''
+  - url: https://cdn.prod.website-files.com/67947824a127eb60feba22f2/6a61e68451888e1a3fdf8051_Mines-%20b.svg
+    file: 02_6a61e68451888e1a3fdf8051_Mines-_20b.svg
+    alt: ''
+  - url: https://cdn.prod.website-files.com/67947824a127eb60feba22f2/6a6223ecf581926fb038492f_Desktop%20studies..svg
+    file: 03_6a6223ecf581926fb038492f_Desktop_20studi.svg
+    alt: ''
+  - url: https://cdn.prod.website-files.com/67947824a127eb60feba22f2/6a6223ec4b8e041f21142c12_Large%20construction..svg
+    file: 04_6a6223ec4b8e041f21142c12_Large_20constru.svg
+    alt: ''
+  - url: >-
+      https://cdn.prod.website-files.com/67947824a127eb60feba22f2/6a6223ec50e06c80c27e010c_Dam%20and%20slope%20safety..svg
+    file: 05_6a6223ec50e06c80c27e010c_Dam_20and_20slo.svg
+    alt: ''
+  - url: https://cdn.prod.website-files.com/67947824a127eb60feba22f2/696f59333ff9d3d12334da21_ML.svg
+    file: 06_696f59333ff9d3d12334da21_ML.svg
+    alt: ''
+  - url: https://cdn.prod.website-files.com/67947824a127eb60feba22f2/6a6c2fe11490a8d628bc0ceb_Icon.png
+    file: 07_6a6c2fe11490a8d628bc0ceb_Icon.png
+    alt: ''
+  - url: https://cdn.prod.website-files.com/67947824a127eb60feba22f2/6a6c2fbb5ab97a98d90b2c81_Icon%20(1).png
+    file: 08_6a6c2fbb5ab97a98d90b2c81_Icon_20_1_.png
+    alt: ''

@@ -1,0 +1,58 @@
+slug: betterbasket
+name: BetterBasket
+website: http://www.betterbasket.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://www.betterbasket.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://betterbasket.com/blog/the-truth-about-surge-pricing-in-grocery
+    route: /blog/the-truth-about-surge-pricing-in-grocery
+    file: blog/the-truth-about-surge-pricing-in-grocery.md
+    status: success
+    images_saved: 3
+  - url: https://betterbasket.com/blog/why-orange-juice-prices-are-all-over-the-aisle
+    route: /blog/why-orange-juice-prices-are-all-over-the-aisle
+    file: blog/why-orange-juice-prices-are-all-over-the-aisle.md
+    status: success
+    images_saved: 3
+  - url: https://betterbasket.com/#solutions
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://betterbasket.com/request-demo
+    route: /request-demo
+    file: request-demo.md
+    status: success
+    images_saved: 2
+  - url: https://betterbasket.com/resources#case-studies
+    route: /resources
+    file: resources.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://betterbasket.com/_next/static/media/FOOTER.30a3a157.svg
+    file: 01_FOOTER_30a3a157.svg
+  - url: https://betterbasket.com/_next/static/media/blogbg.fe8695b2.svg
+    file: 02_blogbg_fe8695b2.svg
+  - url: https://betterbasket.com/_next/static/media/bblogo-long.65d5d52e.svg
+    file: 03_bblogo-long_65d5d52e.svg
+  - url: https://betterbasket.com/_next/static/media/FOOTER.30a3a157.svg
+    file: 04_FOOTER_30a3a157.svg
+  - url: https://betterbasket.com/_next/static/media/blogbg.fe8695b2.svg
+    file: 05_blogbg_fe8695b2.svg
+  - url: https://betterbasket.com/_next/static/media/bblogo-long.65d5d52e.svg
+    file: 06_bblogo-long_65d5d52e.svg
+  - url: https://betterbasket.com/_next/static/media/FOOTER.30a3a157.svg
+    file: 07_FOOTER_30a3a157.svg
+  - url: https://betterbasket.com/_next/static/media/bblogo-long.65d5d52e.svg
+    file: 08_bblogo-long_65d5d52e.svg

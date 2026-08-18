@@ -1,0 +1,58 @@
+slug: buildjet
+name: BuildJet
+website: https://buildjet.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://buildjet.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://buildjet.com/for-github-actions
+    route: /for-github-actions
+    file: for-github-actions.md
+    status: success
+    images_saved: 0
+  - url: https://buildjet.com/for-github-actions/docs
+    route: /for-github-actions/docs
+    file: for-github-actions/docs.md
+    status: success
+    images_saved: 0
+  - url: https://buildjet.com/for-github-actions/blog
+    route: /for-github-actions/blog
+    file: for-github-actions/blog.md
+    status: success
+    images_saved: 0
+  - url: https://buildjet.com/for-github-actions/blog/why-github-actions-is-so-slow
+    route: /for-github-actions/blog/why-github-actions-is-so-slow
+    file: for-github-actions/blog/why-github-actions-is-so-slow.md
+    status: success
+    images_saved: 0
+  - url: https://buildjet.com/for-github-actions/blog/why-we-want-to-fix-github-actions
+    route: /for-github-actions/blog/why-we-want-to-fix-github-actions
+    file: for-github-actions/blog/why-we-want-to-fix-github-actions.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://buildjet.com/long-code-example.png
+    file: 01_long-code-example.png
+  - url: https://buildjet.com/julia-avatar.jpg
+    file: 02_julia-avatar.jpg
+  - url: https://buildjet.com/netflix-icon.svg
+    file: 03_netflix-icon.svg
+  - url: https://buildjet.com/neuraxio-icon-1.png
+    file: 04_neuraxio-icon-1.png
+  - url: https://buildjet.com/jack-avatar.jpg
+    file: 05_jack-avatar.jpg
+  - url: https://buildjet.com/nathan-avatar.jpg
+    file: 06_nathan-avatar.jpg
+  - url: https://buildjet.com/alicevision-icon.png
+    file: 07_alicevision-icon.png
+  - url: https://buildjet.com/facebook-icon.png
+    file: 08_facebook-icon.png

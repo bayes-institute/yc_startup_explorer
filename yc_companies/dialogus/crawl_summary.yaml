@@ -1,0 +1,41 @@
+slug: dialogus
+name: Dialogus
+website: https://www.dialoguslabs.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 2
+pages_failed: 3
+images_downloaded: 5
+skipped: null
+error: null
+pages:
+  - url: https://www.dialoguslabs.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 5
+  - url: https://www.dialoguslabs.com/solutions/order-calls
+    route: /solutions/order-calls
+    file: solutions/order-calls.md
+    status: success
+    images_saved: 0
+  - url: https://www.dialoguslabs.com/solutions/collections
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.dialoguslabs.com/s"
+  - url: https://www.dialoguslabs.com/security
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.dialoguslabs.com/s"
+  - url: https://www.dialoguslabs.com/faq
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.dialoguslabs.com/f"
+images:
+  - url: https://www.dialoguslabs.com/customers/papa-johns.svg
+    file: 01_papa-johns.svg
+  - url: https://www.dialoguslabs.com/customers/totalplay.svg
+    file: 02_totalplay.svg
+  - url: https://www.dialoguslabs.com/customers/kfc.svg
+    file: 03_kfc.svg
+  - url: https://www.dialoguslabs.com/architecture/generated/dialogus-icon-audio.png
+    file: 04_dialogus-icon-audio.png
+  - url: https://www.dialoguslabs.com/architecture/generated/dialogus-icon-turn-control.png
+    file: 05_dialogus-icon-turn-control.png

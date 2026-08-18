@@ -1,0 +1,84 @@
+slug: chordio
+name: Chordio
+url: https://www.ycombinator.com/companies/chordio
+tagline: Claude Code design workspace built for product teams
+description: "Designers and product managers are often locked out of prototyping on top of their existing product. Security policies, large code base, and complex build setup all stand between the promise of code-first front-end design and reality.\r\n\r\nThe Chordio Workbench helps non-technical team members prototype new experiences on top of their existing products even when they don’t have access to the source code.\r\n\r\nThe full workflow runs in Claude Code on your local machine. It starts with cloning the front-end of the product into the workbench repository directly from the browser and compiling it into code a coding agent can work with. This means anyone can start prototyping in minutes without having to worry about a complex environment setup.\r\n\r\nThe Workbench includes agent skills to help ensure prototypes meet team standards, are backed by research, and presented to stakeholders with clarity."
+batch: S22
+batch_name: Summer 2022
+status: Active
+year_founded: 2022
+team_size: 4
+location: Issaquah, WA
+city: Issaquah
+country: US
+industries:
+  - SaaS
+  - B2B
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: Build, Test & Developer Experience
+    confidence: 0.68
+    adjacent: Business Operations & Productivity Software > No-Code, Low-Code & Internal Tools Platforms
+    rationale: Chordio is a UI prototyping workbench that lets non-technical product teams prototype new experiences on top of existing products using Claude Code. While it enables non-technical users, it runs in developer environments and is a build-time design tool.
+tags: null
+links:
+  website: https://chordio.com
+  linkedin: https://www.linkedin.com/company/chordio/
+  twitter: https://twitter.com/chordioapp
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Ehud Halberstam
+    role: Founder/CEO
+    bio: |-
+      I'm the co-founder and CEO of Chordio. From 2014-2017 I was a co-founder and CEO of Brand.ai, where we built a platform that solved problems of design at scale at the enterprise. 
+      In 2015 Brand.ai participated in the Techstars accelerator and raised financing from amazing investors. It was acquired by InVision in 2017. 
+      From 2017-2022 I helped build Brand.ai into InVision DSM, InVision's second commercial product.
+    twitter: https://twitter.com/ehudhal
+    linkedin: http://www.linkedin.com/in/halberstam
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/b8c0008c97acd1a307f0ae85cc3269ac49799896.jpg
+  - name: Amit Bar
+    role: Founder
+    bio: |-
+      Co-founder and CTO - Chordio.
+
+      Previously co-founded Brand.ai - a platform for design system management. Sold to InVision in 2017, and stayed on as an engineering manager and director of engineering. Continued to scale and evolve the product into InVision's DSM (Design System Manager).
+
+      Moved on in 2022 to lean into the project management space, where I see many familiar patterns and challenges waiting to be solved.
+    twitter: null
+    linkedin: https://il.linkedin.com/in/amithalb
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5e0f8946755dfb901df90ccf603e6855f8ecb88e.jpg
+news: []
+launches:
+  - title: 'Design Rails: Generate an agent-ready brand identity in minutes'
+    url: https://www.ycombinator.com/launches/P4T-design-rails-generate-an-agent-ready-brand-identity-in-minutes
+    date: null
+  - title: 'Design Rails: Give your coding agent its own product design team'
+    url: https://www.ycombinator.com/launches/OrM-design-rails-give-your-coding-agent-its-own-product-design-team
+    date: null
+  - title: Chordio - AI-powered design reviews that guard your standards
+    url: https://www.ycombinator.com/launches/O8D-chordio-ai-powered-design-reviews-that-guard-your-standards
+    date: null
+  - title: 'PRDKit: AI-powered PRDs and supporting GTM artifacts in one place'
+    url: https://www.ycombinator.com/launches/NR7-prdkit-ai-powered-prds-and-supporting-gtm-artifacts-in-one-place
+    date: null
+  - title: 'Chordio: Your generative UX assistant'
+    url: https://www.ycombinator.com/launches/KqB-chordio-your-generative-ux-assistant
+    date: null
+  - title: Chordio - Lightweight sprint planner for remote development teams
+    url: https://www.ycombinator.com/launches/Guz-chordio-lightweight-sprint-planner-for-remote-development-teams
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 26660
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/b29418be152187b38ccc249652bf446728ba67bc.png
+  primary_group_partner:
+    id: 5628
+    full_name: Nicolas Dessaigne
+    avatar_thumb_url: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2827f95ab4f63f6fc0195211105d03de01ff1381.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAQC4NIECAI5VU3DJ3%2F20260809%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20260809T070930Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjELf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJHMEUCIQDypq%2FSYuImTDN83EU68XtgZ7JwBS4GvEnHQNuhNjBSdgIgDcrAQhVeb%2FRU8SOki7H9MgBMcDRiMXi%2FED52X3l1Mpsq7gMIgP%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgwwMDYyMDE4MTEwNzIiDC3Co7d32xU2XFiZLSrCA99sljSKlZ1LM9Tk2ii3gczBJgC0OLRMJ2kdPyY0yBnKI1KCylWSScas5nDIzR1rvh06Aie6qW022xNrQzzQDknYMsQORh7dXB9kwspVxgf6VKrzbKNxTBlehZWpfRA0rhN2N8deWZjV6CUSKoDXh4%2FKSUbTzuenAWURFHReu%2FbNBfP7xZdNtJLbjweCgnZi9qhmzGKJkxAdWCNu%2FWzT27Hwk8z8ZkHQ0865MnwVbdxsC%2F4dLzEBhwPqkoEfTpuWoFBLjekz95aSorqNKaMKW8zDuUeaDcUc3iC%2F7TOQNLbWrrVNxyEAzw8txtu25q10vKQKqxrNR%2Bh85rJ%2BnNnFRUhKVBzef%2BxiGm3i6uRG5vq0gjkA8BRuaoVK9yDJ4XnQt2rcHA7DlPKcJ2ToJMw8tWjzFYwlzYHS0O6jr7T26Oks6qqobEI0FZgVwwTYvSYowwiUzBD7X7z215Te0JOEQrsBkM1%2BhVJ6ntI9Ek7s3b84LmQsqT4aUjlxWqHk23ShLGArG3997crMJou8iqWZ5jhiiuyf%2BL5hWFJXAmAXEgN6lKAtpagU%2BlT6QXw21XAg%2FW6San2zo%2BVyc8YH5jos8%2BG3FDC3xuDTBjqlAdz1i3wQEIoYZC6SinwW9Mzuacym4SKuk6K5%2FASpTjEKBYVH0Q%2FFE6U8Ln%2FbuZs2kYxjvFmU0YxgyvjFwLFnC%2F%2Bajwh4KqiFBOdKcIeQpscluIvAuR2Ol63wEFkeEoUz%2BpIWliMGwtfAuGggzbtlWM4J%2BpK8y1YHJSWFFpmUHmun2OaJJGTkboXA2bgzhfiPmUv9w%2FCVZJzFKA9brmZJ2pXrZoIo1A%3D%3D&X-Amz-SignedHeaders=host&X-Amz-Signature=6b9c4e79c7fcfcd757f92bb442e1a38b177c77b28e7203f77d261cb107a2e67f
+    url: https://www.ycombinator.com/people/nicolas-dessaigne
+  scraped_at: '2026-08-09'

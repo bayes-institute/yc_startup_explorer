@@ -1,0 +1,19 @@
+slug: smartcuts
+name: Smartcuts
+website: https://trysmartcuts.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 0
+images_downloaded: 1
+skipped: null
+error: null
+pages:
+  - url: https://trysmartcuts.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+images:
+  - url: https://trysmartcuts.com/img/promo-thumbnail-frame.png
+    file: 01_promo-thumbnail-frame.png

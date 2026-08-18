@@ -1,0 +1,58 @@
+slug: vortexify
+name: Vortexify
+website: https://www.vortexify.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.vortexify.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 7
+  - url: https://www.vortexify.ai/use-cases/planning/production-sequencing
+    route: /use-cases/planning/production-sequencing
+    file: use-cases/planning/production-sequencing.md
+    status: success
+    images_saved: 1
+  - url: https://www.vortexify.ai/use-cases/root-cause-analysis/feature-importance
+    route: /use-cases/root-cause-analysis/feature-importance
+    file: use-cases/root-cause-analysis/feature-importance.md
+    status: success
+    images_saved: 0
+  - url: https://www.vortexify.ai/use-cases/planning/material-allocation
+    route: /use-cases/planning/material-allocation
+    file: use-cases/planning/material-allocation.md
+    status: success
+    images_saved: 0
+  - url: https://www.vortexify.ai/use-cases/planning/labor-scheduling
+    route: /use-cases/planning/labor-scheduling
+    file: use-cases/planning/labor-scheduling.md
+    status: success
+    images_saved: 0
+  - url: https://www.vortexify.ai/use-cases/forecasting/demand-forecast
+    route: /use-cases/forecasting/demand-forecast
+    file: use-cases/forecasting/demand-forecast.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.vortexify.ai/connectors.png
+    file: 01_connectors.png
+  - url: https://www.vortexify.ai/_next/static/media/logo-vortex-v.d03969ee.png
+    file: 02_logo-vortex-v_d03969ee.png
+  - url: https://www.vortexify.ai/dashboard-pred-load-analytics.svg
+    file: 03_dashboard-pred-load-analytics.svg
+  - url: https://www.vortexify.ai/uc-logistics-tracking.png
+    file: 04_uc-logistics-tracking.png
+  - url: https://www.vortexify.ai/uc-capacity-planning.png
+    file: 05_uc-capacity-planning.png
+  - url: https://www.vortexify.ai/uc-inventory-visibility.png
+    file: 06_uc-inventory-visibility.png
+  - url: https://www.vortexify.ai/_next/static/media/logo.46d646b5.png
+    file: 07_logo_46d646b5.png
+  - url: https://www.vortexify.ai/_next/static/media/logo-vortex-v.d03969ee.png
+    file: 08_logo-vortex-v_d03969ee.png

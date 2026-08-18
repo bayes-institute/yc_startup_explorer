@@ -1,0 +1,56 @@
+slug: silurian
+name: Silurian
+website: https://silurian.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://silurian.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://silurian.ai/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://silurian.ai/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://earth.silurian.ai/
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://earth.silurian.ai/\", w"
+  - url: https://earth.weather.silurian.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://silurian.ai/blog/day-ahead-rime-ice-from-reactive-to-preventive
+    route: /blog/day-ahead-rime-ice-from-reactive-to-preventive
+    file: blog/day-ahead-rime-ice-from-reactive-to-preventive.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.sanity.io/images/zou1ckf1/production/7097b5f598d5da143ed6264202a96105dfb0d82f-2500x1819.svg
+    file: 01_7097b5f598d5da143ed6264202a96105dfb0.svg
+  - url: https://cdn.sanity.io/images/zou1ckf1/production/c3f5f988a6a22edc3c5eaedb00ca7d7fef026fa4-1400x800.webp
+    file: 02_c3f5f988a6a22edc3c5eaedb00ca7d7fef02.webp
+  - url: https://cdn.sanity.io/images/zou1ckf1/production/6525d95ba18cbb1384dfb574b0f7d2a2906b5543-966x1125.webp
+    file: 03_6525d95ba18cbb1384dfb574b0f7d2a2906b.webp
+  - url: https://cdn.sanity.io/images/zou1ckf1/production/d6adbc38bf5e2d1e139a528935f4a4c40dfae456-644x750.webp
+    file: 04_d6adbc38bf5e2d1e139a528935f4a4c40dfa.webp
+  - url: https://cdn.sanity.io/images/zou1ckf1/production/b006adf8124383819c3cdfd4ff3782a35f056a02-200x65.svg
+    file: 05_b006adf8124383819c3cdfd4ff3782a35f05.svg
+  - url: https://silurian.ai/images/btn-bkg.webp
+    file: 06_btn-bkg.webp
+  - url: https://cdn.sanity.io/images/zou1ckf1/production/dfee52945c4d69057d7d7979e1b117f3e67451a1-152x38.svg
+    file: 07_dfee52945c4d69057d7d7979e1b117f3e674.svg
+  - url: https://cdn.sanity.io/images/zou1ckf1/production/9b6dba73e9232673b9458263a2c72d8ee8b13290-196x80.svg
+    file: 08_9b6dba73e9232673b9458263a2c72d8ee8b1.svg

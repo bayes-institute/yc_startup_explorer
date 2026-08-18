@@ -1,0 +1,50 @@
+slug: cerenovus
+name: Cerenovus
+website: https://www.cerenovus.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 4
+skipped: null
+error: null
+pages:
+  - url: https://www.cerenovus.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.cerenovus.ai/how-it-works#identity-resolution
+    route: /how-it-works
+    file: how-it-works.md
+    status: success
+    images_saved: 0
+  - url: https://www.cerenovus.ai/solutions/post-merger-integration
+    route: /solutions/post-merger-integration
+    file: solutions/post-merger-integration.md
+    status: success
+    images_saved: 0
+  - url: https://www.cerenovus.ai/book-demo
+    route: /book-demo
+    file: book-demo.md
+    status: success
+    images_saved: 2
+  - url: https://www.cerenovus.ai/who-we-serve/enterprise
+    route: /who-we-serve/enterprise
+    file: who-we-serve/enterprise.md
+    status: success
+    images_saved: 0
+  - url: https://www.cerenovus.ai/solutions
+    route: /solutions
+    file: solutions.md
+    status: success
+    images_saved: 2
+images:
+  - url: https://www.cerenovus.ai/cerenovus-mark.svg
+    file: 01_cerenovus-mark.svg
+  - url: https://www.cerenovus.ai/cerenovus-mark.svg
+    file: 02_cerenovus-mark.svg
+  - url: https://www.cerenovus.ai/cerenovus-mark.svg
+    file: 03_cerenovus-mark.svg
+  - url: https://www.cerenovus.ai/cerenovus-mark.svg
+    file: 04_cerenovus-mark.svg

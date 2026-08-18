@@ -1,0 +1,28 @@
+slug: powermatrix
+name: PowerMatrix
+website: https://pwrmatrix.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 0
+images_downloaded: 4
+skipped: null
+error: null
+pages:
+  - url: https://pwrmatrix.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 4
+images:
+  - url: >-
+      https://cdn.prod.website-files.com/688d27a2f830b978f096c47a/688d3c717ee8cd94873c88b1_27ec2b26d475bc548cd7467622fc13b8_Collaborating%20Industries%20Image.webp
+    file: 01_688d3c717ee8cd94873c88b1_27ec2b26d47.webp
+  - url: >-
+      https://cdn.prod.website-files.com/688d27a2f830b978f096c47a/688e1dd49b7f22f5014aaa8d_a817e80298e4d2b895ecf98b4ff20b08_backed%20by%20YC.webp
+    file: 02_688e1dd49b7f22f5014aaa8d_a817e80298e.webp
+  - url: https://cdn.prod.website-files.com/688d27a2f830b978f096c47a/688e19d9128cc445e94a78f8_Frame%2032.png
+    file: 03_688e19d9128cc445e94a78f8_Frame_2032.png
+  - url: >-
+      https://cdn.prod.website-files.com/688d27a2f830b978f096c47a/688d2a34bfd4e0c8373f2265_%23114_PowerMatrix_Horizontal%20Layout_smalloneline%20(1).svg
+    file: 04_688d2a34bfd4e0c8373f2265__23114_Powe.svg

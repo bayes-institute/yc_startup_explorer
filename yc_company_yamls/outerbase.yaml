@@ -1,0 +1,61 @@
+slug: outerbase
+name: Outerbase
+url: https://www.ycombinator.com/companies/outerbase
+tagline: The interface for your database
+description: Outerbase is the interface for your database. Companies use Outerbase to view, edit, and modify their data and even generate beautiful visual dashboards without having to write a single line of SQL.
+batch: W23
+batch_name: Winter 2023
+status: Acquired
+year_founded: 2022
+team_size: 4
+location: Pittsburgh, PA
+city: Pittsburgh
+country: US
+industries:
+  - Developer Tools
+  - Generative AI
+  - Analytics
+  - Data Engineering
+  - AI
+market_industries:
+  primary: AI
+  secondary: null
+  segment:
+    l1: Horizontal Work
+    l2: Software Engineering & IT
+    l3: Coding, Build & Documentation
+    confidence: 0.75
+    adjacent: Enabling AI > Data & Context > Data Pipelines & Transformation
+    rationale: Outerbase is an AI-powered database interface that lets developers and data teams view, edit, and query databases. It is a developer-facing database tool that accelerates data-layer work in software development.
+tags: null
+links:
+  website: https://www.outerbase.com
+  linkedin: https://www.linkedin.com/company/outerbase
+  twitter: https://www.twitter.com/outerbase
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/outerbase
+  github: null
+founders:
+  - name: Brandon Strittmatter
+    role: Founder
+    bio: Brandon is co-founder of Outerbase, the interface for your database. Modern teams use Outerbase to view, edit, query, visualize, and share their data. Prior to co-founding Outerbase, Brandon led design for DigitalOcean's managed solutions (App Platform, Serverless, and DBaaS (Database as a Service), and was the founding designer of Containership, a startup building a multi-cloud Kubernetes platform.
+    twitter: https://www.twitter.com/burcs
+    linkedin: https://linkedin.com/in/brandonstrittmatter
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/b75559606ef38a37cbdc92a165ab1b5950adb763.jpg
+  - name: Brayden Wilmoth
+    role: Founder
+    bio: Brayden is a co-founder of Outerbase, the interface for your database. Prior to founding Outerbase, Brayden was a software engineering manager at Walmart leading multiple teams of engineers on various platforms for the native applications and web experiences. At his time there he guided teams in making key data-driven decisions, in which he took his experience from to assist in building Outerbase.
+    twitter: https://twitter.com/BraydenWilmoth
+    linkedin: https://www.linkedin.com/in/brayden-wilmoth/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/30c5b71e48d1a39556079a95091351ba214bedd7.jpg
+news: []
+launches:
+  - title: 👾 Outerbase – Interface for your database
+    url: https://www.ycombinator.com/launches/I1b-outerbase-interface-for-your-database
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 27868
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/e7ffc83c79c7fc5268f3ebcb40e602151effc32b.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

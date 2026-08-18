@@ -1,0 +1,58 @@
+slug: povio
+name: Povio
+website: http://povio.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://povio.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: http://povio.com/collaboration-models#fixed-price
+    status: failed
+    error: |-
+      page.evaluate: TypeError: Cannot read properties of undefined (reading 'trim')
+          at eval (eval at 
+  - url: http://povio.com/expertise/cloud-solutions
+    route: /expertise/cloud-solutions
+    file: expertise/cloud-solutions.md
+    status: success
+    images_saved: 0
+  - url: http://povio.com/case-studies
+    route: /case-studies
+    file: case-studies.md
+    status: success
+    images_saved: 0
+  - url: http://povio.com/case-study/build-product-in-11-days
+    route: /case-study/build-product-in-11-days
+    file: case-study/build-product-in-11-days.md
+    status: success
+    images_saved: 0
+  - url: http://povio.com/about-us
+    route: /about-us
+    file: about-us.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/68e8b84e3eb715e2ff174ce5/69b930db040b4d1a0124bf11_routable.svg
+    file: 01_69b930db040b4d1a0124bf11_routable.svg
+  - url: https://cdn.prod.website-files.com/68e8b84e3eb715e2ff174ce5/69b930db9e82659879624e56_broadvoice.svg
+    file: 02_69b930db9e82659879624e56_broadvoice.svg
+  - url: https://cdn.prod.website-files.com/68e8b84e3eb715e2ff174ce5/69b930db539dff99fd086e58_antonpaar.svg
+    file: 03_69b930db539dff99fd086e58_antonpaar.svg
+  - url: https://cdn.prod.website-files.com/68e8b84e3eb715e2ff174ce5/69b930db8ee732bc427b61a8_vynedental.svg
+    file: 04_69b930db8ee732bc427b61a8_vynedental.svg
+  - url: https://cdn.prod.website-files.com/68e8b84e3eb715e2ff174ce5/69b930db229d74a554139656_roadsoft.svg
+    file: 05_69b930db229d74a554139656_roadsoft.svg
+  - url: https://cdn.prod.website-files.com/68e8b84e3eb715e2ff174ce5/69b930db57dbe5d97aa837c1_sprintray.svg
+    file: 06_69b930db57dbe5d97aa837c1_sprintray.svg
+  - url: https://cdn.prod.website-files.com/68e8b84e3eb715e2ff174ce5/68f6424ce2032800e148577d_SevenSevenSixColor.svg
+    file: 07_68f6424ce2032800e148577d_SevenSevenS.svg
+  - url: https://cdn.prod.website-files.com/68e8b84e3eb715e2ff174ce5/68f6424c06dd8cd2024f2df3_Container.svg
+    file: 08_68f6424c06dd8cd2024f2df3_Container.svg

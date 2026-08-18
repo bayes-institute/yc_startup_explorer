@@ -1,0 +1,58 @@
+slug: growthbook
+name: GrowthBook
+website: https://www.growthbook.io
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 4
+pages_failed: 2
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.growthbook.io
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.growthbook.io/products/feature-flags
+    status: failed
+    error: |-
+      page.evaluate: TypeError: Cannot read properties of undefined (reading 'trim')
+          at eval (eval at 
+  - url: https://www.growthbook.io/platform/integrations
+    route: /platform/integrations
+    file: platform/integrations.md
+    status: success
+    images_saved: 0
+  - url: https://www.growthbook.io/platform/security
+    route: /platform/security
+    file: platform/security.md
+    status: success
+    images_saved: 0
+  - url: https://www.growthbook.io/platform/security/vulnerability
+    route: /platform/security/vulnerability
+    file: platform/security/vulnerability.md
+    status: success
+    images_saved: 0
+  - url: https://www.growthbook.io/products/experimentation
+    status: failed
+    error: |-
+      page.evaluate: TypeError: Cannot read properties of undefined (reading 'trim')
+          at eval (eval at 
+images:
+  - url: https://cdn.prod.website-files.com/699d535399af6088dad49a5c/69e93532289cbd43aa60c156_logos-4.svg
+    file: 01_69e93532289cbd43aa60c156_logos-4.svg
+  - url: https://cdn.prod.website-files.com/699d535399af6088dad49a5c/69e9354f2fd68bf507bb98c0_logos.svg
+    file: 02_69e9354f2fd68bf507bb98c0_logos.svg
+  - url: https://cdn.prod.website-files.com/699d535399af6088dad49a5c/69e93ba4768d3f3994194f18_logos.svg
+    file: 03_69e93ba4768d3f3994194f18_logos.svg
+  - url: https://cdn.prod.website-files.com/699d535399af6088dad49a5c/69e934f3078230bb730f14a5_logos-2.svg
+    file: 04_69e934f3078230bb730f14a5_logos-2.svg
+  - url: https://cdn.prod.website-files.com/699d535399af6088dad49a5c/69e93b790294070966bfce17_logos-4.svg
+    file: 05_69e93b790294070966bfce17_logos-4.svg
+  - url: https://cdn.prod.website-files.com/699d535399af6088dad49a5c/69e93bb9dd8cdb96d94ddde4_logos-2.svg
+    file: 06_69e93bb9dd8cdb96d94ddde4_logos-2.svg
+  - url: https://cdn.prod.website-files.com/699d535399af6088dad49a5c/69e9354f2fd68bf507bb98c0_logos.svg
+    file: 07_69e9354f2fd68bf507bb98c0_logos.svg
+  - url: https://cdn.prod.website-files.com/699d535399af6088dad49a5c/69e93b60ed422786d634c25c_logos-3.svg
+    file: 08_69e93b60ed422786d634c25c_logos-3.svg

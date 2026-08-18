@@ -1,0 +1,62 @@
+slug: prized
+name: Prized
+url: https://www.ycombinator.com/companies/prized
+tagline: Lovable for internal tools
+description: "Prized lets non-engineers build, deploy, and share secure internal tools with AI, no engineering required. You don't need to know where the data lives, what APIs to use, or which connectors you need. Just describe what you want (a customer lookup, a dashboard, an approval flow), and Prized builds the tool on top of the right company data inside a governed boundary.\r\n\r\nThe people who feel the pain of missing internal tools most are non-engineers. They understand the workflow best but are blocked by the software layer, so they wait on engineering, duct-tape spreadsheets together, or increasingly rip company data into Claude Code and Cursor with no thought to permissions, sharing, or governance.\r\n\r\nPrized makes security the default, enforced in the infrastructure rather than left to whoever built the tool. Each tool gets access only to the tables and integrations it was explicitly granted, credentials are workspace-scoped so tools can't cross org boundaries, and outbound calls go through a controlled layer. \r\n\r\nAs an employee builds and shares, a teammate forks it and re-points it at their own data, and over time the company builds up a library of governed tools it actually owns.\r\n\r\nHudson was founding engineer at Gander (F24, acquired by Archer), then full-stack at Suno. Marinos studied CS and ME at Stanford and was on the same Gander team."
+batch: S26
+batch_name: Summer 2026
+status: Active
+year_founded: 2026
+team_size: 2
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Developer Tools
+  - SaaS
+  - Productivity
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Business Operations & Productivity Software
+    l2: No-Code, Low-Code & Internal Tools Platforms
+    confidence: 0.78
+    adjacent: Developer Platform & Infrastructure > Build, Test & Developer Experience
+    rationale: Prized is described as 'Lovable for internal tools' — an AI-powered no-code tool builder for internal applications, directly competing in the internal tools builder category.
+tags: null
+links:
+  website: https://prized.dev
+  linkedin: https://www.linkedin.com/company/useprized
+  twitter: https://x.com/useprized
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Marinos Eliades
+    role: Founder
+    bio: 'Marinos is the co-founder of Prized. He studied Computer Science and Mechanical Engineering at Stanford University. Most recently he was an engineer at Gander (F24), a 0-to-1 fleet-management platform for the private jet industry and was acquired by Archer Aviation (NYSE: ACHR). He also co-founded Loophole, a cross-platform AI employee onboarding tool. He previously served in the National Guard of Cyprus.'
+    twitter: https://x.com/marinoeliades
+    linkedin: https://www.linkedin.com/in/meliades
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/851436432e6a4e9a6c9f158342b60aa8313f9e6c.jpg
+  - name: Hudson Griffith
+    role: Founder
+    bio: 'Co-founder & CEO of Prized. Most recently he was an engineer at Suno where he shipped full-stack features to millions of users. Before that he was the first engineer at Gander (YC F24), a 0-to-1 fleet-management platform that was acquired by Archer Aviation (NYSE: ACHR), where he owned the core architecture and built AI voice and document agents. He studied Computer Science at the University of Florida.'
+    twitter: https://x.com/hudson_gri
+    linkedin: https://www.linkedin.com/in/hudsongri/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9dc6b00d5a3a7c347781953481e598f0833b5efc.jpg
+news: []
+launches:
+  - title: 'Prized: Lovable for internal tools'
+    url: https://www.ycombinator.com/launches/RTz-prized-lovable-for-internal-tools
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 32164
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/7162dc10af43dc1c38075eec773f7958383384d2.png
+  primary_group_partner:
+    id: 224910
+    full_name: Ankit Gupta
+    avatar_thumb_url: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/de1b1c749a204f8c8a286b8cebed321ae1aa8e55.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAQC4NIECAG3CEPRIB%2F20260809%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20260809T071306Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjELf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJHMEUCIGtpCqn9WpmDzu9BJ8jEK%2FiY88Zyltfa%2Bay1McnC1nm1AiEAkEwJeoxsMUJ%2FnbInGREANdg%2Fsq0pckLGVGZwnEHwC3Mq7gMIgP%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgwwMDYyMDE4MTEwNzIiDKqEb1etZH5f%2Fw6whSrCA%2BAihWWOzwgUy0DDRaCeMAwFUIJ5J3PZ%2F2NTBhd2MNP5FvwLLCbjIZJQjuLAO7g%2B2KCySc9OLJJLLfFvZuHt2IdDdSEIvq3daY17jvmV4IVdP0P7zNWGIXntEd1L2cOqw66raY2btji%2FfLzDT9PgpZaKRvj8urR9fnB1zmZ3XqYBrHqgCh7TcEEYCmY5cPDsaFQP5vC0wtLlkRHmH5xhKsK%2Fu0KNn90VHRLTnfyIGzGjNcclD0Bpz%2F2Kj6lTG%2Bq%2BGG%2FVMopGwMM5RaZOk9p%2FH1tg28bDXF%2By5m3Yn0az%2FHOLRUmtP12Naq1oWvAP%2BcTko4k4ExHwgvK8E3xSeqBM2TNmmR0MBSxNHPzPNlAou08Suf4Y7toIwwyqYaOkp2LhCvweiTHeVg3BCeuR0sCdTfXrH0mrunuu0MTVL1CnQ2unG3ku9JT2uiPrODa%2FN%2BfEZ9bFFQddA%2F2AhceEhdAYTaY5s99mgIWuYDISXbUthXaCbV4O4fZXqEdVkI%2BD%2FfnQ8TifW%2BmPnh1%2B8fFGLW7LSYk4W69qZTcg0RVxzykJbnAHzl%2B%2B9fTcldCkiyZEuGt5uHguvGI1J%2F65EIufbhXcGqeiXDC1z%2BDTBjqlAefB18RhA%2FDCioyEBamT%2FHWUKh0O%2BXW6a2vJGESc0J2gY716k57wOxRiFTd%2FxoohFg%2FIakX3%2FTbgBAFy9j7Za5rVYZ6X%2FUFVqOyAjuPdez5D0wmjQPAJG4QdYiGxgE0FUtNbqHuqqd%2FkRFQsUUdw57KKgBM%2F7yaV8usyfK3loVvxEyMnlpmWi38ebOjYY%2F1%2FTnZg%2Bm%2B5BR0GudFeLIBCj1m19cR08Q%3D%3D&X-Amz-SignedHeaders=host&X-Amz-Signature=6eb207298e62d7f2c7a1098f50d134e9cce3d254017850689ab81fa6fec79eb2
+    url: https://www.ycombinator.com/people/ankit-gupta
+  scraped_at: '2026-08-09'

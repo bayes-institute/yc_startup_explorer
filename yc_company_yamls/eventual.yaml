@@ -1,0 +1,67 @@
+slug: eventual
+name: Eventual
+url: https://www.ycombinator.com/companies/eventual
+tagline: Building the AI data engine for any modality and scale
+description: "Every breakthrough AI application, from foundation models to autonomous vehicles, relies on processing massive volumes of images, video, and complex data. But today’s data platforms (like Databricks and Snowflake) are built on top of tools made for spreadsheet-like analytics, not the petabytes of multimodal data that power AI. As a result, teams waste months on brittle infrastructure instead of conducting research and building their core product.\r\n\r\nEventual was founded in 2022 to solve this. Our mission is to make querying any kind of data, images, video, audio, text, as intuitive as working with tables, and powerful enough to scale to production workloads. Our open-source engine, Daft, is purpose-built for real-world AI systems: coordinating with external APIs, managing GPU clusters, and handling failures that traditional engines can’t. Daft already powers critical workloads at companies like Amazon, Mobileye, Together AI, and CloudKitchens.\r\n\r\nWe’ve assembled a world-class team from Databricks, AWS, Nvidia, Pinecone, GitHub Copilot, Tesla, and more, quadrupling our size within a year. With backing from Y Combinator, Caffeinated Capital, Array.vc, and top angels from the co-founders of Databricks and Perplexity, we’re looking to double the team now. Join us—Eventual is just getting started.\r\n\r\nPlease note we are looking for someone who is willing and able to come into our San Francisco office in the Mission district 4 days / week."
+batch: W22
+batch_name: Winter 2022
+status: Active
+year_founded: 2022
+team_size: 18
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Computer Vision
+market_industries:
+  primary: AI
+  secondary: null
+  segment:
+    l1: Enabling AI
+    l2: Data & Context
+    l3: Data Pipelines & Transformation
+    confidence: 0.87
+    adjacent: Enabling AI > Data & Context > Synthetic & Multimodal Data
+    rationale: Eventual builds a multimodal data engine specifically to process petabytes of images, video, and complex data for AI teams (foundation models, autonomous vehicles). The product is a data platform for AI builders, replacing Databricks/Snowflake for multimodal AI workloads.
+tags: null
+links:
+  website: https://www.daft.ai/
+  linkedin: https://www.linkedin.com/showcase/daftengine/
+  twitter: https://x.com/daftengine
+  facebook: null
+  crunchbase: null
+  github: https://github.com/Eventual-Inc/Daft
+founders:
+  - name: Sammy Sidhu
+    role: Founder
+    bio: Sammy Sidhu is co-founder and CEO of Eventual. Sammy's background is in High Performance Computing (HPC) and Deep Learning and has over a dozen patents/publications in the space. In the past, he has worked on high frequency trading on wall street, medical AI research at Berkeley and self-driving cars at both DeepScale (acquired by Tesla) and Lyft Level 5 (acquired by Toyota). Native to the Bay Area, Sammy graduated from UC Berkeley with a degree in Electrical Engineering and Computer Science.
+    twitter: https://twitter.com/sammy_sidhu
+    linkedin: https://www.linkedin.com/in/sammy-sidhu/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/010f79c5e4e670fda5bdf9d5e08d1fdb5d0aa979.jpg
+  - name: Jay Chia
+    role: Founder
+    bio: Jay is based in San Francisco and graduated from Cornell University where he did research in deep learning and computational biology. He has worked in ML Infrastructure across biotech (Freenome) and autonomous driving (Lyft L5), building large-scale data and computing platforms for diverse industries. Jay is originally from Singapore and spent 2 years as a tank commander in the military and then as the head of recruiting at a unicorn Singapore startup.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/chiajay
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/b9857446224061e51df558517360b9d625ba4dc7.jpg
+news:
+  - title: How a data processing problem at Lyft became the basis for Eventual | TechCrunch
+    url: https://techcrunch.com/2025/06/24/how-a-data-processing-problem-at-lyft-became-the-basis-for-eventual/
+    date: Jun 24, 2025
+  - title: 8 open source companies from YC Demo Day Winter ’22 – TechCrunch
+    url: https://techcrunch.com/2022/03/30/ycombinator-open-source-startups-winter-22-demo-day/?guccounter=1&guce_referrer=aHR0cHM6Ly93d3cuZ29vZ2xlLmNvbS8&guce_referrer_sig=AQAAALG7YnlRBDfnrptf_mMC9PJfcHhYtj0Fh3lI8gQksRAMaZAT8xWUhZY2Vra7Dah6TFviz9kRIBJbTwVinQEsfyvxTJSrSjt_OE95NgzsY_M1vzuPKjpoPMrIrsu0svkJlOAU1mDd9biWLYiX2vmT5-7guRNddgGtWZ9b9vCqVWzg
+    date: Mar 30, 2022
+  - title: Selected AI startups from YC’s Winter ’22 batch – TechCrunch
+    url: https://techcrunch.com/2022/03/30/selected-ai-startups-from-ycs-winter-22-batch/
+    date: Mar 30, 2022
+launches: []
+job_postings_count: 5
+meta:
+  company_id: 26254
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/f429c16ee024d738c1b758e7c2d0ca5d811f204b.png
+  primary_group_partner:
+    id: 23162
+    full_name: Brad Flora
+    avatar_thumb_url: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5e93bd414de377c1587bd7e52962c7ac08b98052.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAQC4NIECAI5VU3DJ3%2F20260809%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20260809T070329Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjELf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJHMEUCIQDypq%2FSYuImTDN83EU68XtgZ7JwBS4GvEnHQNuhNjBSdgIgDcrAQhVeb%2FRU8SOki7H9MgBMcDRiMXi%2FED52X3l1Mpsq7gMIgP%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgwwMDYyMDE4MTEwNzIiDC3Co7d32xU2XFiZLSrCA99sljSKlZ1LM9Tk2ii3gczBJgC0OLRMJ2kdPyY0yBnKI1KCylWSScas5nDIzR1rvh06Aie6qW022xNrQzzQDknYMsQORh7dXB9kwspVxgf6VKrzbKNxTBlehZWpfRA0rhN2N8deWZjV6CUSKoDXh4%2FKSUbTzuenAWURFHReu%2FbNBfP7xZdNtJLbjweCgnZi9qhmzGKJkxAdWCNu%2FWzT27Hwk8z8ZkHQ0865MnwVbdxsC%2F4dLzEBhwPqkoEfTpuWoFBLjekz95aSorqNKaMKW8zDuUeaDcUc3iC%2F7TOQNLbWrrVNxyEAzw8txtu25q10vKQKqxrNR%2Bh85rJ%2BnNnFRUhKVBzef%2BxiGm3i6uRG5vq0gjkA8BRuaoVK9yDJ4XnQt2rcHA7DlPKcJ2ToJMw8tWjzFYwlzYHS0O6jr7T26Oks6qqobEI0FZgVwwTYvSYowwiUzBD7X7z215Te0JOEQrsBkM1%2BhVJ6ntI9Ek7s3b84LmQsqT4aUjlxWqHk23ShLGArG3997crMJou8iqWZ5jhiiuyf%2BL5hWFJXAmAXEgN6lKAtpagU%2BlT6QXw21XAg%2FW6San2zo%2BVyc8YH5jos8%2BG3FDC3xuDTBjqlAdz1i3wQEIoYZC6SinwW9Mzuacym4SKuk6K5%2FASpTjEKBYVH0Q%2FFE6U8Ln%2FbuZs2kYxjvFmU0YxgyvjFwLFnC%2F%2Bajwh4KqiFBOdKcIeQpscluIvAuR2Ol63wEFkeEoUz%2BpIWliMGwtfAuGggzbtlWM4J%2BpK8y1YHJSWFFpmUHmun2OaJJGTkboXA2bgzhfiPmUv9w%2FCVZJzFKA9brmZJ2pXrZoIo1A%3D%3D&X-Amz-SignedHeaders=host&X-Amz-Signature=77c1cc720586c0d435b822faf0e4644bad1e03216af01115c53d62c26dc2fc54
+    url: https://www.ycombinator.com/people/brad-flora
+  scraped_at: '2026-08-09'

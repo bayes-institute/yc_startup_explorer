@@ -1,0 +1,60 @@
+slug: fuzzbuzz
+name: Fuzzbuzz
+url: https://www.ycombinator.com/companies/fuzzbuzz
+tagline: Fuzzing as a Service
+description: null
+batch: W19
+batch_name: Winter 2019
+status: Acquired
+year_founded: null
+team_size: null
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Security
+  - Cybersecurity
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: Build, Test & Developer Experience
+    confidence: 0.78
+    adjacent: Developer Platform & Infrastructure > Security, Identity & Access Infrastructure
+    rationale: Fuzzbuzz is a fuzzing-as-a-service platform that automates security and correctness testing for software, purchased by engineering or security teams as part of the testing and SDLC toolchain. Fuzzing sits between testing and security; Build, Test & Developer Experience is the primary home given the testing workflow framing.
+tags: null
+links:
+  website: null
+  linkedin: https://www.linkedin.com/company/fuzzbuzz
+  twitter: https://twitter.com/fuzzbuzz
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/fuzzbuzz
+  github: https://github.com/fuzzbuzz
+founders:
+  - name: Sabera Hussain
+    role: Founder
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/sabera-hussain
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4283d2050bd5e0bdb2ea2e2d886775cee60fb5ff.jpg
+  - name: Everest Munro-Zeisberger
+    role: Founder
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/everestmz/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/efe048cd023aa1efa963d7af13f197f0d1df8ebf.jpg
+  - name: Andrei Serban
+    role: Founder
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/andrei-serban/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/990ac42853223eac6d2ffb88b462c813b264f2b1.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 11921
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/8e18fbf6ea3daeba8a461bb43e6d3c1a33db734b.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

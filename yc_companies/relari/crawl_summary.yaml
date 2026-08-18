@@ -1,0 +1,46 @@
+slug: relari
+name: Relari
+website: https://www.relari.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 3
+pages_failed: 3
+images_downloaded: 5
+skipped: null
+error: null
+pages:
+  - url: https://www.relari.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 3
+  - url: https://www.relari.ai/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 1
+  - url: https://www.relari.ai/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 1
+  - url: https://www.relari.ai/blog/ai-agent-platforms-compared
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.relari.ai/blog/ai-"
+  - url: https://www.relari.ai/blog/case-study-using-synthetic-data-to-benchmark-rag-systems
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.relari.ai/blog/cas"
+  - url: https://www.relari.ai/blog/how-to-evaluate-complex-genai-apps-a-granular-approach
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.relari.ai/blog/how"
+images:
+  - url: https://www.relari.ai/assets/products/nuvi.jpg
+    file: 01_nuvi.jpg
+  - url: https://www.relari.ai/assets/products/agent-contracts.jpg
+    file: 02_agent-contracts.jpg
+  - url: https://www.relari.ai/assets/products/continuous-eval.jpg
+    file: 03_continuous-eval.jpg
+  - url: https://www.relari.ai/assets/founders.jpg
+    file: 04_founders.jpg
+  - url: https://www.relari.ai/blog/ai-is-not-cto/vibe_coding.jpg
+    file: 05_vibe_coding.jpg

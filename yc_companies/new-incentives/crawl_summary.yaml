@@ -1,0 +1,59 @@
+slug: new-incentives
+name: New Incentives
+website: http://www.newincentives.org
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://www.newincentives.org
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.newincentives.org/our-story
+    route: /our-story
+    file: our-story.md
+    status: success
+    images_saved: 0
+  - url: https://www.newincentives.org/our-work#Why-Nigeria
+    route: /our-work
+    file: our-work.md
+    status: success
+    images_saved: 0
+  - url: https://www.newincentives.org/blog-posts/how-we-encourage-all-routine-childhood-vaccines
+    route: /blog-posts/how-we-encourage-all-routine-childhood-vaccines
+    file: blog-posts/how-we-encourage-all-routine-childhood-vaccines.md
+    status: success
+    images_saved: 0
+  - url: https://www.newincentives.org/blog-posts/how-we-encourage-all-routine-childhood-vaccines?afdd834c_page=2
+    route: /blog-posts/how-we-encourage-all-routine-childhood-vaccines
+    file: blog-posts/how-we-encourage-all-routine-childhood-vaccines.md
+    status: success
+    images_saved: 0
+  - url: https://www.newincentives.org/blog-posts/how-we-encourage-all-routine-childhood-vaccines?afdd834c_page=1
+    route: /blog-posts/how-we-encourage-all-routine-childhood-vaccines
+    file: blog-posts/how-we-encourage-all-routine-childhood-vaccines.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/5f7c51bf9fac9b5ed62aa37b/6509b51b4cf3c365e3d290fa_Trending%20Upward.png
+    file: 01_6509b51b4cf3c365e3d290fa_Trending_20.png
+  - url: https://cdn.prod.website-files.com/5f7c51bf9fac9b5ed62aa37b/63a0ad90214d45f357d4a68c_Logo.png
+    file: 02_63a0ad90214d45f357d4a68c_Logo.png
+  - url: https://cdn.prod.website-files.com/5f7c51bf9fac9b5ed62aa37b/632852f96e2c8ab636cf02d7_GiveWell.png
+    file: 03_632852f96e2c8ab636cf02d7_GiveWell.png
+  - url: https://cdn.prod.website-files.com/5f7c51bf9fac9b11e42aa386/6a73135c8c34bb1402c37aae_1.png
+    file: 04_6a73135c8c34bb1402c37aae_1.png
+  - url: >-
+      https://cdn.prod.website-files.com/5f7c51bf9fac9b11e42aa386/6a030f2d49b52eddc992d2f3_Webflow%20images%20(1200%20x%20900%20px).png
+    file: 05_6a030f2d49b52eddc992d2f3_Webflow_20i.png
+  - url: https://cdn.prod.website-files.com/5f7c51bf9fac9b11e42aa386/69949b5d2584bb036c4d4081_2.png
+    file: 06_69949b5d2584bb036c4d4081_2.png
+  - url: https://cdn.prod.website-files.com/5f7c51bf9fac9b5ed62aa37b/63936ecf4891cf2b289f63fd_Open_Philanthropy_logo.svg
+    file: 07_63936ecf4891cf2b289f63fd_Open_Philan.svg
+  - url: https://cdn.prod.website-files.com/5f7c51bf9fac9b5ed62aa37b/63285331e6fa583fc82ea9e2_TLYCS%20Logo.svg
+    file: 08_63285331e6fa583fc82ea9e2_TLYCS_20Log.svg

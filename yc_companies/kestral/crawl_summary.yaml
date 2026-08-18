@@ -1,0 +1,43 @@
+slug: kestral
+name: Kestral
+website: https://kestral.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 3
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://kestral.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://kestral.ai/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://kestral.ai/blog/introducing-kstack
+    route: /blog/introducing-kstack
+    file: blog/introducing-kstack.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://storage.googleapis.com/kestral-marketing-site/assets/landing/hero/ACCELERATING%20PRODUCT%20DEVELOPMENT.svg
+    file: 01_ACCELERATING_20PRODUCT_20DEVELOPMENT.svg
+  - url: https://storage.googleapis.com/kestral-marketing-site/assets/landing/hero/AI%20NATIVE.svg
+    file: 02_AI_20NATIVE.svg
+  - url: https://storage.googleapis.com/kestral-marketing-site/assets/landing/hero/SEEMLESS%20CUSTOMER%20COMMUNICATION.svg
+    file: 03_SEEMLESS_20CUSTOMER_20COMMUNICATION.svg
+  - url: https://storage.googleapis.com/kestral-marketing-site/assets/landing/hero/POWERFUL%20INTEGRATIONS.svg
+    file: 04_POWERFUL_20INTEGRATIONS.svg
+  - url: https://storage.googleapis.com/kestral-marketing-site/assets/landing/hero/ACTIONABLE%20TASKS.svg
+    file: 05_ACTIONABLE_20TASKS.svg
+  - url: https://storage.googleapis.com/kestral-marketing-site/assets/github.svg
+    file: 06_github.svg
+  - url: https://storage.googleapis.com/kestral-marketing-site/assets/slack.svg
+    file: 07_slack.svg
+  - url: https://storage.googleapis.com/kestral-marketing-site/assets/cursor.svg
+    file: 08_cursor.svg

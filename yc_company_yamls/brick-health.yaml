@@ -1,0 +1,49 @@
+slug: brick-health
+name: Brick Health
+url: https://www.ycombinator.com/companies/brick-health
+tagline: Building infrastructure to expand scope and quality of virtual care
+description: We're providing the in-person medical infrastructure that bridges the gap in care quality and scope between virtual and in-person care. Diagnostics, nursing services, point-of-care testing, phlebotomy, and more — all available at transparent cash prices. Starting in Miami.
+batch: W19
+batch_name: Winter 2019
+status: Inactive
+year_founded: 2019
+team_size: 1
+location: Miami, FL
+city: Miami
+country: US
+industries:
+  - Consumer Health Services
+  - Telemedicine
+market_industries:
+  primary: Healthcare
+  secondary: null
+  segment:
+    l1: Care Delivery & Telehealth
+    l2: Primary, Urgent & Multispecialty Care
+    l3: Virtual & In-Person Primary Care
+    confidence: 0.68
+    adjacent: Health IT & Operations > Healthcare Data Infrastructure & APIs > Interoperability, Medical Records & Data Exchange
+    rationale: Brick Health builds in-person medical infrastructure (diagnostics, phlebotomy, nursing) that complements virtual care—effectively a care delivery infrastructure model. It is not Health IT since it provides actual clinical services; Primary Care infrastructure is the closest fit.
+tags: null
+links:
+  website: https://brick.health
+  linkedin: https://www.linkedin.com/company/brick-health
+  twitter: null
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Colin McDonnell
+    role: Founder
+    bio: I'm an engineer, founder, open-sourcer, digital nomad, MIT alum, and movie buff. Currently trying to build the medical infrastructure to underlie the virtual primary care revolution!
+    twitter: https://twitter.com/colinhacks
+    linkedin: https://www.linkedin.com/in/colinmcd/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/b02a6a2cc0d3306dac18a1f0f9fae6355a29d3f6.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 11930
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/a0ffdb775a9a0c50472217194ccd83ccd4d1423b.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

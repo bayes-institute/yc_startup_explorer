@@ -1,0 +1,62 @@
+slug: atomic-alchemy
+name: Atomic Alchemy
+url: https://www.ycombinator.com/companies/atomic-alchemy
+tagline: We produce cancer-curing materials used in nuclear medicine.
+description: "Atomic Alchemy is building a bank of reactors to produce the nuclear material that goes into nuclear medicine. Radiopharmaceuticals are vitally important in biological tracers, diagnostic imaging, and cancer treatments.\r\n\r\nCurrently, the world's supply of Molybdenum-99, the cornerstone of 80% of all nuclear medicine procedures, is sourced from just six government-run, scientific research reactors abroad. Five of these reactors are 45-65 years old and are quickly coming to the end of their operational life. This has cultivated a fragile and lengthy supply chain, at odds with the nature of radioactive material.\r\n\r\nThis issue and its implications do not just effect molybdenum, but any other reactor-based isotope. Many promising cancer therapies are stuck in clinical trials, unable to secure enough material in a timely manner. Research doesn’t even happen because of the difficulty of sourcing any new isotopes.\r\n\r\nIt doesn't have to be this way. Atomic Alchemy is working to solve this by building the world's first scalable radioisotope production facility. This facility will contain the world’s first privately-owned nuclear reactors dedicated to radioisotope production."
+batch: W19
+batch_name: Winter 2019
+status: Acquired
+year_founded: 2018
+team_size: 8
+location: Idaho Falls, ID
+city: Idaho Falls
+country: US
+industries:
+  - Hard Tech
+  - Small Modular Reactors
+  - Medical Devices
+market_industries:
+  primary: Healthcare
+  secondary: Manufacturing
+  segment:
+    l1: Life Sciences & Biotechnology
+    l2: Drug Discovery Platforms & Tools
+    l3: Lab Automation & Biomanufacturing
+    confidence: 0.65
+    adjacent: Pharmaceutical Services & Drug Access > Drug Delivery Technologies & Novel Formulations > Injectable Devices & Smart Delivery Systems
+    rationale: Atomic Alchemy builds nuclear reactors to produce radioisotopes for nuclear medicine diagnostics and cancer treatment—a biomanufacturing/materials production company for the pharmaceutical supply chain. No perfect taxonomy home exists; Lab Automation & Biomanufacturing is the closest given the large-scale isotope production angle.
+tags: null
+links:
+  website: https://atomicalchemy.us
+  linkedin: https://www.linkedin.com/company/atomic-alchemy-inc/
+  twitter: https://twitter.com/isotopefactory
+  facebook: https://www.facebook.com/AtomicAlchemyInc/
+  crunchbase: https://www.crunchbase.com/organization/atomic-alchemy
+  github: null
+founders:
+  - name: Thomas Eiden
+    role: Founder
+    bio: Former reactor engineer/core designer at the Advanced Test Reactor at Idaho National Laboratory. Performed next-generation nuclear fuels research at the University of Wisconsin-Madison.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/thomaseiden
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/766aa58ab7ba8890026018e19010ae572c04d26c.jpg
+news:
+  - title: Oklo Closes Acquisition of Radioisotope Producer Atomic Alchemy
+    url: https://oklo.com/newsroom/news-details/2025/Oklo-Closes-Acquisition-of-Radioisotope-Producer-Atomic-Alchemy/default.aspx
+    date: Mar 05, 2025
+  - title: Atomic Alchemy and Zeno Power to provide fuel for radioisotopes - Nuclear Engineering International
+    url: https://www.neimagazine.com/news/atomic-alchemy-and-zeno-power-to-provide-fuel-for-radioisotopes/?cf-view
+    date: Dec 03, 2024
+  - title: Oklo’s $25M Move into Radioisotope Production to Expand Advanced Nuclear Revenue Stream
+    url: https://www.powermag.com/oklos-25m-move-into-radioisotope-production-to-expand-advanced-nuclear-revenue-stream/
+    date: Nov 14, 2024
+  - title: Oklo Signs MOU with Atomic Alchemy to Collaborate on Isotope Production | Business Wire
+    url: https://www.businesswire.com/news/home/20240513678894/en/
+    date: May 13, 2024
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 12012
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/f78037132844f2c28f0e50e7d2c311cbf1101d6a.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

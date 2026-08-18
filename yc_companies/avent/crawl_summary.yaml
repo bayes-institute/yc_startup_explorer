@@ -1,0 +1,52 @@
+slug: avent
+name: Avent
+website: https://www.aventindustrial.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 5
+images_downloaded: 5
+skipped: null
+error: null
+pages:
+  - url: https://www.aventindustrial.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 5
+  - url: https://www.aventindustrial.com/solutions/knowledge-base
+    status: failed
+    error: |-
+      page.evaluate: TypeError: Cannot read properties of undefined (reading 'trim')
+          at eval (eval at 
+  - url: https://www.aventindustrial.com/solutions/quoting
+    status: failed
+    error: |-
+      page.evaluate: TypeError: Cannot read properties of undefined (reading 'trim')
+          at eval (eval at 
+  - url: https://www.aventindustrial.com/solutions/order-entry
+    status: failed
+    error: |-
+      page.evaluate: TypeError: Cannot read properties of undefined (reading 'trim')
+          at eval (eval at 
+  - url: https://www.aventindustrial.com/solutions/inbox-management
+    status: failed
+    error: |-
+      page.evaluate: TypeError: Cannot read properties of undefined (reading 'trim')
+          at eval (eval at 
+  - url: https://www.aventindustrial.com/solutions/voice
+    status: failed
+    error: |-
+      page.evaluate: TypeError: Cannot read properties of undefined (reading 'trim')
+          at eval (eval at 
+images:
+  - url: https://www.aventindustrial.com/logo.svg
+    file: 01_logo.svg
+  - url: https://www.aventindustrial.com/logos/Epicor_idPsM1kF67_0.svg
+    file: 02_Epicor_idPsM1kF67_0.svg
+  - url: https://www.aventindustrial.com/logos/oracle-netsuite-svgrepo-com%20(1).svg
+    file: 03_oracle-netsuite-svgrepo-com_20_1_.svg
+  - url: https://www.aventindustrial.com/logos/SAP_idL9dEduKh_0.svg
+    file: 04_SAP_idL9dEduKh_0.svg
+  - url: https://www.aventindustrial.com/logos/salesforce.svg
+    file: 05_salesforce.svg

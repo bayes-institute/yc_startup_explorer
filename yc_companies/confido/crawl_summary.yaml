@@ -1,0 +1,61 @@
+slug: confido
+name: Confido
+website: https://www.confidotech.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.confidotech.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.confidotech.com/solutions/finance-teams
+    route: /solutions/finance-teams
+    file: solutions/finance-teams.md
+    status: success
+    images_saved: 0
+  - url: https://www.confidotech.com/solutions/sales-teams
+    route: /solutions/sales-teams
+    file: solutions/sales-teams.md
+    status: success
+    images_saved: 0
+  - url: https://www.confidotech.com/solutions/operations-teams
+    route: /solutions/operations-teams
+    file: solutions/operations-teams.md
+    status: success
+    images_saved: 0
+  - url: https://www.confidotech.com/products/sales-forecast
+    route: /products/sales-forecast
+    file: products/sales-forecast.md
+    status: success
+    images_saved: 0
+  - url: https://www.confidotech.com/products/trade-promotion-management
+    route: /products/trade-promotion-management
+    file: products/trade-promotion-management.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/6863ce36b3742ef229f42f6a/6a2c4e5afac26c6ce4f7c3db_Daisy%20Logo.webp
+    file: 01_6a2c4e5afac26c6ce4f7c3db_Daisy_20Log.webp
+  - url: https://cdn.prod.website-files.com/6863ce36b3742ef229f42f6a/690a17fb4134a09af58293c0_Frame%201973341867%20(3).webp
+    file: 02_690a17fb4134a09af58293c0_Frame_20197.webp
+  - url: >-
+      https://cdn.prod.website-files.com/6863ce36b3742ef229f42f6a/69cc1346bf98173736349e47_Olipop%20Logo%20Filled%20x2.webp
+    file: 03_69cc1346bf98173736349e47_Olipop_20Lo.webp
+  - url: >-
+      https://cdn.prod.website-files.com/6863ce36b3742ef229f42f6a/69cc10dac7144d8f6b6c1c25_Baskin%20R%D0%BEbbins%20Logo%20Condensed%20x2.webp
+    file: 04_69cc10dac7144d8f6b6c1c25_Baskin_20R_.webp
+  - url: https://cdn.prod.website-files.com/6863ce36b3742ef229f42f6a/69cc228969e0b17efb05afe0_Dr%20Squatch%20Logo%20x2.webp
+    file: 05_69cc228969e0b17efb05afe0_Dr_20Squatc.webp
+  - url: https://cdn.prod.website-files.com/6863ce36b3742ef229f42f6a/69cc23d369e0b17efb05f030_2025-maryruths-text-logo.webp
+    file: 06_69cc23d369e0b17efb05f030_2025-maryru.webp
+  - url: https://cdn.prod.website-files.com/6863ce36b3742ef229f42f6a/69cc2254ee0f66bfae2648b8_our-story-logo-optimized.webp
+    file: 07_69cc2254ee0f66bfae2648b8_our-story-l.webp
+  - url: >-
+      https://cdn.prod.website-files.com/6863ce36b3742ef229f42f6a/69cc12e8a562902bc8c2136e_Serenity%20Kids%20Filled%20x2.webp
+    file: 08_69cc12e8a562902bc8c2136e_Serenity_20.webp

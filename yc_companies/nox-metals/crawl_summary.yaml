@@ -1,0 +1,42 @@
+slug: nox-metals
+name: Nox Metals
+website: https://noxmetals.co/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://noxmetals.co/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://noxmetals.co/blog/how-to-read-mill-cert
+    route: /blog/how-to-read-mill-cert
+    file: blog/how-to-read-mill-cert.md
+    status: success
+    images_saved: 0
+  - url: https://noxmetals.co/blog/why-mill-certs-matter
+    route: /blog/why-mill-certs-matter
+    file: blog/why-mill-certs-matter.md
+    status: success
+    images_saved: 0
+  - url: https://noxmetals.co/blog/nox-metals-seed-round
+    route: /blog/nox-metals-seed-round
+    file: blog/nox-metals-seed-round.md
+    status: success
+    images_saved: 0
+  - url: https://noxmetals.co/materials
+    route: /materials
+    file: materials.md
+    status: success
+    images_saved: 0
+  - url: https://noxmetals.co/noxdrops
+    route: /noxdrops
+    file: noxdrops.md
+    status: success
+    images_saved: 0
+images: []

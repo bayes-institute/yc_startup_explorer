@@ -1,0 +1,58 @@
+slug: riveter
+name: Riveter
+website: https://www.riveterhq.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.riveterhq.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.riveterhq.com/industry/product-engineering
+    route: /industry/product-engineering
+    file: industry/product-engineering.md
+    status: success
+    images_saved: 8
+  - url: https://www.riveterhq.com/pricing-competitive-research
+    route: /pricing-competitive-research
+    file: pricing-competitive-research.md
+    status: success
+    images_saved: 0
+  - url: https://www.riveterhq.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.riveterhq.com/demo
+    route: /demo
+    file: demo.md
+    status: success
+    images_saved: 0
+  - url: https://www.riveterhq.com/industry/e-commerce
+    route: /industry/e-commerce
+    file: industry/e-commerce.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/69b4f7728aeb671b34a3c545/69de13836105085f905d2834_Ellipse%20129.png
+    file: 01_69de13836105085f905d2834_Ellipse_201.png
+  - url: https://cdn.prod.website-files.com/69b4f7728aeb671b34a3c545/69de12fbe7163b3441b52231_Ellipse%20128.png
+    file: 02_69de12fbe7163b3441b52231_Ellipse_201.png
+  - url: https://cdn.prod.website-files.com/69b4f7728aeb671b34a3c545/69de138914edc1c051941330_Ellipse%20128%20(1).png
+    file: 03_69de138914edc1c051941330_Ellipse_201.png
+  - url: https://cdn.prod.website-files.com/69b4f7728aeb671b34a3c545/69b7dee620e2f46bb71408af_btm-lnr.svg
+    file: 04_69b7dee620e2f46bb71408af_btm-lnr.svg
+  - url: https://cdn.prod.website-files.com/69b4f7728aeb671b34a3c545/69df27d91fc9b6cfe5c4ccb7_Group%201321314806.png
+    file: 05_69df27d91fc9b6cfe5c4ccb7_Group_20132.png
+  - url: https://cdn.prod.website-files.com/69b4f7728aeb671b34a3c545/69df5a3af678dff1c42deef8_Group%201321314817.png
+    file: 06_69df5a3af678dff1c42deef8_Group_20132.png
+  - url: https://cdn.prod.website-files.com/69b4f7728aeb671b34a3c545/69df28225c90b373667cf93f_Group%201321314816.png
+    file: 07_69df28225c90b373667cf93f_Group_20132.png
+  - url: https://cdn.prod.website-files.com/69b4f7728aeb671b34a3c545/69df5a82616a1c811a493a92_extrude-group.png
+    file: 08_69df5a82616a1c811a493a92_extrude-gro.png

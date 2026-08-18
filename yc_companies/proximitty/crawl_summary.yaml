@@ -1,0 +1,58 @@
+slug: proximitty
+name: Proximitty
+website: https://proximitty.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://proximitty.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.proximitty.ai/security
+    route: /security
+    file: security.md
+    status: success
+    images_saved: 0
+  - url: https://www.proximitty.ai/customer
+    route: /customer
+    file: customer.md
+    status: success
+    images_saved: 0
+  - url: https://www.proximitty.ai/#products-0
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.proximitty.ai/company
+    route: /company
+    file: company.md
+    status: success
+    images_saved: 0
+  - url: https://www.proximitty.ai/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.proximitty.ai/images/timeline-bg-2.svg
+    file: 01_timeline-bg-2.svg
+  - url: https://www.proximitty.ai/images/compliance-card-1b.png
+    file: 02_compliance-card-1b.png
+  - url: https://www.proximitty.ai/images/compliance-card-1a.png
+    file: 03_compliance-card-1a.png
+  - url: https://www.proximitty.ai/images/compliance-card-2.png
+    file: 04_compliance-card-2.png
+  - url: https://www.proximitty.ai/images/compliance-card-3.png
+    file: 05_compliance-card-3.png
+  - url: https://www.proximitty.ai/images/soc2-shape.svg
+    file: 06_soc2-shape.svg
+  - url: https://www.proximitty.ai/images/soc2-foot.svg
+    file: 07_soc2-foot.svg
+  - url: https://www.proximitty.ai/images/gdpr-lines-1.svg
+    file: 08_gdpr-lines-1.svg

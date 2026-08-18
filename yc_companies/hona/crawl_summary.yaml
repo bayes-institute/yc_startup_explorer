@@ -1,0 +1,60 @@
+slug: hona
+name: Hona
+website: https://hona.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://hona.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.hona.com/ai-case-agents#product-features
+    route: /ai-case-agents
+    file: ai-case-agents.md
+    status: success
+    images_saved: 0
+  - url: https://www.hona.com/integrations
+    route: /integrations
+    file: integrations.md
+    status: success
+    images_saved: 0
+  - url: https://www.hona.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.hona.com/demo
+    route: /demo
+    file: demo.md
+    status: success
+    images_saved: 0
+  - url: https://www.hona.com/integrations/mycase
+    route: /integrations/mycase
+    file: integrations/mycase.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://cdn.prod.website-files.com/657bdb51ea28797da97dfd44/6a6b8ff549fda6a9fbd8ccda_hona-dashboard-mockup-lia-v2.png
+    file: 01_6a6b8ff549fda6a9fbd8ccda_hona-dashbo.png
+  - url: >-
+      https://cdn.prod.website-files.com/657bdb51ea28797da97dfd44/69f69466969046dba7f24349_412931f15a9a419940848285413e6b0d_hero-blur.svg
+    file: 02_69f69466969046dba7f24349_412931f15a9.svg
+  - url: https://cdn.prod.website-files.com/657bdb51ea28797da97dfd44/6a5eb7beca4eacf8bb72bd31_frame-21-lia.png
+    file: 03_6a5eb7beca4eacf8bb72bd31_frame-21-li.png
+  - url: https://cdn.prod.website-files.com/657bdb51ea28797da97dfd44/69fcb700ea9055881eb177f0_matt-mccellan%201.jpg
+    file: 04_69fcb700ea9055881eb177f0_matt-mccell.jpg
+  - url: https://cdn.prod.website-files.com/657bdb51ea28797da97dfd44/69fcb558aacf2885b695dd4a_josh-christensen%201.jpg
+    file: 05_69fcb558aacf2885b695dd4a_josh-christ.jpg
+  - url: https://cdn.prod.website-files.com/657bdb51ea28797da97dfd44/69f6af07fe45bcb5160b07aa_WilsonLogoWhite%201.png
+    file: 06_69f6af07fe45bcb5160b07aa_WilsonLogoW.png
+  - url: https://cdn.prod.website-files.com/657bdb51ea28797da97dfd44/69f6af07fe45bcb5160b07aa_WilsonLogoWhite%201.png
+    file: 07_69f6af07fe45bcb5160b07aa_WilsonLogoW.png
+  - url: https://cdn.prod.website-files.com/657bdb51ea28797da97dfd44/69f6af07fe45bcb5160b07aa_WilsonLogoWhite%201.png
+    file: 08_69f6af07fe45bcb5160b07aa_WilsonLogoW.png

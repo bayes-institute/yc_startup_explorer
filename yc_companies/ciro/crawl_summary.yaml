@@ -1,0 +1,58 @@
+slug: ciro
+name: Ciro
+website: https://www.ciro.io/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.ciro.io/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.ciro.io/book-a-demo
+    route: /book-a-demo
+    file: book-a-demo.md
+    status: success
+    images_saved: 0
+  - url: https://www.ciro.io/product
+    route: /product
+    file: product.md
+    status: success
+    images_saved: 0
+  - url: https://www.ciro.io/product/prospecting
+    route: /product/prospecting
+    file: product/prospecting.md
+    status: success
+    images_saved: 0
+  - url: https://www.ciro.io/product/signals
+    route: /product/signals
+    file: product/signals.md
+    status: success
+    images_saved: 0
+  - url: https://www.ciro.io/product/enrichment
+    route: /product/enrichment
+    file: product/enrichment.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.ciro.io/integrations/wordmarks/clay.png
+    file: 01_clay.png
+  - url: https://www.ciro.io/integrations/wordmarks/gong.svg
+    file: 02_gong.svg
+  - url: https://www.ciro.io/integrations/wordmarks/salesforce.svg
+    file: 03_salesforce.svg
+  - url: https://www.ciro.io/integrations/wordmarks/slack.svg
+    file: 04_slack.svg
+  - url: https://www.ciro.io/integrations/wordmarks/hubspot.svg
+    file: 05_hubspot.svg
+  - url: https://www.ciro.io/integrations/wordmarks/salesloft.svg
+    file: 06_salesloft.svg
+  - url: https://www.ciro.io/integrations/wordmarks/instantly.svg
+    file: 07_instantly.svg
+  - url: https://www.ciro.io/integrations/wordmarks/outreach.svg
+    file: 08_outreach.svg

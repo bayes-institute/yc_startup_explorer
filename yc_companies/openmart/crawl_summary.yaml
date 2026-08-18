@@ -1,0 +1,59 @@
+slug: openmart
+name: Openmart
+website: https://www.openmart.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.openmart.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.openmart.com/features
+    route: /features
+    file: features.md
+    status: success
+    images_saved: 0
+  - url: https://www.openmart.com/products/local-business-data-api
+    route: /products/local-business-data-api
+    file: products/local-business-data-api.md
+    status: success
+    images_saved: 0
+  - url: https://www.openmart.com/products/google-maps-scraper-extractor
+    route: /products/google-maps-scraper-extractor
+    file: products/google-maps-scraper-extractor.md
+    status: success
+    images_saved: 0
+  - url: https://www.openmart.com/products/local-business-database
+    route: /products/local-business-database
+    file: products/local-business-database.md
+    status: success
+    images_saved: 0
+  - url: https://www.openmart.com/products/e-commerce-database
+    route: /products/e-commerce-database
+    file: products/e-commerce-database.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://cdn.prod.website-files.com/658be563adc727c27b27070b/69e629ab109e1bc3cd0feae6_Y_Combinator_logo_text_wordmark.png
+    file: 01_69e629ab109e1bc3cd0feae6_Y_Combinato.png
+  - url: https://cdn.prod.website-files.com/658be563adc727c27b27070b/69e629abcb013d7d8bef220d_Forbes_logo.svg.png
+    file: 02_69e629abcb013d7d8bef220d_Forbes_logo.png
+  - url: https://cdn.prod.website-files.com/658be563adc727c27b27070b/69e629aa789c4a9e13d315ac_techcrunch-logo.png.webp
+    file: 03_69e629aa789c4a9e13d315ac_techcrunch-.webp
+  - url: https://cdn.prod.website-files.com/658be563adc727c27b27070b/6724319567afcbb10436819a_Group%205%20(4).svg
+    file: 04_6724319567afcbb10436819a_Group_205_2.svg
+  - url: https://cdn.prod.website-files.com/658be563adc727c27b27070b/6724319567afcbb10436819a_Group%205%20(4).svg
+    file: 05_6724319567afcbb10436819a_Group_205_2.svg
+  - url: https://cdn.prod.website-files.com/658be563adc727c27b27070b/683fcd51c103062ae5bd885c_house.png
+    file: 06_683fcd51c103062ae5bd885c_house.png
+  - url: https://cdn.prod.website-files.com/658be563adc727c27b27070b/683fcd5157ba4a811fc545d8_disc-3.png
+    file: 07_683fcd5157ba4a811fc545d8_disc-3.png
+  - url: https://cdn.prod.website-files.com/658be563adc727c27b27070b/683fcd513997cc296e963fa7_battery-charging.png
+    file: 08_683fcd513997cc296e963fa7_battery-cha.png

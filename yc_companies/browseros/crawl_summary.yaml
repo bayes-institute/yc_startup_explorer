@@ -1,0 +1,60 @@
+slug: browseros
+name: BrowserOS
+website: https://BrowserOS.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://BrowserOS.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 4
+  - url: https://browseros.com/neo
+    route: /neo
+    file: neo.md
+    status: success
+    images_saved: 0
+  - url: https://docs.browseros.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://docs.browseros.com/features/bring-your-own-llm
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://docs.browseros.com/fea"
+  - url: https://docs.browseros.com/features/chatgpt-pro-oauth
+    route: /features/chatgpt-pro-oauth
+    file: features/chatgpt-pro-oauth.md
+    status: success
+    images_saved: 3
+  - url: https://docs.browseros.com/features/github-copilot-oauth
+    route: /features/github-copilot-oauth
+    file: features/github-copilot-oauth.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://browseros.com/icons/browserclaw.svg
+    file: 01_browserclaw.svg
+  - url: https://browseros.com/icons/square-rounded.svg
+    file: 02_square-rounded.svg
+  - url: https://browseros.com/icons/logo-with-orange-text.svg
+    file: 03_logo-with-orange-text.svg
+  - url: https://browseros.com/icons/logo-with-orange-text.png
+    file: 04_logo-with-orange-text.png
+  - url: >-
+      https://mintcdn.com/browseros/SQ44qH9ZJeym2Wd9/images/hero-dark.png?fit=max&auto=format&n=SQ44qH9ZJeym2Wd9&q=85&s=83bfcf1d03529b58eab7dfb4910d4ad8
+    file: 05_hero-dark.png
+  - url: >-
+      https://mintcdn.com/browseros/Y0H3rh2Rj3FvtUQy/images/setting-up-chatgpt/llm-screen.png?fit=max&auto=format&n=Y0H3rh2Rj3FvtUQy&q=85&s=7c65be19f1a103182ff892779eb50143
+    file: 06_llm-screen.png
+  - url: >-
+      https://mintcdn.com/browseros/Y0H3rh2Rj3FvtUQy/images/setting-up-chatgpt/login-screen.png?fit=max&auto=format&n=Y0H3rh2Rj3FvtUQy&q=85&s=21ebd54593d41a1c8221d78e88309246
+    file: 07_login-screen.png
+  - url: >-
+      https://mintcdn.com/browseros/Y0H3rh2Rj3FvtUQy/images/setting-up-chatgpt/accept-screen.png?fit=max&auto=format&n=Y0H3rh2Rj3FvtUQy&q=85&s=1cdf49287910869b3cc4350990f488a0
+    file: 08_accept-screen.png

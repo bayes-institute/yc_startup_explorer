@@ -1,0 +1,46 @@
+slug: blink-new
+name: Blink
+website: https://blink.new
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 2
+skipped: null
+error: null
+pages:
+  - url: https://blink.new
+    route: /
+    file: index.md
+    status: success
+    images_saved: 2
+  - url: https://blink.new/explore/productivity
+    route: /explore/productivity
+    file: explore/productivity.md
+    status: success
+    images_saved: 0
+  - url: https://blink.new/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://blink.new/case-studies
+    route: /case-studies
+    file: case-studies.md
+    status: success
+    images_saved: 0
+  - url: https://blink.new/faq
+    route: /faq
+    file: faq.md
+    status: success
+    images_saved: 0
+  - url: https://blink.new/explore/browse?category=productivity
+    route: /explore/browse
+    file: explore/browse.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://blink.new/icons/gmail.svg
+    file: 01_gmail.svg
+  - url: https://blink.new/icons/stripe.svg
+    file: 02_stripe.svg

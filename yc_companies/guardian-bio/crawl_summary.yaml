@@ -1,0 +1,22 @@
+slug: guardian-bio
+name: Guardian Bio
+website: http://www.guardian-bio.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 2
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: http://www.guardian-bio.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://guardian-bio.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+images: []

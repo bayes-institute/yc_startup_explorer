@@ -1,0 +1,55 @@
+slug: cosmic
+name: Cosmic
+url: https://www.ycombinator.com/companies/cosmic
+tagline: Cosmic is an AI-powered headless CMS
+description: "Cosmic is an AI-powered headless CMS built for teams that move fast. We combine flexible content infrastructure with AI Agents that live in Slack, write content, build features, fix bugs, and deploy apps autonomously.\r\n\r\nDevelopers get a REST API with sub-100ms response times, a TypeScript SDK, CLI, and MCP Server that plugs directly into Cursor, Claude Code, and GitHub Copilot. Content teams get an intuitive dashboard with 20+ metafield types, AI image and video generation, and no migrations ever.\r\n\r\nTeams use Cosmic because it eliminates the need to build and maintain CMS infrastructure while giving them AI capabilities most platforms haven't shipped yet. Used by teams in 150+ countries, 50M+ API requests per month, 99.9% uptime SLA.\r\n\r\nForever free plan. No credit card required."
+batch: W19
+batch_name: Winter 2019
+status: Active
+year_founded: 2016
+team_size: 5
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Developer Tools
+  - API
+market_industries:
+  primary: AI
+  secondary: null
+  segment:
+    l1: Horizontal Work
+    l2: Knowledge & Creation
+    l3: Content, Design & Media Production
+    confidence: 0.75
+    adjacent: Horizontal Work > Knowledge & Creation > Meetings, Documents & Collaboration
+    rationale: Cosmic is an AI-powered headless CMS with AI agents that write content, build features, and deploy — primarily a content infrastructure and production tool for teams, fitting Content, Design & Media Production.
+tags: null
+links:
+  website: https://www.cosmicjs.com
+  linkedin: https://www.linkedin.com/company/cosmicjs
+  twitter: https://twitter.com/cosmicjs
+  facebook: https://facebook.com/cosmicjs
+  crunchbase: https://www.crunchbase.com/organization/cosmic-js
+  github: https://github.com/cosmicjs
+founders:
+  - name: Tony Spiro
+    role: Founder/CEO
+    bio: 'My name is Tony Spiro (Cosmic W2019) I''m interested in solving problems with technology. Find me on Twitter: @tonyspiro'
+    twitter: https://twitter.com/tonyspiro
+    linkedin: https://www.linkedin.com/in/tonyspiro/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/88375175a2b0e56f30b346d525b91839d1448d25.jpg
+news: []
+launches:
+  - title: 'The Cosmic AI Platform: A complete AI-enabled app development & deployment platform'
+    url: https://www.ycombinator.com/launches/OHQ-the-cosmic-ai-platform-a-complete-ai-enabled-app-development-deployment-platform
+    date: null
+  - title: 🚀 Cosmic - Headless CMS and API toolkit v2.0
+    url: https://www.ycombinator.com/launches/Ifp-cosmic-headless-cms-and-api-toolkit-v2-0
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 12280
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/9a999bf9f887684e2cad49138c36cf7abb029831.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

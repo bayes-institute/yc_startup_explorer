@@ -1,0 +1,58 @@
+slug: bits
+name: Bits
+website: https://www.getbits.app
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.getbits.app
+    route: /
+    file: index.md
+    status: success
+    images_saved: 3
+  - url: https://www.getbits.app/vulnerable-customers
+    route: /vulnerable-customers
+    file: vulnerable-customers.md
+    status: success
+    images_saved: 2
+  - url: https://www.getbits.app/product-comparison
+    route: /product-comparison
+    file: product-comparison.md
+    status: success
+    images_saved: 2
+  - url: https://www.getbits.app/card-faqs
+    route: /card-faqs
+    file: card-faqs.md
+    status: success
+    images_saved: 1
+  - url: https://www.getbits.app/3DS-faqs
+    route: /3DS-faqs
+    file: 3DS-faqs.md
+    status: success
+    images_saved: 0
+  - url: https://www.getbits.app/credit-card
+    route: /credit-card
+    file: credit-card.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.getbits.app/ai-chat/rooftop.jpg
+    file: 01_rooftop.jpg
+  - url: https://www.getbits.app/Newlogo.svg
+    file: 03_Newlogo.svg
+  - url: https://www.getbits.app/Newlogo.svg
+    file: 04_Newlogo.svg
+  - url: https://www.getbits.app/Newlogo.svg
+    file: 04_Newlogo.svg
+  - url: https://www.getbits.app/Newlogo.svg
+    file: 05_Newlogo.svg
+  - url: https://www.getbits.app/Newlogo.svg
+    file: 06_Newlogo.svg
+  - url: https://www.getbits.app/Newlogo.svg
+    file: 07_Newlogo.svg
+  - url: https://www.getbits.app/Newlogo.svg
+    file: 08_Newlogo.svg

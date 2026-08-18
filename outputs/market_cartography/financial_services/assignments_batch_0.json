@@ -1,0 +1,722 @@
+[
+  {
+    "slug": "abacus",
+    "l1": "Business Finance & Treasury",
+    "l2": "Corporate Spend & Expense Management",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": "Business Finance & Treasury > Accounts Payable & Receivable Automation",
+    "rationale": "Abacus is a real-time expense management platform that eliminates month-end expense reports, reimburses teams, and reconciles corporate cards — the archetypal corporate spend-control product. It syncs with accounting software, placing it squarely in corporate spend management with no meaningful lending or banking component."
+  },
+  {
+    "slug": "abhi",
+    "l1": "Lending & Credit",
+    "l2": "Earned Wage Access & Salary Finance",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": "Payroll, Benefits & Equity > Employee Benefits Administration",
+    "rationale": "Abhi is Pakistan's first earned wage access platform, letting salaried employees draw down accrued salary before payday via a B2B2C employer-benefit model. The product is a wage advance, not a bank account or payroll system, making Earned Wage Access the clear home."
+  },
+  {
+    "slug": "accept-inc",
+    "l1": "Lending & Credit",
+    "l2": "Real Estate & Mortgage Finance",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": "Payments & Money Movement > Payout & Disbursement Infrastructure",
+    "rationale": "Accept.inc (BoardRE) acts as a cash intermediary buyer for home purchasers who need a mortgage, effectively enabling 'buy now, mortgage later' — a real estate financing product. The core value is mortgage-linked credit facilitation, placing it firmly in Real Estate & Mortgage Finance."
+  },
+  {
+    "slug": "aella",
+    "l1": "Lending & Credit",
+    "l2": "Consumer Lending & BNPL",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Banking & Accounts > Mobile Money & Agency Banking",
+    "rationale": "Aella's primary product is digital credit for underbanked consumers across Africa, with 2M+ users; the description explicitly calls out 'focus on lending.' While the tagline mentions payments, the core business model is credit provision to individuals, making Consumer Lending the best fit despite some agency-banking adjacency."
+  },
+  {
+    "slug": "aer",
+    "l1": "Financial Infrastructure & Developer Tools",
+    "l2": "Identity, KYC/AML & Compliance",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": "Insurance > Insurtech Infrastructure & Claims",
+    "rationale": "Aer is a compliance management hub for RIAs and financial firms, centralising SEC-required code of ethics, marketing review, filings, and compliance workflows. It automates regulatory obligations for financial companies, making it compliance infrastructure rather than insurance-specific tooling."
+  },
+  {
+    "slug": "affinity",
+    "l1": "Financial Infrastructure & Developer Tools",
+    "l2": "Identity, KYC/AML & Compliance",
+    "l3": null,
+    "confidence": 0.62,
+    "adjacent": "Insurance > Insurtech Infrastructure & Claims",
+    "rationale": "Affinity is a compliance training LMS for regulated industries including banks and fintech companies — broadly compliance infrastructure for financial firms. Its scope beyond insurance (banks, growth-stage fintechs) makes Financial Infrastructure > Identity/KYC/AML & Compliance a better fit than Insurtech, though the boundary is blurry."
+  },
+  {
+    "slug": "afriex",
+    "l1": "Payments & Money Movement",
+    "l2": "Cross-Border Payments & Remittances",
+    "l3": null,
+    "confidence": 0.96,
+    "adjacent": null,
+    "rationale": "Afriex provides instant, low-fee remittances to 25+ countries for immigrants sending money home — a textbook consumer remittance service with no deposit account or lending product."
+  },
+  {
+    "slug": "aglide",
+    "l1": "Financial Infrastructure & Developer Tools",
+    "l2": "Identity, KYC/AML & Compliance",
+    "l3": null,
+    "confidence": 0.58,
+    "adjacent": null,
+    "rationale": "Aglide is an enterprise SSO platform that connects non-standard apps (including banking portals) to identity providers, used by fintechs like Gemini. Although not a pure KYC/AML tool, identity and access management is the closest segment in the financial infrastructure taxonomy, and the company explicitly serves financial services firms."
+  },
+  {
+    "slug": "airfordable",
+    "l1": "Lending & Credit",
+    "l2": "Consumer Lending & BNPL",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Payments & Money Movement > Merchant Acceptance & Payment Processing",
+    "rationale": "Airfordable offers installment-payment plans for airline tickets — a buy-now-pay-later product for travel that books the seat with a deposit and collects recurring payments. The product is deferred consumer credit, not a payment gateway or bank account."
+  },
+  {
+    "slug": "ajaib",
+    "l1": "Investing & Wealth Management",
+    "l2": "Retail Brokerage & Self-Directed Trading",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": "Investing & Wealth Management > Robo-Advisory & Managed Portfolios",
+    "rationale": "Ajaib is Indonesia's leading online brokerage for stocks, ETFs, and mutual funds, targeting retail investors with the Robinhood-for-Indonesia playbook. It is unambiguously a retail brokerage."
+  },
+  {
+    "slug": "akkari",
+    "l1": "Business Finance & Treasury",
+    "l2": "Financial Planning & Analysis (FP&A)",
+    "l3": null,
+    "confidence": 0.40,
+    "adjacent": null,
+    "rationale": "Akkari is an autonomous customer-operations AI platform with no direct financial product; its founders have fintech/crypto exchange backgrounds but the product itself is a generic ops tool. This is the closest available segment for a B2B operational platform that serves financial companies, though the fit is weak."
+  },
+  {
+    "slug": "akudo",
+    "l1": "Banking & Accounts",
+    "l2": "Niche & Demographic-Specific Banking",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": "Banking & Accounts > Consumer Neobanks & Digital Banking",
+    "rationale": "Akudo is a learning-first neobank explicitly for Indian teenagers, offering a personalised prepaid card and gamified financial education — a textbook niche demographic banking product for a specific age segment."
+  },
+  {
+    "slug": "alaan",
+    "l1": "Banking & Accounts",
+    "l2": "Business & SMB Neobanks",
+    "l3": null,
+    "confidence": 0.68,
+    "adjacent": "Business Finance & Treasury > Corporate Spend & Expense Management",
+    "rationale": "Alaan combines a business bank account, corporate cards, expense management, international transfers, and accounting automation for Middle Eastern businesses. The business bank account is central, making it a Business & SMB Neobank, though the expense management layer creates genuine overlap with Corporate Spend."
+  },
+  {
+    "slug": "albiware-inc",
+    "l1": "Insurance",
+    "l2": "Insurtech Infrastructure & Claims",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Albiware is an all-in-one B2B SaaS for insurance damage repair contractors, covering CRM, project management, field documentation, and business intelligence — back-office technology that powers the insurance claims repair value chain without underwriting risk."
+  },
+  {
+    "slug": "aleph",
+    "l1": "Business Finance & Treasury",
+    "l2": "Financial Planning & Analysis (FP&A)",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Aleph is a purpose-built FP&A platform connecting spreadsheet models to 150+ data integrations for budgeting, forecasting, and financial reporting — the canonical FP&A product with no banking or payments component."
+  },
+  {
+    "slug": "algofi",
+    "l1": "Crypto & Digital Assets",
+    "l2": "DeFi & On-Chain Financial Protocols",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Algofi describes itself as building the new financial system on-chain, a phrase synonymous with DeFi protocol development. It is listed in the taxonomy as a canonical DeFi & On-Chain Financial Protocols example."
+  },
+  {
+    "slug": "algotest",
+    "l1": "Investing & Wealth Management",
+    "l2": "Prediction Markets & Derivatives",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Investing & Wealth Management > Retail Brokerage & Self-Directed Trading",
+    "rationale": "AlgoTest is an algorithmic options trading platform giving Indian retail traders HFT-level technology for derivatives. Options trading infrastructure maps to Prediction Markets & Derivatives; however, it also serves retail traders broadly, creating overlap with Retail Brokerage."
+  },
+  {
+    "slug": "alma",
+    "l1": "Banking & Accounts",
+    "l2": "Consumer Neobanks & Digital Banking",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": "Personal Finance & Tax > Personal Finance Management & Budgeting",
+    "rationale": "Alma is a gamified mobile banking app with a prize-savings mechanic (win $1M every Wednesday). The account-based product positions it as a consumer neobank despite the gamification layer."
+  },
+  {
+    "slug": "alphaflow",
+    "l1": "Investing & Wealth Management",
+    "l2": "Alternative & Private Market Investing",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": "Lending & Credit > Real Estate & Mortgage Finance",
+    "rationale": "AlphaFlow is a technology-driven investment manager offering professionally managed portfolios of real estate fix-and-flip loans — an alternative asset fund for investors, not a lender originating the loans. The investor-facing portfolio construction model fits Alternative & Private Market Investing."
+  },
+  {
+    "slug": "alt-x",
+    "l1": "Investing & Wealth Management",
+    "l2": "Alternative & Private Market Investing",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Alt-X is building an AI-native liquidity layer for private markets, automating diligence, valuation, and matching for private assets — clearly an alternative and private market investing infrastructure play."
+  },
+  {
+    "slug": "altrina",
+    "l1": "Insurance",
+    "l2": "Insurtech Infrastructure & Claims",
+    "l3": null,
+    "confidence": 0.60,
+    "adjacent": "Business Finance & Treasury > Financial Planning & Analysis (FP&A)",
+    "rationale": "Altrina (formerly General Agency/Tessa AI) automates SOPs and is used by insurance brokers, hedge funds, and consulting firms. The 'General Agency' heritage and explicit mention of insurance brokers as customers makes Insurtech Infrastructure the best fit, though the product is generic enough to straddle multiple sectors."
+  },
+  {
+    "slug": "altro",
+    "l1": "Lending & Credit",
+    "l2": "Consumer Lending & BNPL",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Personal Finance & Tax > Personal Finance Management & Budgeting",
+    "rationale": "Altro helps underserved US consumers build credit by reporting subscription payments to credit bureaus — a credit-building product targeting the 68M Americans without fair credit access. The core is credit access and reporting, placing it in Consumer Lending & BNPL."
+  },
+  {
+    "slug": "alude",
+    "l1": "Lending & Credit",
+    "l2": "Real Estate & Mortgage Finance",
+    "l3": null,
+    "confidence": 0.52,
+    "adjacent": "Business Finance & Treasury > Accounts Payable & Receivable Automation",
+    "rationale": "Alude offers free software that automates bureaucracy for real-estate in Brazil; with no further description available, the real estate process automation most closely maps to Real Estate & Mortgage Finance. Confidence is low due to insufficient information."
+  },
+  {
+    "slug": "amal-invest",
+    "l1": "Investing & Wealth Management",
+    "l2": "Retail Brokerage & Self-Directed Trading",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Investing & Wealth Management > Robo-Advisory & Managed Portfolios",
+    "rationale": "Amal Invest is a Shariah-compliant stock and fund investing app for Muslim retail investors, providing a filtered universe of halal-compliant equities and funds. It is a niche retail brokerage with a demographic-specific compliance layer."
+  },
+  {
+    "slug": "amenli",
+    "l1": "Insurance",
+    "l2": "Consumer & Personal Lines Insurance",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Amenli is Egypt's first licensed online insurance broker, digitising personal insurance distribution in a market with very low penetration. It is a consumer-facing digital insurance brokerage with no lending or banking product."
+  },
+  {
+    "slug": "amera",
+    "l1": "Insurance",
+    "l2": "Insurtech Infrastructure & Claims",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Amera automates health insurance claims processing for payers — converting messy inputs into structured data to cut manual entry — a quintessential insurtech infrastructure product that powers the claims value chain without underwriting risk."
+  },
+  {
+    "slug": "amiloz",
+    "l1": "Lending & Credit",
+    "l2": "Consumer Lending & BNPL",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "amiloz is a micro-lending platform in Mexico, focused on consumer micro-credit with AI-powered underwriting — a canonical Consumer Lending product targeting underbanked Mexicans."
+  },
+  {
+    "slug": "anchor",
+    "l1": "Financial Infrastructure & Developer Tools",
+    "l2": "Banking-as-a-Service & Embedded Finance",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Anchor provides APIs and a dashboard for developers to embed banking products (accounts, transfers, cards, loans, savings) for African businesses — a textbook Banking-as-a-Service platform with regulatory coverage included."
+  },
+  {
+    "slug": "anfin",
+    "l1": "Investing & Wealth Management",
+    "l2": "Retail Brokerage & Self-Directed Trading",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Anfin is a multi-asset trading platform democratising stock and commodity investment for retail investors in Vietnam — a direct Robinhood-model brokerage for an emerging market."
+  },
+  {
+    "slug": "apartio",
+    "l1": "Business Finance & Treasury",
+    "l2": "Corporate Spend & Expense Management",
+    "l3": null,
+    "confidence": 0.38,
+    "adjacent": null,
+    "rationale": "Apartio offers short-term rentals for business travelers in Brazil with no stated financial services component; it appears misclassified in the financial services corpus. The weakest available mapping is corporate travel spend, making Corporate Spend & Expense Management the least-wrong category."
+  },
+  {
+    "slug": "apollo-2",
+    "l1": "Banking & Accounts",
+    "l2": "Consumer Neobanks & Digital Banking",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Investing & Wealth Management > Retail Brokerage & Self-Directed Trading",
+    "rationale": "Apollo is a debit card that rewards users with fractional stock shares on every swipe — the primary product is the card/account, with investing as a loyalty layer. Consumer Neobanks is the best fit, though the stock-rewards mechanic creates adjacency to retail brokerage."
+  },
+  {
+    "slug": "apollo-3",
+    "l1": "Payments & Money Movement",
+    "l2": "Merchant Acceptance & Payment Processing",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": null,
+    "rationale": "Apollo (India) is described as 'Payments & Loyalty Infrastructure,' indicating a merchant-facing payment platform. With minimal additional description, Merchant Acceptance & Payment Processing is the best-fit category."
+  },
+  {
+    "slug": "apto-payments",
+    "l1": "Financial Infrastructure & Developer Tools",
+    "l2": "Banking-as-a-Service & Embedded Finance",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Apto Payments provides a white-label API platform for partners to issue branded Visa and Mastercard debit and credit cards — a card-issuing BaaS infrastructure product embedded into partner products."
+  },
+  {
+    "slug": "arbital",
+    "l1": "Crypto & Digital Assets",
+    "l2": "Crypto Exchanges & Trading Platforms",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Investing & Wealth Management > Retail Brokerage & Self-Directed Trading",
+    "rationale": "Arbital is a trading terminal for perpetuals, memecoins, and stocks with $1.2B in volume over 7 months — primarily a crypto-native trading platform that adds tokenised equities as a secondary feature. The dominant use case is crypto derivatives trading."
+  },
+  {
+    "slug": "arc-2",
+    "l1": "Business Finance & Treasury",
+    "l2": "Treasury & Cash Management",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": "Banking & Accounts > Business & SMB Neobanks",
+    "rationale": "Arc is a cash management and capital markets platform for technology companies — helping manage cash, earn yield, and raise debt capital. Treasury & Cash Management captures the core use case (yield optimization and multi-bank cash control), though the debt capital raising creates adjacency to SMB Neobanks."
+  },
+  {
+    "slug": "arcus",
+    "l1": "Payments & Money Movement",
+    "l2": "Merchant Acceptance & Payment Processing",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Payments & Money Movement > Cross-Border Payments & Remittances",
+    "rationale": "Arcus is a Payments-as-a-Service platform enabling businesses to launch payment solutions across LatAm, processing bill payments and transactions for major retailers and banks. It is fundamentally a payment processing platform serving the merchant/business side."
+  },
+  {
+    "slug": "argument-computer-corporation",
+    "l1": "Crypto & Digital Assets",
+    "l2": "Web3 Financial Infrastructure & Security",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": null,
+    "rationale": "Argument Computer Corporation builds zero-knowledge cryptography, formal verification, and distributed consensus technology for decentralised software — foundational infrastructure for blockchain/crypto applications, fitting Web3 Financial Infrastructure & Security."
+  },
+  {
+    "slug": "arpari",
+    "l1": "Business Finance & Treasury",
+    "l2": "Treasury & Cash Management",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Arpari is a multibank treasury management platform for finance teams to consolidate company finances across multiple accounts and manage payments from one dashboard — a textbook treasury management product."
+  },
+  {
+    "slug": "arq",
+    "l1": "Banking & Accounts",
+    "l2": "Niche & Demographic-Specific Banking",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": "Payments & Money Movement > Cross-Border Payments & Remittances",
+    "rationale": "ARQ (formerly DolarApp) is a global financial platform for affluent consumers across the Americas — spend, receive, send, and invest internationally. It is a niche neobank designed for a specific demographic (cross-border professionals/investors), matching the taxonomy's examples for demographic-specific banking."
+  },
+  {
+    "slug": "arthena",
+    "l1": "Investing & Wealth Management",
+    "l2": "Alternative & Private Market Investing",
+    "l3": null,
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "Arthena provides quantitative investment access to fine art as an alternative asset class, building traditional fund structures with data-driven strategies for HNWIs — a canonical alternative asset investing product."
+  },
+  {
+    "slug": "aspire",
+    "l1": "Banking & Accounts",
+    "l2": "Business & SMB Neobanks",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Business Finance & Treasury > Corporate Spend & Expense Management",
+    "rationale": "Aspire is an all-in-one finance operating system for businesses in SE Asia combining accounts, payables, corporate cards, and a rewards programme — a Business & SMB Neobank that is listed as a canonical example in the taxonomy."
+  },
+  {
+    "slug": "aspora",
+    "l1": "Banking & Accounts",
+    "l2": "Niche & Demographic-Specific Banking",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Payments & Money Movement > Cross-Border Payments & Remittances",
+    "rationale": "Aspora is a global neobank for internationally mobile consumers — enabling cross-border payments at live FX rates, credit in new countries, and global investing from one account. The primary product is the account hub for a diaspora/global professional demographic."
+  },
+  {
+    "slug": "atlas-3",
+    "l1": "Business Finance & Treasury",
+    "l2": "Corporate Spend & Expense Management",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": null,
+    "rationale": "Atlas is a modern spend management and concierge platform for businesses — the tagline and category directly align with Corporate Spend & Expense Management, even with limited description available."
+  },
+  {
+    "slug": "atrato",
+    "l1": "Lending & Credit",
+    "l2": "Consumer Lending & BNPL",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": "Payments & Money Movement > Merchant Acceptance & Payment Processing",
+    "rationale": "Atrato enables merchants and consumers to split purchase costs at the point of sale in Mexico — a buy-now-pay-later product providing instalment credit embedded in the merchant checkout flow."
+  },
+  {
+    "slug": "authologic",
+    "l1": "Financial Infrastructure & Developer Tools",
+    "l2": "Identity, KYC/AML & Compliance",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Authologic is an orchestration layer for KYC and AML verification methods — biometrics, banking data, and government IDs — described as 'Stripe for identity verification.' It is a textbook KYC/AML compliance infrastructure API."
+  },
+  {
+    "slug": "axiom",
+    "l1": "Crypto & Digital Assets",
+    "l2": "Crypto Exchanges & Trading Platforms",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": "Crypto & Digital Assets > DeFi & On-Chain Financial Protocols",
+    "rationale": "Axiom is a DeFi trading platform for memecoins, perpetuals, and yield with $10M MRR — a high-volume crypto exchange/trading terminal. The platform is native to on-chain DeFi but serves as an exchange interface, making Crypto Exchanges & Trading Platforms the primary home."
+  },
+  {
+    "slug": "axoni",
+    "l1": "Financial Infrastructure & Developer Tools",
+    "l2": "Banking-as-a-Service & Embedded Finance",
+    "l3": null,
+    "confidence": 0.52,
+    "adjacent": "Financial Infrastructure & Developer Tools > Open Banking & Financial Data APIs",
+    "rationale": "Axoni builds multi-party workflow infrastructure for large financial institutions in capital markets — post-trade and data infrastructure for institutional desks. No L2 fits perfectly; Banking-as-a-Service & Embedded Finance is the least-wrong choice since it provides capability infrastructure to financial institutions, though the institutional capital markets focus is a genuine white space in the taxonomy."
+  },
+  {
+    "slug": "balance",
+    "l1": "Payments & Money Movement",
+    "l2": "Merchant Acceptance & Payment Processing",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Lending & Credit > SMB & Trade Finance",
+    "rationale": "Balance is 'Stripe for B2B,' enabling business marketplaces and merchants to offer flexible checkout (cards, bank, net terms, payment plans). The core product is B2B payment acceptance infrastructure, with net terms as a secondary credit feature."
+  },
+  {
+    "slug": "bamboo",
+    "l1": "Investing & Wealth Management",
+    "l2": "Retail Brokerage & Self-Directed Trading",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Bamboo is the first online brokerage giving Africans direct access to US and global securities — explicitly building 'Fidelity for the African continent,' a canonical retail brokerage for an emerging market."
+  },
+  {
+    "slug": "bankjoy",
+    "l1": "Financial Infrastructure & Developer Tools",
+    "l2": "Banking-as-a-Service & Embedded Finance",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Bankjoy provides full-suite digital banking software (mobile/online banking, account opening, loan apps, AI) to banks and credit unions — technology that enables traditional institutions to offer modern digital banking experiences, fitting the BaaS & Embedded Finance infrastructure segment."
+  },
+  {
+    "slug": "baraka",
+    "l1": "Investing & Wealth Management",
+    "l2": "Retail Brokerage & Self-Directed Trading",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Baraka is an investment app for the Middle East offering 6,000+ stocks and ETFs with fractional shares and educational content — a retail brokerage targeting an underserved regional market."
+  },
+  {
+    "slug": "ben",
+    "l1": "Crypto & Digital Assets",
+    "l2": "Wallets & Self-Custody",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Crypto & Digital Assets > Crypto Exchanges & Trading Platforms",
+    "rationale": "Ben integrates crypto education, buying/selling, and storage in one mobile app; the custody/storage function (wallet) anchors the product, though exchange features create overlap with Crypto Exchanges. Self-custody wallet is the primary value proposition."
+  },
+  {
+    "slug": "benepass",
+    "l1": "Payroll, Benefits & Equity",
+    "l2": "Employee Benefits Administration",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Benepass consolidates corporate benefits (FSA/HSA, commuter, dependent care, wellness stipends) onto a single card and app for employers — a textbook employee benefits administration product."
+  },
+  {
+    "slug": "benson",
+    "l1": "Personal Finance & Tax",
+    "l2": "Financial Education & Comparison",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": "Investing & Wealth Management > Robo-Advisory & Managed Portfolios",
+    "rationale": "Benson helps everyday investors identify the best stocks to buy, when to buy, and when to sell — an investment guidance/education product rather than a managed portfolio service. It informs decisions without holding assets, fitting Financial Education & Comparison."
+  },
+  {
+    "slug": "better-opinions",
+    "l1": "Investing & Wealth Management",
+    "l2": "Prediction Markets & Derivatives",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Better Opinions is an Indian prediction market letting users trade on everyday event outcomes (sports, politics, COVID data) — a direct prediction market product targeting the same use case as Kalshi but for Indian consumers."
+  },
+  {
+    "slug": "bharatx",
+    "l1": "Lending & Credit",
+    "l2": "Consumer Lending & BNPL",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "BharatX enabled white-label Buy Now Pay Later ('Pay in 3') for 1000+ Indian brands before its acquisition by Flipkart — a pure-play BNPL infrastructure provider in the consumer lending space."
+  },
+  {
+    "slug": "bhrd",
+    "l1": "Business Finance & Treasury",
+    "l2": "Financial Planning & Analysis (FP&A)",
+    "l3": null,
+    "confidence": 0.52,
+    "adjacent": "Investing & Wealth Management > Retail Brokerage & Self-Directed Trading",
+    "rationale": "BHRD helps public companies communicate with investors — investor relations software that sits adjacent to financial reporting and analysis. With no further description, FP&A is the closest available segment, though IR communications is a genuine gap in the taxonomy."
+  },
+  {
+    "slug": "bifrost",
+    "l1": "Crypto & Digital Assets",
+    "l2": "Web3 Financial Infrastructure & Security",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": "Crypto & Digital Assets > Wallets & Self-Custody",
+    "rationale": "Bifrost writes smart contracts for estate management and automated crypto asset transfer on death — on-chain infrastructure for crypto custody succession. It fits Web3 Financial Infrastructure & Security as a smart-contract utility, with adjacency to wallets/self-custody."
+  },
+  {
+    "slug": "bimaplan",
+    "l1": "Insurance",
+    "l2": "Consumer & Personal Lines Insurance",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Bimaplan is an affordable life and health insurance platform for vulnerable Indian households — a consumer insurance distribution product leveraging mobile penetration to reach the next billion."
+  },
+  {
+    "slug": "bitaccess",
+    "l1": "Crypto & Digital Assets",
+    "l2": "Crypto Exchanges & Trading Platforms",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": "Crypto & Digital Assets > Wallets & Self-Custody",
+    "rationale": "Bitaccess makes enterprise software for crypto with Bitcoin ATMs as the leading product — over $1B USD converted. ATMs are essentially exchange kiosks converting cash to crypto, making Crypto Exchanges & Trading Platforms the closest segment."
+  },
+  {
+    "slug": "bits",
+    "l1": "Lending & Credit",
+    "l2": "Consumer Lending & BNPL",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Banking & Accounts > Consumer Neobanks & Digital Banking",
+    "rationale": "Bits is a credit card designed specifically to help UK consumers build their credit score — a credit-building product targeting individuals underserved by traditional credit access."
+  },
+  {
+    "slug": "bitstack",
+    "l1": "Crypto & Digital Assets",
+    "l2": "Wallets & Self-Custody",
+    "l3": null,
+    "confidence": 0.68,
+    "adjacent": "Banking & Accounts > Consumer Neobanks & Digital Banking",
+    "rationale": "Bitstack describes itself as a 'bitcoin-native neobank' starting from spare-change Bitcoin rounding and evolving toward a BTC-native account product. The core innovation is Bitcoin custody and accumulation rather than a traditional deposit account, placing it in Crypto > Wallets & Self-Custody, though the neobank framing creates genuine overlap."
+  },
+  {
+    "slug": "blacksmith",
+    "l1": "Financial Infrastructure & Developer Tools",
+    "l2": "Open Banking & Financial Data APIs",
+    "l3": null,
+    "confidence": 0.32,
+    "adjacent": null,
+    "rationale": "Blacksmith is a CI/CD performance platform for GitHub Actions with no discernible financial services product; it appears misclassified in the financial services corpus. Open Banking & Financial Data APIs is the least-wrong available bucket for developer infrastructure, but the fit is very poor."
+  },
+  {
+    "slug": "blindpay",
+    "l1": "Payments & Money Movement",
+    "l2": "Stablecoin & Alternative Payment Rails",
+    "l3": null,
+    "confidence": 0.93,
+    "adjacent": "Payments & Money Movement > Cross-Border Payments & Remittances",
+    "rationale": "BlindPay is a stablecoin API enabling companies to send and receive money globally using fiat, stablecoins, and multiple blockchains — a textbook Stablecoin & Alternative Payment Rails product handling compliance and regulatory requirements."
+  },
+  {
+    "slug": "blixo",
+    "l1": "Business Finance & Treasury",
+    "l2": "Accounts Payable & Receivable Automation",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Blixo automates accounts receivable — subscription management, invoicing, collections, and cash application — providing a single source of truth for reconciled revenue data, making it a canonical AR automation product."
+  },
+  {
+    "slug": "blockscope",
+    "l1": "Crypto & Digital Assets",
+    "l2": "Web3 Financial Infrastructure & Security",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Blockscope is a Web3 data platform for on-chain data pipelines (blocks, events, transactions, wallets, tokens, NFTs) — developer infrastructure specifically for blockchain applications, fitting Web3 Financial Infrastructure & Security."
+  },
+  {
+    "slug": "bluehill-payments",
+    "l1": "Business Finance & Treasury",
+    "l2": "Accounts Payable & Receivable Automation",
+    "l3": null,
+    "confidence": 0.42,
+    "adjacent": null,
+    "rationale": "BlueHill Payments is a client management platform (email, onboarding workflows, project management) that despite its name focuses on client operations rather than payment flows. With limited financial services relevance, Accounts Payable & Receivable Automation is the closest available category given the client billing/invoicing context."
+  },
+  {
+    "slug": "botin",
+    "l1": "Investing & Wealth Management",
+    "l2": "Retail Brokerage & Self-Directed Trading",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Crypto & Digital Assets > Crypto Exchanges & Trading Platforms",
+    "rationale": "Botin is a Latin American investment super app for US stocks, crypto, and more — a retail investment platform targeting LatAm consumers with the one-stop-shop brokerage model."
+  },
+  {
+    "slug": "bouncer",
+    "l1": "Financial Infrastructure & Developer Tools",
+    "l2": "Identity, KYC/AML & Compliance",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Bouncer is an SDK for scanning and verifying credit cards and photo IDs in mobile apps — a mobile identity and card verification tool used in financial and e-commerce applications, fitting the KYC/AML & Compliance infrastructure segment."
+  },
+  {
+    "slug": "bountii",
+    "l1": "Personal Finance & Tax",
+    "l2": "Financial Education & Comparison",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": null,
+    "rationale": "Bountii is a price comparison search engine for consumer electronics and appliances — a financial decision-support tool that helps consumers find the best prices. Price comparison is a consumer financial literacy/comparison tool at the boundary of financial services."
+  },
+  {
+    "slug": "boya",
+    "l1": "Business Finance & Treasury",
+    "l2": "Corporate Spend & Expense Management",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Boya provides corporate expense cards and spend management software for businesses in Africa — Visa card issuance with real-time spend visibility and control, a textbook corporate spend management product."
+  },
+  {
+    "slug": "bree",
+    "l1": "Banking & Accounts",
+    "l2": "Consumer Neobanks & Digital Banking",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Lending & Credit > Earned Wage Access & Salary Finance",
+    "rationale": "Bree is building a challenger bank for Canadians living paycheck to paycheck, starting with interest-free cash advances as the hook. The strategic vision is a full challenger bank for a specific demographic, placing it in Consumer Neobanks; the cash advance entry product creates overlap with Earned Wage Access."
+  },
+  {
+    "slug": "breezeful",
+    "l1": "Lending & Credit",
+    "l2": "Real Estate & Mortgage Finance",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Breezeful is an online mortgage broker in Canada that negotiates with hundreds of lenders on behalf of homebuyers — a pure-play digital mortgage origination and brokerage product."
+  },
+  {
+    "slug": "brex",
+    "l1": "Business Finance & Treasury",
+    "l2": "Corporate Spend & Expense Management",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": "Banking & Accounts > Business & SMB Neobanks",
+    "rationale": "Brex is the canonical AI-powered spend platform combining corporate cards, expense management, travel, business accounts, and bill pay. The core value proposition is spend control and automation, making Corporate Spend & Expense Management the primary home, with the business account creating adjacency to Business Neobanks."
+  },
+  {
+    "slug": "bridgecard",
+    "l1": "Financial Infrastructure & Developer Tools",
+    "l2": "Banking-as-a-Service & Embedded Finance",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Bridgecard provides APIs for African fintechs to issue Mastercard and Visa cards globally — a card-issuing BaaS infrastructure that lets partner companies embed card products without building their own card programme."
+  },
+  {
+    "slug": "broad",
+    "l1": "Banking & Accounts",
+    "l2": "Niche & Demographic-Specific Banking",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Payments & Money Movement > Cross-Border Payments & Remittances",
+    "rationale": "Broad is building a multicurrency account and card for Brazilians enabling 'life without borders' — a niche banking product designed for the specific demographic of globally-mobile Brazilian consumers."
+  },
+  {
+    "slug": "bueno-finance",
+    "l1": "Lending & Credit",
+    "l2": "Consumer Lending & BNPL",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Banking & Accounts > Consumer Neobanks & Digital Banking",
+    "rationale": "Bueno Finance is a credit-building platform for India offering a digital credit card over UPI, positioning as 'Chime for India.' The core product is a credit card and credit access for underbanked Indians, fitting Consumer Lending & BNPL despite the neobank branding."
+  },
+  {
+    "slug": "buildstream",
+    "l1": "Payroll, Benefits & Equity",
+    "l2": "Payroll Processing & Compliance",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": null,
+    "rationale": "BuildStream handles recruitment and payroll for temporary construction workers, promising faster pay and better pay for workers while saving clients agency fees — a sector-specific payroll and workforce payment product."
+  },
+  {
+    "slug": "bujeti",
+    "l1": "Business Finance & Treasury",
+    "l2": "Corporate Spend & Expense Management",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Banking & Accounts > Business & SMB Neobanks",
+    "rationale": "Bujeti is a finance control centre for African businesses: spend control, payments, payroll, and multi-currency operations with approval workflows. Spend management is the flagship capability, though the multi-currency and payments breadth creates overlap with Business Neobanks."
+  },
+  {
+    "slug": "bukuwarung",
+    "l1": "Banking & Accounts",
+    "l2": "Mobile Money & Agency Banking",
+    "l3": null,
+    "confidence": 0.68,
+    "adjacent": "Payments & Money Movement > Merchant Acceptance & Payment Processing",
+    "rationale": "BukuWarung provides digital infrastructure for 60M micro-businesses (MSMEs) in Indonesia — bookkeeping, payments, and an online storefront. The mobile-first financial services for micro-merchants without full banking infrastructure fits Mobile Money & Agency Banking, as listed in the taxonomy examples."
+  }
+]

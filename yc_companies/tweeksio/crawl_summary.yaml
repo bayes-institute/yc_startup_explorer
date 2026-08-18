@@ -1,0 +1,42 @@
+slug: tweeksio
+name: Tweeks.io
+website: https://tweeks.io
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://tweeks.io
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.tweeks.io/#use-cases
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.tweeks.io/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.tweeks.io/?how
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.tweeks.io/docs
+    route: /docs
+    file: docs.md
+    status: success
+    images_saved: 0
+  - url: https://www.tweeks.io/get-extension
+    route: /get-extension
+    file: get-extension.md
+    status: success
+    images_saved: 0
+images: []

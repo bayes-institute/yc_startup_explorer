@@ -1,0 +1,36 @@
+slug: vybe
+name: Vybe
+website: https://www.vybe.build
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 2
+pages_failed: 4
+images_downloaded: 1
+skipped: null
+error: null
+pages:
+  - url: https://www.vybe.build
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.vybe.build/integrations
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.vybe.build/integra"
+  - url: https://www.vybe.build/about
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.vybe.build/about\","
+  - url: https://www.vybe.build/case-studies
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.vybe.build/case-st"
+  - url: https://www.vybe.build/security
+    route: /security
+    file: security.md
+    status: success
+    images_saved: 1
+  - url: https://www.vybe.build/blog
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.vybe.build/blog\", "
+images:
+  - url: https://www.vybe.build/logos/vybe-logo-white.svg
+    file: 01_vybe-logo-white.svg

@@ -1,0 +1,58 @@
+slug: cambio-2
+name: Cambio
+website: https://www.cambio.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.cambio.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.cambio.ai/platform
+    route: /platform
+    file: platform.md
+    status: success
+    images_saved: 0
+  - url: https://www.cambio.ai/solution/asset-management
+    route: /solution/asset-management
+    file: solution/asset-management.md
+    status: success
+    images_saved: 0
+  - url: https://www.cambio.ai/solution/sustainability
+    route: /solution/sustainability
+    file: solution/sustainability.md
+    status: success
+    images_saved: 0
+  - url: https://www.cambio.ai/solution/investments
+    route: /solution/investments
+    file: solution/investments.md
+    status: success
+    images_saved: 0
+  - url: https://www.cambio.ai/solution/property-management
+    route: /solution/property-management
+    file: solution/property-management.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/694ab718895f06aea6ac2792/695815c0eb8922ab1b25fd0f_cambio-advantage.webp
+    file: 01_695815c0eb8922ab1b25fd0f_cambio-adva.webp
+  - url: https://cdn.prod.website-files.com/694ab718895f06aea6ac2792/695d2378f2b3801b309da3df_bg-img.webp
+    file: 02_695d2378f2b3801b309da3df_bg-img.webp
+  - url: https://cdn.prod.website-files.com/694ab718895f06aea6ac2792/695d2378f2b3801b309da3df_bg-img.webp
+    file: 03_695d2378f2b3801b309da3df_bg-img.webp
+  - url: https://cdn.prod.website-files.com/694ab718895f06aea6ac2792/695d2378f2b3801b309da3df_bg-img.webp
+    file: 04_695d2378f2b3801b309da3df_bg-img.webp
+  - url: https://cdn.prod.website-files.com/694ab718895f06aea6ac2792/695d2378f2b3801b309da3df_bg-img.webp
+    file: 05_695d2378f2b3801b309da3df_bg-img.webp
+  - url: https://cdn.prod.website-files.com/694ab718895f06aea6ac2792/694ec59cd54cfd3e095892e5_world-map.webp
+    file: 06_694ec59cd54cfd3e095892e5_world-map.webp
+  - url: https://cdn.prod.website-files.com/694ab718895f06aea6ac2792/694ec59cd54cfd3e095892e5_world-map.webp
+    file: 07_694ec59cd54cfd3e095892e5_world-map.webp
+  - url: https://cdn.prod.website-files.com/694ab718895f06aea6ac2792/6951b464b65e463ad59c5ed7_screen-green.webp
+    file: 08_6951b464b65e463ad59c5ed7_screen-gree.webp

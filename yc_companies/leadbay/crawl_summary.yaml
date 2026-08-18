@@ -1,0 +1,58 @@
+slug: leadbay
+name: Leadbay
+website: https://leadbay.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://leadbay.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://leadbay.ai/?enterprise=1
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://leadbay.ai/blog/transformation-ia-4-etapes
+    route: /blog/transformation-ia-4-etapes
+    file: blog/transformation-ia-4-etapes.md
+    status: success
+    images_saved: 0
+  - url: https://leadbay.ai/blog/manifesto-ai-made-for-b2b-sales-reps
+    route: /blog/manifesto-ai-made-for-b2b-sales-reps
+    file: blog/manifesto-ai-made-for-b2b-sales-reps.md
+    status: success
+    images_saved: 0
+  - url: https://leadbay.ai/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://leadbay.ai/blog/decouvrezleadbay2-0
+    route: /blog/decouvrezleadbay2-0
+    file: blog/decouvrezleadbay2-0.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.ploy.ai/6c0efd15-6df0-44fc-b9ca-108cc954d4c2/user/8460b1bb-founder-ludovic.jpg
+    file: 01_8460b1bb-founder-ludovic.jpg
+  - url: https://cdn.ploy.ai/6c0efd15-6df0-44fc-b9ca-108cc954d4c2/user/8460b1bb-founder-ludovic.jpg
+    file: 02_8460b1bb-founder-ludovic.jpg
+  - url: https://cdn.ploy.ai/6c0efd15-6df0-44fc-b9ca-108cc954d4c2/user/8460b1bb-founder-ludovic.jpg
+    file: 03_8460b1bb-founder-ludovic.jpg
+  - url: https://cdn.ploy.ai/6c0efd15-6df0-44fc-b9ca-108cc954d4c2/user/d3389b00-guillaume.png
+    file: 04_d3389b00-guillaume.png
+  - url: https://cdn.ploy.ai/6c0efd15-6df0-44fc-b9ca-108cc954d4c2/user/15b98b26-founder-milan.jpg
+    file: 05_15b98b26-founder-milan.jpg
+  - url: https://cdn.ploy.ai/6c0efd15-6df0-44fc-b9ca-108cc954d4c2/user/15b98b26-founder-milan.jpg
+    file: 06_15b98b26-founder-milan.jpg
+  - url: https://cdn.ploy.ai/6c0efd15-6df0-44fc-b9ca-108cc954d4c2/user/15b98b26-founder-milan.jpg
+    file: 07_15b98b26-founder-milan.jpg
+  - url: https://cdn.ploy.ai/6c0efd15-6df0-44fc-b9ca-108cc954d4c2/user/8332e5e9-jamel-solmur.png
+    file: 08_8332e5e9-jamel-solmur.png

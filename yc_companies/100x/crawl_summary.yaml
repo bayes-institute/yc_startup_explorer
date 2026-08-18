@@ -1,0 +1,15 @@
+slug: 100x
+name: 100x
+website: https://100x.bot?utm_source=inbound&utm_medium=bookface&utm_campaign=yc&utm_id=122
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 0
+pages_failed: 1
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://100x.bot?utm_source=inbound&utm_medium=bookface&utm_campaign=yc&utm_id=122
+    status: failed
+    error: 'page.goto: Navigation to "https://100x.bot/?utm_source=inbound&utm_medium=bookface&utm_campaign=yc&u'
+images: []

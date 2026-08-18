@@ -1,0 +1,59 @@
+slug: proof-trading
+name: Proof Trading
+url: https://www.ycombinator.com/companies/proof-trading
+tagline: Institutional equities broker-dealer
+description: null
+batch: S19
+batch_name: Summer 2019
+status: Active
+year_founded: 2019
+team_size: 7
+location: New York City, NY
+city: New York City
+country: US
+industries:
+  - Finance
+market_industries:
+  primary: Financial Services
+  secondary: null
+  segment:
+    l1: Investing & Wealth Management
+    l2: Prediction Markets & Derivatives
+    confidence: 0.7
+    adjacent: Investing & Wealth Management > Retail Brokerage & Self-Directed Trading
+    rationale: Proof Trading is an institutional equities broker-dealer. The taxonomy explicitly lists it under Prediction Markets & Derivatives as a quantitative trading infrastructure example, and the institutional execution focus aligns with that segment.
+tags: null
+links:
+  website: https://prooftrading.com
+  linkedin: null
+  twitter: null
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Daniel Aisen
+    role: Founder
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/daniel-aisen-b2025712/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ae557dc0d89a836839d25949f61c04d01baa1d30.jpg
+  - name: Allison Bishop
+    role: Founder
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/allison-bishop-46996399/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f8bf33481eb2577b3ebf065c2ff464d51782ade4.jpg
+news:
+  - title: Proof Trading's Allison Bishop Hopes to Increase Trading Transparency
+    url: https://www.businessinsider.com/proof-trading-transparency-broker-dealer-allison-bishop-cofounder-comedian-2023-3
+    date: Mar 28, 2023
+  - title: Ex-Citi Trader, Goldman Executive Added to Proof Trading Leadership Team
+    url: https://www.bloomberg.com/news/articles/2022-10-10/algo-trading-platform-adds-to-leadership-from-citi-goldman
+    date: Jan 05, 2023
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 12727
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/0a93bb09c081082ee41cc73e657ec96f71ef5cc9.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

@@ -1,0 +1,42 @@
+slug: sei-ai
+name: Sei AI
+website: https://seiright.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://seiright.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.seiright.com/case-study
+    route: /case-study
+    file: case-study.md
+    status: success
+    images_saved: 0
+  - url: https://www.seiright.com/security
+    route: /security
+    file: security.md
+    status: success
+    images_saved: 0
+  - url: https://www.seiright.com/#demo
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.seiright.com/platform/voice-agents
+    route: /platform/voice-agents
+    file: platform/voice-agents.md
+    status: success
+    images_saved: 0
+  - url: https://www.seiright.com/platform/document-intelligence
+    route: /platform/document-intelligence
+    file: platform/document-intelligence.md
+    status: success
+    images_saved: 0
+images: []

@@ -1,0 +1,56 @@
+slug: datoric
+name: Datoric
+website: https://www.datoric.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 7
+skipped: null
+error: null
+pages:
+  - url: https://www.datoric.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.datoric.com/solutions
+    route: /solutions
+    file: solutions.md
+    status: success
+    images_saved: 4
+  - url: https://www.datoric.com/how-it-works
+    route: /how-it-works
+    file: how-it-works.md
+    status: success
+    images_saved: 0
+  - url: https://www.datoric.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.datoric.com/security
+    route: /security
+    file: security.md
+    status: success
+    images_saved: 0
+  - url: https://www.datoric.com/solutions/computer-use-agents
+    route: /solutions/computer-use-agents
+    file: solutions/computer-use-agents.md
+    status: success
+    images_saved: 3
+images:
+  - url: https://www.datoric.com/ascii-solutions/physical-ai.svg?dpl=dpl_3ksUNamNXZC8ri8LYKeDASvCaEAk
+    file: 01_physical-ai.svg
+  - url: https://www.datoric.com/ascii-solutions/computer-use.svg?dpl=dpl_3ksUNamNXZC8ri8LYKeDASvCaEAk
+    file: 02_computer-use.svg
+  - url: https://www.datoric.com/ascii-solutions/gaming-ai.svg?dpl=dpl_3ksUNamNXZC8ri8LYKeDASvCaEAk
+    file: 03_gaming-ai.svg
+  - url: https://www.datoric.com/ascii-solutions/voice-ai.svg?dpl=dpl_3ksUNamNXZC8ri8LYKeDASvCaEAk
+    file: 04_voice-ai.svg
+  - url: https://www.datoric.com/ascii-solutions/computer-use-cursors.svg?dpl=dpl_3ksUNamNXZC8ri8LYKeDASvCaEAk
+    file: 05_computer-use-cursors.svg
+  - url: https://www.datoric.com/ascii-solutions/computer-use.svg?dpl=dpl_3ksUNamNXZC8ri8LYKeDASvCaEAk
+    file: 06_computer-use.svg
+  - url: https://www.datoric.com/ascii-solutions/computer-use-interface.svg?dpl=dpl_3ksUNamNXZC8ri8LYKeDASvCaEAk
+    file: 07_computer-use-interface.svg

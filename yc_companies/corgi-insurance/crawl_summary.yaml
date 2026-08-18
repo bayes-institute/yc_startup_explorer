@@ -1,0 +1,44 @@
+slug: corgi-insurance
+name: Corgi Insurance
+website: https://corgi.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 1
+skipped: null
+error: null
+pages:
+  - url: https://corgi.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://dataroom.corgi.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://dataroom.corgi.com/solutions/enterprise
+    route: /solutions/enterprise
+    file: solutions/enterprise.md
+    status: success
+    images_saved: 0
+  - url: https://dataroom.corgi.com/use-cases/fundraising-seed-to-series-a
+    route: /use-cases/fundraising-seed-to-series-a
+    file: use-cases/fundraising-seed-to-series-a.md
+    status: success
+    images_saved: 0
+  - url: https://dataroom.corgi.com/use-cases/series-a-diligence
+    route: /use-cases/series-a-diligence
+    file: use-cases/series-a-diligence.md
+    status: success
+    images_saved: 0
+  - url: https://dataroom.corgi.com/use-cases/lp-comms-vc-fund
+    route: /use-cases/lp-comms-vc-fund
+    file: use-cases/lp-comms-vc-fund.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://dataroom.corgi.com/marketing/product-screenshots/dashboard.webp
+    file: 01_dashboard.webp

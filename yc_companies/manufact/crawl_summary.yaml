@@ -1,0 +1,58 @@
+slug: manufact
+name: Manufact
+website: https://manufact.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://manufact.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 3
+  - url: https://manufact.com/customer-stories
+    route: /customer-stories
+    file: customer-stories.md
+    status: success
+    images_saved: 0
+  - url: https://manufact.com/blog/item-customer-case-study
+    route: /blog/item-customer-case-study
+    file: blog/item-customer-case-study.md
+    status: success
+    images_saved: 0
+  - url: https://manufact.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://manufact.com/platform/hosting
+    route: /platform/hosting
+    file: platform/hosting.md
+    status: success
+    images_saved: 5
+  - url: https://manufact.com/platform/cross-client-testing
+    route: /platform/cross-client-testing
+    file: platform/cross-client-testing.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://raw.githubusercontent.com/manufacts/mcp-chart-builder/main/repo-assets/widget-chart-display.png
+    file: 01_widget-chart-display.png
+  - url: https://raw.githubusercontent.com/manufacts/mcp-diagram-builder/main/repo-assets/widget-diagram-view.png
+    file: 02_widget-diagram-view.png
+  - url: https://manufact.com/logos/YCLogoOrange.svg?dpl=dpl_8zuQm24QrfsAnp6xnL11ammRRpm9
+    file: 03_YCLogoOrange.svg
+  - url: https://manufact.com/logos/frameworks/mcp-use.svg
+    file: 04_mcp-use.svg
+  - url: https://manufact.com/logos/frameworks/xmcp.svg
+    file: 05_xmcp.svg
+  - url: https://manufact.com/logos/frameworks/fastmcp.svg
+    file: 06_fastmcp.svg
+  - url: https://manufact.com/logos/frameworks/tmcp.svg
+    file: 07_tmcp.svg
+  - url: https://manufact.com/logos/frameworks/mcp-typescript.svg
+    file: 08_mcp-typescript.svg

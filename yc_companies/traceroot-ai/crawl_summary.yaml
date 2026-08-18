@@ -1,0 +1,31 @@
+slug: traceroot-ai
+name: TraceRoot.AI
+website: https://traceroot.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 3
+pages_failed: 0
+images_downloaded: 2
+skipped: null
+error: null
+pages:
+  - url: https://traceroot.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 2
+  - url: https://traceroot.ai/docs
+    route: /docs
+    file: docs.md
+    status: success
+    images_saved: 0
+  - url: https://app.traceroot.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://traceroot.ai/product_demo/agent_run_v1.png
+    file: 01_agent_run_v1.png
+  - url: https://traceroot.ai/product_demo/detector_rca_v1.png
+    file: 02_detector_rca_v1.png

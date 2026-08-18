@@ -1,0 +1,42 @@
+slug: paper-instruments
+name: Paper Instruments
+website: https://www.paperinstruments.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.paperinstruments.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.paperinstruments.com/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://www.paperinstruments.com/paper-python
+    route: /paper-python
+    file: paper-python.md
+    status: success
+    images_saved: 0
+  - url: https://www.paperinstruments.com/feather
+    route: /feather
+    file: feather.md
+    status: success
+    images_saved: 0
+  - url: https://www.paperinstruments.com/inkwell
+    route: /inkwell
+    file: inkwell.md
+    status: success
+    images_saved: 0
+  - url: https://www.paperinstruments.com/blog/diligence-bench
+    route: /blog/diligence-bench
+    file: blog/diligence-bench.md
+    status: success
+    images_saved: 0
+images: []

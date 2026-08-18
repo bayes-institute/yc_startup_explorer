@@ -1,0 +1,61 @@
+slug: affil-ai
+name: Affil.ai
+website: https://affil.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://affil.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.affil.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 3
+  - url: https://www.affil.ai/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 5
+  - url: https://www.affil.ai/blog/ai-affiliate-monitoring-how-modern-tools-detect-rules-policy-violations-2025
+    route: /blog/ai-affiliate-monitoring-how-modern-tools-detect-rules-policy-violations-2025
+    file: blog/ai-affiliate-monitoring-how-modern-tools-detect-rules-policy-violations-2025.md
+    status: success
+    images_saved: 0
+  - url: https://www.affil.ai/blog/how-to-monitor-affiliate-activity-for-financial-brands
+    route: /blog/how-to-monitor-affiliate-activity-for-financial-brands
+    file: blog/how-to-monitor-affiliate-activity-for-financial-brands.md
+    status: success
+    images_saved: 0
+  - url: https://www.affil.ai/blog/affil-vs-performline-best-ai-affiliate-compliance-monitoring-tools-for-2025
+    route: /blog/affil-vs-performline-best-ai-affiliate-compliance-monitoring-tools-for-2025
+    file: blog/affil-vs-performline-best-ai-affiliate-compliance-monitoring-tools-for-2025.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/67ac70707f451efb711cb500/67d7dbffe0ccdb9050e02fa7_Y%20Combinator%20Logo.png
+    file: 01_67d7dbffe0ccdb9050e02fa7_Y_20Combina.png
+  - url: https://cdn.prod.website-files.com/67ac70707f451efb711cb500/67d41a3ff2547f8255682380_Compare%20-%20Example.png
+    file: 02_67d41a3ff2547f8255682380_Compare_20-.png
+  - url: https://cdn.prod.website-files.com/67ac70707f451efb711cb500/67d41a42952e85ba7f8ea480_Compare%20-%20Affil.png
+    file: 03_67d41a42952e85ba7f8ea480_Compare_20-.png
+  - url: https://cdn.prod.website-files.com/67bcd78482b0d2f774472344/69112eff29fcad4409792647_compliance-review-ai.png
+    file: 04_69112eff29fcad4409792647_compliance-.png
+  - url: >-
+      https://cdn.prod.website-files.com/67bcd78482b0d2f774472344/68ed9cdf8c1c481457119895_affil-brandverity-comparison.png
+    file: 05_68ed9cdf8c1c481457119895_affil-brand.png
+  - url: >-
+      https://cdn.prod.website-files.com/67bcd78482b0d2f774472344/692f881a89f1200553efbaf4_affilai-compliance-comparisons.png
+    file: 06_692f881a89f1200553efbaf4_affilai-com.png
+  - url: >-
+      https://cdn.prod.website-files.com/67bcd78482b0d2f774472344/67cefff29e7753729a8ca395_66e0c60040b9641180c63645_compliance%20affiliate%20marketing-p-1600.jpeg
+    file: 07_67cefff29e7753729a8ca395_66e0c60040b.jpeg
+  - url: https://cdn.prod.website-files.com/67bcd78482b0d2f774472344/68aff7cb80481708f27e33ec_ai-affiliate-monitoring.png
+    file: 08_68aff7cb80481708f27e33ec_ai-affiliat.png

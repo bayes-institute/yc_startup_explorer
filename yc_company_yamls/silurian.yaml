@@ -1,0 +1,70 @@
+slug: silurian
+name: Silurian
+url: https://www.ycombinator.com/companies/silurian
+tagline: Foundation models to simulate Earth, starting with weather.
+description: "Silurian is building foundation models for simulating Earth, starting with weather. From assessing the risk of wildfires to predicting the energy grid load, we provide an infrastructure layer for our planet. Our frontier models push the boundaries of what can be simulated on Earth and improve decision making across vital sectors including energy, insurance, agriculture, and logistics. \r\n"
+batch: S24
+batch_name: Summer 2024
+status: Active
+year_founded: 2024
+team_size: 6
+location: Seattle, WA
+city: Seattle
+country: US
+industries:
+  - Artificial Intelligence
+  - Climate
+  - Insurance
+  - Agriculture
+  - Energy
+market_industries:
+  primary: AI
+  secondary: Energy & Climate
+  segment:
+    l1: Enabling AI
+    l2: Models & Training
+    l3: Foundation & Domain Models
+    confidence: 0.7
+    adjacent: Vertical Intelligence > Industrial & Natural World > Energy, Climate & Utilities
+    rationale: Silurian builds foundation models for simulating Earth, starting with weather — the model itself is the primary commercial product, accessed for climate and weather prediction use cases. As a domain-native model provider whose model is the core product, it fits Foundation & Domain Models, though the Earth-simulation application strongly overlaps with energy and climate intelligence.
+tags: null
+links:
+  website: https://silurian.ai/
+  linkedin: https://www.linkedin.com/company/silurianai
+  twitter: https://twitter.com/SilurianAI
+  facebook: null
+  crunchbase: null
+  github: https://github.com/silurian-ai/
+founders:
+  - name: Jayesh K. Gupta
+    role: Founder
+    bio: Jayesh is Co-founder and CEO of Silurian AI. Previously he was the Head of AI at Poly Corporation. He led the development of the first foundation model for weather & climate as researcher at Microsoft and was the co-author of Aurora. Jayesh holds a Ph.D. in CS from Stanford.
+    twitter: https://x.com/rejuvyesh
+    linkedin: https://www.linkedin.com/in/jayeshkg/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/3b2c8dc753ea95bb3e34ce4114e9431fea3cdea4.jpg
+  - name: Nikhil Shankar
+    role: Founder
+    bio: Nikhil is a co-founder and chief engineer at Silurian AI. Previously he was a software engineer at AWS SageMaker and prior to that he dropped out of his PhD in applied mathematics where he was working on problems in fluid dynamics.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/nikhil-shankar-3090131b7/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9dc04e3799ba4d8f4545296148cba73d66480079.jpg
+news:
+  - title: AI Startups Urge Congress to Preserve Access to Weather Data
+    url: https://www.riskmarketnews.com/ai-startups-urge-congress-to-preserve-access-to-weather-data/
+    date: Jul 21, 2025
+  - title: 'Startup radar: Early stage tech companies making moves in Seattle – GeekWire'
+    url: https://www.geekwire.com/2024/startup-spotlight-early-stage-tech-companies-making-moves-in-seattle/
+    date: Oct 25, 2024
+  - title: 9 startups that stood out on YC Demo Day 2 | TechCrunch
+    url: https://techcrunch.com/2024/09/26/9-startups-that-stood-out-on-yc-demo-day-2/
+    date: Sep 26, 2024
+launches:
+  - title: Silurian - Simulate the Earth
+    url: https://www.ycombinator.com/launches/Lcz-silurian-simulate-the-earth
+    date: null
+job_postings_count: 1
+meta:
+  company_id: 29661
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/264e2c359db5aaec1e0417e61bfa018c5458c3dc.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

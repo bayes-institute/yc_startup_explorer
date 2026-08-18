@@ -1,0 +1,44 @@
+slug: panta
+name: Panta
+website: https://pantainsure.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 1
+skipped: null
+error: null
+pages:
+  - url: https://pantainsure.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://pantainsure.com/faq
+    route: /faq
+    file: faq.md
+    status: success
+    images_saved: 0
+  - url: https://pantainsure.com/news/panta-raises-5-2m/
+    route: /news/panta-raises-5-2m/
+    file: news/panta-raises-5-2m.md
+    status: success
+    images_saved: 1
+  - url: https://pantainsure.com/contractor-insurance
+    route: /contractor-insurance
+    file: contractor-insurance.md
+    status: success
+    images_saved: 0
+  - url: https://pantainsure.com/big-rig-insurance
+    route: /big-rig-insurance
+    file: big-rig-insurance.md
+    status: success
+    images_saved: 0
+  - url: https://pantainsure.com/coverage-insurance
+    route: /coverage-insurance
+    file: coverage-insurance.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://pantainsure.com/panta-founders-y-combinator-temporary.jpg
+    file: 01_panta-founders-y-combinator-temporar.jpg

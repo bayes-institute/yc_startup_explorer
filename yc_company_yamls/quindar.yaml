@@ -1,0 +1,104 @@
+slug: quindar
+name: Quindar
+url: https://www.ycombinator.com/companies/quindar
+tagline: Datadog for Space
+description: "Quindar is a web app used by satellite owners to analyze, test and operate their constellation. For example, Airbus could use Quindar to operate their satellite fleet with minimal human intervention.\r\n  \r\nWe’re six former OneWeb engineers who helped build the software platform that currently operates the second largest satellite constellation in the world.\r\n \r\nThe space industry is shifting from companies launching a handful of satellites over a decade, to launching hundreds of satellites EACH in just a few years. Our SaaS platform automates mission management and for a single engineer to operate hundreds of satellites instead of the traditional model of many engineers operating a single satellite."
+batch: S22
+batch_name: Summer 2022
+status: Active
+year_founded: 2022
+team_size: 57
+location: Denver, CO
+city: Denver
+country: US
+industries:
+  - SaaS
+  - Space Exploration
+  - Satellites
+  - Aerospace
+market_industries:
+  primary: Manufacturing
+  secondary: Software
+  segment:
+    l1: Aerospace & Space Systems
+    l2: Space Infrastructure & Ground Systems
+    confidence: 0.85
+    adjacent: Manufacturing Intelligence & Software > Factory Operations & Production Monitoring
+    rationale: Web platform for satellite constellation operations and analysis. Mission operations software enabling autonomous satellite fleet management.
+tags: null
+links:
+  website: https://www.quindar.space
+  linkedin: https://www.linkedin.com/company/quindarspace
+  twitter: https://twitter.com/QuindarSpace
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Nate Hamet
+    role: Founder
+    bio: |+
+      I'm one of the co-founders and CEO of Quindar. I've worked in the space industry for almost a decade doing electrical, software, and mission design for Lockheed Martin, OneWeb, and Orbital Effects. At OneWeb I helped architect the TT&C ground system that operates the second largest satellite constellation today. I went to undergrad and grad school at the University of Michigan studying aerospace and meteorology. In my free time I love to cook, travel, and participate in sports.
+
+    twitter: https://twitter.com/NateHamet
+    linkedin: https://www.linkedin.com/in/nathanhamet/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5b9e8878237275fdc89545d82a051228d2940b55.jpg
+  - name: Sunny Bhagavathula
+    role: Founder
+    bio: I am an astrodynamicist with experience flying telecommunication and Earth-observation satellites. After grad school at Michigan, I helped architect and build two high-fidelity flight dynamics systems with an emphasis on space sustainability. I am excited about lowering the barrier to orbit and providing tools for satellite owners to be responsible users of space through Quindar. Outside of work, I love to spend time playing and watching sports, rock climbing, cycling, and hiking.
+    twitter: https://twitter.com/sunny_in_space
+    linkedin: https://www.linkedin.com/in/sandilya-sunny-bhagavathula-13780b47/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2e5353a917b85a01793b5949f7af76b9a5eea523.jpg
+  - name: David Lawrence
+    role: Founder
+    bio: Dave Lawrence studied Aerospace Engineering at Texas A&M and since then has helped design and operate satellite systems at several companies, including Boeing, Iridium, and OneWeb. He has led in-orbit commissioning and systems integration campaigns for communications and earth observations satellites. He'll bring this experience to Quindar to build a satellite operations platform that enables access to space!
+    twitter: null
+    linkedin: https://www.linkedin.com/in/david-lawrence-58663691/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/3f1dce5b72f83d9ff9c068e616032bcf08e50923.jpg
+  - name: Zach Meza
+    role: Founder
+    bio: I am a software engineer with a B.S. in Computer Science from Stanford University with a concentration in Artificial Intelligence. Since graduating in 2016 I've worked on two satellite missions to develop the programs' mission operations software from the ground up; the software I've written to is still in use to operate the satellites and orchestrate the ground systems. At Quindar I serve as Head of Software alongside my five fellow cofounders, with whom I have worked for the last six years.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/zach-meza-25a832262/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/496f0180b0b044316bff00f7ead1f64625265df5.jpg
+  - name: Shaishav Parekh
+    role: Founder
+    bio: A software engineer with a B.S. in Computer Engineering from Virginia Tech, Shai has worked as a consultant for Red Hat and gained industry experience in Finance, Insurance, O&G and Retail industries. He helped design the OneWeb satellite operations software and went on the build the scheduling software for another Earth Observation satellite operator. Outside of work he enjoys playing tennis, watching F1 and hiking.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/shaishavparekh
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1f86cda1424a89db61bfd2f9b8528a51baeaa8f2.jpg
+  - name: Matt Regan
+    role: Founder
+    bio: I'm an aerospace engineer by study and a software engineer by trade. Since entering the workforce I've worked at a myriad of satellite and space missions from defense satellites to mega-consteallation for global internet. I am particularly excited about participating in the latest space revolution and working towards lowering the barrier of space for all interested parties. Outside of work, I'll usually spend time with friends, playing soccer, or watching any Michigan game. Go Blue!
+    twitter: null
+    linkedin: https://linkedin.com/in/matthew-regan-a0a45238
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c716b4c3a4aaaad46ed0e5ad8a66ebc88b131469.jpg
+news:
+  - title: Quindar raises $18 million to scale satellite operations software
+    url: https://spacenews.com/quindar-raises-18-million-to-scale-satellite-operations-software/
+    date: Nov 19, 2025
+  - title: Booz Allen Ventures invests in space tech startup Quindar - SpaceNews
+    url: https://spacenews.com/booz-allen-ventures-invests-in-space-tech-startup-quindar/
+    date: Jul 11, 2024
+  - title: These Are 2024’s Top 50 Vertical SaaS Startups - Bain Capital Ventures | Venture forth, courageously
+    url: https://baincapitalventures.com/insight/these-are-2024s-top-50-vertical-saas-startups/
+    date: Jun 11, 2024
+  - title: Command and Control, with Nate Hamet (Quindar) - Payload
+    url: https://payloadspace.com/podcast/command-and-control-with-nate-hamet-quindar/
+    date: Mar 12, 2024
+  - title: Quindar Raises $6M Seed Extension and Partners with KSAT - Payload
+    url: https://payloadspace.com/quindar-raises-6m-seed-extension-and-partners-with-ksat/
+    date: Jan 30, 2024
+launches:
+  - title: 🛰 Quindar - Automated Satellite Operations
+    url: https://www.ycombinator.com/launches/Gk2-quindar-automated-satellite-operations
+    date: null
+job_postings_count: 14
+meta:
+  company_id: 27052
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/bab55689155fe5f27aa4e87f73ddcae81fde5f8b.png
+  primary_group_partner:
+    id: 36180
+    full_name: Harj Taggar
+    avatar_thumb_url: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/961d8c4637cf3d7d343edaf1aeab035cb12ec157.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAQC4NIECAPGTSIRXZ%2F20260809%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20260809T070912Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjELf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJHMEUCICVz6un0Toqf3PXsLf3ycxGLUW3tzbofJbUQYQ%2BRcoRVAiEA0oUE1SsVjP04e69LY1FhkPayuTzq1zpmeK6GQPefp%2Bcq7gMIgP%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgwwMDYyMDE4MTEwNzIiDHor81MrfYOLbr1U0irCA3kehlRFqVuKAU0RmR8tDV0cj6%2FHfvByUjQq0r%2Brt33qvEWWH0GU1ZBphOUoNVWGF6h8xzJ0KnOadOfgzJNi27eAWD0uw9eUm9jVKxUhfMHde%2FA83llNmidcDiow2%2B8QgYFG50umgoRqUEvmSPKwz8bsqRx3f3ywThxYVY6TuyRZJgk0VFNAfOZSiodbxayKYF%2F7ydSfs7z8XWJtNfrvTD2O%2BIENIkIJ1FKm9Mz5g9nig92ke2P%2B%2Fn%2FXVOlgxegkoxFEdfq%2BUIHM49ZkIRTROyHQPAVFWFJY6%2Fvc%2Fk8frw2%2B8NHhXDmudgMe6zmuE2euiC9yaaM8i37U8fHQS8lbxdhbbYFqI8HRRhcBEa%2B5s7PUM%2F2%2F64ZL8Hcb6i6FnKWVDIO%2F4l07FzvGNS9NlTFnIR7Z0bUa5sq62PGLNjRWoo5LVhquHlJdzs838z5k8Cm%2FvfSgqK%2F7eb8xj3FmzDNQyBswp6RF3s2jRdqkAPgQd6suLilxUYCw8sxuZD5z4qi%2F8hyI2uqsJQGIPAn5bQ9KpjY%2FP10c0QRhAoCKRWctRgGaY%2BVZ7tvA3GR2NO2hTDeXIOjnlSePXC0lyQAaARc5dtwplzCEzeDTBjqlAXQpZBOEjmniR1H7HmmDXakTWsdlywgrZbQJ%2BzLArkH7BZviy6BIXNNL9%2BM6lYN4xFHfgWLhbK3ctYrtfEx%2FBpuUb9zJhBbmOOC1R7YyqwUv0xa4LRlmOjcvy1cG2gEab%2BEaNuTbe25uLm6DjTyHlQ0s4RS83658uey0OdpNtjk2dWWOydUveiYKHMcVNLMlXcWTnfghKO1RY5%2FMG0PW9BTLmWgv%2Bg%3D%3D&X-Amz-SignedHeaders=host&X-Amz-Signature=3caae12a2a784bdce8eb0ecb4fa2ba16b6ce173dd74721ec7037f69529f752b8
+    url: https://www.ycombinator.com/people/harj-taggar
+  scraped_at: '2026-08-09'

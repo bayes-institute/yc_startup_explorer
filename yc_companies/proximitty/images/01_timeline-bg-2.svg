@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 776" preserveAspectRatio="xMidYMid slice" fill="none">
+  <defs>
+    <linearGradient id="t2" x1="1" y1="0" x2="0" y2="0.6">
+      <stop offset="0%" stop-color="#f4f3ed" />
+      <stop offset="50%" stop-color="#faf9f6" />
+      <stop offset="100%" stop-color="#ecebe4" />
+    </linearGradient>
+  </defs>
+  <rect width="1440" height="776" fill="url(#t2)" />
+  <ellipse cx="400" cy="500" rx="280" ry="200" fill="#e5e4dd" opacity="0.4" />
+</svg>

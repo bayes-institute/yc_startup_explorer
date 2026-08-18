@@ -1,0 +1,58 @@
+slug: lilac
+name: Lilac
+website: https://getlilac.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://getlilac.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://docs.getlilac.com/inference/pricing
+    route: /inference/pricing
+    file: inference/pricing.md
+    status: success
+    images_saved: 0
+  - url: https://docs.getlilac.com/dedicated-gpus/overview
+    route: /dedicated-gpus/overview
+    file: dedicated-gpus/overview.md
+    status: success
+    images_saved: 0
+  - url: https://getlilac.com/dedicated-gpus
+    route: /dedicated-gpus
+    file: dedicated-gpus.md
+    status: success
+    images_saved: 0
+  - url: https://getlilac.com/models
+    route: /models
+    file: models.md
+    status: success
+    images_saved: 0
+  - url: https://getlilac.com/subscriptions
+    route: /subscriptions
+    file: subscriptions.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://getlilac.com/textures/hero-texture-canvas.jpg
+    file: 01_hero-texture-canvas.jpg
+  - url: https://getlilac.com/partners/moonshot-ai.svg
+    file: 02_moonshot-ai.svg
+  - url: https://getlilac.com/partners/moonshot-ai.svg
+    file: 03_moonshot-ai.svg
+  - url: https://getlilac.com/partners/nano-gpt.png
+    file: 04_nano-gpt.png
+  - url: https://getlilac.com/partners/nano-gpt.png
+    file: 05_nano-gpt.png
+  - url: https://getlilac.com/partners/channel3.svg
+    file: 06_channel3.svg
+  - url: https://getlilac.com/partners/channel3.svg
+    file: 07_channel3.svg
+  - url: https://getlilac.com/partners/linum.svg
+    file: 08_linum.svg

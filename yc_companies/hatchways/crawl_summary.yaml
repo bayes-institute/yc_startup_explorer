@@ -1,0 +1,56 @@
+slug: hatchways
+name: Hatchways
+website: http://www.hatchways.io
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://www.hatchways.io
+    route: /
+    file: index.md
+    status: success
+    images_saved: 7
+  - url: https://www.hatchways.io/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 1
+  - url: https://www.hatchways.io/#how
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.hatchways.io/blog/how-to-prevent-chatgpt-cheating
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.hatchways.io/blog/"
+  - url: https://hatchways.io/#how
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.hatchways.io/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/6226918b6fde351e136e0d04/622c34f4f155f1822fd4a22e_litho-texture-pattern.png
+    file: 01_622c34f4f155f1822fd4a22e_litho-textu.png
+  - url: https://cdn.prod.website-files.com/6226918b6fde351e136e0d04/622c34f4f155f1822fd4a22e_litho-texture-pattern.png
+    file: 02_622c34f4f155f1822fd4a22e_litho-textu.png
+  - url: https://cdn.prod.website-files.com/6226918b6fde351e136e0d04/622c34f4f155f1822fd4a22e_litho-texture-pattern.png
+    file: 03_622c34f4f155f1822fd4a22e_litho-textu.png
+  - url: https://cdn.prod.website-files.com/6226918b6fde351e136e0d04/64063766d5ce667720d86248_HEADER%20IMG.png
+    file: 04_64063766d5ce667720d86248_HEADER_20IM.png
+  - url: https://cdn.prod.website-files.com/6226a44a84203974f58a3caa/642ef82027761a1d4cec00aa_acuitymd_1620251492.png
+    file: 05_642ef82027761a1d4cec00aa_acuitymd_16.png
+  - url: https://cdn.prod.website-files.com/6226a44a84203974f58a3caa/649cdd1d62c1c2df9aaceb63_liblab.svg
+    file: 06_649cdd1d62c1c2df9aaceb63_liblab.svg
+  - url: https://cdn.prod.website-files.com/6226a44a84203974f58a3caa/642ed68f204eb866a94ceec6_plaid-logo-horizontal-RGB.png
+    file: 07_642ed68f204eb866a94ceec6_plaid-logo-.png
+  - url: https://cdn.prod.website-files.com/6226918b6fde351e136e0d04/6425eee079023cfc75fa609f_chevron.svg
+    file: 08_6425eee079023cfc75fa609f_chevron.svg

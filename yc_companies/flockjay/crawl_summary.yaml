@@ -1,0 +1,42 @@
+slug: flockjay
+name: Flockjay
+website: https://flockjay.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://flockjay.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://flockjay.com/use-cases/sales-coaching-platform
+    route: /use-cases/sales-coaching-platform
+    file: use-cases/sales-coaching-platform.md
+    status: success
+    images_saved: 0
+  - url: https://flockjay.com/use-cases/sales-elevation-platform
+    route: /use-cases/sales-elevation-platform
+    file: use-cases/sales-elevation-platform.md
+    status: success
+    images_saved: 0
+  - url: https://flockjay.com/use-cases/sales-learning-platform
+    route: /use-cases/sales-learning-platform
+    file: use-cases/sales-learning-platform.md
+    status: success
+    images_saved: 0
+  - url: https://flockjay.com/use-cases/capture
+    route: /use-cases/capture
+    file: use-cases/capture.md
+    status: success
+    images_saved: 0
+  - url: https://flockjay.com/use-cases/structure
+    route: /use-cases/structure
+    file: use-cases/structure.md
+    status: success
+    images_saved: 0
+images: []

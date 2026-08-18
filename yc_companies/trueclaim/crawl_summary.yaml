@@ -1,0 +1,57 @@
+slug: trueclaim
+name: TrueClaim
+website: https://www.trytrueclaim.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.trytrueclaim.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.trytrueclaim.com/about-us
+    route: /about-us
+    file: about-us.md
+    status: success
+    images_saved: 0
+  - url: https://www.trytrueclaim.com/resources
+    route: /resources
+    file: resources.md
+    status: success
+    images_saved: 0
+  - url: https://www.trytrueclaim.com/post/cutting-costs-with-clarity-how-transparent-pbms-are-changing-the-game-for-good
+    route: /post/cutting-costs-with-clarity-how-transparent-pbms-are-changing-the-game-for-good
+    file: post/cutting-costs-with-clarity-how-transparent-pbms-are-changing-the-game-for-good.md
+    status: success
+    images_saved: 0
+  - url: https://provider.trytrueclaim.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://app.trytrueclaim.com/
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://app.trytrueclaim.com/\""
+images:
+  - url: https://cdn.prod.website-files.com/6870021f10cb5579739f03a5/689fa5e6b42a6caf1d24f4fa_2148500053.jpg
+    file: 01_689fa5e6b42a6caf1d24f4fa_2148500053.jpg
+  - url: https://cdn.prod.website-files.com/6870021f10cb5579739f03a5/689fa7ffbcabf2b7cd1a4aa2_1875.jpg
+    file: 02_689fa7ffbcabf2b7cd1a4aa2_1875.jpg
+  - url: https://cdn.prod.website-files.com/6870021f10cb5579739f03a5/689fa7531b08be9092da1c26_30562.jpg
+    file: 03_689fa7531b08be9092da1c26_30562.jpg
+  - url: https://cdn.prod.website-files.com/6870021f10cb5579739f03a5/689fa77038cefd0728adbcbe_2148647798.jpg
+    file: 04_689fa77038cefd0728adbcbe_2148647798.jpg
+  - url: https://cdn.prod.website-files.com/6870021f10cb5579739f03a5/689fa6ed44d61b4a74c3ce87_225053.jpg
+    file: 05_689fa6ed44d61b4a74c3ce87_225053.jpg
+  - url: >-
+      https://cdn.prod.website-files.com/6870021f10cb5579739f03a5/689fa7bc110447b80bcfca8e_getty-images-jBVg5-rwQUw-unsplash.jpg
+    file: 06_689fa7bc110447b80bcfca8e_getty-image.jpg
+  - url: https://cdn.prod.website-files.com/6870021f10cb5579739f03a5/687008ed0cf8b885a669d02b_Group-633120.svg
+    file: 07_687008ed0cf8b885a669d02b_Group-63312.svg
+  - url: https://cdn.prod.website-files.com/6870021f10cb5579739f03a5/687008ed0cf8b885a669d02b_Group-633120.svg
+    file: 08_687008ed0cf8b885a669d02b_Group-63312.svg

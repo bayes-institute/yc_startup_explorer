@@ -1,0 +1,58 @@
+slug: psylaris
+name: Psylaris
+website: https://www.psylaris.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.psylaris.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://psylaris.com/producten/psylaris-care/
+    route: /producten/psylaris-care/
+    file: producten/psylaris-care.md
+    status: success
+    images_saved: 0
+  - url: https://psylaris.com/producten/psylaris-relax/
+    route: /producten/psylaris-relax/
+    file: producten/psylaris-relax.md
+    status: success
+    images_saved: 0
+  - url: https://psylaris.com/producten/emdr-remote/
+    route: /producten/emdr-remote/
+    file: producten/emdr-remote.md
+    status: success
+    images_saved: 0
+  - url: https://psylaris.com/faq/
+    route: /faq/
+    file: faq.md
+    status: success
+    images_saved: 0
+  - url: https://psylaris.com/#producten
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://psylaris.com/wp-content/uploads/2026/02/DUIZENDDINGEN_PSYLARIS_LR-277-2-1024x683.jpg
+    file: 01_DUIZENDDINGEN_PSYLARIS_LR-277-2-1024.jpg
+  - url: https://psylaris.com/wp-content/uploads/2026/02/DUIZENDDINGEN_PSYLARIS_LR-438-2-1024x683.jpg
+    file: 02_DUIZENDDINGEN_PSYLARIS_LR-438-2-1024.jpg
+  - url: https://psylaris.com/wp-content/uploads/2026/07/Copy-of-Sequence-01.00_55_56_08.Still021-enhance-2.4x-1024x576.jpg
+    file: 03_Copy-of-Sequence-01_00_55_56_08_Stil.jpg
+  - url: https://psylaris.com/wp-content/uploads/2026/07/Copy-of-Strand-enhance-2.4x-1024x576.jpg
+    file: 04_Copy-of-Strand-enhance-2_4x-1024x576.jpg
+  - url: https://psylaris.com/wp-content/uploads/2026/07/Autorijden-1024x576.png
+    file: 05_Autorijden-1024x576.png
+  - url: https://psylaris.com/wp-content/uploads/2026/07/Restaurant-Bediening-01-1024x576.png
+    file: 06_Restaurant-Bediening-01-1024x576.png
+  - url: https://psylaris.com/wp-content/uploads/2026/07/afbeelding-11-1024x571.png
+    file: 07_afbeelding-11-1024x571.png
+  - url: https://psylaris.com/wp-content/uploads/2026/02/DUIZENDDINGEN_PSYLARIS_LR-364-1-1024x683.jpg
+    file: 08_DUIZENDDINGEN_PSYLARIS_LR-364-1-1024.jpg

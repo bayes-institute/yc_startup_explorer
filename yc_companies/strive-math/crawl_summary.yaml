@@ -1,0 +1,58 @@
+slug: strive-math
+name: Strive Math
+website: https://www.strivemath.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.strivemath.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.strivemath.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.strivemath.com/courses/coding
+    route: /courses/coding
+    file: courses/coding.md
+    status: success
+    images_saved: 0
+  - url: https://www.strivemath.com/courses/math
+    route: /courses/math
+    file: courses/math.md
+    status: success
+    images_saved: 0
+  - url: https://www.strivemath.com/?show_form=true&plan=navbar
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.strivemath.com/courses/ai-coding
+    route: /courses/ai-coding
+    file: courses/ai-coding.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.strivemath.com/_next/static/media/bg.b5f6a84f.svg
+    file: 01_bg_b5f6a84f.svg
+  - url: https://www.strivemath.com/_next/static/media/arrow-up.f8420237.png
+    file: 02_arrow-up_f8420237.png
+  - url: https://www.strivemath.com/_next/static/media/circles.7e36ccbd.svg
+    file: 03_circles_7e36ccbd.svg
+  - url: https://www.strivemath.com/_next/static/media/curriculum-icon-2.f8c23799.svg
+    file: 04_curriculum-icon-2_f8c23799.svg
+  - url: https://www.strivemath.com/_next/static/media/curriculum-icon-1.f5310efa.svg
+    file: 05_curriculum-icon-1_f5310efa.svg
+  - url: https://www.strivemath.com/_next/static/media/curriculum-icon-3.0e24d5a9.svg
+    file: 06_curriculum-icon-3_0e24d5a9.svg
+  - url: https://www.strivemath.com/_next/static/media/curriculum-icon-4.892fc785.svg
+    file: 07_curriculum-icon-4_892fc785.svg
+  - url: https://www.strivemath.com/_next/static/media/circle-orange.442e85e9.svg
+    file: 08_circle-orange_442e85e9.svg

@@ -1,0 +1,56 @@
+slug: guggy
+name: Guggy
+url: https://www.ycombinator.com/companies/guggy
+tagline: Guggy is building the messaging app of the future with real time,…
+description: "Guggy developed two innovative communication and creation products that reached global audiences. The Guggy API was a high-scale contextual messaging engine that analyzed text messages—including slang and short conversational fragments—to understand their meaning and automatically generate matching GIF responses. It combined a custom NLP engine, a relevance-matching system, and a real-time GIF regeneration pipeline, and was integrated into leading messaging platforms such as Facebook Messenger, Viber, Kik, Telegram, Slack, and major Asian chat apps, serving millions of requests per day.\r\n\r\nGuggy also created Bits, a short-form video creation app designed for actors, comedians, and everyday creators to craft original comedic scenes with ease. Bits provided intuitive but powerful tools for scripting, timing, character changes, audio control, and scene composition, enabling fast, high-quality creative expression. The app attracted tens of thousands of creators and was featured in Fast Company for its innovative approach to mobile video creation."
+batch: S17
+batch_name: Summer 2017
+status: Inactive
+year_founded: null
+team_size: 2
+location: Tel Aviv-Yafo, Israel
+city: Tel Aviv-Yafo
+country: IL
+industries:
+  - Messaging
+  - NLP
+market_industries:
+  primary: AI
+  secondary: Consumer Services
+  segment:
+    l1: Personal AI
+    l2: Relate & Belong
+    l3: Social, Companionship & Communication
+    confidence: 0.65
+    adjacent: Personal AI > Create & Produce > Personal Creation & Productivity
+    rationale: Guggy built an AI-powered messaging app with real-time creation features for consumer communication, reaching global audiences through contextual messaging and content generation in social contexts.
+tags: null
+links:
+  website: https://guggy.com
+  linkedin: null
+  twitter: null
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/guggy
+  github: null
+founders:
+  - name: Rotem Yakir
+    role: Founder/CEO/CTO
+    bio: |
+      Golfer, hands-on tech 3x entrepreneur. YC S17 Alumni with over 19 years of experience building APIs, enterprise platforms, web/mobile and blockchain products. My products reach over 100M users and processed over $100M in transactions. Read more at https://rotemyakir.com
+    twitter: https://twitter.com/yakirrotem
+    linkedin: https://www.linkedin.com/in/rotemyakir/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/bbd5aadc2d09acee543fd8b17c563867a4731b73.jpg
+  - name: Shahar Yakir
+    role: Founder/CTO
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/shahar-yakir-1895a13
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/56ac22fa7a40e52aead95df07d10da350cc97434.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 1679
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/fa28fb445c63a9acb4446010160b71d264986514.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

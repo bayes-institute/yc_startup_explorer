@@ -1,0 +1,58 @@
+slug: openvector
+name: OpenVector
+website: https://openvector.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://openvector.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://openvector.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://openvector.com/how-it-works
+    route: /how-it-works
+    file: how-it-works.md
+    status: success
+    images_saved: 0
+  - url: https://openvector.com/integrations
+    route: /integrations
+    file: integrations.md
+    status: success
+    images_saved: 0
+  - url: https://openvector.com/research
+    route: /research
+    file: research.md
+    status: success
+    images_saved: 0
+  - url: https://openvector.com/order
+    route: /order
+    file: order.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://openvector.com/assets/posters/assembly-line.webp
+    file: 01_assembly-line.webp
+  - url: https://openvector.com/assets/posters/assembly-line.webp
+    file: 02_assembly-line.webp
+  - url: https://openvector.com/assets/posters/floor-entry.webp
+    file: 03_floor-entry.webp
+  - url: https://openvector.com/assets/posters/member-gate.webp
+    file: 04_member-gate.webp
+  - url: https://openvector.com/assets/posters/clean-room.webp
+    file: 05_clean-room.webp
+  - url: https://openvector.com/assets/posters/main-lobby.webp
+    file: 06_main-lobby.webp
+  - url: https://openvector.com/assets/posters/qc-station.webp
+    file: 07_qc-station.webp
+  - url: https://openvector.com/logos/mindbody.svg
+    file: 08_mindbody.svg

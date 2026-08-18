@@ -1,0 +1,58 @@
+slug: fira
+name: Fira
+website: https://firaresearch.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://firaresearch.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://firaresearch.com/mcp
+    route: /mcp
+    file: mcp.md
+    status: success
+    images_saved: 8
+  - url: https://firaresearch.com/share/chat/batv7w-ttxu4w-t0rehp
+    route: /share/chat/batv7w-ttxu4w-t0rehp
+    file: share/chat/batv7w-ttxu4w-t0rehp.md
+    status: success
+    images_saved: 0
+  - url: https://firaresearch.com/share/chat/hzxh3i-brbn2i-sdp1s6
+    route: /share/chat/hzxh3i-brbn2i-sdp1s6
+    file: share/chat/hzxh3i-brbn2i-sdp1s6.md
+    status: success
+    images_saved: 0
+  - url: https://firaresearch.com/share/chat/c9v3f9-ayw087-jiindy
+    route: /share/chat/c9v3f9-ayw087-jiindy
+    file: share/chat/c9v3f9-ayw087-jiindy.md
+    status: success
+    images_saved: 0
+  - url: https://status.firaresearch.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://firaresearch.com/_next/static/media/excel-logo.20d8b389.svg
+    file: 01_excel-logo_20d8b389.svg
+  - url: https://firaresearch.com/_next/static/media/claude-logo.27141cd7.svg
+    file: 02_claude-logo_27141cd7.svg
+  - url: https://firaresearch.com/_next/static/media/sec-logo.c0b5c374.png
+    file: 03_sec-logo_c0b5c374.png
+  - url: https://firaresearch.com/_next/static/media/feature-agents.d4b68163.svg
+    file: 04_feature-agents_d4b68163.svg
+  - url: https://firaresearch.com/_next/static/media/hero.62522a49.svg
+    file: 05_hero_62522a49.svg
+  - url: https://firaresearch.com/_next/static/media/chatgpt-logo.a67e716f.svg
+    file: 06_chatgpt-logo_a67e716f.svg
+  - url: https://firaresearch.com/_next/static/media/copilot-logo.a27fa52a.svg
+    file: 07_copilot-logo_a27fa52a.svg
+  - url: https://firaresearch.com/_next/static/media/claude-for-excel-logo.aee3008d.svg
+    file: 08_claude-for-excel-logo_aee3008d.svg

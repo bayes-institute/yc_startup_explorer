@@ -1,0 +1,58 @@
+slug: geostar
+name: Geostar
+website: https://www.geostar.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.geostar.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.geostar.ai/solutions/agencies
+    route: /solutions/agencies
+    file: solutions/agencies.md
+    status: success
+    images_saved: 0
+  - url: https://www.geostar.ai/ecom/pet-products
+    route: /ecom/pet-products
+    file: ecom/pet-products.md
+    status: success
+    images_saved: 0
+  - url: https://www.geostar.ai/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.geostar.ai/solutions/law-firms
+    route: /solutions/law-firms
+    file: solutions/law-firms.md
+    status: success
+    images_saved: 0
+  - url: https://www.geostar.ai/solutions/dental-practices
+    route: /solutions/dental-practices
+    file: solutions/dental-practices.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.geostar.ai/images/llm-logos/parallel/chatgpt-badge.svg
+    file: 01_chatgpt-badge.svg
+  - url: https://www.geostar.ai/images/llm-logos/parallel/gemini-badge.svg
+    file: 02_gemini-badge.svg
+  - url: https://www.geostar.ai/images/llm-logos/parallel/google-ai-overviews-badge.svg
+    file: 03_google-ai-overviews-badge.svg
+  - url: https://www.geostar.ai/images/llm-logos/parallel/claude-badge.svg
+    file: 04_claude-badge.svg
+  - url: https://www.geostar.ai/images/llm-logos/parallel/perplexity-badge.svg
+    file: 05_perplexity-badge.svg
+  - url: https://www.geostar.ai/images/ecom/logos/kimandono-greyscale.webp
+    file: 06_kimandono-greyscale.webp
+  - url: https://www.geostar.ai/images/ecom/logos/the-relief-products-greyscale.webp
+    file: 07_the-relief-products-greyscale.webp
+  - url: https://www.geostar.ai/images/ecom/logos/shop-indoor-golf-greyscale.webp
+    file: 08_shop-indoor-golf-greyscale.webp

@@ -1,0 +1,33 @@
+slug: rowboat-labs
+name: Rowboat Labs
+website: https://www.rowboatlabs.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 2
+pages_failed: 1
+images_downloaded: 4
+skipped: null
+error: null
+pages:
+  - url: https://www.rowboatlabs.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 4
+  - url: https://www.rowboatlabs.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://docs.rowboatlabs.com/
+    status: failed
+    error: "page.goto: net::ERR_NAME_NOT_RESOLVED at https://docs.rowboatlabs.com/\nCall log:\n\e[2m  - navigating "
+images:
+  - url: https://www.rowboatlabs.com/assets/rb-logo-light-CHMG8JYw.png
+    file: 01_rb-logo-light-CHMG8JYw.png
+  - url: https://www.rowboatlabs.com/assets/demo-user-CCokUoIO.jpg
+    file: 02_demo-user-CCokUoIO.jpg
+  - url: https://www.rowboatlabs.com/assets/demo-preview-BcrrccY5.gif
+    file: 03_demo-preview-BcrrccY5.gif
+  - url: https://www.rowboatlabs.com/assets/cta-mascot-BxhUsziB.png
+    file: 04_cta-mascot-BxhUsziB.png

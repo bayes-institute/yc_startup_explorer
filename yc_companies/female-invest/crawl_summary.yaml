@@ -1,0 +1,61 @@
+slug: female-invest
+name: Female Invest
+website: https://www.femaleinvest.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.femaleinvest.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.femaleinvest.com/events/how-to-start-investing-in-2026
+    route: /events/how-to-start-investing-in-2026
+    file: events/how-to-start-investing-in-2026.md
+    status: success
+    images_saved: 8
+  - url: https://www.femaleinvest.com/faq
+    route: /faq
+    file: faq.md
+    status: success
+    images_saved: 0
+  - url: https://www.femaleinvest.com/events/how-to-talk-money-with-your-partner
+    route: /events/how-to-talk-money-with-your-partner
+    file: events/how-to-talk-money-with-your-partner.md
+    status: success
+    images_saved: 0
+  - url: >-
+      https://app.femaleinvest.com/checkout?source=https%3A%2F%2Fwww.femaleinvest.com%2Fevents%2Fhow-to-start-investing-in-2026&auid=dbebf9c2-ed0d-4e55-bce3-78c917b0665b
+    route: /checkout
+    file: checkout.md
+    status: success
+    images_saved: 0
+  - url: >-
+      https://checkout.femaleinvest.com/?slug=free-trial&source=https%3A%2F%2Fwww.femaleinvest.com%2Ffaq&auid=dbebf9c2-ed0d-4e55-bce3-78c917b0665b
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/637d063c1e970c59971b1066/63cfc9b731fcb02ba422e6ca_gb.svg
+    file: 01_63cfc9b731fcb02ba422e6ca_gb.svg
+  - url: >-
+      https://cdn.prod.website-files.com/637d063c1e970c59971b1066/63862421039ba1f5bc9fefc2_female-invest-logo-light-primary-container.svg
+    file: 02_63862421039ba1f5bc9fefc2_female-inve.svg
+  - url: https://cdn.prod.website-files.com/637d063c1e970c59971b1066/6380c281f200117b4e0f78d3_female-invest-logo.svg
+    file: 03_6380c281f200117b4e0f78d3_female-inve.svg
+  - url: https://cdn.prod.website-files.com/637d063c1e970c59971b1066/65e7392ae391ada9bd6e83c6_pink%20calendar.svg
+    file: 04_65e7392ae391ada9bd6e83c6_pink_20cale.svg
+  - url: https://cdn.prod.website-files.com/637d063c1e970c59971b1066/65e7392ae391ada9bd6e83c6_pink%20calendar.svg
+    file: 05_65e7392ae391ada9bd6e83c6_pink_20cale.svg
+  - url: https://cdn.prod.website-files.com/637d063c1e970c59971b1066/65e7392ae391ada9bd6e83c6_pink%20calendar.svg
+    file: 06_65e7392ae391ada9bd6e83c6_pink_20cale.svg
+  - url: https://cdn.prod.website-files.com/637d063c1e970c59971b1066/65e7392ae391ada9bd6e83c6_pink%20calendar.svg
+    file: 07_65e7392ae391ada9bd6e83c6_pink_20cale.svg
+  - url: https://cdn.prod.website-files.com/637d063c1e970c59971b1066/65e7392ae391ada9bd6e83c6_pink%20calendar.svg
+    file: 08_65e7392ae391ada9bd6e83c6_pink_20cale.svg

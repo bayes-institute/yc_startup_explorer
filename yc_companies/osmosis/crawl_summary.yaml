@@ -1,0 +1,58 @@
+slug: osmosis
+name: Osmosis
+website: https://osmosis.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://osmosis.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://osmosis.ai/platform
+    route: /platform
+    file: platform.md
+    status: success
+    images_saved: 0
+  - url: https://osmosis.ai/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://osmosis.ai/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://osmosis.ai/blogs/teach-ai-agents-how-to-learn-in-real-time
+    route: /blogs/teach-ai-agents-how-to-learn-in-real-time
+    file: blogs/teach-ai-agents-how-to-learn-in-real-time.md
+    status: success
+    images_saved: 0
+  - url: https://trust.osmosis.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/68e57e4c53b55278417c1e17/68e57e4c53b55278417c1e22_PlaceholderLogo.webp
+    file: 01_68e57e4c53b55278417c1e22_Placeholder.webp
+  - url: https://cdn.prod.website-files.com/68e57e4c53b55278417c1e17/68e57e4c53b55278417c1e22_PlaceholderLogo.webp
+    file: 02_68e57e4c53b55278417c1e22_Placeholder.webp
+  - url: https://cdn.prod.website-files.com/68e57e4c53b55278417c1e17/68e57e4c53b55278417c1e22_PlaceholderLogo.webp
+    file: 03_68e57e4c53b55278417c1e22_Placeholder.webp
+  - url: https://cdn.prod.website-files.com/68e57e4c53b55278417c1e17/68e57e4c53b55278417c1e96_DetailsV201.webp
+    file: 04_68e57e4c53b55278417c1e96_DetailsV201.webp
+  - url: https://cdn.prod.website-files.com/68e57e4c53b55278417c1e17/68e57e4c53b55278417c1e94_DetailsV202.webp
+    file: 05_68e57e4c53b55278417c1e94_DetailsV202.webp
+  - url: https://cdn.prod.website-files.com/68e57e4c53b55278417c1e17/68e57e4c53b55278417c1e95_DetailsV203.webp
+    file: 06_68e57e4c53b55278417c1e95_DetailsV203.webp
+  - url: https://cdn.prod.website-files.com/68e57e4c53b55278417c1e17/68e57e4c53b55278417c1e64_UseCase1.png
+    file: 07_68e57e4c53b55278417c1e64_UseCase1.png
+  - url: https://cdn.prod.website-files.com/68e57e4c53b55278417c1e17/68e57e4c53b55278417c1e97_UseCases2.webp
+    file: 08_68e57e4c53b55278417c1e97_UseCases2.webp

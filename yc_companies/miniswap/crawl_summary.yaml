@@ -1,0 +1,58 @@
+slug: miniswap
+name: Miniswap
+website: https://miniswap.gg/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://miniswap.gg/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://miniswap.gg/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://miniswap.gg/us
+    route: /us
+    file: us.md
+    status: success
+    images_saved: 0
+  - url: https://miniswap.gg/chats
+    route: /chats
+    file: chats.md
+    status: success
+    images_saved: 0
+  - url: https://miniswap.gg/orders
+    route: /orders
+    file: orders.md
+    status: success
+    images_saved: 0
+  - url: https://miniswap.gg/wishlist
+    route: /wishlist
+    file: wishlist.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://miniswap.gg/assets/svg/heart.svg
+    file: 01_heart.svg
+  - url: https://miniswap.gg/assets/svg/heart-filled.svg
+    file: 02_heart-filled.svg
+  - url: https://miniswap.gg/assets/svg/heart.svg
+    file: 03_heart.svg
+  - url: https://miniswap.gg/assets/svg/heart-filled.svg
+    file: 04_heart-filled.svg
+  - url: https://miniswap.gg/assets/svg/heart.svg
+    file: 05_heart.svg
+  - url: https://miniswap.gg/assets/svg/heart-filled.svg
+    file: 06_heart-filled.svg
+  - url: https://miniswap.gg/assets/svg/heart.svg
+    file: 07_heart.svg
+  - url: https://miniswap.gg/assets/svg/heart-filled.svg
+    file: 08_heart-filled.svg

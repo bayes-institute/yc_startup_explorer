@@ -1,0 +1,59 @@
+slug: zaymo
+name: Zaymo
+website: https://zaymo.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://zaymo.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.zaymo.com/case-studies
+    route: /case-studies
+    file: case-studies.md
+    status: success
+    images_saved: 0
+  - url: >-
+      https://www.zaymo.com/case-studies/buoy-receives-a-52-reduction-in-churn-by-allowing-customers-to-edit-their-subscription-in-email
+    route: /case-studies/buoy-receives-a-52-reduction-in-churn-by-allowing-customers-to-edit-their-subscription-in-email
+    file: case-studies/buoy-receives-a-52-reduction-in-churn-by-allowing-customers-to-edit-their-subscription-in-email.md
+    status: success
+    images_saved: 0
+  - url: https://www.zaymo.com/case-studies/mymedic-producthighlight-case-study
+    route: /case-studies/mymedic-producthighlight-case-study
+    file: case-studies/mymedic-producthighlight-case-study.md
+    status: success
+    images_saved: 0
+  - url: https://www.zaymo.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.zaymo.com/demo
+    route: /demo
+    file: demo.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.zaymo.com/animations/subportal-first-frame-sm.webp
+    file: 01_subportal-first-frame-sm.webp
+  - url: https://www.zaymo.com/case-studies/thumbnails/yocto.webp
+    file: 02_yocto.webp
+  - url: https://www.zaymo.com/case-studies/thumbnails/fatty15.webp
+    file: 03_fatty15.webp
+  - url: https://www.zaymo.com/case-studies/thumbnails/just-ingredients.webp
+    file: 04_just-ingredients.webp
+  - url: https://www.zaymo.com/_astro/Dr%20Squach.DMOL8bgS.webp
+    file: 05_Dr_20Squach_DMOL8bgS.webp
+  - url: https://www.zaymo.com/_astro/Harrys.sSlo_9zn.webp
+    file: 06_Harrys_sSlo_9zn.webp
+  - url: https://www.zaymo.com/_astro/Gruns.BBCgXdeJ.webp
+    file: 07_Gruns_BBCgXdeJ.webp
+  - url: https://www.zaymo.com/_astro/True%20Classic.ByMcmnsI.webp
+    file: 08_True_20Classic_ByMcmnsI.webp

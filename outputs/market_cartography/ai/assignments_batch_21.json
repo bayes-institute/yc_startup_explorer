@@ -1,0 +1,722 @@
+[
+  {
+    "slug": "phonely",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Customer Support & Success",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Build & Orchestrate > Voice & Speech Infrastructure",
+    "rationale": "Phonely creates an AI vocal twin from call recordings to handle inbound customer support calls, competing directly with contact-center AI platforms. The buyer is a customer support or operations leader, not an AI engineer or industry specialist."
+  },
+  {
+    "slug": "phonic",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Search, Research & Analytics",
+    "confidence": 0.65,
+    "adjacent": "Enabling AI > Data & Context > Data Acquisition & Labeling",
+    "rationale": "Phonic collects and analyzes voice and video feedback for qualitative research, functioning as an AI-powered research tool for any organization. With minimal public description the confidence is limited, but the research-tool framing best fits enterprise search and analytics rather than a data-labeling infrastructure play."
+  },
+  {
+    "slug": "photonium",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Materials & Scientific Engineering",
+    "confidence": 0.72,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Manufacturing, Quality & Maintenance",
+    "rationale": "Photonium automates optical system design across AR/VR, quantum, LiDAR, chip-fab metrology, and photonics — highly specialized scientific engineering that maps to the Materials & Scientific Engineering segment. The buyer is an optics engineer, not a generic functional leader."
+  },
+  {
+    "slug": "photoroom",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Content, Design & Media Production",
+    "confidence": 0.72,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Retail & E-commerce Operations",
+    "rationale": "Photoroom provides AI-powered photo editing (background removal, image composition) for entrepreneurs and small businesses across industries, making it a general-purpose content/design tool. It is sold to a broad business audience rather than to a specific retail or e-commerce workflow."
+  },
+  {
+    "slug": "physical-turing",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Acquisition & Labeling",
+    "confidence": 0.72,
+    "adjacent": "Enabling AI > Deploy & Control > Evaluation, Observability & FinOps",
+    "rationale": "Physical Turing deploys humanoids in real environments to capture failure data for benchmarking and post-training, selling to robot makers and model companies. The core product is real-world data collection and labeling for physical AI training pipelines."
+  },
+  {
+    "slug": "pibit-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Insurance Distribution & Operations",
+    "confidence": 0.90,
+    "adjacent": "Vertical Intelligence > Financial Services & Insurance > Banking, Lending, Payments & Investing",
+    "rationale": "Pibit.ai's CURE platform automates commercial insurance underwriting — intake, triage, data enrichment, and risk decisioning — for carriers and MGAs. This is squarely insurance underwriting and operations."
+  },
+  {
+    "slug": "pickle-2",
+    "l1": "Personal AI",
+    "l2": "Assist & Discover",
+    "l3": "Personal Assistants & Search",
+    "confidence": 0.72,
+    "adjacent": "Personal AI > Create & Produce > Personal Creation & Productivity",
+    "rationale": "Pickle is a personal memory-based operating system that continuously learns an individual's real-world context, preferences, and intent through AR glasses and a chat app. The product is adopted and experienced by individual consumers or prosumers, not purchased as an enterprise tool."
+  },
+  {
+    "slug": "picnicai",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Clinical Care, Diagnostics & Documentation",
+    "confidence": 0.65,
+    "adjacent": "Vertical Intelligence > Life Sciences > Labs, Trials & Biomanufacturing",
+    "rationale": "PicnicAI spans two products: PicnicHealth (AI tools helping patients navigate fragmented care across doctors) and PicnicResearch (AI agents for clinical research). The patient-navigation product is the named flagship and sits within clinical care delivery, though the research arm has a life-sciences adjacency."
+  },
+  {
+    "slug": "pier",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.82,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Pier provides an API for launching compliant credit products — handling origination, underwriting, and loan management — for lenders and fintech companies. The product automates regulated credit workflows in the financial services industry."
+  },
+  {
+    "slug": "pierre",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.88,
+    "adjacent": "Horizontal Work > Software Engineering & IT > Testing, Quality & App Security",
+    "rationale": "Pierre rebuilds code hosting, code review, and CI primitives for professional developers working alongside AI. The buyer is a software engineering team and the product competes directly with GitHub and other code-platform tools."
+  },
+  {
+    "slug": "pigeon",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "General Workflow & Back Office",
+    "confidence": 0.75,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Meetings, Documents & Collaboration",
+    "rationale": "Pigeon automates the full document lifecycle — collection, AI review and extraction, CRM sync — as a cross-functional workflow tool that applies across industries. It lacks deep vertical specificity and fits the general back-office automation segment."
+  },
+  {
+    "slug": "piggy-robotics",
+    "l1": "Embodied AI",
+    "l2": "Consumer Robotics",
+    "l3": "Home & Consumer Robots",
+    "confidence": 0.90,
+    "adjacent": "Embodied AI > Industrial Autonomy > Industrial, Warehouse & Field Robots",
+    "rationale": "Piggy Robotics builds mass-producible humanoid robots for household chores at consumer price points, using artificial muscles to enable low-cost manufacturing. The target buyer is individual consumers."
+  },
+  {
+    "slug": "pillarplus",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Construction & Field Operations",
+    "confidence": 0.88,
+    "adjacent": "Vertical Intelligence > Built World > Real Estate, Architecture & Property",
+    "rationale": "PillarPlus automates MEP (mechanical, fire, electrical, plumbing) design for buildings and generates bill-of-materials and cost estimates, targeting architecture and construction consultants. The product requires deep construction-domain knowledge."
+  },
+  {
+    "slug": "pina",
+    "l1": "Personal AI",
+    "l2": "Manage Life",
+    "l3": "Personal Finance, Shopping & Home",
+    "confidence": 0.82,
+    "adjacent": "Vertical Intelligence > Financial Services & Insurance > Banking, Lending, Payments & Investing",
+    "rationale": "PINA is a personal finance and investing app for Indonesian consumers — the Wealthfront of Indonesia — combining money management and investing in a consumer-facing product. The end-user pays directly and is the primary beneficiary."
+  },
+  {
+    "slug": "pinch",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Voice & Speech Infrastructure",
+    "confidence": 0.88,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Pinch provides robust real-time speech-translation models with 50+ languages and simple developer integration — a voice infrastructure API sold to developers building multilingual voice experiences."
+  },
+  {
+    "slug": "pincites",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Legal, Compliance & Risk",
+    "confidence": 0.88,
+    "adjacent": "Horizontal Work > Revenue > Sales & Prospecting",
+    "rationale": "Pincites accelerates contract negotiation for legal teams by using LLMs to take a first pass at reviewing contracts and surfacing the riskiest clauses. The buyer is a legal team, and the product works across industries."
+  },
+  {
+    "slug": "pingo",
+    "l1": "Personal AI",
+    "l2": "Learn & Advance",
+    "l3": "Learning, Tutoring & Career",
+    "confidence": 0.85,
+    "adjacent": "Vertical Intelligence > Education & Training > Institutional Learning & Teaching",
+    "rationale": "Pingo is an AI language-learning app for individual users, offering personalized conversation practice with a native-sounding AI tutor. The product is adopted by individuals for personal skill development."
+  },
+  {
+    "slug": "pipebio",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Drug Discovery & Biological R&D",
+    "confidence": 0.88,
+    "adjacent": "Vertical Intelligence > Life Sciences > Labs, Trials & Biomanufacturing",
+    "rationale": "PipeBio is a bioinformatics SaaS for antibody and peptide screening and drug development, enabling scientists to analyze massive DNA sequencing datasets. The product requires life-science-specific domain knowledge."
+  },
+  {
+    "slug": "pipeshift",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Inference, Serving & MLOps",
+    "confidence": 0.90,
+    "adjacent": "Enabling AI > Compute & Silicon > Cloud, GPU & Distributed Compute",
+    "rationale": "Pipeshift provides optimized inference runtimes and infrastructure orchestration for real-time AI serving in production, auto-scaling across clusters and regions. The direct customer is an engineering team running AI in production."
+  },
+  {
+    "slug": "piramidal",
+    "l1": "Enabling AI",
+    "l2": "Models & Training",
+    "l3": "Foundation & Domain Models",
+    "confidence": 0.60,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "Piramidal describes itself as building a foundation model for the brain, focused on understanding and controlling neural syntax. With limited public description the best fit is a domain foundation model product for neuroscience, though the clinical healthcare adjacency remains plausible."
+  },
+  {
+    "slug": "pirislabs",
+    "l1": "Enabling AI",
+    "l2": "Compute & Silicon",
+    "l3": "AI Accelerators & Semiconductors",
+    "confidence": 0.80,
+    "adjacent": "Enabling AI > Compute & Silicon > Cloud, GPU & Distributed Compute",
+    "rationale": "Piris Labs builds photonic-based networking solutions to eliminate compute bottlenecks in AI data centers, targeting the interconnect layer of AI hardware infrastructure. This is a specialized silicon/networking product for AI workloads."
+  },
+  {
+    "slug": "pirros",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Real Estate, Architecture & Property",
+    "confidence": 0.80,
+    "adjacent": "Vertical Intelligence > Built World > Construction & Field Operations",
+    "rationale": "Pirros is an AI platform for detail management in Architecture, Engineering, Construction, and Owner (AECO) workflows — specifically helping design professionals manage and reuse construction details. The buyer is an architect or structural engineer."
+  },
+  {
+    "slug": "pit-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.88,
+    "adjacent": "Enabling AI > Models & Training > AI Research & Reasoning Systems",
+    "rationale": "Pit.AI applies cutting-edge AI to automatically mine profitable trading strategies in financial markets, competing within the quantitative investing segment. The buyer is an asset manager or proprietary trading firm."
+  },
+  {
+    "slug": "pivot-robotics",
+    "l1": "Embodied AI",
+    "l2": "Industrial Autonomy",
+    "l3": "Industrial, Warehouse & Field Robots",
+    "confidence": 0.85,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Manufacturing, Quality & Maintenance",
+    "rationale": "Pivot Robotics makes AI software for robotic arms that automates labor-intensive factory tasks (starting with metal grinding) deployed in cast-iron foundries. The product value is inseparable from operating physical robotic systems in manufacturing."
+  },
+  {
+    "slug": "pixley-ai",
+    "l1": "Personal AI",
+    "l2": "Play & Experience",
+    "l3": "Games & Entertainment",
+    "confidence": 0.72,
+    "adjacent": "Personal AI > Create & Produce > Personal Creation & Productivity",
+    "rationale": "Pixley turns kids' drawings into personalized animated cartoons with AI, designed for family entertainment and SEL learning. The experience is primarily consumer-facing entertainment for children, though there is a creation/production dimension."
+  },
+  {
+    "slug": "plan0-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Construction & Field Operations",
+    "confidence": 0.88,
+    "adjacent": "Vertical Intelligence > Built World > Real Estate, Architecture & Property",
+    "rationale": "PLAN0 uses vision models to generate detailed construction cost estimates from architectural plans, aggregating real-time project data across geographies for real estate developers and general contractors. Deep construction-domain knowledge is required."
+  },
+  {
+    "slug": "planbase",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Business Operations > HR, Recruiting & Workforce",
+    "rationale": "Planbase provides AI-powered capacity planning, scheduling, credentialing, and payroll specifically for health clinics. While workforce management is a general function, the clinical credentialing and healthcare-specific operations anchor it in Healthcare Delivery administration."
+  },
+  {
+    "slug": "plasticity",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.82,
+    "adjacent": "Enabling AI > Models & Training > Foundation & Domain Models",
+    "rationale": "Plasticity builds NLP APIs that help developers create human-like natural language interfaces, selling infrastructure-layer language processing to developer teams. The direct customer is an AI builder consuming language APIs."
+  },
+  {
+    "slug": "platypus",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Pipelines & Transformation",
+    "confidence": 0.68,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Platypus describes itself as a distributed data operating system for connecting and automating processes on top of any data for business operators and engineering teams. The data connectivity and integration framing fits data pipelines, though the general workflow angle creates ambiguity."
+  },
+  {
+    "slug": "platzi",
+    "l1": "Vertical Intelligence",
+    "l2": "Education & Training",
+    "l3": "Workforce & Skills Training",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Business Operations > HR, Recruiting & Workforce",
+    "rationale": "Platzi turns a company's internal knowledge into AI-generated training courses that upskill the workforce, including AI-powered simulations. The buyer is an employer seeking workforce development, fitting the Workforce & Skills Training segment."
+  },
+  {
+    "slug": "playablai",
+    "l1": "Personal AI",
+    "l2": "Play & Experience",
+    "l3": "Games & Entertainment",
+    "confidence": 0.85,
+    "adjacent": "Vertical Intelligence > Media & Entertainment > Gaming & Sports Industry Tools",
+    "rationale": "Playabl.ai is a consumer platform where anyone can play, create, and publish user-generated games, reaching 40K DAU and 300K WAU. The product is consumer entertainment, not a professional game-development studio tool."
+  },
+  {
+    "slug": "playai",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Voice & Speech Infrastructure",
+    "confidence": 0.90,
+    "adjacent": "Horizontal Work > Revenue > Customer Support & Success",
+    "rationale": "PlayAI is a voice AI infrastructure company specializing in conversational voice model development, voice cloning, and real-time speech generation. The primary product is the voice model platform sold to developers and businesses building voice applications."
+  },
+  {
+    "slug": "playgent",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.82,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Playgent provides high-fidelity sandbox environments for AI agents — mocking tool calls, abstracting authentication, and enabling test-data initialization — so engineering teams can reproduce and fix agent failures. This is evaluation and testing infrastructure for production AI agent systems."
+  },
+  {
+    "slug": "playground",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Content, Design & Media Production",
+    "confidence": 0.72,
+    "adjacent": "Personal AI > Create & Produce > Personal Creation & Productivity",
+    "rationale": "Playground combines AI research and product design to build new kinds of creative tools for graphics, positioning itself as a professional-grade tool with the tagline 'make graphics like a Pro without being one.' Its B2B creative tool framing fits professional content and design production."
+  },
+  {
+    "slug": "pledge-health",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.90,
+    "adjacent": "Enabling AI > Build & Orchestrate > Browser & Computer-Use Infrastructure",
+    "rationale": "Pledge Health's AI browser assistant automates insurance tasks (benefit verification, prior auth submission, claim status checks) directly on payer portals from within the clinic's EHR. This is squarely healthcare revenue cycle management and patient access administration."
+  },
+  {
+    "slug": "plena-health",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.90,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "Plena Health automates the full administrative workflow for specialty medical practices — referrals, fax intake, scheduling, procedure compliance, and collections — acting as the operational layer across all clinic systems."
+  },
+  {
+    "slug": "pleom",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Search, Research & Analytics",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Pleom provides agentic business intelligence — automatic insights on all company data with zero learning curve — targeting business operators across functions. This is AI-powered analytics and decision-support for knowledge workers."
+  },
+  {
+    "slug": "plexe",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.68,
+    "adjacent": "Enabling AI > Models & Training > Training, Fine-tuning & Optimization",
+    "rationale": "Plexe builds open-source agents that construct and deploy predictive ML models end-to-end from a problem description — connecting data, running experiments, and exposing the result as an API endpoint. The product is an agentic pipeline for building models, straddling agent orchestration and model training tooling."
+  },
+  {
+    "slug": "plivo",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Voice & Speech Infrastructure",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Revenue > Customer Support & Success",
+    "rationale": "Plivo's platform enables businesses to create and deploy Voice AI Agents across customer support, marketing, and lead-qualification channels including WhatsApp and SMS, serving Uber, Meta, and thousands of others. The platform-infrastructure positioning and massive transaction scale point to voice infrastructure, though the end-use application overlaps with customer engagement."
+  },
+  {
+    "slug": "ploomber",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Inference, Serving & MLOps",
+    "confidence": 0.82,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Ploomber is a cloud platform for deploying and scaling AI applications — effectively Heroku for AI — targeting engineering teams that need production AI infrastructure. The direct customer is an AI builder seeking deployment infrastructure."
+  },
+  {
+    "slug": "plume",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Energy, Climate & Utilities",
+    "confidence": 0.85,
+    "adjacent": "Vertical Intelligence > Built World > Real Estate, Architecture & Property",
+    "rationale": "Plume is an AI-powered geospatial platform for site selection in renewable energy infrastructure projects, analyzing 50+ geospatial, grid, and regulatory constraints. The buyer is an energy developer or infrastructure investor."
+  },
+  {
+    "slug": "pluto",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.62,
+    "adjacent": "Enabling AI > Compute & Silicon > Cloud, GPU & Distributed Compute",
+    "rationale": "Pluto is building the first regulated exchange for compute derivatives — a financial instrument traded in a regulated market context. The regulatory and exchange structure anchors it in financial services, though compute is its underlying commodity."
+  },
+  {
+    "slug": "podium",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.75,
+    "adjacent": "Horizontal Work > Revenue > Customer Support & Success",
+    "rationale": "Podium is an all-in-one AI-powered lead management and communication platform for 100K+ businesses, with an AI employee that responds to leads 24/7 to drive conversion. The primary value is lead acquisition and conversion, placing it in Sales & Prospecting despite also supporting customer communication."
+  },
+  {
+    "slug": "point-api",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Meetings, Documents & Collaboration",
+    "confidence": 0.62,
+    "adjacent": "Personal AI > Assist & Discover > Personal Assistants & Search",
+    "rationale": "Point API stores and rapidly resurfaces repeated messages, email templates, links, and images for reuse in communication workflows. The product is a lightweight personal productivity/text-snippet tool that fits collaboration and document tooling, though it could equally serve individual consumers."
+  },
+  {
+    "slug": "pointhound",
+    "l1": "Personal AI",
+    "l2": "Manage Life",
+    "l3": "Personal Finance, Shopping & Home",
+    "confidence": 0.82,
+    "adjacent": "Personal AI > Learn & Advance > Learning, Tutoring & Career",
+    "rationale": "Pointhound helps individual consumers earn and redeem credit card points for free flights, focused on personal travel rewards optimization. The direct user is a consumer benefiting personally."
+  },
+  {
+    "slug": "pointone",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Legal, Compliance & Risk",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Business Operations > Finance, Accounting & Procurement",
+    "rationale": "PointOne automates time entry, compliance, and analytics for law firms — a workflow directly embedded in legal practice management. The buyer is a legal administrator or law firm operations leader."
+  },
+  {
+    "slug": "poka-labs",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Manufacturing, Quality & Maintenance",
+    "confidence": 0.65,
+    "adjacent": "Horizontal Work > Revenue > Sales & Prospecting",
+    "rationale": "Poka Labs builds an AI platform for sales reps at chemical manufacturers to price, quote, and win deals — a sales tool that requires understanding industry-specific product catalogs, purchase behaviors, and tribal knowledge in chemicals manufacturing. The deep vertical specificity to chemical manufacturer sales processes places it in the industrial vertical."
+  },
+  {
+    "slug": "policyfly",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Insurance Distribution & Operations",
+    "confidence": 0.90,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "PolicyFly automates specialty insurance (cyber, flood, trucking) workflows between agents and insurers, handling the $200B specialty insurance market. This is insurance-specific distribution and operations automation requiring industry knowledge."
+  },
+  {
+    "slug": "polished",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.88,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Content, Design & Media Production",
+    "rationale": "Polished creates finished video and static ads in minutes using AI, with natural-language iteration. The primary use case is advertising creative production, fitting Marketing, Advertising & Growth."
+  },
+  {
+    "slug": "pollen",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Customer Support & Success",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Revenue > Sales & Prospecting",
+    "rationale": "Pollen builds AI agents that autonomously monitor customer accounts to detect churn and upsell signals and guide retention actions, competing in the customer success and churn-prevention segment."
+  },
+  {
+    "slug": "poly",
+    "l1": "Personal AI",
+    "l2": "Assist & Discover",
+    "l3": "Personal Assistants & Search",
+    "confidence": 0.67,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Meetings, Documents & Collaboration",
+    "rationale": "Poly is a personal cloud storage platform replacing the OS file system with multimodal natural language search, targeting individuals wanting a smarter personal file experience. The consumer-centric framing ('replace Finder/File Explorer on your desktop') positions it as Personal AI, though it has enterprise applicability."
+  },
+  {
+    "slug": "polymath",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Synthetic & Multimodal Data",
+    "confidence": 0.72,
+    "adjacent": "Enabling AI > Models & Training > AI Research & Reasoning Systems",
+    "rationale": "Polymath is a data lab building simulation environments to train and evaluate long-horizon AI agents, generating the data and evaluation scenarios needed to improve agent alignment. The simulation-based synthetic data generation for agent training fits the Synthetic & Multimodal Data segment."
+  },
+  {
+    "slug": "polymath-robotics",
+    "l1": "Embodied AI",
+    "l2": "Industrial Autonomy",
+    "l3": "Industrial, Warehouse & Field Robots",
+    "confidence": 0.85,
+    "adjacent": "Embodied AI > Autonomous Mobility > Vehicles, Drones & Navigation",
+    "rationale": "Polymath Robotics builds a general autonomy stack for industrial vehicles such as tractors and bulldozers, enabling any industrial vehicle to drive itself via a REST API. The core value requires physical autonomous operation in industrial field environments."
+  },
+  {
+    "slug": "polymet",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Content, Design & Media Production",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Software Engineering & IT > Coding, Build & Documentation",
+    "rationale": "Polymet helps non-designers create production-ready UI designs and front-end code using AI, enabling teams to cover design work without hiring designers. The buyer is a cross-industry product team needing design output."
+  },
+  {
+    "slug": "pomello",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "HR, Recruiting & Workforce",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Search, Research & Analytics",
+    "rationale": "Pomello maps organizational culture on a team basis and integrates with recruiting to match candidates most likely to thrive in the culture, built on organizational behavior research. The buyer is an HR or talent acquisition leader."
+  },
+  {
+    "slug": "ponyrun",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Business Operations > HR, Recruiting & Workforce",
+    "rationale": "Ponyrun automates prospect evaluation at scale by researching people's LinkedIn profiles to determine fit for sales or hiring, with the sales use case ('should you sell to them?') leading the positioning."
+  },
+  {
+    "slug": "popl",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.80,
+    "adjacent": "Horizontal Work > Revenue > Marketing, Advertising & Growth",
+    "rationale": "Popl is an AI GTM platform for in-person events that captures leads via badge scanning, AI conversation recording, data enrichment, and CRM sync. The core value is turning events into a measurable sales and revenue channel."
+  },
+  {
+    "slug": "poplarml",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Inference, Serving & MLOps",
+    "confidence": 0.90,
+    "adjacent": "Enabling AI > Compute & Silicon > Cloud, GPU & Distributed Compute",
+    "rationale": "PoplarML deploys any machine learning model to a GPU fleet as a scalable API endpoint with a single command, providing model serving infrastructure to engineering teams."
+  },
+  {
+    "slug": "pops",
+    "l1": "Personal AI",
+    "l2": "Play & Experience",
+    "l3": "Games & Entertainment",
+    "confidence": 0.85,
+    "adjacent": "Vertical Intelligence > Media & Entertainment > Gaming & Sports Industry Tools",
+    "rationale": "Pops enables consumers to play, remix, and share AI-generated games and interactive experiences, turning gameplay into shareable reaction videos. The product is consumer entertainment, not a studio development tool."
+  },
+  {
+    "slug": "popsy",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.88,
+    "adjacent": "Horizontal Work > Revenue > Marketing, Advertising & Growth",
+    "rationale": "Popsy finds leads on Reddit and sends hyper-personalized DMs autonomously, competing directly with sales automation and outbound prospecting tools."
+  },
+  {
+    "slug": "postal",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "General Workflow & Back Office",
+    "confidence": 0.75,
+    "adjacent": "Horizontal Work > Business Operations > Legal, Compliance & Risk",
+    "rationale": "Postal provides AI-powered virtual mailbox and compliance services for businesses — summarizing mail and recommending compliance actions across industries. It is a general back-office administrative service without deep vertical specificity."
+  },
+  {
+    "slug": "postera",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Drug Discovery & Biological R&D",
+    "confidence": 0.90,
+    "adjacent": "Vertical Intelligence > Life Sciences > Labs, Trials & Biomanufacturing",
+    "rationale": "PostEra applies machine learning to accelerate medicinal chemistry and small-molecule drug discovery, with partnerships with Amgen, Pfizer, and NIH and its own internal pipeline. Deep biopharma-domain knowledge and distribution define this market."
+  },
+  {
+    "slug": "poth-labs",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Search, Research & Analytics",
+    "confidence": 0.75,
+    "adjacent": "Horizontal Work > Revenue > Customer Support & Success",
+    "rationale": "Poth is an agentic research platform that connects to company data, forms hypotheses about user behavior, and validates them — effectively an AI-powered research and analytics tool sold to product and growth teams across industries."
+  },
+  {
+    "slug": "potion",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Manufacturing, Quality & Maintenance",
+    "confidence": 0.60,
+    "adjacent": "Vertical Intelligence > Life Sciences > Labs, Trials & Biomanufacturing",
+    "rationale": "Potion offers AI for product formulation, tagged under Manufacturing and Hard Tech in YC's own classification. Without a public description, the product formulation use case most plausibly serves chemical, materials, or CPG manufacturing workflows requiring domain-specific AI."
+  },
+  {
+    "slug": "powder",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Revenue > Sales & Prospecting",
+    "rationale": "Powder helps wealth advisors create personalized sales proposals by parsing brokerage, tax, and estate documents and capturing meeting notes — a tool specifically serving the wealth-management workflow with financial-domain document intelligence."
+  },
+  {
+    "slug": "powerdocs",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Meetings, Documents & Collaboration",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Revenue > Sales & Prospecting",
+    "rationale": "Powerdocs automates creation of professional proposals, quotes, and requirement documents for businesses and agencies, streamlining document workflows across industries. The buyer is any sales or business team needing fast document creation."
+  },
+  {
+    "slug": "powerhouse-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Logistics, Supply Chain & Fleet",
+    "confidence": 0.78,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Manufacturing, Quality & Maintenance",
+    "rationale": "Powerhouse AI provides vision-powered warehouse automation using mobile camera AI to automate counting, checking, and workflow digitization in warehouses. The buyer is a warehouse or logistics operator."
+  },
+  {
+    "slug": "powermatrix",
+    "l1": "Enabling AI",
+    "l2": "Compute & Silicon",
+    "l3": "AI Accelerators & Semiconductors",
+    "confidence": 0.75,
+    "adjacent": "Enabling AI > Compute & Silicon > Cloud, GPU & Distributed Compute",
+    "rationale": "PowerMatrix develops next-generation power supply hardware for GPUs, AI servers, and data centers using patented circuit topology, reducing energy loss by up to 50%. This is specialized enabling hardware for AI compute infrastructure."
+  },
+  {
+    "slug": "powerx",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Energy, Climate & Utilities",
+    "confidence": 0.80,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Manufacturing, Quality & Maintenance",
+    "rationale": "PowerX provides AI-powered sensors that help corporations save 30%+ in energy, water, and emissions by generating proprietary operational data. The product targets sustainability and utility management at enterprise scale."
+  },
+  {
+    "slug": "pragmatic-leaders-ankai-inc",
+    "l1": "Vertical Intelligence",
+    "l2": "Education & Training",
+    "l3": "Workforce & Skills Training",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Business Operations > HR, Recruiting & Workforce",
+    "rationale": "Ostronaut (by Pragmatic Leaders) is an AI-powered corporate training SaaS built on six years of training 10,000+ product professionals, providing faster, more cost-effective workforce upskilling. The buyer is an employer or L&D leader."
+  },
+  {
+    "slug": "prana-health",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Clinical Care, Diagnostics & Documentation",
+    "confidence": 0.78,
+    "adjacent": "Personal AI > Health & Wellbeing > Personal Health, Fitness & Wellness",
+    "rationale": "Prana positions itself as a full-stack medical provider offering continuous AI primary care — watching medical records and wearables, explaining labs, and managing prescriptions. The clinical-provider framing places it in healthcare delivery rather than a pure consumer wellness app."
+  },
+  {
+    "slug": "praxim",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Meetings, Documents & Collaboration",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Praxim is an agentic AI word editor that implements document edits across an entire Word document with formatting control and contextual awareness. The buyer is any knowledge worker needing advanced document editing assistance."
+  },
+  {
+    "slug": "praxis-ai-2",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Acquisition & Labeling",
+    "confidence": 0.82,
+    "adjacent": "Enabling AI > Data & Context > Synthetic & Multimodal Data",
+    "rationale": "Praxis AI captures egocentric video, 3D scans, and multimodal data from industrial and residential environments through embedded workers across 5 continents, supplying physical AI training data to frontier labs and humanoid companies. The core product is real-world data acquisition for physical AI training."
+  },
+  {
+    "slug": "praxos",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Meetings, Documents & Collaboration",
+    "confidence": 0.65,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Praxos is a messaging workspace designed for both people and AI agents to collaborate, resembling a Slack-like communication layer extended to include agents. The collaboration framing suggests a document and communication tool, though its agent integration creates adjacency with agent orchestration infrastructure."
+  },
+  {
+    "slug": "prayas-analytics",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Retail & E-commerce Operations",
+    "confidence": 0.82,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Manufacturing, Quality & Maintenance",
+    "rationale": "Prayas Analytics helped brick-and-mortar retailers A/B test store layouts and customer movement patterns using existing security cameras, directly serving retail merchandising and in-store intelligence. The buyer was a retail operator."
+  },
+  {
+    "slug": "pre",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "General Workflow & Back Office",
+    "confidence": 0.67,
+    "adjacent": "Personal AI > Assist & Discover > Personal Assistants & Search",
+    "rationale": "Pre is an AI execution system for startup founders that tracks outcomes, connects to tools, and holds founders accountable to 10-week goals. While founders use it in a professional context, the product is a personal accountability and goal-tracking tool that could plausibly be Personal AI."
+  },
+  {
+    "slug": "precious",
+    "l1": "Personal AI",
+    "l2": "Create & Produce",
+    "l3": "Personal Creation & Productivity",
+    "confidence": 0.85,
+    "adjacent": "Personal AI > Play & Experience > Games & Entertainment",
+    "rationale": "Precious uses AI to find the best baby photos and create personalized photo stories for families, a pure consumer application for personal memory preservation and sharing. The individual consumer is both the payer and primary beneficiary."
+  },
+  {
+    "slug": "precip",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Energy, Climate & Utilities",
+    "confidence": 0.68,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Agriculture & Food Systems",
+    "rationale": "Precip makes hyperlocal AI weather models for rain and snow, with enterprise customers relying on it for operational decisions like preventing heavy trucks from getting stuck in muddy fields. Climate and weather intelligence fits Energy, Climate & Utilities, though the agricultural field operations use case creates adjacency."
+  },
+  {
+    "slug": "predictleads",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.70,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Search, Research & Analytics",
+    "rationale": "PredictLeads provides structured company intelligence data that helps sales teams identify companies in buy-mode, quant funds time trades, and VCs predict funding rounds. The sales prospecting use case leads the positioning, though the BI/research adjacency is strong."
+  },
+  {
+    "slug": "preloop",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Inference, Serving & MLOps",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Preloop automates the translation of experimental ML scripts into production ML services, helping companies realize more value from their ML teams by handling the deployment engineering. The direct customer is an ML engineering team."
+  }
+]

@@ -1,0 +1,57 @@
+slug: observe-ai
+name: Observe.AI
+website: https://observe.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://observe.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 3
+  - url: https://observe.ai/platform/trust-security-responsible-ai
+    route: /platform/trust-security-responsible-ai
+    file: platform/trust-security-responsible-ai.md
+    status: success
+    images_saved: 5
+  - url: https://observe.ai/platform/integrations
+    route: /platform/integrations
+    file: platform/integrations.md
+    status: success
+    images_saved: 0
+  - url: https://observe.ai/platform/integrations?854c4e58_page=6
+    route: /platform/integrations
+    file: platform/integrations.md
+    status: success
+    images_saved: 0
+  - url: https://observe.ai/platform/integrations?854c4e58_page=2
+    route: /platform/integrations
+    file: platform/integrations.md
+    status: success
+    images_saved: 0
+  - url: https://observe.ai/platform/integrations?854c4e58_page=5
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://observe.ai/platform/in"
+images:
+  - url: https://cdn.prod.website-files.com/5caac3a8d636b7cfc2606d35/69e0f259e4414abe7eb382c9_Clip%20path%20group.png
+    file: 01_69e0f259e4414abe7eb382c9_Clip_20path.png
+  - url: https://cdn.prod.website-files.com/5caac3a8d636b7cfc2606d35/69f3d2fb6543a6e3727045c6_vertical%20circles.png
+    file: 02_69f3d2fb6543a6e3727045c6_vertical_20.png
+  - url: >-
+      https://cdn.prod.website-files.com/69d3f950f90fdb0b21a91742/69d50eb93c21bf106b8e9a70_background%20graphic%20wave.png
+    file: 03_69d50eb93c21bf106b8e9a70_background_.png
+  - url: https://cdn.prod.website-files.com/5caac3a8d636b7cfc2606d35/6a4028704ecd4209a3a80169_image%2023.png
+    file: 04_6a4028704ecd4209a3a80169_image_2023.png
+  - url: https://cdn.prod.website-files.com/5caac3a8d636b7cfc2606d35/6a4028705002304ea71634bc_image%2024.png
+    file: 05_6a4028705002304ea71634bc_image_2024.png
+  - url: https://cdn.prod.website-files.com/5caac3a8d636b7cfc2606d35/6a40287089d8b7fe870a5cf8_image%2025.png
+    file: 06_6a40287089d8b7fe870a5cf8_image_2025.png
+  - url: https://cdn.prod.website-files.com/5caac3a8d636b7cfc2606d35/6a402870c486cab150a91771_image%2026.png
+    file: 07_6a402870c486cab150a91771_image_2026.png
+  - url: https://cdn.prod.website-files.com/5caac3a8d636b7cfc2606d35/6a402870c81044b0c3822ad6_image%2028.png
+    file: 08_6a402870c81044b0c3822ad6_image_2028.png

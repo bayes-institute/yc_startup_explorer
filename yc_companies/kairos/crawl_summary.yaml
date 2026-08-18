@@ -1,0 +1,58 @@
+slug: kairos
+name: Kairos
+website: https://www.withkairos.co/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.withkairos.co/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 3
+  - url: https://withkairos.co/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 3
+  - url: https://withkairos.co/research/telos-tau-banking
+    route: /research/telos-tau-banking
+    file: research/telos-tau-banking.md
+    status: success
+    images_saved: 0
+  - url: https://withkairos.co/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 2
+  - url: https://withkairos.co/research
+    route: /research
+    file: research.md
+    status: success
+    images_saved: 0
+  - url: https://withkairos.co/research/lessons-from-evaluating-ai-in-production
+    route: /research/lessons-from-evaluating-ai-in-production
+    file: research/lessons-from-evaluating-ai-in-production.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://withkairos.co/backed_by_yc.png
+    file: 01_backed_by_yc.png
+  - url: https://withkairos.co/backed_by_yc.png
+    file: 02_backed_by_yc.png
+  - url: https://withkairos.co/logo.png
+    file: 03_logo.png
+  - url: https://withkairos.co/backed_by_yc.png
+    file: 04_backed_by_yc.png
+  - url: https://withkairos.co/backed_by_yc.png
+    file: 05_backed_by_yc.png
+  - url: https://withkairos.co/logo.png
+    file: 06_logo.png
+  - url: https://withkairos.co/backed_by_yc.png
+    file: 07_backed_by_yc.png
+  - url: https://withkairos.co/backed_by_yc.png
+    file: 08_backed_by_yc.png

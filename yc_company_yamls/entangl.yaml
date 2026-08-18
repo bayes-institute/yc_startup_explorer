@@ -1,0 +1,59 @@
+slug: entangl
+name: Entangl
+url: https://www.ycombinator.com/companies/entangl
+tagline: Find & resolve issues in data center engineering & operations using AI
+description: 'Entangl uses AI to detect and automatically resolve issues in data center engineering and operations, ensuring efficiency and uptime. '
+batch: S24
+batch_name: Summer 2024
+status: Active
+year_founded: 2024
+team_size: 11
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Artificial Intelligence
+  - Aerospace
+  - Enterprise Software
+  - Automation
+  - Automotive
+market_industries:
+  primary: AI
+  secondary: Manufacturing
+  segment:
+    l1: Enabling AI
+    l2: Deploy & Control
+    l3: Inference, Serving & MLOps
+    confidence: 0.67
+    adjacent: Enabling AI > Deploy & Control > Evaluation, Observability & FinOps
+    rationale: Entangl uses AI to detect and automatically resolve issues in data center engineering and operations to ensure efficiency and uptime — essentially AI-for-AI-infrastructure reliability. It sits in MLOps/production operations, though it overlaps with observability given the detection and auto-remediation framing.
+tags: null
+links:
+  website: https://www.entangl.com/
+  linkedin: https://www.linkedin.com/company/entangl
+  twitter: https://twitter.com/Entangl_AI
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/entangl
+  github: null
+founders:
+  - name: Shapol M
+    role: Founder
+    bio: 'Co-founder & CEO at Entangl. '
+    twitter: https://twitter.com/Shapol_m
+    linkedin: https://linkedin.com/in/shapol
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7d51f52ae31d3904f1480fb565c673d80836be24.jpg
+news: []
+launches:
+  - title: Entangl - Automating engineering design 🚀
+    url: https://www.ycombinator.com/launches/L6M-entangl-automating-engineering-design
+    date: null
+job_postings_count: 6
+meta:
+  company_id: 29623
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/5593913bae70a1285b652709232688417e1071ac.png
+  primary_group_partner:
+    id: 24083
+    full_name: Tom Blomfield
+    avatar_thumb_url: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9ab7bdb23ee93545fc44ab122a4e3a59baa2619c.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAQC4NIECAJGOPYSBJ%2F20260809%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20260809T070819Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjELf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJGMEQCIHj0sE8CBKaX7pFnJy4bFAQrn0B%2FXB9T2JR6EGkH7dUnAiArECnnARUFwwxGL5HKYwxYRZI2DYyDgIalZ0VXjyHneiruAwiA%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F8BEAAaDDAwNjIwMTgxMTA3MiIMRiKRC7eoG2BcCkemKsIDMshW1dwn3I4UqRcwYYyxsh9n0hY1MnhvYo8aWzunlqczf%2Bvy3yX5OO9IDDlAVNNkAo3XruIBMtS7JFDzasBocQhNeVM3VH97DyhgHM8mhOAUSRZOETg77BNDDWkkpkwz26nTI6mws5ssohiarlQHrTFMdHV4c0l%2FwvlJVNn9HOItCDoZ4fHadyBvUNOKkfoaCZqEaABpQbOTa7CyKd4uPIbmf6HhhqqSSHeKdqzXuZW5H7u%2FYeOp6hH2rTj%2FnVayiTzXuwF6HQJHS44mPoaw63LPVyz1O0jd3aRhtXa4%2F4F%2B7btsAJeTZ8tV8sFXMticEQq%2F1nUMjz9DGzjckQv16HJwiXsYHSMWzoNpdZQT1I1oh751%2B3SZ5aMaRmAlInadoQLtGFRwI0QPOQ9zmVLxPgiqDsxXYq1xPODlczUHIrY2tPtEnwpo46QuAJsSdX%2BFdjAgyvjDGQGaJPhw8v1ociHeXMigJHgVjo4k2KgGQ%2B3YIFWPDIQqagtzNxCHlzQQtwAmg%2Bdjh2s6Q1EefUI5pgbgEsWwgmWMs2a1B12ocmABs0R3zBwBma4tXEtuZyC0TECRgp9NBh4yWTIIYnlCrHv%2FMLfG4NMGOqYBxw36U20vwSzW%2B2UOGjwJ32d5sBbbbNW10VUD%2BFRW1PEWLv65Dz%2F7dXf7CtmhNh6cBsKvIr1%2FBQBI54QrX3ITKHaRAa7MiG1kUA0%2Brx%2FQSm4Vfy8jmjY8q8uBveC8AsLozq%2BSRJv2TTAxoO%2BHruyN56qR1BPcJLB9zTbxZyTidMgWOoteTgWNmUZe1nN%2FdQMZ%2BA9L4s442WU%2F3RkDShsagsLOQSB8CA%3D%3D&X-Amz-SignedHeaders=host&X-Amz-Signature=f54271c98c48316577d13f41a89525f9ff1a56ec3b20e961832b2f708da876d0
+    url: https://www.ycombinator.com/people/tom-blomfield
+  scraped_at: '2026-08-09'

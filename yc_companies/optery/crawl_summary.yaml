@@ -1,0 +1,58 @@
+slug: optery
+name: Optery
+website: https://www.optery.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.optery.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.optery.com/pricing/
+    route: /pricing/
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.optery.com/business-pricing/
+    route: /business-pricing/
+    file: business-pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.optery.com/about-us/
+    route: /about-us/
+    file: about-us.md
+    status: success
+    images_saved: 0
+  - url: https://www.optery.com/product-updates/
+    route: /product-updates/
+    file: product-updates.md
+    status: success
+    images_saved: 0
+  - url: https://www.optery.com/new-api-features-for-developers-and-platform-partners-%f0%9f%94%a7/
+    route: /new-api-features-for-developers-and-platform-partners-%f0%9f%94%a7/
+    file: new-api-features-for-developers-and-platform-partners-%f0%9f%94%a7.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.optery.com/wp-content/themes/theme-optery/theme/images/accordion_shield.svg
+    file: 01_accordion_shield.svg
+  - url: https://www.optery.com/wp-content/themes/theme-optery/theme/images/accordion_shield.svg
+    file: 02_accordion_shield.svg
+  - url: https://www.optery.com/wp-content/themes/theme-optery/theme/images/accordion_shield.svg
+    file: 03_accordion_shield.svg
+  - url: https://www.optery.com/wp-content/themes/theme-optery/theme/images/accordion_shield.svg
+    file: 04_accordion_shield.svg
+  - url: https://www.optery.com/wp-content/themes/theme-optery/theme/images/accordion_shield.svg
+    file: 05_accordion_shield.svg
+  - url: https://www.optery.com/wp-content/themes/theme-optery/theme/images/accordion_shield.svg
+    file: 06_accordion_shield.svg
+  - url: https://www.optery.com/wp-content/uploads/2023/10/hero@2x-min-665x815.jpg
+    file: 07_hero_2x-min-665x815.jpg
+  - url: https://www.optery.com/wp-content/themes/theme-optery/theme/images/accordion-list/accordion_list_item_1-1.png
+    file: 08_accordion_list_item_1-1.png

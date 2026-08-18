@@ -1,0 +1,57 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="1212" height="360" viewBox="0 0 1212 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Policy lattice &#226;&#128;&#148; vectors (horizontal)">
+<path id="Vector" d="M606 42V161" stroke="url(#paint0_linear_0_4)"/>
+<path id="Vector_2" d="M266 108V227" stroke="url(#paint1_linear_0_4)"/>
+<path id="Vector_3" d="M606 112L1166 224L606 336L46 224L606 112Z" stroke="#271812" stroke-opacity="0.2"/>
+<path id="Vector_4" d="M606 126L1094 224L606 322L118 224L606 126Z" stroke="#271812" stroke-opacity="0.2"/>
+<path id="Vector_5" d="M946 108V227" stroke="url(#paint2_linear_0_4)"/>
+<path id="Vector_6" d="M606 178V297" stroke="url(#paint3_linear_0_4)"/>
+<g transform="translate(0 -6)">
+<path id="Vector_7" d="M606 184L886 240L606 296L326 240L606 184Z" fill="#271812" fill-opacity="0.03"/>
+<path id="Vector_8" d="M652.67 193.33L372.67 249.33" stroke="#271812" stroke-opacity="0.35" stroke-width="0.75"/>
+<path id="Vector_9" d="M699.33 202.67L419.33 258.67" stroke="#271812" stroke-opacity="0.35" stroke-width="0.75"/>
+<path id="Vector_10" d="M746 212L466 268" stroke="#271812" stroke-opacity="0.35" stroke-width="0.75"/>
+<path id="Vector_11" d="M792.67 221.33L512.67 277.33" stroke="#271812" stroke-opacity="0.35" stroke-width="0.75"/>
+<path id="Vector_12" d="M839.33 230.67L559.33 286.67" stroke="#271812" stroke-opacity="0.35" stroke-width="0.75"/>
+<path id="Vector_13" d="M559.33 193.33L839.33 249.33" stroke="#271812" stroke-opacity="0.35" stroke-width="0.75"/>
+<path id="Vector_14" d="M512.67 202.67L792.67 258.67" stroke="#271812" stroke-opacity="0.35" stroke-width="0.75"/>
+<path id="Vector_15" d="M466 212L746 268" stroke="#271812" stroke-opacity="0.35" stroke-width="0.75"/>
+<path id="Vector_16" d="M419.33 221.33L699.33 277.33" stroke="#271812" stroke-opacity="0.35" stroke-width="0.75"/>
+<path id="Vector_17" d="M372.67 230.67L652.67 286.67" stroke="#271812" stroke-opacity="0.35" stroke-width="0.75"/>
+<path id="Vector_18" d="M606 184L886 240L606 296L326 240L606 184Z" stroke="#271812" stroke-opacity="0.35" stroke-width="1.25"/>
+</g>
+<path id="Vector_19" d="M606 140L1026 224L606 308L186 224L606 140Z" stroke="#271812" stroke-opacity="0.2" stroke-linecap="round" stroke-dasharray="8 4"/>
+<path d="M606 42L946 110L606 178L266 110L606 42Z" fill="#E45912" fill-opacity="0.1" filter="url(#policy-glow)"/>
+<path id="Vector_32" d="M606 42L946 110L606 178L266 110L606 42Z" fill="url(#policy-edge-grid)" stroke="#E45912" stroke-width="1.5"/>
+<path id="Vector_33" d="M606 79.4L759 110L606 140.6L453 110L606 79.4Z" stroke="#E45912"/>
+<path id="Vector_34" d="M604 44V40H608V44H604Z" fill="#F8F8F7" stroke="#E45912"/>
+<path id="Vector_35" d="M948 108V112H944V108H948Z" fill="#F8F8F7" stroke="#E45912"/>
+<path id="Vector_36" d="M608 176V180H604V176H608Z" fill="#F8F8F7" stroke="#E45912"/>
+<path id="Vector_37" d="M268 108V112H264V108H268Z" fill="#F8F8F7" stroke="#E45912"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_0_4" x1="606.5" y1="42" x2="606.5" y2="161" gradientUnits="userSpaceOnUse">
+<stop stop-color="#E45912"/>
+<stop offset="1" stop-color="#E45912" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="paint1_linear_0_4" x1="266.5" y1="108" x2="266.5" y2="227" gradientUnits="userSpaceOnUse">
+<stop stop-color="#E45912"/>
+<stop offset="1" stop-color="#E45912" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="paint2_linear_0_4" x1="946.5" y1="108" x2="946.5" y2="227" gradientUnits="userSpaceOnUse">
+<stop stop-color="#E45912"/>
+<stop offset="1" stop-color="#E45912" stop-opacity="0"/>
+</linearGradient>
+<linearGradient id="paint3_linear_0_4" x1="606.5" y1="178" x2="606.5" y2="297" gradientUnits="userSpaceOnUse">
+<stop stop-color="#E45912"/>
+<stop offset="1" stop-color="#E45912" stop-opacity="0"/>
+</linearGradient>
+<filter id="policy-glow" x="218" y="-6" width="776" height="232" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feGaussianBlur stdDeviation="24"/>
+</filter>
+<pattern id="policy-edge-grid" width="20" height="8" patternUnits="userSpaceOnUse">
+<rect width="20" height="8" fill="#FEE0BD" fill-opacity="0.32"/>
+<path d="M-20 0L20 8M0 0L40 8M-20 8L20 0M0 8L40 0" stroke="#E45912" stroke-opacity="0.35" stroke-width="0.3"/>
+</pattern>
+</defs>
+</svg>

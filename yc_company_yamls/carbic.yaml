@@ -1,0 +1,56 @@
+slug: carbic
+name: Carbic
+url: https://www.ycombinator.com/companies/carbic
+tagline: using ultrasonics + ml to analyze fluid behavior at infrastructure…
+description: We are a sensor company that aims to accurately capture the behavior of high throughput fluid systems. With this information we can help improve operations while reducing spills and theft. This technology could change the way the oil and gas industry, water municipalities, and anyone dealing with high volume fluid, operates. Fleets of our proprietary lightweight hardware send raw ultrasonic data directly to our server via cellular/satellite; we then use a mix of physics equations, signal processing, and anomaly detection to determine the behavior of fluid (volume and speed) in pipes.
+batch: W16
+batch_name: Winter 2016
+status: Active
+year_founded: 2015
+team_size: 8
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Industrial Workplace Safety
+  - SaaS
+  - IoT
+market_industries:
+  primary: AI
+  secondary: Manufacturing
+  segment:
+    l1: Vertical Intelligence
+    l2: Industrial & Natural World
+    l3: Energy, Climate & Utilities
+    confidence: 0.65
+    adjacent: Vertical Intelligence > Industrial & Natural World > Manufacturing, Quality & Maintenance
+    rationale: Carbic uses ultrasonics and ML to analyze fluid behavior in high-throughput infrastructure systems — primarily applicable to pipelines, utilities, and industrial fluid infrastructure, with energy/utility operations as the best fit.
+tags: null
+links:
+  website: http://carbic.com
+  linkedin: https://www.linkedin.com/company/38081356/
+  twitter: https://twitter.com/carbic_
+  facebook: https://www.facebook.com/Carbic-103284221292827/
+  crunchbase: null
+  github: null
+founders:
+  - name: Jed Somers
+    role: Founder/CEO
+    bio: ' I''m interested in industrial technology, local business/communities, and inspiring/novel political ideas. Currently COO at Owner.com'
+    twitter: https://www.twitter.com/jedsomers
+    linkedin: https://linkedin.com/in/jedsomers
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/91f27c794a57015a086dd5be58b65eadce3e7cda.jpg
+  - name: Jeff Garoon
+    role: Founder/President of R&D
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/jeffgaroon
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/518ee03ef9cfbd9e54c496b41b59d133c42d75c1.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 1063
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/21c3986cf5375618111e8e0dd2fe8e1f0a784f09.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

@@ -1,0 +1,42 @@
+slug: amera
+name: Amera
+website: https://amerahealthsolutions.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://amerahealthsolutions.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.amerahealthsolutions.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.amerahealthsolutions.com/#platform
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.amerahealthsolutions.com/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://www.amerahealthsolutions.com/blog/what-keytruda-reveals-about-high-cost-claim-readiness
+    route: /blog/what-keytruda-reveals-about-high-cost-claim-readiness
+    file: blog/what-keytruda-reveals-about-high-cost-claim-readiness.md
+    status: success
+    images_saved: 0
+  - url: https://www.amerahealthsolutions.com/blog/direct-contracting-what-is-it-how-it-works-and-what-tpas-need-to-know
+    route: /blog/direct-contracting-what-is-it-how-it-works-and-what-tpas-need-to-know
+    file: blog/direct-contracting-what-is-it-how-it-works-and-what-tpas-need-to-know.md
+    status: success
+    images_saved: 0
+images: []

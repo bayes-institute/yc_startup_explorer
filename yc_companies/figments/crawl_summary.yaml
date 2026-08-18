@@ -1,0 +1,30 @@
+slug: figments
+name: Figments
+website: https://plotdrive.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 2
+pages_failed: 2
+images_downloaded: 1
+skipped: null
+error: null
+pages:
+  - url: https://plotdrive.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://plotdrive.com/features
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://plotdrive.com/features"
+  - url: https://plotdrive.com/stories
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://plotdrive.com/stories\""
+  - url: https://app.plotdrive.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://plotdrive.com/finish-line.png
+    file: 01_finish-line.png

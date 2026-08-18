@@ -1,0 +1,61 @@
+slug: bluecargo
+name: BlueCargo
+website: http://www.bluecargo.io/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://www.bluecargo.io/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.bluecargo.io/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.bluecargo.io/company/about-us
+    route: /company/about-us
+    file: company/about-us.md
+    status: success
+    images_saved: 0
+  - url: https://www.bluecargo.io/osra-faq
+    route: /osra-faq
+    file: osra-faq.md
+    status: success
+    images_saved: 0
+  - url: https://www.bluecargo.io/book-a-demo
+    route: /book-a-demo
+    file: book-a-demo.md
+    status: success
+    images_saved: 0
+  - url: https://www.bluecargo.io/products/schedule
+    route: /products/schedule
+    file: products/schedule.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/64c04ed0d0a1ab5fbea55e12/67a79fb4aa234d97b12f775e_img-hero-3.svg
+    file: 01_67a79fb4aa234d97b12f775e_img-hero-3.svg
+  - url: https://cdn.prod.website-files.com/64c04ed0d0a1ab5fbea55e12/67a62e033456742fddcf860d_Logo%2002.png
+    file: 02_67a62e033456742fddcf860d_Logo_2002.png
+  - url: https://cdn.prod.website-files.com/64c04ed0d0a1ab5fbea55e12/67a62e033456742fddcf860d_Logo%2002.png
+    file: 03_67a62e033456742fddcf860d_Logo_2002.png
+  - url: https://cdn.prod.website-files.com/64c04ed0d0a1ab5fbea55e12/67a633c7547e0baa6eae15c5_Logo%2001.png
+    file: 04_67a633c7547e0baa6eae15c5_Logo_2001.png
+  - url: https://cdn.prod.website-files.com/64c04ed0d0a1ab5fbea55e12/67a633c7547e0baa6eae15c5_Logo%2001.png
+    file: 05_67a633c7547e0baa6eae15c5_Logo_2001.png
+  - url: >-
+      https://cdn.prod.website-files.com/64c04ed0d0a1ab5fbea55e12/67a62e1b7564e1b94994ffe7_852b04de671202d44faee85c3e87da26_Logo%2003.webp
+    file: 06_67a62e1b7564e1b94994ffe7_852b04de671.webp
+  - url: >-
+      https://cdn.prod.website-files.com/64c04ed0d0a1ab5fbea55e12/67a62e1b7564e1b94994ffe7_852b04de671202d44faee85c3e87da26_Logo%2003.webp
+    file: 07_67a62e1b7564e1b94994ffe7_852b04de671.webp
+  - url: >-
+      https://cdn.prod.website-files.com/64c04ed0d0a1ab5fbea55e12/698e1264d036961a5742dcea_ifit_healthandfitness_logo-1-1630501950544.webp
+    file: 08_698e1264d036961a5742dcea_ifit_health.webp

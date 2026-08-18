@@ -1,0 +1,42 @@
+slug: parametric
+name: Parametric
+website: https://parametric.company/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://parametric.company/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.parametric.company/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.parametric.company/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://www.parametric.company/blog/monosemantic-features-in-vlas
+    route: /blog/monosemantic-features-in-vlas
+    file: blog/monosemantic-features-in-vlas.md
+    status: success
+    images_saved: 0
+  - url: https://www.parametric.company/blog/calibration-precedes-evaluation
+    route: /blog/calibration-precedes-evaluation
+    file: blog/calibration-precedes-evaluation.md
+    status: success
+    images_saved: 0
+  - url: https://www.parametric.company/blog/evaluation-precedes-capabilities
+    route: /blog/evaluation-precedes-capabilities
+    file: blog/evaluation-precedes-capabilities.md
+    status: success
+    images_saved: 0
+images: []

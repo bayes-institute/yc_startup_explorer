@@ -1,0 +1,15 @@
+slug: the-centre-for-effective-altruism
+name: The Centre for Effective Altruism
+website: http://effectivealtruism.org
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 0
+pages_failed: 1
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: http://effectivealtruism.org
+    status: failed
+    error: 'page.evaluate: Execution context was destroyed, most likely because of a navigation'
+images: []

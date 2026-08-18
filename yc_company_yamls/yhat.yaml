@@ -1,0 +1,57 @@
+slug: yhat
+name: Yhat
+url: https://www.ycombinator.com/companies/yhat
+tagline: 'End-to-end data science lifecycle management platform. '
+description: ' Yhat (YC W15, pronounced y-hat) was an end-to-end data science platform. Acquired by Alteryx (NYSE:AYX)'
+batch: W15
+batch_name: Winter 2015
+status: Acquired
+year_founded: 2013
+team_size: 17
+location: New York City, NY
+city: New York City
+country: US
+industries:
+  - Artificial Intelligence
+  - Machine Learning
+  - Enterprise
+  - Data Engineering
+market_industries:
+  primary: AI
+  secondary: null
+  segment:
+    l1: Enabling AI
+    l2: Deploy & Control
+    l3: Inference, Serving & MLOps
+    confidence: 0.78
+    adjacent: Enabling AI > Data & Context > Data Pipelines & Transformation
+    rationale: End-to-end data science lifecycle management is an MLOps platform serving data scientists and ML engineers through the full model development and deployment pipeline.
+tags: null
+links:
+  website: https://www.yhat.com
+  linkedin: https://www.linkedin.com/company/yhat-inc-
+  twitter: null
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/yhat
+  github: null
+founders:
+  - name: Austin Ogilvie
+    role: Founder/CEO
+    bio: Founder @ Thoropass. Fmr CEO @ Yhat (W15) (acq by Alteryx NYSE:AYX)
+    twitter: https://twitter.com/austinogilvie
+    linkedin: https://www.linkedin.com/in/austinogilvie
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ef33a74ed042791f448b28853b30f6cf89e5e428.jpg
+  - name: Greg Lamp
+    role: Founder
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/glamp
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9ca6cefbe648cc6722b37449955d1801e9c815ce.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 799
+  small_logo_url: null
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

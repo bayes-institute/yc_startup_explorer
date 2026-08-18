@@ -1,0 +1,42 @@
+slug: martini
+name: Martini
+website: https://martini.film
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://martini.film
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.martini.film/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.martini.film/#features
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.martini.film/security
+    route: /security
+    file: security.md
+    status: success
+    images_saved: 0
+  - url: https://www.martini.film/skills/blender
+    route: /skills/blender
+    file: skills/blender.md
+    status: success
+    images_saved: 0
+  - url: https://www.martini.film/credits
+    route: /credits
+    file: credits.md
+    status: success
+    images_saved: 0
+images: []

@@ -1,0 +1,40 @@
+slug: monarcha
+name: Monarcha
+website: https://monarcha.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 2
+pages_failed: 4
+images_downloaded: 3
+skipped: null
+error: null
+pages:
+  - url: https://monarcha.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 2
+  - url: https://monarcha.ai/product/georeferencer
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://monarcha.ai/product/ge"
+  - url: https://monarcha.ai/product/document-extraction
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://monarcha.ai/product/do"
+  - url: https://monarcha.ai/product/digitizer
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://monarcha.ai/product/di"
+  - url: https://monarcha.ai/product/search-and-query
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://monarcha.ai/product/se"
+  - url: https://monarcha.ai/solutions/government
+    route: /solutions/government
+    file: solutions/government.md
+    status: success
+    images_saved: 1
+images:
+  - url: https://monarcha.ai/homepage-georef.png
+    file: 01_homepage-georef.png
+  - url: https://monarcha.ai/homepage-digitizer.jpg
+    file: 02_homepage-digitizer.jpg
+  - url: https://monarcha.ai/gov-solution.png
+    file: 03_gov-solution.png

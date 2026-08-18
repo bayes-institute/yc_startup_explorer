@@ -1,0 +1,58 @@
+slug: probo
+name: Probo
+website: https://www.probo.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.probo.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.probo.com/love-from-customer
+    route: /love-from-customer
+    file: love-from-customer.md
+    status: success
+    images_saved: 0
+  - url: https://www.probo.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.probo.com/docs
+    route: /docs
+    file: docs.md
+    status: success
+    images_saved: 0
+  - url: https://www.probo.com/stories
+    route: /stories
+    file: stories.md
+    status: success
+    images_saved: 0
+  - url: https://www.probo.com/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.probo.com/clients/morphik.svg
+    file: 01_morphik.svg
+  - url: https://www.probo.com/clients/morphik.svg
+    file: 02_morphik.svg
+  - url: https://www.probo.com/clients/morphik.svg
+    file: 03_morphik.svg
+  - url: https://www.probo.com/_astro/ahrefs.0LBc8i3N_Z1OktlT.webp
+    file: 04_ahrefs_0LBc8i3N_Z1OktlT.webp
+  - url: https://www.probo.com/_astro/HelixDB_header.BuKTOxny_Z1I8VSR.webp
+    file: 05_HelixDB_header_BuKTOxny_Z1I8VSR.webp
+  - url: https://www.probo.com/_astro/vybe-header.D1XGQTTw_Z15Y9me.webp
+    file: 06_vybe-header_D1XGQTTw_Z15Y9me.webp
+  - url: https://www.probo.com/_astro/lucis.BVBA5woa_1Qlgus.webp
+    file: 07_lucis_BVBA5woa_1Qlgus.webp
+  - url: https://www.probo.com/clients/blaxel-logo.svg
+    file: 08_blaxel-logo.svg

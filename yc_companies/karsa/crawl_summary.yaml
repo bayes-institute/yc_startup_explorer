@@ -1,0 +1,33 @@
+slug: karsa
+name: Karsa
+website: https://gokarsa.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://gokarsa.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+images:
+  - url: https://gokarsa.com/images/bg-skyline.jpg
+    file: 01_bg-skyline.jpg
+  - url: https://gokarsa.com/karsa-new-logo.svg
+    file: 02_karsa-new-logo.svg
+  - url: https://gokarsa.com/karsa-new-logo.svg
+    file: 03_karsa-new-logo.svg
+  - url: https://gokarsa.com/images/hero-man.png
+    file: 04_hero-man.png
+  - url: https://gokarsa.com/images/landing/workflow-collage/dubai-office-night-3.webp
+    file: 05_dubai-office-night-3.webp
+  - url: https://gokarsa.com/images/landing/workflow-collage/karachi-night-raw.webp
+    file: 06_karachi-night-raw.webp
+  - url: https://gokarsa.com/images/landing/workflow-collage/dubai-office-1.webp
+    file: 07_dubai-office-1.webp
+  - url: https://gokarsa.com/images/landing/workflow-collage/warehouse-move-1.webp
+    file: 08_warehouse-move-1.webp

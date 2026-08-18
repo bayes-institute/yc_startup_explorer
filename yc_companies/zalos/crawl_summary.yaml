@@ -1,0 +1,58 @@
+slug: zalos
+name: Zalos
+website: https://www.zalos.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.zalos.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.zalos.ai/platform
+    route: /platform
+    file: platform.md
+    status: success
+    images_saved: 0
+  - url: https://www.zalos.ai/solutions
+    route: /solutions
+    file: solutions.md
+    status: success
+    images_saved: 0
+  - url: https://www.zalos.ai/solutions/order-to-cash
+    route: /solutions/order-to-cash
+    file: solutions/order-to-cash.md
+    status: success
+    images_saved: 0
+  - url: https://www.zalos.ai/solutions/procure-to-pay
+    route: /solutions/procure-to-pay
+    file: solutions/procure-to-pay.md
+    status: success
+    images_saved: 0
+  - url: https://www.zalos.ai/solutions/record-to-report
+    route: /solutions/record-to-report
+    file: solutions/record-to-report.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.zalos.ai/framer/images/8HJAGYVKHLmYUQ0ZeHPoib6SYjM.webp
+    file: 01_8HJAGYVKHLmYUQ0ZeHPoib6SYjM.webp
+  - url: https://www.zalos.ai/framer/images/q6DcUcXQni5LlHGUZ8sda53HYqg.webp
+    file: 02_q6DcUcXQni5LlHGUZ8sda53HYqg.webp
+  - url: https://www.zalos.ai/framer/images/3Im0uhHspRYoBOFiAnA15WAOFU.svg
+    file: 03_3Im0uhHspRYoBOFiAnA15WAOFU.svg
+  - url: https://www.zalos.ai/framer/images/zhPdn29aAziq9lXeCa1jtXFQgwg.svg
+    file: 04_zhPdn29aAziq9lXeCa1jtXFQgwg.svg
+  - url: https://www.zalos.ai/framer/images/UbBCKt0RtoUEDAGtX5fb7WTvF4.svg
+    file: 05_UbBCKt0RtoUEDAGtX5fb7WTvF4.svg
+  - url: https://www.zalos.ai/framer/images/KqfH89MuamAj74YHAlVbxOubB6Q.svg
+    file: 06_KqfH89MuamAj74YHAlVbxOubB6Q.svg
+  - url: https://www.zalos.ai/images/nav-finance-process-graph.svg
+    file: 07_nav-finance-process-graph.svg
+  - url: https://www.zalos.ai/images/nav-finance-process-graph.svg
+    file: 08_nav-finance-process-graph.svg

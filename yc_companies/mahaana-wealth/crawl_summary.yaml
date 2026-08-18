@@ -1,0 +1,64 @@
+slug: mahaana-wealth
+name: Mahaana Wealth
+website: http://mahaana.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://mahaana.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.mahaana.com/archive/about
+    route: /archive/about
+    file: archive/about.md
+    status: success
+    images_saved: 0
+  - url: https://www.mahaana.com/about-mahaana
+    route: /about-mahaana
+    file: about-mahaana.md
+    status: success
+    images_saved: 0
+  - url: https://www.mahaana.com/security
+    route: /security
+    file: security.md
+    status: success
+    images_saved: 0
+  - url: https://www.mahaana.com/faqs
+    route: /faqs
+    file: faqs.md
+    status: success
+    images_saved: 0
+  - url: https://www.mahaana.com/archive/old-home
+    route: /archive/old-home
+    file: archive/old-home.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://cdn.prod.website-files.com/647f1d0084dd393f468d58a6/6746c8421ac242042524d5e3_66b870cc754fe5eef28bf3f5_655efa06bbc3bde087694c3c_Ellipse%202261%403x-p-500.png
+    file: 01_6746c8421ac242042524d5e3_66b870cc754.png
+  - url: >-
+      https://cdn.prod.website-files.com/647f1d0084dd393f468d58a6/6746c842d7203f19c1c06e70_66b86ee6b2ceab6a1c5288cd_655eee3f1018f7cc674190de_a-p-500.png
+    file: 02_6746c842d7203f19c1c06e70_66b86ee6b2c.png
+  - url: >-
+      https://cdn.prod.website-files.com/647f1d0084dd393f468d58a6/6746c8421ac242042524d5e3_66b870cc754fe5eef28bf3f5_655efa06bbc3bde087694c3c_Ellipse%202261%403x-p-500.png
+    file: 03_6746c8421ac242042524d5e3_66b870cc754.png
+  - url: >-
+      https://cdn.prod.website-files.com/647f1d0084dd393f468d58a6/6746c842d7203f19c1c06e70_66b86ee6b2ceab6a1c5288cd_655eee3f1018f7cc674190de_a-p-500.png
+    file: 04_6746c842d7203f19c1c06e70_66b86ee6b2c.png
+  - url: https://cdn.prod.website-files.com/647f1d0084dd393f468d58a6/6835605bd7c215a08d889bb4_3.png
+    file: 05_6835605bd7c215a08d889bb4_3.png
+  - url: https://cdn.prod.website-files.com/647f1d0084dd393f468d58a6/66604fcdfb73bf23d64bdf72_image%20290.png
+    file: 06_66604fcdfb73bf23d64bdf72_image_20290.png
+  - url: >-
+      https://cdn.prod.website-files.com/647f1d0084dd393f468d58a6/6877aaf68652583262a17674_655c39f59eb26e29562c4ff0_Avatar%403x.png
+    file: 07_6877aaf68652583262a17674_655c39f59eb.png
+  - url: >-
+      https://cdn.prod.website-files.com/647f1d0084dd393f468d58a6/6877aaf68652583262a17674_655c39f59eb26e29562c4ff0_Avatar%403x.png
+    file: 08_6877aaf68652583262a17674_655c39f59eb.png

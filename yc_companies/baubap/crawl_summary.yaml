@@ -1,0 +1,40 @@
+slug: baubap
+name: Baubap
+website: https://www.baubap.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.baubap.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://blog.baubap.com/
+    status: failed
+    error: "page.goto: Timeout 22000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://blog.baubap.com/\", wai"
+  - url: https://www.baubap.com/sos
+    route: /sos
+    file: sos.md
+    status: success
+    images_saved: 0
+  - url: https://www.baubap.com/invita-y-gana/
+    route: /invita-y-gana/
+    file: invita-y-gana.md
+    status: success
+    images_saved: 0
+  - url: https://www.baubap.com/preguntas-frecuentes
+    route: /preguntas-frecuentes
+    file: preguntas-frecuentes.md
+    status: success
+    images_saved: 0
+  - url: https://www.baubap.com/terminos-y-condiciones
+    route: /terminos-y-condiciones
+    file: terminos-y-condiciones.md
+    status: success
+    images_saved: 0
+images: []

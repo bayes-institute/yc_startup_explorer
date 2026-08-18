@@ -1,0 +1,58 @@
+slug: versa
+name: Versa
+website: https://versa.org
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://versa.org
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://versa.org/integrations/stripe
+    route: /integrations/stripe
+    file: integrations/stripe.md
+    status: success
+    images_saved: 0
+  - url: https://versa.org/security
+    route: /security
+    file: security.md
+    status: success
+    images_saved: 0
+  - url: https://docs.versa.org/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://docs.versa.org/customer_registration
+    route: /customer_registration
+    file: customer_registration.md
+    status: success
+    images_saved: 0
+  - url: https://docs.versa.org/introduction#how-it-works-
+    route: /introduction
+    file: introduction.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://versa.org/new_home/xero_dark.svg
+    file: 01_xero_dark.svg
+  - url: https://versa.org/versa-logo-darkmode.svg
+    file: 02_versa-logo-darkmode.svg
+  - url: https://versa.org/new_home/american_dark.svg
+    file: 03_american_dark.svg
+  - url: https://versa.org/new_home/emburse_dark.svg
+    file: 04_emburse_dark.svg
+  - url: https://versa.org/new_home/isos_dark.svg
+    file: 05_isos_dark.svg
+  - url: https://versa.org/new_home/soc2.svg
+    file: 06_soc2.svg
+  - url: https://versa.org/new_home/security-trust.svg
+    file: 07_security-trust.svg
+  - url: https://versa.org/new_home/ramp_dark.svg
+    file: 08_ramp_dark.svg

@@ -1,0 +1,36 @@
+slug: swipe-2
+name: Swipe
+website: https://getswipe.in
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 4
+pages_failed: 0
+images_downloaded: 2
+skipped: null
+error: null
+pages:
+  - url: https://getswipe.in
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://getswipe.in/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 1
+  - url: https://getswipe.in/pricing?_campaignname=Website+Pricing+Page
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 1
+  - url: https://getswipe.in/?_campaignname=Website+Pricing+Page#features
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://getswipe.in/images/logo.svg
+    file: 01_logo.svg
+  - url: https://getswipe.in/images/logo.svg
+    file: 02_logo.svg

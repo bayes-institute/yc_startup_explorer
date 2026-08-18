@@ -1,0 +1,55 @@
+slug: termius
+name: Termius
+url: https://www.ycombinator.com/companies/termius
+tagline: Termius is an SSH client with team collaboration features
+description: Termius is an SSH client that works on desktop and mobile. It syncs and shares data via a secure vault in the cloud, like a password manager. With Termius, engineering and DevOps teams can share the list of servers that can be organized in groups and tagged for faster search. Termius also has built-in Terminal and Snippet Sharing. Terminal Sharing enables getting instant help from colleagues via providing a unique link instantly, and snippets are frequently-used shell commands that allow teammates to learn from each other easily.
+batch: W19
+batch_name: Winter 2019
+status: Active
+year_founded: 2018
+team_size: 35
+location: New Zealand
+city: null
+country: NZ
+industries:
+  - Developer Tools
+  - DevSecOps
+  - IoT Security
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: Build, Test & Developer Experience
+    confidence: 0.75
+    adjacent: Developer Platform & Infrastructure > Observability, Reliability & DevOps Operations
+    rationale: Termius is an SSH client with cloud sync and team collaboration features that allows DevOps teams to share server configurations and access remote machines, serving as a core developer productivity tool in the daily workflow.
+tags: null
+links:
+  website: https://termius.com
+  linkedin: null
+  twitter: https://twitter.com/TermiusHQ
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/termius
+  github: https://github.com/termius
+founders:
+  - name: Roman Kudiyarov
+    role: Founder
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/roman-kudiyarov-0980346/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/40c58de9624022c4638dd1c742479f6f07dd412d.jpg
+  - name: Dmitry Lyfar
+    role: Founder
+    bio: null
+    twitter: https://twitter.com/dmitrylyfar?lang=en
+    linkedin: https://www.linkedin.com/in/dmitrylyfar/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/950955664cf8217db3afe2c6c67df0478d38a3c2.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 12039
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/f2ba51393107c60fc73e0c01a4165e444e0e8755.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

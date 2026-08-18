@@ -1,0 +1,722 @@
+[
+  {
+    "slug": "baserun",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Baserun is explicitly an observability and evaluation platform for LLM apps, serving AI builders who need to monitor latency, cost, and output quality in production. This is a direct fit for the evaluation and observability segment."
+  },
+  {
+    "slug": "basilica",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Retrieval, Memory & Knowledge",
+    "confidence": 0.70,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Basilica provides an API for generating embeddings from high-dimensional data like images, serving retrieval and similarity-search use cases for ML engineers. The embedding functionality is core to retrieval infrastructure, though the pure API delivery also overlaps with the AI App Builders segment."
+  },
+  {
+    "slug": "baubap",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Baubap is an AI-powered credit-focused bank for Latin America, providing micro-financing through AI-driven credit underwriting and lending workflows deeply embedded in regulated financial services."
+  },
+  {
+    "slug": "baud",
+    "l1": "Enabling AI",
+    "l2": "Compute & Silicon",
+    "l3": "AI Accelerators & Semiconductors",
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Baud builds novel AI chips and a developer platform designed from first principles for model training and inference, a direct fit for the AI accelerators and semiconductors segment."
+  },
+  {
+    "slug": "bayesline",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Bayesline provides GPU-powered financial analytics specifically for institutional investors like hedge funds and asset managers, deeply embedded in capital-markets workflows requiring specialized financial computation."
+  },
+  {
+    "slug": "be-go",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Logistics, Supply Chain & Fleet",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "BeGo uses AI to match cargo shippers with truck suppliers in the Mexico-US corridor, directly addressing freight logistics inefficiency and fitting the logistics and supply chain segment."
+  },
+  {
+    "slug": "beacon-health",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.75,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "Beacon Health builds AI employees that double revenue for primary care practices, with the revenue-doubling goal anchored in administrative and patient access workflows. The dual clinical-administrative nature makes it borderline, but the revenue and operational focus tips it toward administration and RCM."
+  },
+  {
+    "slug": "beacons",
+    "l1": "Vertical Intelligence",
+    "l2": "Media & Entertainment",
+    "l3": "Media, Creator & Entertainment Operations",
+    "confidence": 0.75,
+    "adjacent": "Horizontal Work > Revenue > Marketing, Advertising & Growth",
+    "rationale": "Beacons is a business platform built specifically for content creators, combining websites, email marketing, and e-commerce into a creator-economy-specific stack. The creator-native specialization makes it a vertical tool for the media and creator industry rather than a generic marketing platform."
+  },
+  {
+    "slug": "beam",
+    "l1": "Enabling AI",
+    "l2": "Compute & Silicon",
+    "l3": "Cloud, GPU & Distributed Compute",
+    "confidence": 0.78,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Beam is a cloud platform providing AI inference, sandboxes, and agent workloads, serving as scalable compute infrastructure for AI developers. The emphasis on inference and disposable sandboxes positions it primarily as compute infrastructure, though agent-native features create overlap with orchestration."
+  },
+  {
+    "slug": "beesafe-ai",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "AI Security, Safety & Governance",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Software Engineering & IT > Testing, Quality & App Security",
+    "rationale": "BeeSafe AI builds a frontier model layer for social engineering defense, using AI to protect against AI-era cyberattacks. The AI-native security approach and infrastructure positioning fit the AI Security, Safety & Governance segment, though traditional cybersecurity tooling creates some overlap."
+  },
+  {
+    "slug": "beluga",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Beluga provides influencer marketing services that scale like paid ads for companies, directly serving the marketing and advertising function with channel expertise accumulated over six-plus years."
+  },
+  {
+    "slug": "belvedir",
+    "l1": "Enabling AI",
+    "l2": "Models & Training",
+    "l3": "Training, Fine-tuning & Optimization",
+    "confidence": 0.82,
+    "adjacent": "Enabling AI > Deploy & Control > AI Security, Safety & Governance",
+    "rationale": "Belvedir provides infrastructure for making private AI models at scale, targeting the model training and customization layer where privacy is the core architectural feature. Building billions of private models is a training and optimization infrastructure play."
+  },
+  {
+    "slug": "bemlo",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Bemlo provides AI-native scheduling and workforce management specifically for healthcare and social care organizations, serving the administrative machinery of healthcare staffing and operations."
+  },
+  {
+    "slug": "benchify",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.78,
+    "adjacent": "Vertical Intelligence > Financial Services & Insurance > Insurance Distribution & Operations",
+    "rationale": "Benchify creates an execution layer for healthcare contracts, automating clause-level auditing and contract logic—a core administrative and revenue cycle function in healthcare. The contract and billing overlap also touches insurance operations."
+  },
+  {
+    "slug": "benchmark",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Benchmark provides AI-powered decision infrastructure specifically for investment firms, deeply embedded in capital markets and asset management screening workflows."
+  },
+  {
+    "slug": "bentolabs-ai",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "BentoLabs provides a monitoring and learning layer specifically for long-running agents, detecting silent failures—a clear fit for the evaluation and observability segment within the AI deployment layer."
+  },
+  {
+    "slug": "berry",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Customer Support & Success",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Berry deploys an AI customer success manager for SaaS companies to scale post-sales onboarding, expansion, and churn prevention, directly serving the customer success function."
+  },
+  {
+    "slug": "besimple-ai",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Acquisition & Labeling",
+    "confidence": 0.82,
+    "adjacent": "Enabling AI > Data & Context > Synthetic & Multimodal Data",
+    "rationale": "Besimple AI builds the data layer for AI starting with audio data collection and curation, serving as a data acquisition and pipeline provider for voice AI developers. The collection and curation workflow is a hallmark of data acquisition for model training."
+  },
+  {
+    "slug": "betterbasket",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Retail & E-commerce Operations",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "BetterBasket provides AI agents for grocery retailer pricing and competitive intelligence, deeply embedded in retail merchandise operations and pricing strategy."
+  },
+  {
+    "slug": "bezel",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Retail & E-commerce Operations",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Content, Design & Media Production",
+    "rationale": "Bezel creates AI-generated fashion model imagery for e-commerce brands to power virtual photo and video shoots, with the primary value in product merchandising and catalog visualization for online retail. The generative content angle has some overlap with professional content production."
+  },
+  {
+    "slug": "bicycle-ai",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Customer Support & Success",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Bicycle AI provides customer support as a service combining AI with human supervision, directly serving the customer support function across industries."
+  },
+  {
+    "slug": "bidflow",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Construction & Field Operations",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Bidflow automates AI-powered electrical takeoffs to help electricians submit competitive bids faster, a specialized construction pre-sales workflow embedded deeply in field operations."
+  },
+  {
+    "slug": "bik",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Retail & E-commerce Operations",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Revenue > Sales & Prospecting",
+    "rationale": "BIK is an agentic AI CRM purpose-built for e-commerce, spinning off commerce agents across the acquisition and retention funnel. The e-commerce specialization makes it a vertical tool despite the CRM overlap with horizontal sales tools."
+  },
+  {
+    "slug": "bilanc",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Bilanc uses AI to analyze code and team metrics to help engineering leaders improve productivity, fitting the developer productivity and software-development acceleration segment."
+  },
+  {
+    "slug": "bild-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Construction & Field Operations",
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Bild AI automates Division 8 (doors, frames, hardware) estimating end-to-end for construction, a highly specialized construction takeoff and estimating workflow."
+  },
+  {
+    "slug": "billow-ai-labs",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Billow AI replaces accounting and FP&A staff with AI agents for compliance and audit-readiness, serving the finance and accounting back-office function across enterprise clients."
+  },
+  {
+    "slug": "bindwell",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Agriculture & Food Systems",
+    "confidence": 0.72,
+    "adjacent": "Vertical Intelligence > Life Sciences > Drug Discovery & Biological R&D",
+    "rationale": "Bindwell develops novel pesticides using AI models for agricultural applications, making it primarily an agrochemical company serving the agriculture sector. The AI-driven discovery process overlaps with life sciences methods, but the target market and application domain is agriculture."
+  },
+  {
+    "slug": "biodock",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Labs, Trials & Biomanufacturing",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Biodock automates microscopy image analysis for life science labs, accelerating months of microscopy work through cloud AI—directly supporting laboratory operations in life sciences."
+  },
+  {
+    "slug": "bios-health",
+    "l1": "Embodied AI",
+    "l2": "Medical & Care Robotics",
+    "l3": "Medical, Surgical & Care Robots",
+    "confidence": 0.75,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "BIOS Health builds neural interfaces (physical hardware) for understanding and using nerve data in prosthetics and medicine, requiring physical device development and regulatory certification consistent with medical care robotics. The hardware-software integration for neural interfaces is fundamentally embodied AI."
+  },
+  {
+    "slug": "biostack-platforms",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Acquisition & Labeling",
+    "confidence": 0.82,
+    "adjacent": "Enabling AI > Data & Context > Synthetic & Multimodal Data",
+    "rationale": "BioStack builds real-world training environments and curated data pipelines for healthcare and drug discovery AI, serving as a data infrastructure provider for AI developers rather than delivering direct clinical or research outcomes."
+  },
+  {
+    "slug": "birch-biosciences",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Materials & Scientific Engineering",
+    "confidence": 0.72,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Energy, Climate & Utilities",
+    "rationale": "Birch Biosciences engineers enzymes for plastic recycling using synthetic biology and machine learning, fitting materials and scientific engineering. The environmental application overlaps with climate and sustainability but the core product is bio-engineered enzymes for materials processing."
+  },
+  {
+    "slug": "bitboard",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Search, Research & Analytics",
+    "confidence": 0.78,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "BitBoard enables AI agents to build persistent dashboards and recurring reports from data analysis, serving the business intelligence and decision-support function for knowledge workers across industries."
+  },
+  {
+    "slug": "bite-ninja",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Restaurants, Hospitality & Travel",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Bite Ninja provides a remote-labor platform for fast food and QSR order-taking, deeply embedded in restaurant operations and front-of-house workflows."
+  },
+  {
+    "slug": "bitpatrol",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Testing, Quality & App Security",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "BitPatrol uses AI to detect exposed credentials and code security vulnerabilities in real time, directly serving the application security function for development and security teams."
+  },
+  {
+    "slug": "bizmark",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "General Workflow & Back Office",
+    "confidence": 0.72,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Logistics, Supply Chain & Fleet",
+    "rationale": "Bizmark is an ERP-like operating system spanning manufacturing, logistics, and commerce for companies that make, move, or sell physical goods. Its breadth across multiple functions puts it in cross-functional workflow automation rather than a single industry vertical."
+  },
+  {
+    "slug": "bland-ai",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Voice & Speech Infrastructure",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Bland AI provides the enterprise platform for AI phone calls, serving as voice infrastructure for businesses and developers building voice AI applications at scale."
+  },
+  {
+    "slug": "blaxel",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Browser & Computer-Use Infrastructure",
+    "confidence": 0.78,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Blaxel provides perpetual sandbox environments for AI agents to run code fast, with isolated workspaces, fast mounting, and snapshot capabilities. The sandbox/execution-environment focus aligns with computer-use infrastructure for agents operating in software environments."
+  },
+  {
+    "slug": "blaze-2",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Business Operations > Finance, Accounting & Procurement",
+    "rationale": "Blaze is an agentic finance platform handling cross-border payments and acting as an AI CFO for businesses, with the payments and banking infrastructure at its core. The CFO and bill-payment features create genuine overlap with horizontal finance tools."
+  },
+  {
+    "slug": "blee",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Legal, Compliance & Risk",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Content, Design & Media Production",
+    "rationale": "Blee provides smart compliance review integrated into content creation workflows, serving the regulatory compliance function for marketing and content teams. The compliance-checking focus puts it in Legal, Compliance & Risk despite the content workflow integration point."
+  },
+  {
+    "slug": "blink-new",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Blink is an AI-powered no-code platform for building and launching web apps without coding, directly serving the AI application building segment for non-technical users."
+  },
+  {
+    "slug": "blissway",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Automotive & Mobility Services",
+    "confidence": 0.65,
+    "adjacent": "Vertical Intelligence > Public Sector > Government & Public Administration",
+    "rationale": "Blissway provides prime tech infrastructure for the tolling industry, combining hardware, ML, and IoT for transportation revenue collection. Tolling sits at the intersection of mobility services and government infrastructure, but the transportation workflow focus makes Automotive & Mobility the closer fit."
+  },
+  {
+    "slug": "blitz",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Blitz is a no-code platform for building internal applications and automating manual tasks, fitting the AI app builder segment for low-code development. The internal apps focus creates some overlap with general workflow automation."
+  },
+  {
+    "slug": "bloomy",
+    "l1": "Vertical Intelligence",
+    "l2": "Education & Training",
+    "l3": "Institutional Learning & Teaching",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Bloomy provides AI-powered mastery learning for K-12 students, using AI to personalize exactly what each student should learn—a direct fit for institutional learning and teaching."
+  },
+  {
+    "slug": "blue",
+    "l1": "Personal AI",
+    "l2": "Assist & Discover",
+    "l3": "Personal Assistants & Search",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Blue is a personal AI that runs your phone and handles life tasks on your behalf, targeting individual consumers for everyday personal assistance and life management."
+  },
+  {
+    "slug": "blue-onion",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.82,
+    "adjacent": "Enabling AI > Data & Context > Data Pipelines & Transformation",
+    "rationale": "Blue Onion is a subledger platform and financial data backbone enabling AI-powered finance and accounting workflows, with the primary buyer being CFOs and finance teams. The data infrastructure angle has some overlap with enabling-layer data pipelines."
+  },
+  {
+    "slug": "bluebirds",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Bluebirds automates outbound targeting for go-to-market teams using signals, directly serving the sales and prospecting function to save reps time on manual research."
+  },
+  {
+    "slug": "bluebook",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Bluebook builds AI agents specifically for accounting firms to accelerate research, reconciliations, and month-end close workflows, serving the accounting function directly."
+  },
+  {
+    "slug": "bluedoor",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Pipelines & Transformation",
+    "confidence": 0.78,
+    "adjacent": "Enabling AI > Data & Context > Retrieval, Memory & Knowledge",
+    "rationale": "bluedoor provides APIs and data sources optimized for AI consumption, serving as a data integration and pipeline layer that makes the world's data ready for AI systems to use."
+  },
+  {
+    "slug": "bluejay",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Bluejay provides testing, monitoring, and improvement tools for voice and chat AI agents, engineering trust into AI interactions as the evaluation and quality layer between businesses and their AI deployments."
+  },
+  {
+    "slug": "blueshoe",
+    "l1": "Personal AI",
+    "l2": "Manage Life",
+    "l3": "Personal Finance, Shopping & Home",
+    "confidence": 0.52,
+    "adjacent": "Horizontal Work > Business Operations > Legal, Compliance & Risk",
+    "rationale": "Blueshoe is an AI-native consumer and plaintiff law firm helping individuals with everyday legal issues, serving consumers directly rather than selling tools to businesses. The taxonomy lacks a consumer-legal vertical, so the personal life management category is the closest fit, though confidence is low given the mismatch."
+  },
+  {
+    "slug": "blume-benefits",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Insurance Distribution & Operations",
+    "confidence": 0.80,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Administration, RCM & Patient Access",
+    "rationale": "Blume Benefits is an AI copilot for health insurance brokers to help patients navigate benefits, sitting within insurance brokerage and distribution operations. The health benefits focus creates overlap with healthcare administration."
+  },
+  {
+    "slug": "blyss",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "AI Security, Safety & Governance",
+    "confidence": 0.80,
+    "adjacent": "Enabling AI > Models & Training > Foundation & Domain Models",
+    "rationale": "Blyss provides AI model serving with end-to-end encryption and strong security guarantees via GPU-based confidential computing, making security the core differentiator over being a generic model provider."
+  },
+  {
+    "slug": "bobidi",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Restaurants, Hospitality & Travel",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Bobidi runs Upswell, a platform for restaurant loyalty and new guest acquisition specifically for local restaurants, deeply embedded in restaurant operations and customer retention."
+  },
+  {
+    "slug": "bolna-ai",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Voice & Speech Infrastructure",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Bolna handles voice infrastructure complexity so enterprises can automate calls, serving as the infrastructure layer for building voice AI applications in India and beyond."
+  },
+  {
+    "slug": "bolto",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "HR, Recruiting & Workforce",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Bolto provides AI-powered payroll, HR, and recruiting for companies scaling teams in the US and globally, directly serving the HR and workforce management function."
+  },
+  {
+    "slug": "bond",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Enterprise Agents & AI Coworkers",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Meetings, Documents & Collaboration",
+    "rationale": "Bond acts as an AI Chief of Staff for CEOs and executives, synthesizing company-wide information and taking action across multiple enterprise functions. This broad executive-level AI coworker fits the Enterprise Agents & AI Coworkers segment."
+  },
+  {
+    "slug": "boom-ai",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Customer Support & Success",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Revenue > Sales & Prospecting",
+    "rationale": "Boom AI runs proactive outbound conversations to recover lost revenue and retain customers before churn, fitting customer success and retention. The outbound conversation mechanism creates some overlap with sales prospecting."
+  },
+  {
+    "slug": "boost-robotics",
+    "l1": "Embodied AI",
+    "l2": "Industrial Autonomy",
+    "l3": "Industrial, Warehouse & Field Robots",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Boost Robotics builds autonomous mobile manipulation robots for data center inspection and maintenance, requiring physical hardware and AI autonomy in an industrial field operations context."
+  },
+  {
+    "slug": "booth-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Retail & E-commerce Operations",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Content, Design & Media Production",
+    "rationale": "Booth AI provides generative AI product photography specifically for e-commerce companies to scale their creative output, with the primary buyer being e-commerce teams optimizing product listings and merchandising conversion."
+  },
+  {
+    "slug": "bot-md",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Clinical Care, Diagnostics & Documentation",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Bot MD is an AI clinical assistant purpose-built for doctors to support clinical workflows globally, a direct fit for the clinical care and documentation segment."
+  },
+  {
+    "slug": "botcity",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.80,
+    "adjacent": "Enabling AI > Deploy & Control > AI Security, Safety & Governance",
+    "rationale": "BotCity provides a centralized governance and observability platform for AI-generated Python scripts, unifying them under monitoring and control. This fits evaluation and observability, with a secondary governance angle that borders on AI security."
+  },
+  {
+    "slug": "boton",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Boton provides AI-powered accounting software with an autonomous agent preparing real-time financial statements for SMBs in Latin America, serving the finance and accounting function."
+  },
+  {
+    "slug": "boundary",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.82,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Boundary builds BAML, a programming language specifically for building AI agents, providing the developer tooling layer for AI application construction. The language/SDK nature fits AI App Builders, while the agent focus creates overlap with Agent Frameworks."
+  },
+  {
+    "slug": "boundo",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Boundo uses generative AI to replace SDRs and automate outbound prospecting end-to-end, directly serving the sales and prospecting function."
+  },
+  {
+    "slug": "bountiful",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Agriculture & Food Systems",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Bountiful builds the operating system for the agricultural industry, optimizing farm operations and crop management across the agricultural value chain since 2015."
+  },
+  {
+    "slug": "brainbase-labs",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Enterprise Agents & AI Coworkers",
+    "confidence": 0.72,
+    "adjacent": "Enabling AI > Models & Training > AI Research & Reasoning Systems",
+    "rationale": "Brainbase Labs enables AI in the workforce by building high-fidelity AI labor solutions, positioning itself as an enterprise AI coworker provider. The research lab identity creates some Enabling AI overlap, but the workforce-enabling mission aligns with enterprise AI agents."
+  },
+  {
+    "slug": "brainhi",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Customer Support & Success",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "BrainHi provides an automated AI receptionist for local businesses to handle missed calls and engage new customers, serving the customer support and front-desk function."
+  },
+  {
+    "slug": "brainkey",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Clinical Care, Diagnostics & Documentation",
+    "confidence": 0.80,
+    "adjacent": "Personal AI > Health & Wellbeing > Personal Health, Fitness & Wellness",
+    "rationale": "BrainKey is an AI-driven digital healthcare company targeting brain longevity and dementia prevention through clinical diagnostics and healthcare system partnerships. The clinical and diagnostic focus places it in healthcare delivery, though consumer-facing wellness features create some Personal AI overlap."
+  },
+  {
+    "slug": "bramante",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Labs, Trials & Biomanufacturing",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Bramante makes reagents and software purpose-built for AI-enabled, automated laboratories and personalized medicine, directly serving life science lab operations."
+  },
+  {
+    "slug": "branch-ai",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.72,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Branch AI adds AI-powered search to websites to boost conversions and organic SEO traffic, serving marketing and growth objectives. The SEO optimization and conversion focus fits Marketing, Advertising & Growth, though the API-as-a-service delivery model creates overlap with enabling infrastructure."
+  },
+  {
+    "slug": "bravi",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Construction & Field Operations",
+    "confidence": 0.72,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Restaurants, Hospitality & Travel",
+    "rationale": "Bravi builds an AI operating system for home-services businesses (plumbers, HVAC, etc.), targeting field service operations in the built environment. Home services companies operate in the built world, though their customer communication workflows overlap with service industry operations."
+  },
+  {
+    "slug": "breez-labs",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.62,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Breez Labs helps companies deploy email agents in high-trust domains, suggesting they provide infrastructure or tooling for email agent deployment. Without more detail, the agent deployment infrastructure positioning fits Agent Frameworks & Orchestration."
+  },
+  {
+    "slug": "bretton-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Bretton runs AI-native back-office operations for OCC-, Fed-, and FDIC-regulated banks, deeply embedded in banking operations with regulatory compliance requirements."
+  },
+  {
+    "slug": "brevy",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Customer Support & Success",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Brevy provides an AI chatbot using LLMs to resolve eCommerce support tickets with human oversight, serving the customer support function. While e-commerce is a vertical, the customer support automation tooling applies horizontally."
+  },
+  {
+    "slug": "brewit",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Search, Research & Analytics",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Brewit provides conversational BI agents trained on company databases so every team can query and analyze data, serving the analytics and decision-support function across industries."
+  },
+  {
+    "slug": "brickanta",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Construction & Field Operations",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Brickanta deploys hundreds of construction-specific AI agents for project operations, deeply embedded in built-world workflows for society builders and construction project management."
+  },
+  {
+    "slug": "bricksai",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Inference, Serving & MLOps",
+    "confidence": 0.82,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "BricksAI is an open-source AI gateway that manages how enterprise services call different LLMs, acting as routing and proxy infrastructure in the model serving layer."
+  },
+  {
+    "slug": "brickwise",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Real Estate, Architecture & Property",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Brickwise provides an AI property manager automating maintenance requests, tenant communications, and property operations for landlords and estate agents, deeply embedded in property management workflows."
+  },
+  {
+    "slug": "brighterway",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Insurance Distribution & Operations",
+    "confidence": 0.82,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Administration, RCM & Patient Access",
+    "rationale": "Brighterway uses AI to speed up medical record review specifically for workers' compensation insurance claims processing. Workers' comp is an insurance product, making this an insurance operations workflow rather than general healthcare administration."
+  },
+  {
+    "slug": "broccoli-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Construction & Field Operations",
+    "confidence": 0.75,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Restaurants, Hospitality & Travel",
+    "rationale": "Broccoli AI builds an AI-native operating system for home service businesses like plumbing and HVAC, targeting field service operations in the built environment. Home services companies operate at the intersection of construction field services and general service businesses."
+  }
+]

@@ -1,0 +1,58 @@
+slug: pairio
+name: Pairio
+website: https://pairio.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://pairio.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://pairio.com/blog/
+    route: /blog/
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://pairio.com/de/
+    route: /de/
+    file: de.md
+    status: success
+    images_saved: 0
+  - url: https://pairio.com/blog/same-problems-every-plant-every-industry/
+    route: /blog/same-problems-every-plant-every-industry/
+    file: blog/same-problems-every-plant-every-industry.md
+    status: success
+    images_saved: 0
+  - url: https://pairio.com/de/blog/
+    route: /de/blog/
+    file: de/blog.md
+    status: success
+    images_saved: 0
+  - url: https://pairio.com/de/blog/same-problems-every-plant-every-industry/
+    route: /de/blog/same-problems-every-plant-every-industry/
+    file: de/blog/same-problems-every-plant-every-industry.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://pairio.com/images/report-actions-framed.png
+    file: 01_report-actions-framed.png
+  - url: https://pairio.com/images/written-report-framed.png
+    file: 02_written-report-framed.png
+  - url: https://pairio.com/images/ai-chat-framed.png
+    file: 03_ai-chat-framed.png
+  - url: https://pairio.com/images/document-viewer-framed.png
+    file: 04_document-viewer-framed.png
+  - url: https://pairio.com/images/ai-analysis-pairio.png
+    file: 05_ai-analysis-pairio.png
+  - url: https://pairio.com/logos/pairio-logo-black-final.svg
+    file: 06_pairio-logo-black-final.svg
+  - url: https://pairio.com/logos/elevenlabs-grants.webp
+    file: 07_elevenlabs-grants.webp
+  - url: https://pairio.com/logos/yc-logo.png
+    file: 08_yc-logo.png

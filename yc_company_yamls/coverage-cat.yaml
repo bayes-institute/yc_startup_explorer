@@ -1,0 +1,77 @@
+slug: coverage-cat
+name: Coverage Cat
+url: https://www.ycombinator.com/companies/coverage-cat
+tagline: Consumer Optimized Insurance
+description: "Coverage Cat, the AI-native insurance broker, fixes your coverage limits and finds cheaper premiums. \r\n\r\nWe provide both AI and human support so you can get fast answers on your policy and quickly get a response from a human agent so you can protect you assets or close on a new home. \r\n\r\nThe AI-first approach drives core search, support and shopping experiences to ensure you get the best prices with the correct coverage. "
+batch: S22
+batch_name: Summer 2022
+status: Active
+year_founded: 2022
+team_size: 4
+location: New York City, NY
+city: New York City
+country: US
+industries:
+  - Fintech
+  - Machine Learning
+  - Insurance
+market_industries:
+  primary: AI
+  secondary: Financial Services
+  segment:
+    l1: Vertical Intelligence
+    l2: Financial Services & Insurance
+    l3: Insurance Distribution & Operations
+    confidence: 0.8
+    adjacent: Personal AI > Manage Life > Personal Finance, Shopping & Home
+    rationale: Coverage Cat is an AI-native insurance broker that fixes coverage limits and finds cheaper premiums for consumers — primarily an insurance distribution product, though its consumer-facing nature creates overlap with personal finance tools.
+tags: null
+links:
+  website: https://www.coveragecat.com/
+  linkedin: https://www.linkedin.com/company/coverage-cat
+  twitter: https://twitter.com/coveragecats
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/coverage-cat
+  github: null
+founders:
+  - name: Max Cho
+    role: Founder
+    bio: |-
+      I once knocked my teeth out and spent the next few weeks reading insurance policies to try to pay for their replacements. Prediction tasks with software and data are my jam. I love studying why people do what people do, esp. with ads & marketing.
+
+      Previously: Marketing products @ Google, financial prediction software @ Two Sigma, and catching software exceptions @ Microsoft. 
+    twitter: null
+    linkedin: https://www.linkedin.com/in/max-cho-0a376a24/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ba94ef687ad8abdeed36a551eb2f5d11a42d83c9.jpg
+  - name: Gabriel Botelho
+    role: Co-Founder & CTO
+    bio: Co-founder and CTO @ Coverage Cat
+    twitter: null
+    linkedin: https://www.linkedin.com/in/gb-cc
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/32db7698c55b453d919d3891cce7d25bd1d9d225.jpg
+news:
+  - title: How Silicon Valley Turned on Silicon Valley Bank - WSJ
+    url: https://www.wsj.com/articles/how-silicon-valley-turned-on-silicon-valley-bank-ee293ac9
+    date: Mar 12, 2023
+  - title: The biggest moonshots in YC's S22 batch • TechCrunch
+    url: https://techcrunch.com/2022/09/08/the-biggest-moonshots-in-ycs-s22-batch/
+    date: Sep 08, 2022
+  - title: Coverage Cat is backed by YC
+    url: https://www.coverager.com/coverager-cat-is-backed-by-yc/
+    date: Aug 03, 2022
+launches:
+  - title: Coverage Cat AI Insurance Leaderboard
+    url: https://www.ycombinator.com/launches/RoE-coverage-cat-ai-insurance-leaderboard
+    date: null
+  - title: 'Coverage Cat: Your AI-Native Insurance Agent'
+    url: https://www.ycombinator.com/launches/O7i-coverage-cat-your-ai-native-insurance-agent
+    date: null
+  - title: Coverage Cat - Insurance For People Who Don't Believe In Insurance
+    url: https://www.ycombinator.com/launches/GvY-coverage-cat-insurance-for-people-who-don-t-believe-in-insurance
+    date: null
+job_postings_count: 3
+meta:
+  company_id: 27260
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/9bd0bbec7d523edd1bef0a7fed1c32a4c5e91d07.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

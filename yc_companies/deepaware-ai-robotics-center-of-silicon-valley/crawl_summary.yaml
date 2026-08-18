@@ -1,0 +1,58 @@
+slug: deepaware-ai-robotics-center-of-silicon-valley
+name: DeepAware AI (Robotics Center of Silicon Valley)
+website: https://roboticscenter.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://roboticscenter.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://platform.roboticscenter.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://roboticscenter.ai/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://roboticscenter.ai/platform
+    route: /platform
+    file: platform.md
+    status: success
+    images_saved: 0
+  - url: https://roboticscenter.ai/about/team/
+    route: /about/team/
+    file: about/team.md
+    status: success
+    images_saved: 0
+  - url: https://roboticscenter.ai/about/credentials/
+    route: /about/credentials/
+    file: about/credentials.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://roboticscenter.ai/assets/images/imported/wuji-hand.jpg
+    file: 01_wuji-hand.jpg
+  - url: https://roboticscenter.ai/assets/images/products/unitree-go2.webp
+    file: 02_unitree-go2.webp
+  - url: https://roboticscenter.ai/assets/images/products/paxini-tactile.webp
+    file: 03_paxini-tactile.webp
+  - url: https://roboticscenter.ai/assets/images/products/wuji-glove.webp
+    file: 04_wuji-glove.webp
+  - url: https://roboticscenter.ai/assets/images/products/unitree-g1.webp
+    file: 05_unitree-g1.webp
+  - url: https://roboticscenter.ai/assets/images/events/may8-2026/weila_8ded02bcd3764b122df0aa665a3eb3f7.jpg
+    file: 06_weila_8ded02bcd3764b122df0aa665a3eb3.jpg
+  - url: https://roboticscenter.ai/assets/images/products/openarm.webp
+    file: 07_openarm.webp
+  - url: https://roboticscenter.ai/assets/images/events/may8-2026/jocelin_IMG_2574.jpg
+    file: 08_jocelin_IMG_2574.jpg

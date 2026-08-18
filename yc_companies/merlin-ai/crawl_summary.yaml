@@ -1,0 +1,64 @@
+slug: merlin-ai
+name: Merlin AI
+website: https://www.merlinai.co
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.merlinai.co
+    route: /
+    file: index.md
+    status: success
+    images_saved: 6
+  - url: https://www.merlinai.co/platform
+    route: /platform
+    file: platform.md
+    status: success
+    images_saved: 0
+  - url: https://www.merlinai.co/faqs
+    route: /faqs
+    file: faqs.md
+    status: success
+    images_saved: 0
+  - url: https://www.merlinai.co/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 2
+  - url: https://www.merlinai.co/users
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.merlinai.co/users\""
+  - url: https://www.merlinai.co/plans
+    route: /plans
+    file: plans.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://cdn.sanity.io/images/mje1m2m6/production/3848a2dbb9905acca2a3205a7452d54d9fc49394-487x487.png?rect=0,15,487,458&w=566&h=532&fit=max&auto=format
+    file: 01_3848a2dbb9905acca2a3205a7452d54d9fc4.png
+  - url: >-
+      https://cdn.sanity.io/images/mje1m2m6/production/f16c4ebf7daf9b8cf09045fd0d34241c92169df5-1456x816.png?rect=294,0,868,816&w=566&h=532&fit=max&auto=format
+    file: 02_f16c4ebf7daf9b8cf09045fd0d34241c9216.png
+  - url: >-
+      https://cdn.sanity.io/images/mje1m2m6/production/656c18636c3bd0ff056463cad736c9c2e552cc0e-1456x816.png?rect=294,0,868,816&w=566&h=532&fit=max&auto=format
+    file: 03_656c18636c3bd0ff056463cad736c9c2e552.png
+  - url: >-
+      https://cdn.sanity.io/images/mje1m2m6/production/3848a2dbb9905acca2a3205a7452d54d9fc49394-487x487.png?rect=0,16,487,457&w=344&h=323&fit=max&auto=format
+    file: 04_3848a2dbb9905acca2a3205a7452d54d9fc4.png
+  - url: >-
+      https://cdn.sanity.io/images/mje1m2m6/production/f16c4ebf7daf9b8cf09045fd0d34241c92169df5-1456x816.png?rect=294,0,869,816&w=344&h=323&fit=max&auto=format
+    file: 05_f16c4ebf7daf9b8cf09045fd0d34241c9216.png
+  - url: >-
+      https://cdn.sanity.io/images/mje1m2m6/production/656c18636c3bd0ff056463cad736c9c2e552cc0e-1456x816.png?rect=294,0,869,816&w=344&h=323&fit=max&auto=format
+    file: 06_656c18636c3bd0ff056463cad736c9c2e552.png
+  - url: >-
+      https://cdn.sanity.io/images/mje1m2m6/production/65585e5e240bb6de01e799fb8618570367058450-1456x816.png?rect=294,0,868,816&w=566&h=532&fit=max&auto=format
+    file: 07_65585e5e240bb6de01e799fb861857036705.png
+  - url: >-
+      https://cdn.sanity.io/images/mje1m2m6/production/96ec454bb3da39875a85516f841fa32369b1473d-1456x816.png?rect=294,0,868,816&w=566&h=532&fit=max&auto=format
+    file: 08_96ec454bb3da39875a85516f841fa32369b1.png

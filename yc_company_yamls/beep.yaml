@@ -1,0 +1,53 @@
+slug: beep
+name: Beep
+url: https://www.ycombinator.com/companies/beep
+tagline: Cellular networks for IoT.
+description: Beep makes small, cloud-connected wireless sensors that run on batteries for 10 years. Just place a Beep Sensor where you want it and your data shows up in the cloud. Beep Sensors report their location (GPS), temperature, moisture, pressure, altitude, and motion. They have ports to plug in any other type of sensor you want (e.g., gas, soil, microphone, or camera).
+batch: S14
+batch_name: Summer 2014
+status: Inactive
+year_founded: null
+team_size: 2
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - IoT
+  - Telecommunications
+market_industries:
+  primary: Telecommunications
+  secondary: null
+  segment:
+    l1: Connectivity Services
+    l2: IoT & Sensor Networks
+    confidence: 0.95
+    rationale: Beep makes cellular-connected IoT sensors with 10-year battery life reporting GPS, temperature, and other environmental data. This is the canonical example in the taxonomy for IoT & Sensor Networks.
+tags: null
+links:
+  website: http://www.beepnetworks.com
+  linkedin: null
+  twitter: null
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/beep-2
+  github: null
+founders:
+  - name: Daniel Conrad
+    role: Founder/CEO
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/dconrad
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1516eed5ba92c843cda5a921bf8d4dacde620e29.jpg
+  - name: Shawn Lewis
+    role: Founder
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/shawn-lewis-524a563/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/fc92e709564b3f994ca7f7c66adf42f2efe4b1e1.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 726
+  small_logo_url: null
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

@@ -1,0 +1,46 @@
+slug: bluedoor
+name: bluedoor
+website: https://bluedoor.sh/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 2
+skipped: null
+error: null
+pages:
+  - url: https://bluedoor.sh/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://bluedoor.sh/apis/gas-prices
+    route: /apis/gas-prices
+    file: apis/gas-prices.md
+    status: success
+    images_saved: 0
+  - url: https://bluedoor.sh/enterprise/
+    route: /enterprise/
+    file: enterprise.md
+    status: success
+    images_saved: 0
+  - url: https://bluedoor.sh/apis/gas-prices/docs
+    route: /apis/gas-prices/docs
+    file: apis/gas-prices/docs.md
+    status: success
+    images_saved: 0
+  - url: https://bluedoor.sh/data/gas-prices
+    route: /data/gas-prices
+    file: data/gas-prices.md
+    status: success
+    images_saved: 0
+  - url: https://api.bluedoor.sh/gas-prices/v1/stations?chain=racetrac&state=AL
+    route: /gas-prices/v1/stations
+    file: gas-prices/v1/stations.md
+    status: success
+    images_saved: 2
+images:
+  - url: https://kgnvry-ns1p.b-cdn.net/a/t128.jpg?r=92088368
+    file: 01_t128.jpg
+  - url: https://1a4s4dv-m.ns1pcdn.net/a/t128.jpg?r=73164340
+    file: 02_t128.jpg

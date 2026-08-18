@@ -1,0 +1,27 @@
+slug: baud
+name: Baud
+website: https://baudlabs.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 3
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://baudlabs.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://baudlabs.ai/demo
+    route: /demo
+    file: demo.md
+    status: success
+    images_saved: 0
+  - url: https://baudlabs.ai/partner
+    route: /partner
+    file: partner.md
+    status: success
+    images_saved: 0
+images: []

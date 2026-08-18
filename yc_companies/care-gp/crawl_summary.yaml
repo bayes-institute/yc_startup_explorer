@@ -1,0 +1,58 @@
+slug: care-gp
+name: Care GP
+website: https://caregp.com.au/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://caregp.com.au/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 4
+  - url: https://www.caregp.com.au/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 2
+  - url: https://www.caregp.com.au/demo
+    route: /demo
+    file: demo.md
+    status: success
+    images_saved: 0
+  - url: https://www.caregp.com.au/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 2
+  - url: https://www.caregp.com.au/mission
+    route: /mission
+    file: mission.md
+    status: success
+    images_saved: 0
+  - url: https://www.caregp.com.au/clinics
+    route: /clinics
+    file: clinics.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.sanity.io/images/4w8k7zil/production/447fab1a949086f781aad2d4571041a9bf093a21-1048x1048.svg
+    file: 01_447fab1a949086f781aad2d4571041a9bf09.svg
+  - url: https://cdn.sanity.io/images/4w8k7zil/production/390125fa0cfae4a97a935f16a68e4b6d58c558a8-1048x1048.svg
+    file: 02_390125fa0cfae4a97a935f16a68e4b6d58c5.svg
+  - url: https://www.caregp.com.au/bg-logo-left.svg?dpl=dpl_6ZXoTaquAh1airqLp4YptT59Equh
+    file: 03_bg-logo-left.svg
+  - url: https://www.caregp.com.au/bg-logo-right.svg?dpl=dpl_6ZXoTaquAh1airqLp4YptT59Equh
+    file: 04_bg-logo-right.svg
+  - url: https://www.caregp.com.au/bg-logo-left.svg?dpl=dpl_6ZXoTaquAh1airqLp4YptT59Equh
+    file: 05_bg-logo-left.svg
+  - url: https://www.caregp.com.au/bg-logo-right.svg?dpl=dpl_6ZXoTaquAh1airqLp4YptT59Equh
+    file: 06_bg-logo-right.svg
+  - url: https://cdn.sanity.io/images/4w8k7zil/production/447fab1a949086f781aad2d4571041a9bf093a21-1048x1048.svg
+    file: 07_447fab1a949086f781aad2d4571041a9bf09.svg
+  - url: https://cdn.sanity.io/images/4w8k7zil/production/390125fa0cfae4a97a935f16a68e4b6d58c558a8-1048x1048.svg
+    file: 08_390125fa0cfae4a97a935f16a68e4b6d58c5.svg

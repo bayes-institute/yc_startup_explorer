@@ -1,0 +1,722 @@
+[
+  {
+    "slug": "queue",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Customer Support, Success & Onboarding",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": "Business Operations & Productivity Software > No-Code, Low-Code & Internal Tools Platforms",
+    "rationale": "Queue is an all-in-one platform for agencies to manage client purchasing and client portal access, making client onboarding and service delivery the core workflow. The customer-facing portal and service activation angle places it closer to customer success and onboarding than internal business operations."
+  },
+  {
+    "slug": "quicknode",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "APIs, Integration & Communication Infrastructure",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": "Developer Platform & Infrastructure > Databases, Storage & Data Engineering Infrastructure",
+    "rationale": "QuickNode provides enterprise-grade blockchain node access and developer infrastructure across 80+ chains, fitting squarely into the taxonomy's definition of blockchain node infrastructure under APIs, Integration & Communication Infrastructure. The product's output is reliable blockchain data delivery for engineering teams."
+  },
+  {
+    "slug": "quid",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Marketing Automation, Email & Growth",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Revenue & Customer Engagement Software > CRM, Sales Intelligence & Deal Execution",
+    "rationale": "Hilos (slug: quid) is a WhatsApp API platform for lead profiling, automated follow-ups, and conversion optimization, making it a messaging-channel marketing and lifecycle automation tool. The buyer is a sales or marketing team using WhatsApp as an outreach channel."
+  },
+  {
+    "slug": "quill",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Business Intelligence & Self-Service Analytics",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": "Developer Platform & Infrastructure > APIs, Integration & Communication Infrastructure",
+    "rationale": "Quill provides a React library, API, and management toolkit purpose-built for customer-facing dashboards and reporting, competing in the embedded analytics space. Although developer-facing, its primary output is data visualization and insight delivery rather than enabling other software infrastructure."
+  },
+  {
+    "slug": "quilt-data",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Data Quality, Governance & Pipeline Operations",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Developer Platform & Infrastructure > Databases, Storage & Data Engineering Infrastructure",
+    "rationale": "Quilt manages data like code on top of S3, providing a data hub with cataloging, versioning, and browsing for teams to experiment faster. This is squarely data governance and pipeline management tooling for data engineering teams."
+  },
+  {
+    "slug": "rainforest",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Rainforest is a no-code end-to-end testing platform that integrates with CI/CD pipelines, allowing teams to run automated QA without dedicated testers. Automated testing sits firmly in the pre-deployment SDLC bucket under Build, Test & Developer Experience."
+  },
+  {
+    "slug": "ramani",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "CRM, Sales Intelligence & Deal Execution",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": "Business Operations & Productivity Software > Finance, Accounting & Procurement Software",
+    "rationale": "Ramani gives salespeople a mobile app to track inventory, register customers, and record transactions — a field CRM and sales execution tool for Africa's supply chains. The core user is a salesperson managing customer relationships and sales records."
+  },
+  {
+    "slug": "rapportive",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "CRM, Sales Intelligence & Deal Execution",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Rapportive surfaces contact profiles and social data directly inside email inboxes, serving as a lightweight sales intelligence layer that helps reps establish rapport and research prospects. This is canonical sales intelligence tooling."
+  },
+  {
+    "slug": "raven-tech",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.50,
+    "adjacent": null,
+    "rationale": "Raven Tech focused on AI and next-generation operating systems, suggesting a developer platform or OS-level infrastructure play. Information is sparse; the best-fit category is developer infrastructure given its AI and OS focus, though confidence is low."
+  },
+  {
+    "slug": "ravion",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Cloud, Hosting & Deployment Infrastructure",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": "Developer Platform & Infrastructure > Observability, Reliability & DevOps Operations",
+    "rationale": "Ravion (formerly Flightcontrol) unifies IaC, deployments, CI/CD, and observability into a single interface for DevOps teams, functioning as an internal developer platform. This clearly fits Cloud, Hosting & Deployment Infrastructure."
+  },
+  {
+    "slug": "ravti",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Real Estate, Construction & Field Operations",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Ravti tracks, manages, and procures HVAC systems for large commercial real estate property owners, a domain-native workflow specific to the built environment. This is purpose-built property operations software."
+  },
+  {
+    "slug": "raycast",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Business Operations & Productivity Software > Collaboration, Productivity & Knowledge Management",
+    "rationale": "Raycast is a productivity launcher for engineering teams that speeds up non-coding tasks across Jira, GitHub, and Slack, targeting individual developers and engineering leads. Its primary buyer and use case align with developer productivity tooling."
+  },
+  {
+    "slug": "readme",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "ReadMe builds interactive, personalized developer documentation portals that help companies support and grow developer communities around their APIs. Developer documentation and portal tooling is a canonical developer experience product."
+  },
+  {
+    "slug": "ready",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Government, Nonprofit & Social Impact",
+    "l3": null,
+    "confidence": 0.60,
+    "adjacent": "Vertical & Industry-Specific Software > Fintech & Financial Services Infrastructure",
+    "rationale": "Ready builds collaborative software for regulated utility stakeholders (telecom, electric, water) to coordinate and deliver next-generation digital services, a domain native to public-sector regulated infrastructure. The closest taxonomy bucket is Government, Nonprofit & Social Impact due to the regulated public-utility context."
+  },
+  {
+    "slug": "real-artists",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Real Artists makes a fast, native issue tracker for software projects, a classic developer productivity and project-management tool used by engineering teams in the SDLC."
+  },
+  {
+    "slug": "realm",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Databases, Storage & Data Engineering Infrastructure",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Realm is a mobile database replacing SQLite and Core Data with better data structures, bought by backend and mobile engineers to power applications. This is a canonical database infrastructure product."
+  },
+  {
+    "slug": "recipeui",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "RecipeUI is an open-source Postman alternative for API testing, debugging, and collaboration, targeting developers and QA engineers in the pre-deployment workflow."
+  },
+  {
+    "slug": "recordbook",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "No-Code, Low-Code & Internal Tools Platforms",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Business Operations & Productivity Software > Collaboration, Productivity & Knowledge Management",
+    "rationale": "RecordBook is an Airtable-like platform for SMBs to manage business data, workflows, and teams on mobile in local languages, targeting non-technical business users who need to build and run operational workflows without coding."
+  },
+  {
+    "slug": "redspread",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Cloud, Hosting & Deployment Infrastructure",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Redspread is a collaborative Docker/Kubernetes deployment tool for managing environments from development to production, fitting squarely into cloud hosting and deployment infrastructure for DevOps teams."
+  },
+  {
+    "slug": "refine",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "No-Code, Low-Code & Internal Tools Platforms",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Developer Platform & Infrastructure > Build, Test & Developer Experience",
+    "rationale": "refine is an open-source React framework for rapidly building enterprise internal tools and CRUD applications, positioned explicitly as an open-source Retool for enterprise. The taxonomy identifies refine alongside Retool and Windmill as direct competitors in the No-Code/Internal Tools segment."
+  },
+  {
+    "slug": "reflect",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Reflect is a no-code test automation platform for web apps that lets teams run automated end-to-end tests without writing Selenium code, placing it firmly in the testing and developer experience segment."
+  },
+  {
+    "slug": "refresh",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.60,
+    "adjacent": "Vertical & Industry-Specific Software > Scientific, Media & Specialized Domain Software",
+    "rationale": "Refresh builds reinforcement learning environments specifically for coding and computer use, serving as infrastructure for AI agent training in software engineering workflows. Although it straddles scientific compute and developer tooling, its focus on software engineering tasks makes Build, Test & Developer Experience the best fit."
+  },
+  {
+    "slug": "regbase",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Legal, Compliance & Document Automation",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": null,
+    "rationale": "Regbase automates corporate compliance worldwide, with a founder background in regulatory research at a law firm, firmly positioning it in the compliance management and legal operations segment."
+  },
+  {
+    "slug": "rejot",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "APIs, Integration & Communication Infrastructure",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "ReJot turns complex API integrations into drop-in full-stack libraries, building an open-source framework (Fragno) for packaging backend API endpoints into SDK-style integrations. This is API integration infrastructure for developers."
+  },
+  {
+    "slug": "release",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Cloud, Hosting & Deployment Infrastructure",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Release delivers staging environments as a service, automatically generating environment copies per pull request to eliminate deployment bottlenecks for engineering teams. This is environments-as-a-service within cloud and deployment infrastructure."
+  },
+  {
+    "slug": "remail",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "reMail was an email search app for iPhone that indexed all user email locally for comprehensive search, serving individual knowledge workers' productivity needs. Email productivity tools belong in Collaboration, Productivity & Knowledge Management."
+  },
+  {
+    "slug": "renderlet",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": "Developer Platform & Infrastructure > Cloud, Hosting & Deployment Infrastructure",
+    "rationale": "Renderlet is a framework for building high-performance interactive graphics applications that run anywhere, targeting developers building cross-platform interactive software. It is a developer framework/SDK in the build and developer experience layer."
+  },
+  {
+    "slug": "replit",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Replit is a collaborative browser-based IDE and development environment with 20M+ developers, providing the full software development lifecycle in-browser. This is the canonical developer experience and coding tooling product."
+  },
+  {
+    "slug": "reploy",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Cloud, Hosting & Deployment Infrastructure",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Reploy generates full-stack staging environments and preview deployments per pull request, making it an environments-as-a-service product for web development teams, fitting squarely in Cloud, Hosting & Deployment Infrastructure."
+  },
+  {
+    "slug": "repool",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Fintech & Financial Services Infrastructure",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Repool modernizes hedge fund back-office software and services — fund launch, administration, and operations — which is domain-native to financial services with regulatory context specific to private fund management."
+  },
+  {
+    "slug": "requestly",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Requestly is an open-source API testing and interception tool (Postman alternative) that lets developers mock, intercept, and test API responses, a developer productivity product within the SDLC."
+  },
+  {
+    "slug": "rescale",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Scientific, Media & Specialized Domain Software",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Rescale is a cloud HPC platform for computational engineering and R&D, serving engineers and researchers running simulations for product design and scientific discovery. Scientific compute infrastructure is a core part of the Scientific, Media & Specialized Domain Software segment."
+  },
+  {
+    "slug": "rescue-forensics",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Government, Nonprofit & Social Impact",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Rescue Forensics archives and analyzes commercial sex advertisement data to provide actionable intelligence to law enforcement agencies combating human trafficking, making it a purpose-built civic/government software product."
+  },
+  {
+    "slug": "rescuetime",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "RescueTime tracks how individuals spend their time across applications, helps set focus boundaries, and supports work-life balance — a time-tracking and personal productivity tool for knowledge workers."
+  },
+  {
+    "slug": "resend",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "APIs, Integration & Communication Infrastructure",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Resend is a transactional email API for developers, explicitly positioned as an alternative to SendGrid and Postmark. Transactional email APIs for developer buyers are a defined member of the APIs, Integration & Communication Infrastructure segment."
+  },
+  {
+    "slug": "rethinkdb",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Databases, Storage & Data Engineering Infrastructure",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "RethinkDB is an open-source scalable database with a real-time push model, bought by backend engineers to power applications requiring live data streaming. This is a canonical database infrastructure product."
+  },
+  {
+    "slug": "retool",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "No-Code, Low-Code & Internal Tools Platforms",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Retool is the defining company in the rapid internal tool building category, explicitly called out in the taxonomy's crowded-areas section as the benchmark competitor. The product lets non-developers and semi-technical teams build dashboards and workflows quickly."
+  },
+  {
+    "slug": "retrofix",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "No-Code, Low-Code & Internal Tools Platforms",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": "Business Operations & Productivity Software > Collaboration, Productivity & Knowledge Management",
+    "rationale": "RetroFix is an automation platform where users describe workflows in natural language to automate manual work, competing with no-code automation tools. The natural-language workflow builder positions it in the no-code/low-code segment."
+  },
+  {
+    "slug": "revenir",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Fintech & Financial Services Infrastructure",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "Revenir provides an API solution for VAT reclaim globally, a financial service with regulatory complexity specific to tax and financial services. The API-driven VAT refund infrastructure is native to financial services operations."
+  },
+  {
+    "slug": "revenuecat",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "APIs, Integration & Communication Infrastructure",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": "Vertical & Industry-Specific Software > Fintech & Financial Services Infrastructure",
+    "rationale": "RevenueCat is a mobile SDK and API that abstracts the complex subscription systems of App Store and Google Play for developers, making it a developer-facing infrastructure primitive for in-app subscription management."
+  },
+  {
+    "slug": "riot",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Security, Identity & Access Infrastructure",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": "Business Operations & Productivity Software > Legal, Compliance & Document Automation",
+    "rationale": "Riot is a SaaS platform for security teams to run cybersecurity awareness programs for employees, protecting companies from social engineering and phishing. Security awareness is bought by security/IT teams and falls within the security infrastructure buyer persona."
+  },
+  {
+    "slug": "rivet",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Cloud, Hosting & Deployment Infrastructure",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Developer Platform & Infrastructure > Databases, Storage & Data Engineering Infrastructure",
+    "rationale": "Rivet Actors are an open-source primitive for stateful workloads — AI agents, collaborative apps, and durable execution — serving as serverless/stateful compute infrastructure for developers. This is a cloud runtime and hosting primitive."
+  },
+  {
+    "slug": "roost",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "APIs, Integration & Communication Infrastructure",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Revenue & Customer Engagement Software > Marketing Automation, Email & Growth",
+    "rationale": "Roost provides web push notification infrastructure for websites including geolocation, A/B testing, and audience growth features, sold to developers as a notification delivery API. When the buyer is a developer integrating push notifications, this belongs in APIs, Integration & Communication Infrastructure."
+  },
+  {
+    "slug": "rtcanary",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Observability, Reliability & DevOps Operations",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": "Data Analytics & Intelligence Software > Product & Digital Analytics",
+    "rationale": "RTCanary is a monitoring and analytics plugin for video chat platforms (WebRTC), providing real-time quality monitoring for SRE and engineering teams managing video infrastructure reliability."
+  },
+  {
+    "slug": "rulebricks",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "No-Code, Low-Code & Internal Tools Platforms",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": "Developer Platform & Infrastructure > APIs, Integration & Communication Infrastructure",
+    "rationale": "Rulebricks adds decision-making and business rules capabilities to automated workflows, targeting process owners who need to edit logic without engineering help. It is a no-code rules engine layer on top of workflow automation tools."
+  },
+  {
+    "slug": "runrl",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Scientific, Media & Specialized Domain Software",
+    "l3": null,
+    "confidence": 0.58,
+    "adjacent": "Developer Platform & Infrastructure > Cloud, Hosting & Deployment Infrastructure",
+    "rationale": "RunRL provides reinforcement learning as a service to improve LLMs and AI agents at specific tasks, a specialized ML training infrastructure product. Scientific compute and specialized professional workflows best captures this niche."
+  },
+  {
+    "slug": "runway",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Runway automates mobile app release processes to make them easier and more reliable for development teams, functioning as a CI/CD and release management tool specific to mobile app pipelines."
+  },
+  {
+    "slug": "rutter",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Fintech & Financial Services Infrastructure",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": "Developer Platform & Infrastructure > APIs, Integration & Communication Infrastructure",
+    "rationale": "Rutter is a unified API for business financial data powering B2B fintech products, connecting to customers' financial systems. Its regulatory context, financial data assets, and fintech-native buyer make it a Fintech & Financial Services Infrastructure product, analogous to Plaid."
+  },
+  {
+    "slug": "ryvn",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Cloud, Hosting & Deployment Infrastructure",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Ryvn provides devtools and infrastructure to deploy any workload on any cloud or on-premises, including Bring Your Own Cloud (BYOC) for SaaS vendors. This is cloud deployment and hosting infrastructure for DevOps teams."
+  },
+  {
+    "slug": "s2-dev",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Databases, Storage & Data Engineering Infrastructure",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "S2 is an API for durable, unlimited real-time streams, providing a managed streaming data infrastructure building block for engineers. Streaming platforms are explicitly included in the Databases, Storage & Data Engineering Infrastructure segment."
+  },
+  {
+    "slug": "safebase",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Security, Identity & Access Infrastructure",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Business Operations & Productivity Software > Legal, Compliance & Document Automation",
+    "rationale": "SafeBase is a Trust Center platform that helps security teams proactively share security, compliance, and privacy information and automate security questionnaire responses. The buyer is a security team, and the product automates compliance evidence sharing as a security infrastructure primitive."
+  },
+  {
+    "slug": "safely-finance",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Real Estate, Construction & Field Operations",
+    "l3": null,
+    "confidence": 0.58,
+    "adjacent": "Vertical & Industry-Specific Software > Fintech & Financial Services Infrastructure",
+    "rationale": "Safely Finance is a BNPL product specifically built for the moving and rental market, helping properties reduce bad debt and renters overcome payment barriers. Its distribution and product design are native to residential real estate operations."
+  },
+  {
+    "slug": "sails-co",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": null,
+    "rationale": "The Sails Company is the organization behind the Sails.js framework (a Node.js MVC framework) and offers professional web/mobile development services. As the maintainer of a widely-used developer framework, it fits best within Build, Test & Developer Experience."
+  },
+  {
+    "slug": "salt-security",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Security, Identity & Access Infrastructure",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Salt Security is an API security platform that protects modern applications from breaches through their APIs using cloud-scale data and behavioral analysis. API security infrastructure sold to security teams is a clear fit for Security, Identity & Access Infrastructure."
+  },
+  {
+    "slug": "sameplan",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "CRM, Sales Intelligence & Deal Execution",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Revenue & Customer Engagement Software > Sales Enablement, Coaching & Revenue Intelligence",
+    "rationale": "Sameplan is a customer-facing collaboration tool for sales teams and prospects to manage complex enterprise deals through mutual action plans, aligning to the taxonomy's definition of digital sales rooms and deal collaboration tools."
+  },
+  {
+    "slug": "sammy-labs",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Legal, Compliance & Document Automation",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": null,
+    "rationale": "SAMMY Labs builds computational law infrastructure for AI agents so legal questions get deterministic answers with audit trails, targeting legal operations teams and legal automation workflows. This is legal technology and compliance automation."
+  },
+  {
+    "slug": "satsuma",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "APIs, Integration & Communication Infrastructure",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Developer Platform & Infrastructure > Databases, Storage & Data Engineering Infrastructure",
+    "rationale": "Satsuma provides reliable blockchain indexing and querying for web3 engineering teams, letting developers access decoded multi-chain data through a customizable API. This is blockchain data delivery infrastructure for developers."
+  },
+  {
+    "slug": "scanate-fellow",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Fintech & Financial Services Infrastructure",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": null,
+    "rationale": "Scanate/Fellow provides an API for invoice financing, a financial services product with regulatory and licensing requirements native to trade finance and lending infrastructure."
+  },
+  {
+    "slug": "scaphold-io",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Cloud, Hosting & Deployment Infrastructure",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Developer Platform & Infrastructure > APIs, Integration & Communication Infrastructure",
+    "rationale": "Scaphold.io is a GraphQL-as-a-service backend platform providing push notifications, analytics, file storage, and custom code execution — a backend-as-a-service that enables developers to build applications without managing infrastructure."
+  },
+  {
+    "slug": "scratch-data",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Databases, Storage & Data Engineering Infrastructure",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Data Analytics & Intelligence Software > Data Quality, Governance & Pipeline Operations",
+    "rationale": "ScratchDB automates all aspects of managing an analytical database (Clickhouse-based) including ingestion, queries, replication, and sharding, serving as managed analytical database infrastructure for engineering teams."
+  },
+  {
+    "slug": "screenhero",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Screenhero is a collaborative screen-sharing tool where multiple users each have their own mouse pointer, enabling real-time co-working on any application. This is a classic collaboration and remote productivity tool for knowledge workers."
+  },
+  {
+    "slug": "screenleap-inc",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Screenleap provides one-click, installation-free screen sharing viewable on any web-enabled device, serving as a lightweight remote collaboration tool for business users across industries."
+  },
+  {
+    "slug": "seal-2",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Healthcare, Life Sciences & Regulated Industries",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": "Business Operations & Productivity Software > Legal, Compliance & Document Automation",
+    "rationale": "Seal is an all-in-one workspace for companies making regulated products (medical devices, pharma, food), encoding compliance and document workflows specific to regulated manufacturing. The regulated-product domain moat places it in Healthcare, Life Sciences & Regulated Industries."
+  },
+  {
+    "slug": "seam",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "APIs, Integration & Communication Infrastructure",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Seam provides a unified API for developers to connect and control third-party IoT devices (door locks, thermostats, access control), a developer-facing integration infrastructure product for the connected devices ecosystem."
+  },
+  {
+    "slug": "seer",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Hospitality, Food & Retail Operations",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Revenue & Customer Engagement Software > CRM, Sales Intelligence & Deal Execution",
+    "rationale": "Seer helps retail salespeople (luxury fashion, boutiques) create personalized shoppable Lookbooks sent via email and SMS to customers, a tool native to physical retail sales workflow. The founder background in luxury fashion retail confirms domain specificity."
+  },
+  {
+    "slug": "segment",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Marketing, Revenue & Attribution Analytics",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Developer Platform & Infrastructure > APIs, Integration & Communication Infrastructure",
+    "rationale": "Segment is the canonical customer data platform (CDP), collecting customer events and routing them to analytics, marketing automation, and data tools. The taxonomy explicitly includes CDPs under Marketing, Revenue & Attribution Analytics, and Segment's primary buyer is marketing operations and growth teams."
+  },
+  {
+    "slug": "semiotic",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Marketing Automation, Email & Growth",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": "Business Operations & Productivity Software > No-Code, Low-Code & Internal Tools Platforms",
+    "rationale": "Semiotic builds AI design agents starting with landing page builders for fast-growing startups, competing in the website/landing page creation market for marketing teams. Landing page and website builders for marketers fit Marketing Automation, Email & Growth."
+  },
+  {
+    "slug": "sendo",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "APIs, Integration & Communication Infrastructure",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Sendo is an SMS/RCS API for startups with developer-friendly documentation, dashboards, and monitoring features, directly analogous to Twilio as transactional messaging infrastructure for developers."
+  },
+  {
+    "slug": "serial",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Scientific, Media & Specialized Domain Software",
+    "l3": null,
+    "confidence": 0.58,
+    "adjacent": "Vertical & Industry-Specific Software > Real Estate, Construction & Field Operations",
+    "rationale": "Serial helps manufacturers root-cause production issues in minutes by integrating with manufacturing data sources, a specialized operational intelligence tool for manufacturing workflows that does not fit neatly in the built-environment or healthcare verticals."
+  },
+  {
+    "slug": "sero",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Customer Support, Success & Onboarding",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Sero is an intelligent customer implementation platform using AI agents to help onboarding, implementation, and professional services teams at B2B companies onboard customers faster and more consistently. This maps directly to customer onboarding and success tooling."
+  },
+  {
+    "slug": "sherpa",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Product & Digital Analytics",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": "Revenue & Customer Engagement Software > Marketing Automation, Email & Growth",
+    "rationale": "Sherpa automatically studies visitor behavior, builds better pages, tests them on live traffic, and keeps winning variants — a conversion rate optimization and A/B testing platform. The A/B testing and behavior analysis product fits Product & Digital Analytics, where the buyer is a product or growth team."
+  },
+  {
+    "slug": "siasto",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Siasto is a project management and collaboration tool for SMBs integrating with Google Apps, Gmail, Google Drive, and Dropbox, enabling teams to manage tasks and communicate across departments."
+  },
+  {
+    "slug": "sigmaos",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": null,
+    "rationale": "SigmaOS is a productivity-focused browser designed for founders, researchers, and content creators to work faster on the web, reducing tab overload and distractions. As a knowledge worker productivity tool, it belongs in Collaboration, Productivity & Knowledge Management."
+  },
+  {
+    "slug": "signoz",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Observability, Reliability & DevOps Operations",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "SigNoz is an open-source observability platform (OpenTelemetry-native) with logs, traces, and metrics — a direct open-source alternative to DataDog and NewRelic. This is the canonical observability and reliability tooling for SRE/DevOps teams."
+  },
+  {
+    "slug": "simetrik",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Finance, Accounting & Procurement Software",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Business Operations & Productivity Software > No-Code, Low-Code & Internal Tools Platforms",
+    "rationale": "Simetrik is a no-code enterprise SaaS platform for financial control automation, empowering finops and accounting teams to automate reconciliation and financial controls without engineering involvement. The primary buyer and workflow are in finance and accounting operations."
+  },
+  {
+    "slug": "simperium",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Databases, Storage & Data Engineering Infrastructure",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": "Developer Platform & Infrastructure > APIs, Integration & Communication Infrastructure",
+    "rationale": "Simperium is a platform for syncing content in real-time across people and devices, serving as data synchronization infrastructure for developers building collaborative applications. Real-time sync infrastructure is closest to Databases, Storage & Data Engineering Infrastructure."
+  },
+  {
+    "slug": "simplehash",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "APIs, Integration & Communication Infrastructure",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Developer Platform & Infrastructure > Databases, Storage & Data Engineering Infrastructure",
+    "rationale": "SimpleHash is a multi-chain token data platform providing a single API to query all blockchain data across chains, serving web3 developers who need unified blockchain data access. This is blockchain data delivery infrastructure."
+  },
+  {
+    "slug": "singlestore",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Databases, Storage & Data Engineering Infrastructure",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "SingleStore (formerly MemSQL) is a cloud-native operational database built for high ingest and query performance, bought by backend and data engineers to power modern applications and analytical systems. This is a canonical database infrastructure product."
+  },
+  {
+    "slug": "sixa",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Cloud, Hosting & Deployment Infrastructure",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Business Operations & Productivity Software > Collaboration, Productivity & Knowledge Management",
+    "rationale": "Sixa provides full personal computers running in the cloud via a client app, enabling remote desktop access to a cloud-hosted compute environment. This is cloud-hosted compute/virtual desktop infrastructure."
+  },
+  {
+    "slug": "sixty",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Customer Support, Success & Onboarding",
+    "l3": null,
+    "confidence": 0.55,
+    "adjacent": "Business Operations & Productivity Software > Collaboration, Productivity & Knowledge Management",
+    "rationale": "Sixty is an on-demand expert help marketplace where users hire specialists by the minute for screenshare-based support with web apps, design, and development. The closest taxonomy fit is customer support and onboarding, given the expert-guided help delivery model."
+  }
+]

@@ -1,0 +1,42 @@
+slug: vobi
+name: Vobi
+website: https://www.vobi.com.br
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.vobi.com.br
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.vobi.com.br/funcionalidades/cronograma-de-projetos
+    route: /funcionalidades/cronograma-de-projetos
+    file: funcionalidades/cronograma-de-projetos.md
+    status: success
+    images_saved: 0
+  - url: https://www.vobi.com.br/funcionalidades/gestao-de-tarefas
+    route: /funcionalidades/gestao-de-tarefas
+    file: funcionalidades/gestao-de-tarefas.md
+    status: success
+    images_saved: 0
+  - url: https://www.vobi.com.br/funcionalidades/orcamento-de-projeto
+    route: /funcionalidades/orcamento-de-projeto
+    file: funcionalidades/orcamento-de-projeto.md
+    status: success
+    images_saved: 0
+  - url: https://www.vobi.com.br/funcionalidades/extensao-de-captura
+    route: /funcionalidades/extensao-de-captura
+    file: funcionalidades/extensao-de-captura.md
+    status: success
+    images_saved: 0
+  - url: https://www.vobi.com.br/funcionalidades/biblioteca-de-produtos
+    route: /funcionalidades/biblioteca-de-produtos
+    file: funcionalidades/biblioteca-de-produtos.md
+    status: success
+    images_saved: 0
+images: []

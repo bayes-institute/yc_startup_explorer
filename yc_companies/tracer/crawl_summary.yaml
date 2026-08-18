@@ -1,0 +1,44 @@
+slug: tracer
+name: Tracer
+website: https://tracerml.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 1
+skipped: null
+error: null
+pages:
+  - url: https://tracerml.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://echo.tracerml.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://echo.tracerml.ai/eval/
+    route: /eval/
+    file: eval.md
+    status: success
+    images_saved: 0
+  - url: https://tracerml.ai/blog/
+    route: /blog/
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://echo.tracerml.ai/acceptable-use
+    route: /acceptable-use
+    file: acceptable-use.md
+    status: success
+    images_saved: 0
+  - url: https://tracerml.ai/blog/ai-app-margins-and-valuation.html
+    route: /blog/ai-app-margins-and-valuation.html
+    file: blog/ai-app-margins-and-valuation.html.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://tracerml.ai/assets/echo-logo.svg
+    file: 01_echo-logo.svg

@@ -1,0 +1,66 @@
+slug: rivet-design
+name: Rivet
+website: https://rivet.design/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://rivet.design/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://docs.rivet.design/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://docs.rivet.design/releases
+    route: /releases
+    file: releases.md
+    status: success
+    images_saved: 8
+  - url: https://docs.rivet.design/mcp-guide
+    route: /mcp-guide
+    file: mcp-guide.md
+    status: success
+    images_saved: 0
+  - url: https://docs.rivet.design/llms.txt
+    route: /llms.txt
+    file: llms.txt.md
+    status: success
+    images_saved: 0
+  - url: https://docs.rivet.design/quickstart
+    route: /quickstart
+    file: quickstart.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://mintcdn.com/rivet-7ef2cd7c/M5KU9bmmGogD6GRn/images/gradients@2z.png?fit=max&auto=format&n=M5KU9bmmGogD6GRn&q=85&s=8ab3ea1580455193486eed7306315064
+    file: 01_gradients_2z.png
+  - url: >-
+      https://mintcdn.com/rivet-7ef2cd7c/ku8tSFIsLteYj_qV/images/image-2.png?fit=max&auto=format&n=ku8tSFIsLteYj_qV&q=85&s=d173fd27cbc967c5f52236b92201e7f7
+    file: 02_image-2.png
+  - url: >-
+      https://mintcdn.com/rivet-7ef2cd7c/f0pW3Aa1Kgw9M7WV/images/image-4.png?fit=max&auto=format&n=f0pW3Aa1Kgw9M7WV&q=85&s=d856561aa1da0efb83e65d224105415c
+    file: 03_image-4.png
+  - url: >-
+      https://mintcdn.com/rivet-7ef2cd7c/I2Up914ESF7I6x5C/images/integrations.png?fit=max&auto=format&n=I2Up914ESF7I6x5C&q=85&s=af678015115e107d7160db5d3178885a
+    file: 04_integrations.png
+  - url: >-
+      https://mintcdn.com/rivet-7ef2cd7c/bmWk6_mi027udIa3/images/padding-margin@2x.png?fit=max&auto=format&n=bmWk6_mi027udIa3&q=85&s=64e6541c52bc807b0d96061e1e745baa
+    file: 05_padding-margin_2x.png
+  - url: >-
+      https://mintcdn.com/rivet-7ef2cd7c/bmWk6_mi027udIa3/images/comments.png?fit=max&auto=format&n=bmWk6_mi027udIa3&q=85&s=704a86d2478c5e516921a6742f7c9d0a
+    file: 06_comments.png
+  - url: >-
+      https://mintcdn.com/rivet-7ef2cd7c/qK6L8ZiWNt3_zCST/images/chat@2x.png?fit=max&auto=format&n=qK6L8ZiWNt3_zCST&q=85&s=989ae3a59465aa4c18d5f1db44f72820
+    file: 07_chat_2x.png
+  - url: >-
+      https://mintcdn.com/rivet-7ef2cd7c/whuRDXBxpQJsNmYT/images/switcher.png?fit=max&auto=format&n=whuRDXBxpQJsNmYT&q=85&s=e6bb27032352dfae3c5a148c0e9502ff
+    file: 08_switcher.png

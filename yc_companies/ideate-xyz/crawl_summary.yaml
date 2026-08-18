@@ -1,0 +1,42 @@
+slug: ideate-xyz
+name: ideate.xyz
+website: https://ideate.xyz
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://ideate.xyz
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://ideate.xyz/blogs
+    route: /blogs
+    file: blogs.md
+    status: success
+    images_saved: 0
+  - url: https://ideate.xyz/blogs/posts/product-update-7-april-2025
+    route: /blogs/posts/product-update-7-april-2025
+    file: blogs/posts/product-update-7-april-2025.md
+    status: success
+    images_saved: 0
+  - url: https://ideate.xyz/blogs/posts/image-to-3d-model-best-practices
+    route: /blogs/posts/image-to-3d-model-best-practices
+    file: blogs/posts/image-to-3d-model-best-practices.md
+    status: success
+    images_saved: 0
+  - url: https://ideate.xyz/blogs/posts/ai-3d-model-comparison-trellis-tripo-meshy-rodin-hunyuan
+    route: /blogs/posts/ai-3d-model-comparison-trellis-tripo-meshy-rodin-hunyuan
+    file: blogs/posts/ai-3d-model-comparison-trellis-tripo-meshy-rodin-hunyuan.md
+    status: success
+    images_saved: 0
+  - url: https://ideate.xyz/blogs/posts/sketchup-ai-3d-model-workflow
+    route: /blogs/posts/sketchup-ai-3d-model-workflow
+    file: blogs/posts/sketchup-ai-3d-model-workflow.md
+    status: success
+    images_saved: 0
+images: []

@@ -1,0 +1,58 @@
+slug: synthio-labs
+name: Synthio Labs
+website: https://synthiolabs.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://synthiolabs.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://synthiolabs.com/customers
+    route: /customers
+    file: customers.md
+    status: success
+    images_saved: 0
+  - url: https://synthiolabs.com/simulation-studio
+    route: /simulation-studio
+    file: simulation-studio.md
+    status: success
+    images_saved: 0
+  - url: https://synthiolabs.com/jarvis
+    route: /jarvis
+    file: jarvis.md
+    status: success
+    images_saved: 0
+  - url: https://synthiolabs.com/ather
+    route: /ather
+    file: ather.md
+    status: success
+    images_saved: 0
+  - url: https://synthiolabs.com/helix
+    route: /helix
+    file: helix.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/689828b63c4123f89f242136/69b71a887c5a69bca48ffa6c_p1.webp
+    file: 01_69b71a887c5a69bca48ffa6c_p1.webp
+  - url: https://cdn.prod.website-files.com/689828b63c4123f89f242136/69b851c1627644e75e2e924f_p2.webp
+    file: 02_69b851c1627644e75e2e924f_p2.webp
+  - url: https://cdn.prod.website-files.com/689828b63c4123f89f242136/69b851c178e1a908fa55d86f_p3.webp
+    file: 03_69b851c178e1a908fa55d86f_p3.webp
+  - url: https://cdn.prod.website-files.com/689828b63c4123f89f242136/69c55531d723fae4fb3a84a5_Frame%202147240519.webp
+    file: 04_69c55531d723fae4fb3a84a5_Frame_20214.webp
+  - url: https://cdn.prod.website-files.com/689828b63c4123f89f242136/69ce95d56c484b0d0865a087_Frame%202147241328%20(6).svg
+    file: 05_69ce95d56c484b0d0865a087_Frame_20214.svg
+  - url: https://cdn.prod.website-files.com/689828b63c4123f89f242136/69d00a2bad0739405cf10de9_Frame%202147241328%20(1).svg
+    file: 06_69d00a2bad0739405cf10de9_Frame_20214.svg
+  - url: https://cdn.prod.website-files.com/689828b63c4123f89f242136/69304ef262aaac1ca921c9b0_Logo%20(1).svg
+    file: 07_69304ef262aaac1ca921c9b0_Logo_20_1_.svg
+  - url: https://cdn.prod.website-files.com/689828b63c4123f89f242136/6931e0a702b0293a48a337ea_white-logo.svg
+    file: 08_6931e0a702b0293a48a337ea_white-logo.svg

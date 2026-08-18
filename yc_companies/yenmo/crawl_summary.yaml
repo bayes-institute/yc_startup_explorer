@@ -1,0 +1,54 @@
+slug: yenmo
+name: Yenmo
+website: https://yenmo.in/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 4
+pages_failed: 2
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://yenmo.in/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://yenmo.in/products/loan-against-mutual-funds
+    route: /products/loan-against-mutual-funds
+    file: products/loan-against-mutual-funds.md
+    status: success
+    images_saved: 0
+  - url: https://yenmo.in/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://partner.yenmo.in/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://yenmo.in/blog
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://yenmo.in/blog\", waitin"
+  - url: https://yenmo.in/bajaj
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://yenmo.in/bajaj\", waiti"
+images:
+  - url: https://yenmo.in/_next/static/media/downloadqr.c7d3de01.svg
+    file: 01_downloadqr_c7d3de01.svg
+  - url: https://yenmo.in/_next/static/media/GooglePlayStoreButton.2e1be293.svg
+    file: 02_GooglePlayStoreButton_2e1be293.svg
+  - url: https://yenmo.in/_next/static/media/GooglePlayStoreButton.2e1be293.svg
+    file: 03_GooglePlayStoreButton_2e1be293.svg
+  - url: https://yenmo.in/_next/static/media/AppStoreButton.a52a1e32.svg
+    file: 04_AppStoreButton_a52a1e32.svg
+  - url: https://yenmo.in/_next/static/media/BajajLogo.9805a4c9.svg
+    file: 05_BajajLogo_9805a4c9.svg
+  - url: https://yenmo.in/_next/static/media/CAMS.37f10959.svg
+    file: 06_CAMS_37f10959.svg
+  - url: https://yenmo.in/_next/static/media/Digi.00df12b1.svg
+    file: 07_Digi_00df12b1.svg
+  - url: https://yenmo.in/_next/static/media/KFin.fbdc4296.svg
+    file: 08_KFin_fbdc4296.svg

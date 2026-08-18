@@ -1,0 +1,43 @@
+slug: efference
+name: Efference
+website: https://efference.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 3
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://efference.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://efference.ai/m1/
+    route: /m1/
+    file: m1.md
+    status: success
+    images_saved: 0
+  - url: https://efference.ai/h1/
+    route: /h1/
+    file: h1.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://efference.ai/assets/m1.png
+    file: 01_m1.png
+  - url: https://efference.ai/assets/h1.png
+    file: 02_h1.png
+  - url: https://efference.ai/assets/meta.png
+    file: 03_meta.png
+  - url: https://efference.ai/assets/meta.png
+    file: 04_meta.png
+  - url: https://efference.ai/assets/stanford.svg
+    file: 05_stanford.svg
+  - url: https://efference.ai/assets/stanford.svg
+    file: 06_stanford.svg
+  - url: https://efference.ai/assets/tesla.png
+    file: 07_tesla.png
+  - url: https://efference.ai/assets/tesla.png
+    file: 08_tesla.png

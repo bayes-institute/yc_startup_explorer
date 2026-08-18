@@ -1,0 +1,69 @@
+slug: centaur
+name: Centaur
+url: https://www.ycombinator.com/companies/centaur
+tagline: We Create Superior Data By Making Annotation Competitive
+description: The best AI models aren’t just trained and evaluated with human data; they’re built with superhuman data. The strongest datasets emerge through collective intelligence, where humans and machines work together to outperform either one alone. At Centaur, we create superior quality data by turning annotation into an arena where experts and AI compete.
+batch: W19
+batch_name: Winter 2019
+status: Active
+year_founded: 2017
+team_size: 45
+location: Boston
+city: Boston
+country: US
+industries:
+  - Artificial Intelligence
+  - Data Science
+  - Crowdsourcing
+  - Data Labeling
+market_industries:
+  primary: AI
+  secondary: null
+  segment:
+    l1: Enabling AI
+    l2: Data & Context
+    l3: Data Acquisition & Labeling
+    confidence: 0.88
+    adjacent: Enabling AI > Data & Context > Synthetic & Multimodal Data
+    rationale: Centaur creates superior annotation data by making the labeling process competitive, producing the high-quality human feedback datasets used to train and evaluate AI models.
+tags: null
+links:
+  website: https://centaur.ai/
+  linkedin: https://www.linkedin.com/company/centaur-labs/
+  twitter: null
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Erik Duhaime
+    role: Founder
+    bio: founder/CEO at Centaur.AI
+    twitter: null
+    linkedin: https://www.linkedin.com/in/erik-duhaime-7a827413/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9a6e50d5dd71f76d5a040c9cf9446f6cb36cdec8.jpg
+  - name: Tom Gellatly
+    role: Founder
+    bio: Hello! I live in Durham, NC. I have a background in mobile and web development and engineering management. I studied CSE at the University of Michigan. I was the first employee at SF ride-sharing startup Sidecar, which was acquired by General Motors in 2016. I then managed the mapping & data labeling engineering teams at Cruise Automation for 1.5 years.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/tomgellatly
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a8c82270623bde9acd62fce72fb514ed762a7688.jpg
+  - name: Zach Rausnitz
+    role: Founder
+    bio: I'm a self-taught, generalist software engineer. I cofounded Centaur Labs in 2017. Previously I worked as a full-stack software engineer at Washington City Paper, where many notable people in media got their start.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/zach-rausnitz-55086927/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5d9d3ff5deaaf87ce5c4bbdbe2e9858a6259919f.jpg
+news:
+  - title: Gamifying medical data labeling to advance AI | MIT News | Massachusetts Institute of Technology
+    url: https://news.mit.edu/2023/gamifying-medical-data-labeling-ai-0628
+    date: Jun 28, 2023
+  - title: Centaur Labs Gets $15 Million To Improve Data For Healthcare AI
+    url: https://www.forbes.com/sites/gilpress/2021/09/03/centaur-labs-gets-15-million-to-improve-data-for-healthcare-ai/?sh=766f060063a0
+    date: Sep 06, 2021
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 11948
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/a8bf2233f3d639f46c87be05e11eb153ca925d88.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

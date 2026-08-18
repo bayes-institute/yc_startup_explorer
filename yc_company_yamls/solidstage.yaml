@@ -1,0 +1,56 @@
+slug: solidstage
+name: SolidStage
+url: https://www.ycombinator.com/companies/solidstage
+tagline: Sysadmin as a service. We make deploying, configuring, monitoring,…
+description: null
+batch: W12
+batch_name: Winter 2012
+status: Inactive
+year_founded: null
+team_size: null
+location: null
+city: null
+country: null
+industries:
+  - DevOps
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: Cloud, Hosting & Deployment Infrastructure
+    confidence: 0.72
+    adjacent: Developer Platform & Infrastructure > Observability, Reliability & DevOps Operations
+    rationale: SolidStage offers sysadmin as a service, covering deploying, configuring, and monitoring services, which maps to cloud/DevOps operations support. The service spans both deployment and observability, but deployment management is the primary offering.
+tags: null
+links:
+  website: http://solidstage.com
+  linkedin: null
+  twitter: null
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/solidstage
+  github: null
+founders:
+  - name: Tom Brown
+    role: Founder
+    bio: |-
+      Anthropic is working to ensure that the transition to transformative AI goes well for humanity. Many of our most productive teammates are YC alums. You should apply if you're interested in helping us with our mission.
+
+      https://www.anthropic.com/jobs
+    twitter: https://x.com/NotTomBrown
+    linkedin: https://www.linkedin.com/in/NotTomBrown
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1dc8f6a09a0942335d1c7f46c6025bb161b921c8.jpg
+  - name: Kevin Kelley
+    role: Founder
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/kevin-kelley-a7099015
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5bebe19e13653456540236f43046fe10f5037cf1.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 57
+  small_logo_url: null
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

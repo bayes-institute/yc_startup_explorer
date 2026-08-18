@@ -1,0 +1,59 @@
+slug: mentalhappy
+name: MentalHappy
+website: http://www.MentalHappy.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://www.MentalHappy.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.mentalhappy.com/about-us
+    route: /about-us
+    file: about-us.md
+    status: success
+    images_saved: 0
+  - url: https://www.mentalhappy.com/old-home
+    route: /old-home
+    file: old-home.md
+    status: success
+    images_saved: 0
+  - url: https://www.mentalhappy.com/hosting-groups
+    route: /hosting-groups
+    file: hosting-groups.md
+    status: success
+    images_saved: 0
+  - url: https://www.mentalhappy.com/resources
+    route: /resources
+    file: resources.md
+    status: success
+    images_saved: 0
+  - url: https://www.mentalhappy.com/resources/priced-out-of-the-life-you-were-promised-mentalhappy
+    route: /resources/priced-out-of-the-life-you-were-promised-mentalhappy
+    file: resources/priced-out-of-the-life-you-were-promised-mentalhappy.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/5eb1d5b6f623cb64d7b7735f/6a2475140786361962afbe20_Frame%201984079395%20(1).png
+    file: 01_6a2475140786361962afbe20_Frame_20198.png
+  - url: https://cdn.prod.website-files.com/5eb1d5b6f623cb64d7b7735f/6a2483306c87c45a3aabc4b3_Frame%201984079423.png
+    file: 02_6a2483306c87c45a3aabc4b3_Frame_20198.png
+  - url: https://cdn.prod.website-files.com/5eb1d5b6f623cb64d7b7735f/6a247c852af10e9ae4516ea1_Frame%201984079410.png
+    file: 03_6a247c852af10e9ae4516ea1_Frame_20198.png
+  - url: https://cdn.prod.website-files.com/5eb1d5b6f623cb64d7b7735f/6a26cf63607ed4701cb8fa39_Frame%201984079398.png
+    file: 04_6a26cf63607ed4701cb8fa39_Frame_20198.png
+  - url: >-
+      https://cdn.prod.website-files.com/5eb1d5b6f623cb64d7b7735f/6a243544d4c8e03752c2dc7b_6621780b59a03ca993478ea5_image.52136.3545089.webp.png
+    file: 05_6a243544d4c8e03752c2dc7b_6621780b59a.png
+  - url: https://cdn.prod.website-files.com/5eb1d5b6f623cb64d7b7735f/6a243fed096ce423acfb1ac1_Frame%20(2).svg
+    file: 06_6a243fed096ce423acfb1ac1_Frame_20_2_.svg
+  - url: https://cdn.prod.website-files.com/5eb1d5b6f623cb64d7b7735f/6a242af3949fc39a35f7daee_Frame.svg
+    file: 07_6a242af3949fc39a35f7daee_Frame.svg
+  - url: https://cdn.prod.website-files.com/5eb1d5b6f623cb64d7b7735f/6a242f2a1de548607157797e_Frame%20(1).svg
+    file: 08_6a242f2a1de548607157797e_Frame_20_1_.svg

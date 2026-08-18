@@ -1,0 +1,722 @@
+[
+  {
+    "slug": "bulk-mro-industrial-supply",
+    "l1": "Lending & Credit",
+    "l2": "SMB & Trade Finance",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Payments & Money Movement > Cross-Border Payments & Remittances",
+    "rationale": "Bulk MRO's primary financial function is providing trade finance and financing for procurement of industrial goods and commodities for SMBs and large corporates across global trade lanes. The supply-chain and B2B commerce wrapper does not override the core lending/trade-credit value proposition."
+  },
+  {
+    "slug": "buxfer",
+    "l1": "Personal Finance & Tax",
+    "l2": "Personal Finance Management & Budgeting",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Buxfer is explicitly a personal spending-decision and budget-tracking tool, which maps cleanly to the Personal Finance Management & Budgeting segment. No lending or investment product is in scope."
+  },
+  {
+    "slug": "buy-me-a-coffee",
+    "l1": "Payments & Money Movement",
+    "l2": "Merchant Acceptance & Payment Processing",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Payments & Money Movement > Payout & Disbursement Infrastructure",
+    "rationale": "Buy Me a Coffee enables creators to accept payments/tips from fans, making merchant/creator payment acceptance its core financial function. There is a secondary payout angle (disbursing creator earnings), but acceptance is the primary product."
+  },
+  {
+    "slug": "buypower",
+    "l1": "Payments & Money Movement",
+    "l2": "Merchant Acceptance & Payment Processing",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Business Finance & Treasury > Accounts Payable & Receivable Automation",
+    "rationale": "BuyPower's core product is a bill-payment platform enabling consumers and businesses to pay utility/energy bills digitally — a form of merchant payment acceptance. The proprietary energy-data layer adds underwriting utility but does not shift the primary classification."
+  },
+  {
+    "slug": "bxblue",
+    "l1": "Lending & Credit",
+    "l2": "Consumer Lending & BNPL",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "bxblue is a personal-loan marketplace for pensioners and government workers in Brazil — a classic consumer lending marketplace that aggregates lender offers for creditworthy borrowers with guaranteed income."
+  },
+  {
+    "slug": "camp",
+    "l1": "Crypto & Digital Assets",
+    "l2": "DeFi & On-Chain Financial Protocols",
+    "l3": null,
+    "confidence": 0.62,
+    "adjacent": "Crypto & Digital Assets > Web3 Financial Infrastructure & Security",
+    "rationale": "Camp is a Nouns DAO governance client — it operates at the on-chain governance layer of a DeFi/NFT protocol. The fit is imperfect (it is not a lending or liquidity protocol) but on-chain governance tooling is closest to the DeFi & On-Chain Financial Protocols bucket."
+  },
+  {
+    "slug": "capi-money",
+    "l1": "Payments & Money Movement",
+    "l2": "Cross-Border Payments & Remittances",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Capi Money is a B2B cross-border payment platform helping businesses in emerging markets settle international invoices at better FX rates and faster speeds — a clear fit for the Cross-Border Payments & Remittances segment."
+  },
+  {
+    "slug": "capway",
+    "l1": "Banking & Accounts",
+    "l2": "Consumer Neobanks & Digital Banking",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": "Personal Finance & Tax > Personal Finance Management & Budgeting",
+    "rationale": "CapWay offers digital banking tools (accounts, debit cards) plus savings and financial-literacy content targeting underserved US consumers — the account/banking product is the primary financial anchor, with personal finance education as an adjacent layer."
+  },
+  {
+    "slug": "cardda",
+    "l1": "Business Finance & Treasury",
+    "l2": "Corporate Spend & Expense Management",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Banking & Accounts > Business & SMB Neobanks",
+    "rationale": "Cardda provides all-in-one spend management (corporate cards, bill payments, local transfers) for LatAm businesses — the defining financial function is controlling and tracking corporate spend rather than holding deposits, placing it in the spend management segment."
+  },
+  {
+    "slug": "cashbook",
+    "l1": "Business Finance & Treasury",
+    "l2": "Corporate Spend & Expense Management",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Payroll, Benefits & Equity > Employee Benefits Administration",
+    "rationale": "CashBook issues UPI wallets to employees and provides real-time tracking and control of corporate spend — this is employee expense management for Indian businesses, directly matching the Corporate Spend & Expense Management segment."
+  },
+  {
+    "slug": "cashfree-payments",
+    "l1": "Payments & Money Movement",
+    "l2": "Merchant Acceptance & Payment Processing",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Cashfree is a full-stack Indian payment gateway and API banking platform — payment gateway, payouts, UPI, and virtual accounts — squarely in the Merchant Acceptance & Payment Processing segment."
+  },
+  {
+    "slug": "cashmere",
+    "l1": "Crypto & Digital Assets",
+    "l2": "Wallets & Self-Custody",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Crypto & Digital Assets > Web3 Financial Infrastructure & Security",
+    "rationale": "Cashmere is a multisig Solana wallet for enterprises to manage digital assets securely without a custodian — this is self-custody wallet infrastructure for web3 companies."
+  },
+  {
+    "slug": "castia",
+    "l1": "Payments & Money Movement",
+    "l2": "Merchant Acceptance & Payment Processing",
+    "l3": null,
+    "confidence": 0.60,
+    "adjacent": "Personal Finance & Tax > Personal Finance Management & Budgeting",
+    "rationale": "Castia is primarily a rent-payment platform that bundles rewards and credit-building for LatAm tenants; the core financial act is enabling and processing a recurring payment, though the credit-building and savings features give it a plausible personal finance adjacent classification."
+  },
+  {
+    "slug": "catch",
+    "l1": "Payroll, Benefits & Equity",
+    "l2": "Employee Benefits Administration",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Personal Finance & Tax > Personal Finance Management & Budgeting",
+    "rationale": "Catch enables independent workers to self-administer tax withholding, time-off savings, retirement, and health insurance — effectively replicating employer benefits administration for the self-employed, fitting squarely in Employee Benefits Administration."
+  },
+  {
+    "slug": "catchback-cards",
+    "l1": "Crypto & Digital Assets",
+    "l2": "Web3 Financial Infrastructure & Security",
+    "l3": null,
+    "confidence": 0.55,
+    "adjacent": "Payments & Money Movement > Merchant Acceptance & Payment Processing",
+    "rationale": "CatchBack Cards uses cryptographically-trusted tooling and was founded by a team with deep Web3/NFT experience to build a liquidity layer for trading-card collectibles; the closest financial anchor is Web3 infrastructure enabling asset trading, though the product is primarily a collectibles marketplace."
+  },
+  {
+    "slug": "chargehound",
+    "l1": "Payments & Money Movement",
+    "l2": "Merchant Acceptance & Payment Processing",
+    "l3": null,
+    "confidence": 0.68,
+    "adjacent": "Financial Infrastructure & Developer Tools > Identity, KYC/AML & Compliance",
+    "rationale": "Chargehound automates the chargeback dispute process for merchants — this is a tool that sits within the payment-acceptance workflow, helping merchants recover revenue from disputed transactions, making Merchant Acceptance its best-fit segment."
+  },
+  {
+    "slug": "chariot-2",
+    "l1": "Payments & Money Movement",
+    "l2": "Merchant Acceptance & Payment Processing",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": "Financial Infrastructure & Developer Tools > Banking-as-a-Service & Embedded Finance",
+    "rationale": "Chariot builds infrastructure to process donor-advised fund (DAF) payments to nonprofits — at its core, it is a payment rails and acceptance product connecting a specific funding source (DAFs) to recipient organizations."
+  },
+  {
+    "slug": "chart",
+    "l1": "Financial Infrastructure & Developer Tools",
+    "l2": "Open Banking & Financial Data APIs",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Personal Finance & Tax > Tax Filing & Compliance",
+    "rationale": "Chart provides a unified API for accessing verified IRS and state tax records — this is financial data infrastructure that enables lenders, fintechs, and tax preparers to retrieve income and tax data programmatically."
+  },
+  {
+    "slug": "chaser",
+    "l1": "Financial Infrastructure & Developer Tools",
+    "l2": "Lending & Credit Infrastructure",
+    "l3": null,
+    "confidence": 0.50,
+    "adjacent": "Business Finance & Treasury > Accounts Payable & Receivable Automation",
+    "rationale": "Chaser is tagged as Financial Services in the YC corpus but its visible description describes a no-code app builder; the most plausible financial-services fit given its W19 batch and SaaS/Finance industry tags is workflow automation for financial operations, placed tentatively in Lending & Credit Infrastructure as the closest available bucket."
+  },
+  {
+    "slug": "chatpay",
+    "l1": "Payments & Money Movement",
+    "l2": "Merchant Acceptance & Payment Processing",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Business Finance & Treasury > Accounts Payable & Receivable Automation",
+    "rationale": "ChatPay (now Hubla) enables creators and educators to sell courses, subscriptions, and digital products — the primary financial function is merchant payment acceptance and monetization for creators, even though the current product has evolved into a broader creator commerce platform."
+  },
+  {
+    "slug": "cheddar",
+    "l1": "Banking & Accounts",
+    "l2": "Consumer Neobanks & Digital Banking",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Cheddar is a mobile checking account targeting millennials with a fee-free, app-first model — a textbook consumer neobank product."
+  },
+  {
+    "slug": "cheqout",
+    "l1": "Payments & Money Movement",
+    "l2": "Merchant Acceptance & Payment Processing",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Cheqout is a mobile POS system for brick-and-mortar businesses enabling in-person order-taking and payment acceptance via QR codes — a direct fit for Merchant Acceptance & Payment Processing."
+  },
+  {
+    "slug": "chequpi",
+    "l1": "Banking & Accounts",
+    "l2": "Niche & Demographic-Specific Banking",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": "Payments & Money Movement > Merchant Acceptance & Payment Processing",
+    "rationale": "CheqUPI is a UPI payments wallet specifically designed for NRIs and foreign nationals visiting India, targeting a niche demographic (international visitors/diaspora) that cannot use standard UPI apps — the demographic-specificity and wallet product place it in Niche Banking, though the merchant-payment-enabling function is a plausible secondary classification."
+  },
+  {
+    "slug": "cherry",
+    "l1": "Payroll, Benefits & Equity",
+    "l2": "Employee Benefits Administration",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Cherry lets employees choose and fund their own workplace perks (consumer subscriptions, wellness, etc.) at employer expense — this is squarely employee benefits administration and flexible perks management."
+  },
+  {
+    "slug": "chipax",
+    "l1": "Business Finance & Treasury",
+    "l2": "Accounts Payable & Receivable Automation",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Business Finance & Treasury > Financial Planning & Analysis (FP&A)",
+    "rationale": "Chipax automates payments, invoicing, and reconciliation (AR and AP) for SMBs in LatAm — a direct fit for the Accounts Payable & Receivable Automation segment. Real-time cash-flow visibility is an adjacent FP&A benefit."
+  },
+  {
+    "slug": "cityfurnish",
+    "l1": "Lending & Credit",
+    "l2": "Consumer Lending & BNPL",
+    "l3": null,
+    "confidence": 0.52,
+    "adjacent": "Payments & Money Movement > Merchant Acceptance & Payment Processing",
+    "rationale": "Cityfurnish is a furniture and appliance rental-subscription service; its financial-services relevance is the implicit installment/financing structure of its subscription model, making Consumer Lending & BNPL the closest fit, though the company is primarily a product-rental business rather than a pure fintech."
+  },
+  {
+    "slug": "claimsorted",
+    "l1": "Insurance",
+    "l2": "Insurtech Infrastructure & Claims",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "ClaimSorted is a third-party claims administrator that uses AI to automate claims processing for health insurance payers — a textbook Insurtech Infrastructure & Claims company that does not underwrite risk."
+  },
+  {
+    "slug": "clarus",
+    "l1": "Investing & Wealth Management",
+    "l2": "Alternative & Private Market Investing",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Business Finance & Treasury > Financial Planning & Analysis (FP&A)",
+    "rationale": "Clarus provides LP transparency and reporting across private markets — this is data and analytics infrastructure for limited partners invested in private funds, fitting Alternative & Private Market Investing."
+  },
+  {
+    "slug": "cleartax",
+    "l1": "Personal Finance & Tax",
+    "l2": "Tax Filing & Compliance",
+    "l3": null,
+    "confidence": 0.68,
+    "adjacent": "Business Finance & Treasury > Accounts Payable & Receivable Automation",
+    "rationale": "Clear (ClearTax) was founded as India's leading tax-filing platform and remains best known for that function; while it has expanded into invoicing, wealth, and credit, tax filing and compliance is the founding and primary use case."
+  },
+  {
+    "slug": "cleva",
+    "l1": "Banking & Accounts",
+    "l2": "Niche & Demographic-Specific Banking",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Payments & Money Movement > Cross-Border Payments & Remittances",
+    "rationale": "Cleva provides USD bank accounts specifically for African freelancers and businesses who need to receive international payments and hedge local currency volatility — a niche demographic banking product targeting a specific professional segment."
+  },
+  {
+    "slug": "clickpe",
+    "l1": "Lending & Credit",
+    "l2": "SMB & Trade Finance",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Lending & Credit > Consumer Lending & BNPL",
+    "rationale": "ClickPe offers daily-repayment micro-loans to small shop owners in India, letting them repay working capital in small daily installments aligned to their cash cycles — this is SMB micro-credit using non-traditional repayment structures."
+  },
+  {
+    "slug": "clupp",
+    "l1": "Insurance",
+    "l2": "Consumer & Personal Lines Insurance",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": "Insurance > Insurtech Infrastructure & Claims",
+    "rationale": "Clupp's flagship product is B2C insurance for bicycle and scooter riders in LatAm (personal lines), though it also sells B2B SaaS to brokers and provides startup financing insurance — the consumer personal lines product is the primary offering."
+  },
+  {
+    "slug": "coba",
+    "l1": "Banking & Accounts",
+    "l2": "Niche & Demographic-Specific Banking",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Payments & Money Movement > Cross-Border Payments & Remittances",
+    "rationale": "Coba offers dual-currency (USD/MXN) banking accounts for Mexican knowledge workers employed by US companies, a demographic-specific neobank tailored to the cross-border remote-work segment."
+  },
+  {
+    "slug": "cobblestone",
+    "l1": "Lending & Credit",
+    "l2": "Real Estate & Mortgage Finance",
+    "l3": null,
+    "confidence": 0.60,
+    "adjacent": "Business Finance & Treasury > Accounts Payable & Receivable Automation",
+    "rationale": "Cobblestone builds delinquency-reduction and fraud-detection software for institutional landlords, sitting at the intersection of real estate collections and lending infrastructure; the real estate and rent-payment context places it closest to Real Estate & Mortgage Finance."
+  },
+  {
+    "slug": "coco-wallet",
+    "l1": "Payments & Money Movement",
+    "l2": "Stablecoin & Alternative Payment Rails",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": "Banking & Accounts > Niche & Demographic-Specific Banking",
+    "rationale": "Coco Wallet is a global digital-dollar app powered by stablecoins for sending, spending, and saving — the stablecoin rails are the core settlement infrastructure, though its consumer neobank UX gives it a secondary banking classification."
+  },
+  {
+    "slug": "cognito",
+    "l1": "Financial Infrastructure & Developer Tools",
+    "l2": "Identity, KYC/AML & Compliance",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Cognito is an identity verification API that authenticates users via phone number, SSN, and other signals — a straightforward KYC/identity verification infrastructure product for financial and other regulated companies."
+  },
+  {
+    "slug": "coin",
+    "l1": "Payments & Money Movement",
+    "l2": "Merchant Acceptance & Payment Processing",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Banking & Accounts > Consumer Neobanks & Digital Banking",
+    "rationale": "Coin was a smart payment device and developer SDK that consolidated multiple payment cards into a single device for use at card-accepting merchants — the core financial function is enabling payment acceptance at the point of sale."
+  },
+  {
+    "slug": "coinbase",
+    "l1": "Crypto & Digital Assets",
+    "l2": "Crypto Exchanges & Trading Platforms",
+    "l3": null,
+    "confidence": 0.97,
+    "adjacent": null,
+    "rationale": "Coinbase is the defining centralized crypto exchange — buying, selling, and managing cryptocurrencies is its core product, placing it unambiguously in the Crypto Exchanges & Trading Platforms segment."
+  },
+  {
+    "slug": "cointracker",
+    "l1": "Personal Finance & Tax",
+    "l2": "Tax Filing & Compliance",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Crypto & Digital Assets > Web3 Financial Infrastructure & Security",
+    "rationale": "CoinTracker's primary product is cryptocurrency tax compliance and portfolio tracking, with tax reporting being the monetizable core; it is the canonical example of crypto-specific tax filing software."
+  },
+  {
+    "slug": "complif",
+    "l1": "Financial Infrastructure & Developer Tools",
+    "l2": "Identity, KYC/AML & Compliance",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Complif automates KYC/KYB, AML screening, risk profiling, and regulatory reporting for financial companies in LatAm — a direct-fit compliance infrastructure product for financial institutions."
+  },
+  {
+    "slug": "compound",
+    "l1": "Investing & Wealth Management",
+    "l2": "Robo-Advisory & Managed Portfolios",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Personal Finance & Tax > Personal Finance Management & Budgeting",
+    "rationale": "Compound is a wealth manager specifically for tech-company employees, offering managed portfolio and financial planning services — a robo/hybrid advisory product targeting a niche professional demographic."
+  },
+  {
+    "slug": "consul",
+    "l1": "Payments & Money Movement",
+    "l2": "Stablecoin & Alternative Payment Rails",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Payments & Money Movement > Payout & Disbursement Infrastructure",
+    "rationale": "Consul is a stablecoin-native payout platform for marketplaces, agencies, and startups — the stablecoin settlement layer is the defining differentiation, placing it in Stablecoin & Alternative Payment Rails, though the payout-orchestration function is a strong adjacent classification."
+  },
+  {
+    "slug": "conta-simples",
+    "l1": "Banking & Accounts",
+    "l2": "Business & SMB Neobanks",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": "Business Finance & Treasury > Corporate Spend & Expense Management",
+    "rationale": "Conta Simples combines a business checking account, corporate cards, and expense management software for LatAm SMBs — the account/banking product is the core, with spend management as an integrated layer, fitting Business & SMB Neobanks."
+  },
+  {
+    "slug": "coupl",
+    "l1": "Banking & Accounts",
+    "l2": "Niche & Demographic-Specific Banking",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": "Banking & Accounts > Consumer Neobanks & Digital Banking",
+    "rationale": "Coupl is a digital joint banking account designed specifically for Indian couples and households — the demographic specificity (couples/families in India) places it in Niche & Demographic-Specific Banking."
+  },
+  {
+    "slug": "covela",
+    "l1": "Insurance",
+    "l2": "Commercial & Specialty Insurance",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Insurance > Consumer & Personal Lines Insurance",
+    "rationale": "Covela is a digital insurance broker for SMEs and freelancers in LatAm — while it serves small businesses that sit closer to commercial lines, the freelancer segment overlaps with personal lines; the primary SME focus tips it to Commercial & Specialty Insurance."
+  },
+  {
+    "slug": "cover",
+    "l1": "Insurance",
+    "l2": "Consumer & Personal Lines Insurance",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Cover is a mobile-first insurance platform letting consumers insure vehicles, phones, pets, homes, and more by photo — a digital personal-lines insurance broker/marketplace."
+  },
+  {
+    "slug": "covie",
+    "l1": "Insurance",
+    "l2": "Insurtech Infrastructure & Claims",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": "Financial Infrastructure & Developer Tools > Banking-as-a-Service & Embedded Finance",
+    "rationale": "Covie builds a carrier-neutral API layer on top of insurance (policy access, monitoring, programmatic building blocks) — explicitly an insurance infrastructure company analogous to Plaid for insurance, fitting Insurtech Infrastructure & Claims."
+  },
+  {
+    "slug": "cowrywise",
+    "l1": "Investing & Wealth Management",
+    "l2": "Robo-Advisory & Managed Portfolios",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Banking & Accounts > Consumer Neobanks & Digital Banking",
+    "rationale": "Cowrywise democratizes savings and investment management in Africa via automated, goal-based portfolio products at low cost — the defining product is managed portfolio/robo-advisory, with savings accounts as an enabling feature."
+  },
+  {
+    "slug": "cradle",
+    "l1": "Payments & Money Movement",
+    "l2": "Merchant Acceptance & Payment Processing",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Business Finance & Treasury > Accounts Payable & Receivable Automation",
+    "rationale": "Cradle is a free B2B payments network in India letting small businesses collect online payments from other businesses — a B2B payment acceptance product, fitting Merchant Acceptance & Payment Processing."
+  },
+  {
+    "slug": "credpal",
+    "l1": "Lending & Credit",
+    "l2": "Consumer Lending & BNPL",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "CredPal is a buy-now-pay-later company in Africa enabling consumers to purchase goods on credit — a straightforward Consumer Lending & BNPL product."
+  },
+  {
+    "slug": "crowdforce",
+    "l1": "Banking & Accounts",
+    "l2": "Mobile Money & Agency Banking",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": "Payments & Money Movement > Merchant Acceptance & Payment Processing",
+    "rationale": "CrowdForce converts local merchants in Nigeria into bank branches/agents for cash-in/cash-out and financial services — a textbook agency banking model for the unbanked."
+  },
+  {
+    "slug": "crustdata",
+    "l1": "Financial Infrastructure & Developer Tools",
+    "l2": "Open Banking & Financial Data APIs",
+    "l3": null,
+    "confidence": 0.55,
+    "adjacent": "Investing & Wealth Management > Alternative & Private Market Investing",
+    "rationale": "Crustdata provides real-time B2B company and people data via APIs, with investment due-diligence as a named use case alongside sales and recruiting; it is a data infrastructure provider most adjacent to the Open Banking & Financial Data APIs segment, though its scope extends beyond financial services."
+  },
+  {
+    "slug": "cyberfend",
+    "l1": "Financial Infrastructure & Developer Tools",
+    "l2": "Identity, KYC/AML & Compliance",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Payments & Money Movement > Merchant Acceptance & Payment Processing",
+    "rationale": "CyberFend detects account takeover, payment fraud, and stolen credential usage in real time — fraud prevention is a compliance and identity-adjacent function, fitting Financial Infrastructure & Developer Tools > Identity, KYC/AML & Compliance."
+  },
+  {
+    "slug": "cypher",
+    "l1": "Payments & Money Movement",
+    "l2": "Stablecoin & Alternative Payment Rails",
+    "l3": null,
+    "confidence": 0.62,
+    "adjacent": "Banking & Accounts > Consumer Neobanks & Digital Banking",
+    "rationale": "Cypher is a crypto-native global bank account powered by USDC stablecoins and a crypto debit card — the stablecoin settlement layer is the core rail, though the consumer neobank framing ('WhatsApp moment for bank accounts') gives it a strong adjacent banking classification."
+  },
+  {
+    "slug": "dayra",
+    "l1": "Lending & Credit",
+    "l2": "Earned Wage Access & Salary Finance",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Banking & Accounts > Niche & Demographic-Specific Banking",
+    "rationale": "Dayra embeds earned-wage advances and virtual bank accounts for Egyptian gig workers and unbanked employees via employer/platform APIs — the wage-advance/salary-finance product is the primary financial function."
+  },
+  {
+    "slug": "debteye",
+    "l1": "Personal Finance & Tax",
+    "l2": "Personal Finance Management & Budgeting",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Lending & Credit > Consumer Lending & BNPL",
+    "rationale": "Debteye automates credit counseling — helping individuals understand and manage their debt obligations — fitting the Personal Finance Management & Budgeting segment that encompasses debt management tools."
+  },
+  {
+    "slug": "decent",
+    "l1": "Crypto & Digital Assets",
+    "l2": "DeFi & On-Chain Financial Protocols",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": "Crypto & Digital Assets > Web3 Financial Infrastructure & Security",
+    "rationale": "Decent provides cross-chain routing and trading APIs enabling 'any asset, every chain' transactions — this is DeFi/on-chain financial infrastructure enabling multi-chain asset movement and trading."
+  },
+  {
+    "slug": "decentro",
+    "l1": "Financial Infrastructure & Developer Tools",
+    "l2": "Open Banking & Financial Data APIs",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Decentro is explicitly positioned as 'Plaid for India and APAC,' providing APIs that connect businesses to legacy financial institutions for account data, UPI, and banking integrations — a direct-fit Open Banking & Financial Data APIs product."
+  },
+  {
+    "slug": "delegasi",
+    "l1": "Business Finance & Treasury",
+    "l2": "Financial Planning & Analysis (FP&A)",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Business Finance & Treasury > Accounts Payable & Receivable Automation",
+    "rationale": "Delegasi is a virtual financial manager for Indonesian SMBs that generates financial statements and business analysis from uploaded receipts and bank statements — this is SMB financial reporting and analysis, fitting FP&A."
+  },
+  {
+    "slug": "democracy-earth",
+    "l1": "Crypto & Digital Assets",
+    "l2": "Web3 Financial Infrastructure & Security",
+    "l3": null,
+    "confidence": 0.55,
+    "adjacent": "Crypto & Digital Assets > DeFi & On-Chain Financial Protocols",
+    "rationale": "Democracy Earth builds censorship-resistant governance infrastructure for crypto networks and implements on-chain voting mechanisms (quadratic voting) — its financial services relevance is confined to crypto/DAO governance tooling."
+  },
+  {
+    "slug": "dharma-labs",
+    "l1": "Crypto & Digital Assets",
+    "l2": "Wallets & Self-Custody",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Crypto & Digital Assets > DeFi & On-Chain Financial Protocols",
+    "rationale": "Dharma Labs is an Ethereum wallet that connects bank accounts to decentralized exchanges, enabling users to buy tokens and access DeFi yield — primarily a self-custody wallet with DeFi access, placing it in Wallets & Self-Custody."
+  },
+  {
+    "slug": "dialect",
+    "l1": "Crypto & Digital Assets",
+    "l2": "Web3 Financial Infrastructure & Security",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": "Crypto & Digital Assets > DeFi & On-Chain Financial Protocols",
+    "rationale": "Dialect builds blockchain-link ('blink') infrastructure that makes on-chain actions embeddable across the internet — this is Web3 developer infrastructure enabling distributed financial transactions without app redirects."
+  },
+  {
+    "slug": "digi",
+    "l1": "Financial Infrastructure & Developer Tools",
+    "l2": "Lending & Credit Infrastructure",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Digi provides SaaS to banks in LatAm to digitize their loan origination and account opening processes — a pure-play lending infrastructure product for financial institutions, not extending credit itself."
+  },
+  {
+    "slug": "dimorder",
+    "l1": "Payments & Money Movement",
+    "l2": "Merchant Acceptance & Payment Processing",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Lending & Credit > SMB & Trade Finance",
+    "rationale": "DimOrder is a restaurant POS and payments system for Southeast Asia that bundles ordering, payments, marketing, and small business loans — the primary financial function is merchant payment acceptance, with SMB lending as an adjacent product."
+  },
+  {
+    "slug": "direct-match",
+    "l1": "Investing & Wealth Management",
+    "l2": "Prediction Markets & Derivatives",
+    "l3": null,
+    "confidence": 0.55,
+    "adjacent": "Financial Infrastructure & Developer Tools > Open Banking & Financial Data APIs",
+    "rationale": "Direct Match built an all-to-all US Treasury trading venue — institutional fixed-income trading that does not fit perfectly into any existing L2; Prediction Markets & Derivatives is the closest category covering exchange-like venues for financial instruments, though the fit is imperfect."
+  },
+  {
+    "slug": "djamo",
+    "l1": "Banking & Accounts",
+    "l2": "Consumer Neobanks & Digital Banking",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Djamo is a challenger bank for consumers in French-speaking Africa targeting the unbanked population with digital banking accounts — a clear Consumer Neobanks & Digital Banking product."
+  },
+  {
+    "slug": "doola",
+    "l1": "Personal Finance & Tax",
+    "l2": "Tax Filing & Compliance",
+    "l3": null,
+    "confidence": 0.55,
+    "adjacent": "Business Finance & Treasury > Financial Planning & Analysis (FP&A)",
+    "rationale": "Doola is a 'Business-in-a-Box' combining LLC formation, banking, payments, and ongoing tax/compliance filing; while multi-product, the tax and compliance filings are the recurrent financial service, and the solo/creator-business focus aligns it more with personal/SMB tax compliance than enterprise business finance."
+  },
+  {
+    "slug": "dots-2",
+    "l1": "Payments & Money Movement",
+    "l2": "Payout & Disbursement Infrastructure",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Dots is a developer API for paying contractors and gig workers across multiple payout rails (ACH, Venmo, CashApp, Zelle, international) including KYC and 1099 filing — a direct-fit payout and disbursement infrastructure product."
+  },
+  {
+    "slug": "drahim",
+    "l1": "Investing & Wealth Management",
+    "l2": "Robo-Advisory & Managed Portfolios",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Personal Finance & Tax > Personal Finance Management & Budgeting",
+    "rationale": "Drahim integrates with banks, automatically categorizes transactions, and generates auto-savings and investment advice for Saudi/MENA users — a personal finance aggregator with robo-advisory output, best classified as Robo-Advisory & Managed Portfolios."
+  },
+  {
+    "slug": "drip",
+    "l1": "Lending & Credit",
+    "l2": "Consumer Lending & BNPL",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": "Payments & Money Movement > Merchant Acceptance & Payment Processing",
+    "rationale": "Drip (Brazil) enables consumers to pay in installments with credit and earn cashback via Pix — a BNPL product layered on Brazil's Pix instant payment infrastructure, primarily a consumer credit product."
+  },
+  {
+    "slug": "drip-capital",
+    "l1": "Lending & Credit",
+    "l2": "SMB & Trade Finance",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Drip Capital provides trade finance for small businesses in cross-border commerce, having facilitated over $8 billion in trade finance for 11,000 businesses — a defining SMB & Trade Finance company."
+  },
+  {
+    "slug": "duplo",
+    "l1": "Payments & Money Movement",
+    "l2": "Merchant Acceptance & Payment Processing",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Payments & Money Movement > Cross-Border Payments & Remittances",
+    "rationale": "Duplo is positioned as 'Venmo for B2B in Africa' — a B2B payment network enabling business-to-business payments across Africa, fitting Merchant Acceptance & Payment Processing for the B2B context."
+  },
+  {
+    "slug": "dyneti-technologies",
+    "l1": "Financial Infrastructure & Developer Tools",
+    "l2": "Identity, KYC/AML & Compliance",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Payments & Money Movement > Merchant Acceptance & Payment Processing",
+    "rationale": "Dyneti Technologies focuses on reducing payment fraud — a compliance and identity verification function that protects the payment processing stack, fitting the Identity, KYC/AML & Compliance infrastructure segment."
+  },
+  {
+    "slug": "eazipay-inc",
+    "l1": "Payroll, Benefits & Equity",
+    "l2": "Payroll Processing & Compliance",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": "Lending & Credit > Earned Wage Access & Salary Finance",
+    "rationale": "Eazipay is Africa's payroll and payment automation platform with a Payroll API for automated salary disbursement, tax deductions, and statutory compliance — a direct-fit Payroll Processing & Compliance product with earned-wage access as an adjacent feature."
+  },
+  {
+    "slug": "eden-care",
+    "l1": "Insurance",
+    "l2": "Insurtech Infrastructure & Claims",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Eden Care builds claims infrastructure for African health insurance — B2B technology powering the insurance claims workflow without underwriting risk, a textbook Insurtech Infrastructure & Claims product."
+  },
+  {
+    "slug": "elevate",
+    "l1": "Banking & Accounts",
+    "l2": "Niche & Demographic-Specific Banking",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": "Payments & Money Movement > Cross-Border Payments & Remittances",
+    "rationale": "Elevate provides US-based FDIC-insured USD deposit accounts specifically for non-US residents in emerging markets who need to receive USD payments — a niche demographic banking product for cross-border remote workers."
+  },
+  {
+    "slug": "elph",
+    "l1": "Financial Infrastructure & Developer Tools",
+    "l2": "Banking-as-a-Service & Embedded Finance",
+    "l3": null,
+    "confidence": 0.62,
+    "adjacent": "Payments & Money Movement > Merchant Acceptance & Payment Processing",
+    "rationale": "Elph was building digital payments infrastructure before being acquired by Brex; the payments infrastructure focus and Brex acquisition context place it in the Banking-as-a-Service & Embedded Finance infrastructure segment."
+  },
+  {
+    "slug": "elphinstone-inc",
+    "l1": "Investing & Wealth Management",
+    "l2": "Robo-Advisory & Managed Portfolios",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": "Payroll, Benefits & Equity > Employee Benefits Administration",
+    "rationale": "Elphinstone is building the equivalent of 401(k)s for Pakistan — automated retirement savings and wealth management for a market without employer-sponsored retirement plans, fitting Robo-Advisory & Managed Portfolios."
+  },
+  {
+    "slug": "emburse",
+    "l1": "Business Finance & Treasury",
+    "l2": "Corporate Spend & Expense Management",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Emburse is an expense management and AP automation platform combining virtual/physical corporate cards, expense reports, and accounting integration — a direct-fit Corporate Spend & Expense Management product."
+  },
+  {
+    "slug": "emigre",
+    "l1": "Banking & Accounts",
+    "l2": "Niche & Demographic-Specific Banking",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": "Payments & Money Movement > Cross-Border Payments & Remittances",
+    "rationale": "Emigre is the only end-to-end digital Indian banking solution for NRIs (Non-Resident Indians) — a niche demographic bank purpose-built for the Indian diaspora to manage Indian bank accounts and investments from abroad."
+  }
+]

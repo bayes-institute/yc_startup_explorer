@@ -1,0 +1,63 @@
+slug: ctgt
+name: CTGT
+website: https://www.ctgt.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.ctgt.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 7
+  - url: https://www.ctgt.ai/about-us
+    route: /about-us
+    file: about-us.md
+    status: success
+    images_saved: 1
+  - url: https://www.ctgt.ai/research
+    route: /research
+    file: research.md
+    status: success
+    images_saved: 0
+  - url: https://www.ctgt.ai/research/a-feature-level-approach-to-mitigating-bias-and-censorship-in-deepseek-r1
+    route: /research/a-feature-level-approach-to-mitigating-bias-and-censorship-in-deepseek-r1
+    file: research/a-feature-level-approach-to-mitigating-bias-and-censorship-in-deepseek-r1.md
+    status: success
+    images_saved: 0
+  - url: https://www.ctgt.ai/industries/finance
+    route: /industries/finance
+    file: industries/finance.md
+    status: success
+    images_saved: 0
+  - url: https://www.ctgt.ai/access
+    route: /access
+    file: access.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://cdn.prod.website-files.com/67160e0e6bd76875921fe9a7/698cce8d2178e02be9fc8205_dd832bf5ce196d104f20b5bc036781b2_hero-bg.webp
+    file: 01_698cce8d2178e02be9fc8205_dd832bf5ce1.webp
+  - url: >-
+      https://cdn.prod.website-files.com/67160e0e6bd76875921fe9a7/697223867724476c6c9d89cc_industry-slider-bg-finance.webp
+    file: 02_697223867724476c6c9d89cc_industry-sl.webp
+  - url: https://cdn.prod.website-files.com/67160e0e6bd76875921fe9a7/69788dbb07a79cc30eaa79cf_mention-img-1.3.webp
+    file: 03_69788dbb07a79cc30eaa79cf_mention-img.webp
+  - url: >-
+      https://cdn.prod.website-files.com/67160e0e6bd76875921fe9a7/6a3b0472306da358fef4964b_Screenshot%202026-06-23%20at%203.02.58%E2%80%AFPM.jpg
+    file: 04_6a3b0472306da358fef4964b_Screenshot_.jpg
+  - url: >-
+      https://cdn.prod.website-files.com/67160e0e6bd76875921fe9a7/6941afb6fd1628607b76bb69_b2c233dfb5da49f0ba012b965b13b89a_footer-img-4.png
+    file: 05_6941afb6fd1628607b76bb69_b2c233dfb5d.png
+  - url: https://cdn.prod.website-files.com/67160e0e6bd76875921fe9a7/6a39bb21bae4397a860d731a_un%20logo.png
+    file: 06_6a39bb21bae4397a860d731a_un_20logo.png
+  - url: https://cdn.prod.website-files.com/67160e0e6bd76875921fe9a7/6967f85ff1d28c10d810592e_mentions-logo-jp.svg
+    file: 07_6967f85ff1d28c10d810592e_mentions-lo.svg
+  - url: >-
+      https://cdn.prod.website-files.com/67160e0e6bd76875921fe9a7/6967294a5c02ce8e56a2b216_55be6c5fbbf264eb7c17115c684909e5_hero%201.webp
+    file: 08_6967294a5c02ce8e56a2b216_55be6c5fbbf.webp

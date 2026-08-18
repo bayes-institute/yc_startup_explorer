@@ -1,0 +1,64 @@
+slug: webapp-io
+name: webapp.io
+url: https://www.ycombinator.com/companies/webapp-io
+tagline: Build webapps faster with 10x better CI/CD + preview envs
+description: "Webapp.io's custom hypervisor makes webapp CI/CD, E2E testing, and preview environments as simple as writing a Dockerfile.\r\n\r\nIf your team is building a webapp + using github/gitlab/bitbucket, please reach out!"
+batch: S20
+batch_name: Summer 2020
+status: Acquired
+year_founded: 2020
+team_size: 4
+location: Toronto, Canada
+city: Toronto
+country: CA
+industries:
+  - Developer Tools
+  - SaaS
+  - B2B
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: Build, Test & Developer Experience
+    confidence: 0.9
+    adjacent: Developer Platform & Infrastructure > Cloud, Hosting & Deployment Infrastructure
+    rationale: webapp.io provides faster CI/CD pipelines and preview environments for web applications, a developer experience tool targeting engineering teams who want faster deployment feedback loops.
+tags: null
+links:
+  website: https://webapp.io
+  linkedin: https://www.linkedin.com/company/webappio
+  twitter: https://twitter.com/webappio
+  facebook: https://facebook.com/webappio
+  crunchbase: null
+  github: https://github.com/webappio
+founders:
+  - name: Colin Chartier
+    role: Founder
+    bio: |-
+      Technical founder, full-stack, system design, & devops
+      Triple major (CS/stats/math) from University of Toronto
+    twitter: null
+    linkedin: https://www.linkedin.com/in/colinchartier/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/dedee6b5c2c7b303b9b535d6e693b72fdcd5c04f.jpg
+  - name: Lyn Chen
+    role: Founder
+    bio: |+
+      Prev. Dev Tools Founder (acquired), now doing human flourishing projects across emerging adulthood (18-25) and K-12. 
+
+
+
+    twitter: null
+    linkedin: https://www.linkedin.com/in/lynchen/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/bb2c982f14878730856530996e4c877fb9e472b8.jpg
+news: []
+launches:
+  - title: 𝙒𝙚𝙗𝙖𝙥𝙥.𝙞𝙤 - Instant per-branch VMs for E2E tests & ephemeral environments
+    url: https://www.ycombinator.com/launches/GhN-instant-per-branch-vms-for-e2e-tests-ephemeral-environments
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 21906
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/31c19d6a46df0610402b7fe27d52dc80c7cf4893.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

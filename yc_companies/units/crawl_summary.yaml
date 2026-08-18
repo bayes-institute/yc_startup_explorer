@@ -1,0 +1,48 @@
+slug: units
+name: Units
+website: https://units.school
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 5
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://units.school
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://units.school/how-it-works
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://units.school/how-it-wo"
+  - url: https://units.school/apply
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://units.school/apply\", w"
+  - url: https://units.school/mission
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://units.school/mission\","
+  - url: https://units.school/flagship
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://units.school/flagship\""
+  - url: https://units.school/college-prep
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://units.school/college-p"
+images:
+  - url: https://units.school/assets/why2/crt-start.jpg
+    file: 01_crt-start.jpg
+  - url: https://units.school/assets/why2/crt-end.jpg
+    file: 02_crt-end.jpg
+  - url: https://units.school/assets/illustrations/watercolor/why2-create.png
+    file: 03_why2-create.png
+  - url: https://units.school/assets/illustrations/watercolor/why2-defend.png
+    file: 04_why2-defend.png
+  - url: https://units.school/assets/illustrations/watercolor/why2-critique.png
+    file: 05_why2-critique.png
+  - url: https://units.school/assets/illustrations/watercolor/axiom-curiosity.png
+    file: 06_axiom-curiosity.png
+  - url: https://units.school/assets/illustrations/watercolor/axiom-critical.png
+    file: 07_axiom-critical.png
+  - url: https://units.school/assets/illustrations/watercolor/axiom-application.png
+    file: 08_axiom-application.png

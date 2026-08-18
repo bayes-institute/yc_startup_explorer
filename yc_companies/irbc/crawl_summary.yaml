@@ -1,0 +1,39 @@
+slug: irbc
+name: IRBC
+website: https://irbc.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 0
+images_downloaded: 1
+skipped: null
+error: null
+pages:
+  - url: https://irbc.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://irbc.com/security
+    route: /security
+    file: security.md
+    status: success
+    images_saved: 1
+  - url: https://app.irbc.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://irbc.com/apply
+    route: /apply
+    file: apply.md
+    status: success
+    images_saved: 0
+  - url: https://app.irbc.com/apply/financials
+    route: /apply/financials
+    file: apply/financials.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://irbc.com/soc2.svg
+    file: 01_soc2.svg

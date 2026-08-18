@@ -1,0 +1,72 @@
+slug: helicone
+name: Helicone
+url: https://www.ycombinator.com/companies/helicone
+tagline: LLM Observability for Developers
+description: "Helicone.ai is creating an advanced observability platform tailored for developers working with Large Language Models (LLMs). Our goal is to simplify and enhance the operational side of deploying these models, making it easier for developers to monitor, manage, and optimize their AI applications at scale. Helicone provides a unified view of performance, cost, and user interaction metrics for various LLM providers, like OpenAI, Anthropic, and LangChain, empowering developers to make their LLM deployments more efficient, reliable, and cost-effective.\r\n\r\n### Key Features\r\n\r\n1. **Centralized Observability**: Our platform captures and visualizes detailed logs and metrics across all LLM deployments. With tools for prompt management, performance tracing, and debugging, Helicone provides real-time insights into the inner workings of your LLMs.\r\n\r\n2. **LLM Performance Optimization**: Helicone supports prompt experimentation, success rate tracking, and fine-tuning, allowing you to continuously improve response quality and efficiency. This level of insight makes it easier to deliver high-performing, cost-effective AI applications.\r\n\r\n3. **Flexible Data Management**: We understand that data privacy is critical. Helicone supports deployment options for dedicated instances, hybrid cloud integrations, or self-hosted environments, allowing clients to maintain control over their data and ensuring compliance with privacy standards.\r\n\r\n### Built for Developers and Data Scientists\r\n\r\nHelicone is designed to meet the needs of engineers and data scientists who require transparency and control over their LLMs. From chatbots to document processing systems, Helicone equips you with the insights needed to track costs, understand user interactions, and optimize outputs—all from one intuitive platform.\r\n\r\nBy combining observability with LLM-specific insights, Helicone is redefining AI monitoring, empowering developers to deploy and scale their AI models with confidence."
+batch: W23
+batch_name: Winter 2023
+status: Acquired
+year_founded: 2023
+team_size: 5
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - AIOps
+  - Developer Tools
+  - Analytics
+  - Open Source
+market_industries:
+  primary: AI
+  secondary: null
+  segment:
+    l1: Enabling AI
+    l2: Deploy & Control
+    l3: Evaluation, Observability & FinOps
+    confidence: 0.95
+    rationale: Helicone is an advanced observability platform for developers working with LLMs — a textbook LLM monitoring, tracing, and cost management tool for AI systems in production.
+tags: null
+links:
+  website: https://www.helicone.ai/
+  linkedin: https://www.linkedin.com/company/92878545
+  twitter: https://twitter.com/helicone_ai
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/helicone
+  github: https://github.com/Helicone/helicone
+founders:
+  - name: Justin Torre
+    role: CEO / Founder
+    bio: |-
+      Justin is the founder of Helicone, a company dedicated to improving the lives of developers using LLMs. With 5+ years of experience tinkering and hacking on various projects, Justin has honed his technical skills and understands the critical elements of good software infrastructure.
+
+      Before starting Helicone, Justin was a developer evangelist and teacher at Apple, where he developed a deep passion for supporting developers and their success. 
+    twitter: https://twitter.com/justinstorre
+    linkedin: https://www.linkedin.com/in/justintorre/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/462b226661ccd47ff9b2af84b4a222ba7dbd1c36.jpg
+  - name: Barak Oshri
+    role: Founder
+    bio: Barak is a co-founder at Helicone. Previously, he was a machine learning engineer at Sisu Data building scalable machine learning workflows for enterprise customers. Before that, he did research at the Stanford AI Lab and was a teaching assistant at Stanford, where he graduated from his MS and BS degrees. In his spare time, Barak bikes around the bay and sits for long hours at coffee shops.
+    twitter: https://twitter.com/barakoshri
+    linkedin: https://www.linkedin.com/in/boshri/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9a0e6414fc92986720b17bc028dc9f4ae9c055d0.jpg
+  - name: Scott Nguyen
+    role: Founder
+    bio: https://www.scottn.dev/
+    twitter: https://twitter.com/NguyenScott7
+    linkedin: https://www.linkedin.com/in/snguy/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/0afb45f0cedb8142b1f050e548c5f5461895c6a7.jpg
+news: []
+launches:
+  - title: Helicone - Open-source observability platform for generative AI
+    url: https://www.ycombinator.com/launches/I73-helicone-open-source-observability-platform-for-generative-ai
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 27919
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/0fd0f837e64cef0930fd804e4345c0342b9a2827.png
+  primary_group_partner:
+    id: 5628
+    full_name: Nicolas Dessaigne
+    avatar_thumb_url: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2827f95ab4f63f6fc0195211105d03de01ff1381.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAQC4NIECAI4HOD357%2F20260809%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20260809T070739Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjELf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJHMEUCIQCSrTZHRUTuOJAFpSKZETQm7Ut%2BlFHjZUjNtlQSre6HrwIgazQhcMExRBuWk%2FBcgfUyLS6aiiDp4KqzgMjCEjS%2FM4Uq7gMIgP%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgwwMDYyMDE4MTEwNzIiDKrOWmDJF8VAvk3EGCrCAzr2suDp86ntqD14oklqBM7v6Ph8QQlN17RARlEETwLw6KgfRGOKJpYfG7F7Qr%2Fp2tCcGAFxicvzk6sFJT2OvRDhIyV4MqT3ZlVlcusYVhymNeVuz8PPwJ6LVpHe8JDF1v2uzocVWPnt%2FQ8KXv8w5mUunatmIUbSiPVJ%2BJgev4r7Mn%2FfJvk1Z7NyfWkWQ1TO%2FShQQ6lFVBm867fuqBPhIkif66gU4P3GS1k%2FxqnVIlC%2BYptkSJMt2AkZOUVZSjgehgpOCNNA7nTalPP7iYXfl8lpWZ26ONpnDMbtya1g1%2FNsFMoP%2Fthrd7ZkfGoKFOgWFUPN1qVrJr9Axy%2F36SIqR3gZBIdA2mxfXQ27SxPnsiHvBdCr4Uht9doRsU61rUjiFzLWRTAMFDpNCXfhdAXZf6JA7AroUyiSzcxnXXIL9PfNgstXYBrdV1%2FXtdyFUe%2FdhBrmbctTBrW2BV9odi4f8G9pV%2B4pTWzsg2Rrq7XAElU%2BKKOIpYiUkNis76Pzn4ymr165o1TNX33dq60LacRPQKp5UnSibwyPL%2BYWvkXSfbgOqA3j5Pgzg9v3m%2F6Gxe%2BckMVEOOKB1t15JeeaFEyu2cFgMDC3xuDTBjqlAa4Gmub%2BVm3gqjbrb5FbuvCzrLVkgmdWUeT3%2BO0csVC%2Bk6wycjPSPObaTetK7%2FwtGtNSxsJgMxcXxJ9wfckQ1zWlPDRO1BhBAtYKmtMMX76ZoQVL50OlUKiRgqS4x2Jev8yO%2B20VdbGwSgZACH%2Fnu%2BBsdd3oawGKiPNMhmuhnUcP8QYn4iSlhMOJDQ0MmvC6rezex63ESPbqshv%2FvJLxByp%2F1Ks2Ig%3D%3D&X-Amz-SignedHeaders=host&X-Amz-Signature=3df845a0650ea25338de8edc3d8db45de2d49feaccb628646360bc9841db8b10
+    url: https://www.ycombinator.com/people/nicolas-dessaigne
+  scraped_at: '2026-08-09'

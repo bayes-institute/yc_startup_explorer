@@ -1,0 +1,58 @@
+slug: cotool
+name: Cotool
+website: https://cotool.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://cotool.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 4
+  - url: https://www.cotool.ai/request-demo
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.cotool.ai/request-"
+  - url: https://www.cotool.ai/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 4
+  - url: https://www.cotool.ai/#main-content
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.cotool.ai/blackhat-2026
+    route: /blackhat-2026
+    file: blackhat-2026.md
+    status: success
+    images_saved: 0
+  - url: https://www.cotool.ai/research
+    route: /research
+    file: research.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.cotool.ai/_next/static/media/feature-automate.3po1q7joxpf9r.png?dpl=dpl_BNCQrtxFN7ENyHAH9xwfrh2tQK4S
+    file: 01_feature-automate_3po1q7joxpf9r.png
+  - url: >-
+      https://www.cotool.ai/_next/static/media/feature-auto-improve.18snxiylb7pu1.png?dpl=dpl_BNCQrtxFN7ENyHAH9xwfrh2tQK4S
+    file: 03_feature-auto-improve_18snxiylb7pu1.png
+  - url: https://www.cotool.ai/_next/static/media/feature-monitor.27hmbej66jphq.png?dpl=dpl_BNCQrtxFN7ENyHAH9xwfrh2tQK4S
+    file: 05_feature-monitor_27hmbej66jphq.png
+  - url: >-
+      https://www.cotool.ai/_next/static/media/feature-auto-improve.18snxiylb7pu1.png?dpl=dpl_BNCQrtxFN7ENyHAH9xwfrh2tQK4S
+    file: 06_feature-auto-improve_18snxiylb7pu1.png
+  - url: https://www.cotool.ai/_next/static/media/max-pollard.11cvxqngubvta.jpeg?dpl=dpl_BNCQrtxFN7ENyHAH9xwfrh2tQK4S
+    file: 05_max-pollard_11cvxqngubvta.jpeg
+  - url: https://www.cotool.ai/_next/static/media/logan-carmody.14wk9w25lr5th.jpeg?dpl=dpl_BNCQrtxFN7ENyHAH9xwfrh2tQK4S
+    file: 06_logan-carmody_14wk9w25lr5th.jpeg
+  - url: https://www.cotool.ai/_next/static/media/eddie-conk.0o6r8-dv-ccst.jpeg?dpl=dpl_BNCQrtxFN7ENyHAH9xwfrh2tQK4S
+    file: 07_eddie-conk_0o6r8-dv-ccst.jpeg
+  - url: https://www.cotool.ai/_next/static/media/josh-pachter.26sg1tg42s1x1.jpeg?dpl=dpl_BNCQrtxFN7ENyHAH9xwfrh2tQK4S
+    file: 08_josh-pachter_26sg1tg42s1x1.jpeg

@@ -1,0 +1,66 @@
+slug: morf-health
+name: Morf Health
+website: https://morf.health
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://morf.health
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.morf.health/use-cases/personalized-patient-communication
+    route: /use-cases/personalized-patient-communication
+    file: use-cases/personalized-patient-communication.md
+    status: success
+    images_saved: 0
+  - url: https://www.morf.health/use-cases/custom-workflow-automation
+    route: /use-cases/custom-workflow-automation
+    file: use-cases/custom-workflow-automation.md
+    status: success
+    images_saved: 0
+  - url: https://www.morf.health/use-cases/optimize-conversion-and-ad-spend
+    route: /use-cases/optimize-conversion-and-ad-spend
+    file: use-cases/optimize-conversion-and-ad-spend.md
+    status: success
+    images_saved: 0
+  - url: https://www.morf.health/how-it-works
+    route: /how-it-works
+    file: how-it-works.md
+    status: success
+    images_saved: 0
+  - url: https://www.morf.health/integrations
+    route: /integrations
+    file: integrations.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://cdn.sanity.io/images/teurbt0n/production/0ed27cc98e7b9d88248818a4ec461322efed049a-1856x1680.jpg?q=75&fit=clip&auto=format
+    file: 01_0ed27cc98e7b9d88248818a4ec461322efed.jpg
+  - url: >-
+      https://cdn.sanity.io/images/teurbt0n/production/1db1037f5998653942f37d4a39b2e382761945a5-1856x1680.jpg?q=75&fit=clip&auto=format
+    file: 02_1db1037f5998653942f37d4a39b2e3827619.jpg
+  - url: >-
+      https://cdn.sanity.io/images/teurbt0n/production/929a67d83545492d099c1df466e54a7825c15985-2500x1382.jpg?q=75&fit=clip&auto=format
+    file: 03_929a67d83545492d099c1df466e54a7825c1.jpg
+  - url: >-
+      https://cdn.sanity.io/images/teurbt0n/production/416d65f3e5e78929b14992198c5695c8713fa012-200x50.png?q=75&fit=clip&auto=format
+    file: 04_416d65f3e5e78929b14992198c5695c8713f.png
+  - url: >-
+      https://cdn.sanity.io/images/teurbt0n/production/0687c575d1fcce4a784f46794f300e1f3c9a52bf-3701x925.png?q=75&fit=clip&auto=format
+    file: 05_0687c575d1fcce4a784f46794f300e1f3c9a.png
+  - url: >-
+      https://cdn.sanity.io/images/teurbt0n/production/37c64f07d9217ff6054577dd1e1f1d62fc22f9fb-1913x478.png?q=75&fit=clip&auto=format
+    file: 06_37c64f07d9217ff6054577dd1e1f1d62fc22.png
+  - url: >-
+      https://cdn.sanity.io/images/teurbt0n/production/416d65f3e5e78929b14992198c5695c8713fa012-200x50.png?q=75&fit=clip&auto=format
+    file: 07_416d65f3e5e78929b14992198c5695c8713f.png
+  - url: >-
+      https://cdn.sanity.io/images/teurbt0n/production/0687c575d1fcce4a784f46794f300e1f3c9a52bf-3701x925.png?q=75&fit=clip&auto=format
+    file: 08_0687c575d1fcce4a784f46794f300e1f3c9a.png

@@ -1,0 +1,168 @@
+{
+  "industry": "Nonprofit & Social Impact",
+  "slug": "nonprofit_and_social_impact",
+  "company_count": 16,
+  "depth": "L1/L2",
+  "primary_axis": "Position in the social impact value chain: donor-side capital and guidance → nonprofit operations enablement → direct beneficiary service delivery → open knowledge and public goods → civic advocacy and systemic change",
+  "candidate_axes": [
+    {
+      "axis": "Value chain position (chosen)",
+      "structure": "Donor-side capital & guidance → nonprofit operations infrastructure → direct beneficiary services & programs → knowledge, research & public goods → civic advocacy & systemic change",
+      "why_works": "Maps directly to competitive reality: companies within each tier compete for the same funding sources (grant-makers, donors, government contracts), serve the same buyer (altruistic individual, nonprofit operator, or underserved beneficiary), and face the same distribution and trust-building challenges. A DAF platform (Charityvest) and an impact career guide (80,000 Hours) share the same upstream donor audience; they do not compete with a benefits navigation app (mRelief) or a legal advocacy org (ACLU).",
+      "why_fails": "Some companies span tiers (Tarjimly serves both nonprofits and beneficiaries directly), requiring a best-home rule. Inactive companies distort density signals within tiers."
+    },
+    {
+      "axis": "Buyer type",
+      "structure": "Individual donors → nonprofit organizations → government/public sector → direct beneficiaries → society at large",
+      "why_works": "Cleanly separates financial buyers and distribution channels; useful for go-to-market analysis.",
+      "why_fails": "Many nonprofit organizations serve multiple buyer types simultaneously (mRelief serves beneficiaries but also partners with government agencies), and the concept of 'buyer' is ambiguous in nonprofits where payers and users are often different actors."
+    },
+    {
+      "axis": "Technology vs. program orientation",
+      "structure": "Tech-enabled platforms → direct programs → research/knowledge → advocacy",
+      "why_works": "Captures build-vs.-deliver distinction useful for understanding operational models and scalability.",
+      "why_fails": "Conflates companies with very different buyers and missions under 'tech platform' — a donor-facing DAF (Charityvest) and a nonprofit finance tool (Givefront) are both tech platforms but serve entirely unrelated markets."
+    },
+    {
+      "axis": "Cause area / problem domain",
+      "structure": "Poverty alleviation → civil rights → health → democracy → climate → effective altruism → general social services",
+      "why_works": "Directly maps to program-officer classifications used by foundations; useful for grant landscape analysis.",
+      "why_fails": "Organizations in the same cause area can have radically different business models and competitive sets — a cash-transfer program (New Incentives) and a civil liberties litigator (ACLU) both address inequality but share no competitors, distribution channels, or operational constraints."
+    },
+    {
+      "axis": "Effective altruism vs. traditional charity vs. civic/advocacy",
+      "structure": "EA-aligned (evidence-driven, longtermist) → traditional service delivery → advocacy/systemic change",
+      "why_works": "Captures the philosophical and funding ecosystem differences between EA-aligned organizations (CEA, 80k Hours, New Incentives, Mind Emulation) and traditional nonprofits.",
+      "why_fails": "Too philosophically narrow for a competitive market map; many companies are neither strictly EA nor strictly traditional, and the axis does not explain operational or distribution differences well."
+    }
+  ],
+  "taxonomy": [
+    {
+      "l1": "Donor-Side Capital & Guidance",
+      "definition": "Organizations and platforms that help individuals and institutions direct their charitable resources — money, time, or careers — toward high-impact causes. These entities sit at the top of the philanthropic funnel, shaping where altruistic capital flows before it reaches nonprofits or beneficiaries.",
+      "boundary_in": "Donor-advised fund platforms, crowdfunding tools for charities, career guidance focused on social impact, effective altruism movement infrastructure, and organizations whose primary value proposition is improving the quality of philanthropic decision-making.",
+      "boundary_out": "Organizations that directly deliver services to beneficiaries; tools that help nonprofits operate internally; research organizations whose primary output is data or scientific knowledge rather than giving guidance.",
+      "children": [
+        {
+          "l2": "Charitable Giving Platforms",
+          "definition": "Financial infrastructure products — donor-advised funds, giving accounts, and fundraising platforms — that provide the rails through which philanthropic capital moves from donor to charity. Competitive moat lies in tax optimization, asset flexibility, and charity network breadth.",
+          "companies": ["charityvest", "givespark"]
+        },
+        {
+          "l2": "Impact Philosophy & Career Guidance",
+          "definition": "Nonprofits that produce research, community, and guidance to help individuals maximize their social impact through career choices and principled giving. Value is delivered through content, community, and one-on-one advising rather than financial rails.",
+          "companies": ["the-centre-for-effective-altruism", "80-000-hours"]
+        }
+      ]
+    },
+    {
+      "l1": "Nonprofit Operations Infrastructure",
+      "definition": "Products and organizations that increase the operating capacity of nonprofits and NGOs — providing software, data, translation, or technical consulting to help mission-driven organizations run more efficiently. The buyer is the nonprofit itself, not the donor or beneficiary.",
+      "boundary_in": "Financial management SaaS for nonprofits, technical consulting and program-building services sold to nonprofits or governments, communication and language-access infrastructure deployed within nonprofit workflows.",
+      "boundary_out": "Consumer-facing platforms that help beneficiaries access services; donor-facing tools that guide giving decisions; research organizations whose output is public-facing knowledge.",
+      "children": [
+        {
+          "l2": "Financial & Administrative SaaS",
+          "definition": "Software platforms that modernize nonprofit financial operations — budgeting, compliance, reporting, and accounting — replacing spreadsheets with real-time automated systems. Competes with generic SMB accounting tools adapted for the nonprofit sector.",
+          "companies": ["givefront"]
+        },
+        {
+          "l2": "Data-Driven Public Service Building",
+          "definition": "Tech nonprofits that act as engineering and data-science partners to governments and large NGOs, building algorithmic tools and technology solutions for public-interest problems. Hybrid between consultancy and product organization.",
+          "companies": ["bayes-impact"]
+        },
+        {
+          "l2": "Beneficiary Communication & Language Access",
+          "definition": "Infrastructure enabling nonprofits and social services to communicate across language barriers — connecting volunteers, translators, and multilingual support to organizations serving immigrant and refugee populations.",
+          "companies": ["tarjimly-acquired"]
+        }
+      ]
+    },
+    {
+      "l1": "Direct Beneficiary Services & Programs",
+      "definition": "Organizations that directly reach underserved individuals and communities — whether through digital platforms that navigate existing social services or through cash, incentive, and subsidy programs. The value is delivered to beneficiaries, not to nonprofits or donors.",
+      "boundary_in": "Apps and text-message platforms that help low-income individuals find or enroll in government benefits; cash transfer, incentive, and travel-subsidy programs for people in poverty; any service where the primary value flows to the end beneficiary.",
+      "boundary_out": "Organizations that primarily serve nonprofits as customers; donor-facing products; research organizations that generate knowledge rather than delivering direct assistance.",
+      "children": [
+        {
+          "l2": "Benefits Access & Social Services Navigation",
+          "definition": "Technology platforms — web, mobile, and SMS — that help low-income individuals discover, assess eligibility for, and enroll in government benefits programs and community services. Reduces friction in the safety net system.",
+          "companies": ["mrelief", "one-degree"]
+        },
+        {
+          "l2": "Cash, Incentive & Mobility Programs",
+          "definition": "Field programs that use direct cash transfers, conditional incentives, or mobility subsidies to address poverty and health outcomes. Evidence-driven and typically operating in low-income country contexts; competitive differentiation lies in program design rigor and delivery efficiency.",
+          "companies": ["new-incentives", "no-lean-season"]
+        }
+      ]
+    },
+    {
+      "l1": "Open Knowledge, Research & Scientific Public Goods",
+      "definition": "Nonprofit organizations whose primary output is freely available knowledge, data, or scientific resources that benefit researchers, policymakers, and the general public. Impact is created through the diffusion of information rather than the delivery of services or financial tools.",
+      "boundary_in": "Open-access data publications, interactive global research databases, scientific nonprofit banks that supply biological materials for research, and foundations pursuing long-horizon scientific or technological objectives.",
+      "boundary_out": "Career guidance that happens to produce content (80,000 Hours belongs in Donor-Side Guidance); advocacy organizations that use research instrumentally to win legal or policy battles; nonprofits that use data internally to run programs.",
+      "children": [
+        {
+          "l2": "Open Data & Global Knowledge Publications",
+          "definition": "Research organizations that synthesize and visualize data on major global challenges — poverty, health, climate, conflict — and make findings freely accessible to the public and policymakers. Impact measured by citation, policy influence, and public understanding.",
+          "companies": ["our-world-in-data"]
+        },
+        {
+          "l2": "Scientific & Medical Public Goods Nonprofits",
+          "definition": "Nonprofits that provide physical or intellectual scientific resources — biological materials, research access, or long-horizon scientific foundations — that would be undersupplied by for-profit markets. Typically address research externalities or catastrophic risk reduction.",
+          "companies": ["openbiome", "mind-emulation-foundation"]
+        }
+      ]
+    },
+    {
+      "l1": "Civic Advocacy & Systemic Change",
+      "definition": "Organizations that pursue large-scale social change through legal action, policy advocacy, civic participation infrastructure, and democratic engagement. These organizations seek to shift laws, rights, or political behavior at a systems level rather than serving individual beneficiaries directly.",
+      "boundary_in": "Legal nonprofits litigating in courts and legislatures for constitutional rights; civic technology organizations focused on voter registration, election access, and democratic participation.",
+      "boundary_out": "Direct service delivery to individual beneficiaries; research whose primary goal is knowledge dissemination rather than policy change; community organizing without a systemic legal or civic technology component.",
+      "children": [
+        {
+          "l2": "Legal Rights & Civil Liberties Advocacy",
+          "definition": "Litigating nonprofits that defend constitutional and statutory rights through courts, legislatures, and public campaigns. Competitive moat is legal expertise, case selection strategy, and membership base.",
+          "companies": ["aclu"]
+        },
+        {
+          "l2": "Civic Participation & Voter Engagement",
+          "definition": "Technology-enabled organizations that increase voter registration, election access, and civic participation, primarily through digital outreach and tools. Competes with partisan and nonpartisan voter mobilization organizations.",
+          "companies": ["vote-org"]
+        }
+      ]
+    }
+  ],
+  "crowded_areas": [
+    "Donor-Side Capital & Guidance > Impact Philosophy & Career Guidance (CEA and 80,000 Hours both serve the EA-adjacent audience seeking to maximize personal impact, with significant overlap in community and content)",
+    "Direct Beneficiary Services > Benefits Access & Social Services Navigation (mRelief and One Degree both help low-income users find services, though mRelief focuses narrowly on SNAP while One Degree aggregates all community resources)"
+  ],
+  "white_spaces": [
+    "Nonprofit HR and talent management software (no companies in corpus)",
+    "Impact measurement and reporting tools for nonprofits (grant reporting, outcome tracking)",
+    "Cross-border and international philanthropic giving infrastructure",
+    "Climate and environmental social impact organizations",
+    "Corporate social responsibility (CSR) and ESG program management for companies",
+    "Mental health and crisis services navigation platforms",
+    "Nonprofit fundraising CRM and donor management tools"
+  ],
+  "company_assignments": {
+    "80-000-hours": "Donor-Side Capital & Guidance > Impact Philosophy & Career Guidance",
+    "aclu": "Civic Advocacy & Systemic Change > Legal Rights & Civil Liberties Advocacy",
+    "bayes-impact": "Nonprofit Operations Infrastructure > Data-Driven Public Service Building",
+    "charityvest": "Donor-Side Capital & Guidance > Charitable Giving Platforms",
+    "givefront": "Nonprofit Operations Infrastructure > Financial & Administrative SaaS",
+    "givespark": "Donor-Side Capital & Guidance > Charitable Giving Platforms",
+    "mind-emulation-foundation": "Open Knowledge, Research & Scientific Public Goods > Scientific & Medical Public Goods Nonprofits",
+    "mrelief": "Direct Beneficiary Services & Programs > Benefits Access & Social Services Navigation",
+    "new-incentives": "Direct Beneficiary Services & Programs > Cash, Incentive & Mobility Programs",
+    "no-lean-season": "Direct Beneficiary Services & Programs > Cash, Incentive & Mobility Programs",
+    "one-degree": "Direct Beneficiary Services & Programs > Benefits Access & Social Services Navigation",
+    "openbiome": "Open Knowledge, Research & Scientific Public Goods > Scientific & Medical Public Goods Nonprofits",
+    "our-world-in-data": "Open Knowledge, Research & Scientific Public Goods > Open Data & Global Knowledge Publications",
+    "tarjimly-acquired": "Nonprofit Operations Infrastructure > Beneficiary Communication & Language Access",
+    "the-centre-for-effective-altruism": "Donor-Side Capital & Guidance > Impact Philosophy & Career Guidance",
+    "vote-org": "Civic Advocacy & Systemic Change > Civic Participation & Voter Engagement"
+  },
+  "market_synthesis": "This YC nonprofit cohort reveals a sector bifurcated between two fundamentally different theories of change: infrastructure-building (tools, platforms, and research that multiply the impact of existing resources) and direct execution (programs, legal action, and civic technology that create impact themselves). The effective altruism movement has produced a distinct cluster of donor-side organizations that compete to shape where philanthropic capital flows before it reaches programs — a meta-layer absent in traditional philanthropy. The most visible white space is in nonprofit operating infrastructure: despite 1.5 million US nonprofits, only a handful of YC companies have targeted the fragmented, underfunded back-office needs of these organizations, suggesting a durable opportunity in vertical SaaS for the social sector."
+}

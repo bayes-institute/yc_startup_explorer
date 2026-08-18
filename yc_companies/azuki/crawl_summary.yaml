@@ -1,0 +1,45 @@
+slug: azuki
+name: Omoi (formerly Azuki)
+website: https://www.omoi.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.omoi.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.omoi.com/series/a-livid-ladys-guide-to-getting-even-how-i-crushed-my-homeland-with-my-mighty-grimoires
+    route: /series/a-livid-ladys-guide-to-getting-even-how-i-crushed-my-homeland-with-my-mighty-grimoires
+    file: series/a-livid-ladys-guide-to-getting-even-how-i-crushed-my-homeland-with-my-mighty-grimoires.md
+    status: success
+    images_saved: 0
+  - url: https://www.omoi.com/series/an-archdemons-dilemma-how-to-love-your-elf-bride
+    route: /series/an-archdemons-dilemma-how-to-love-your-elf-bride
+    file: series/an-archdemons-dilemma-how-to-love-your-elf-bride.md
+    status: success
+    images_saved: 0
+  - url: >-
+      https://www.omoi.com/series/an-archdemons-dilemma-how-to-love-your-elf-bride/read/a227e0d8-53da-4206-a6d3-4fd280de204e
+    route: /series/an-archdemons-dilemma-how-to-love-your-elf-bride/read/a227e0d8-53da-4206-a6d3-4fd280de204e
+    file: series/an-archdemons-dilemma-how-to-love-your-elf-bride/read/a227e0d8-53da-4206-a6d3-4fd280de204e.md
+    status: success
+    images_saved: 0
+  - url: >-
+      https://www.omoi.com/series/an-archdemons-dilemma-how-to-love-your-elf-bride/read/28f54100-ad26-4ece-a4d5-0402230e7c12
+    route: /series/an-archdemons-dilemma-how-to-love-your-elf-bride/read/28f54100-ad26-4ece-a4d5-0402230e7c12
+    file: series/an-archdemons-dilemma-how-to-love-your-elf-bride/read/28f54100-ad26-4ece-a4d5-0402230e7c12.md
+    status: success
+    images_saved: 0
+  - url: >-
+      https://www.omoi.com/series/an-archdemons-dilemma-how-to-love-your-elf-bride/read/75795796-3095-40d7-aa40-29d824da864c
+    route: /series/an-archdemons-dilemma-how-to-love-your-elf-bride/read/75795796-3095-40d7-aa40-29d824da864c
+    file: series/an-archdemons-dilemma-how-to-love-your-elf-bride/read/75795796-3095-40d7-aa40-29d824da864c.md
+    status: success
+    images_saved: 0
+images: []

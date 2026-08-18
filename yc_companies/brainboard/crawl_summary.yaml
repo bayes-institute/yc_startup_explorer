@@ -1,0 +1,58 @@
+slug: brainboard
+name: Brainboard
+website: https://www.brainboard.co
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.brainboard.co
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.brainboard.co/use-cases/move-to-iac
+    route: /use-cases/move-to-iac
+    file: use-cases/move-to-iac.md
+    status: success
+    images_saved: 0
+  - url: https://www.brainboard.co/use-cases/standardize-iac
+    route: /use-cases/standardize-iac
+    file: use-cases/standardize-iac.md
+    status: success
+    images_saved: 0
+  - url: https://www.brainboard.co/use-cases/self-serve-model
+    route: /use-cases/self-serve-model
+    file: use-cases/self-serve-model.md
+    status: success
+    images_saved: 0
+  - url: https://www.brainboard.co/use-cases/lower-the-learning-curve
+    route: /use-cases/lower-the-learning-curve
+    file: use-cases/lower-the-learning-curve.md
+    status: success
+    images_saved: 0
+  - url: https://www.brainboard.co/use-cases/disaster-recovery
+    route: /use-cases/disaster-recovery
+    file: use-cases/disaster-recovery.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65ad81890a013cae7376797c_containerSmall.svg
+    file: 01_65ad81890a013cae7376797c_containerSm.svg
+  - url: https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65860fa8e22b9fb1ee5ed94b_cloudProvider-aws.svg
+    file: 02_65860fa8e22b9fb1ee5ed94b_cloudProvid.svg
+  - url: https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65860fa864964826e1643af0_cloudProvider-azure.svg
+    file: 03_65860fa864964826e1643af0_cloudProvid.svg
+  - url: https://cdn.prod.website-files.com/65804fa74751b18ff1417299/658bda3e0c9624465264bfdd_google-cloud-features.svg
+    file: 04_658bda3e0c9624465264bfdd_google-clou.svg
+  - url: https://cdn.prod.website-files.com/65804fa74751b18ff1417299/658bda3e0c9624465264bfdd_google-cloud-features.svg
+    file: 05_658bda3e0c9624465264bfdd_google-clou.svg
+  - url: https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65860e5424a404876f5defd9_steven-cursor.svg
+    file: 06_65860e5424a404876f5defd9_steven-curs.svg
+  - url: https://cdn.prod.website-files.com/65804fa74751b18ff1417299/65860e537174edf336318e9c_john-cursor.svg
+    file: 07_65860e537174edf336318e9c_john-cursor.svg
+  - url: https://cdn.prod.website-files.com/65804fa74751b18ff1417299/658bda3ea5e8260e78552e50_scaleway-features.svg
+    file: 08_658bda3ea5e8260e78552e50_scaleway-fe.svg

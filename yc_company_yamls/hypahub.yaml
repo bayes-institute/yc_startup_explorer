@@ -1,0 +1,53 @@
+slug: hypahub
+name: HypaHub
+url: https://www.ycombinator.com/companies/hypahub
+tagline: 'A Cloud-Based Bioinformatics and AI Platform '
+description: "HypaHub is a Cloud-Based Bioinformatics and AI Platform. It is the first HIPAA-compliant Bioinformatics SaaS that runs natively on users' clouds, providing both operation- and price-transparency. \r\n\r\nOur product is a one-stop shop to access complex technologies designed for scientists building data applications or performing data analytics to extract insights. It automates the creation and manages the operation of computing resources, eliminating the need for enterprises to set up and maintain a high-end R&D cloud infrastructure."
+batch: W22
+batch_name: Winter 2022
+status: Acquired
+year_founded: 2019
+team_size: 6
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Machine Learning
+  - Biotech
+  - Analytics
+market_industries:
+  primary: AI
+  secondary: Healthcare
+  segment:
+    l1: Vertical Intelligence
+    l2: Life Sciences
+    l3: Drug Discovery & Biological R&D
+    confidence: 0.82
+    adjacent: Vertical Intelligence > Life Sciences > Labs, Trials & Biomanufacturing
+    rationale: HypaHub is a HIPAA-compliant bioinformatics and AI platform for pharma, biotech, and life science research. The bioinformatics and biological data analysis focus primarily serves drug discovery and R&D workflows, though lab operations creates some adjacency with Labs & Biomanufacturing.
+tags: null
+links:
+  website: https://www.hypahub.com
+  linkedin: https://www.linkedin.com/company/hypahub
+  twitter: null
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Hugo Lam
+    role: Founder
+    bio: 'Hugo has over 20 years of experience in software, bioinformatics, and genomics, including time at Roche (SW: ROG), Bina (acquired by Roche), Personalis (NASDAQ: PSNL), 23andMe (NASDAQ: ME), and PCCW (SEHK: 8). Prior to founding HypaHub, Hugo was Senior Director and Head of Bioinformatics at Roche. He is an alumnus of HKUST, Imperial College London, Yale University, Stanford Medical School, and Cambridge Judge Business School. He has published in over 40 publications with over 35,000 citations.'
+    twitter: null
+    linkedin: https://www.linkedin.com/in/hugoyklam/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/8d42c0b0e5510887d6e9e137d6850ba1c07141ba.jpg
+news: []
+launches:
+  - title: '🧬 HypaHub: Simplifying Bioinformatics'
+    url: https://www.ycombinator.com/launches/GiO-hypahub-simplifying-bioinformatics
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 25448
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/5a364403fcd1dfaabe90af51ec8af68eac5364cf.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

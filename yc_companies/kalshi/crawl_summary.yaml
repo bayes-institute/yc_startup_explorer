@@ -1,0 +1,34 @@
+slug: kalshi
+name: Kalshi
+website: https://www.kalshi.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 2
+pages_failed: 4
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.kalshi.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://kalshi.com/markets/kxpresnomd/democratic-primary-winner/kxpresnomd-28
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://kalshi.com/markets/kxp"
+  - url: https://kalshi.com/markets/kxbtcd/bitcoin-price-abovebelow/kxbtcd-26aug1417
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://kalshi.com/markets/kxb"
+  - url: https://kalshi.com/browse?order_by=price-delta&status=open
+    status: failed
+    error: 'page.evaluate: Execution context was destroyed, most likely because of a navigation'
+  - url: https://kalshi.com/markets/kxpgatour/pga-tour/kxpgatour-wyc26
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://kalshi.com/markets/kxp"
+  - url: https://kalshi.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+images: []

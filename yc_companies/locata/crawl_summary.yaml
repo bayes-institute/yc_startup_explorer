@@ -1,0 +1,48 @@
+slug: locata
+name: Locata
+website: https://www.locatahealth.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 4
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.locatahealth.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://locatahealth.com/#features
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://locatahealth.com/community-health-centers
+    route: /community-health-centers
+    file: community-health-centers.md
+    status: success
+    images_saved: 0
+  - url: https://locatahealth.com/company
+    route: /company
+    file: company.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/69ceb236c056453c9522f267/6a18a0ebf4db984b37b1e535_MVenable%20(1).webp
+    file: 01_6a18a0ebf4db984b37b1e535_MVenable_20.webp
+  - url: https://cdn.prod.website-files.com/69ceb236c056453c9522f267/6a18a0ebf4db984b37b1e535_MVenable%20(1).webp
+    file: 02_6a18a0ebf4db984b37b1e535_MVenable_20.webp
+  - url: https://cdn.prod.website-files.com/69ceb236c056453c9522f267/6a18a0ebf4db984b37b1e535_MVenable%20(1).webp
+    file: 03_6a18a0ebf4db984b37b1e535_MVenable_20.webp
+  - url: https://cdn.prod.website-files.com/69ceb236c056453c9522f267/69d4336efc57e1763f759296_Product%20Illus%201.webp
+    file: 04_69d4336efc57e1763f759296_Product_20I.webp
+  - url: https://cdn.prod.website-files.com/69ceb236c056453c9522f267/69d4336e53ec357fe6f40ea0_Product%20Illus%202.webp
+    file: 05_69d4336e53ec357fe6f40ea0_Product_20I.webp
+  - url: https://cdn.prod.website-files.com/69ceb236c056453c9522f267/69d4336ecb13a6b44bfb32e2_Product%20Illus%203.webp
+    file: 06_69d4336ecb13a6b44bfb32e2_Product_20I.webp
+  - url: https://cdn.prod.website-files.com/69ceb236c056453c9522f267/69d4336eb0d42065aeb78d05_Product%20Illus%204.webp
+    file: 07_69d4336eb0d42065aeb78d05_Product_20I.webp
+  - url: https://cdn.prod.website-files.com/69ceb236c056453c9522f267/69d4336eb4921da91f2e1ada_Product%20Illus%205.webp
+    file: 08_69d4336eb4921da91f2e1ada_Product_20I.webp

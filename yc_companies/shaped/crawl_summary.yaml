@@ -1,0 +1,61 @@
+slug: shaped
+name: Shaped
+website: https://shaped.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://shaped.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 7
+  - url: https://www.shaped.ai/product-recommendations
+    route: /product-recommendations
+    file: product-recommendations.md
+    status: success
+    images_saved: 0
+  - url: https://www.shaped.ai/solutions/marketplace
+    route: /solutions/marketplace
+    file: solutions/marketplace.md
+    status: success
+    images_saved: 0
+  - url: https://www.shaped.ai/solutions/e-commerce
+    route: /solutions/e-commerce
+    file: solutions/e-commerce.md
+    status: success
+    images_saved: 0
+  - url: https://www.shaped.ai/case-study
+    route: /case-study
+    file: case-study.md
+    status: success
+    images_saved: 1
+  - url: https://www.shaped.ai/case-study/nymag
+    route: /case-study/nymag
+    file: case-study/nymag.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.shaped.ai/images/Shaped_Logo_Horizontal_White.svg
+    file: 01_Shaped_Logo_Horizontal_White.svg
+  - url: https://www.shaped.ai/images/Shaped_Logo_Horizontal_White.svg
+    file: 02_Shaped_Logo_Horizontal_White.svg
+  - url: >-
+      https://cdn.prod.website-files.com/6696d42284cfe85e5e20165b/69262abc72ad6e74aa527e80_690b86a61c9ef5eb432a865b_Atmosfy.png
+    file: 04_69262abc72ad6e74aa527e80_690b86a61c9.png
+  - url: >-
+      https://cdn.prod.website-files.com/6696d42284cfe85e5e20165b/69261e0c84a1762b84f0f3f1_690cc9b86f621c90207332f5_Rectangle%2043472.png
+    file: 05_69261e0c84a1762b84f0f3f1_690cc9b86f6.png
+  - url: https://cdn.prod.website-files.com/6696d42284cfe85e5e20165b/68f85e3794f751ac049a1c99_TIPSY_FEB-34%202%20(1).png
+    file: 06_68f85e3794f751ac049a1c99_TIPSY_FEB-3.png
+  - url: https://cdn.prod.website-files.com/6696d42284cfe85e5e20165b/68f85e7da5eeb2603685ad4e_image%202.png
+    file: 07_68f85e7da5eeb2603685ad4e_image_202.png
+  - url: https://cdn.prod.website-files.com/6696d42284cfe85e5e20165b/68f85ebedd879d8a97fe8671_image%203.png
+    file: 08_68f85ebedd879d8a97fe8671_image_203.png
+  - url: >-
+      https://cdn.prod.website-files.com/6696d42284cfe85e5e20165b/69261e0c84a1762b84f0f3f1_690cc9b86f621c90207332f5_Rectangle%2043472.png
+    file: 08_69261e0c84a1762b84f0f3f1_690cc9b86f6.png

@@ -1,0 +1,66 @@
+slug: helixdb
+name: HelixDB
+url: https://www.ycombinator.com/companies/helixdb
+tagline: The fastest & most scalable graph-vector database on the market
+description: As AI agents replace traditional software, they need a way to store, recall, and reason over contextual data. HelixDB gives them all of that in one system. We’re building the knowledge infrastructure every AI agent will depend on.
+batch: P25
+batch_name: Spring 2025
+status: Active
+year_founded: 2025
+team_size: 6
+location: London, United Kingdom
+city: London
+country: GB
+industries:
+  - Developer Tools
+  - Open Source
+  - Infrastructure
+  - AI
+  - Databases
+market_industries:
+  primary: AI
+  secondary: null
+  segment:
+    l1: Enabling AI
+    l2: Data & Context
+    l3: Retrieval, Memory & Knowledge
+    confidence: 0.9
+    rationale: HelixDB is a fast graph-vector database for AI agents to store, recall, and reason over contextual data — core retrieval and memory infrastructure purpose-built for agentic AI systems.
+tags: null
+links:
+  website: https://helix-db.com
+  linkedin: https://www.linkedin.com/company/helixdb/
+  twitter: https://x.com/helixdb
+  facebook: null
+  crunchbase: null
+  github: https://github.com/HelixDB/helix-db
+founders:
+  - name: George Curtis
+    role: Founder
+    bio: CEO & Co-Founder of HelixDB, a graph-vector database for building RAG.
+    twitter: https://x.com/georgecurtiss
+    linkedin: https://linkedin.com/in/george-curtis-12b232a5
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/798e68bcfd436f7772a4c61133638d2dde6c0de4.jpg
+  - name: Xavier Cochran
+    role: Founder
+    bio: The "rust guy". Building HelixDB.
+    twitter: https://x.com/xav_db
+    linkedin: https://linkedin.com/in/xaviercochran
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/3f8da8079cb678cdbf47207673bb3c7c705639db.jpg
+news:
+  - title: 'Fondo | HelixDB Launches: The Database for RAG & AI'
+    url: https://www.tryfondo.com/blog/helixdb-launches?utm_term=launchblogs-helix&utm_campaign=Launch%20Blogs&utm_content=334218246&utm_medium=social&utm_source=twitter&hss_channel=tw-1250676001727639553
+    date: May 29, 2025
+  - title: 'Build MCP AI Agents with NoCode PLUS: Native graph-vector database, Use MCP servers with Claude on web'
+    url: https://www.theunwindai.com/p/build-mcp-ai-agents-with-nocode
+    date: Apr 14, 2025
+launches:
+  - title: HelixDB - The database for RAG & AI
+    url: https://www.ycombinator.com/launches/Naz-helixdb-the-database-for-rag-ai
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 30432
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/64b0b8869e482d2c399a6856e5127933c31381bd.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

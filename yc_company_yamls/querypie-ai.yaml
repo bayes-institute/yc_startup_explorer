@@ -1,0 +1,70 @@
+slug: querypie-ai
+name: QueryPie AI
+url: https://www.ycombinator.com/companies/querypie-ai
+tagline: QueryPie AIP - Enterprise Ready Agentic AI Platform
+description: QueryPie AI is an enterprise AI platform designed to securely operate AI agents in enterprise environments. Built on an MCP-based architecture, it connects internal data and diverse business systems while enforcing access control and centralized management. This enables organizations to execute AI Transformation (AX) with security as a foundation and extend AI adoption into practical automation and tangible business outcomes.
+batch: W20
+batch_name: Winter 2020
+status: Active
+year_founded: 2017
+team_size: 70
+location: Seoul, South Korea
+city: Seoul
+country: KR
+industries:
+  - Artificial Intelligence
+  - AI
+market_industries:
+  primary: AI
+  secondary: null
+  segment:
+    l1: Enabling AI
+    l2: Deploy & Control
+    l3: AI Security, Safety & Governance
+    confidence: 0.68
+    adjacent: Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration
+    rationale: QueryPie AI is an enterprise platform to securely operate AI agents, built on security and governance primitives for agentic systems in enterprise environments. The emphasis on secure operation and enterprise-grade governance places it in AI Security & Governance, though the agent orchestration angle is a close second.
+tags: null
+links:
+  website: https://www.querypie.com
+  linkedin: https://www.linkedin.com/company/querypie
+  twitter: https://twitter.com/querypie
+  facebook: https://www.facebook.com/querypie/
+  crunchbase: https://www.crunchbase.com/organization/querypie
+  github: null
+founders:
+  - name: Benjamin Yang, Director of product development
+    role: Founder
+    bio: |-
+      Benjamin is an open-minded IDE expert who has been developing IDE databases for 15 years. He is now a full-time cloud-based PaaS developer, with a 21-year experience in software development and a bachelor's degree in computer science from Hanshin University.
+
+      Ben's IDE expertise and data connectivity foundation enable the company to provide top-notch SQL editing, querying, and collaboration tools to QueryPie's development team, enabling seamless data governance and data analytics integration.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/benjamin-yang-4b0609159/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f66163da31928bdd381db4dc9496262d9d87a7c2.jpg
+news:
+  - title: The Top 50 Software CEOs of 2024 | The Software Report
+    url: https://www.thesoftwarereport.com/the-top-50-software-ceos-of-2024/
+    date: Jan 06, 2025
+  - title: QueryPie selected for Real Madrid Next Accelerator Program
+    url: https://finance.yahoo.com/news/querypie-selected-real-madrid-next-000000956.html
+    date: Aug 12, 2024
+  - title: Interview With Brant Hwang - Founder of QueryPie
+    url: https://www.safetydetectives.com/blog/brant-hwang-querypie/
+    date: Apr 17, 2024
+  - title: CHEQUER Inc. (QueryPie) Secures Investment to Accelerate Growth
+    url: https://www.prnewswire.com/news-releases/chequer-inc-querypie-secures-investment-to-accelerate-growth-302076995.html
+    date: Mar 04, 2024
+  - title: Korea Credit Guarantee Fund backs 4 startups with a $13 million credit guarantee to become unicorns - KoreaTechDesk | Korean Startup and Technology News
+    url: https://www.koreatechdesk.com/korea-credit-guarantee-fund-backs-4-startups-with-a-13-million-credit-guarantee-to-become-unicorns/
+    date: May 04, 2023
+launches:
+  - title: QueryPie AI Platform (AIP)
+    url: https://www.ycombinator.com/launches/MQ3-querypie-ai-platform-aip
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 13231
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/6cd5d778a431fee3fe10378b90678afded63d808.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

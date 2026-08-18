@@ -1,0 +1,62 @@
+slug: peakflo
+name: Peakflo
+website: https://peakflo.co
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://peakflo.co
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://peakflo.co/productivity-solutions-grant
+    route: /productivity-solutions-grant
+    file: productivity-solutions-grant.md
+    status: success
+    images_saved: 2
+  - url: https://peakflo.co/product-tour
+    route: /product-tour
+    file: product-tour.md
+    status: success
+    images_saved: 1
+  - url: https://blog.peakflo.co/en/case-studies
+    route: /en/case-studies
+    file: en/case-studies.md
+    status: success
+    images_saved: 2
+  - url: https://blog.peakflo.co/en/case-studies/glints-case-study
+    route: /en/case-studies/glints-case-study
+    file: en/case-studies/glints-case-study.md
+    status: success
+    images_saved: 1
+  - url: https://blog.peakflo.co/en/case-studies/inmobi-case-study
+    route: /en/case-studies/inmobi-case-study
+    file: en/case-studies/inmobi-case-study.md
+    status: success
+    images_saved: 1
+images:
+  - url: https://blog.peakflo.co/wp-content/uploads/2022/09/Lee-Chee-meng-cover_new2-1.png
+    file: 01_Lee-Chee-meng-cover_new2-1.png
+  - url: https://blog.peakflo.co/wp-content/uploads/2026/03/SMEs-Go-Digital-Lockup-Full-Colour-Horizontal-CMYK.png
+    file: 02_SMEs-Go-Digital-Lockup-Full-Colour-H.png
+  - url: https://blog.peakflo.co/wp-content/uploads/2022/09/Lee-Chee-meng-cover_new2-1.png
+    file: 03_Lee-Chee-meng-cover_new2-1.png
+  - url: https://blog.peakflo.co/wp-content/uploads/2022/09/Lee-Chee-meng-cover_new2-1.png
+    file: 04_Lee-Chee-meng-cover_new2-1.png
+  - url: >-
+      https://cdn-kmjmp.nitrocdn.com/YvtqmrsiHUxqerlSiZgbfzqqTARWTElr/assets/images/optimized/rev-834053b/blog.peakflo.co/wp-content/uploads/2025/04/client-logo_deck_JULY-2022-Recovered.png
+    file: 05_client-logo_deck_JULY-2022-Recovered.png
+  - url: >-
+      https://cdn-kmjmp.nitrocdn.com/YvtqmrsiHUxqerlSiZgbfzqqTARWTElr/assets/images/optimized/rev-834053b/blog.peakflo.co/wp-content/uploads/2023/05/peakflo_logo_black.png
+    file: 06_peakflo_logo_black.png
+  - url: >-
+      https://cdn-kmjmp.nitrocdn.com/YvtqmrsiHUxqerlSiZgbfzqqTARWTElr/assets/images/optimized/rev-834053b/blog.peakflo.co/wp-content/uploads/2023/05/peakflo_logo_black.png
+    file: 07_peakflo_logo_black.png
+  - url: >-
+      https://cdn-kmjmp.nitrocdn.com/YvtqmrsiHUxqerlSiZgbfzqqTARWTElr/assets/images/optimized/rev-834053b/blog.peakflo.co/wp-content/uploads/2023/05/peakflo_logo_black.png
+    file: 08_peakflo_logo_black.png

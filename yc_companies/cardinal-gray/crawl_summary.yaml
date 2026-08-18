@@ -1,0 +1,42 @@
+slug: cardinal-gray
+name: Cardinal Gray
+website: https://www.cardinalgray.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.cardinalgray.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://docs.cardinalgray.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://app.cardinalgray.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.cardinalgray.com/soc2
+    route: /soc2
+    file: soc2.md
+    status: success
+    images_saved: 0
+  - url: https://docs.cardinalgray.com/llms.txt
+    route: /llms.txt
+    file: llms.txt.md
+    status: success
+    images_saved: 0
+  - url: https://docs.cardinalgray.com/introduction#content-area
+    route: /introduction
+    file: introduction.md
+    status: success
+    images_saved: 0
+images: []

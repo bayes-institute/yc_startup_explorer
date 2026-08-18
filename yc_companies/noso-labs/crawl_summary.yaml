@@ -1,0 +1,58 @@
+slug: noso-labs
+name: NOSO LABS
+website: https://noso.so
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://noso.so
+    route: /
+    file: index.md
+    status: success
+    images_saved: 5
+  - url: https://noso.so/case-studies
+    route: /case-studies
+    file: case-studies.md
+    status: success
+    images_saved: 3
+  - url: https://noso.so/case-studies/service-professionals
+    route: /case-studies/service-professionals
+    file: case-studies/service-professionals.md
+    status: success
+    images_saved: 0
+  - url: https://noso.so/case-studies/sewer-squad
+    route: /case-studies/sewer-squad
+    file: case-studies/sewer-squad.md
+    status: success
+    images_saved: 0
+  - url: https://noso.so/case-studies/big-mountain
+    route: /case-studies/big-mountain
+    file: case-studies/big-mountain.md
+    status: success
+    images_saved: 0
+  - url: https://noso.so/case-studies/arctic-air-fort-myers
+    route: /case-studies/arctic-air-fort-myers
+    file: case-studies/arctic-air-fort-myers.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://noso.so/assets/salesforce-logo-vtCDy4RE.svg
+    file: 01_salesforce-logo-vtCDy4RE.svg
+  - url: https://noso.so/assets/soc2-badge-Brki4agf.png
+    file: 02_soc2-badge-Brki4agf.png
+  - url: https://noso.so/assets/soc2-type2-badge-D1QlXZA6.png
+    file: 03_soc2-type2-badge-D1QlXZA6.png
+  - url: https://noso.so/assets/gdpr-badge-ClKp-1v-.png
+    file: 04_gdpr-badge-ClKp-1v-.png
+  - url: https://noso.so/assets/ccpa-badge-KFAVgWLF.png
+    file: 05_ccpa-badge-KFAVgWLF.png
+  - url: https://noso.so/__l5e/assets-v1/487a97bc-8543-4c3a-a77a-98d8dcca1c7b/0802-2-cover.jpg
+    file: 06_0802-2-cover.jpg
+  - url: https://noso.so/__l5e/assets-v1/0ba2ae7b-5acf-4d4d-95d5-7d0af74ac2b6/mike-winston-podcast-cover.jpg
+    file: 07_mike-winston-podcast-cover.jpg
+  - url: https://noso.so/__l5e/assets-v1/fb2cb45d-84f2-4dc9-8d92-d83805c1c8fd/ted-winston-podcast-cover.png
+    file: 08_ted-winston-podcast-cover.png

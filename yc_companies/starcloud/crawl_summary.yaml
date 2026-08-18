@@ -1,0 +1,59 @@
+slug: starcloud
+name: Starcloud
+website: https://www.starcloud.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.starcloud.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.starcloud.com/starcloud-1
+    route: /starcloud-1
+    file: starcloud-1.md
+    status: success
+    images_saved: 0
+  - url: https://www.starcloud.com/starcloud-2
+    route: /starcloud-2
+    file: starcloud-2.md
+    status: success
+    images_saved: 0
+  - url: https://www.starcloud.com/starcloud-3
+    route: /starcloud-3
+    file: starcloud-3.md
+    status: success
+    images_saved: 0
+  - url: https://www.starcloud.com/starcloud-4
+    route: /starcloud-4
+    file: starcloud-4.md
+    status: success
+    images_saved: 0
+  - url: https://www.starcloud.com/team
+    route: /team
+    file: team.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/66c1eabc58c4c392a9fba7ac/66c3a8a14a10c5a99974d9cc_Ezra%20Feilden.webp
+    file: 01_66c3a8a14a10c5a99974d9cc_Ezra_20Feil.webp
+  - url: https://cdn.prod.website-files.com/66c1eabc58c4c392a9fba7ac/66c3a858d72a613213a7f541_Philip%20Johnston.webp
+    file: 02_66c3a858d72a613213a7f541_Philip_20Jo.webp
+  - url: https://cdn.prod.website-files.com/66c1eabc58c4c392a9fba788/66c392c43137229be416892a_cta_gr.svg
+    file: 03_66c392c43137229be416892a_cta_gr.svg
+  - url: >-
+      https://cdn.prod.website-files.com/66c1eabc58c4c392a9fba7ac/673f325a180ae247d70b1d71_Rapid%20Deployment%20-%20Avoiding%20restrictive%20permitting%20constraints.webp
+    file: 04_673f325a180ae247d70b1d71_Rapid_20Dep.webp
+  - url: https://cdn.prod.website-files.com/66c1eabc58c4c392a9fba7ac/66dfd9542c39ed801597d587_img_benefits_1.webp
+    file: 05_66dfd9542c39ed801597d587_img_benefit.webp
+  - url: https://cdn.prod.website-files.com/66c1eabc58c4c392a9fba788/66c39bf423fcc414ee61b0a1_logo_combinator.svg
+    file: 06_66c39bf423fcc414ee61b0a1_logo_combin.svg
+  - url: https://cdn.prod.website-files.com/66c1eabc58c4c392a9fba788/66c39bf445f8275f63eaa0e6_logo_nvidia.svg
+    file: 07_66c39bf445f8275f63eaa0e6_logo_nvidia.svg
+  - url: https://cdn.prod.website-files.com/66c1eabc58c4c392a9fba788/66c39bf3539cdb6c6294c769_logo_pareto.svg
+    file: 08_66c39bf3539cdb6c6294c769_logo_pareto.svg

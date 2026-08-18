@@ -1,0 +1,32 @@
+slug: joinlore
+name: Lore
+website: https://joinlore.app/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 4
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://joinlore.app/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://joinlore.app/scroll-to-top-imessage
+    route: /scroll-to-top-imessage
+    file: scroll-to-top-imessage.md
+    status: success
+    images_saved: 0
+  - url: https://joinlore.app/imessage-analytics
+    route: /imessage-analytics
+    file: imessage-analytics.md
+    status: success
+    images_saved: 0
+  - url: https://joinlore.app/imessage-wrapped
+    route: /imessage-wrapped
+    file: imessage-wrapped.md
+    status: success
+    images_saved: 0
+images: []

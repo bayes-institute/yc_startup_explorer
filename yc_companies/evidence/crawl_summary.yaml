@@ -1,0 +1,58 @@
+slug: evidence
+name: Evidence
+website: https://www.evidence.dev
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.evidence.dev
+    route: /
+    file: index.md
+    status: success
+    images_saved: 7
+  - url: https://evidence.dev/product/enterprise
+    route: /product/enterprise
+    file: product/enterprise.md
+    status: success
+    images_saved: 1
+  - url: https://evidence.dev/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://evidence.dev/product/analytics-agent
+    route: /product/analytics-agent
+    file: product/analytics-agent.md
+    status: success
+    images_saved: 0
+  - url: https://evidence.dev/product/internal-reporting
+    route: /product/internal-reporting
+    file: product/internal-reporting.md
+    status: success
+    images_saved: 0
+  - url: https://evidence.dev/product/embedded-analytics
+    route: /product/embedded-analytics
+    file: product/embedded-analytics.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://evidence.dev/customers/apple_logo.svg
+    file: 01_apple_logo.svg
+  - url: https://evidence.dev/customers/dc_gov_logo.svg
+    file: 02_dc_gov_logo.svg
+  - url: https://evidence.dev/customers/dialogue_logo.png
+    file: 03_dialogue_logo.png
+  - url: https://evidence.dev/customers/modern_animal_logo2.png
+    file: 04_modern_animal_logo2.png
+  - url: https://evidence.dev/logo-dude-perfect-text.svg
+    file: 06_logo-dude-perfect-text.svg
+  - url: https://evidence.dev/customers/clemson_logo.png
+    file: 07_clemson_logo.png
+  - url: https://evidence.dev/customers/philly_logo.png
+    file: 08_philly_logo.png
+  - url: https://evidence.dev/data-platforms/microsoft-fabric.png
+    file: 08_microsoft-fabric.png

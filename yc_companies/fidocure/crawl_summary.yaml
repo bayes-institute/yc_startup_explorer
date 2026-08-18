@@ -1,0 +1,58 @@
+slug: fidocure
+name: FidoCure®
+website: https://www.fidocure.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.fidocure.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://blog.fidocure.com/fidocure-blog/tag/case-studies
+    route: /fidocure-blog/tag/case-studies
+    file: fidocure-blog/tag/case-studies.md
+    status: success
+    images_saved: 0
+  - url: https://fidocure.com/about-us/
+    route: /about-us/
+    file: about-us.md
+    status: success
+    images_saved: 0
+  - url: https://fidocure.com/how-it-works/
+    route: /how-it-works/
+    file: how-it-works.md
+    status: success
+    images_saved: 0
+  - url: https://fidocure.com/faq/
+    route: /faq/
+    file: faq.md
+    status: success
+    images_saved: 0
+  - url: https://blog.fidocure.com/fidocure-blog/adrenocortical-carcinoma-case-study-pixelle
+    route: /fidocure-blog/adrenocortical-carcinoma-case-study-pixelle
+    file: fidocure-blog/adrenocortical-carcinoma-case-study-pixelle.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://fidocure.com/wp-content/uploads/2023/03/iStock-506511434-scaled.jpg
+    file: 01_iStock-506511434-scaled.jpg
+  - url: https://fidocure.com/wp-content/plugins/elementor/assets/images/placeholder.png
+    file: 02_placeholder.png
+  - url: https://fidocure.com/wp-content/uploads/2023/05/forrest-2.png
+    file: 03_forrest-2.png
+  - url: https://fidocure.com/wp-content/uploads/2023/04/logos-1024x276.jpg
+    file: 04_logos-1024x276.jpg
+  - url: https://fidocure.com/wp-content/uploads/2023/07/NPJ.png
+    file: 05_NPJ.png
+  - url: https://fidocure.com/wp-content/uploads/2023/05/toulouse-1-300x300.png
+    file: 06_toulouse-1-300x300.png
+  - url: https://fidocure.com/wp-content/uploads/2023/05/lizzie-1-300x300.png
+    file: 07_lizzie-1-300x300.png
+  - url: https://fidocure.com/wp-content/uploads/2023/04/Gracie_Gonzalez_1-300x300.jpg
+    file: 08_Gracie_Gonzalez_1-300x300.jpg

@@ -1,0 +1,70 @@
+slug: whitelab-genomics
+name: WhiteLab Genomics
+website: https://whitelabgx.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 7
+pages_failed: 0
+images_downloaded: 8
+error: null
+pages:
+  - url: https://whitelabgx.com
+    route: /
+    file: index.md
+    status: success
+    images: 8
+  - url: https://whitelabgx.com/about-us
+    route: /about-us
+    file: about-us.md
+    status: success
+    images: 0
+  - url: https://whitelabgx.com/alfred-platform
+    route: /alfred-platform
+    file: alfred-platform.md
+    status: success
+    images: 0
+  - url: https://whitelabgx.com/fr/about-us
+    route: /fr/about-us
+    file: fr/about-us.md
+    status: success
+    images: 0
+  - url: https://whitelabgx.com/alfred-platform/cell-surface-protein-identification
+    route: /alfred-platform/cell-surface-protein-identification
+    file: alfred-platform/cell-surface-protein-identification.md
+    status: success
+    images: 0
+  - url: https://whitelabgx.com/alfred-platform/innovative-approach-to-aav-capsid-design
+    route: /alfred-platform/innovative-approach-to-aav-capsid-design
+    file: alfred-platform/innovative-approach-to-aav-capsid-design.md
+    status: success
+    images: 0
+  - url: https://whitelabgx.com/fr/alfred-platform
+    route: /fr/alfred-platform
+    file: fr/alfred-platform.md
+    status: success
+    images: 0
+images:
+  - url: https://whitelabgx.com/assets/q75-w1920-h1506/c3726fe4/home_header_lg.webp
+    file: 01_home_header_lg.webp
+    alt: ''
+  - url: https://whitelabgx.com/assets/q75-w660-h528-c660x528/122f300e/cell_4.jpg.webp
+    file: 02_cell_4_jpg.webp
+    alt: ''
+  - url: https://whitelabgx.com/assets/q75-w520-h126/a2c1413d/debiopharm_logo_vignettebw_no_tagline.png.webp
+    file: 03_debiopharm_logo_vignettebw_no_tagline_pn.webp
+    alt: ''
+  - url: https://whitelabgx.com/assets/q75-w284-h304/c1f45ddf/sanofi.png.webp
+    file: 04_sanofi_png.webp
+    alt: ''
+  - url: https://whitelabgx.com/assets/q75-w894-h267/3eab3411/logo_cytiva_black.jpeg.webp
+    file: 05_logo_cytiva_black_jpeg.webp
+    alt: ''
+  - url: https://whitelabgx.com/assets/q75-w284-h304/c1f45ddf/siren_biotechnology.png.webp
+    file: 06_siren_biotechnology_png.webp
+    alt: ''
+  - url: https://whitelabgx.com/assets/q75-w284-h304/c1f45ddf/imagine_institut.png.webp
+    file: 07_imagine_institut_png.webp
+    alt: ''
+  - url: https://whitelabgx.com/assets/q75-w284-h304/c1f45ddf/institut_de_la_vision.png.webp
+    file: 08_institut_de_la_vision_png.webp
+    alt: ''

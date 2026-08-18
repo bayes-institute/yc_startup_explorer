@@ -1,0 +1,69 @@
+slug: release
+name: Release
+url: https://www.ycombinator.com/companies/release
+tagline: Environments as a service
+description: 'Release delivers staging environments as a service. With Release a staging environment is automatically generated with every Pull Request which removes the bottleneck most companies have when they only have a single staging environment. '
+batch: W20
+batch_name: Winter 2020
+status: Active
+year_founded: 2019
+team_size: 26
+location: Los Angeles, CA
+city: Los Angeles
+country: US
+industries:
+  - Developer Tools
+  - SaaS
+  - Kubernetes
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: Cloud, Hosting & Deployment Infrastructure
+    confidence: 0.9
+    rationale: Release delivers staging environments as a service, automatically generating environment copies per pull request to eliminate deployment bottlenecks for engineering teams. This is environments-as-a-service within cloud and deployment infrastructure.
+tags: null
+links:
+  website: https://release.com
+  linkedin: null
+  twitter: null
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: David Giffin
+    role: Founder
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/david-giffin-5190846/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/456ac8587aaa760e533039c83ad51b93b363ea06.jpg
+  - name: Erik Landerholm
+    role: Founder
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/elanderholm/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/cfa84526d2fa22b306dbd54d460b4fd07181d6c0.jpg
+  - name: Tommy McClung
+    role: Founder
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/tmcclung/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/57b25bca00e5ea78532dac3e0774fa30db75548c.jpg
+news:
+  - title: Environments-as-a-service platform ReleaseHub raises $20M | VentureBeat
+    url: https://venturebeat.com/2021/10/05/environments-as-a-service-platform-releasehub-raises-20m/
+    date: Oct 05, 2021
+launches:
+  - title: "Release AI —\_Talk to your Infrastructure"
+    url: https://www.ycombinator.com/launches/JI1-release-ai-talk-to-your-infrastructure
+    date: null
+  - title: Instant Datasets — Production data for development
+    url: https://www.ycombinator.com/launches/JBE-instant-datasets-production-data-for-development
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 13234
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/0e6c64767a125ee87298d334abf30db7dd217302.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

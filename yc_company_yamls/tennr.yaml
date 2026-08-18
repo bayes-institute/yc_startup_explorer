@@ -1,0 +1,77 @@
+slug: tennr
+name: Tennr
+url: https://www.ycombinator.com/companies/tennr
+tagline: Fast, Transparent Patient Experiences
+description: "Tennr is solving the black hole problem in healthcare by leveraging models to digitize the flow of paperwork between healthcare providers.\r\n--\r\nToday, when you go to your doctor and need to be referred to a specialist (e.g., for sleep apnea), your doctor sends a fax (yes, in 2024, 90% of provider-provider communication is a 1980s fax). These are often converted into 20+ page PDFs, with handwritten (doctor’s handwriting!) notes, in thousands of different formats. The problem is so complex that a person has to read it, type it up, and manually enter your information. Tennr built RaeLM™ (7B—trained on 3M+ documents) to read these docs, talk to your doc to ensure nothing is missed, and text you to help schedule your appointment so you can get better, faster.\r\n"
+batch: W23
+batch_name: Winter 2023
+status: Active
+year_founded: 2021
+team_size: 205
+location: New York City, NY
+city: New York City
+country: US
+industries:
+  - SaaS
+  - Workflow Automation
+  - Healthcare
+market_industries:
+  primary: Healthcare
+  secondary: Software
+  segment:
+    l1: Health IT & Operations
+    l2: 'Clinical Systems: EHR, Practice Management & Documentation'
+    l3: Clinical Communication & Workflow Tools
+    confidence: 0.8
+    rationale: Provider-to-provider referral workflow automation
+tags: null
+links:
+  website: https://www.tennr.com
+  linkedin: https://www.linkedin.com/company/tennrai/?viewAsMember=true
+  twitter: null
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Trey Holterman
+    role: Founder
+    bio: |-
+      Former All-American rower, Computer science major and TA before going to work as a Software engineer at Strava. Left Strava to start a company with my former teammate Diego and former roommate Tyler. 
+
+      Outside of work, (pre-startup) I did standup whenever I had time 
+    twitter: https://twitter.com/TreyHolterman
+    linkedin: https://www.linkedin.com/in/trey-holterman-09b904153/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/80ccafa5493d518d3c16844b5df737f79d8f9d2c.jpg
+  - name: Diego Baugh
+    role: Founder
+    bio: Grew up going to a school with no grades, then to Stanford, where I studied CS and was on the rowing team. Love learning, simple design, and decomposing hard problems (whether they're my own or listening to other people's). Hate to lose.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/diego-baugh/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2918847403e3aafc094cc6ed7ff19b163bc9b8ff.jpg
+  - name: Tyler Johnson
+    role: Founder
+    bio: Tyler is the co-founder and CTO at Tennr. He met his co-founders, Trey and Diego, while studying at Stanford, and spent a year working in technical consulting before leaving to work with them. A dedicated midwesterner, he lives in Wisconsin with a lot of dogs!
+    twitter: null
+    linkedin: https://www.linkedin.com/in/tyler-johnson-482a42158/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2a66a12abb0fcf7b0a3c895e87b9702a04a38f6a.jpg
+news:
+  - title: 'Exclusive: Health tech startup Tennr raises $101 million Series C at $605 million valuation to fix the patient referral process | Fortune'
+    url: https://fortune.com/2025/06/18/tennr-health-tech-ai-patient-referral-ivp-a16z-lightspeed-iconiq-series-c/
+    date: Jun 18, 2025
+  - title: Tennr Raises $37 Million In Series B Round To Power New Growth Push
+    url: https://www.forbes.com/sites/davidprosser/2024/10/22/tennr-raises-37-million-in-series-b-round-to-power-new-growth-push/
+    date: Oct 22, 2024
+  - title: How Tennr Plans To Ensure Patients Finally Get To See Their Doctors
+    url: https://www.forbes.com/sites/davidprosser/2024/03/26/how-tennr-plans-to-ensure-patients-finally-get-to-see-their-doctors/?sh=50e7bdea5c16
+    date: Mar 26, 2024
+launches: []
+job_postings_count: 10
+meta:
+  company_id: 27811
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/f3807f5ec8c0c63e791201050e45457f0ca05759.png
+  primary_group_partner:
+    id: 9999
+    full_name: Gustaf Alstromer
+    avatar_thumb_url: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/682809fc93449c44da6edefb364ed69210679c4b.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAQC4NIECAPGTSIRXZ%2F20260809%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20260809T070731Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjELf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJHMEUCICVz6un0Toqf3PXsLf3ycxGLUW3tzbofJbUQYQ%2BRcoRVAiEA0oUE1SsVjP04e69LY1FhkPayuTzq1zpmeK6GQPefp%2Bcq7gMIgP%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgwwMDYyMDE4MTEwNzIiDHor81MrfYOLbr1U0irCA3kehlRFqVuKAU0RmR8tDV0cj6%2FHfvByUjQq0r%2Brt33qvEWWH0GU1ZBphOUoNVWGF6h8xzJ0KnOadOfgzJNi27eAWD0uw9eUm9jVKxUhfMHde%2FA83llNmidcDiow2%2B8QgYFG50umgoRqUEvmSPKwz8bsqRx3f3ywThxYVY6TuyRZJgk0VFNAfOZSiodbxayKYF%2F7ydSfs7z8XWJtNfrvTD2O%2BIENIkIJ1FKm9Mz5g9nig92ke2P%2B%2Fn%2FXVOlgxegkoxFEdfq%2BUIHM49ZkIRTROyHQPAVFWFJY6%2Fvc%2Fk8frw2%2B8NHhXDmudgMe6zmuE2euiC9yaaM8i37U8fHQS8lbxdhbbYFqI8HRRhcBEa%2B5s7PUM%2F2%2F64ZL8Hcb6i6FnKWVDIO%2F4l07FzvGNS9NlTFnIR7Z0bUa5sq62PGLNjRWoo5LVhquHlJdzs838z5k8Cm%2FvfSgqK%2F7eb8xj3FmzDNQyBswp6RF3s2jRdqkAPgQd6suLilxUYCw8sxuZD5z4qi%2F8hyI2uqsJQGIPAn5bQ9KpjY%2FP10c0QRhAoCKRWctRgGaY%2BVZ7tvA3GR2NO2hTDeXIOjnlSePXC0lyQAaARc5dtwplzCEzeDTBjqlAXQpZBOEjmniR1H7HmmDXakTWsdlywgrZbQJ%2BzLArkH7BZviy6BIXNNL9%2BM6lYN4xFHfgWLhbK3ctYrtfEx%2FBpuUb9zJhBbmOOC1R7YyqwUv0xa4LRlmOjcvy1cG2gEab%2BEaNuTbe25uLm6DjTyHlQ0s4RS83658uey0OdpNtjk2dWWOydUveiYKHMcVNLMlXcWTnfghKO1RY5%2FMG0PW9BTLmWgv%2Bg%3D%3D&X-Amz-SignedHeaders=host&X-Amz-Signature=a17fef0a5144f17104eecbc5ad3584adb9686eb6b8293ff88981b5c469c7a05f
+    url: https://www.ycombinator.com/people/gustaf-alstromer
+  scraped_at: '2026-08-09'

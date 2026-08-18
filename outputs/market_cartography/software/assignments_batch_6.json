@@ -1,0 +1,722 @@
+[
+  {
+    "slug": "optic",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Developer Platform & Infrastructure > APIs, Integration & Communication Infrastructure",
+    "rationale": "Optic provides API version control, diff tooling, and code-review-style collaboration for API changes — a developer-facing SDLC tool focused on API design governance. The primary buyer is a software engineer or engineering lead, squarely in the build/test workflow."
+  },
+  {
+    "slug": "opzi",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": "Business Operations & Productivity Software > No-Code, Low-Code & Internal Tools Platforms",
+    "rationale": "Opzi was a 'Quora for the enterprise' — a knowledge management and Q&A platform for business teams. It is squarely a horizontal collaboration/knowledge tool for non-technical business users."
+  },
+  {
+    "slug": "orgorg",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Business Operations & Productivity Software > HR, People Operations & Workforce Management",
+    "rationale": "OrgOrg is a productivity suite for organizations offering go-links, org charts, and collaboration extensions on top of Google Workspace. The buyer is a people-ops or IT admin team looking to improve knowledge worker productivity."
+  },
+  {
+    "slug": "osimple",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Real Estate, Construction & Field Operations",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Business Operations & Productivity Software > No-Code, Low-Code & Internal Tools Platforms",
+    "rationale": "OSIMple automates paper workflows for field inspectors (bridge and civil infrastructure inspectors), replacing manual forms with tablets and auto-generating inspection documents — a domain-native field inspection tool."
+  },
+  {
+    "slug": "ozone",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Scientific, Media & Specialized Domain Software",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Business Operations & Productivity Software > Collaboration, Productivity & Knowledge Management",
+    "rationale": "Ozone is a cloud-based collaborative video editor ('Figma for video'), targeting creative/media production workflows. Video editing is a specialized media domain tool with industry-specific workflows."
+  },
+  {
+    "slug": "pactima",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Legal, Compliance & Document Automation",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Business Operations & Productivity Software > Collaboration, Productivity & Knowledge Management",
+    "rationale": "Pactima's Live eSignatures product enables real-time document signing during a secured video call — an e-signature and legal document execution tool, fitting squarely in legal/document automation."
+  },
+  {
+    "slug": "pagedraw",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Business Operations & Productivity Software > No-Code, Low-Code & Internal Tools Platforms",
+    "rationale": "Pagedraw converts design files (PSD/UI drawings) into production-ready HTML/CSS code, serving developers and designers in the SDLC pre-deployment workflow."
+  },
+  {
+    "slug": "pagerduty",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Observability, Reliability & DevOps Operations",
+    "l3": null,
+    "confidence": 0.97,
+    "adjacent": null,
+    "rationale": "PagerDuty is the canonical incident management and operations performance platform, bought by SRE and platform teams for production uptime — the textbook example of observability and reliability tooling."
+  },
+  {
+    "slug": "paladin",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Government, Nonprofit & Social Impact",
+    "l3": null,
+    "confidence": 0.68,
+    "adjacent": "Vertical & Industry-Specific Software > Real Estate, Construction & Field Operations",
+    "rationale": "Paladin autonomously dispatches drones to 911 calls, streaming live video to first responders — a public safety and emergency services software platform native to government/municipal operations."
+  },
+  {
+    "slug": "palettehq",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Sales Enablement, Coaching & Revenue Intelligence",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": "Business Operations & Productivity Software > Finance, Accounting & Procurement Software",
+    "rationale": "PaletteHQ automates sales commission calculation and sales performance management, connecting to CRM and ERP — a classic incentive compensation management tool in the revenue intelligence category."
+  },
+  {
+    "slug": "pangolin",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Security, Identity & Access Infrastructure",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": "Developer Platform & Infrastructure > Cloud, Hosting & Deployment Infrastructure",
+    "rationale": "Pangolin is an open-source identity-aware VPN and reverse proxy built on WireGuard for secure remote access — a network security and identity-based access infrastructure product sold to engineering/security teams."
+  },
+  {
+    "slug": "parade",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Marketing Automation, Email & Growth",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Business Operations & Productivity Software > No-Code, Low-Code & Internal Tools Platforms",
+    "rationale": "Parade uses ML to help startup founders create websites, marketing emails, and social media content without a graphic designer — a growth and marketing content creation tool for early-stage companies."
+  },
+  {
+    "slug": "paradedb",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Databases, Storage & Data Engineering Infrastructure",
+    "l3": null,
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "ParadeDB unifies application data, full-text search, and vector retrieval in a single Postgres instance — a specialized database infrastructure product bought by backend engineers to power search and retrieval systems."
+  },
+  {
+    "slug": "paragon",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "APIs, Integration & Communication Infrastructure",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Paragon is an embedded integration platform that enables SaaS companies to offer native integrations with the broader SaaS ecosystem — a developer-facing integration infrastructure primitive sold to engineering teams."
+  },
+  {
+    "slug": "parallel-universe",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Cloud, Hosting & Deployment Infrastructure",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": "Developer Platform & Infrastructure > Build, Test & Developer Experience",
+    "rationale": "Parallel Universe provided a server-side stack for easy concurrent programming to help developers utilize hardware more efficiently — a runtime/infrastructure platform for scaling server-side applications."
+  },
+  {
+    "slug": "parametric",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Scientific, Media & Specialized Domain Software",
+    "l3": null,
+    "confidence": 0.55,
+    "adjacent": "Developer Platform & Infrastructure > Cloud, Hosting & Deployment Infrastructure",
+    "rationale": "Parametric uses reinforcement learning for robotics to build autonomous physical businesses — a specialized robotics/ML platform that doesn't fit cleanly into horizontal software categories, closest to specialized domain R&D software."
+  },
+  {
+    "slug": "paraquery",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Databases, Storage & Data Engineering Infrastructure",
+    "l3": null,
+    "confidence": 0.87,
+    "adjacent": "Developer Platform & Infrastructure > Cloud, Hosting & Deployment Infrastructure",
+    "rationale": "ParaQuery is a fully-managed GPU-accelerated Spark and SQL platform for running large data workloads — data engineering infrastructure for data and backend engineering teams."
+  },
+  {
+    "slug": "parrot-software",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Hospitality, Food & Retail Operations",
+    "l3": null,
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "Parrot Software is an all-in-one restaurant POS and management system for LatAm restaurants, integrating payment terminals, delivery apps, and invoicing — a domain-native restaurant operations platform."
+  },
+  {
+    "slug": "parse-bot",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "APIs, Integration & Communication Infrastructure",
+    "l3": null,
+    "confidence": 0.83,
+    "adjacent": "Developer Platform & Infrastructure > Build, Test & Developer Experience",
+    "rationale": "Parse lets developers build API endpoints for any website by analyzing underlying network requests — a web data extraction and API generation infrastructure product for technical teams."
+  },
+  {
+    "slug": "partnered-2",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "CRM, Sales Intelligence & Deal Execution",
+    "l3": null,
+    "confidence": 0.83,
+    "adjacent": "Revenue & Customer Engagement Software > Sales Enablement, Coaching & Revenue Intelligence",
+    "rationale": "Partnered is a B2B sales network where sales teams share warm customer introductions — a sales intelligence and pipeline development tool for account executives and sales operations."
+  },
+  {
+    "slug": "patchwork-security",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Security, Identity & Access Infrastructure",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Developer Platform & Infrastructure > Observability, Reliability & DevOps Operations",
+    "rationale": "Patchwork Security provides automated security patch notifications for servers — a server security and vulnerability management tool sold to security and DevOps engineering teams."
+  },
+  {
+    "slug": "pave",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Marketing, Revenue & Attribution Analytics",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": "Data Analytics & Intelligence Software > Business Intelligence & Self-Service Analytics",
+    "rationale": "Pave analyzes Google Analytics and marketing data to produce actionable insights and automated reports using data science — a marketing analytics and measurement platform."
+  },
+  {
+    "slug": "paydragon",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Marketing Automation, Email & Growth",
+    "l3": null,
+    "confidence": 0.68,
+    "adjacent": "Revenue & Customer Engagement Software > Customer Support, Success & Onboarding",
+    "rationale": "PayDragon (Paperlinks) provided QR code infrastructure with a CMS for managing code content and marketing channels — primarily a marketing and customer acquisition tool for physical businesses."
+  },
+  {
+    "slug": "payload",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.83,
+    "adjacent": "Developer Platform & Infrastructure > APIs, Integration & Communication Infrastructure",
+    "rationale": "Payload is a developer-first headless CMS and application framework for engineers building websites, native apps, and SaaS backends — a developer tooling product where the buyer is an engineering team."
+  },
+  {
+    "slug": "pebble",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.52,
+    "adjacent": "Vertical & Industry-Specific Software > Scientific, Media & Specialized Domain Software",
+    "rationale": "Pebble is primarily a consumer smartwatch with a developer SDK for watchapps and integrations; as a software corpus entry, its closest fit is personal productivity and notification management, though it is genuinely borderline as a hardware-first product."
+  },
+  {
+    "slug": "peerdb",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Databases, Storage & Data Engineering Infrastructure",
+    "l3": null,
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "PeerDB is a fast, cost-effective data streaming and ETL platform specifically for Postgres — database and data engineering infrastructure bought by data engineers to move data at scale."
+  },
+  {
+    "slug": "people-and-pages",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Revenue & Customer Engagement Software > Marketing Automation, Email & Growth",
+    "rationale": "People & Pages combined group email list management with website publishing — a team communication and collaboration platform used by group organizers and knowledge workers."
+  },
+  {
+    "slug": "perfect-audience",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Marketing Automation, Email & Growth",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Perfect Audience is a self-service retargeting/display advertising platform that helps businesses bring back lost customers — a core marketing automation and advertising growth tool."
+  },
+  {
+    "slug": "persistiq",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Marketing Automation, Email & Growth",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Revenue & Customer Engagement Software > CRM, Sales Intelligence & Deal Execution",
+    "rationale": "PersistIQ is a personalized sales email automation platform with sequence building, A/B testing, and CRM integrations — a sales outreach and email automation tool for sales and marketing teams."
+  },
+  {
+    "slug": "pgdog",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Databases, Storage & Data Engineering Infrastructure",
+    "l3": null,
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "PgDog is a PostgreSQL sharding engine, load balancer, and pooler that replaces PgBouncer and RDS Proxy — a pure database infrastructure product for backend engineering teams."
+  },
+  {
+    "slug": "picktrace",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Real Estate, Construction & Field Operations",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": "Business Operations & Productivity Software > HR, People Operations & Workforce Management",
+    "rationale": "PickTrace is a workforce and harvest management platform for large-scale farms, tracking field labor and harvest operations — a domain-specific field operations platform native to agriculture."
+  },
+  {
+    "slug": "picurio",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.55,
+    "adjacent": "Vertical & Industry-Specific Software > Scientific, Media & Specialized Domain Software",
+    "rationale": "Picurio is web-based photo sharing and management software; with minimal information, it most closely fits a general collaboration/knowledge management tool for individuals or teams."
+  },
+  {
+    "slug": "pide-directo",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Hospitality, Food & Retail Operations",
+    "l3": null,
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "Pide Directo is a restaurant management platform with POS, payment terminals, online ordering, delivery management, and loyalty programs for LatAm restaurants — a domain-native restaurant operations stack."
+  },
+  {
+    "slug": "piinpoint",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Business Intelligence & Self-Service Analytics",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Vertical & Industry-Specific Software > Real Estate, Construction & Field Operations",
+    "rationale": "PiinPoint is a location analytics platform that centralizes traffic, demographics, and commercial real estate data to help businesses validate expansion locations — a BI/analytics tool for data-driven site selection decisions."
+  },
+  {
+    "slug": "pingpong",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "PingPong is an async video messaging app for remote teams across time zones — a team collaboration and communication tool for distributed knowledge workers."
+  },
+  {
+    "slug": "pinnacle",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "APIs, Integration & Communication Infrastructure",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Pinnacle is an API and SDK for RCS (Rich Communication Services), the new texting standard — a developer-facing messaging infrastructure API in the communication infrastructure category."
+  },
+  {
+    "slug": "pipekit",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Databases, Storage & Data Engineering Infrastructure",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Developer Platform & Infrastructure > Build, Test & Developer Experience",
+    "rationale": "Pipekit manages Argo Workflows for data and CI pipelines on Kubernetes, primarily serving data teams running large-scale data pipelines — fitting data engineering infrastructure, though CI pipelines are also in scope."
+  },
+  {
+    "slug": "pipelinedb",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Databases, Storage & Data Engineering Infrastructure",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "PipelineDB is an open-source PostgreSQL extension for real-time continuous aggregation of time-series data streams — a specialized database infrastructure extension for data engineers."
+  },
+  {
+    "slug": "pixate",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.83,
+    "adjacent": "Business Operations & Productivity Software > No-Code, Low-Code & Internal Tools Platforms",
+    "rationale": "Pixate was a mobile application prototyping and styling engine for iOS, enabling designers and developers to create native app experiences — a developer/designer tooling product in the SDLC."
+  },
+  {
+    "slug": "pixelapse",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Business Operations & Productivity Software > Collaboration, Productivity & Knowledge Management",
+    "rationale": "Pixelapse is a version control and collaboration platform for design files ('GitHub for designers'), enabling teams to share and review design revisions — a developer/designer experience tool in the SDLC."
+  },
+  {
+    "slug": "plato",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "HR, People Operations & Workforce Management",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Revenue & Customer Engagement Software > Customer Support, Success & Onboarding",
+    "rationale": "Plato is a mentorship platform for engineering leaders, connecting them with experienced mentors for career development — a people operations and leadership development tool for HR and engineering management."
+  },
+  {
+    "slug": "ploy",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Marketing Automation, Email & Growth",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Data Analytics & Intelligence Software > Product & Digital Analytics",
+    "rationale": "Ploy turns a company's website into a growth engine — a marketing and growth optimization tool focused on converting website traffic into business outcomes."
+  },
+  {
+    "slug": "pluralith",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Observability, Reliability & DevOps Operations",
+    "l3": null,
+    "confidence": 0.77,
+    "adjacent": "Developer Platform & Infrastructure > Security, Identity & Access Infrastructure",
+    "rationale": "Pluralith provides automated infrastructure compliance checking and documentation for DevOps teams — an infrastructure observability and compliance tooling product."
+  },
+  {
+    "slug": "plutis",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Healthcare, Life Sciences & Regulated Industries",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": null,
+    "rationale": "Plutis's YC launch title is 'On-demand, modern-day mental healthcare' — clearly a healthcare software product serving the mental health sector, fitting in healthcare and regulated industries."
+  },
+  {
+    "slug": "poll-everywhere",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Revenue & Customer Engagement Software > Events, Community & Lifecycle Engagement",
+    "rationale": "Poll Everywhere enables interactive audience polling during meetings and presentations — a team collaboration and meeting productivity tool for knowledge workers and educators."
+  },
+  {
+    "slug": "polotab",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Hospitality, Food & Retail Operations",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "PoloTab is restaurant-specific software ('restaurant software that actually works') — a domain-native hospitality operations product."
+  },
+  {
+    "slug": "polymail",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Revenue & Customer Engagement Software > Marketing Automation, Email & Growth",
+    "rationale": "Polymail is an email productivity platform for business users, improving email workflows for teams — a collaboration/productivity tool for knowledge workers."
+  },
+  {
+    "slug": "polymorph",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Security, Identity & Access Infrastructure",
+    "l3": null,
+    "confidence": 0.68,
+    "adjacent": "Developer Platform & Infrastructure > Build, Test & Developer Experience",
+    "rationale": "Polymorph is described as building secure polymorphic apps — with limited information, the 'secure' aspect points toward security infrastructure for application development."
+  },
+  {
+    "slug": "polytomic",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Data Quality, Governance & Pipeline Operations",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Developer Platform & Infrastructure > APIs, Integration & Communication Infrastructure",
+    "rationale": "Polytomic provides no-code two-way data syncing between business systems — an operational data pipeline and sync product that manages data flow reliability across a company's data stack."
+  },
+  {
+    "slug": "popsql",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Business Intelligence & Self-Service Analytics",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Developer Platform & Infrastructure > Build, Test & Developer Experience",
+    "rationale": "PopSQL is a collaborative SQL editor for data teams that enables shared queries and results — a self-service analytics and data exploration tool positioned between BI and developer tooling."
+  },
+  {
+    "slug": "portalform",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "No-Code, Low-Code & Internal Tools Platforms",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Portalform lets teams build and host internal tools without code — a no-code internal tools builder directly competing in the Retool/Noloco segment."
+  },
+  {
+    "slug": "porter",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Cloud, Hosting & Deployment Infrastructure",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Porter is a platform for deploying applications on AWS, GCP, and Azure — a cloud deployment and hosting infrastructure product for DevOps and platform engineering teams."
+  },
+  {
+    "slug": "posmetrics",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Customer Support, Success & Onboarding",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": "Data Analytics & Intelligence Software > Product & Digital Analytics",
+    "rationale": "Posmetrics provides ultra-short tablet-based feedback surveys in physical business locations — a customer feedback collection and voice-of-customer tool for customer experience teams."
+  },
+  {
+    "slug": "post-fm",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.68,
+    "adjacent": null,
+    "rationale": "Post.fm is described as a 'new email inbox' — a communication and productivity tool for knowledge workers, fitting the collaboration/productivity category."
+  },
+  {
+    "slug": "posterous",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": "Revenue & Customer Engagement Software > Marketing Automation, Email & Growth",
+    "rationale": "Posterous was a 'dead simple blogs by email' platform — a content publishing and communication tool that primarily served individual and team knowledge sharing, though it also has a marketing angle."
+  },
+  {
+    "slug": "posthog",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Product & Digital Analytics",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": "Developer Platform & Infrastructure > Observability, Reliability & DevOps Operations",
+    "rationale": "PostHog is an all-in-one product analytics platform with A/B testing, feature flags, session recording, and deployment capabilities for product teams — the clearest example of product and digital analytics."
+  },
+  {
+    "slug": "precognate",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Business Intelligence & Self-Service Analytics",
+    "l3": null,
+    "confidence": 0.42,
+    "adjacent": null,
+    "rationale": "Precognate (S08, Inactive) has no description or tagline available; the name suggests prediction/foresight analytics, making BI the most plausible default classification, though confidence is very low."
+  },
+  {
+    "slug": "preflight",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.87,
+    "adjacent": null,
+    "rationale": "Preflight is a no-code web application testing platform for QA teams — a testing and developer experience tool in the pre-deployment SDLC."
+  },
+  {
+    "slug": "prelay",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "CRM, Sales Intelligence & Deal Execution",
+    "l3": null,
+    "confidence": 0.83,
+    "adjacent": "Revenue & Customer Engagement Software > Sales Enablement, Coaching & Revenue Intelligence",
+    "rationale": "Prelay is a team selling platform that coordinates internal stakeholders during complex B2B deals — a deal execution and collaboration tool for account executives and sales operations."
+  },
+  {
+    "slug": "prembly",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Security, Identity & Access Infrastructure",
+    "l3": null,
+    "confidence": 0.87,
+    "adjacent": "Vertical & Industry-Specific Software > Fintech & Financial Services Infrastructure",
+    "rationale": "Prembly (Identitypass) provides an identity verification API for emerging markets — a developer-facing security and identity infrastructure product, with strong fintech adjacency in its primary markets."
+  },
+  {
+    "slug": "prequel",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "APIs, Integration & Communication Infrastructure",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": "Data Analytics & Intelligence Software > Data Quality, Governance & Pipeline Operations",
+    "rationale": "Prequel helps B2B companies sync data to their customers — an embedded data integration and delivery infrastructure product for software companies adding data sync features."
+  },
+  {
+    "slug": "priceonomics",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Business Intelligence & Self-Service Analytics",
+    "l3": null,
+    "confidence": 0.68,
+    "adjacent": "Revenue & Customer Engagement Software > Marketing Automation, Email & Growth",
+    "rationale": "Priceonomics helps companies turn their data into compelling stories and content — a data storytelling and content analytics platform, with its primary output being insight-driven marketing material."
+  },
+  {
+    "slug": "priime",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Scientific, Media & Specialized Domain Software",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": "Business Operations & Productivity Software > Collaboration, Productivity & Knowledge Management",
+    "rationale": "Priime is a photography technology company (YC W15) building tools to improve the quality of shared photos, founded by lifetime photographers — a specialized media/creative professional software product."
+  },
+  {
+    "slug": "prized",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "No-Code, Low-Code & Internal Tools Platforms",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": "Developer Platform & Infrastructure > Build, Test & Developer Experience",
+    "rationale": "Prized is described as 'Lovable for internal tools' — an AI-powered no-code tool builder for internal applications, directly competing in the internal tools builder category."
+  },
+  {
+    "slug": "probo",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Legal, Compliance & Document Automation",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Developer Platform & Infrastructure > Security, Identity & Access Infrastructure",
+    "rationale": "Probo helps companies achieve regulatory compliance (SOC2 and similar certifications) while focusing on their core business — a compliance management platform for legal and security operations teams."
+  },
+  {
+    "slug": "promi",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Product & Digital Analytics",
+    "l3": null,
+    "confidence": 0.68,
+    "adjacent": "Revenue & Customer Engagement Software > Customer Support, Success & Onboarding",
+    "rationale": "Promi provides quick product and design feedback via digital twin technology — a product feedback and analytics tool for product teams, with secondary customer success adjacency."
+  },
+  {
+    "slug": "proof-of-human",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Security, Identity & Access Infrastructure",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Proof of Human provides continuous human verification without CAPTCHAs — a security identity verification infrastructure primitive replacing bot-detection mechanisms for developers."
+  },
+  {
+    "slug": "propelauth",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Security, Identity & Access Infrastructure",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "PropelAuth provides team-based authentication for B2B SaaS — a developer-facing authentication and authorization infrastructure product competing with Auth0 in the B2B SaaS auth space."
+  },
+  {
+    "slug": "proper",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Finance, Accounting & Procurement Software",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Vertical & Industry-Specific Software > Real Estate, Construction & Field Operations",
+    "rationale": "Proper is a reconciliation and financial operations platform — a finance automation tool for accounting and financial operations teams, with possible real estate vertical specialization."
+  },
+  {
+    "slug": "propexo",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Real Estate, Construction & Field Operations",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": "Developer Platform & Infrastructure > APIs, Integration & Communication Infrastructure",
+    "rationale": "Propexo is 'Plaid for Commercial Real Estate' — an API connectivity platform for CRE data systems, native to the real estate industry with domain-specific data assets and integrations."
+  },
+  {
+    "slug": "protego",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Fintech & Financial Services Infrastructure",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": "Business Operations & Productivity Software > Finance, Accounting & Procurement Software",
+    "rationale": "Protego helps companies recover lost revenue from chargebacks — a chargeback dispute and recovery platform native to the payment/financial services domain."
+  },
+  {
+    "slug": "protobase",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "No-Code, Low-Code & Internal Tools Platforms",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Data Analytics & Intelligence Software > Business Intelligence & Self-Service Analytics",
+    "rationale": "Protobase is described as a '10x, next-generation spreadsheet' — a no-code/low-code data management and operations tool positioned as a smarter alternative to spreadsheets for business users."
+  },
+  {
+    "slug": "proxino",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "APIs, Integration & Communication Infrastructure",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Developer Platform & Infrastructure > Observability, Reliability & DevOps Operations",
+    "rationale": "Proxino is a JavaScript proxy service — a developer infrastructure tool for routing, monitoring, or intercepting JavaScript traffic, fitting the APIs and integration infrastructure category."
+  },
+  {
+    "slug": "pullrequest",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "PullRequest is code review as a service, combining automation with a network of professional code reviewers — a core developer experience and code quality product in the SDLC."
+  },
+  {
+    "slug": "pulse-3",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Databases, Storage & Data Engineering Infrastructure",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Data Analytics & Intelligence Software > Data Quality, Governance & Pipeline Operations",
+    "rationale": "Pulse provides production-grade unstructured document extraction — a data engineering infrastructure tool for extracting and structuring data from unstructured documents at scale."
+  },
+  {
+    "slug": "pushbullet",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "APIs, Integration & Communication Infrastructure",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": "Business Operations & Productivity Software > Collaboration, Productivity & Knowledge Management",
+    "rationale": "Pushbullet enables pushing content across devices and platforms — a cross-device notification and communication infrastructure tool, closer to developer APIs/integration than pure productivity."
+  },
+  {
+    "slug": "pylon",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Real Estate, Construction & Field Operations",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Business Operations & Productivity Software > Finance, Accounting & Procurement Software",
+    "rationale": "Pylon provides infrastructure management software for water and electricity utilities — a domain-specific field operations and asset management platform for utility companies."
+  },
+  {
+    "slug": "pyroscope",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Observability, Reliability & DevOps Operations",
+    "l3": null,
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "Pyroscope is open source continuous profiling software for debugging application performance — a classic observability and reliability tooling product for SRE and DevOps teams."
+  },
+  {
+    "slug": "pyxai",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "HR, People Operations & Workforce Management",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Data Analytics & Intelligence Software > Product & Digital Analytics",
+    "rationale": "Pyxai is an assessment tool that evaluates people to predict future success — a people analytics and talent assessment platform for HR and talent acquisition teams."
+  },
+  {
+    "slug": "questdb",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Databases, Storage & Data Engineering Infrastructure",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "QuestDB is a high-performance time series database — a specialized database infrastructure product for data and backend engineers requiring fast time-series data ingestion and querying."
+  }
+]

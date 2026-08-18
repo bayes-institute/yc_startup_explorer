@@ -1,0 +1,29 @@
+slug: earendil-robotics
+name: Earendil Robotics
+website: https://earendil.io
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 0
+images_downloaded: 6
+skipped: null
+error: null
+pages:
+  - url: https://earendil.io
+    route: /
+    file: index.md
+    status: success
+    images_saved: 6
+images:
+  - url: https://earendil.io/images/holo.webp
+    file: 01_holo.webp
+  - url: https://earendil.io/images/aeglos.webp
+    file: 02_aeglos.webp
+  - url: https://earendil.io/images/earendil-logo-horizontal.svg
+    file: 03_earendil-logo-horizontal.svg
+  - url: https://earendil.io/images/earendil-logo-horizontal.svg
+    file: 04_earendil-logo-horizontal.svg
+  - url: https://earendil.io/images/earendil-logo.svg
+    file: 05_earendil-logo.svg
+  - url: https://earendil.io/images/earendil-logo.svg
+    file: 06_earendil-logo.svg

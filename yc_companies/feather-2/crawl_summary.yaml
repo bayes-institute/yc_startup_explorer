@@ -1,0 +1,42 @@
+slug: feather-2
+name: Feather
+website: https://featherhq.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://featherhq.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.featherhq.com/product
+    route: /product
+    file: product.md
+    status: success
+    images_saved: 0
+  - url: https://www.featherhq.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.featherhq.com/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://www.featherhq.com/blog/sla-compliance-rate-formula-benchmarks-and-how-to-hit-your-slas-every-time
+    route: /blog/sla-compliance-rate-formula-benchmarks-and-how-to-hit-your-slas-every-time
+    file: blog/sla-compliance-rate-formula-benchmarks-and-how-to-hit-your-slas-every-time.md
+    status: success
+    images_saved: 0
+  - url: https://www.featherhq.com/blog/what-is-telephony-pstn-sip-and-how-modern-voice-ai-connects-to-the-phone-network
+    route: /blog/what-is-telephony-pstn-sip-and-how-modern-voice-ai-connects-to-the-phone-network
+    file: blog/what-is-telephony-pstn-sip-and-how-modern-voice-ai-connects-to-the-phone-network.md
+    status: success
+    images_saved: 0
+images: []

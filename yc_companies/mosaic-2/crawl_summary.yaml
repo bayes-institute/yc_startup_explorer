@@ -1,0 +1,58 @@
+slug: mosaic-2
+name: Mosaic
+website: https://mosaic.so
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://mosaic.so
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://mosaic.so/features/motion-graphics
+    route: /features/motion-graphics
+    file: features/motion-graphics.md
+    status: success
+    images_saved: 0
+  - url: https://mosaic.so/features/cuts
+    route: /features/cuts
+    file: features/cuts.md
+    status: success
+    images_saved: 0
+  - url: https://mosaic.so/features/cinematic-captions
+    route: /features/cinematic-captions
+    file: features/cinematic-captions.md
+    status: success
+    images_saved: 0
+  - url: https://mosaic.so/features/ai-reframe
+    route: /features/ai-reframe
+    file: features/ai-reframe.md
+    status: success
+    images_saved: 0
+  - url: https://mosaic.so/features/ai-avatar
+    route: /features/ai-avatar
+    file: features/ai-avatar.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://mosaic.so/Automation.png
+    file: 01_Automation.png
+  - url: https://mosaic.so/Automation.png
+    file: 02_Automation.png
+  - url: https://mosaic.so/Automation.png
+    file: 03_Automation.png
+  - url: https://mosaic.so/assets/openclaw.png
+    file: 04_openclaw.png
+  - url: https://mosaic.so/assets/claude.svg
+    file: 05_claude.svg
+  - url: https://mosaic.so/thesun-logo.svg
+    file: 06_thesun-logo.svg
+  - url: https://mosaic.so/newsuk-logo.svg
+    file: 07_newsuk-logo.svg
+  - url: https://mosaic.so/talksportlogo.svg
+    file: 08_talksportlogo.svg

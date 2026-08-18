@@ -1,0 +1,58 @@
+slug: kubesail
+name: KubeSail
+website: https://kubesail.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://kubesail.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://docs.kubesail.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://docs.kubesail.com/FAQ/
+    route: /FAQ/
+    file: FAQ.md
+    status: success
+    images_saved: 1
+  - url: https://docs.kubesail.com/platform/
+    route: /platform/
+    file: platform.md
+    status: success
+    images_saved: 5
+  - url: https://kubesail.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://docs.kubesail.com/getting-started/
+    route: /getting-started/
+    file: getting-started.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://kubesail.com/cloud.png
+    file: 01_cloud.png
+  - url: https://docs.kubesail.com/static/logo.svg
+    file: 02_logo.svg
+  - url: https://docs.kubesail.com/static/logo.svg
+    file: 03_logo.svg
+  - url: https://docs.kubesail.com/img/platform-template.png
+    file: 04_platform-template.png
+  - url: https://docs.kubesail.com/img/platform-templatevars.png
+    file: 05_platform-templatevars.png
+  - url: https://docs.kubesail.com/img/platform-new.png
+    file: 06_platform-new.png
+  - url: https://docs.kubesail.com/static/logo.svg
+    file: 07_logo.svg
+  - url: https://docs.kubesail.com/img/platform-stripe.png
+    file: 08_platform-stripe.png

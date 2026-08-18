@@ -1,0 +1,70 @@
+slug: beu-delivery
+name: beU delivery
+website: https://beudelivery.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 7
+pages_failed: 0
+images_downloaded: 8
+error: null
+pages:
+  - url: https://beudelivery.com/
+    route: /
+    file: index.md
+    status: success
+    images: 8
+  - url: https://beudelivery.com/about/
+    route: /about/
+    file: about.md
+    status: success
+    images: 0
+  - url: https://beudelivery.com/pricing/
+    route: /pricing/
+    file: pricing.md
+    status: success
+    images: 0
+  - url: https://beudelivery.com/faq/
+    route: /faq/
+    file: faq.md
+    status: success
+    images: 0
+  - url: https://beudelivery.com/partner/
+    route: /partner/
+    file: partner.md
+    status: success
+    images: 0
+  - url: https://beudelivery.com/business/
+    route: /business/
+    file: business.md
+    status: success
+    images: 0
+  - url: https://beudelivery.com/riders/
+    route: /riders/
+    file: riders.md
+    status: success
+    images: 0
+images:
+  - url: https://beudelivery.com/categories/food.webp
+    file: 01_food.webp
+    alt: Food & Restaurants
+  - url: https://beudelivery.com/categories/bakery.webp
+    file: 02_bakery.webp
+    alt: Bakery & Desserts
+  - url: https://beudelivery.com/categories/drinks.webp
+    file: 03_drinks.webp
+    alt: Drinks & Juices
+  - url: https://beudelivery.com/categories/groceries.webp
+    file: 04_groceries.webp
+    alt: Groceries & Mart
+  - url: https://beudelivery.com/categories/pharmacy.webp
+    file: 05_pharmacy.webp
+    alt: Pharmacy & Health
+  - url: https://beudelivery.com/categories/beauty.webp
+    file: 06_beauty.webp
+    alt: Beauty & Cosmetics
+  - url: https://beudelivery.com/categories/alcohol.webp
+    file: 07_alcohol.webp
+    alt: Alcohol
+  - url: https://beudelivery.com/categories/gift.webp
+    file: 08_gift.webp
+    alt: Gift Shop

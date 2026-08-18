@@ -1,0 +1,58 @@
+slug: the-hog
+name: The Hog
+website: https://thehog.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://thehog.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://thehog.ai/enterprise
+    route: /enterprise
+    file: enterprise.md
+    status: success
+    images_saved: 0
+  - url: https://thehog.ai/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://thehog.ai/waitlist
+    route: /waitlist
+    file: waitlist.md
+    status: success
+    images_saved: 0
+  - url: https://thehog.ai/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://docs.thehog.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://thehog.ai/hero/hero-bg.webp
+    file: 01_hero-bg.webp
+  - url: https://thehog.ai/problems/thumb-01.png
+    file: 02_thumb-01.png
+  - url: https://thehog.ai/problems/thumb-02.png
+    file: 03_thumb-02.png
+  - url: https://thehog.ai/problems/thumb-04.png
+    file: 04_thumb-04.png
+  - url: https://thehog.ai/problems/thumb-05.png
+    file: 05_thumb-05.png
+  - url: https://thehog.ai/problems/thumb-07.png
+    file: 06_thumb-07.png
+  - url: https://thehog.ai/problems/thumb-09.png
+    file: 07_thumb-09.png
+  - url: https://thehog.ai/problems/thumb-09.png
+    file: 08_thumb-09.png

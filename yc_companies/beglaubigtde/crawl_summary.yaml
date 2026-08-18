@@ -1,0 +1,54 @@
+slug: beglaubigtde
+name: Beglaubigt.de
+website: https://beglaubigt.de/en-us
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 6
+skipped: null
+error: null
+pages:
+  - url: https://beglaubigt.de/en-us
+    route: /en-us
+    file: en-us.md
+    status: success
+    images_saved: 6
+  - url: https://beglaubigt.de/en-us/demo
+    route: /en-us/demo
+    file: en-us/demo.md
+    status: success
+    images_saved: 0
+  - url: https://beglaubigt.de/en-us/about
+    route: /en-us/about
+    file: en-us/about.md
+    status: success
+    images_saved: 0
+  - url: https://beglaubigt.de/faq
+    route: /faq
+    file: faq.md
+    status: success
+    images_saved: 0
+  - url: https://beglaubigt.de/demo
+    route: /demo
+    file: demo.md
+    status: success
+    images_saved: 0
+  - url: https://start.beglaubigt.de/beglaubigung
+    route: /beglaubigung
+    file: beglaubigung.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://beglaubigt.cdn.prismic.io/beglaubigt/aaCUfcFoBIGEg4Op_02-banner.svg
+    file: 01_aaCUfcFoBIGEg4Op_02-banner.svg
+  - url: https://beglaubigt.cdn.prismic.io/beglaubigt/aaCUE8FoBIGEg4OA_06-banner.svg
+    file: 02_aaCUE8FoBIGEg4OA_06-banner.svg
+  - url: https://beglaubigt.cdn.prismic.io/beglaubigt/aaCT9cFoBIGEg4N4_04-banner.svg
+    file: 03_aaCT9cFoBIGEg4N4_04-banner.svg
+  - url: https://beglaubigt.cdn.prismic.io/beglaubigt/aaCT2cFoBIGEg4Ns_05-banner.svg
+    file: 04_aaCT2cFoBIGEg4Ns_05-banner.svg
+  - url: https://beglaubigt.cdn.prismic.io/beglaubigt/aaCUVMFoBIGEg4OZ_01-banner.svg
+    file: 05_aaCUVMFoBIGEg4OZ_01-banner.svg
+  - url: https://beglaubigt.cdn.prismic.io/beglaubigt/aaCUfcFoBIGEg4Op_02-banner.svg
+    file: 06_aaCUfcFoBIGEg4Op_02-banner.svg

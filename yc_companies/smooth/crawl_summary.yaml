@@ -1,0 +1,51 @@
+slug: smooth
+name: Smooth
+website: https://smooth.sh
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 4
+skipped: null
+error: null
+pages:
+  - url: https://smooth.sh
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://www.smooth.sh/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.smooth.sh/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://docs.smooth.sh/performance
+    route: /performance
+    file: performance.md
+    status: success
+    images_saved: 2
+  - url: https://docs.smooth.sh/features/file-upload
+    route: /features/file-upload
+    file: features/file-upload.md
+    status: success
+    images_saved: 0
+  - url: https://docs.smooth.sh/features/persistent-sessions
+    route: /features/persistent-sessions
+    file: features/persistent-sessions.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.smooth.sh/images/comparison.gif
+    file: 01_comparison.gif
+  - url: https://www.smooth.sh/images/comparison.gif
+    file: 02_comparison.gif
+  - url: >-
+      https://mintcdn.com/circlemind/aYw1P2xf13E86pcq/images/benchmarks.png?fit=max&auto=format&n=aYw1P2xf13E86pcq&q=85&s=b46e548ee24330b1812b5496a3f6287e
+    file: 03_benchmarks.png
+  - url: https://mintcdn.com/circlemind/pZYFiXD4nNS4L-Rx/images/comparison.gif?s=26380d64433aeae07c15e79834b0e7b9
+    file: 04_comparison.gif

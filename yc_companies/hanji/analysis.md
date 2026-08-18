@@ -1,0 +1,76 @@
+# Hanji — VC Analyst Investment Memo
+
+**YC Batch:** P25 | **Location:** San Francisco, CA | **Category:** Document AI / Developer Tools / Healthcare Tech
+**Team:** 4 (David Yu, CEO; Achyut Krishna Byanjankar, CTO; Soami Kapadia) | **Founded:** 2026 | **Website:** hanji.dev
+**Data Confidence:** Medium-High — detailed product pages, public benchmark methodology, transparent credit-based pricing, security and HIPAA compliance documentation, and SOC 2 Type II audit status are all available; revenue and named customers are not public.
+
+---
+
+## Industry Reality and Underlying Pain
+
+Document parsing is a massive, largely unsolved problem in enterprise software. Healthcare payers process millions of claims documents, referral packets, prior authorization forms, and intake documents annually — the majority arriving as scanned PDFs, faxes, or photographs of handwritten forms. Financial services firms receive loan applications, bank statements, SEC filings, and insurance documents in formats ranging from clean digital PDFs to degraded multi-generation photocopies. Government agencies process millions of forms, contracts, and public records in formats that predate digital standards. The challenge is not simply extracting text — it is extracting specific, structured fields from complex layouts (multi-column text, nested tables, handwriting, stamps, degraded backgrounds) with accuracy high enough that downstream decisions can be made without human review of every extracted field.
+
+Standard OCR technology has existed for decades but fails predictably on complex layouts, handwriting, tables, and degraded documents. The crop of general-purpose AI document tools (AWS Textract, Google Document AI, Azure Form Recognizer) improved accuracy significantly but still struggle with unusual layouts and return ambiguous or hallucinated values for fields that are unclear. The critical failure mode for regulated industries is not that the tool fails — it is that the tool passes a wrong value through as confident output. A claim processed with a wrong procedure code, a loan application with a wrong income figure, or a credentialing document with an expired license date extracted as current — these errors create downstream financial and regulatory consequences that are worse than a null result.
+
+The pain is most acute in healthcare. Prior authorization packets, eligibility documents, referral forms, and insurance claims arrive at payers and providers in an enormous variety of formats. Many originate as paper forms at physician offices, get faxed (introducing image degradation), and arrive as multi-page PDFs with no semantic structure. Manual data entry of these documents costs US healthcare an estimated $30-$50B annually. Automating this accurately enough to trust without human review of every field is a billion-dollar problem that Hanji is attacking.
+
+The developer market for document parsing is also substantial. Any company building workflows that process invoices, contracts, tax documents, government forms, or medical records faces the same underlying challenge: getting reliable structured data out of unstructured documents, fast and at scale. The API-first developer market for this capability is growing rapidly as AI-native applications proliferate.
+
+## Why This Problem Deserves a Company Now
+
+The timing is right for several technical and market reasons. First, multimodal AI models (vision-language models) have dramatically improved the ability to understand document layout semantics — not just reading text but understanding that a value in the right column of a table is the "amount" corresponding to the label in the left column. This capability only became reliably deployable in the 2023-2025 period. Second, the concept of "grounding" — linking extracted values back to their precise location in the source document — has become technically feasible through the combination of layout-aware parsers and bounding-box-level coordinate systems. Grounding transforms document extraction from a black-box process into an auditable one, which is what regulated industries require.
+
+Third, the regulatory environment is tightening in ways that make auditability a hard requirement rather than a nice-to-have. Healthcare payers are under increasing pressure to demonstrate that AI-assisted claims processing decisions are explainable and traceable. Financial services regulators increasingly require audit trails for automated lending decisions. Building a document parsing tool designed for auditability from the start — fields cite their source, ungrounded fields return null rather than guessing — is an architectural choice that creates a strong moat in regulated markets.
+
+Finally, the developer ecosystem has matured to a point where API-first infrastructure tooling can scale quickly through self-serve adoption. Hanji's pricing model — credits per page, free tier with no credit card, playground for immediate testing — is designed for the modern developer growth motion that has proven effective for companies like Stripe, Twilio, and Plaid.
+
+## What Customers Did Before
+
+Enterprise customers processing high-volume regulated documents have historically relied on a combination of approaches, each with significant limitations. Legacy enterprise OCR platforms — ABBYY FlexiCapture, Kofax, OpenText — provided template-based extraction that worked reasonably well for standardized forms but required expensive professional services to configure and maintain templates for each document type. Offshore data entry operations absorbed the volume that software could not handle accurately, typically at $0.05-$0.50 per page but with 24-48 hour turnaround and inconsistent accuracy. Large technology companies built custom ML pipelines in-house, which required dedicated data science teams and resulted in models that degraded over time as document formats changed. Newer API tools (AWS Textract, Google Document AI) improved speed but did not solve the accuracy-and-grounding problem for complex regulated documents.
+
+## Product Mechanics
+
+Hanji is a two-stage document processing API with clean, developer-friendly design. Stage one (Parse) converts any document — scanned, faxed, handwritten, multi-column, multilingual, image-heavy, degraded — into structured output containing text, tables, and figures, with a bounding box on every element. The bounding boxes are coordinate-level: every element maps back to its exact location in the source document. Stage two (Parse + Extract) takes the structured parse output and applies schema-driven field extraction: the caller provides a target schema (e.g., patient_name, date_of_birth, procedure_code, diagnosis_code), and Hanji returns each field value cited back to its precise source bounding box. Fields that cannot be confidently grounded in the source document return null and are flagged — rather than passing through a hallucinated best guess.
+
+Pricing is transparent and credit-based: $0.003 per credit, with Parse costing 1 credit per page ($0.003/page) and Parse + Extract costing 4 credits per page ($0.012/page). No surcharges for OCR, tables, or handwriting — a meaningful differentiator from competitors that charge variable rates based on document complexity. 1,000 free credits on signup with no credit card required. Enterprise volume processing is supported at scale (up to 1M pages in batch jobs). The product has been benchmarked against seven competitors across 400 human-verified pages spanning seven document types; Hanji leads two of four accuracy metrics, and uniquely, its weakest document type still scores 86.6% grounded accuracy — higher than every other provider's weakest type.
+
+Security and compliance: HIPAA-compliant under a signed BAA in production today; SOC 2 Type II audit observation window closes September 2026. Sync documents are processed in memory and never stored; async uploads are deleted after three days. Zero training on customer data. AES-256 encryption at rest and in transit. US-hosted infrastructure (AWS us-east-1).
+
+## Key Wedge and Differentiation
+
+The grounding architecture is the primary technical differentiator. Returning null for ungrounded fields — rather than hallucinating a plausible value — is the correct design choice for regulated industries and is surprisingly rare among competitors. This design choice means that Hanji can be trusted in workflows where a wrong value has financial or regulatory consequences: healthcare prior authorization, insurance claims processing, loan underwriting, legal document review. Competitors that return confident but wrong values create liability downstream; Hanji creates an auditable paper trail.
+
+HIPAA BAA availability (live today, not "coming soon") is the go-to-market wedge for healthcare customers. Healthcare document processing workflows handle protected health information (PHI), and any API service that touches PHI must operate under a BAA. Many smaller or newer document parsing competitors have not completed this compliance work, making them non-starters for healthcare customers regardless of accuracy. By having the BAA in place from the start, Hanji can close healthcare deals that competitors cannot bid on.
+
+## Customer Profile
+
+Primary customers are healthcare organizations (payers, providers, health plans, behavioral health companies) processing referral packets, prior authorization forms, insurance claims, intake documents, and eligibility verification forms. Secondary customers are financial services firms (lenders, insurers) processing loan applications, bank statements, insurance claims, and tax documents. Tertiary customers are developer teams building any workflow that requires reliable structured data extraction from complex documents — invoice processing, contract analysis, government forms, compliance documentation. The common thread is documents where a wrong field costs money or creates regulatory risk, making accuracy and auditability non-negotiable.
+
+## Business Model and Pricing
+
+Credit-based API pricing: $0.003/credit, 1 credit per page for Parse, 4 credits per page for Parse + Extract. This is simple, transparent, and predictable for customers. A healthcare payer processing 100K pages per month of prior authorization documents would spend approximately $1.2M annually at the Parse + Extract rate — a significant TAM capture opportunity from a single large customer. Enterprise volume pricing likely offers discounts at scale. The self-serve free tier (1K credits, no card) is designed for developer adoption and bottoms-up growth, while enterprise sales handle high-volume regulated industry deployments with BAA requirements.
+
+## Competitive Landscape
+
+AWS Textract, Google Document AI, and Azure Form Recognizer are the large cloud incumbents — strong for simple structured documents, weaker on complex layouts, and without grounding-by-design architecture. They also carry data processing concerns for customers wary of training data agreements with hyperscalers. Unstructured.io is open-source and developer-friendly but lacks grounding and enterprise compliance posture. LlamaCloud/LlamaParse, Reducto AI, and Aryn are newer AI-native competitors with varying approaches to accuracy and grounding; none has published a comparable independent benchmark. ABBYY and Kofax are legacy enterprise tools — expensive, template-dependent, and slow to adapt to new document types. Mathpix specializes in mathematical and scientific documents. Hanji's benchmark-leading accuracy on two of four metrics, combined with its grounding-first architecture and HIPAA BAA, represents a genuine differentiated position for healthcare and regulated document processing.
+
+## Expansion Path
+
+Near-term: deepen healthcare document processing penetration (prior auth, claims, referral packets) leveraging the HIPAA BAA advantage; expand to financial services (loan applications, insurance claims) as SOC 2 Type II completes. Medium-term: develop vertical-specific extraction templates that reduce integration effort for common healthcare and financial document types. Potentially build a no-code workflow layer on top of the API for operations teams that do not want to write code. Long-term: become the document data infrastructure layer for regulated industries — the default choice for any workflow where document parsing accuracy is not negotiable.
+
+## What Is Missing from Public Data
+
+Revenue, ARR, and named customer references are not publicly available. Hanji was founded in 2026 and is in the P25 (Spring 2025) batch, which is very early-stage. The benchmark methodology is rigorous (human-verified, bootstrap confidence intervals) but the seven competing providers are not named, making independent replication difficult. The founding team's direct experience in healthcare document processing or enterprise document workflows is limited — David Yu's background is AI education (YouLearn), Soami Kapadia has a Groq internship, and Achyut Byanjankar has built AI applications. Strong builders, but domain depth in healthcare or financial services document workflows is not evident from public bios. The David Lieb (YC partner, Google Photos founder) connection suggests strong technical credibility and mentorship.
+
+## Founder Interview Questions
+
+1. Who are your current paying customers, and what specific document types and industries are they processing? What does ARR look like today?
+2. What was the specific technical breakthrough that made Hanji's grounding architecture work — how do you ensure that bounding box coordinates from the parser map accurately to the extraction schema output?
+3. Healthcare is a clear target — have you signed any BAAs with actual healthcare customers yet, and what does the sales cycle look like for a payer or health plan customer compared to a developer or startup?
+4. The benchmark compares against seven providers — which providers are included, and how do you respond to the concern that benchmark results do not always predict real-world performance on customer-specific document types?
+5. What does the conversion rate look like from free tier (1K credits) to paid, and what is the typical time-to-paid for a self-serve customer?
+6. What is the primary technical failure mode today — which document types or conditions cause Hanji to return null or low-confidence results at a higher rate than you would like?
+7. How do you think about the competitive threat from hyperscalers (AWS, Google, Microsoft) improving their document AI products? What is your durable technical moat if they close the accuracy gap?
+8. Walk through the unit economics: what does it cost Hanji to process one page, and what is the margin at the stated $0.003/credit price at current and at scale?
+9. Are there document types or industries where a zero-training policy and in-memory processing create technical limitations — for example, documents that benefit from customer-specific fine-tuning?
+10. What is the go-to-market motion beyond developer self-serve — are you building an enterprise sales team, partnering with EHR vendors or health plan platforms, or pursuing another distribution channel for high-volume regulated industry customers?

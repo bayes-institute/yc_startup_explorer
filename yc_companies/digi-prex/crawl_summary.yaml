@@ -1,0 +1,25 @@
+slug: digi-prex
+name: Digi-Prex
+website: http://www.digi-prex.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 0
+images_downloaded: 4
+skipped: null
+error: null
+pages:
+  - url: http://www.digi-prex.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 4
+images:
+  - url: https://www.digi-prex.com/assets/images/logo.png
+    file: 01_logo.png
+  - url: https://www.digi-prex.com/assets/images/20-persent-discount.png
+    file: 02_20-persent-discount.png
+  - url: https://www.digi-prex.com/assets/images/how.png
+    file: 03_how.png
+  - url: https://www.digi-prex.com/assets/images/referrals.png
+    file: 04_referrals.png

@@ -1,0 +1,62 @@
+slug: selia
+name: Selia
+website: https://www.selia.co
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.selia.co
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.selia.co/empresas/agenda-tu-demo
+    route: /empresas/agenda-tu-demo
+    file: empresas/agenda-tu-demo.md
+    status: success
+    images_saved: 0
+  - url: https://www.selia.co/faq
+    route: /faq
+    file: faq.md
+    status: success
+    images_saved: 0
+  - url: https://www.selia.co/terapeutas-psicologos-en-linea
+    route: /terapeutas-psicologos-en-linea
+    file: terapeutas-psicologos-en-linea.md
+    status: success
+    images_saved: 0
+  - url: https://www.selia.co/services/servicio-de-terapia-de-pareja
+    route: /services/servicio-de-terapia-de-pareja
+    file: services/servicio-de-terapia-de-pareja.md
+    status: success
+    images_saved: 0
+  - url: https://app.selia.co/welcome?section=how-to-services
+    route: /welcome
+    file: welcome.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/68a623089db639d4919fc029/6a35511d8a4a6866d64b3c4a_Group%201171275029.webp
+    file: 01_6a35511d8a4a6866d64b3c4a_Group_20117.webp
+  - url: >-
+      https://cdn.prod.website-files.com/68ab40ebd526f30201114ba3/6a3591bcecd39a6f854d87f5_caleb-ekeroth-wSBQFWF77lI-unsplash%20(3)%201.webp
+    file: 02_6a3591bcecd39a6f854d87f5_caleb-ekero.webp
+  - url: >-
+      https://cdn.prod.website-files.com/68ab40ebd526f30201114ba3/69014f4787ca81df6321f9c7_terapia-psicologica%20(1).webp
+    file: 03_69014f4787ca81df6321f9c7_terapia-psi.webp
+  - url: https://cdn.prod.website-files.com/68ab40ebd526f30201114ba3/69014f538c431d3da2e199d9_coaching%20(1).webp
+    file: 04_69014f538c431d3da2e199d9_coaching_20.webp
+  - url: https://cdn.prod.website-files.com/68ab40ebd526f30201114ba3/69014f6427a5091ba916e06e_psiquiatria%20(1).webp
+    file: 05_69014f6427a5091ba916e06e_psiquiatria.webp
+  - url: >-
+      https://cdn.prod.website-files.com/68ab40ebd526f30201114ba3/6a74b4653e7ed07408836723_ahmed-MIwVwI3park-unsplash%20(1).webp
+    file: 06_6a74b4653e7ed07408836723_ahmed-MIwVw.webp
+  - url: >-
+      https://cdn.prod.website-files.com/68ab40ebd526f30201114ba3/6a74b3c79ff0234246ea8700_engin-akyurt-2-eCuma3qO0-unsplash.webp
+    file: 07_6a74b3c79ff0234246ea8700_engin-akyur.webp
+  - url: https://cdn.prod.website-files.com/68a623089db639d4919fc029/68f6dffdd27a5557a27548b0_specialist-avatars.webp
+    file: 08_68f6dffdd27a5557a27548b0_specialist-.webp

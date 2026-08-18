@@ -1,0 +1,62 @@
+slug: pair-team
+name: Pair Team
+website: https://pairteam.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://pairteam.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 4
+  - url: https://www.pairteam.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 4
+  - url: https://pairteam.com/demo
+    route: /demo
+    file: demo.md
+    status: success
+    images_saved: 0
+  - url: https://pairteam.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://pairteam.com/patients
+    route: /patients
+    file: patients.md
+    status: success
+    images_saved: 0
+  - url: https://pairteam.com/partners
+    route: /partners
+    file: partners.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/68ddec3aa478de29d4bc2879/68ddec3aa478de29d4bc2893_Pair-Logo.svg
+    file: 01_68ddec3aa478de29d4bc2893_Pair-Logo.svg
+  - url: https://cdn.prod.website-files.com/68ddec3aa478de29d4bc2879/68ddec3aa478de29d4bc2894_linkedin-icon-2%201.svg
+    file: 02_68ddec3aa478de29d4bc2894_linkedin-ic.svg
+  - url: >-
+      https://cdn.prod.website-files.com/68ddec3aa478de29d4bc2879/68ddec3aa478de29d4bc2896_Facebook--Streamline-Unicons.svg
+    file: 03_68ddec3aa478de29d4bc2896_Facebook--S.svg
+  - url: >-
+      https://cdn.prod.website-files.com/68ddec3aa478de29d4bc2879/68ddec3aa478de29d4bc2895_X-Twitter-Logo--Streamline-Flex-Remix.svg
+    file: 04_68ddec3aa478de29d4bc2895_X-Twitter-L.svg
+  - url: >-
+      https://cdn.prod.website-files.com/68ddec3aa478de29d4bc2879/69efac2eeac46252624710ec_Screenshot%202026-04-27%20at%2012.34.09%E2%80%AFPM.png
+    file: 05_69efac2eeac46252624710ec_Screenshot_.png
+  - url: https://cdn.prod.website-files.com/68ddec3aa478de29d4bc2879/69a0aae3d3982ffbc7d9bbfe_royal.jpeg
+    file: 06_69a0aae3d3982ffbc7d9bbfe_royal.jpeg
+  - url: >-
+      https://cdn.prod.website-files.com/68ddec3aa478de29d4bc2879/69e13503e41f3eba403b5697_Screenshot%202026-04-16%20at%201.14.03%E2%80%AFPM.png
+    file: 07_69e13503e41f3eba403b5697_Screenshot_.png
+  - url: https://cdn.prod.website-files.com/68ddec3aa478de29d4bc2879/69a0ab1ad3982ffbc7d9d265_aaron.jpeg
+    file: 08_69a0ab1ad3982ffbc7d9d265_aaron.jpeg

@@ -1,0 +1,40 @@
+slug: tamarind-bio
+name: Tamarind Bio
+website: https://www.tamarind.bio
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.tamarind.bio
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.tamarind.bio/features
+    route: /features
+    file: features.md
+    status: success
+    images_saved: 0
+  - url: https://www.tamarind.bio/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://app.tamarind.bio/api-docs
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://app.tamarind.bio/api-d"
+  - url: https://www.tamarind.bio/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://www.tamarind.bio/blog/how-to-use-alphafold3-commercially
+    route: /blog/how-to-use-alphafold3-commercially
+    file: blog/how-to-use-alphafold3-commercially.md
+    status: success
+    images_saved: 0
+images: []

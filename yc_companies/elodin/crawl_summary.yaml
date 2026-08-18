@@ -1,0 +1,57 @@
+slug: elodin
+name: Elodin
+website: https://elodin.systems/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://elodin.systems/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.elodin.systems/products/aleph
+    route: /products/aleph
+    file: products/aleph.md
+    status: success
+    images_saved: 0
+  - url: https://www.elodin.systems/video-demos
+    route: /video-demos
+    file: video-demos.md
+    status: success
+    images_saved: 0
+  - url: https://www.elodin.systems/
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.elodin.systems/\", "
+  - url: https://www.elodin.systems/company
+    route: /company
+    file: company.md
+    status: success
+    images_saved: 0
+  - url: https://www.elodin.systems/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/65b83ac4cf86c236d2b91487/67a260a3d7fb7c4358cac07e_triangle%20of%20power.svg
+    file: 01_67a260a3d7fb7c4358cac07e_triangle_20.svg
+  - url: >-
+      https://cdn.prod.website-files.com/65b83ac4cf86c236d2b91487/67f95a251e81be5a01e1519e_deepnightlogo-removebg-preview%201.png
+    file: 02_67f95a251e81be5a01e1519e_deepnightlo.png
+  - url: https://cdn.prod.website-files.com/65b83ac4cf86c236d2b91487/67c2125becc685a529aee469_logo_codemetal.svg
+    file: 03_67c2125becc685a529aee469_logo_codeme.svg
+  - url: https://cdn.prod.website-files.com/65b83ac4cf86c236d2b91487/67c20dd7283da1a68c617602_logo_redhat.svg
+    file: 04_67c20dd7283da1a68c617602_logo_redhat.svg
+  - url: https://cdn.prod.website-files.com/65b83ac4cf86c236d2b91487/67c2154eaea9efd232ef9d1f_logo_mettleops.svg
+    file: 05_67c2154eaea9efd232ef9d1f_logo_mettle.svg
+  - url: https://cdn.prod.website-files.com/65b83ac4cf86c236d2b91487/67e4964b16b4faef252d81da_logo_nasa.svg
+    file: 06_67e4964b16b4faef252d81da_logo_nasa.svg
+  - url: https://cdn.prod.website-files.com/65b83ac4cf86c236d2b91487/67c212a8be126b1c529e39d4_logo_careweather.svg
+    file: 07_67c212a8be126b1c529e39d4_logo_carewe.svg
+  - url: https://cdn.prod.website-files.com/65b83ac4cf86c236d2b91487/6727ace5a33d0c93b004add0_phys.png
+    file: 08_6727ace5a33d0c93b004add0_phys.png

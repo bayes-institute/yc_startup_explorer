@@ -1,0 +1,42 @@
+slug: spire-law
+name: Spire Law
+website: https://spirelawfirm.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://spirelawfirm.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.spirelawfirm.com/faq
+    route: /faq
+    file: faq.md
+    status: success
+    images_saved: 0
+  - url: https://www.spirelawfirm.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.spirelawfirm.com/practice-areas
+    route: /practice-areas
+    file: practice-areas.md
+    status: success
+    images_saved: 0
+  - url: https://www.spirelawfirm.com/practice-areas/beyond-litigation
+    route: /practice-areas/beyond-litigation
+    file: practice-areas/beyond-litigation.md
+    status: success
+    images_saved: 0
+  - url: https://www.spirelawfirm.com/our-team
+    route: /our-team
+    file: our-team.md
+    status: success
+    images_saved: 0
+images: []

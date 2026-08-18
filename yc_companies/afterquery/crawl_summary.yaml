@@ -1,0 +1,46 @@
+slug: afterquery
+name: AfterQuery
+website: https://afterquery.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 2
+skipped: null
+error: null
+pages:
+  - url: https://afterquery.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://www.afterquery.com/products
+    route: /products
+    file: products.md
+    status: success
+    images_saved: 0
+  - url: https://www.afterquery.com/solutions
+    route: /solutions
+    file: solutions.md
+    status: success
+    images_saved: 0
+  - url: https://www.afterquery.com/blog/how-we-improved-terminal-bench-2-with-tinker-and-harbor
+    route: /blog/how-we-improved-terminal-bench-2-with-tinker-and-harbor
+    file: blog/how-we-improved-terminal-bench-2-with-tinker-and-harbor.md
+    status: success
+    images_saved: 0
+  - url: https://www.afterquery.com/blog/human-expertise-reimagined
+    route: /blog/human-expertise-reimagined
+    file: blog/human-expertise-reimagined.md
+    status: success
+    images_saved: 0
+  - url: https://www.afterquery.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+images:
+  - url: https://www.afterquery.com/brand/hero-mark.svg?dpl=dpl_78LCyabbNHpiupVh8a9G6YEjuPM4
+    file: 01_hero-mark.svg
+  - url: https://www.afterquery.com/brand/hero-mark.svg?dpl=dpl_78LCyabbNHpiupVh8a9G6YEjuPM4
+    file: 02_hero-mark.svg

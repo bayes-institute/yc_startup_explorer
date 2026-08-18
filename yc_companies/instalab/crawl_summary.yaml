@@ -1,0 +1,40 @@
+slug: instalab
+name: Instalab
+website: https://www.instalab.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 5
+images_downloaded: 4
+skipped: null
+error: null
+pages:
+  - url: https://www.instalab.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 4
+  - url: https://instalab.com/about
+    status: failed
+    error: "page.goto: Timeout 22000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://instalab.com/about\", w"
+  - url: https://instalab.com/tests
+    status: failed
+    error: "page.goto: Timeout 22000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://instalab.com/tests\", w"
+  - url: https://instalab.com/medications
+    status: failed
+    error: "page.goto: Timeout 22000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://instalab.com/medicatio"
+  - url: https://instalab.com/supplements
+    status: failed
+    error: "page.goto: Timeout 22000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://instalab.com/supplemen"
+  - url: https://instalab.com/consult
+    status: failed
+    error: "page.goto: Timeout 22000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://instalab.com/consult\","
+images:
+  - url: https://instalab.com/svg/logo.svg
+    file: 01_logo.svg
+  - url: https://instalab.com/svg/logo.svg
+    file: 02_logo.svg
+  - url: https://instalab.com/svg/logo.svg
+    file: 03_logo.svg
+  - url: https://instalab.com/svg/logo.svg
+    file: 04_logo.svg

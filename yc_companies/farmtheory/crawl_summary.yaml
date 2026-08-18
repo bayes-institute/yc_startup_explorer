@@ -1,0 +1,43 @@
+slug: farmtheory
+name: farmtheory
+website: http://farmtheory.in/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 3
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://farmtheory.in/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: http://farmtheory.in/about.html
+    route: /about.html
+    file: about.html.md
+    status: success
+    images_saved: 0
+  - url: http://farmtheory.in/index.html
+    route: /index.html
+    file: index.html.md
+    status: success
+    images_saved: 0
+images:
+  - url: http://farmtheory.in/assets/hero-field.webp
+    file: 01_hero-field.webp
+  - url: http://farmtheory.in/assets/freeform-cauliflower.webp
+    file: 02_freeform-cauliflower.webp
+  - url: http://farmtheory.in/assets/freeform-onions.webp
+    file: 03_freeform-onions.webp
+  - url: http://farmtheory.in/assets/freeform-cucumber.webp
+    file: 04_freeform-cucumber.webp
+  - url: http://farmtheory.in/assets/freeform-carrots.webp
+    file: 05_freeform-carrots.webp
+  - url: http://farmtheory.in/assets/p-chilli.webp
+    file: 06_p-chilli.webp
+  - url: http://farmtheory.in/assets/p-carrot.webp
+    file: 07_p-carrot.webp
+  - url: http://farmtheory.in/assets/app-categories.webp
+    file: 08_app-categories.webp

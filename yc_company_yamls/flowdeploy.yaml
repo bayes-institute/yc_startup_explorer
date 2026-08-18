@@ -1,0 +1,55 @@
+slug: flowdeploy
+name: FlowDeploy
+url: https://www.ycombinator.com/companies/flowdeploy
+tagline: Bioinformatics pipelines in the cloud
+description: "FlowDeploy helps bioinformaticians manage their data analysis pipelines. We provide everything they need to try, run, develop, and share their pipelines. That includes integrations with AWS, Snakemake, Nextflow, GitHub, Slack, SSO, and more, as well as a clean API and web app for launching and monitoring pipelines and managing their data.\r\n\r\nFlowDeploy is built for bioinformaticians: it doesn't restrict how pipelines are built and managed, as long as a bioinformatics workflow manager like Nextflow or Snakemake is used. But it does eliminate several footguns like idle spend and accidental data egress, and it reduces the potential for users accidentally sharing credentials.\r\n\r\nFlowDeploy runs the pipelines in either our managed cloud or the customer's cloud –\_eliminating the need to transfer data externally.\r\n\r\nNon-computational biologists can use FlowDeploy, too: features like pipelines templates decrease the complexity to launch a new pipeline, which reduces user error and decreases the need for advanced cloud training for non-computational users."
+batch: W22
+batch_name: Winter 2022
+status: Inactive
+year_founded: 2021
+team_size: 3
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Developer Tools
+  - Drug discovery
+  - Data Engineering
+market_industries:
+  primary: Software
+  secondary: Healthcare
+  segment:
+    l1: Vertical & Industry-Specific Software
+    l2: Healthcare, Life Sciences & Regulated Industries
+    confidence: 0.88
+    adjacent: Developer Platform & Infrastructure > Cloud, Hosting & Deployment Infrastructure
+    rationale: FlowDeploy is purpose-built for bioinformaticians to manage, run, and share data analysis pipelines on AWS using bioinformatics-specific workflow managers (Nextflow, Snakemake). The domain-specific buyer, toolchain integrations, and life-sciences focus make this a vertical software product despite the infrastructure-adjacent functionality.
+tags: null
+links:
+  website: https://flowdeploy.com
+  linkedin: https://www.linkedin.com/company/toolchest
+  twitter: https://twitter.com/trytoolchest
+  facebook: null
+  crunchbase: null
+  github: https://github.com/trytoolchest
+founders:
+  - name: Noah Lebovic
+    role: Founder
+    bio: Noah Lebovic is the co-founder and CEO of FlowDeploy. Prior to FlowDeploy, he led software engineering at a bio startup that build an in-house platform for bioinformatics pipelines.
+    twitter: null
+    linkedin: https://linkedin.com/in/lebovic/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c9cae1d29bb5148a87e4a3e5c3e39005597dd733.jpg
+  - name: Bryce Cai
+    role: Founder
+    bio: Former CTO of FlowDeploy / Toolchest (YC W22). Now working on AI-bio evals and more broadly getting involved in the AI alignment space. More than happy to help others get more involved, feel free to reach out via email if you'd like to chat!
+    twitter: null
+    linkedin: https://linkedin.com/in/bryce-cai-b1278419a
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/bd3829398b25f5b0f9d0983ed8807c755e6c80fe.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 25334
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/2d5821bc4ff8ad8ac82401a9ffd37cd8adb868bc.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

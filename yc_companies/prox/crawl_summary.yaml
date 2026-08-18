@@ -1,0 +1,19 @@
+slug: prox
+name: Prox
+website: https://useprox.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 0
+images_downloaded: 1
+skipped: null
+error: null
+pages:
+  - url: https://useprox.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+images:
+  - url: https://useprox.com/marketing/products/chamsys-magicq-mq500m.webp
+    file: 01_chamsys-magicq-mq500m.webp

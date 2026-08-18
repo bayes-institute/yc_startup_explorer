@@ -1,0 +1,18 @@
+slug: tyltgo
+name: TyltGO
+website: https://www.tyltgo.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 1
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.tyltgo.com/
+    route: /
+    file: index.md
+    status: success
+    source: wayback
+    snapshotUrl: http://web.archive.org/web/20251128064558/https://www.tyltgo.com/
+images: []

@@ -1,0 +1,42 @@
+slug: hazel-2
+name: Hazel
+website: https://hazelai.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://hazelai.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.hazelai.com/#main-content
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://status.hazelai.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://status.hazelai.com/history.atom
+    route: /history.atom
+    file: history.atom.md
+    status: success
+    images_saved: 0
+  - url: https://status.hazelai.com/history.rss
+    route: /history.rss
+    file: history.rss.md
+    status: success
+    images_saved: 0
+  - url: https://status.hazelai.com/history
+    route: /history
+    file: history.md
+    status: success
+    images_saved: 0
+images: []

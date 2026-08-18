@@ -1,0 +1,39 @@
+slug: adapted
+name: Adapted
+website: https://adapted.app
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 4
+images_downloaded: 5
+skipped: null
+error: null
+pages:
+  - url: https://adapted.app
+    route: /
+    file: index.md
+    status: success
+    images_saved: 5
+  - url: https://adapted.app/blog/how-to-prevent-lower-back-pain-from-rucking
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://adapted.app/blog/how-t"
+  - url: https://adapted.app/blog/how-to-prevent-shin-splints
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://adapted.app/blog/how-t"
+  - url: https://adapted.app/blog/how-to-prevent-recurring-ankle-sprains
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://adapted.app/blog/how-t"
+  - url: https://adapted.app/blog
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://adapted.app/blog\", wai"
+images:
+  - url: https://adapted.app/program-detail.png
+    file: 01_program-detail.png
+  - url: https://adapted.app/iphone-mock.png
+    file: 02_iphone-mock.png
+  - url: https://adapted.app/logo.svg
+    file: 03_logo.svg
+  - url: https://adapted.app/og/shin-splints-running-rucking.png
+    file: 04_shin-splints-running-rucking.png
+  - url: https://adapted.app/exercise-detail.png
+    file: 05_exercise-detail.png

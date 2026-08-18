@@ -1,0 +1,40 @@
+slug: the-new-money-company
+name: The New Money Company
+website: https://newmoneycompany.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://newmoneycompany.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://control.newmoneycompany.com/create
+    route: /create
+    file: create.md
+    status: success
+    images_saved: 0
+  - url: https://newmoneycompany.com/premier
+    route: /premier
+    file: premier.md
+    status: success
+    images_saved: 0
+  - url: http://trust.newmoneycompany.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://kb.newmoneycompany.com/
+    status: failed
+    error: "page.goto: net::ERR_SSL_VERSION_OR_CIPHER_MISMATCH at https://kb.newmoneycompany.com/\nCall log:\n\e[2m"
+  - url: https://docs.newmoneycompany.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+images: []

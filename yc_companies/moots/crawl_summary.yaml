@@ -1,0 +1,54 @@
+slug: moots
+name: Moots
+website: https://www.moots.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 6
+skipped: null
+error: null
+pages:
+  - url: https://www.moots.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://www.moots.ai/pricing#request-demo
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.moots.ai/case-studies
+    route: /case-studies
+    file: case-studies.md
+    status: success
+    images_saved: 0
+  - url: https://www.moots.ai/out-of-office
+    route: /out-of-office
+    file: out-of-office.md
+    status: success
+    images_saved: 5
+  - url: https://www.moots.ai/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://www.moots.ai/for/brands
+    route: /for/brands
+    file: for/brands.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.moots.ai/logos/dentsu-ventures.png
+    file: 01_dentsu-ventures.png
+  - url: https://www.moots.ai/images/out-of-office/hero-table.jpg
+    file: 02_hero-table.jpg
+  - url: https://www.moots.ai/images/out-of-office/composition.jpg
+    file: 05_composition.jpg
+  - url: https://www.moots.ai/images/out-of-office/funded-room.jpg
+    file: 06_funded-room.jpg
+  - url: https://www.moots.ai/images/out-of-office/tonje-bakang.jpg
+    file: 07_tonje-bakang.jpg
+  - url: https://www.moots.ai/images/out-of-office/chefs-table.jpg
+    file: 08_chefs-table.jpg

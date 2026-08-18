@@ -1,0 +1,71 @@
+slug: blacksmith
+name: Blacksmith
+url: https://www.ycombinator.com/companies/blacksmith
+tagline: The fastest way to run your GitHub Actions
+description: "Blacksmith helps companies run their continuous integration (CI) up to twice as fast, at half the cost. We do this by running their CI on high performance gaming CPUs.\r\n\r\n- Engineering productivity is often marred by slow CI that grows quadratically with the size of the engineering organization.\r\n- On top of this, companies pay high markups to run CI on the hyperscalers.\r\n- Consequently, companies have to run their CI on spot instances to keep costs in check. Since spot instances can get pre-empted at any point, running CI reliably on them requires [significant engineering investment](https://www.rippling.com/blog/how-rippling-used-spot-instances-to-save-and-scale-ci-cd).\r\n\r\nBlacksmith offers CI compute that is more performant, cheaper, and reliable. With Blacksmith, companies do not have to think about CI as they scale.\r\n\r\nWe are starting with GitHub Actions - today's most popular and fastest-growing CI system. With a one-line change, companies can run their CI up to twice as fast on our high-performance hardware. In addition to this, Blacksmith provides colocated warm caches along with optimizations for common CI workloads (like building and pushing Docker images).\r\n\r\nAayush, JP and Aditya have gained deep systems and product knowledge from their time at Cockroach Labs and Faire respectively. Both these companies, with several hundred engineers, were spending in the order of millions of dollars on their CI. Yet they were riddled with slow CI and actively seeking out cheaper and faster alternatives. Blacksmith offers exactly this alternative, at a time where being lean is table-stakes for most companies."
+batch: W24
+batch_name: Winter 2024
+status: Active
+year_founded: 2024
+team_size: 3
+location: null
+city: null
+country: null
+industries: null
+market_industries:
+  primary: Financial Services
+  secondary: null
+  segment:
+    l1: Financial Infrastructure & Developer Tools
+    l2: Open Banking & Financial Data APIs
+    confidence: 0.32
+    rationale: Blacksmith is a CI/CD performance platform for GitHub Actions with no discernible financial services product; it appears misclassified in the financial services corpus. Open Banking & Financial Data APIs is the least-wrong available bucket for developer infrastructure, but the fit is very poor.
+tags: null
+links:
+  website: https://blacksmith.sh/
+  linkedin: https://www.linkedin.com/company/blacksmithrun/
+  twitter: https://twitter.com/useblacksmith
+  facebook: null
+  crunchbase: null
+  github: https://github.com/useblacksmith
+founders:
+  - name: Aditya (JP) Jayaprakash
+    role: Founder
+    bio: 'Co-founder and CEO of Blacksmith. Aditya was previously an engineer at Faire (YC W17) where he worked on search infra and ads. As a founding member of the ads team, he led retrieval and targeting and helped grow ads from 0 -> $X M. Aditya graduated from the University of Waterloo with a degree in Computer Science and a Master''s degree from the University of Alberta, where he did research in Theoretical Computer Science. '
+    twitter: https://twitter.com/adijayaprakash
+    linkedin: https://linkedin.com/in/adijp
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6c780761308291cfc67632aa56347d9f78159627.jpg
+  - name: Aditya Maru
+    role: Founder
+    bio: |
+      Aditya Maru is the co-founder & co-CTO of Blacksmith. Before starting Blacksmith, Aditya worked at Cockroach Labs. At Cockroach he was a senior engineer on a core database team responsible for implementing disaster recovery solutions. This was where he gained his deep systems knowledge. Aditya graduated from the University of Waterloo with a degree in Computer Science.
+    twitter: https://twitter.com/adityamaru27
+    linkedin: https://linkedin.com/in/maruaditya
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ed8c06f99f4eb1f8a520a189924cb7fa0c9cc684.jpg
+  - name: Aayush Shah
+    role: Founder
+    bio: |-
+      Aayush is the cofounder and co-CTO of Blacksmith. Prior to this, Aayush was a software engineer at Superblocks, and worked as a systems engineer on the replication team at CockroachDB before that. Aayush was awarded the Spartan Award at Cockroach Labs for being critical in bringing home the biggest deal in the company's history. 
+       
+      Aayush graduated from the University of Waterloo with a degree in Computer Science, which is where he met his co-founders.
+    twitter: null
+    linkedin: https://linkedin.com/in/aayushshah15
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6f9f332c93ef2d0740dc11cc923921531e0d7a36.jpg
+news:
+  - title: Google Ventures doubles down on dev tool startup Blacksmith just 4 months after its seed round | TechCrunch
+    url: https://techcrunch.com/2025/09/17/google-ventures-doubles-down-on-dev-tool-startup-blacksmith-just-4-months-after-its-seed-round/
+    date: Sep 17, 2025
+launches:
+  - title: 'Blacksmith: Run your GitHub Actions 2x faster, at half the cost'
+    url: https://www.ycombinator.com/launches/KYf-blacksmith-run-your-github-actions-2x-faster-at-half-the-cost
+    date: null
+job_postings_count: 44
+meta:
+  company_id: 29509
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/b33e396b9d2b1377a59dc2a41f52ea03155934ce.png
+  primary_group_partner:
+    id: 28441
+    full_name: Jared Friedman
+    avatar_thumb_url: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/72ea194512fa6b6cbd5979e7e4e1e209513aa311.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAQC4NIECAFD7WTEAK%2F20260809%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20260809T070828Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjELf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJHMEUCIBVkyxvBxs4BAyXWMOfoVpGN%2B%2BXvas1WkN9BzELGFCuUAiEApsI0TW5g%2BO%2Fe82JxV0RdmIJv%2Byag2PVpySNhb4sXAD0q7gMIgP%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgwwMDYyMDE4MTEwNzIiDK1BNJtyXlhqv0R9wirCAxl9xHIXqwlCNgwirkPYBngm8nDslWRQhVlGLmQNM3ttf5BNzvVHYNUQq%2B8KZDd6fzebx4P8%2BoGegSbFVm5FGP%2Fk%2F36qZo3Twnhzd39b2JyKPZu19JCqKaIc4Rp%2F7k%2FOdWXPfJiaf1iR3vehFz8n0lKhM3Mx6mYyQeFPn3U9haVKZ9troa2XTPM6H28TCcNXy2gPcH4Dh3qW51dTeaER0tkU3KwxSrq9knQlPzj1od1X2olFSfO2bdRHYCR%2FzZiXiqKTK76Vxk7y5DBREFiB6DBfBZHwGZj6k7iBz42nrFPmp7mWjqv69BMLzYIssiXUxMnCkU8C30C7KxJlzTeb3Qjl0Rb4J5vIIZBwVAYvrS2jLntcJZRMHLPBCZnmMzUuzVvL3EVP5qUx%2FDyAVBOgyGxKd45EfJnQaUyCpq90c8HIMtNVGMmmoscBKLzT7SPkCVYih6qoabHME84GKLByrQtBX4Y9r669dHA1Y%2FsQbl5ogHJlfsO1Yk68BCDoBkXkd4kjdwYoEtCktzmkW6Y96e5382I%2BFmDc0OlOcZysNo%2BlcP3cZLq4J5KIct8VWMR3F05nexPF%2F9fw%2FR%2F2GGNTLTs6BjC3xuDTBjqlARIe8q6TX7h4Z6hcwPh%2Fs%2F5fhQVdTiL%2BMuBYXK4K3xxyGAlSysP8i2Hr7bIVHafhvV1wQ8xE4R3t9ue2uc%2FKDE4nGE7md6xCxkMTFRO9Axm1Fvcz2zCNYzObX8x43dutOugLSE6GOtByjLNvr9M0FC2CgIXNNieQ39VBmVegKLJNNFWtDpHTH6w%2Bx%2FFrrauTln7RsU161NdxttmqwfpA7azix42jcg%3D%3D&X-Amz-SignedHeaders=host&X-Amz-Signature=9c726e6aaede279cfafa3665040348a8d8df8374bbd307236e56a5ddf228f068
+    url: https://www.ycombinator.com/people/jared-friedman
+  scraped_at: '2026-08-09'

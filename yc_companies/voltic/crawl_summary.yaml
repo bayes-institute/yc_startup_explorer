@@ -1,0 +1,64 @@
+slug: voltic
+name: Voltic
+website: https://volticshipping.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://volticshipping.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 3
+  - url: https://www.volticshipping.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 4
+  - url: https://www.volticshipping.com/cart
+    route: /cart
+    file: cart.md
+    status: success
+    images_saved: 0
+  - url: https://www.volticshipping.com/#page
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://www.volticshipping.com/our-services-trade-lanes
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.volticshipping.com"
+  - url: https://www.volticshipping.com/our-services
+    route: /our-services
+    file: our-services.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://images.squarespace-cdn.com/content/v1/66e1c393081ba744690ac718/1760382101809-0ALCOMRETECWVGURGFUF/unsplash-image-1cqIcrWFQBI.jpg
+    file: 01_unsplash-image-1cqIcrWFQBI.jpg
+  - url: >-
+      https://images.squarespace-cdn.com/content/v1/66e1c393081ba744690ac718/86182933-a481-464f-a5f7-d3ca2788cd5a/zero+emission.jpeg
+    file: 02_zero_emission.jpeg
+  - url: >-
+      https://images.squarespace-cdn.com/content/v1/66e1c393081ba744690ac718/7788bf33-98d8-48c8-9b63-4860d11ac958/voltic+hero+best.jpg
+    file: 03_voltic_hero_best.jpg
+  - url: >-
+      https://images.squarespace-cdn.com/content/v1/66e1c393081ba744690ac718/1779203541824-GJ4LRKL94185A0E2D71K/unsplash-image-sfjS-FglvU4.jpg
+    file: 04_unsplash-image-sfjS-FglvU4.jpg
+  - url: >-
+      https://images.squarespace-cdn.com/content/v1/66e1c393081ba744690ac718/5c010f16-4449-41d3-b6b5-dc61073c3112/Aerial-view-of-a-Cargo-vessel_124765441.jpg?format=1500w
+    file: 05_Aerial-view-of-a-Cargo-vessel_124765.jpg
+  - url: >-
+      https://images.squarespace-cdn.com/content/v1/66e1c393081ba744690ac718/868acd2b-682c-4d53-9399-af2373edd7d5/Wim+van+Rees.jpg
+    file: 06_Wim_van_Rees.jpg
+  - url: >-
+      https://images.squarespace-cdn.com/content/v1/66e1c393081ba744690ac718/24b2bada-c80c-41a7-99fb-868c8b51a58e/Dooley+head+shot+-+maritime.jpg
+    file: 07_Dooley_head_shot_-_maritime.jpg
+  - url: >-
+      https://images.squarespace-cdn.com/content/v1/66e1c393081ba744690ac718/1760382101809-0ALCOMRETECWVGURGFUF/unsplash-image-1cqIcrWFQBI.jpg
+    file: 08_unsplash-image-1cqIcrWFQBI.jpg

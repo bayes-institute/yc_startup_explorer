@@ -1,0 +1,41 @@
+slug: svbtle
+name: Svbtle
+website: https://svbtle.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 4
+pages_failed: 0
+images_downloaded: 3
+skipped: null
+error: null
+pages:
+  - url: https://svbtle.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://svbtle.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 3
+  - url: https://svbtle.com/feed
+    route: /feed
+    file: feed.md
+    status: success
+    images_saved: 0
+  - url: https://svbtle.com/promise
+    route: /promise
+    file: promise.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://lightning.svbtle.com/cargo/legible/dashboard-image-b53109059c9d129a3ab9fafe39101d4aef487b6d73f9c9eceed7c549a971c9ee.png
+    file: 01_dashboard-image-b53109059c9d129a3ab9.png
+  - url: >-
+      https://lightning.svbtle.com/cargo/legible/editor-image-935480ddec40da3bc60065c9cca27eae79e7b62e459048234fa82b954c2403fa.png
+    file: 02_editor-image-935480ddec40da3bc60065c.png
+  - url: >-
+      https://lightning.svbtle.com/cargo/legible/blog-image-a2d29f178d735882d5a55a545bffe31acfe4ba58ba9d1208c8713e1fa6755f5e.png
+    file: 03_blog-image-a2d29f178d735882d5a55a545.png

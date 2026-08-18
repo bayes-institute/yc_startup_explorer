@@ -1,0 +1,42 @@
+slug: optifye-ai
+name: Optifye.ai
+website: https://www.optifye.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.optifye.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.optifye.ai/case-studies
+    route: /case-studies
+    file: case-studies.md
+    status: success
+    images_saved: 0
+  - url: https://www.optifye.ai/book-a-demo
+    route: /book-a-demo
+    file: book-a-demo.md
+    status: success
+    images_saved: 0
+  - url: https://www.optifye.ai/resources/how-vega-auto-boosted-line-efficienc
+    route: /resources/how-vega-auto-boosted-line-efficienc
+    file: resources/how-vega-auto-boosted-line-efficienc.md
+    status: success
+    images_saved: 0
+  - url: https://www.optifye.ai/resources/how-india-s-largest-medical-device-manufacturer-boosted-plant-efficiency-by-36
+    route: /resources/how-india-s-largest-medical-device-manufacturer-boosted-plant-efficiency-by-36
+    file: resources/how-india-s-largest-medical-device-manufacturer-boosted-plant-efficiency-by-36.md
+    status: success
+    images_saved: 0
+  - url: https://www.optifye.ai/resources/neolitezkw
+    route: /resources/neolitezkw
+    file: resources/neolitezkw.md
+    status: success
+    images_saved: 0
+images: []

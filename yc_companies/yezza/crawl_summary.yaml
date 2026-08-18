@@ -1,0 +1,60 @@
+slug: yezza
+name: Yezza
+website: https://yezza.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://yezza.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://yezza.com/clinic-management-system/features
+    route: /clinic-management-system/features
+    file: clinic-management-system/features.md
+    status: success
+    images_saved: 0
+  - url: https://yezza.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://yezza.com/clinic-management-system
+    route: /clinic-management-system
+    file: clinic-management-system.md
+    status: success
+    images_saved: 0
+  - url: https://yezza.com/clinic-management-system/appointments
+    route: /clinic-management-system/appointments
+    file: clinic-management-system/appointments.md
+    status: success
+    images_saved: 0
+  - url: https://yezza.com/clinic-management-system/rewards
+    route: /clinic-management-system/rewards
+    file: clinic-management-system/rewards.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://cdn.prod.website-files.com/6254f60dbd5221cae6934d70/645b6835d1c7c94152274b2a_Logo%20Mediklinik%20Sejahtera%201.png
+    file: 01_645b6835d1c7c94152274b2a_Logo_20Medi.png
+  - url: >-
+      https://cdn.prod.website-files.com/6254f60dbd5221cae6934d70/640fdf6f3f4bfb6443ea1354_Main%20page%20customer%20database.png
+    file: 02_640fdf6f3f4bfb6443ea1354_Main_20page.png
+  - url: https://cdn.prod.website-files.com/6254f60dbd5221cae6934d70/640fdf726084e3090544be5a_Main%20page%20store.png
+    file: 03_640fdf726084e3090544be5a_Main_20page.png
+  - url: https://cdn.prod.website-files.com/6254f60dbd5221cae6934d70/640fdf6f8b52075fe3f816fb_Main%20page%20marketing.png
+    file: 04_640fdf6f8b52075fe3f816fb_Main_20page.png
+  - url: https://cdn.prod.website-files.com/6254f60dbd5221cae6934d70/640fdf6f6e869f48466bc491_Main%20page%20shipment.png
+    file: 05_640fdf6f6e869f48466bc491_Main_20page.png
+  - url: https://cdn.prod.website-files.com/6254f60dbd5221cae6934d70/640fdf72ac6ee36fa62e4f89_Main%20page%20payment.png
+    file: 06_640fdf72ac6ee36fa62e4f89_Main_20page.png
+  - url: https://cdn.prod.website-files.com/6254f60dbd5221cae6934d70/645b650d8c124f4f66142941_LOGO_ARBA_TRAVEL.png
+    file: 07_645b650d8c124f4f66142941_LOGO_ARBA_T.png
+  - url: https://cdn.prod.website-files.com/6254f60dbd5221cae6934d70/63cf7cfbf8b7c103c07b2edc_tulisan-shj-2.png
+    file: 08_63cf7cfbf8b7c103c07b2edc_tulisan-shj.png

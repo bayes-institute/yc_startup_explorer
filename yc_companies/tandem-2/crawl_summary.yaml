@@ -1,0 +1,58 @@
+slug: tandem-2
+name: Tandem
+website: https://tandemspace.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://tandemspace.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://tandemspace.com/tour-list
+    route: /tour-list
+    file: tour-list.md
+    status: success
+    images_saved: 0
+  - url: https://tandemspace.com/how-to-lease-office-space
+    route: /how-to-lease-office-space
+    file: how-to-lease-office-space.md
+    status: success
+    images_saved: 0
+  - url: https://tandemspace.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://tandemspace.com/faq
+    route: /faq
+    file: faq.md
+    status: success
+    images_saved: 0
+  - url: https://tandemspace.com/offices/boston
+    status: failed
+    error: |-
+      page.evaluate: TypeError: Cannot read properties of undefined (reading 'trim')
+          at eval (eval at 
+images:
+  - url: https://tandemspace.com/home-page/hero-glow.svg?dpl=dpl_5D8hBE8DdnU1Ytu39SnXhhLqxtYS
+    file: 01_hero-glow.svg
+  - url: https://tandemspace.com/customer-logos/This-American-Life.svg
+    file: 02_This-American-Life.svg
+  - url: https://tandemspace.com/customer-logos/This-American-Life.svg
+    file: 03_This-American-Life.svg
+  - url: https://tandemspace.com/customer-logos/This-American-Life.svg
+    file: 04_This-American-Life.svg
+  - url: https://tandemspace.com/customer-logos/This-American-Life.svg
+    file: 05_This-American-Life.svg
+  - url: https://tandemspace.com/customer-logos/Apollo-GraphQL.svg
+    file: 06_Apollo-GraphQL.svg
+  - url: https://tandemspace.com/customer-logos/Apollo-GraphQL.svg
+    file: 07_Apollo-GraphQL.svg
+  - url: https://tandemspace.com/customer-logos/Apollo-GraphQL.svg
+    file: 08_Apollo-GraphQL.svg

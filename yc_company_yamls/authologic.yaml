@@ -1,0 +1,68 @@
+slug: authologic
+name: Authologic
+url: https://www.ycombinator.com/companies/authologic
+tagline: Stripe for online identity verification
+description: Authologic is an orchestration and aggregation layer for local KYC & AML methods. We allow businesses to check the identity of their clients online using video/biometrics, banking data, and government issued digital IDs. Our API  allows a flexible definition of verification scenarios based on the risk profile of the client or risk involved in the given process.
+batch: W21
+batch_name: Winter 2021
+status: Active
+year_founded: 2020
+team_size: 33
+location: Warsaw, Poland
+city: Warsaw
+country: PL
+industries: null
+market_industries:
+  primary: Financial Services
+  secondary: null
+  segment:
+    l1: Financial Infrastructure & Developer Tools
+    l2: Identity, KYC/AML & Compliance
+    confidence: 0.95
+    rationale: Authologic is an orchestration layer for KYC and AML verification methods — biometrics, banking data, and government IDs — described as 'Stripe for identity verification.' It is a textbook KYC/AML compliance infrastructure API.
+tags: null
+links:
+  website: https://authologic.com
+  linkedin: https://www.linkedin.com/company/authologic
+  twitter: null
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Jarek Sygitowicz
+    role: Founder
+    bio: |-
+      Previously co-founder of ZenCard, acquired by the largest bank in Central Eastern Europe.
+      Currently co-founder of Authologic responsible for client relations, design, and UX.
+    twitter: https://twitter.com/jareksyg
+    linkedin: https://www.linkedin.com/in/sygitowicz/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/3b7f3ef586c121faa7d05975c566929c919e9df8.jpg
+  - name: Krzysztof Klimczak
+    role: Founder
+    bio: |-
+      2020-now - Co-founder and CEO of Authologic - the stripe for online identity verification.
+      2013-2020 - Co-founder and CEO of ZenCard - Polish deep fin-tech startup that was sold in 2017 to the biggest Polish bank.
+      2006-2013 - COO, Board Member, of the Toyota Financial Services in Poland. Responsible for IT & Operation including AML.
+      1995-2006 - IT Specialist, Head of IT Exploitation, Deputy CIO at Societe Generale in Poland. Member of the world wide skill team of Societe Generale.
+    twitter: https://twitter.com/krzysztklimczak
+    linkedin: https://www.linkedin.com/in/krzysztofklimczak/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4d00c07198d294032d22931ff2fb596050526cd0.jpg
+  - name: Marek Rogoziński
+    role: Founder
+    bio: |-
+      Co-founder and CTO of Authologic - Stripe for online identity verification.
+      Previously co-founder of ZenCard, whitch lets you use your regular payment card as  loyalty program identifier.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/marek-rogozinski/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2f32017916e39513cad948c1b53a7d60c6a7a34c.jpg
+news:
+  - title: Authologic raises $8.2M for unified e-ID verification platform - Tech.eu
+    url: https://tech.eu/2024/10/22/unified-e-id-verification-platform/
+    date: Oct 22, 2024
+launches: []
+job_postings_count: 2
+meta:
+  company_id: 23531
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/c3450b6c428a44cabbdb63fad99fdd8860317192.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

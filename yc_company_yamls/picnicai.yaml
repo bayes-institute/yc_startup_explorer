@@ -1,0 +1,61 @@
+slug: picnicai
+name: PicnicAI
+url: https://www.ycombinator.com/companies/picnicai
+tagline: Intelligence to accelerate human health.
+description: PicnicAI deploys AI into the real-world complexity of care delivery and clinical research. PicnicHealth helps patients navigate fragmented care with AI-powered tools backed by a clinical team, giving them a unified view of their health across all their doctors. PicnicResearch makes clinical research faster, cheaper, and more reliable, using AI agents and direct patient relationships to change the economics of drug development so that more treatments reach the patients who need them.
+batch: S14
+batch_name: Summer 2014
+status: Active
+year_founded: 2014
+team_size: 100
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Machine Learning
+  - Health Tech
+  - Digital Health
+  - Healthcare
+  - NLP
+market_industries:
+  primary: AI
+  secondary: Healthcare
+  segment:
+    l1: Vertical Intelligence
+    l2: Healthcare Delivery
+    l3: Clinical Care, Diagnostics & Documentation
+    confidence: 0.65
+    adjacent: Vertical Intelligence > Life Sciences > Labs, Trials & Biomanufacturing
+    rationale: 'PicnicAI spans two products: PicnicHealth (AI tools helping patients navigate fragmented care across doctors) and PicnicResearch (AI agents for clinical research). The patient-navigation product is the named flagship and sits within clinical care delivery, though the research arm has a life-sciences adjacency.'
+tags: null
+links:
+  website: https://picnic.ai
+  linkedin: https://www.linkedin.com/company/picnicai/
+  twitter: https://twitter.com/picnic_ai
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/picnichealth
+  github: https://github.com/picnichealth
+founders:
+  - name: Noga Leviner
+    role: Founder/CEO
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/nogaleviner
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ee0bd70e8ce49124434de648ef13c3eaf8a51901.jpg
+  - name: Troy Astorino
+    role: Founder/CTO
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/troyastorino
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/db7652fc0e44bc01857de89e09d671c1de9d48fc.jpg
+news:
+  - title: PicnicHealth feasts on $60M funding round to grow its patient data programs
+    url: https://www.fiercebiotech.com/medtech/picnichealth-feasts-60m-funding-round-grow-its-patient-data-programs
+    date: Jun 27, 2022
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 695
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/dbf45bc323953c8df6c8183d0e549e723e5e1a71.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

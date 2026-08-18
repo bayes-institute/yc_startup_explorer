@@ -1,0 +1,56 @@
+slug: outlit
+name: Outlit
+website: https://outlit.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://outlit.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.outlit.ai/#features
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.outlit.ai/enterprise
+    route: /enterprise
+    file: enterprise.md
+    status: success
+    images_saved: 0
+  - url: https://www.outlit.ai/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://www.outlit.ai/blog/how-to-automate-customer-success-with-claude-code
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.outlit.ai/blog/how"
+  - url: https://www.outlit.ai/blog/what-is-customer-context-infrastructure
+    route: /blog/what-is-customer-context-infrastructure
+    file: blog/what-is-customer-context-infrastructure.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.outlit.ai/images/logos/integrations/fireflies.webp?dpl=dpl_BFKcvYnfWGRQUEyb6tUq82TW4iGV
+    file: 01_fireflies.webp
+  - url: https://www.outlit.ai/images/logos/integrations/fireflies.webp?dpl=dpl_BFKcvYnfWGRQUEyb6tUq82TW4iGV
+    file: 02_fireflies.webp
+  - url: https://www.outlit.ai/images/logos/integrations/fireflies.webp?dpl=dpl_BFKcvYnfWGRQUEyb6tUq82TW4iGV
+    file: 03_fireflies.webp
+  - url: https://www.outlit.ai/images/logos/integrations/fireflies.webp?dpl=dpl_BFKcvYnfWGRQUEyb6tUq82TW4iGV
+    file: 04_fireflies.webp
+  - url: https://www.outlit.ai/images/logos/integrations/fireflies.webp?dpl=dpl_BFKcvYnfWGRQUEyb6tUq82TW4iGV
+    file: 05_fireflies.webp
+  - url: https://www.outlit.ai/images/logos/integrations/posthog.png?dpl=dpl_BFKcvYnfWGRQUEyb6tUq82TW4iGV
+    file: 06_posthog.png
+  - url: https://www.outlit.ai/images/logos/integrations/posthog.png?dpl=dpl_BFKcvYnfWGRQUEyb6tUq82TW4iGV
+    file: 07_posthog.png
+  - url: https://www.outlit.ai/images/logos/integrations/posthog.png?dpl=dpl_BFKcvYnfWGRQUEyb6tUq82TW4iGV
+    file: 08_posthog.png

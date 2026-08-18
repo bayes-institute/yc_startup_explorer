@@ -1,0 +1,57 @@
+slug: ahazou
+name: Ahazou
+website: https://ahazou.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://ahazou.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: http://descubra.ahazou.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://blog.ahazou.com/
+    status: failed
+    error: "page.goto: net::ERR_CONNECTION_TIMED_OUT at https://blog.ahazou.com/\nCall log:\n\e[2m  - navigating to"
+  - url: http://meajuda.ahazou.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://descubra.ahazou.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://ahazou.com/quem-somos/
+    route: /quem-somos/
+    file: quem-somos.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://ahazou.com/static/ahazou-modal-baixe-gratis@3_11zon-7ad66373fffb17fff38fd2da329e56c2.webp
+    file: 01_ahazou-modal-baixe-gratis_3_11zon-7a.webp
+  - url: https://ahazou.com/static/main-banner_pink_27_11zon-f60e218fac4a6d71d07075936de75f21.webp
+    file: 02_main-banner_pink_27_11zon-f60e218fac.webp
+  - url: >-
+      https://ahazou.com/static/main-banner_photos-right_3x-f2a1c1883c4cd8320c8b4e58673b5f64_resized-5293830dcbd58f7edcce6ae0133fdf96.webp
+    file: 03_main-banner_photos-right_3x-f2a1c188.webp
+  - url: https://ahazou.com/static/illus_funciona_2_3x_resized-deaf43f26e4b0c7569bd9f008ec202bc.webp
+    file: 04_illus_funciona_2_3x_resized-deaf43f2.webp
+  - url: https://ahazou.com/static/main-banner_photos-left_32_11zon-d37dc9754483c47ffbd30b17d2001e4d.webp
+    file: 05_main-banner_photos-left_32_11zon-d37.webp
+  - url: https://ahazou.com/static/illus_funciona_3_3x_resized-e11b85b353e90a23e9555e05ad723977.webp
+    file: 06_illus_funciona_3_3x_resized-e11b85b3.webp
+  - url: https://ahazou.com/static/main-banner_pinkblue_24_11zon-f21b735eea23a47117b1a6d94b7f3770.webp
+    file: 07_main-banner_pinkblue_24_11zon-f21b73.webp
+  - url: https://ahazou.com/static/depoimento%201-f798edacab8dd3b6bff205baf47b2d8a.svg
+    file: 08_depoimento_201-f798edacab8dd3b6bff20.svg

@@ -1,0 +1,65 @@
+slug: ellipsis
+name: Ellipsis
+url: https://www.ycombinator.com/companies/ellipsis
+tagline: Cloud platform for coding agents
+description: "Ellipsis is a cloud platform that allows engineering teams to deploy fleets of coding agents. Each agent gets an isolated sandbox, scoped permissions, and hard budget caps. Full observability included. Get started with a $100 credit at www.ellipsis.dev.\r\n\r\nYou can deploy agents for feature development, code review, and workflow automation. Creating an agent is simple: simply commit a YAML file to Github. Spawn agents from Github/Linear/Slack/etc., or via a REST API or our CLI. \r\n\r\nOrganizations get full observability and governance of their cloud coding agents.  Agent session logs are downloadable so companies own their own data.\r\n\r\nFull documentation: https://www.ellipsis.dev/docs"
+batch: W24
+batch_name: Winter 2024
+status: Active
+year_founded: 2023
+team_size: 2
+location: New York City, NY
+city: New York City
+country: US
+industries:
+  - Artificial Intelligence
+  - Developer Tools
+  - Machine Learning
+  - AI
+market_industries:
+  primary: AI
+  secondary: null
+  segment:
+    l1: Horizontal Work
+    l2: Software Engineering & IT
+    l3: Coding, Build & Documentation
+    confidence: 0.75
+    adjacent: Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration
+    rationale: Ellipsis is a cloud platform for engineering teams to deploy fleets of coding agents that complete tasks autonomously. The buyer is an engineering team and the primary value is software development acceleration, though it operates at the agent orchestration layer.
+tags: null
+links:
+  website: https://ellipsis.dev
+  linkedin: https://www.linkedin.com/company/ellipsis-dev/
+  twitter: https://twitter.com/ellipsis_dev
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/bitbuilder-91a2
+  github: https://github.com/ellipsis-dev
+founders:
+  - name: Hunter Brooks
+    role: Co-founder & CEO
+    bio: |-
+      Building the cloud platform for coding agents.
+
+      Previously, I created a code generation product that dynamically created programming challenges used in technical interviews. I've worked as an ML Engineer at AWS and Amazon Ads, in addition to filling various engineering roles at companies like Brigit and Capital One.
+
+      Before that, I published in the field of Astrophysics.
+    twitter: https://twitter.com/hunterfromnyc
+    linkedin: https://linkedin.com/in/seanhunterbrooks
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/717c6b351e12433dc0220a43bc4f5478573447ef.jpg
+news:
+  - title: AI Coding Startups That Have Raised the Most From VCs Like A16z - Business Insider
+    url: https://www.businessinsider.com/ai-code-startups-that-have-raised-the-most-vcs-a16z-2024-10#ellipsis-raised-a-2-million-seed-round-in-april-2024-as-part-of-y-combinators-w24-batch-12
+    date: Oct 13, 2024
+  - title: Ellipsis raises a $2M Seed Round - Ellipsis.dev | Automated code reviews
+    url: https://www.ellipsis.dev/blog/ellipsis-raises-a-2m-seed-round?utm_source=ycseedround
+    date: Jun 19, 2024
+launches:
+  - title: '🤖 Ellipsis: Automated code reviews & bug fixes'
+    url: https://www.ycombinator.com/launches/KW7-ellipsis-automated-code-reviews-bug-fixes
+    date: null
+job_postings_count: 1
+meta:
+  company_id: 29365
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/1fa4719de38384c762164e3dcd13cfaa014c5ba3.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

@@ -1,0 +1,58 @@
+slug: anara
+name: Anara
+website: https://anara.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://anara.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 6
+  - url: https://anara.com/product
+    route: /product
+    file: product.md
+    status: success
+    images_saved: 0
+  - url: https://anara.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 2
+  - url: https://anara.com/security
+    route: /security
+    file: security.md
+    status: success
+    images_saved: 0
+  - url: https://anara.com/faqs
+    route: /faqs
+    file: faqs.md
+    status: success
+    images_saved: 0
+  - url: https://anara.com/updates
+    route: /updates
+    file: updates.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://static.anara.com/images/logos/mit-logo-2.svg?v=2b394f77f8bc
+    file: 01_mit-logo-2.svg
+  - url: https://static.anara.com/images/logos/bw/biogen.svg?v=2b394f77f8bc
+    file: 02_biogen.svg
+  - url: https://static.anara.com/images/landing/logos/gsk-logo.svg?v=2b394f77f8bc
+    file: 03_gsk-logo.svg
+  - url: https://static.anara.com/images/landing/logos/kaiser-permanente-logo.svg?v=2b394f77f8bc
+    file: 04_kaiser-permanente-logo.svg
+  - url: https://static.anara.com/images/logos/bw/cambridge.svg?v=2b394f77f8bc
+    file: 05_cambridge.svg
+  - url: https://static.anara.com/images/landing/logos/caltech-logo.svg?v=2b394f77f8bc
+    file: 06_caltech-logo.svg
+  - url: https://static.anara.com/images/logos/mit-logo-2.svg?v=2b394f77f8bc
+    file: 07_mit-logo-2.svg
+  - url: https://static.anara.com/images/logos/bw/biogen.svg?v=2b394f77f8bc
+    file: 08_biogen.svg

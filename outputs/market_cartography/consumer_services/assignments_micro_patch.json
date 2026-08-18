@@ -1,0 +1,29 @@
+[
+  {
+    "slug": "parse",
+    "l1": "Professional Networks, Commerce & Lifestyle",
+    "l2": "Personal Productivity & Organization Tools",
+    "l3": null,
+    "confidence": 0.15,
+    "adjacent": null,
+    "rationale": "Parse is fundamentally B2B developer infrastructure (cloud SDKs, databases, push notifications). Taxonomy notes this miscategorization; best approximation maps to productivity tools since it manages developer data organization, though it does not belong in Consumer Services."
+  },
+  {
+    "slug": "prism-labs",
+    "l1": "Professional Networks, Commerce & Lifestyle",
+    "l2": "Social Analytics & Brand Intelligence",
+    "l3": null,
+    "confidence": 0.20,
+    "adjacent": null,
+    "rationale": "Prism Labs is a B2B developer analytics platform. Closest taxonomy fit is social/brand analytics, though this is developer-focused infrastructure misclassified as consumer. Taxonomy taxonomy explicitly identifies this category error."
+  },
+  {
+    "slug": "snapboard",
+    "l1": "Professional Networks, Commerce & Lifestyle",
+    "l2": "Social Analytics & Brand Intelligence",
+    "l3": null,
+    "confidence": 0.20,
+    "adjacent": null,
+    "rationale": "Snapboard is a B2B business analytics and measurement platform ('keep track and measure everything in your business'). Mapped to brand analytics as closest taxonomy fit, though it is enterprise software, not direct consumer service."
+  }
+]

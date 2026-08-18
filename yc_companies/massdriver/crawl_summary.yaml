@@ -1,0 +1,71 @@
+slug: massdriver
+name: Massdriver
+website: https://massdriver.cloud
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 7
+pages_failed: 0
+images_downloaded: 8
+error: null
+pages:
+  - url: https://massdriver.cloud
+    route: /
+    file: index.md
+    status: success
+    images: 8
+  - url: >-
+      https://www.massdriver.cloud/case-studies/how-amd-global-telemedicine-reduced-software-release-effort-by-89-with-massdriver
+    route: /case-studies/how-amd-global-telemedicine-reduced-software-release-effort-by-89-with-massdriver
+    file: case-studies/how-amd-global-telemedicine-reduced-software-release-effort-by-89-with-massdriver.md
+    status: success
+    images: 0
+  - url: https://www.massdriver.cloud/case-studies/how-revv-scaled-seamlessly-with-massdriver
+    route: /case-studies/how-revv-scaled-seamlessly-with-massdriver
+    file: case-studies/how-revv-scaled-seamlessly-with-massdriver.md
+    status: success
+    images: 0
+  - url: https://www.massdriver.cloud/solutions/internal-developer-platform
+    route: /solutions/internal-developer-platform
+    file: solutions/internal-developer-platform.md
+    status: success
+    images: 0
+  - url: https://www.massdriver.cloud/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images: 0
+  - url: https://www.massdriver.cloud/demo#schedule-a-consultation
+    route: /demo
+    file: demo.md
+    status: success
+    images: 0
+  - url: https://www.massdriver.cloud/faq
+    route: /faq
+    file: faq.md
+    status: success
+    images: 0
+images:
+  - url: https://www.massdriver.cloud/assets/logo-aws.png
+    file: 01_logo-aws.png
+    alt: AWS
+  - url: https://www.massdriver.cloud/assets/logo-azure.png
+    file: 02_logo-azure.png
+    alt: Azure
+  - url: https://www.massdriver.cloud/assets/logo-kubernetes.png
+    file: 03_logo-kubernetes.png
+    alt: Kubernetes
+  - url: https://www.massdriver.cloud/assets/logo-opentofu.png
+    file: 04_logo-opentofu.png
+    alt: OpenTofu
+  - url: https://www.massdriver.cloud/assets/logo-terraform.png
+    file: 05_logo-terraform.png
+    alt: Terraform
+  - url: https://www.massdriver.cloud/assets/logo-helm.png
+    file: 06_logo-helm.png
+    alt: Helm
+  - url: https://www.massdriver.cloud/assets/logo-checkov.png
+    file: 07_logo-checkov.png
+    alt: Checkov
+  - url: https://www.massdriver.cloud/assets/logo-open-policy-agent.png
+    file: 08_logo-open-policy-agent.png
+    alt: OPA

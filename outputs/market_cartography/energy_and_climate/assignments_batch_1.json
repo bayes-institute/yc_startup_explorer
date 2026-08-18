@@ -1,0 +1,281 @@
+[
+  {
+    "slug": "prometheus",
+    "l1": "Clean Energy Generation & Storage",
+    "l2": "Alternative Power Systems & Electrofuels",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": "Carbon Removal & Sequestration > Direct Air Capture",
+    "rationale": "Creates electrofuels from CO2, water, and renewable electricity. While capturing CO2, the primary product is fuel—making it a clean energy generation company rather than carbon removal."
+  },
+  {
+    "slug": "raptor-maps",
+    "l1": "Renewable Energy Deployment & Operations",
+    "l2": "Renewable Asset Management Software",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "SaaS for managing solar asset lifecycle across 200M+ panels globally. Clear fit in deployment operations, not hardware invention."
+  },
+  {
+    "slug": "reach",
+    "l1": "Clean Energy Generation & Storage",
+    "l2": "Alternative Power Systems & Electrofuels",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Grid Intelligence & Energy Systems > Energy Infrastructure",
+    "rationale": "Long-range wireless power networks for distributed energy. Fits alternative systems as unconventional delivery mechanism, though borderline with grid infrastructure."
+  },
+  {
+    "slug": "rebellyous-foods",
+    "l1": "Alternative Protein & Sustainable Food",
+    "l2": "Plant-Based & Alt-Protein Products",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Plant-based meat manufacturing at scale with novel production equipment. Core business is alternative protein consumer products."
+  },
+  {
+    "slug": "releaf-earth",
+    "l1": "Carbon Removal & Sequestration",
+    "l2": "Nature-Based & Biochar Carbon Removal",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Produces biochar from agricultural waste for durable CO2 sequestration. Direct fit in nature-based removal with verified tonnes."
+  },
+  {
+    "slug": "remora",
+    "l1": "Carbon Removal & Sequestration",
+    "l2": "Point-Source Carbon Capture",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Electrification of Transport > Fleet & Battery Intelligence",
+    "rationale": "Retrofits capture CO2 from vehicle exhaust. Primary value is CO2 removal, not transport innovation, despite transport sector connection."
+  },
+  {
+    "slug": "rise-reforming",
+    "l1": "Sustainable Materials & Industrial Biotech",
+    "l2": "Bio-based Chemicals & Industrial Processes",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Converts biogas to chemicals via modular processes. Core offering is sustainable alternative to fossil-derived industrial chemicals."
+  },
+  {
+    "slug": "runkit",
+    "l1": null,
+    "l2": null,
+    "l3": null,
+    "confidence": 0.0,
+    "adjacent": null,
+    "rationale": "Out of scope: JavaScript notebook tool for prototyping, not energy or climate technology. Likely corpus misclassification."
+  },
+  {
+    "slug": "ruuf",
+    "l1": "Renewable Energy Deployment & Operations",
+    "l2": "Solar Access & Distributed Energy Services",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "No-money-down solar installation and financing in Latin America. Classic residential solar-as-a-service deployment model."
+  },
+  {
+    "slug": "seabound",
+    "l1": "Carbon Removal & Sequestration",
+    "l2": "Point-Source Carbon Capture",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": "Electrification of Transport > Clean Maritime",
+    "rationale": "Retrofits existing ships to capture exhaust CO2 with 95% reduction. Point-source capture applied to maritime; output is verified CO2 removal."
+  },
+  {
+    "slug": "sinai",
+    "l1": "Carbon Measurement, Markets & Compliance",
+    "l2": "Enterprise Carbon Accounting",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "SaaS for carbon pricing, tax management, and cost-effective emissions reduction planning. Core is measurement and decision support, not removal."
+  },
+  {
+    "slug": "solarmente",
+    "l1": "Renewable Energy Deployment & Operations",
+    "l2": "Solar Access & Distributed Energy Services",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Zero-upfront solar, storage, and heat pump installations for homes in Southern Europe. Deployment and financing for residential customers."
+  },
+  {
+    "slug": "solugen",
+    "l1": "Sustainable Materials & Industrial Biotech",
+    "l2": "Bio-based Chemicals & Industrial Processes",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Enzyme and catalyst platform for bio-based and carbon-negative chemicals. Direct replacement for fossil-derived industrial chemistry."
+  },
+  {
+    "slug": "soylent",
+    "l1": "Alternative Protein & Sustainable Food",
+    "l2": "Sustainable Agriculture & Novel Food Systems",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": null,
+    "rationale": "Complete nutrition product with resource-efficient production. Borderline: emphasis is on efficiency and novel systems rather than protein alternatives."
+  },
+  {
+    "slug": "sparkles",
+    "l1": null,
+    "l2": null,
+    "l3": null,
+    "confidence": 0.0,
+    "adjacent": null,
+    "rationale": "Out of scope: developer productivity tool for GitHub PRs, not energy or climate technology. Corpus misclassification."
+  },
+  {
+    "slug": "spero-foods",
+    "l1": "Alternative Protein & Sustainable Food",
+    "l2": "Plant-Based & Alt-Protein Products",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Plant-based dairy products with novel process engineering. Direct competitor in alternative dairy market."
+  },
+  {
+    "slug": "stralis-aircraft",
+    "l1": "Electrification of Transport",
+    "l2": "Electric & Hydrogen Aviation",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Hydrogen-electric aircraft for commercial aviation with 800km range. Direct fit in aviation segment with zero-emission propulsion."
+  },
+  {
+    "slug": "subimage",
+    "l1": null,
+    "l2": null,
+    "l3": null,
+    "confidence": 0.0,
+    "adjacent": null,
+    "rationale": "Out of scope: security infrastructure visualization tool, not energy or climate technology. Corpus misclassification."
+  },
+  {
+    "slug": "sunfarmer",
+    "l1": "Renewable Energy Deployment & Operations",
+    "l2": "Solar Access & Distributed Energy Services",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Off-grid solar systems for hospitals, schools, and businesses in developing countries. Deployment and financing for distributed renewable access."
+  },
+  {
+    "slug": "sunfolding",
+    "l1": "Renewable Energy Deployment & Operations",
+    "l2": "Solar Construction Technology",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Clean Energy Generation & Storage > Renewable Energy Hardware",
+    "rationale": "Advanced solar tracker hardware for farm efficiency and deployment. Fits deployment construction automation; borderline with hardware generation."
+  },
+  {
+    "slug": "unravel-carbon",
+    "l1": "Carbon Measurement, Markets & Compliance",
+    "l2": "Enterprise Carbon Accounting",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "AI/ML platform for supply-chain carbon data and sustainability reporting across 48+ countries. Measurement and tracking for enterprises."
+  },
+  {
+    "slug": "validere",
+    "l1": "Carbon Measurement, Markets & Compliance",
+    "l2": "Enterprise Carbon Accounting",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "MRV (measurement, reporting, verification) SaaS for energy companies to understand operations and carbon pathways. Measurement and decision-support."
+  },
+  {
+    "slug": "valo",
+    "l1": "Electrification of Transport",
+    "l2": "Clean Maritime",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Hydrofoil systems for boats reducing energy consumption by 15x. Maritime transport decarbonization through efficiency innovations."
+  },
+  {
+    "slug": "valor-water-analytics",
+    "l1": "Water & Environmental Remediation",
+    "l2": "Water Technology & Access",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "SaaS analytics platform for water utilities to detect waste and improve efficiency. Water conservation and operational management technology."
+  },
+  {
+    "slug": "vista-power",
+    "l1": "Renewable Energy Deployment & Operations",
+    "l2": "Solar Access & Distributed Energy Services",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Solar and battery deployment, financing, and management for commercial properties at zero upfront. Full-stack deployment service."
+  },
+  {
+    "slug": "wand-solar",
+    "l1": "Renewable Energy Deployment & Operations",
+    "l2": "Solar Access & Distributed Energy Services",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Solar deployment and tenant energy sales model for rental properties. Distributed solar with novel tenant-landlord revenue sharing."
+  },
+  {
+    "slug": "waterfx",
+    "l1": "Water & Environmental Remediation",
+    "l2": "Water Technology & Access",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Solar-powered desalination for fresh water production in water-scarce regions. Technology for sustainable water access."
+  },
+  {
+    "slug": "wattvision",
+    "l1": "Grid Intelligence & Energy Systems",
+    "l2": "Energy Data APIs & Infrastructure",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Grid Intelligence & Energy Systems > Grid Monitoring & Smart Metering",
+    "rationale": "Real-time energy consumption monitoring hardware and software. Fits data infrastructure; plausible secondary in smart metering."
+  },
+  {
+    "slug": "wren",
+    "l1": "Carbon Measurement, Markets & Compliance",
+    "l2": "Carbon Markets & Offset Procurement",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Consumer and enterprise carbon offset subscription and procurement. Marketplace connecting buyers with nature, industry, and policy projects."
+  },
+  {
+    "slug": "wright-electric",
+    "l1": "Electrification of Transport",
+    "l2": "Electric & Hydrogen Aviation",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Commercial electric aircraft for 186+ passenger routes (LA-SF, London-Paris). Core offering is aviation decarbonization."
+  },
+  {
+    "slug": "zitara-technologies-inc",
+    "l1": "Electrification of Transport",
+    "l2": "Fleet & Battery Intelligence",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "SaaS for battery health, safety, and lifecycle optimization in EV fleets. Enables fleet electrification economics and reliability."
+  }
+]

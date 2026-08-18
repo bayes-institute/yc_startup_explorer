@@ -1,0 +1,50 @@
+slug: finbar
+name: finbar
+website: https://finbar.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 4
+skipped: null
+error: null
+pages:
+  - url: https://finbar.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 3
+  - url: https://app.finbar.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://docs.finbar.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://docs.finbar.com/overview/introduction
+    route: /overview/introduction
+    file: overview/introduction.md
+    status: success
+    images_saved: 0
+  - url: https://docs.finbar.com/web/introduction
+    route: /web/introduction
+    file: web/introduction.md
+    status: success
+    images_saved: 0
+  - url: https://docs.finbar.com/web/workspace
+    route: /web/workspace
+    file: web/workspace.md
+    status: success
+    images_saved: 1
+images:
+  - url: https://finbar.com/assets/finbar_excel.png
+    file: 01_finbar_excel.png
+  - url: https://finbar.com/assets/finbar_web.png
+    file: 02_finbar_web.png
+  - url: https://finbar.com/assets/YC.svg
+    file: 03_YC.svg
+  - url: https://docs.finbar.com/generated/screenshots/workspace-resize-handle.png
+    file: 04_workspace-resize-handle.png

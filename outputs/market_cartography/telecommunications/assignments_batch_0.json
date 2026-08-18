@@ -1,0 +1,110 @@
+[
+  {
+    "slug": "beep",
+    "l1": "Connectivity Services",
+    "l2": "IoT & Sensor Networks",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Beep makes cellular-connected IoT sensors with 10-year battery life reporting GPS, temperature, and other environmental data. This is the canonical example in the taxonomy for IoT & Sensor Networks."
+  },
+  {
+    "slug": "devyce",
+    "l1": "Business Communications Software",
+    "l2": "Business Voice & Virtual Phone Systems",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Devyce provides business phone numbers in an app with analytics, management, and integrations—exactly matching the Business Voice & Virtual Phone Systems definition with focus on cloud-based virtual PBX."
+  },
+  {
+    "slug": "fluke",
+    "l1": "Connectivity Services",
+    "l2": "Mobile Connectivity & MVNOs",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Fluke is a digital MVNO in Brazil that rents infrastructure from incumbents while offering better customer experience and lower CAC, matching the MVNO archetype with 50% lower CAC."
+  },
+  {
+    "slug": "index-2",
+    "l1": "Network Intelligence & Professional Networks",
+    "l2": null,
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Index maps professional relationships using public and private data to surface warm introductions, sitting outside telecom services—it is purely a relationship-graph analytics platform without connectivity delivery."
+  },
+  {
+    "slug": "necto",
+    "l1": "Connectivity Services",
+    "l2": "ISP Enablement & Infrastructure Tooling",
+    "l3": null,
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "Necto provides all components needed to launch an ISP (ISP starter kit), exactly matching the ISP Enablement & Infrastructure Tooling definition as an enabler rather than an operator."
+  },
+  {
+    "slug": "profig",
+    "l1": "Business Communications Software",
+    "l2": "Business Voice & Virtual Phone Systems",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Profig provides transcriptions, call tracking, voice broadcasting, and CRM integration—core features of a virtual phone system for businesses without owning network infrastructure."
+  },
+  {
+    "slug": "sendblue",
+    "l1": "Business Communications Software",
+    "l2": "Business Messaging Platforms",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Sendblue provides virtual iMessage lines for B2B sales engagement with 70% higher response rates, matching the Business Messaging Platforms archetype focused on iMessage channel."
+  },
+  {
+    "slug": "smobi",
+    "l1": "Business Communications Software",
+    "l2": "Business Messaging Platforms",
+    "l3": null,
+    "confidence": 0.91,
+    "adjacent": null,
+    "rationale": "Smobi is an AI-powered RCS business messaging platform for branded, interactive messages driving sales engagement—matching the Business Messaging Platforms definition with RCS channel focus."
+  },
+  {
+    "slug": "somos",
+    "l1": "Connectivity Services",
+    "l2": "Emerging Market Broadband",
+    "l3": null,
+    "confidence": 0.94,
+    "adjacent": null,
+    "rationale": "Somos uses unlicensed-spectrum radio to deliver fiber-quality broadband (1 Gbps) in urban developing world, matching the Emerging Market Broadband definition with cut-edge unlicensed-spectrum radio technology."
+  },
+  {
+    "slug": "tizeti",
+    "l1": "Connectivity Services",
+    "l2": "Emerging Market Broadband",
+    "l3": null,
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "Tizeti is a fixed broadband ISP in Africa using solar-powered Wi-Fi towers with low CAPEX/OPEX for urban centers, matching the Emerging Market Broadband archetype targeting Africa."
+  },
+  {
+    "slug": "volk-wireless",
+    "l1": "Connectivity Services",
+    "l2": "Mobile Connectivity & MVNOs",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": "Connectivity Services > Emerging Market Broadband",
+    "rationale": "Volk Wireless is described as providing wireless connectivity but has minimal corpus data. Classified as MVNO due to generic 'wireless connectivity' language, though insufficient information creates borderline confidence."
+  },
+  {
+    "slug": "wifi-dabba-inc",
+    "l1": "Connectivity Services",
+    "l2": "Emerging Market Broadband",
+    "l3": null,
+    "confidence": 0.91,
+    "adjacent": null,
+    "rationale": "Wifi Dabba provides decentralized broadband for humans and machines in India at affordable prices, matching Emerging Market Broadband definition focused on underserved urban populations in developing regions."
+  }
+]

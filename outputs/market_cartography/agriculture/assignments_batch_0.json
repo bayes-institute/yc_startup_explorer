@@ -1,0 +1,191 @@
+[
+  {
+    "slug": "beanstalk",
+    "l1": "Controlled Environment Agriculture (CEA)",
+    "l2": "Vertical Farm Operations",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": "Farm Automation & Robotics > Autonomous Field Vehicles & Tractor Guidance",
+    "rationale": "Beanstalk is a vertically stacked, robotically managed indoor farm producing salad, spinach, basil, and other crops. Fits squarely into the vertical farm operations segment."
+  },
+  {
+    "slug": "bear-flag-robotics",
+    "l1": "Farm Automation & Robotics",
+    "l2": "Autonomous Field Vehicles & Tractor Guidance",
+    "l3": null,
+    "confidence": 0.98,
+    "adjacent": null,
+    "rationale": "Develops autonomous driving technology for farm tractors to automate field operations and address labor shortages. Clear fit for autonomous tractor guidance."
+  },
+  {
+    "slug": "boost-biomes",
+    "l1": "Alternative Proteins & Novel Food Ingredients",
+    "l2": "Insect & Biological Protein Production",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": "Precision Agriculture & Farm Intelligence > IoT Sensing & Field Monitoring",
+    "rationale": "Limited data available (no description), but name suggests biological systems for protein production. Classified under biological protein production, though could span crop health solutions."
+  },
+  {
+    "slug": "california-dreamin",
+    "l1": "Agricultural Finance, Markets & Distribution",
+    "l2": "Specialty Crop Commercialization",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Consumer-facing brand built on cannabis (a specialty crop with nascent legal markets). Focuses on brand-building and regulatory navigation in a newly legalized category."
+  },
+  {
+    "slug": "edyn",
+    "l1": "Precision Agriculture & Farm Intelligence",
+    "l2": "IoT Sensing & Field Monitoring",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Smart garden system with in-soil sensors monitoring weather, soil conditions, and plant health. Provides real-time data and alerts to optimize plant growth—core IoT sensing offering."
+  },
+  {
+    "slug": "entocycle",
+    "l1": "Alternative Proteins & Novel Food Ingredients",
+    "l2": "Insect & Biological Protein Production",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Develops automated insect farming (vertical farming of insects) to produce protein for animal feed. Fits the insect protein production segment."
+  },
+  {
+    "slug": "farmlogs",
+    "l1": "Precision Agriculture & Farm Intelligence",
+    "l2": "Farm Management Software (FMS)",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Cloud platform aggregating field logs, inputs, and financials to help farmers operate more profitably. Classic farm management software offering."
+  },
+  {
+    "slug": "governgpt",
+    "l1": null,
+    "l2": null,
+    "l3": null,
+    "confidence": 0.0,
+    "adjacent": null,
+    "rationale": "GovernGPT is an AI platform for institutional investor diligence (RFPs) targeting asset managers. Has no agricultural product or customer base; excluded per taxonomy note."
+  },
+  {
+    "slug": "instacrops",
+    "l1": "Precision Agriculture & Farm Intelligence",
+    "l2": "IoT Sensing & Field Monitoring",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Dashboard providing farmers with IoT sensors, satellite, and drone data to analyze farm health and increase yield. Combines in-field sensing with remote sensing analytics."
+  },
+  {
+    "slug": "milkrun",
+    "l1": "Agricultural Finance, Markets & Distribution",
+    "l2": "Farm-to-Consumer Distribution",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Direct-to-consumer platform curating and delivering locally sourced farm produce and pasture-raised meat. Bypasses traditional retail and builds farmer relationships."
+  },
+  {
+    "slug": "modular-science",
+    "l1": "Controlled Environment Agriculture (CEA)",
+    "l2": "Modular & Sustainable Growing Platforms",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Controlled Environment Agriculture (CEA) > Vertical Farm Operations",
+    "rationale": "Developing modular/containerized growing infrastructure for sustainable farming with limited description available. Fits modular growing platforms for accessibility and scalability."
+  },
+  {
+    "slug": "octapulse",
+    "l1": "Farm Automation & Robotics",
+    "l2": "AI Vision & Aquaculture Quality Inspection",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Uses AI vision to automate quality inspection in fish hatcheries, replacing manual phenotyping and defect detection. Clear fit for aquaculture quality inspection segment."
+  },
+  {
+    "slug": "offbeast",
+    "l1": "Alternative Proteins & Novel Food Ingredients",
+    "l2": "Plant-Based Meat Alternatives",
+    "l3": null,
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "Makes plant-based steaks with proprietary texturization technology (Cross-Fiber Assembly). Targets consumers wanting animal-product texture without slaughter."
+  },
+  {
+    "slug": "orbillion-bio",
+    "l1": "Alternative Proteins & Novel Food Ingredients",
+    "l2": "Cultivated & Cell-Based Meat/Seafood",
+    "l3": null,
+    "confidence": 0.96,
+    "adjacent": null,
+    "rationale": "Growing cultivated beef from harvested cells using proprietary bioware for cost optimization. Directly fits cultivated meat production."
+  },
+  {
+    "slug": "red-barn-robotics",
+    "l1": "Farm Automation & Robotics",
+    "l2": "Specialized Field Robots",
+    "l3": null,
+    "confidence": 0.91,
+    "adjacent": null,
+    "rationale": "Autonomous robot for precision weeding, eliminating manual labor and chemical herbicides. Purpose-built for a single high-value task on specialty and organic farms."
+  },
+  {
+    "slug": "shiok-meats",
+    "l1": "Alternative Proteins & Novel Food Ingredients",
+    "l2": "Cultivated & Cell-Based Meat/Seafood",
+    "l3": null,
+    "confidence": 0.96,
+    "adjacent": null,
+    "rationale": "Cell-based shrimp/seafood company using cellular agriculture in the laboratory. First cell-based meat company in Singapore/SE Asia."
+  },
+  {
+    "slug": "stem-sugar",
+    "l1": "Alternative Proteins & Novel Food Ingredients",
+    "l2": "Novel Food Ingredients & Agricultural Bioconversion",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Converts agricultural side-streams (plant fiber) into novel sugars with functional properties. Classic agricultural bioconversion for food manufacturers."
+  },
+  {
+    "slug": "terravion",
+    "l1": "Precision Agriculture & Farm Intelligence",
+    "l2": "Remote Sensing & Aerial Imagery",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Provides high-frequency aerial imagery for agriculture, enabling in-season quantitative agronomic decisions. Differentiated by flight frequency, resolution, and cost."
+  },
+  {
+    "slug": "the-good-food-institute",
+    "l1": "Alternative Proteins & Novel Food Ingredients",
+    "l2": "Ecosystem Enablement & Advocacy",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Nonprofit accelerating alternative protein category through open science, policy, and industry coordination. Clear fit for ecosystem enablement and advocacy."
+  },
+  {
+    "slug": "thrive-agric",
+    "l1": "Agricultural Finance, Markets & Distribution",
+    "l2": "Smallholder Finance & Commodity Marketplaces",
+    "l3": null,
+    "confidence": 0.89,
+    "adjacent": null,
+    "rationale": "Marketplace providing bundled services (credit, agronomic advice, inputs, commodity access) to smallholder farmers in Africa. Fits smallholder finance and commodity model."
+  },
+  {
+    "slug": "thrive-agritech",
+    "l1": "Controlled Environment Agriculture (CEA)",
+    "l2": "Horticultural Lighting & Enabling Hardware",
+    "l3": null,
+    "confidence": 0.94,
+    "adjacent": null,
+    "rationale": "Designs and manufactures advanced LED lighting fixtures for indoor agriculture with proprietary photosynthetic spectrum IP. Sold to vertical farms, greenhouses, and cannabis facilities."
+  }
+]

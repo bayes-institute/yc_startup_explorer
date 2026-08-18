@@ -1,0 +1,722 @@
+[
+  {
+    "slug": "preseen",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.70,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Search, Research & Analytics",
+    "rationale": "Preseen builds forecasting agents for global macro events, a product used by financial professionals and investors to make macro-level market decisions. The primary buyer is a finance professional, and the core value is financial intelligence, placing it squarely in Financial Services despite having characteristics of a research tool."
+  },
+  {
+    "slug": "presti-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Retail & E-commerce Operations",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Content, Design & Media Production",
+    "rationale": "Presti AI helps furniture companies create product visuals with AI, replacing expensive photoshoots and CGI workflows specific to retail merchandise. The product is sold into retail/e-commerce operations for catalog imagery, not to generic marketing teams, making it a vertical commerce tool."
+  },
+  {
+    "slug": "pretzel-ai",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.62,
+    "adjacent": "Horizontal Work > Software Engineering & IT > Coding, Build & Documentation",
+    "rationale": "Pretzel AI is an open-source AI tooling project (based on its GitHub presence and developer/open-source tags), targeting developers building AI-powered data science and notebook workflows. With only a tagline and no description available, classification is tentative but the open-source AI developer tooling positioning fits AI App Builders."
+  },
+  {
+    "slug": "primer",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.68,
+    "adjacent": "Horizontal Work > Revenue > Customer Support & Success",
+    "rationale": "Primer is an AI agent that handles live, personalized product walkthroughs to sell, onboard, and support users — the primary use case is automated product demos as a sales motion. While it touches onboarding and support, the lead function is converting prospects through demos."
+  },
+  {
+    "slug": "primitive",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Primitive builds communication infrastructure for fully autonomous agents, directly enabling inter-agent and agent-to-system messaging. This is core enabling-layer infrastructure sold to AI builders constructing agentic systems."
+  },
+  {
+    "slug": "prism",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.75,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Prism offers a single-API-call interface to build and deploy production AI agents, positioning itself as developer infrastructure for agent creation and deployment. The distinction from pure App Builders is the agent-first framing and production deployment focus."
+  },
+  {
+    "slug": "probably-genetic",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Clinical Care, Diagnostics & Documentation",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Probably Genetic's Patient Intelligence Platform is used by clinicians to identify and manage patients with severe genetic diseases, deeply integrating with specialist clinical workflows and rare disease data. The clinical decision-support nature of the platform places it firmly in clinical care and diagnostics."
+  },
+  {
+    "slug": "proception-inc",
+    "l1": "Embodied AI",
+    "l2": "Robotics Platforms",
+    "l3": "General Robotics & Enabling Hardware",
+    "confidence": 0.80,
+    "adjacent": "Embodied AI > Industrial Autonomy > Industrial, Warehouse & Field Robots",
+    "rationale": "Proception builds dexterous manipulation capabilities for humanoid robots, which is a foundational enabling-component of robotics hardware rather than a deployed industrial application. The focus on humanoid dexterity as a platform capability fits General Robotics & Enabling Hardware."
+  },
+  {
+    "slug": "procindex",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.72,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Manufacturing, Quality & Maintenance",
+    "rationale": "ProcIndex automates accounting operations for construction and manufacturing companies, with accounting (AP/AR, job costing) being the core function. While it targets specific industries, the accounting workflow itself is cross-industry enough to classify as Horizontal Work, with the industrial vertical as a secondary fit."
+  },
+  {
+    "slug": "prodigal",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Prodigal builds AI agents specifically for loan servicing and debt collections — highly regulated, industry-specific workflows within lending operations that require specialized financial data and compliance knowledge."
+  },
+  {
+    "slug": "prodigy-research",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.75,
+    "adjacent": "Enabling AI > Models & Training > Foundation & Domain Models",
+    "rationale": "Prodigy Research has trained a foundation model for quantitative finance used in live trading, generating returns for financial market participants. Despite being a model lab, the commercial product is deployed trading intelligence for financial markets, making Financial Services the primary classification; the model-lab angle creates a plausible secondary fit in Enabling AI."
+  },
+  {
+    "slug": "prohostai",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Real Estate, Architecture & Property",
+    "confidence": 0.72,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Restaurants, Hospitality & Travel",
+    "rationale": "ProhostAI is an AI property manager for short-term rental hosts, automating property management workflows on Airbnb and similar platforms. Property management is the core function, placing it in Real Estate & Property, though the hospitality/STR distribution channel creates a meaningful adjacent fit."
+  },
+  {
+    "slug": "projectx",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Browser & Computer-Use Infrastructure",
+    "confidence": 0.80,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "ProjectX builds an agent-native workspace enabling heavy parallel web workflows with multiple simultaneous browser sessions and cursors — this is execution infrastructure allowing AI agents to operate software and navigate the web in parallel, which is the definition of Browser & Computer-Use Infrastructure."
+  },
+  {
+    "slug": "proliferate",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Proliferate is an open-source desktop platform for managing and running fleets of AI agents locally or in the cloud, directly serving developers who build and orchestrate multi-agent systems."
+  },
+  {
+    "slug": "prolific",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Acquisition & Labeling",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Prolific is a platform for collecting high-quality human-powered data at scale using a vetted participant pool — a canonical data acquisition and annotation marketplace used by research teams and AI labs to generate training and evaluation data."
+  },
+  {
+    "slug": "promise",
+    "l1": "Vertical Intelligence",
+    "l2": "Public Sector",
+    "l3": "Government & Public Administration",
+    "confidence": 0.82,
+    "adjacent": "Vertical Intelligence > Financial Services & Insurance > Banking, Lending, Payments & Investing",
+    "rationale": "Promise modernizes payment systems specifically for government agencies, helping them recover revenue while offering residents flexible payment options — a civic-services workflow sold through government procurement channels with public-sector mission requirements."
+  },
+  {
+    "slug": "promoted",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.68,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Retail & E-commerce Operations",
+    "rationale": "Promoted.ai unifies search, native ads, and feed ranking for online marketplaces — primarily an advertising and growth optimization product bought by marketplace and e-commerce teams. The marketplace-specific focus creates a plausible adjacent fit in Retail & E-commerce Operations."
+  },
+  {
+    "slug": "promptarmor",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "AI Security, Safety & Governance",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "PromptArmor focuses on LLM security and compliance, protecting AI systems from prompt injection, adversarial inputs, and policy violations — a clear fit in AI Security, Safety & Governance within the enabling-layer."
+  },
+  {
+    "slug": "promptless",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Meetings, Documents & Collaboration",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Revenue > Customer Support & Success",
+    "rationale": "Promptless is an AI teammate that automatically keeps customer-facing documentation up to date — fundamentally a document creation and management tool for teams, with a secondary connection to customer support since accurate docs reduce support burden."
+  },
+  {
+    "slug": "promptloop",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "PromptLoop helps GTM teams automate account research and B2B data enrichment at scale, turning web scraping and qualitative research into structured sales data — this is core prospect research and CRM enrichment for sales teams."
+  },
+  {
+    "slug": "propaya",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Real Estate, Architecture & Property",
+    "confidence": 0.80,
+    "adjacent": "Horizontal Work > Business Operations > Legal, Compliance & Risk",
+    "rationale": "Propaya uses AI to abstract and analyze commercial leases, delivering clause-cited insights and linked schedules for CRE professionals — the core value is commercial real estate document intelligence requiring deep property-specific knowledge."
+  },
+  {
+    "slug": "propolis",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Testing, Quality & App Security",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Build & Orchestrate > Browser & Computer-Use Infrastructure",
+    "rationale": "Propolis runs swarms of autonomous browser agents to simulate real users and perform QA testing automatically, which is AI-powered software quality assurance sold to development teams across industries."
+  },
+  {
+    "slug": "proprio-robotics",
+    "l1": "Embodied AI",
+    "l2": "Industrial Autonomy",
+    "l3": "Industrial, Warehouse & Field Robots",
+    "confidence": 0.65,
+    "adjacent": "Enabling AI > Compute & Silicon > Cloud, GPU & Distributed Compute",
+    "rationale": "Proprio Robotics is tagged under Robotics and Manufacturing and builds 'autonomous data centers,' suggesting robots that physically operate and manage data center hardware. The robotics + manufacturing classification supports industrial automation as the primary fit, though the data center angle could also read as compute infrastructure."
+  },
+  {
+    "slug": "proprise",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.70,
+    "adjacent": "Vertical Intelligence > Built World > Real Estate, Architecture & Property",
+    "rationale": "PropRise serves institutional CRE investment teams automating Excel-heavy analysis workflows — the primary buyer is a real estate investment professional and the value proposition is investment decision-making, placing it in financial services despite the real estate subject matter."
+  },
+  {
+    "slug": "prosights",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.62,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "ProSights is a data and AI transformation partner for PE-backed portfolio companies, implying it serves private equity investors and their operating companies with analytics and workflow automation. The PE/investing buyer persona makes Financial Services the primary fit, though the general workflow automation angle is genuinely borderline."
+  },
+  {
+    "slug": "prosper",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Prosper builds AI phone agents for healthcare providers that automate time-intensive administrative workflows like patient scheduling and prior authorization — canonical healthcare administration and patient access workflows."
+  },
+  {
+    "slug": "protex-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Manufacturing, Quality & Maintenance",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Protex AI deploys computer vision on existing cameras in ports, logistics, and manufacturing to monitor workplace safety and enhance operational processes — safety monitoring in industrial settings is a core Manufacturing, Quality & Maintenance use case."
+  },
+  {
+    "slug": "proven-group",
+    "l1": "Personal AI",
+    "l2": "Health & Wellbeing",
+    "l3": "Personal Health, Fitness & Wellness",
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "Proven is a data-powered skincare company creating personalized skincare products for individual consumers based on 47+ personal factors — this is a consumer health and wellness product where the end user pays directly and is the primary beneficiary."
+  },
+  {
+    "slug": "provision",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Construction & Field Operations",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Provision is building an AI estimator for construction that identifies risks and obligations in contracts, specs, and drawings — a highly specialized construction preconstruction workflow requiring deep knowledge of construction procurement and contract language."
+  },
+  {
+    "slug": "prox",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Customer Support & Success",
+    "confidence": 0.75,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Manufacturing, Quality & Maintenance",
+    "rationale": "Prox provides AI technical support for complex physical products, automating the support resolution process for hardware and physical product companies. While targeted at industries with physical products, the core function is customer support automation sold across multiple verticals."
+  },
+  {
+    "slug": "proximitty",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Proximitty builds a regulator-grade AI operating system for commercial loans that ingests and parses documents across the loan lifecycle — deeply specialized in lending operations and regulatory compliance for commercial banking."
+  },
+  {
+    "slug": "proxis",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Enterprise Agents & AI Coworkers",
+    "confidence": 0.68,
+    "adjacent": "Horizontal Work > Revenue > Sales & Prospecting",
+    "rationale": "Proxis builds enterprise AI agent automations starting with email, positioning AI agents as autonomous workers handling multi-step enterprise workflows — the enterprise agent framing fits AI Coworkers, though email automation for brands has a clear sales/marketing adjacent fit."
+  },
+  {
+    "slug": "pulpix",
+    "l1": "Vertical Intelligence",
+    "l2": "Media & Entertainment",
+    "l3": "Media, Creator & Entertainment Operations",
+    "confidence": 0.78,
+    "adjacent": null,
+    "rationale": "Pulpix provides AI-powered personalized video experiences for online video platforms, enabling binge-watching and content discovery — this is sold to professional media and video platform operators to optimize their content distribution and viewer engagement."
+  },
+  {
+    "slug": "pump-co",
+    "l1": "Enabling AI",
+    "l2": "Compute & Silicon",
+    "l3": "Cloud, GPU & Distributed Compute",
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Pump.co uses group buying and AI to save startups up to 60% on AWS costs, functioning as a cloud cost optimization and procurement platform for cloud compute — this is squarely within the cloud compute supply layer of the AI infrastructure stack."
+  },
+  {
+    "slug": "punchcard",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Legal, Compliance & Risk",
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Punchcard is an agentive assurance system for financial statement audits and SOX control programs, bought by auditors and risk consultants — audit and compliance assurance is a core legal/compliance/risk workflow that cuts across industries."
+  },
+  {
+    "slug": "pylon-2",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Customer Support & Success",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Pylon is an agentic support platform purpose-built for B2B companies, enabling AI-native customer support teams to scale — this is a direct fit in Customer Support & Success sold to B2B companies across industries."
+  },
+  {
+    "slug": "q2q",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Q2Q is an AI-native deal-sourcing engine for private equity teams, helping them find and qualify acquisition targets faster — a specialized capital-markets workflow requiring PE-specific deal flow knowledge and outreach automation."
+  },
+  {
+    "slug": "qlo",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Insurance Distribution & Operations",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Qlo automates commercial underwriting end to end — from submission through renewal — for MGAs and program administrators, which is the core insurance operations workflow requiring deep industry-specific data and regulatory knowledge."
+  },
+  {
+    "slug": "qokedas",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Synthetic & Multimodal Data",
+    "confidence": 0.82,
+    "adjacent": "Enabling AI > Data & Context > Data Acquisition & Labeling",
+    "rationale": "Qokedas converts physical-world instrument signals into RL Environments — synthetic training data formats — so AI labs can train models that read and operate in the physical world. Generating RL environments from sensor data is synthetic/transformed dataset creation for model development."
+  },
+  {
+    "slug": "qomplement",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Logistics, Supply Chain & Fleet",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Qomplement is an agentic ERP for retail and logistics companies targeting the high-complexity supply chain operations in those industries — the supply chain and logistics operational focus makes it a vertical tool for Movement & Commerce despite the ERP framing."
+  },
+  {
+    "slug": "quadrant-eye",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Clinical Care, Diagnostics & Documentation",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Quadrant Eye is building next-generation online eyecare to improve eyecare access and fight preventable blindness — a clinical diagnostic and care delivery application specific to ophthalmology requiring medical domain expertise."
+  },
+  {
+    "slug": "quadrant-health",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Clinical Care, Diagnostics & Documentation",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Quadrant Health analyzes EHR and messaging data to predict disease before it occurs — predictive clinical diagnostics using health record data is a canonical clinical decision-support application in healthcare."
+  },
+  {
+    "slug": "qualgent",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Testing, Quality & App Security",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "QualGent is an AI mobile app QA tester that mimics real human users to catch bugs, directly automating the software quality assurance function for development teams across all industries."
+  },
+  {
+    "slug": "quantstruct",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Quantstruct automatically creates and improves product documentation, implementation guides, and changelogs for APIs and SDKs — this is AI-powered developer documentation generation, a direct fit in Coding, Build & Documentation."
+  },
+  {
+    "slug": "quary",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.68,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Search, Research & Analytics",
+    "rationale": "Quary is an in-browser analytics engineering platform bringing the model-test-deploy workflow for data models into the browser — this is a data/analytics engineering developer tool closer to the software development toolchain than to end-user analytics."
+  },
+  {
+    "slug": "quell",
+    "l1": "Personal AI",
+    "l2": "Play & Experience",
+    "l3": "Games & Entertainment",
+    "confidence": 0.78,
+    "adjacent": "Personal AI > Health & Wellbeing > Personal Health, Fitness & Wellness",
+    "rationale": "Quell is an immersive consumer fitness game where players get fit fighting through a fantasy world using a wearable — the gaming and entertainment experience is the primary product, with fitness as a secondary benefit, purchased by individual consumers."
+  },
+  {
+    "slug": "query-vary",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Query Vary is a no-code tool for building LLM-powered automation workflows — a direct fit in AI App Builders as it provides a low-code environment for creating AI-powered applications without building from the model layer."
+  },
+  {
+    "slug": "querypie-ai",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "AI Security, Safety & Governance",
+    "confidence": 0.68,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "QueryPie AI is an enterprise platform to securely operate AI agents, built on security and governance primitives for agentic systems in enterprise environments. The emphasis on secure operation and enterprise-grade governance places it in AI Security & Governance, though the agent orchestration angle is a close second."
+  },
+  {
+    "slug": "quetzal",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.78,
+    "adjacent": null,
+    "rationale": "Quetzal is a fully LLM-powered translation and internationalization suite enabling companies to localize their software products — software i18n/l10n is a development workflow that sits within the coding and documentation function for engineering teams."
+  },
+  {
+    "slug": "quickchat-ai",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Quickchat AI is a conversation design platform that empowers companies to build their own multilingual AI assistants powered by generative AI models — this is developer-facing infrastructure for building AI-powered chatbot and assistant applications."
+  },
+  {
+    "slug": "quill-bills",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Quill Bills is an AI-powered medical billing company that works with healthcare providers to lower billing costs and manage revenue cycle — medical billing and RCM is a defining workflow in Healthcare Delivery administration."
+  },
+  {
+    "slug": "quinn",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Drug Discovery & Biological R&D",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Quinn makes high-stakes scientific decisions in drug development — which drugs to advance, what to develop next — directly supporting pharmaceutical R&D portfolio decisions requiring deep domain expertise in the drug development lifecycle."
+  },
+  {
+    "slug": "quivr",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Customer Support & Success",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Quivr is an AI-powered customer support tool that helps teams draft responses, automate replies, and resolve support tickets — a direct horizontal fit in Customer Support & Success sold to support teams across industries."
+  },
+  {
+    "slug": "quotain",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.80,
+    "adjacent": "Vertical Intelligence > Education & Training > Workforce & Skills Training",
+    "rationale": "Quotain builds AI sales simulations using real CRM deals and past calls to help reps practice and improve — this is a sales readiness and coaching tool used by sales teams, best classified within Sales & Prospecting despite the training-adjacent nature."
+  },
+  {
+    "slug": "qventus",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Qventus automates operations for hospitals and health systems using AI to simplify how healthcare operates — this targets hospital operations (scheduling, patient flow, OR management) which are administrative and operational workflows in healthcare delivery."
+  },
+  {
+    "slug": "radar",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Retail & E-commerce Operations",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "RADAR is an RF Sensing platform built to automate and augment retail store processes, offering unprecedented real-time visibility for in-store operations — a specialized retail intelligence platform requiring physical store deployment."
+  },
+  {
+    "slug": "radley",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Clinical Care, Diagnostics & Documentation",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Radley is an AI-native full-stack radiology practice that has acquired a radiology practice, combining clinical AI with medical imaging service delivery — this is a direct clinical diagnostics operation in healthcare delivery."
+  },
+  {
+    "slug": "radmate-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Clinical Care, Diagnostics & Documentation",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "RadMate AI builds an AI copilot for radiologists powered by a foundation model for medical imaging — clinical decision support for a specialist physician role using domain-specific medical imaging AI."
+  },
+  {
+    "slug": "rain-neuromorphics",
+    "l1": "Enabling AI",
+    "l2": "Compute & Silicon",
+    "l3": "AI Accelerators & Semiconductors",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Rain Neuromorphics builds brain-inspired AI processors — neuromorphic chips purpose-built for AI workloads — which is a direct fit in the AI Accelerators & Semiconductors segment of the enabling infrastructure layer."
+  },
+  {
+    "slug": "raindrop",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Raindrop is 'Sentry for AI Agents' — a monitoring and alerting platform for AI engineers to detect silent failures in their agents in production. This is canonical AI observability infrastructure sold to AI builders."
+  },
+  {
+    "slug": "rally-3",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Logistics, Supply Chain & Fleet",
+    "confidence": 0.72,
+    "adjacent": "Vertical Intelligence > Financial Services & Insurance > Banking, Lending, Payments & Investing",
+    "rationale": "Rally is a financial OS for businesses that operate vehicle fleets, providing financial management tailored to fleet operations. The primary buyer is a fleet operator, and the platform is built around fleet-specific financial workflows, placing it in Logistics & Fleet despite the fintech framing."
+  },
+  {
+    "slug": "rally-tax",
+    "l1": "Personal AI",
+    "l2": "Manage Life",
+    "l3": "Personal Finance, Shopping & Home",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Business Operations > Finance, Accounting & Procurement",
+    "rationale": "Rally Tax is an AI-native tax platform for individual Americans managing investments, property, or side businesses — the end user pays directly for personal tax optimization, making this a consumer personal finance product despite the complexity of the use case."
+  },
+  {
+    "slug": "rallyuxr",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Search, Research & Analytics",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Revenue > Marketing, Advertising & Growth",
+    "rationale": "Rally is agentic user research infrastructure that automates the full recruitment-to-insights pipeline for user research studies — user research is a knowledge-work function supporting product and marketing decisions, best classified as research and analytics."
+  },
+  {
+    "slug": "ralo",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Ralo is an AI-native mortgage broker that uses AI to remove layers of overhead and pass savings to borrowers — a regulated lending workflow requiring mortgage-specific knowledge, distribution, and compliance expertise."
+  },
+  {
+    "slug": "ramain",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Browser & Computer-Use Infrastructure",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "RamAIn automates any UI task using natural language across browsers and desktop applications — this is agent-layer computer-use infrastructure enabling AI to interact with arbitrary software interfaces, the defining characteristic of Browser & Computer-Use Infrastructure."
+  },
+  {
+    "slug": "ramen-vr",
+    "l1": "Vertical Intelligence",
+    "l2": "Media & Entertainment",
+    "l3": "Gaming & Sports Industry Tools",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Ramen VR is transforming game development using XR and AI tools, building products that empower game developers — this is AI tooling sold to game development studios, a direct fit in Gaming & Sports Industry Tools."
+  },
+  {
+    "slug": "random-labs",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Random Labs builds Slate, a long-running autonomous coding agent designed to work collaboratively with engineers on hard problems for extended sessions — a direct fit in AI coding agents within Software Engineering & IT."
+  },
+  {
+    "slug": "rankai",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "RankAI grows websites on autopilot, helping startups and agencies increase web traffic — this is SEO and growth optimization automation sold to marketing teams and agencies, a clear fit in Marketing, Advertising & Growth."
+  },
+  {
+    "slug": "rankscience",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "RankScience is an automated SEO agency helping venture-backed startups to Fortune 500 companies grow organic search traffic — SEO optimization is a canonical Marketing, Advertising & Growth function."
+  },
+  {
+    "slug": "rapidfolio",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Fraud, Identity & Financial Compliance",
+    "confidence": 0.75,
+    "adjacent": "Vertical Intelligence > Financial Services & Insurance > Banking, Lending, Payments & Investing",
+    "rationale": "Rapidfolio automates back-office workflows for banks and fintechs including fraud investigations, KYB/KYC, and loan underwriting — the fraud and identity verification functions are the most distinctive and give it a primary fit in Fraud, Identity & Financial Compliance, though the loan underwriting scope creates a plausible adjacent fit."
+  },
+  {
+    "slug": "rastro",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Retail & E-commerce Operations",
+    "confidence": 0.72,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Manufacturing, Quality & Maintenance",
+    "rationale": "Rastro helps distributors and manufacturers turn vendor catalog data into launch-ready product catalogs for commerce — catalog management and product data operations are core retail and e-commerce functions, with manufacturing as a secondary market."
+  },
+  {
+    "slug": "rasyn",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Drug Discovery & Biological R&D",
+    "confidence": 0.72,
+    "adjacent": "Enabling AI > Models & Training > Foundation & Domain Models",
+    "rationale": "Rasyn is building a general intelligence for chemistry, classified under AI-powered Drug Discovery and Biotech by YC — the primary commercial application is molecular and drug discovery in life sciences, though the 'general intelligence' framing creates adjacency with foundation model providers."
+  },
+  {
+    "slug": "rational",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Rational builds AI coworkers for accounting firms that onboard themselves and build a company brain — this is AI-powered automation of accounting workflows and firm operations, a direct fit in Finance, Accounting & Procurement."
+  },
+  {
+    "slug": "raven",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Manufacturing, Quality & Maintenance",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Raven builds AI assistants for manufacturing plants that provide intelligent day-to-day operational assistance — this is purpose-built for manufacturing floor operations, requiring deep integration with factory workflows and OT systems."
+  },
+  {
+    "slug": "raycaster",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Labs, Trials & Biomanufacturing",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Meetings, Documents & Collaboration",
+    "rationale": "Raycaster is an AI document workspace ('Cursor for regulated content') starting with life sciences teams to draft and manage regulated documents — the primary fit is life sciences document workflows under regulatory constraints, distinguishing it from general document collaboration tools."
+  },
+  {
+    "slug": "rct-studio",
+    "l1": "Vertical Intelligence",
+    "l2": "Media & Entertainment",
+    "l3": "Gaming & Sports Industry Tools",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "rct AI provides AI solutions for the game industry, building AI NPCs and AI-generated content for the Metaverse — the product is sold directly to game developers and studios, making it a direct fit in Gaming & Sports Industry Tools."
+  },
+  {
+    "slug": "rdash",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Construction & Field Operations",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "RDash is AI-powered construction management software that unifies site teams, procurement, design, and finance for construction projects — a comprehensive construction operations platform requiring deep knowledge of construction workflows."
+  },
+  {
+    "slug": "reacher",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Reacher automates creator marketing workflows for brands — from creator discovery and outreach to campaign management — which is an influencer marketing and growth function bought by marketing teams at consumer and B2B brands."
+  },
+  {
+    "slug": "reactwise",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Materials & Scientific Engineering",
+    "confidence": 0.78,
+    "adjacent": "Vertical Intelligence > Life Sciences > Labs, Trials & Biomanufacturing",
+    "rationale": "ReactWise is an AI co-pilot for chemical process optimization that equips wet-lab chemists with tools to accelerate and automate chemical process development — chemistry and chemical engineering is Materials & Scientific Engineering, though the wet-lab context creates adjacency with life sciences labs."
+  },
+  {
+    "slug": "read-bean",
+    "l1": "Personal AI",
+    "l2": "Learn & Advance",
+    "l3": "Learning, Tutoring & Career",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Read Bean helps individual language learners improve literacy using real-world content at their level — this is a consumer-facing language learning application where the end user is the direct beneficiary, a clear fit in Personal AI learning and tutoring."
+  }
+]

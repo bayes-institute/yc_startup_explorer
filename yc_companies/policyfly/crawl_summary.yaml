@@ -1,0 +1,42 @@
+slug: policyfly
+name: PolicyFly
+website: https://www.policyfly.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.policyfly.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.policyfly.com/product
+    route: /product
+    file: product.md
+    status: success
+    images_saved: 0
+  - url: https://www.policyfly.com/solution
+    route: /solution
+    file: solution.md
+    status: success
+    images_saved: 0
+  - url: https://www.policyfly.com/integrations
+    route: /integrations
+    file: integrations.md
+    status: success
+    images_saved: 0
+  - url: https://www.policyfly.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.policyfly.com/schedule-demo
+    route: /schedule-demo
+    file: schedule-demo.md
+    status: success
+    images_saved: 0
+images: []

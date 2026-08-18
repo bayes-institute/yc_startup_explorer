@@ -1,0 +1,52 @@
+slug: tsenta
+name: Tsenta
+website: https://tsenta.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 3
+pages_failed: 3
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://tsenta.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://tsenta.com/developers
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://tsenta.com/developers\""
+  - url: https://tsenta.com/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://tsenta.com/blog/how-to-apply-100-h1b-sponsor-companies-before-opt-expires
+    route: /blog/how-to-apply-100-h1b-sponsor-companies-before-opt-expires
+    file: blog/how-to-apply-100-h1b-sponsor-companies-before-opt-expires.md
+    status: success
+    images_saved: 0
+  - url: https://tsenta.com/blog/best-agentic-ai-job-search-tools-platforms
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://tsenta.com/blog/best-a"
+  - url: https://tsenta.com/messaging
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://tsenta.com/messaging\","
+images:
+  - url: https://tsenta.com/assets/logos/stripe.com.png
+    file: 01_stripe_com.png
+  - url: https://tsenta.com/assets/logos/notion.so.png
+    file: 02_notion_so.png
+  - url: https://tsenta.com/assets/landed/goldman-sachs.svg
+    file: 03_goldman-sachs.svg
+  - url: https://tsenta.com/assets/landed/jpmorgan.svg
+    file: 04_jpmorgan.svg
+  - url: https://tsenta.com/assets/landed/intel.svg
+    file: 05_intel.svg
+  - url: https://tsenta.com/assets/landed/netflix.svg
+    file: 06_netflix.svg
+  - url: https://tsenta.com/assets/landed/motorola.svg
+    file: 07_motorola.svg
+  - url: https://tsenta.com/assets/landed/roblox.svg
+    file: 08_roblox.svg

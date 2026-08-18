@@ -1,0 +1,65 @@
+slug: ondeck-ai
+name: OnDeck AI
+url: https://www.ycombinator.com/companies/ondeck-ai
+tagline: Analyze any footage, without training a model
+description: "OnDeck is the infrastructure layer that makes Vision Language Models accessible and scalable for enterprise. Our model, Perception-0, let organizations instantly find any object, behavior or event, in any footage, without needing to train a model or collect any training data.\r\n\r\nThe Pain: Creating vision models usually takes months: collecting training data, training, then deployment.  Worse yet: \r\n+ it’s often impossible to get enough data for a specific task, and \r\n+ even the best cv models struggle to generalize across diverse camera setups, workflows and environments. \r\n\r\nTo overcome these blockers, we bet early on the power of VLMs and built a vision engine that can generalize across any task and doesn’t need any training data. We published a NeurIPS workshop paper showing our new methods with VLMs beat traditional CV even at niche tasks. Now, our model Perception-0 beats the best VLMs including Gemini at long video understanding.\r\n\r\nOur current customers include:\r\n- National Defense Organizations\r\n- Robotics Research\r\n- Security cameras\r\n- Behaviour analysis for port monitoring\r\n- Off-shore oil & gas monitoring"
+batch: S25
+batch_name: Summer 2025
+status: Active
+year_founded: 2025
+team_size: 7
+location: Vancouver, Canada
+city: Vancouver
+country: CA
+industries:
+  - Machine Learning
+  - SaaS
+  - Computer Vision
+  - B2B
+  - Video
+market_industries:
+  primary: AI
+  secondary: Media & Entertainment
+  segment:
+    l1: Enabling AI
+    l2: Build & Orchestrate
+    l3: AI App Builders & APIs
+    confidence: 0.8
+    adjacent: Enabling AI > Data & Context > Data Pipelines & Transformation
+    rationale: OnDeck is the infrastructure layer making Vision Language Models accessible and scalable for enterprises, enabling analysis of any footage without training a model. This is a developer-facing API layer for deploying VLMs, fitting AI App Builders & APIs.
+tags: null
+links:
+  website: https://www.ondeckai.com
+  linkedin: https://www.linkedin.com/company/ondeckai/
+  twitter: null
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Alexander Dungate
+    role: Founder
+    bio: Solving vision @ OnDeck. BSc in CS + biology, National Geographic Explorer.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/alexander-dungate/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2cb92fb1e2f11f9bd040c8681d3875328c486091.jpg
+  - name: Sepand Dyanatkar
+    role: Founder
+    bio: 'Solving vision.  Masters @ Cambridge in multi-agent RL. Research in swarm robotics for space, and built software at Amazon and the European Space Agency. '
+    twitter: https://x.com/SepandD
+    linkedin: https://linkedin.com/in/sepandd
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9b396c35a4599135d95d8b377d1bace2b0ca3453.jpg
+news: []
+launches:
+  - title: OnDeck AI - Analyze any video, without training a model.
+    url: https://www.ycombinator.com/launches/OEm-ondeck-ai-analyze-any-video-without-training-a-model
+    date: null
+job_postings_count: 1
+meta:
+  company_id: 30652
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/9fb6ad4cbd4cdfac49ff1b40404d7053d5789883.png
+  primary_group_partner:
+    id: 23162
+    full_name: Brad Flora
+    avatar_thumb_url: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5e93bd414de377c1587bd7e52962c7ac08b98052.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAQC4NIECAPGTSIRXZ%2F20260809%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20260809T071433Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjELf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJHMEUCICVz6un0Toqf3PXsLf3ycxGLUW3tzbofJbUQYQ%2BRcoRVAiEA0oUE1SsVjP04e69LY1FhkPayuTzq1zpmeK6GQPefp%2Bcq7gMIgP%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgwwMDYyMDE4MTEwNzIiDHor81MrfYOLbr1U0irCA3kehlRFqVuKAU0RmR8tDV0cj6%2FHfvByUjQq0r%2Brt33qvEWWH0GU1ZBphOUoNVWGF6h8xzJ0KnOadOfgzJNi27eAWD0uw9eUm9jVKxUhfMHde%2FA83llNmidcDiow2%2B8QgYFG50umgoRqUEvmSPKwz8bsqRx3f3ywThxYVY6TuyRZJgk0VFNAfOZSiodbxayKYF%2F7ydSfs7z8XWJtNfrvTD2O%2BIENIkIJ1FKm9Mz5g9nig92ke2P%2B%2Fn%2FXVOlgxegkoxFEdfq%2BUIHM49ZkIRTROyHQPAVFWFJY6%2Fvc%2Fk8frw2%2B8NHhXDmudgMe6zmuE2euiC9yaaM8i37U8fHQS8lbxdhbbYFqI8HRRhcBEa%2B5s7PUM%2F2%2F64ZL8Hcb6i6FnKWVDIO%2F4l07FzvGNS9NlTFnIR7Z0bUa5sq62PGLNjRWoo5LVhquHlJdzs838z5k8Cm%2FvfSgqK%2F7eb8xj3FmzDNQyBswp6RF3s2jRdqkAPgQd6suLilxUYCw8sxuZD5z4qi%2F8hyI2uqsJQGIPAn5bQ9KpjY%2FP10c0QRhAoCKRWctRgGaY%2BVZ7tvA3GR2NO2hTDeXIOjnlSePXC0lyQAaARc5dtwplzCEzeDTBjqlAXQpZBOEjmniR1H7HmmDXakTWsdlywgrZbQJ%2BzLArkH7BZviy6BIXNNL9%2BM6lYN4xFHfgWLhbK3ctYrtfEx%2FBpuUb9zJhBbmOOC1R7YyqwUv0xa4LRlmOjcvy1cG2gEab%2BEaNuTbe25uLm6DjTyHlQ0s4RS83658uey0OdpNtjk2dWWOydUveiYKHMcVNLMlXcWTnfghKO1RY5%2FMG0PW9BTLmWgv%2Bg%3D%3D&X-Amz-SignedHeaders=host&X-Amz-Signature=bab16c1bce36cfd8088df2613e9078caf804433116876e4c1f4388b7c9fcee7b
+    url: https://www.ycombinator.com/people/brad-flora
+  scraped_at: '2026-08-09'

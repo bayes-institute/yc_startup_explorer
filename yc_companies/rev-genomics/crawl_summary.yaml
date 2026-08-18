@@ -1,0 +1,46 @@
+slug: rev-genomics
+name: Rev Genomics
+website: https://www.revgenomics.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 2
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.revgenomics.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.revgenomics.com/home/#technology
+    route: /home/
+    file: home.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://images.squarespace-cdn.com/content/v1/5bca2c497d0c91050ec20b36/1542128820623-0MVUUVPG8G42K755C4RS/BrowserPreview_tmp-4.jpg
+    file: 01_BrowserPreview_tmp-4.jpg
+  - url: >-
+      https://images.squarespace-cdn.com/content/v1/5bca2c497d0c91050ec20b36/1542128809468-XCRI6ZZRN6HDAN3A9A9N/BrowserPreview_tmp-5.png
+    file: 02_BrowserPreview_tmp-5.png
+  - url: >-
+      https://images.squarespace-cdn.com/content/v1/5bca2c497d0c91050ec20b36/1542137781758-NCRPF0P4G4C8YIC5KZTD/rev_bg1.jpg
+    file: 03_rev_bg1.jpg
+  - url: >-
+      https://images.squarespace-cdn.com/content/v1/5bca2c497d0c91050ec20b36/1542137686441-O8VW3ULDDX1567JIF96D/elevate-755051-unsplash.jpg
+    file: 04_elevate-755051-unsplash.jpg
+  - url: >-
+      https://images.squarespace-cdn.com/content/v1/5bca2c497d0c91050ec20b36/1542140038147-BFK4IGYTXXBBFR3LYDSR/image-asset.jpeg
+    file: 05_image-asset.jpeg
+  - url: >-
+      https://images.squarespace-cdn.com/content/v1/5bca2c497d0c91050ec20b36/1542139555848-1XLDUPNUIVVPNB7R85OF/35914344400_44335d235f_o.jpg
+    file: 06_35914344400_44335d235f_o.jpg
+  - url: >-
+      https://images.squarespace-cdn.com/content/v1/5bca2c497d0c91050ec20b36/1542150540545-LVM39SJFPDTE2424AFGV/BrowserPreview_tmp-7.jpg
+    file: 07_BrowserPreview_tmp-7.jpg
+  - url: >-
+      https://images.squarespace-cdn.com/content/v1/5bca2c497d0c91050ec20b36/1542128405895-HN2SS2ASLAND8SYX9NJG/image-asset.png
+    file: 08_image-asset.png

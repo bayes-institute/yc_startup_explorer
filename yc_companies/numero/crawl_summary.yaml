@@ -1,0 +1,58 @@
+slug: numero
+name: Numero
+website: https://www.numero.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.numero.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.numero.ai/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.numero.ai/blog/how-to-run-for-office
+    route: /blog/how-to-run-for-office
+    file: blog/how-to-run-for-office.md
+    status: success
+    images_saved: 0
+  - url: https://www.numero.ai/blog/how-to-run-a-political-campaign
+    route: /blog/how-to-run-a-political-campaign
+    file: blog/how-to-run-a-political-campaign.md
+    status: success
+    images_saved: 0
+  - url: https://www.numero.ai/categories/how-to-run-for-office
+    route: /categories/how-to-run-for-office
+    file: categories/how-to-run-for-office.md
+    status: success
+    images_saved: 0
+  - url: https://www.numero.ai/blog/how-to-start-a-political-campaign
+    route: /blog/how-to-start-a-political-campaign
+    file: blog/how-to-start-a-political-campaign.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.numero.ai/images/team.png
+    file: 01_team.png
+  - url: https://www.numero.ai/images/winner-evan-photo.webp
+    file: 02_winner-evan-photo.webp
+  - url: https://www.numero.ai/images/winner-teresa-photo.webp
+    file: 03_winner-teresa-photo.webp
+  - url: https://www.numero.ai/images/winner-yassamin-photo.webp
+    file: 04_winner-yassamin-photo.webp
+  - url: https://www.numero.ai/images/winner-jesse-photo.webp
+    file: 05_winner-jesse-photo.webp
+  - url: https://www.numero.ai/images/winner-kesha-photo.webp
+    file: 06_winner-kesha-photo.webp
+  - url: https://www.numero.ai/images/team-kathleen.webp
+    file: 07_team-kathleen.webp
+  - url: https://www.numero.ai/images/team-chelsea.webp
+    file: 08_team-chelsea.webp

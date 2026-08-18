@@ -1,0 +1,63 @@
+slug: cognito
+name: Cognito
+url: https://www.ycombinator.com/companies/cognito
+tagline: Frictionless, modern identity verification that starts with just a…
+description: Cognito is the highest converting ID verification system on the market. By starting with just a user's phone number, Cognito can verify their name, date of birth, address, phone, and Social Security Number. The strong link formed between a user and their phone number builds trust while reducing friction.
+batch: S14
+batch_name: Summer 2014
+status: Acquired
+year_founded: 2013
+team_size: 12
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Fintech
+  - B2B
+  - Identity
+market_industries:
+  primary: Financial Services
+  secondary: null
+  segment:
+    l1: Financial Infrastructure & Developer Tools
+    l2: Identity, KYC/AML & Compliance
+    confidence: 0.92
+    rationale: Cognito is an identity verification API that authenticates users via phone number, SSN, and other signals — a straightforward KYC/identity verification infrastructure product for financial and other regulated companies.
+tags: null
+links:
+  website: https://cognitohq.com
+  linkedin: https://www.linkedin.com/company/cognitohq/
+  twitter: https://twitter.com/getcognito
+  facebook: https://www.facebook.com/cognitohq
+  crunchbase: https://www.crunchbase.com/organization/blockscore
+  github: null
+founders:
+  - name: Alain Meier
+    role: Founder/CEO
+    bio: Previously co-founded Cognito (S14), which was acquired by Plaid in 2022
+    twitter: https://twitter.com/alain
+    linkedin: https://www.linkedin.com/in/alainmeier/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ad6894b7c0aa336a86514af325cae532d61c3fd2.jpg
+  - name: John Backus
+    role: Founder/CTO
+    bio: CTO and Founder @ Cognito (Acquired by Plaid in 2022)
+    twitter: https://twitter.com/backus
+    linkedin: null
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/14364d2b9d668a4b7c718ca6ed10bc3168829f78.jpg
+  - name: Christopher Morton
+    role: Founder/President and COO
+    bio: null
+    twitter: null
+    linkedin: https://linkedin.com/in/mortonch
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1b008e62b5c26ee93abcb757f0a24b637c5a74ec.jpg
+news:
+  - title: Plaid buys Cognito as it moves beyond merely connecting accounts – TechCrunch
+    url: https://techcrunch.com/2022/01/20/plaid-buys-cognito-to-bolster-its-feature-set-as-it-moves-beyond-simply-connecting-accounts/
+    date: Jan 20, 2022
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 728
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/a1000d5d5bee5c940de394e0841af070cfa6e903.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

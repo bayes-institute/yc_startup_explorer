@@ -1,0 +1,42 @@
+slug: verne-robotics
+name: Verne Robotics
+website: https://vernerobotics.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://vernerobotics.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.vernerobotics.com/solutions#book-a-demo
+    route: /solutions
+    file: solutions.md
+    status: success
+    images_saved: 0
+  - url: https://www.vernerobotics.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.vernerobotics.com/results
+    route: /results
+    file: results.md
+    status: success
+    images_saved: 0
+  - url: https://www.vernerobotics.com/developerkit
+    route: /developerkit
+    file: developerkit.md
+    status: success
+    images_saved: 0
+  - url: https://www.vernerobotics.com/company
+    route: /company
+    file: company.md
+    status: success
+    images_saved: 0
+images: []

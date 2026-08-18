@@ -1,0 +1,38 @@
+[
+  {
+    "slug": "you-got-listings-inc",
+    "l1": "Real Estate Transaction & Marketplace",
+    "l2": "Rental Discovery & Leasing",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Multi-channel listing syndication and marketing platform for rental property managers and brokerages seeking to fill vacancies efficiently."
+  },
+  {
+    "slug": "zerodown",
+    "l1": "Real Estate Finance, Investment & Data",
+    "l2": "Alternative Buyer Financing",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Real Estate Transaction & Marketplace > Residential Purchase & Sales",
+    "rationale": "Alternative financing structure enabling homebuyers to defer or eliminate upfront down payments, addressing affordability gaps outside traditional mortgages."
+  },
+  {
+    "slug": "zeus",
+    "l1": "Property Operations & Management",
+    "l2": "Managed Housing & Co-living",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Property Operations & Management > Property Management & Compliance",
+    "rationale": "Tech-enabled manager of corporate rental housing for white-collar professionals, bundling furnished units with management services."
+  },
+  {
+    "slug": "ziffyhomes",
+    "l1": "Property Operations & Management",
+    "l2": "Managed Housing & Co-living",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Fully managed furnished housing operator serving young professionals with integrated community amenities and concierge services, competing directly with traditional landlords."
+  }
+]

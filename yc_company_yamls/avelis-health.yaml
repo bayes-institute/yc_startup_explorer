@@ -1,0 +1,62 @@
+slug: avelis-health
+name: Avelis Health
+url: https://www.ycombinator.com/companies/avelis-health
+tagline: We audit medical claims for self-insured employers and health plans.
+description: "𝐖𝐡𝐲 𝐰𝐞 𝐛𝐮𝐢𝐥𝐭 𝐭𝐡𝐢𝐬:\r\nI (Angel) have had three knee surgeries since my mid-teens and was billed more than $250K for care that should have cost a fraction of that. Fighting those inflated charges was so painful that we set out to build a consumer-facing AI agent to do it for others. In less than five months, we helped sixty patients erase or reduce over $300K from their medical bills.\r\n\r\nThis inspired us to fix the problem farther upstream: stopping bad payments before the patient ever sees a bill. So we launched payment integrity, machine-learning models that audit every medical claim for self-insured employers and health plans in real time.\r\n\r\n𝐓𝐡𝐞 𝐏𝐫𝐨𝐛𝐥𝐞𝐦:\r\n• Self-insured employers waste $60 B+ each year on claims that never should have been paid. Healthcare is the 2nd largest company expense after payroll.\r\n\r\n• Manual audits are slow and partial: Reviewers focus only on high-dollar claims, letting millions more slip through unnoticed.\r\n\r\n•\_Existing audit software is static: Decades-old rule engines can’t keep pace with evolving codes, contracts, or billing tactics.\r\n\r\n• Incentives are misaligned: Third-party administrators are paid to process claims, not to police them, so accuracy checks are minimal.\r\n\r\n𝐎𝐮𝐫 𝐒𝐨𝐥𝐮𝐭𝐢𝐨𝐧:\r\nOur models audit medical claims before and after payments have been issued. We catch nuanced billing, coding, and contract errors to save 3-7% on annual claims spend. We work with self-insured employers and health plans.\r\n\r\n𝐀𝐛𝐨𝐮𝐭 𝐔𝐬:\r\nAngel Onuoha (CEO) and Ahmad Shehu (CTO) have worked together for 4 years. Before Avelis Health they built Zuvy, a Lagos-based fintech company that provided invoice factoring to small businesses. Zuvy was acquired by The BAS Group in 2025."
+batch: S25
+batch_name: Summer 2025
+status: Active
+year_founded: 2025
+team_size: 3
+location: null
+city: null
+country: null
+industries: null
+market_industries:
+  primary: Healthcare
+  secondary: null
+  segment:
+    l1: Health Insurance & Benefits
+    l2: Value-Based Care, Analytics & Cost Containment
+    l3: Medical Cost Containment & Claims Auditing
+    confidence: 0.78
+    adjacent: Health IT & Operations > Hospital Operations & Administrative Software > Healthcare Claims Auditing & Fraud Detection
+    rationale: Avelis Health audits medical claims on behalf of self-insured employers and health plans to detect inflated charges and recover overpayments. The taxonomy places it in both the payer-side cost containment bucket and Health IT claims auditing; the employer/payer buyer makes the Insurance & Benefits home primary.
+tags: null
+links:
+  website: https://avelishealth.com
+  linkedin: https://www.linkedin.com/company/avelis-ai/
+  twitter: https://x.com/AvelisHealth
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Angel Onuoha
+    role: Founder
+    bio: Angel is a 3x founder, Harvard alum, and previous PM @ Google. He is currently building AI agents to audit medical claims for self-insured employers.
+    twitter: https://x.com/angelonuoha7
+    linkedin: https://www.linkedin.com/in/angel-onuoha/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1cc21490b61bf15f3cce4e493458911473760f5f.jpg
+  - name: Ahmad Shehu
+    role: Founder
+    bio: |-
+      Cofounder and CTO @ Avelis
+      Ahmad is a 3x founder and full-stack builder with a deep appreciation for craft. He has shipped products from zero to one across the entire stack and led the teams behind them, driven by the conviction that things worth building are worth building well, and that consistent progress compounds into big outcomes.
+    twitter: https://x.com/ahmxrd
+    linkedin: https://www.linkedin.com/in/ahmad-shehu/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2bfc10c83e671549ec05d87caafad84b0bcfeba5.jpg
+news: []
+launches:
+  - title: Avelis Health ⚔️ Preventing overpayments on medical claims
+    url: https://www.ycombinator.com/launches/OEB-avelis-health-preventing-overpayments-on-medical-claims
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 30734
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/9759643303306b86f190396a0aa959a693947140.png
+  primary_group_partner:
+    id: 21014
+    full_name: Jon Xu
+    avatar_thumb_url: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ec25c23b889898aa006ed05a039d30b1245f724e.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAQC4NIECAHPQS6WIA%2F20260809%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20260809T071421Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjELf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJHMEUCIQDckyYWGxEgoTzYR1nSK0wTDX%2B%2F02RwblySFfnU4EsjtQIgUbbRfoCM%2FX%2FSnLmJie%2FPnPzG94n6w%2FVh7c9e1uIi2Scq7gMIgP%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgwwMDYyMDE4MTEwNzIiDGRhhkDUo%2F9fPmtkDyrCA0KKhsNwA%2BjqiC%2FhV%2B%2B%2F9h1yk1GOXYxp%2FS%2FrVFLatuFPlCl3JsqBffFpZVh3sA3Dda4rkSb6VTYmyb6Y72fxt1Xq5aI72lLtNRVIsYGTE%2BOUbFvXKXRKpJ2d8L0h2njOKZEEeUONZEDhPQwVozmwbyPLxCXPisnQ%2BpFUcJINuN1FZWhbGGe90Qa%2F8RsFlFsTIrXRKDFMzK4pBYOElNZ%2BEygU0pd5ose4twgdgyvWswjKsyMjmmuLh50cNKCY8%2Bq%2Fdzzk6jJVJgr%2BcnxIiUFMU6kCpIYIghg136DKIjJxQUrgiq0i1OqwRY4nGHlqgYUWRUFsS2dyXESLCuZSJf9VvJSU%2FZux9jxpilgmOeRbgaSDWv0VRnPOlVNZblKLYppXNcLHCqKz0DtEOuZE%2BzGveUU%2FF1jL%2BSyRUp0Vxu2rFfpGt2ed3MpScSw%2BjrkBXFdZ5sml%2FVdo%2Fvn%2BlCPVvrBoeJQghY7I0rDmNQlUtjOLZ0GF8MBXIBYqNHVM0RcjnC3oA%2BDs9%2F9QTwaFL0mhu9%2BduJDk%2BBqdTW5Lx%2FAoFs12HBAJ71Fe0cGzKiP1ibNpvB%2BJQAesUqyEGM1aslqr1l%2BsnHbU2DC9zuDTBjqlAT9k3ds9WQrjNXgEEGWGk2oh6Aa8EmElAnnRCglfV9axWqma5g%2FgdBDl6dhIEhutX0KfxrgWsGgdbFNZv4xQleK6rATDJ44AYb7GGKIRp6Lcx%2BMddcnxlFUDUaZ1DHAvvgTmVqIZ3bx04CZtGHTko15uaUm2fflVIHzNWY7hwDkh4LGLqkV2aGYw4464kiHjHP8q5j2pJ9YTiV%2BML%2FgFAlSv%2BCVErA%3D%3D&X-Amz-SignedHeaders=host&X-Amz-Signature=26f69e91f5f919b76f6418ed70e416e6382bfbff376165768350633cee2b3c22
+    url: https://www.ycombinator.com/people/jon-xu
+  scraped_at: '2026-08-09'

@@ -1,0 +1,23 @@
+slug: dawn-industries
+name: Dawn Industries
+website: https://www.dawnxr.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 0
+images_downloaded: 3
+skipped: null
+error: null
+pages:
+  - url: https://www.dawnxr.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 3
+images:
+  - url: https://www.dawnxr.com/devices/monitor-hardware.png
+    file: 01_monitor-hardware.png
+  - url: https://www.dawnxr.com/devices/phone-hardware-transparent.png
+    file: 02_phone-hardware-transparent.png
+  - url: https://www.dawnxr.com/dawn-logo.png
+    file: 03_dawn-logo.png

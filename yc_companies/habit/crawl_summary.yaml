@@ -1,0 +1,37 @@
+slug: habit
+name: HABIT
+website: https://habitrobotics.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 3
+pages_failed: 0
+images_downloaded: 5
+skipped: null
+error: null
+pages:
+  - url: https://habitrobotics.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 2
+  - url: https://www.habitrobotics.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 2
+  - url: https://www.habitrobotics.com/company-pages/launching-soon
+    route: /company-pages/launching-soon
+    file: company-pages/launching-soon.md
+    status: success
+    images_saved: 1
+images:
+  - url: https://cdn.prod.website-files.com/694ef1933b78f342bcdb57ec/699d0b414034febc7ffe7a88_Habit2Inverted_NoTM.png
+    file: 01_699d0b414034febc7ffe7a88_Habit2Inver.png
+  - url: https://cdn.prod.website-files.com/694ef1933b78f342bcdb57ec/699cdafcd0ba021dd9a7a6a9_small_grid_gradient.webp
+    file: 02_699cdafcd0ba021dd9a7a6a9_small_grid_.webp
+  - url: https://cdn.prod.website-files.com/694ef1933b78f342bcdb57ec/699d0b414034febc7ffe7a88_Habit2Inverted_NoTM.png
+    file: 03_699d0b414034febc7ffe7a88_Habit2Inver.png
+  - url: https://cdn.prod.website-files.com/694ef1933b78f342bcdb57ec/699cdafcd0ba021dd9a7a6a9_small_grid_gradient.webp
+    file: 04_699cdafcd0ba021dd9a7a6a9_small_grid_.webp
+  - url: https://cdn.prod.website-files.com/694ef1933b78f342bcdb57ec/694f83ff3eac354f739d052f_Habit2_NoTM.png
+    file: 05_694f83ff3eac354f739d052f_Habit2_NoTM.png

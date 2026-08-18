@@ -1,0 +1,33 @@
+slug: normal
+name: Normal
+website: https://www.normalfactory.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.normalfactory.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+images:
+  - url: https://normal.ai/assets/normal-logo.png
+    file: 01_normal-logo.png
+  - url: https://normal.ai/assets/gifs/micro-turning.gif
+    file: 02_micro-turning.gif
+  - url: https://normal.ai/assets/gifs/cnc-milling.gif
+    file: 03_cnc-milling.gif
+  - url: https://normal.ai/assets/gifs/sensor-bringup.gif
+    file: 04_sensor-bringup.gif
+  - url: https://normal.ai/assets/gifs/board-repair.gif
+    file: 05_board-repair.gif
+  - url: https://normal.ai/assets/gifs/3d-print.gif
+    file: 06_3d-print.gif
+  - url: https://normal.ai/assets/gifs/scara-robot.gif
+    file: 07_scara-robot.gif
+  - url: https://normal.ai/assets/gifs/cnc-lathe.gif
+    file: 08_cnc-lathe.gif

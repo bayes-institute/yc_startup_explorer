@@ -1,0 +1,25 @@
+slug: boost-robotics
+name: Boost Robotics
+website: https://www.boostrobotics.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 0
+images_downloaded: 4
+skipped: null
+error: null
+pages:
+  - url: https://www.boostrobotics.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 4
+images:
+  - url: https://www.boostrobotics.ai/images/cmu-robotics.png
+    file: 01_cmu-robotics.png
+  - url: https://www.boostrobotics.ai/images/hebi-robotics.png
+    file: 02_hebi-robotics.png
+  - url: https://www.boostrobotics.ai/images/boston-dynamics.png
+    file: 03_boston-dynamics.png
+  - url: https://www.boostrobotics.ai/images/nvidia-inception-badge.svg
+    file: 04_nvidia-inception-badge.svg

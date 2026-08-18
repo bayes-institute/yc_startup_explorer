@@ -1,0 +1,72 @@
+slug: honeydew
+name: Honeydew
+url: https://www.ycombinator.com/companies/honeydew
+tagline: The home for shared data logic
+description: "The way people use data is constantly changing. Data teams must support every new context without breaking the shared truth. Honeydew’s semantic layer does it automatically. We validate each change and update every data flow.\r\n\r\nUsing Honeydew, data teams can support 10x more data users - without more engineers or compromising integrity.  "
+batch: W23
+batch_name: Winter 2023
+status: Active
+year_founded: 2022
+team_size: 6
+location: Tel Aviv-Yafo, Israel
+city: Tel Aviv-Yafo
+country: IL
+industries:
+  - SaaS
+  - B2B
+  - Analytics
+  - Data Engineering
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Data Analytics & Intelligence Software
+    l2: Data Quality, Governance & Pipeline Operations
+    confidence: 0.87
+    adjacent: Developer Platform & Infrastructure > Databases, Storage & Data Engineering Infrastructure
+    rationale: Honeydew is a semantic layer that validates and propagates data logic changes across all data flows automatically, helping data teams maintain a shared source of truth at scale. It is governance and pipeline quality tooling for data engineering and analytics teams.
+tags: null
+links:
+  website: https://honeydew.ai
+  linkedin: https://www.linkedin.com/company/honeydewai/
+  twitter: https://twitter.com/honeydewai
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/honeydew
+  github: null
+founders:
+  - name: David Krakov
+    role: Founder
+    bio: |-
+      My last 20 years are in and around data and software. At the first startup I founded, Varada (acq. by Starburst), we created an acceleration engine for data lakes - helping queries run faster on huge amounts of data. Before becoming a founder, I was an early employee at XtremIO (later EMC) - which became the market leader in all-flash-storage. Even before that, I was a computer science and physics nerd. Still am.
+      I live in Tel Aviv with my wife and two kids.   
+    twitter: https://twitter.com/davidkrakov
+    linkedin: https://www.linkedin.com/in/david-krakov/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c6c2fb2d3b5ae7581f5df895e8643eb265b8403d.jpg
+  - name: Baruch Oxman
+    role: Founder
+    bio: |-
+      I have been in software for over 20 years, leading technology and engineering, and building products around data. I was the first employee of Implisit, building AI for sales. After being acquired by Salesforce, I led the architecture and engineering of Einstein for Sales.
+      My passion is traveling, cycling and finding simple solutions for complex problems.
+      I live in Tel Aviv, with my wife and 2 daughters.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/baruchoxman/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/14f768338d6f6f473330eb9d5283885546392639.jpg
+  - name: Liron Slonimsky-Shemy
+    role: Founder
+    bio: |
+      In my previous life, I worked as a script writer (and even won first prize for best drama feature), I pivoted and decided to "produce" my scripts in real life by opening a startup. At my first startup, Awear, we did "Frequent-Flyer for fashion" - We sold data to fashion companies showing how people are actually wearing their garments. 
+      Currently living in Tel Aviv with my husband and our two kids - Orr and Eyal.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/liron-slonimsky-0aba3240/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/66ae854df6096e8b14ca316b4f868ae7379d43d2.jpg
+news: []
+launches:
+  - title: 🍈 Honeydew  - one truth to rule them all
+    url: https://www.ycombinator.com/launches/IET-honeydew-one-truth-to-rule-them-all
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 27951
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/628b819928f75f1e921c92594fbcd9a7e63a91b4.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

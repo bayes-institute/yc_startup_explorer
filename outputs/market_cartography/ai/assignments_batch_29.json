@@ -1,0 +1,722 @@
+[
+  {
+    "slug": "thorntale",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Meetings, Documents & Collaboration",
+    "confidence": 0.88,
+    "adjacent": "Personal AI > Create & Produce > Personal Creation & Productivity",
+    "rationale": "Thorntale is an AI-powered presentation editor targeting knowledge workers creating business documents. Presentation creation is a core cross-industry knowledge workflow sold to professional roles, not a consumer or industry-specific product."
+  },
+  {
+    "slug": "thread",
+    "l1": "Personal AI",
+    "l2": "Manage Life",
+    "l3": "Personal Finance, Shopping & Home",
+    "confidence": 0.78,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Retail & E-commerce Operations",
+    "rationale": "Thread is a consumer-facing personal styling service for men using AI and human stylists. The end-user pays directly for fashion guidance in their personal life, making it personal shopping assistance rather than a B2B retail tool."
+  },
+  {
+    "slug": "throxy",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Throxy builds vertical AI agents for B2B outbound sales, combining AI automation with human SDRs for ultra-personalized email outreach. This is a direct sales and prospecting automation tool sold to revenue teams."
+  },
+  {
+    "slug": "thunder-compute",
+    "l1": "Enabling AI",
+    "l2": "Compute & Silicon",
+    "l3": "Cloud, GPU & Distributed Compute",
+    "confidence": 0.91,
+    "adjacent": null,
+    "rationale": "Thunder Compute is a systems research lab productionizing GPU virtualization for AI training and serving — core compute infrastructure for AI builders."
+  },
+  {
+    "slug": "thyme",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Thyme is a purpose-built operating system for financial advisors, a specialist role in wealth management. The product would lose its core value outside the financial advisory context, qualifying it as vertical intelligence for financial services."
+  },
+  {
+    "slug": "ticket-wallet",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Retail & E-commerce Operations",
+    "confidence": 0.72,
+    "adjacent": "Personal AI > Manage Life > Personal Finance, Shopping & Home",
+    "rationale": "Ticket Wallet provides AI-optimized pricing and resale automation for season ticket holders and brokers, operating as an e-commerce/marketplace operations tool for the ticketing commerce segment."
+  },
+  {
+    "slug": "tigereye",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Construction & Field Operations",
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "TigerEye explicitly eliminates inefficiencies for construction professionals building physical infrastructure — a direct vertical AI application for the construction industry."
+  },
+  {
+    "slug": "tilt-fka-delphia",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.80,
+    "adjacent": "Enabling AI > Deploy & Control > AI Security, Safety & Governance",
+    "rationale": "Tilt builds an audited investment methodology layer for AI agents touching portfolios, serving investment firms and wealth managers with governance infrastructure specific to the investing domain."
+  },
+  {
+    "slug": "tinfoil",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "AI Security, Safety & Governance",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Tinfoil makes AI workloads secure and provably private through encrypted inference — core AI security and privacy infrastructure for organizations deploying AI systems."
+  },
+  {
+    "slug": "tint",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Insurance Distribution & Operations",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Tint is an API-first platform enabling tech companies to embed insurance products into their offerings — purpose-built insurance distribution infrastructure requiring deep insurance regulatory knowledge."
+  },
+  {
+    "slug": "tiptap",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Meetings, Documents & Collaboration",
+    "rationale": "Tiptap is a suite of open-source React content-editing and real-time collaboration tools for developers building AI-powered applications. Its primary customers are builders, not end-users, positioning it as AI application infrastructure."
+  },
+  {
+    "slug": "tire-swing",
+    "l1": "Vertical Intelligence",
+    "l2": "Public Sector",
+    "l3": "Government & Public Administration",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Business Operations > Legal, Compliance & Risk",
+    "rationale": "Tire Swing automates resident and applicant eligibility evaluations for affordable housing programs — a government-regulated compliance domain requiring specialized housing program knowledge and sovereign distribution channels."
+  },
+  {
+    "slug": "tiriel-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Logistics, Supply Chain & Fleet",
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "Tiriel (formerly TrackChain) is explicitly an AI workforce for freight dispatch, automating a core logistics operations role with domain-specific knowledge."
+  },
+  {
+    "slug": "tivara",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.80,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "Tivara builds an AI workforce for medical groups, most likely automating administrative and operational workflows in healthcare practice management."
+  },
+  {
+    "slug": "toko",
+    "l1": "Personal AI",
+    "l2": "Learn & Advance",
+    "l3": "Learning, Tutoring & Career",
+    "confidence": 0.90,
+    "adjacent": "Vertical Intelligence > Education & Training > Institutional Learning & Teaching",
+    "rationale": "Toko is a consumer mobile app helping English learners in East Asia achieve speaking fluency through AI conversation practice, targeting individuals rather than educational institutions."
+  },
+  {
+    "slug": "tolmo",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Testing, Quality & App Security",
+    "confidence": 0.78,
+    "adjacent": "Enabling AI > Deploy & Control > AI Security, Safety & Governance",
+    "rationale": "Tolmo is an agent-driven security platform securing code, CI pipelines, and cloud applications — application security tooling for engineering and security teams across industries."
+  },
+  {
+    "slug": "toma",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Automotive & Mobility Services",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Toma builds an AI software suite for underserved industries starting with automotive — its go-to-market and initial product focus is automotive, warranting a vertical classification."
+  },
+  {
+    "slug": "toolify",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.82,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Toolify is a developer-first platform for building internal tools with AI, helping engineering teams move beyond low-code builder limitations — a software development acceleration tool."
+  },
+  {
+    "slug": "toothy-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Toothy AI builds agents handling insurance verification and billing for dental clinics — dental-specific RCM and administrative workflows requiring healthcare and dental billing domain expertise."
+  },
+  {
+    "slug": "top-road",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.70,
+    "adjacent": "Horizontal Work > Business Operations > Finance, Accounting & Procurement",
+    "rationale": "Top Road provides no-code payment and analytics tools for creators monetizing GPT Store apps, functioning as a monetization and analytics layer for AI application developers."
+  },
+  {
+    "slug": "topline-pro",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Construction & Field Operations",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Revenue > Marketing, Advertising & Growth",
+    "rationale": "Topline Pro is a Generative AI platform specifically for home service professionals (contractors, plumbers, electricians) to be discovered and book more jobs — an industry-specific platform for field service businesses."
+  },
+  {
+    "slug": "topo",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.91,
+    "adjacent": null,
+    "rationale": "Topo is an all-in-one B2B outbound sales AI platform using AI agents to help companies reach the right leads — a clear sales prospecting automation tool."
+  },
+  {
+    "slug": "topological",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Materials & Scientific Engineering",
+    "confidence": 0.83,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Manufacturing, Quality & Maintenance",
+    "rationale": "Topological develops physics-based foundation models for CAD optimization, helping hardware engineering teams accelerate design — AI for materials and mechanical engineering simulation."
+  },
+  {
+    "slug": "torus",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Construction & Field Operations",
+    "confidence": 0.80,
+    "adjacent": "Horizontal Work > Business Operations > Legal, Compliance & Risk",
+    "rationale": "Torus is described as 'Legora for physical engineering firms,' helping engineering firms and project owners build infrastructure faster — deeply vertical AI for the AEC industry."
+  },
+  {
+    "slug": "touchmark",
+    "l1": "Enabling AI",
+    "l2": "Compute & Silicon",
+    "l3": "Cloud, GPU & Distributed Compute",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Touchmark is a forward market for AI inference compute capacity, allowing buyers to lock in GPU inference tokens at fixed prices — compute procurement infrastructure for AI workloads."
+  },
+  {
+    "slug": "tower",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Legal, Compliance & Risk",
+    "confidence": 0.83,
+    "adjacent": "Vertical Intelligence > Financial Services & Insurance > Banking, Lending, Payments & Investing",
+    "rationale": "Tower accelerates M&A transactional due diligence through AI — a legal and deal-process workflow used across industries by legal, finance, and corporate development teams."
+  },
+  {
+    "slug": "trace-so",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Trace is a workflow orchestration platform giving AI agents shared context across systems and enabling human-AI coordination — direct enabling infrastructure for building and running multi-agent systems."
+  },
+  {
+    "slug": "tracecat",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Testing, Quality & App Security",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Deploy & Control > AI Security, Safety & Governance",
+    "rationale": "Tracecat is an open-source AI-native security automation platform helping security teams build agents and automate security operations workflows — sold to security engineers across organizations."
+  },
+  {
+    "slug": "traceforce",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "AI Security, Safety & Governance",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Software Engineering & IT > Testing, Quality & App Security",
+    "rationale": "Traceforce secures AI applications (ChatGPT, Claude) at the device level, providing endpoint governance and security specifically for AI-native apps in enterprise deployments."
+  },
+  {
+    "slug": "traceloop",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "Traceloop provides full visibility into LLM prompts, responses, and failures with quality tracking and anomaly detection — a purpose-built LLM observability platform."
+  },
+  {
+    "slug": "tracer",
+    "l1": "Enabling AI",
+    "l2": "Models & Training",
+    "l3": "AI Research & Reasoning Systems",
+    "confidence": 0.73,
+    "adjacent": "Enabling AI > Models & Training > Training, Fine-tuning & Optimization",
+    "rationale": "Tracer is an AI research lab building more capable and efficient AI through model coordination techniques — research advancing multi-model systems and reasoning rather than a direct application product."
+  },
+  {
+    "slug": "traceroot-ai",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "TraceRoot provides open-source observability and self-healing for AI agents, capturing traces and automatically triggering fixes — agent observability and reliability tooling."
+  },
+  {
+    "slug": "traces",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.63,
+    "adjacent": "Vertical Intelligence > Built World > Real Estate, Architecture & Property",
+    "rationale": "Traces provides a computer vision API for video stream analysis with multiple use cases (people counting, forensic search, false alarm filtering), selling to developers building downstream security and analytics applications rather than serving a single industry vertical."
+  },
+  {
+    "slug": "tractian",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Manufacturing, Quality & Maintenance",
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "Tractian transforms machine sensor data into uptime and maintenance intelligence for asset-heavy manufacturing industries — a canonical predictive maintenance and industrial AI platform."
+  },
+  {
+    "slug": "tradeflow",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "TradeFlow automates settlement operations for financial securities — a core capital markets workflow requiring deep financial operations expertise and serving financial institutions."
+  },
+  {
+    "slug": "tradex",
+    "l1": "Vertical Intelligence",
+    "l2": "Media & Entertainment",
+    "l3": "Media, Creator & Entertainment Operations",
+    "confidence": 0.75,
+    "adjacent": "Horizontal Work > Revenue > Marketing, Advertising & Growth",
+    "rationale": "Mindbase (tradex) builds AI avatar platforms for creating AI influencers that autonomously generate content and engage fans — serving the creator economy and professional media/influencer marketing industry."
+  },
+  {
+    "slug": "trainloop",
+    "l1": "Enabling AI",
+    "l2": "Models & Training",
+    "l3": "Training, Fine-tuning & Optimization",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "TrainLoop makes reinforcement learning fine-tuning effortless for developers to supercharge LLM performance — directly in the model training and optimization tooling space."
+  },
+  {
+    "slug": "trainy",
+    "l1": "Enabling AI",
+    "l2": "Compute & Silicon",
+    "l3": "Cloud, GPU & Distributed Compute",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Trainy's Konduktor platform provides GPU cluster scheduling and management for AI training and serving workloads — infrastructure for managing distributed compute systems."
+  },
+  {
+    "slug": "trapeze",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.87,
+    "adjacent": "Enabling AI > Build & Orchestrate > Voice & Speech Infrastructure",
+    "rationale": "Trapeze builds voice AI agents that let doctors handle patient calls 24/7 — automating patient scheduling and intake, a healthcare administrative workflow requiring medical practice domain knowledge."
+  },
+  {
+    "slug": "trata",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Search, Research & Analytics",
+    "rationale": "Trata is an AI-powered research desk for hedge funds, using agents to interview analysts and deliver investment insights — purpose-built for the investment research workflow in financial services."
+  },
+  {
+    "slug": "trava",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Logistics, Supply Chain & Fleet",
+    "confidence": 0.76,
+    "adjacent": "Horizontal Work > Business Operations > Legal, Compliance & Risk",
+    "rationale": "Trava builds AI agents for global trade compliance including duty optimization and tariff classification — deeply embedded in import/export logistics operations requiring specialized customs and trade expertise."
+  },
+  {
+    "slug": "traverse",
+    "l1": "Enabling AI",
+    "l2": "Models & Training",
+    "l3": "AI Research & Reasoning Systems",
+    "confidence": 0.66,
+    "adjacent": "Enabling AI > Data & Context > Data Acquisition & Labeling",
+    "rationale": "Traverse is a W26 ML/RL research lab focused on 'non-verifiable work' — likely advancing reward modeling and evaluation for hard-to-assess AI tasks — fitting the AI research and reasoning systems category."
+  },
+  {
+    "slug": "traverse-technologies",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Energy, Climate & Utilities",
+    "confidence": 0.87,
+    "adjacent": null,
+    "rationale": "Traverse Technologies is an AI-driven engineering firm that identifies optimal sites for wind farms and hydropower dams — specialized AI for renewable energy infrastructure siting and development."
+  },
+  {
+    "slug": "treble-ai",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Treble.ai helps companies build and scale marketing campaigns through WhatsApp — a marketing automation and campaign management tool applicable across industries."
+  },
+  {
+    "slug": "treinta",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Treinta powers SMBs with finance, inventory, and sales tools across US and Latin America — primarily financial management and back-office operations software for small businesses."
+  },
+  {
+    "slug": "trelium",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Trelium's tagline 'The Agent to Build Your Agents' positions it as an agent development and orchestration platform for AI builders."
+  },
+  {
+    "slug": "trellis-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Trellis AI accelerates medication access by automating pre-service workflows (likely prior authorization and patient access processes) — healthcare administration requiring clinical and billing domain expertise."
+  },
+  {
+    "slug": "trellistech",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Restaurants, Hospitality & Travel",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Trellis builds AI agents that run short-term rental operations end-to-end — an AI workforce for the hospitality/vacation rental industry with deep platform-specific workflows."
+  },
+  {
+    "slug": "trellus",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Trellus delivers real-time AI coaching prompts to salespeople during live prospect calls — a direct sales performance and SDR productivity tool."
+  },
+  {
+    "slug": "trident",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Testing, Quality & App Security",
+    "confidence": 0.90,
+    "adjacent": "Enabling AI > Deploy & Control > AI Security, Safety & Governance",
+    "rationale": "Trident is a modern AI-powered continuous penetration testing agent that finds real exploitable vulnerabilities — application security tooling for engineering and security teams."
+  },
+  {
+    "slug": "trident-bioscience",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Drug Discovery & Biological R&D",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Trident Bioscience builds computational tools to expedite discovery and optimization of useful proteins — core biological R&D tooling for the life sciences industry."
+  },
+  {
+    "slug": "trieve",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Retrieval, Memory & Knowledge",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Trieve provides an all-in-one API for search, RAG, and recommendations — infrastructure combining retrieval, vector search, and knowledge systems that ground AI applications in external data."
+  },
+  {
+    "slug": "trigger-dev",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Trigger.dev is an open-source platform for building and deploying fully-managed AI agents and long-running workflows in TypeScript — a direct agent orchestration infrastructure product."
+  },
+  {
+    "slug": "trim",
+    "l1": "Enabling AI",
+    "l2": "Models & Training",
+    "l3": "Foundation & Domain Models",
+    "confidence": 0.80,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Materials & Scientific Engineering",
+    "rationale": "Trim is building a foundation model for physics that simulates real-world physical systems — a domain-specific foundation model whose model is the primary commercial product."
+  },
+  {
+    "slug": "triomics",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Clinical Care, Diagnostics & Documentation",
+    "confidence": 0.87,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Administration, RCM & Patient Access",
+    "rationale": "Triomics builds AI agents for oncology EHRs and clinical trial matching — clinical decision support and documentation tools deeply integrated with cancer care workflows."
+  },
+  {
+    "slug": "trm-labs",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Fraud, Identity & Financial Compliance",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "TRM Labs provides blockchain intelligence and financial crime analytics for AML and fraud detection — specialized financial compliance infrastructure for regulated institutions."
+  },
+  {
+    "slug": "trope",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "General Workflow & Back Office",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Business Operations > Finance, Accounting & Procurement",
+    "rationale": "Trope is an AI-native ERP system integrator for the Microsoft ecosystem, helping engineering firms implement and optimize enterprise back-office systems — cross-functional workflow and systems integration."
+  },
+  {
+    "slug": "trueclaim",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "TrueClaim rebuilds health plan administration (TPA) software from the ground up, including claims processing and benefit management — core healthcare revenue cycle and plan operations."
+  },
+  {
+    "slug": "truemetrics",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Logistics, Supply Chain & Fleet",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Truemetrics helps logistics and courier companies find customers faster by detecting and mapping parking and building entry points — last-mile delivery operations intelligence."
+  },
+  {
+    "slug": "trueplace",
+    "l1": "Personal AI",
+    "l2": "Learn & Advance",
+    "l3": "Learning, Tutoring & Career",
+    "confidence": 0.80,
+    "adjacent": "Horizontal Work > Business Operations > HR, Recruiting & Workforce",
+    "rationale": "Trueplace's AI supercharges career preparation for individuals — a personal career coaching tool targeting individual consumers preparing for their professional future."
+  },
+  {
+    "slug": "truewind",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Truewind is a digital staff accountant AI platform — a horizontal accounting automation tool that replaces human accounting work across business types."
+  },
+  {
+    "slug": "truffle-ai",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.78,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Truffle AI (AWS for AI Agents) provides APIs and infrastructure for developers to integrate AI agents into any software application — an enabling-layer developer tool rather than an end application."
+  },
+  {
+    "slug": "trustai",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "AI Security, Safety & Governance",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "TrustAI provides continuous compliance and governance for AI agents on sensitive systems, running evals across trust dimensions — core AI safety and governance infrastructure."
+  },
+  {
+    "slug": "truthsystems",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "AI Security, Safety & Governance",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Truth Systems provides a real-time compliance agent that governs generative AI use by translating enterprise policies into enforcement actions — AI governance and safety infrastructure."
+  },
+  {
+    "slug": "truva",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Truva automates sales busywork for sales teams using AI agents, saving hours per week so reps can focus on selling — a direct sales productivity and prospecting tool."
+  },
+  {
+    "slug": "trybloom",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.70,
+    "adjacent": "Horizontal Work > Revenue > Marketing, Advertising & Growth",
+    "rationale": "Bloom is the brand layer for agents, turning brand identity into infrastructure that any agent or app can use — a developer-facing SDK and API enabling branded AI experiences."
+  },
+  {
+    "slug": "trycardinal-ai",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Revenue > Marketing, Advertising & Growth",
+    "rationale": "Cardinal builds revenue agents for GTM teams, automating revenue operations and sales workflows for go-to-market functions."
+  },
+  {
+    "slug": "tryjanet",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Enterprise Agents & AI Coworkers",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Janet AI is an autonomous product management system that listens to channels, synthesizes feedback, creates plans, and manages tickets across multiple tools — a broad-purpose enterprise AI coworker handling multi-function responsibilities."
+  },
+  {
+    "slug": "tryprism",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "HR, Recruiting & Workforce",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Prism is an AI-native recruiting agency using software and agents to find companies better candidates — a talent acquisition service targeting the HR and recruiting function."
+  },
+  {
+    "slug": "tuesday-labs",
+    "l1": "Embodied AI",
+    "l2": "Consumer Robotics",
+    "l3": "Home & Consumer Robots",
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "Tuesday makes delightful robots that tidy the home — consumer domestic robots where physical hardware and AI autonomy together constitute the core product."
+  },
+  {
+    "slug": "tule",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Agriculture & Food Systems",
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "Tule helps farmers make irrigation decisions using sensor and computer vision technology — a direct agricultural AI application requiring farm operations domain expertise."
+  },
+  {
+    "slug": "turing-college",
+    "l1": "Vertical Intelligence",
+    "l2": "Education & Training",
+    "l3": "Workforce & Skills Training",
+    "confidence": 0.87,
+    "adjacent": "Personal AI > Learn & Advance > Learning, Tutoring & Career",
+    "rationale": "Turing College is an AI-driven online school reskilling and upskilling busy professionals in data science and ML — an employer-oriented workforce training institution rather than a consumer app."
+  },
+  {
+    "slug": "turing-labs-inc",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Materials & Scientific Engineering",
+    "confidence": 0.74,
+    "adjacent": "Vertical Intelligence > Life Sciences > Labs, Trials & Biomanufacturing",
+    "rationale": "Turing Labs uses AI to predict formulation and product R&D for consumer goods brands — applying computational materials and formulation science AI to non-pharmaceutical product development."
+  },
+  {
+    "slug": "turntable",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Search, Research & Analytics",
+    "confidence": 0.83,
+    "adjacent": "Enabling AI > Data & Context > Data Pipelines & Transformation",
+    "rationale": "Turntable is an AI-native analytics OS for analytics teams, enabling natural language data pipeline building and BI across any organization — a horizontal analytics and intelligence tool."
+  },
+  {
+    "slug": "tusk",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Testing, Quality & App Security",
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "Tusk is an AI agent that generates unit and integration tests for developers — purpose-built software testing automation for engineering teams."
+  },
+  {
+    "slug": "tweeksio",
+    "l1": "Personal AI",
+    "l2": "Create & Produce",
+    "l3": "Personal Creation & Productivity",
+    "confidence": 0.68,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Tweeks.io helps individuals build Chrome plugins to customize websites for personal use, primarily targeting consumer users who want websites to work exactly how they want."
+  },
+  {
+    "slug": "twentytwo",
+    "l1": "Vertical Intelligence",
+    "l2": "Public Sector",
+    "l3": "Defense, Aerospace & Public Safety",
+    "confidence": 0.78,
+    "adjacent": "Enabling AI > Deploy & Control > AI Security, Safety & Governance",
+    "rationale": "TwentyTwo provides AI infrastructure for biosecurity — protecting against biological threats arising from AI-enabled biology engineering — a public safety and defense mission requiring sovereign distribution."
+  },
+  {
+    "slug": "twine",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Customer Support & Success",
+    "confidence": 0.71,
+    "adjacent": "Horizontal Work > Revenue > Sales & Prospecting",
+    "rationale": "Twine captures incoming calls and texts for service businesses and converts them into booked revenue — primarily an inbound lead capture and customer conversion tool, closer to customer success/support automation than outbound prospecting."
+  },
+  {
+    "slug": "two-dots",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.77,
+    "adjacent": "Vertical Intelligence > Financial Services & Insurance > Fraud, Identity & Financial Compliance",
+    "rationale": "Two Dots builds an AI consumer underwriting automation agent — primarily a credit/lending decision workflow for financial institutions, though with fraud prevention elements."
+  },
+  {
+    "slug": "twolabs",
+    "l1": "Embodied AI",
+    "l2": "Robotics Platforms",
+    "l3": "General Robotics & Enabling Hardware",
+    "confidence": 0.87,
+    "adjacent": "Embodied AI > Industrial Autonomy > Industrial, Warehouse & Field Robots",
+    "rationale": "Twolabs builds modular humanoid robots and a software platform allowing anyone to train and deploy them — a general-purpose robotic platform enabling builders across diverse robotic applications."
+  }
+]

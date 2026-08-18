@@ -1,0 +1,58 @@
+slug: polar
+name: Polar
+website: https://www.polarfi.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.polarfi.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 5
+  - url: https://polarfi.com/#features
+    route: /
+    file: index.md
+    status: success
+    images_saved: 3
+  - url: https://polarfi.com/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://polarfi.com/reviews
+    route: /reviews
+    file: reviews.md
+    status: success
+    images_saved: 0
+  - url: https://polarfi.com/blog/best-airbnb-payout-method
+    route: /blog/best-airbnb-payout-method
+    file: blog/best-airbnb-payout-method.md
+    status: success
+    images_saved: 0
+  - url: https://polarfi.com/blog/best-exchange-rate-for-usd-earnings-with-usdt
+    route: /blog/best-exchange-rate-for-usd-earnings-with-usdt
+    file: blog/best-exchange-rate-for-usd-earnings-with-usdt.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://polarfi.com/images/home-light.png
+    file: 01_home-light.png
+  - url: https://polarfi.com/images/transfer-light.png
+    file: 02_transfer-light.png
+  - url: https://polarfi.com/images/save-light.png
+    file: 03_save-light.png
+  - url: https://polarfi.com/images/details-light.png
+    file: 04_details-light.png
+  - url: https://polarfi.com/images/kyc-get-started-light.png
+    file: 05_kyc-get-started-light.png
+  - url: https://polarfi.com/images/home-light.png
+    file: 06_home-light.png
+  - url: https://polarfi.com/images/transfer-light.png
+    file: 07_transfer-light.png
+  - url: https://polarfi.com/images/save-light.png
+    file: 08_save-light.png

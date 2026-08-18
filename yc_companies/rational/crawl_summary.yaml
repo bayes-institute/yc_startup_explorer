@@ -1,0 +1,44 @@
+slug: rational
+name: Rational
+website: https://rational.to
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 1
+skipped: null
+error: null
+pages:
+  - url: https://rational.to
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://rational.to/product.html
+    route: /product.html
+    file: product.html.md
+    status: success
+    images_saved: 1
+  - url: https://rational.to/book-demo.html#bookDemoCalendar
+    route: /book-demo.html
+    file: book-demo.html.md
+    status: success
+    images_saved: 0
+  - url: https://rational.to/blog/enterprise-technology-company.html
+    route: /blog/enterprise-technology-company.html
+    file: blog/enterprise-technology-company.html.md
+    status: success
+    images_saved: 0
+  - url: https://rational.to/security.html
+    route: /security.html
+    file: security.html.md
+    status: success
+    images_saved: 0
+  - url: https://rational.to/about.html
+    route: /about.html
+    file: about.html.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://rational.to/assets/blog/tenace-accounting-desk.jpg
+    file: 01_tenace-accounting-desk.jpg

@@ -1,0 +1,71 @@
+slug: flowglad
+name: Flowglad
+url: https://www.ycombinator.com/companies/flowglad
+tagline: Analyze, act, and automate across systems
+description: A unified home for your team's cross-system automations, context, and knowledge.
+batch: W20
+batch_name: Winter 2020
+status: Active
+year_founded: 2025
+team_size: 7
+location: New York City, NY
+city: New York City
+country: US
+industries:
+  - Artificial Intelligence
+  - AI
+  - APIs
+market_industries:
+  primary: AI
+  secondary: null
+  segment:
+    l1: Horizontal Work
+    l2: Business Operations
+    l3: General Workflow & Back Office
+    confidence: 0.75
+    adjacent: Horizontal Work > Business Operations > Enterprise Agents & AI Coworkers
+    rationale: Flowglad provides a unified home for cross-system automations, context, and knowledge for teams, spanning multiple functions. Its cross-functional workflow automation scope without a single-function focus places it in General Workflow & Back Office.
+tags: null
+links:
+  website: https://flowglad.com
+  linkedin: https://www.linkedin.com/company/flowglad
+  twitter: https://twitter.com/flowglad
+  facebook: null
+  crunchbase: null
+  github: https://github.com/flowglad/flowglad/
+founders:
+  - name: Agree Ahmed
+    role: Co-Founder
+    bio: Co-founder Flowglad.
+    twitter: https://x.com/agreeahmed
+    linkedin: https://www.linkedin.com/in/agreea
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/53bbf67c5cbb74709628e982f7f5c01bfbece09b.jpg
+  - name: Harrison Telyan
+    role: Founder
+    bio: |-
+      Co-Founder of Flowglad.com - Analyze, act, and automate across systems.
+
+      Prev. co-founded NUMI (Profitable Spin-out), your startup's design dept.
+
+      RISD/Y Combinator alum with 10 years of product design experience. Imgur's founding product designer, responsible for helping scale to 330 million MAUs.
+
+      Passionate about helping companies find PMF and growth with design. Forever interested about the intersection of design and business.
+
+      Climbed Everest, never had coffee, straightened my own teeth 😁
+    twitter: https://twitter.com/harrisontelyan/
+    linkedin: https://www.linkedin.com/in/harrisontelyan/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/192156ecfd00248047f9a6dd8d55f37e2f537da9.jpg
+news: []
+launches:
+  - title: 'Flowglad: the Open Source, Zero Webhooks Payments Provider'
+    url: https://www.ycombinator.com/launches/P0L-flowglad-the-open-source-zero-webhooks-payments-provider
+    date: null
+  - title: 🎨 NUMI - Your startup's design department
+    url: https://www.ycombinator.com/launches/JSv-numi-your-startup-s-design-department
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 12974
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/a33924c9ef04561b7f186705a82e3da8b6e9251d.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

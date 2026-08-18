@@ -1,0 +1,62 @@
+slug: rimba
+name: Rimba
+website: https://rimba.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://rimba.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.rimba.ai/case-study
+    route: /case-study
+    file: case-study.md
+    status: success
+    images_saved: 0
+  - url: https://www.rimba.ai/post/how-morrow-renewables-gained-better-data-visibility-across-its-operating-sites
+    route: /post/how-morrow-renewables-gained-better-data-visibility-across-its-operating-sites
+    file: post/how-morrow-renewables-gained-better-data-visibility-across-its-operating-sites.md
+    status: success
+    images_saved: 0
+  - url: https://www.rimba.ai/post/operational-analytics-for-process-optimization-at-an-rng-production-facility
+    route: /post/operational-analytics-for-process-optimization-at-an-rng-production-facility
+    file: post/operational-analytics-for-process-optimization-at-an-rng-production-facility.md
+    status: success
+    images_saved: 0
+  - url: https://www.rimba.ai/post/carbon-management-case-study-5
+    route: /post/carbon-management-case-study-5
+    file: post/carbon-management-case-study-5.md
+    status: success
+    images_saved: 0
+  - url: https://www.rimba.ai/#product-section
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/67ea9dc6bbb8a2dd8d46ba56/69b380d01664abce07511cf4_novilla%201.png
+    file: 01_69b380d01664abce07511cf4_novilla_201.png
+  - url: >-
+      https://cdn.prod.website-files.com/69ac74c68b7cb0400689d64d/69b3745514a352f4554cf11b_Screenshot%202026-03-11%20151816.png
+    file: 02_69b3745514a352f4554cf11b_Screenshot_.png
+  - url: >-
+      https://cdn.prod.website-files.com/67ea9dc6bbb8a2dd8d46ba56/699545fd082530a49bcb9bd5_Rimba%20AI%20Data%20%20Automation%20for%20Compliance.png
+    file: 03_699545fd082530a49bcb9bd5_Rimba_20AI_.png
+  - url: https://cdn.prod.website-files.com/69ac74c68b7cb0400689d64d/69b2107a8d6a8fba5070a5ed_novilla%201.png
+    file: 04_69b2107a8d6a8fba5070a5ed_novilla_201.png
+  - url: https://cdn.prod.website-files.com/67ea9dc6bbb8a2dd8d46ba56/69b380b81cf9a10986ba89e9_rimba-honeycomb.svg
+    file: 05_69b380b81cf9a10986ba89e9_rimba-honey.svg
+  - url: https://cdn.prod.website-files.com/67ea9dc6bbb8a2dd8d46ba56/69b380b81cf9a10986ba89e9_rimba-honeycomb.svg
+    file: 06_69b380b81cf9a10986ba89e9_rimba-honey.svg
+  - url: >-
+      https://cdn.prod.website-files.com/67ea9dc6bbb8a2dd8d46ba56/69b380d01664abce07511cf1_Morrow%20Renewables%20Logo.png
+    file: 07_69b380d01664abce07511cf1_Morrow_20Re.png
+  - url: >-
+      https://cdn.prod.website-files.com/69ac74c68b7cb0400689d64d/69b1be17cb8e6aacc984eee5_Morrow%20Renewables%20Logo.png
+    file: 08_69b1be17cb8e6aacc984eee5_Morrow_20Re.png

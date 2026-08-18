@@ -1,0 +1,33 @@
+slug: scispot-io
+name: Scispot
+website: https://scispot.io
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://scispot.io
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+images:
+  - url: https://cdn.prod.website-files.com/61c463c70889dd1fe2be377f/6a19b54970056bbef3a8d65b_aperaturebio%20logo.jpg
+    file: 01_6a19b54970056bbef3a8d65b_aperaturebi.jpg
+  - url: https://cdn.prod.website-files.com/61c463c70889dd1fe2be377f/67c5be08523e605d22426249_one%20scl.svg
+    file: 02_67c5be08523e605d22426249_one_20scl.svg
+  - url: https://cdn.prod.website-files.com/61c463c70889dd1fe2be377f/67c626e2dc8241d58794c95a_start%20to%20end%20(1).svg
+    file: 03_67c626e2dc8241d58794c95a_start_20to_.svg
+  - url: https://cdn.prod.website-files.com/61c463c70889dd1fe2be377f/67c62704fe3af97054c9fc35_alert%20(1).svg
+    file: 04_67c62704fe3af97054c9fc35_alert_20_1_.svg
+  - url: https://cdn.prod.website-files.com/61c463c70889dd1fe2be377f/6a19b25614edfcd7f9569a59_vial%20logo.png
+    file: 05_6a19b25614edfcd7f9569a59_vial_20logo.png
+  - url: https://cdn.prod.website-files.com/61c463c70889dd1fe2be377f/6a19b2c4a9df9d67df66c7c8_phase%20genomics%20logo.png
+    file: 06_6a19b2c4a9df9d67df66c7c8_phase_20gen.png
+  - url: https://cdn.prod.website-files.com/61c463c70889dd1fe2be377f/6a19b2f43e8e6e444db93724_astrin%20logo.jpg
+    file: 07_6a19b2f43e8e6e444db93724_astrin_20lo.jpg
+  - url: https://cdn.prod.website-files.com/61c463c70889dd1fe2be377f/6a19b3c72bf04d67c2e259f6_CAN%20Health%20logo.png
+    file: 08_6a19b3c72bf04d67c2e259f6_CAN_20Healt.png

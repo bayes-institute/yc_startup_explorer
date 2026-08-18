@@ -1,0 +1,722 @@
+[
+  {
+    "slug": "ashr",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.90,
+    "adjacent": "Horizontal Work > Software Engineering & IT > Testing, Quality & App Security",
+    "rationale": "Ashr is a fully contained test and evals platform specifically for AI agents, generating user journeys and catching failures across tool calls and results. The direct customer is an AI builder testing their agent, placing it squarely in Enabling AI's evaluation layer."
+  },
+  {
+    "slug": "aside",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Browser & Computer-Use Infrastructure",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Aside is an AI browser that allows agents to perform real work across existing websites using mouse/keyboard interaction, ranking #1 on agentic browsing benchmarks. It is browser and computer-use infrastructure that developers and power users use to build or run AI-driven web automation."
+  },
+  {
+    "slug": "asim",
+    "l1": "Personal AI",
+    "l2": "Create & Produce",
+    "l3": "Personal Creation & Productivity",
+    "confidence": 0.68,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "aSim is a consumer-oriented no-code app builder where individuals build and share apps with friends via prompting — marketed in consumer/social terms ('next TikTok'). Despite the app-building function, the target user is a consumer rather than a developer, landing it in Personal AI creation."
+  },
+  {
+    "slug": "askdata",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Search, Research & Analytics",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Business Operations > Finance, Accounting & Procurement",
+    "rationale": "Askdata lets business users interact with their connected data sources through natural language to receive personalized data insights — a cross-industry analytics tool sold to functional roles needing business intelligence."
+  },
+  {
+    "slug": "askmyclass-now-soundkins",
+    "l1": "Vertical Intelligence",
+    "l2": "Education & Training",
+    "l3": "Institutional Learning & Teaching",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "AskMyClass is an AI learning assistant for teachers and students using smart speakers for classroom management, lesson support, and social-emotional learning — a tool deeply embedded in school workflows and sold to educators."
+  },
+  {
+    "slug": "assemble",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "DevOps, SRE & IT Operations",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Assemble deploys AI agents that perform development work inside core enterprise systems (ERP, CRM, HRIS), scoping dependencies, building logic, and validating changes — a tool for IT teams managing enterprise software operations."
+  },
+  {
+    "slug": "assembly-com",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Customer Support & Success",
+    "confidence": 0.65,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Assembly is an AI-powered client portal and CRM for professional service firms, combining client communications, tasks, payments, and an AI assistant with full client context — primarily a client relationship and onboarding management tool."
+  },
+  {
+    "slug": "assembly-hoa",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Real Estate, Architecture & Property",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Assembly HOA is an AI-native HOA management company that combines professional expertise with intelligent software to run homeowner associations, covering operations, automations, and property value protection — deeply embedded in residential property management."
+  },
+  {
+    "slug": "assemblyai",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Voice & Speech Infrastructure",
+    "confidence": 0.97,
+    "adjacent": null,
+    "rationale": "AssemblyAI provides speech-to-text and speech understanding models via API to developers building Voice AI products — the canonical example of voice infrastructure sold to AI builders, not end users."
+  },
+  {
+    "slug": "assistant-ui",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "assistant-ui is an open-source React component library and backend-as-a-service that helps frontend developers add AI chat to their applications, with integrations into popular agent frameworks — developer SDK sold to AI product teams."
+  },
+  {
+    "slug": "asteroid",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.72,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Asteroid provides an AI-powered integration layer specifically for healthcare — connecting EHRs, payer portals, and legacy desktop systems. Healthcare-specific domain knowledge (payer systems, EHR schemas) is core to its value, placing it in Vertical Intelligence rather than generic integration tooling."
+  },
+  {
+    "slug": "astor",
+    "l1": "Personal AI",
+    "l2": "Manage Life",
+    "l3": "Personal Finance, Shopping & Home",
+    "confidence": 0.82,
+    "adjacent": "Vertical Intelligence > Financial Services & Insurance > Banking, Lending, Payments & Investing",
+    "rationale": "Astor is a consumer-facing AI investment advisor for retail investors, working around the clock to surface investment ideas at zero advisory fees — a personal finance AI product marketed directly to individual investors."
+  },
+  {
+    "slug": "astraea",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Labs, Trials & Biomanufacturing",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Astraea automates clinical trial biometrics (CDISC mapping, SDTM, ADaM, TFLs, QC) from raw study inputs to FDA-ready outputs — highly specialized clinical trial operations software requiring deep life-sciences regulatory knowledge."
+  },
+  {
+    "slug": "astrix-health",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.70,
+    "adjacent": "Horizontal Work > Business Operations > HR, Recruiting & Workforce",
+    "rationale": "Matcha (formerly Astrix Health) is a recruiting platform specifically for clinical talent at hospitals, matching candidates to organizations by clinical qualifications and cultural fit — healthcare-specific talent acquisition with domain knowledge of clinical credentials."
+  },
+  {
+    "slug": "astro",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Energy, Climate & Utilities",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Astro uses AI to identify profitable grid connections and acquire land for renewable energy projects, selling development-ready projects to larger energy companies — an AI-native energy developer deeply embedded in the grid and renewable energy market."
+  },
+  {
+    "slug": "athelas",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Clinical Care, Diagnostics & Documentation",
+    "confidence": 0.75,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Administration, RCM & Patient Access",
+    "rationale": "Athelas (powered by Commure) offers a suite spanning ambient AI documentation, provider copilots, autonomous coding, and RCM — with clinical documentation as the primary product anchor, though it also covers RCM as a secondary function."
+  },
+  {
+    "slug": "athenahq",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "AthenaHQ is an AI SEO platform for generative engine optimization (GEO) and answer engine optimization (AEO), helping brands appear in AI-generated search answers — a marketing tool sold to brand and growth teams across industries."
+  },
+  {
+    "slug": "atla",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Atla is an LLM judge that evaluates AI agents step-by-step, uncovers error patterns across runs, and suggests specific fixes — an evaluation and observability tool for AI builders managing agents in production."
+  },
+  {
+    "slug": "atlaswork",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Legal, Compliance & Risk",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Atlas is an AI contract agent that fills templates, collects signatures, and automates post-signature actions (CRM filing, renewal watching) — contract lifecycle management applicable across industries to any team with contracting needs."
+  },
+  {
+    "slug": "atlia",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Real Estate, Architecture & Property",
+    "confidence": 0.72,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Restaurants, Hospitality & Travel",
+    "rationale": "Atlia is an AI-native short-term rental property management company that runs operations autonomously — embedded in property management workflows for STR operators, placing it in the Built World real estate segment."
+  },
+  {
+    "slug": "atlog",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Voice & Speech Infrastructure",
+    "confidence": 0.70,
+    "adjacent": "Horizontal Work > Revenue > Sales & Prospecting",
+    "rationale": "Atlog creates voice agents with built-in compliance purpose-built for outbound calling and texting, providing the infrastructure layer for companies to automate outbound communications — a voice platform for developers/operators building compliance-ready outbound agents."
+  },
+  {
+    "slug": "atmeto",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Energy, Climate & Utilities",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Atmeto develops ML algorithms that optimize battery storage operations for the energy grid, targeting 100% clean energy — AI applied directly to grid-scale battery management, a specialized energy utility application."
+  },
+  {
+    "slug": "atmo",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Energy, Climate & Utilities",
+    "confidence": 0.75,
+    "adjacent": "Vertical Intelligence > Public Sector > Defense, Aerospace & Public Safety",
+    "rationale": "Atmo builds state-of-the-art AI weather forecasting for governments, militaries, and corporations — weather intelligence is a climate and utility-adjacent application with significant crossover to public sector and defense customers."
+  },
+  {
+    "slug": "atomic",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Atomic provides an API allowing consumer-deposit companies (savings apps, banks) to embed professionally managed investment accounts into their services — a financial infrastructure product squarely in the banking/investing value chain."
+  },
+  {
+    "slug": "atomic-industries",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Manufacturing, Quality & Maintenance",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Atomic Industries is a vertically integrated plastics supplier using AI to design and build optimal injection molds, enabling faster production and moving toward AI-orchestrated mass manufacturing — AI applied to physical plastics production."
+  },
+  {
+    "slug": "atrisa",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Materials & Scientific Engineering",
+    "confidence": 0.75,
+    "adjacent": "Horizontal Work > Software Engineering & IT > Coding, Build & Documentation",
+    "rationale": "Atrisa builds AI agents specifically for analog circuit design — a highly specialized engineering domain requiring deep knowledge of analog electronics, fitting Materials & Scientific Engineering more than general software tooling."
+  },
+  {
+    "slug": "attack-capital",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.55,
+    "adjacent": null,
+    "rationale": "Attack Capital is an investment fund providing access to seed-stage YC startups — a financial services product in the investment/asset-management category, though it operates more as a VC vehicle than a traditional AI application."
+  },
+  {
+    "slug": "attimet",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "Founded by ex-HFT traders from Optiver and DRW, attimet builds AI prediction systems for financial markets (futures, crypto, equities, options) — the 'we predict stuff' tagline and founder backgrounds point to trading/financial prediction."
+  },
+  {
+    "slug": "attunement",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Clinical Care, Diagnostics & Documentation",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Attunement extracts, reconciles, and structures fragmented behavioral health records into a single accurate patient picture for operators, clinicians, and AI systems — clinical data infrastructure specific to behavioral health workflows."
+  },
+  {
+    "slug": "auctor",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "DevOps, SRE & IT Operations",
+    "confidence": 0.60,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Auctor is an agentic OS for system integrators implementing enterprise software, bringing alignment and intelligence to software implementation projects — a tool for IT services/consulting teams managing complex software deployments."
+  },
+  {
+    "slug": "audiofocus",
+    "l1": "Embodied AI",
+    "l2": "Medical & Care Robotics",
+    "l3": "Medical, Surgical & Care Robots",
+    "confidence": 0.68,
+    "adjacent": "Personal AI > Health & Wellbeing > Personal Health, Fitness & Wellness",
+    "rationale": "AudioFocus builds ML-powered hearing aids that filter out noise in environments like restaurants — physical medical devices with embedded AI whose value requires the hardware, fitting Embodied AI's medical device category."
+  },
+  {
+    "slug": "audun",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Audun is an AI-native debt collection platform — a financial operations product in the accounts-receivable and collections segment of banking and lending."
+  },
+  {
+    "slug": "aura-vision",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Retail & E-commerce Operations",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Aura Vision uses existing security cameras with plug-and-play AI to measure customer behavior in physical retail stores — in-store analytics purpose-built for retail operations."
+  },
+  {
+    "slug": "aurelian",
+    "l1": "Vertical Intelligence",
+    "l2": "Public Sector",
+    "l3": "Defense, Aerospace & Public Safety",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Aurelian builds AI tools for 911 centers to handle non-emergency calls, routing and triaging calls autonomously — public safety AI with sovereign government buyers and emergency-response mission requirements."
+  },
+  {
+    "slug": "autarc",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Energy, Climate & Utilities",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Autarc is an agentic OS for energy installers (solar, heat pumps) that automates business workflows and integrates CRM, ERP, and planning tools — workflow automation deeply specific to the energy installation industry."
+  },
+  {
+    "slug": "authzed",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "AI Security, Safety & Governance",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Authzed builds performant and scalable authorization infrastructure used by OpenAI, Zoom, and others to secure AI applications — identity and access-control tooling for AI systems, fitting directly into AI Security, Safety & Governance."
+  },
+  {
+    "slug": "autocomputer",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Browser & Computer-Use Infrastructure",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "AutoComputer is a desktop RPA system using AI computer-use to automate tasks like financial data entry via clicks and keystrokes from a text prompt — AI-powered computer-use infrastructure for desktop automation."
+  },
+  {
+    "slug": "autodial-prev-qwest",
+    "l1": "Personal AI",
+    "l2": "Manage Life",
+    "l3": "Personal Finance, Shopping & Home",
+    "confidence": 0.60,
+    "adjacent": "Horizontal Work > Revenue > Customer Support & Success",
+    "rationale": "Autodial is a consumer service that calls businesses on behalf of individuals to skip busy phone lines — an everyday life utility marketed directly to individual consumers managing interactions with businesses."
+  },
+  {
+    "slug": "automat",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Browser & Computer-Use Infrastructure",
+    "confidence": 0.65,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Automat is AI-enabled RPA using ChatGPT and computer vision, letting operations teams automate using video and natural language — primarily a computer-use and browser automation tool, though it sells to business operations teams who are the end consumer."
+  },
+  {
+    "slug": "automax-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Real Estate, Architecture & Property",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Automax.ai is an AI-native real estate appraisal firm using LiDAR and computer vision to capture property details and generate complete appraisal reports — property-specific AI requiring deep real estate and regulatory knowledge."
+  },
+  {
+    "slug": "automorphic",
+    "l1": "Enabling AI",
+    "l2": "Models & Training",
+    "l3": "Training, Fine-tuning & Optimization",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Automorphic enables developers to infuse domain knowledge into LLMs via fine-tuning with just 10 samples, enabling rapid iteration on custom models — a model fine-tuning and optimization tool for AI builders."
+  },
+  {
+    "slug": "autonomous-technologies-group",
+    "l1": "Personal AI",
+    "l2": "Manage Life",
+    "l3": "Personal Finance, Shopping & Home",
+    "confidence": 0.72,
+    "adjacent": "Vertical Intelligence > Financial Services & Insurance > Banking, Lending, Payments & Investing",
+    "rationale": "Autonomous Technologies Group (ATG) is a superintelligent financial advisor at 0% advisory fees that consolidates personal accounts (401k, IRAs, brokerage, crypto) and manages money for individual users — a consumer personal finance AI."
+  },
+  {
+    "slug": "autopallet-robotics",
+    "l1": "Embodied AI",
+    "l2": "Industrial Autonomy",
+    "l3": "Industrial, Warehouse & Field Robots",
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "AutoPallet Robotics builds warehouse robots that autonomously pick up and move cardboard boxes — physical robots for warehouse operations, a clear fit for Embodied AI's Industrial Autonomy segment."
+  },
+  {
+    "slug": "autosana",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Testing, Quality & App Security",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Deploy & Control > Evaluation, Observability & FinOps",
+    "rationale": "Autosana is an E2E testing layer for AI coding agents, automatically creating, updating, and running tests across iOS, Android, and Web apps from code diffs — AI-powered software QA for developer workflows."
+  },
+  {
+    "slug": "autositu",
+    "l1": "Vertical Intelligence",
+    "l2": "Public Sector",
+    "l3": "Government & Public Administration",
+    "confidence": 0.75,
+    "adjacent": "Vertical Intelligence > Built World > Construction & Field Operations",
+    "rationale": "AutoSitu deploys coordinated AI agents inside cities' cross-department development review workflows for permitting and planning — government administration AI with city agencies as the buyer."
+  },
+  {
+    "slug": "autotab",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Browser & Computer-Use Infrastructure",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Autotab is a drop-in AI knowledge worker that uses mouse and keyboard like a human — users show it tasks, train it with examples, and run it on demand or on schedule. It is computer-use infrastructure enabling AI agents to act like human operators."
+  },
+  {
+    "slug": "autumn",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.65,
+    "adjacent": "Enabling AI > Deploy & Control > Inference, Serving & MLOps",
+    "rationale": "Autumn is open-source billing infrastructure (over Stripe) that helps AI startups manage pricing plans, usage tracking, and feature access — tooling sold to AI product teams building and monetizing AI applications."
+  },
+  {
+    "slug": "autumn-ai",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Autumn AI is a real-time signal intelligence platform for GTM teams that monitors posts, commits, blogs, and announcements to surface buying signals — a sales prospecting and intelligence tool for outbound and account-based selling."
+  },
+  {
+    "slug": "avairsense",
+    "l1": "Embodied AI",
+    "l2": "Consumer Robotics",
+    "l3": "Home & Consumer Robots",
+    "confidence": 0.65,
+    "adjacent": "Personal AI > Health & Wellbeing > Personal Health, Fitness & Wellness",
+    "rationale": "AvairSense builds AI-enabled smart home cameras with on-edge AI for real-time video analysis — physical AI hardware products for consumer home use where the value is inseparable from the camera hardware."
+  },
+  {
+    "slug": "avallon-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Insurance Distribution & Operations",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Avallon AI automates insurance claims operations with AI agents handling routine calls and document processing — a specialized insurance claims workflow automation product."
+  },
+  {
+    "slug": "avent",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Manufacturing, Quality & Maintenance",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Revenue > Sales & Prospecting",
+    "rationale": "Avent deploys AI agents for manufacturers and industrial distributors to automate quoting and order entry, managing sales inboxes and ERP records — industrial commerce AI requiring knowledge of manufacturing pricing and procurement workflows."
+  },
+  {
+    "slug": "averyiq",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Real Estate, Architecture & Property",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "AveryIQ is an AI copilot for property managers and landlords that fills vacancies, resolves maintenance requests, and manages routine tasks — real estate operations AI deeply specific to property management workflows."
+  },
+  {
+    "slug": "aviaryai",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.82,
+    "adjacent": "Vertical Intelligence > Financial Services & Insurance > Insurance Distribution & Operations",
+    "rationale": "AviaryAI builds outbound AI voice agents specifically for banks, credit unions, and insurance companies to make proactive outbound calls — financial-services-specific voice automation requiring knowledge of regulated financial communications."
+  },
+  {
+    "slug": "avina",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Avina is a GTM signals engine that uses AI agents to find prospects ready to buy and automate warm outbound — a sales prospecting and outreach automation tool comparable to Unify or Common Room."
+  },
+  {
+    "slug": "aviro",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Synthetic & Multimodal Data",
+    "confidence": 0.80,
+    "adjacent": "Enabling AI > Data & Context > Data Acquisition & Labeling",
+    "rationale": "Aviro is a research partner for frontier AI labs and Fortune 500 companies building post-training datasets for RL, focusing on long-horizon tool use across coding, computer use, and knowledge work — a data and environment provider for AI training."
+  },
+  {
+    "slug": "avoca",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Revenue > Customer Support & Success",
+    "rationale": "Avoca is an AI-powered voice sales agent for service-based industries that closes customers across channels 24/7 — a sales automation tool, though the 24/7 closing function overlaps with customer support in service business contexts."
+  },
+  {
+    "slug": "avoca-systems",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Avoca Systems is an AI patient access platform built specifically for radiology networks, automating scheduling, faxes, referrals, and patient communications from referral through results — radiology-specific administrative and patient access workflows."
+  },
+  {
+    "slug": "avocado",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Restaurants, Hospitality & Travel",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Avocado is an AI-native restaurant POS combining order management, KDS, kiosks, and online ordering with a built-in AI agent for menu and operations management — a restaurant-specific technology product."
+  },
+  {
+    "slug": "avora",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Clinical Care, Diagnostics & Documentation",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Avora deploys AI agents for dental groups (DSOs) that listen to appointments, identify coachable moments, and chart notes — clinical care and documentation AI embedded in dental practice workflows."
+  },
+  {
+    "slug": "awen",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Content, Design & Media Production",
+    "confidence": 0.65,
+    "adjacent": "Personal AI > Create & Produce > Personal Creation & Productivity",
+    "rationale": "Awen translates creative intent into exceptional visuals through conversation, positioning itself as a professional creative tool that replaces engineering-heavy prompt workflows — primarily a professional creative production tool, though the individual artist use case is also plausible."
+  },
+  {
+    "slug": "axdraft",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Legal, Compliance & Risk",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "AXDRAFT helps corporations draft, negotiate, and approve legal documents via AI-driven Q&A and pattern analysis — a cross-industry legal document automation tool sold to corporate legal teams."
+  },
+  {
+    "slug": "axel-travel",
+    "l1": "Personal AI",
+    "l2": "Manage Life",
+    "l3": "Personal Finance, Shopping & Home",
+    "confidence": 0.80,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Restaurants, Hospitality & Travel",
+    "rationale": "Axel Travel is a consumer AI agent that finds the best travel deals and claims refunds when prices drop after booking — a personal shopping/travel tool marketed to individual travelers."
+  },
+  {
+    "slug": "axelrod",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Restaurants, Hospitality & Travel",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Axelrod is autonomous software for boutique hotels that takes over all front-of-house and back-of-house tasks, running hotel operations better than staff — deeply hospitality-specific AI operations trusted by Michelin Key hotels."
+  },
+  {
+    "slug": "axial",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Materials & Scientific Engineering",
+    "confidence": 0.72,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Manufacturing, Quality & Maintenance",
+    "rationale": "Axial develops GPU-native accelerated kernels for geometric computation, physical simulation, and manufacturing — computational engineering software for simulation-driven design, fitting Materials & Scientific Engineering."
+  },
+  {
+    "slug": "axiom-ai",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Browser & Computer-Use Infrastructure",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Axiom.ai is a no-code browser automation tool that records and replays click/type actions — browser RPA infrastructure analogous to what UiPath does on the desktop, used to build automated browser workflows."
+  },
+  {
+    "slug": "axionorbital-space",
+    "l1": "Vertical Intelligence",
+    "l2": "Public Sector",
+    "l3": "Defense, Aerospace & Public Safety",
+    "confidence": 0.68,
+    "adjacent": "Enabling AI > Models & Training > Foundation & Domain Models",
+    "rationale": "AxionOrbital Space builds foundation models for continuous Earth observation via SAR satellite data, enabling visibility through clouds and darkness — satellite intelligence primarily valuable to government, defense, and aerospace customers."
+  },
+  {
+    "slug": "axis",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Legal, Compliance & Risk",
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Axis is a knowledge base of government regulations and officials helping large companies navigate operating in foreign markets — regulatory compliance intelligence sold to corporate affairs and legal/compliance teams across industries."
+  },
+  {
+    "slug": "axis-2",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Axis (axis-2) is an AI copilot for trading desks that monitors and analyzes commodity markets and strategies — a financial markets AI specifically for professional commodity traders."
+  },
+  {
+    "slug": "axle",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Insurance Distribution & Operations",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Axle is an AI-native clearinghouse for property and casualty insurance, with infrastructure and AI agents automating verification, monitoring, and policy updates for insurance third parties — deeply embedded insurance operations infrastructure."
+  },
+  {
+    "slug": "axross-pte-ltd",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Energy, Climate & Utilities",
+    "confidence": 0.72,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Manufacturing, Quality & Maintenance",
+    "rationale": "Axross builds AI-driven HVAC control systems for manufacturers to improve energy efficiency and reduce operational costs — industrial energy management at the intersection of manufacturing and utilities, primarily an energy optimization application."
+  },
+  {
+    "slug": "ayc-fund",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.78,
+    "adjacent": null,
+    "rationale": "AYC Fund is an AI-native crypto hedge fund — an AI-powered investment vehicle operating in the financial services and trading domain."
+  },
+  {
+    "slug": "backdrop",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Enterprise Agents & AI Coworkers",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Backdrop provides AI coworkers for projects and operations that understand a company's context and help teams build shared knowledge — broad-purpose AI digital workers for enterprise project and operations management."
+  },
+  {
+    "slug": "ballerine",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Fraud, Identity & Financial Compliance",
+    "confidence": 0.80,
+    "adjacent": "Vertical Intelligence > Financial Services & Insurance > Banking, Lending, Payments & Investing",
+    "rationale": "Ballerine is an AI-native risk intelligence platform for merchant underwriting and monitoring, used by financial institutions, acquirers, and payment providers — merchant risk decisions are primarily a financial compliance and fraud-prevention function."
+  },
+  {
+    "slug": "banabo",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Banabo is a Marketing Attribution OS that maps website visitor journeys through sales to measure true impact of each touchpoint — a marketing analytics and attribution platform sold to marketing teams across industries."
+  },
+  {
+    "slug": "bandit-ml",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Retail & E-commerce Operations",
+    "confidence": 0.75,
+    "adjacent": "Enabling AI > Models & Training > Training, Fine-tuning & Optimization",
+    "rationale": "Bandit ML builds machine learning tools specifically for e-commerce companies — ML applied to retail and e-commerce operations, requiring domain-specific knowledge of merchandising and retail data."
+  },
+  {
+    "slug": "basalt",
+    "l1": "Embodied AI",
+    "l2": "Defense & Space Autonomy",
+    "l3": "Defense, Aerospace & Space Systems",
+    "confidence": 0.72,
+    "adjacent": "Vertical Intelligence > Public Sector > Defense, Aerospace & Public Safety",
+    "rationale": "Basalt builds self-flying satellite constellations as a service, powered by Diamond AI for autonomous orbital operations — physical autonomous space systems whose value is inseparable from the satellite hardware and autonomy, fitting Embodied AI's Defense & Space Autonomy segment."
+  },
+  {
+    "slug": "basedash",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Search, Research & Analytics",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Basedash is an AI-native business intelligence platform that connects 500+ data sources and lets users create dashboards and understand customers through natural language — a cross-industry BI and analytics tool sold to business teams."
+  },
+  {
+    "slug": "baseframe",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "General Workflow & Back Office",
+    "confidence": 0.72,
+    "adjacent": "Enabling AI > Deploy & Control > Evaluation, Observability & FinOps",
+    "rationale": "BaseFrame detects what AI can automate for a team using computer history, helping organizations identify automation opportunities — a workflow discovery and optimization tool for business teams exploring AI adoption."
+  },
+  {
+    "slug": "baseline-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Labs, Trials & Biomanufacturing",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Baseline AI automates document creation and data management for clinical trials — generating study data collection forms, clinical database designs, analysis code, and data transformation mappings from the study protocol. This is deeply specialized clinical trial operations software."
+  },
+  {
+    "slug": "basepilot",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Insurance Distribution & Operations",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Basepilot provides line-of-business-specific AI agents for insurance claims operations to insurers, TPAs, and MGAs — purpose-built claims processing automation deployed at Old Republic International and Zurich."
+  }
+]

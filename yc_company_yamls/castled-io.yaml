@@ -1,0 +1,85 @@
+slug: castled-io
+name: Castled.io
+url: https://www.ycombinator.com/companies/castled-io
+tagline: Customer Engagement software on top of BigQuery/Snowflake
+description: "Castled.io is a Customer Engagement Platform (CEP) that brings the power of data in the warehouse to the marketer.  \r\n\r\nEssentially, Castled.io is similar in feature set to Braze, CustomerIO or MoEngage with a major difference - We don't store your customer data. Instead Castled sits on top of your cloud data warehouse to create segments and engage them across channels."
+batch: W22
+batch_name: Winter 2022
+status: Inactive
+year_founded: 2021
+team_size: 8
+location: Bengaluru, India
+city: Bengaluru
+country: IN
+industries:
+  - SaaS
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Revenue & Customer Engagement Software
+    l2: Marketing Automation, Email & Growth
+    confidence: 0.8
+    adjacent: Data Analytics & Intelligence Software > Marketing, Revenue & Attribution Analytics
+    rationale: Castled.io is a Customer Engagement Platform (CEP) similar to Braze and CustomerIO but built on top of cloud data warehouses, enabling marketers to engage customers across channels. Its core function is marketing automation and lifecycle engagement.
+tags: null
+links:
+  website: https://castled.io/
+  linkedin: https://www.linkedin.com/company/castled-data
+  twitter: https://twitter.com/CastledHQ
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/castled-data
+  github: null
+founders:
+  - name: Manish Singh
+    role: Founder
+    bio: |-
+      I was an early engineer at Flipkart, built initial payments system there. Worked and scaled several startups from initial stage to high growth stage - Flipkart, Lendingkart and Hevo Data. Currently building Castled Data.
+
+      I build products which make a positive impact on people and businesses. Apart from work, I am also interested in travel, food and spirituality.
+    twitter: https://twitter.com/_manish_s
+    linkedin: https://www.linkedin.com/in/manishsingh123/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/0bca0162c2f22d6dd390a92246912772a90cdbdf.jpg
+  - name: Franklin George
+    role: Founder
+    bio: |-
+      I’m an engineer by training with a passion for solving complex problems. Over the years, I’ve built and scaled enterprise-grade storage systems, immersing myself in challenges to design and deliver impactful solutions.
+
+      Now, I’m embarking on an exciting entrepreneurial journey as the founder of Castled Data, where I’m fortunate to work alongside an incredible team that shares my vision and drive.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/frgeorge
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c2e6faf7feef6919f31a4eae735079e12a764c75.jpg
+  - name: Abhilash Thulaseedharan
+    role: Founder
+    bio: |-
+      As a coder by chance and an entrepreneur by choice, I love to design systems which is to make an impact on the people around me.
+
+      15 years of experience in enterprise product development, leading the development of mission-critical systems like flight operations and cargo handling for one of the biggest airlines in the world, where downtime of even a minute meant grounded flights and millions of dollars in loss.
+
+      Cycling, running and working out keep me sane.
+    twitter: https://twitter.com/abhilashtdharan
+    linkedin: https://www.linkedin.com/in/abhilashtdharan
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/74be0c72cc9c1668653d46997278e7ab3aefccc3.jpg
+  - name: Arun Thulasidharan
+    role: Founder
+    bio: |-
+      I was the founding engineer of leading startups like MediaIQ and Hevodata and was among the initial 10 employees of both these companies. I have also spent considerable time in large companies like Flipkart and Applied Materials. 
+
+      Besides that, I am a huge movie buff and like watching and playing cricket.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/arun-thulasidharan-53a1322b/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/b62db1a73f42c9490812711a4a857c3377b0d234.jpg
+news: []
+launches:
+  - title: Castled - Build audiences on your data warehouse without SQL
+    url: https://www.ycombinator.com/launches/IHo-castled-build-audiences-on-your-data-warehouse-without-sql
+    date: null
+  - title: Castled - Customer Engagement using Customer 360 in your data warehouse
+    url: https://www.ycombinator.com/launches/HF5-castled-customer-engagement-using-customer-360-in-your-data-warehouse
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 25588
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/a415f42fd3d3ae124e10f5ef086446cbfc36c4ec.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

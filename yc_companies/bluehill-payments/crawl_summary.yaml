@@ -1,0 +1,42 @@
+slug: bluehill-payments
+name: BlueHill Payments
+website: https://www.useBlueHill.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.useBlueHill.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.usebluehill.com/features
+    status: failed
+    error: |-
+      page.evaluate: TypeError: Cannot read properties of undefined (reading 'trim')
+          at eval (eval at 
+  - url: https://www.usebluehill.com/use-cases
+    route: /use-cases
+    file: use-cases.md
+    status: success
+    images_saved: 0
+  - url: https://www.usebluehill.com/use-cases/customer-success
+    route: /use-cases/customer-success
+    file: use-cases/customer-success.md
+    status: success
+    images_saved: 0
+  - url: https://www.usebluehill.com/use-cases/agencies
+    route: /use-cases/agencies
+    file: use-cases/agencies.md
+    status: success
+    images_saved: 0
+  - url: https://www.usebluehill.com/use-cases/saas
+    route: /use-cases/saas
+    file: use-cases/saas.md
+    status: success
+    images_saved: 0
+images: []

@@ -1,0 +1,23 @@
+slug: village-labs
+name: Village Labs
+website: https://villagelabs.app/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 0
+images_downloaded: 3
+skipped: null
+error: null
+pages:
+  - url: https://villagelabs.app/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 3
+images:
+  - url: https://www.villagelabs.com/assets/boston-rockwell-style-BPFyM50F.png
+    file: 01_boston-rockwell-style-BPFyM50F.png
+  - url: https://www.villagelabs.com/assets/washington-dc-rockwell-style-DmKc47kt.png
+    file: 02_washington-dc-rockwell-style-DmKc47k.png
+  - url: https://www.villagelabs.com/assets/san-francisco-rockwell-style-CrCIVDEu.png
+    file: 03_san-francisco-rockwell-style-CrCIVDE.png

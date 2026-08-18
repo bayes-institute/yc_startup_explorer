@@ -1,0 +1,38 @@
+slug: axis
+name: Axis
+website: http://axis.xyz
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 2
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://axis.xyz
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.axis.xyz/#features
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/60fcc056465edf8e97191ad9/6799055ac7ff58e0db1e373e_WMap-new.png
+    file: 01_6799055ac7ff58e0db1e373e_WMap-new.png
+  - url: https://cdn.prod.website-files.com/60fcc056465edf8e97191ad9/67a62645103a9b483fc570a3_lines-2.svg
+    file: 02_67a62645103a9b483fc570a3_lines-2.svg
+  - url: https://cdn.prod.website-files.com/60fcc056465edf8e97191ad9/67914a3ee5cdb2b3a400a3b4_Rive1.png
+    file: 03_67914a3ee5cdb2b3a400a3b4_Rive1.png
+  - url: https://cdn.prod.website-files.com/60fcc056465edf8e97191ad9/68c167a25dda349be50a6cc0_Main.svg
+    file: 04_68c167a25dda349be50a6cc0_Main.svg
+  - url: https://cdn.prod.website-files.com/60fcc056465edf8e97191ad9/68c167a2005c49eacba579d9_Profile.svg
+    file: 05_68c167a2005c49eacba579d9_Profile.svg
+  - url: https://cdn.prod.website-files.com/60fcc056465edf8e97191ad9/68c167a23d691969ca146906_PDB.svg
+    file: 06_68c167a23d691969ca146906_PDB.svg
+  - url: https://cdn.prod.website-files.com/60fcc056465edf8e97191ad9/68c167a2c5949864f50d7654_Scatter.svg
+    file: 07_68c167a2c5949864f50d7654_Scatter.svg
+  - url: https://cdn.prod.website-files.com/60fcc056465edf8e97191ad9/68c167a1be9376e7f379bf84_Search.svg
+    file: 08_68c167a1be9376e7f379bf84_Search.svg

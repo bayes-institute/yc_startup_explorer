@@ -1,0 +1,35 @@
+slug: syntra
+name: Syntra
+website: https://www.syntra.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 3
+pages_failed: 0
+images_downloaded: 4
+skipped: null
+error: null
+pages:
+  - url: https://www.syntra.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 2
+  - url: https://www.syntra.com/faq
+    route: /faq
+    file: faq.md
+    status: success
+    images_saved: 2
+  - url: https://rcm.syntra.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.syntra.com/syntra-logo.png
+    file: 01_syntra-logo.png
+  - url: https://www.syntra.com/syntra-logo.png
+    file: 02_syntra-logo.png
+  - url: https://www.syntra.com/syntra-logo.png
+    file: 03_syntra-logo.png
+  - url: https://www.syntra.com/syntra-logo.png
+    file: 04_syntra-logo.png

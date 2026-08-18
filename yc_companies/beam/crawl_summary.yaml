@@ -1,0 +1,56 @@
+slug: beam
+name: Beam
+website: https://beam.cloud
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://beam.cloud
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.beam.cloud/use-cases/llm-inference
+    status: failed
+    error: "page.goto: Timeout 22000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.beam.cloud/use-cas"
+  - url: https://www.beam.cloud/use-cases/rl-environments
+    route: /use-cases/rl-environments
+    file: use-cases/rl-environments.md
+    status: success
+    images_saved: 0
+  - url: https://platform.beam.cloud/?utm_source=beam-website&utm_medium=use-case&utm_campaign=rl-environments
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.beam.cloud/use-cases/fine-tuning
+    route: /use-cases/fine-tuning
+    file: use-cases/fine-tuning.md
+    status: success
+    images_saved: 0
+  - url: https://www.beam.cloud/use-cases/comfyui
+    route: /use-cases/comfyui
+    file: use-cases/comfyui.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.beam.cloud/_next/static/media/liam.4f4773d8f787816d.jpeg
+    file: 01_liam_4f4773d8f787816d.jpeg
+  - url: https://www.beam.cloud/_next/static/media/@joshuacc.c66a175e1650ccca.jpeg
+    file: 02__joshuacc_c66a175e1650ccca.jpeg
+  - url: https://www.beam.cloud/_next/static/media/louis.40dff81a1b3b5fa6.jpeg
+    file: 03_louis_40dff81a1b3b5fa6.jpeg
+  - url: https://www.beam.cloud/_next/static/media/frankie.542ed7a32ffdacf7.jpeg
+    file: 04_frankie_542ed7a32ffdacf7.jpeg
+  - url: https://www.beam.cloud/_next/static/media/magellan.3a8c7e6ab5c8657b.svg
+    file: 05_magellan_3a8c7e6ab5c8657b.svg
+  - url: https://www.beam.cloud/_next/static/media/edgeimpulse-logo.9ef0b5bf571887d4.svg
+    file: 06_edgeimpulse-logo_9ef0b5bf571887d4.svg
+  - url: https://www.beam.cloud/_next/static/media/coke.5e86bfcaf6f2ef1a.svg
+    file: 07_coke_5e86bfcaf6f2ef1a.svg
+  - url: https://www.beam.cloud/_next/static/media/stratum.11b1c44970fe9144.svg
+    file: 08_stratum_11b1c44970fe9144.svg

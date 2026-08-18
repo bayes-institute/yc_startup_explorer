@@ -1,0 +1,46 @@
+slug: chari
+name: Chari
+website: https://chari.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 2
+skipped: null
+error: null
+pages:
+  - url: https://chari.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://chari.com/fr#main-content
+    route: /fr
+    file: fr.md
+    status: success
+    images_saved: 1
+  - url: https://chari.com/fr/particuliers
+    route: /fr/particuliers
+    file: fr/particuliers.md
+    status: success
+    images_saved: 0
+  - url: https://chari.com/fr/commercants
+    route: /fr/commercants
+    file: fr/commercants.md
+    status: success
+    images_saved: 0
+  - url: https://chari.com/fr/partenaires
+    route: /fr/partenaires
+    file: fr/partenaires.md
+    status: success
+    images_saved: 0
+  - url: https://chari.com/fr/tarifs
+    route: /fr/tarifs
+    file: fr/tarifs.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://chari.com/images/app/IMG_7560.png
+    file: 01_IMG_7560.png
+  - url: https://chari.com/images/app/IMG_7560.png
+    file: 02_IMG_7560.png

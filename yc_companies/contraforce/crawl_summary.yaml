@@ -1,0 +1,56 @@
+slug: contraforce
+name: ContraForce
+website: https://www.contraforce.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.contraforce.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.contraforce.com/solutions/security-teams
+    route: /solutions/security-teams
+    file: solutions/security-teams.md
+    status: success
+    images_saved: 0
+  - url: https://www.contraforce.com/blog/microsoft-features-contraforce-frontier-transformation
+    route: /blog/microsoft-features-contraforce-frontier-transformation
+    file: blog/microsoft-features-contraforce-frontier-transformation.md
+    status: success
+    images_saved: 0
+  - url: https://www.contraforce.com/platform
+    status: failed
+    error: "page.goto: Timeout 22000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.contraforce.com/pl"
+  - url: https://www.contraforce.com/solutions/service-providers
+    route: /solutions/service-providers
+    file: solutions/service-providers.md
+    status: success
+    images_saved: 0
+  - url: https://www.contraforce.com/agentic-security-delivery
+    route: /agentic-security-delivery
+    file: agentic-security-delivery.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.contraforce.com/abra-logo-white.png
+    file: 01_abra-logo-white.png
+  - url: https://www.contraforce.com/abra-logo-white.png
+    file: 02_abra-logo-white.png
+  - url: https://www.contraforce.com/gcs-logo-white.png
+    file: 03_gcs-logo-white.png
+  - url: https://www.contraforce.com/gcs-logo-white.png
+    file: 04_gcs-logo-white.png
+  - url: https://www.contraforce.com/contraforce-logo-darkmode.svg
+    file: 05_contraforce-logo-darkmode.svg
+  - url: https://www.contraforce.com/contraforce-logo-darkmode.svg
+    file: 06_contraforce-logo-darkmode.svg
+  - url: https://www.contraforce.com/contraforce-logo-darkmode.svg
+    file: 07_contraforce-logo-darkmode.svg
+  - url: https://www.contraforce.com/contraforce-logo-darkmode.svg
+    file: 08_contraforce-logo-darkmode.svg

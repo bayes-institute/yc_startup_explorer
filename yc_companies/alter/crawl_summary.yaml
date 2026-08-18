@@ -1,0 +1,58 @@
+slug: alter
+name: Alter
+website: https://alterauth.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://alterauth.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://alterauth.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://docs.alterauth.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://docs.alterauth.com/how-it-works/
+    route: /how-it-works/
+    file: how-it-works.md
+    status: success
+    images_saved: 0
+  - url: https://docs.alterauth.com/skills/alter-server-integration/
+    route: /skills/alter-server-integration/
+    file: skills/alter-server-integration.md
+    status: success
+    images_saved: 0
+  - url: https://docs.alterauth.com/concepts/identity#identity-resolution
+    route: /concepts/identity
+    file: concepts/identity.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://alterauth.com/shield-bg.jpg
+    file: 01_shield-bg.jpg
+  - url: https://alterauth.com/shield-bg.jpg
+    file: 02_shield-bg.jpg
+  - url: https://alterauth.com/logos/alter-logo-dark.svg
+    file: 03_alter-logo-dark.svg
+  - url: https://alterauth.com/logos/alter-logo-dark.svg
+    file: 04_alter-logo-dark.svg
+  - url: https://alterauth.com/logos/providers/google.svg
+    file: 05_google.svg
+  - url: https://alterauth.com/logos/providers/slack.svg
+    file: 06_slack.svg
+  - url: https://alterauth.com/logos/providers/github.svg
+    file: 07_github.svg
+  - url: https://alterauth.com/logos/providers/salesforce.svg
+    file: 08_salesforce.svg

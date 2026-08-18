@@ -1,0 +1,56 @@
+slug: koywe
+name: Koywe
+website: https://koywe.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 7
+skipped: null
+error: null
+pages:
+  - url: https://koywe.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 6
+  - url: https://www.koywe.com/es/use-cases/crossborder-payment
+    route: /es/use-cases/crossborder-payment
+    file: es/use-cases/crossborder-payment.md
+    status: success
+    images_saved: 0
+  - url: https://www.koywe.com/es/use-cases/accept-multiple-currencies
+    route: /es/use-cases/accept-multiple-currencies
+    file: es/use-cases/accept-multiple-currencies.md
+    status: success
+    images_saved: 0
+  - url: https://www.koywe.com/es/use-cases/crossborder-treasury
+    route: /es/use-cases/crossborder-treasury
+    file: es/use-cases/crossborder-treasury.md
+    status: success
+    images_saved: 0
+  - url: https://www.koywe.com/es/use-cases/digital-usd-cashflow
+    route: /es/use-cases/digital-usd-cashflow
+    file: es/use-cases/digital-usd-cashflow.md
+    status: success
+    images_saved: 1
+  - url: https://www.koywe.com/es/about-us
+    route: /es/about-us
+    file: es/about-us.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cms.koywe.com/uploads/Imagen_home_Outline_2_8ee00be853.svg
+    file: 01_Imagen_home_Outline_2_8ee00be853.svg
+  - url: https://cms.koywe.com/uploads/section6_img_003de3af5d.svg
+    file: 02_section6_img_003de3af5d.svg
+  - url: https://cms.koywe.com/uploads/card_home_1_cfd186cc08.svg
+    file: 03_card_home_1_cfd186cc08.svg
+  - url: https://cms.koywe.com/uploads/card_home_2_0328e5f75f.svg
+    file: 04_card_home_2_0328e5f75f.svg
+  - url: https://cms.koywe.com/uploads/card_home_3_102bd92412.svg
+    file: 05_card_home_3_102bd92412.svg
+  - url: https://cms.koywe.com/uploads/card_home_4_11512f4232.svg
+    file: 06_card_home_4_11512f4232.svg
+  - url: https://cms.koywe.com/uploads/Dolares_digitales_6ca0de561e.svg
+    file: 07_Dolares_digitales_6ca0de561e.svg

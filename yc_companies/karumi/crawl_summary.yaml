@@ -1,0 +1,42 @@
+slug: karumi
+name: Karumi
+website: https://www.karumi.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.karumi.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.karumi.ai/customers
+    route: /customers
+    file: customers.md
+    status: success
+    images_saved: 0
+  - url: https://www.karumi.ai/customers/stackai-onboarding
+    route: /customers/stackai-onboarding
+    file: customers/stackai-onboarding.md
+    status: success
+    images_saved: 0
+  - url: https://www.karumi.ai/customers/salesforge
+    route: /customers/salesforge
+    file: customers/salesforge.md
+    status: success
+    images_saved: 0
+  - url: https://www.karumi.ai/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://www.karumi.ai/blog/how-to-write-a-product-demo-script
+    route: /blog/how-to-write-a-product-demo-script
+    file: blog/how-to-write-a-product-demo-script.md
+    status: success
+    images_saved: 0
+images: []

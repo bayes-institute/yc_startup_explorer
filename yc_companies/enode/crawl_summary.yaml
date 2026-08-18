@@ -1,0 +1,66 @@
+slug: enode
+name: Enode
+website: http://www.enode.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://www.enode.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 3
+  - url: https://enode.com/use-cases/production-consumption-export-monitoring
+    route: /use-cases/production-consumption-export-monitoring
+    file: use-cases/production-consumption-export-monitoring.md
+    status: success
+    images_saved: 2
+  - url: https://enode.com/use-cases/electric-vehicles
+    route: /use-cases/electric-vehicles
+    file: use-cases/electric-vehicles.md
+    status: success
+    images_saved: 1
+  - url: https://enode.com/use-cases/home-chargers
+    route: /use-cases/home-chargers
+    file: use-cases/home-chargers.md
+    status: success
+    images_saved: 1
+  - url: https://enode.com/use-cases/solar-inverters
+    route: /use-cases/solar-inverters
+    file: use-cases/solar-inverters.md
+    status: success
+    images_saved: 1
+  - url: https://enode.com/use-cases/home-batteries
+    route: /use-cases/home-batteries
+    file: use-cases/home-batteries.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://cdn.sanity.io/images/bettp7z8/production/6de4ab439e6edd867486c2baeb59bf78170acf96-3328x2168.png?q=80&auto=format
+    file: 01_6de4ab439e6edd867486c2baeb59bf78170a.png
+  - url: >-
+      https://cdn.sanity.io/images/bettp7z8/production/5eb522ee407913608b51722cae394381b307746b-3328x2168.png?q=80&auto=format
+    file: 02_5eb522ee407913608b51722cae394381b307.png
+  - url: >-
+      https://cdn.sanity.io/images/bettp7z8/production/4bd50c5d7ffd1f3eec008ae9bcefe954caadb099-3328x2168.png?q=80&auto=format
+    file: 03_4bd50c5d7ffd1f3eec008ae9bcefe954caad.png
+  - url: >-
+      https://cdn.sanity.io/images/bettp7z8/production/addd929155543e3bd54d869807b1be933af6a439-2048x1792.png?q=100&auto=format
+    file: 04_addd929155543e3bd54d869807b1be933af6.png
+  - url: >-
+      https://cdn.sanity.io/images/bettp7z8/production/ec5b71ec5772f66d21a0adf1fcf71dfdb2df2908-1440x2880.png?q=100&auto=format
+    file: 05_ec5b71ec5772f66d21a0adf1fcf71dfdb2df.png
+  - url: >-
+      https://cdn.sanity.io/images/bettp7z8/production/604bb85845e2f4c3e77aa4fe42577e4b20f4c943-2048x1792.png?q=100&auto=format
+    file: 06_604bb85845e2f4c3e77aa4fe42577e4b20f4.png
+  - url: >-
+      https://cdn.sanity.io/images/bettp7z8/production/099addd78722be927fc4226557f1ea49f7e0aac1-2048x1792.png?q=100&auto=format
+    file: 07_099addd78722be927fc4226557f1ea49f7e0.png
+  - url: >-
+      https://cdn.sanity.io/images/bettp7z8/production/66b06a8cc061685457402875bed1c0dc5897ce97-2048x1792.png?q=100&auto=format
+    file: 08_66b06a8cc061685457402875bed1c0dc5897.png

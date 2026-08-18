@@ -1,0 +1,58 @@
+slug: bemlo
+name: Bemlo
+website: https://www.bemlo.com/en
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.bemlo.com/en
+    route: /en
+    file: en.md
+    status: success
+    images_saved: 5
+  - url: https://www.bemlo.com/en/product/ai-scheduling
+    route: /en/product/ai-scheduling
+    file: en/product/ai-scheduling.md
+    status: success
+    images_saved: 3
+  - url: https://www.bemlo.com/en/product/pools
+    route: /en/product/pools
+    file: en/product/pools.md
+    status: success
+    images_saved: 0
+  - url: https://www.bemlo.com/en/product/agency-management
+    route: /en/product/agency-management
+    file: en/product/agency-management.md
+    status: success
+    images_saved: 0
+  - url: https://www.bemlo.com/en/case-studies
+    route: /en/case-studies
+    file: en/case-studies.md
+    status: success
+    images_saved: 0
+  - url: https://www.bemlo.com/en/case-studies/danderyds-sjukhus
+    route: /en/case-studies/danderyds-sjukhus
+    file: en/case-studies/danderyds-sjukhus.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.bemlo.com/landing-page/nurse-notepad.png
+    file: 01_nurse-notepad.png
+  - url: https://www.bemlo.com/hero-image.png
+    file: 02_hero-image.png
+  - url: https://www.bemlo.com/ceo.png
+    file: 03_ceo.png
+  - url: https://www.bemlo.com/right-curl.svg
+    file: 04_right-curl.svg
+  - url: https://www.bemlo.com/left-curl.svg
+    file: 05_left-curl.svg
+  - url: https://www.bemlo.com/product/ai-scheduling-hero.jpg
+    file: 06_ai-scheduling-hero.jpg
+  - url: https://www.bemlo.com/product/ai-scheduling-hero.jpg
+    file: 07_ai-scheduling-hero.jpg
+  - url: https://www.bemlo.com/landing-page/nurse-notepad.png
+    file: 08_nurse-notepad.png

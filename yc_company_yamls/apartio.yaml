@@ -1,0 +1,59 @@
+slug: apartio
+name: Apartio
+url: https://www.ycombinator.com/companies/apartio
+tagline: Apartio offers Short Term Rentals for Business Travelers in Brazil
+description: null
+batch: W20
+batch_name: Winter 2020
+status: Inactive
+year_founded: null
+team_size: 2
+location: São Paulo, Brazil
+city: São Paulo
+country: BR
+industries:
+  - Fintech
+  - Subscriptions
+market_industries:
+  primary: Financial Services
+  secondary: Commerce & Marketplaces
+  segment:
+    l1: Business Finance & Treasury
+    l2: Corporate Spend & Expense Management
+    confidence: 0.38
+    rationale: Apartio offers short-term rentals for business travelers in Brazil with no stated financial services component; it appears misclassified in the financial services corpus. The weakest available mapping is corporate travel spend, making Corporate Spend & Expense Management the least-wrong category.
+tags: null
+links:
+  website: http://www.apartio.com.br
+  linkedin: null
+  twitter: null
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Vitor Albuquerque
+    role: Founder
+    bio: '...'
+    twitter: null
+    linkedin: https://www.linkedin.com/in/vitoralbuquerque/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/fa7de9fc43bd41759d7c8884b04c9b11d6c27202.jpg
+  - name: Luiz Studart
+    role: Founder
+    bio: SaaS, Fintech and Proptech Founder
+    twitter: null
+    linkedin: https://www.linkedin.com/in/luizeduardostudart/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c29fc16e3d499a7ec54e6252056d10a32aa12098.jpg
+  - name: Cassio Menezes
+    role: Founder
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/cassio-menezes-27bb6112a/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/fb196cafa4983666ae5cf4a5452ec817eca9ecbe.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 13496
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/a9e65c5b629984707d1fd862f82ec26b3a31c9dd.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

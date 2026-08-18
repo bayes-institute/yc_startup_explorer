@@ -1,0 +1,42 @@
+slug: coco-wallet
+name: Coco Wallet
+website: https://cocowallet.app
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://cocowallet.app
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://cocowallet.app/cambiar-usdt-por-efectivo-caracas
+    route: /cambiar-usdt-por-efectivo-caracas
+    file: cambiar-usdt-por-efectivo-caracas.md
+    status: success
+    images_saved: 0
+  - url: https://cocowallet.app/enviar-bolivares-venezuela
+    route: /enviar-bolivares-venezuela
+    file: enviar-bolivares-venezuela.md
+    status: success
+    images_saved: 0
+  - url: https://cocowallet.app/enviar-dinero-colombia-venezuela
+    route: /enviar-dinero-colombia-venezuela
+    file: enviar-dinero-colombia-venezuela.md
+    status: success
+    images_saved: 0
+  - url: https://cocowallet.app/enviar-dinero-de-chile-a-venezuela
+    route: /enviar-dinero-de-chile-a-venezuela
+    file: enviar-dinero-de-chile-a-venezuela.md
+    status: success
+    images_saved: 0
+  - url: https://cocowallet.app/enviar-dinero-de-estados-unidos-a-venezuela
+    route: /enviar-dinero-de-estados-unidos-a-venezuela
+    file: enviar-dinero-de-estados-unidos-a-venezuela.md
+    status: success
+    images_saved: 0
+images: []

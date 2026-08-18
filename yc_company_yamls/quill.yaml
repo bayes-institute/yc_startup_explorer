@@ -1,0 +1,56 @@
+slug: quill
+name: Quill
+url: https://www.ycombinator.com/companies/quill
+tagline: Fullstack API and management platform for dashboards and reporting
+description: React Library, API, and Management Toolkit, purpose built for customer-facing dashboards.
+batch: W20
+batch_name: Winter 2020
+status: Active
+year_founded: 2022
+team_size: 5
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - SaaS
+  - Analytics
+  - API
+  - Data Visualization
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Data Analytics & Intelligence Software
+    l2: Business Intelligence & Self-Service Analytics
+    confidence: 0.65
+    adjacent: Developer Platform & Infrastructure > APIs, Integration & Communication Infrastructure
+    rationale: Quill provides a React library, API, and management toolkit purpose-built for customer-facing dashboards and reporting, competing in the embedded analytics space. Although developer-facing, its primary output is data visualization and insight delivery rather than enabling other software infrastructure.
+tags: null
+links:
+  website: https://quill.co
+  linkedin: null
+  twitter: null
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Shawn Magee
+    role: Founder
+    bio: Co-founder at Quill
+    twitter: null
+    linkedin: http://www.linkedin.com/in/shawnmagee
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/aeaa7b766757d4fe907436e011c71ff186dfc2cb.jpg
+  - name: Rishi Raman
+    role: Founder
+    bio: Co-founder @ Quill
+    twitter: https://twitter.com/realRishiRaman
+    linkedin: https://www.linkedin.com/in/rishisaas/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f360938b756b7f2cf0932bdf644d84be5dcea825.jpg
+news: []
+launches: []
+job_postings_count: 1
+meta:
+  company_id: 13242
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/cadeb9c28b524b34507f63691f600743f4fa5b6f.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

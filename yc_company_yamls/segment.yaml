@@ -1,0 +1,54 @@
+slug: segment
+name: Segment
+url: https://www.ycombinator.com/companies/segment
+tagline: Software and APIs to collect, clean, and control customer data.
+description: Segment is one place to collect customer data and send it to your tools for analytics, marketing automation, and raw data access with SQL. Implement all of your event tracking with Segment’s single API instead of wrangling a new API for every new tool or database. Segment's integrations let you send your data to hundreds of tools and databases.
+batch: S11
+batch_name: Summer 2011
+status: Acquired
+year_founded: 2011
+team_size: 550
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - SaaS
+  - B2B
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Data Analytics & Intelligence Software
+    l2: Marketing, Revenue & Attribution Analytics
+    confidence: 0.8
+    adjacent: Developer Platform & Infrastructure > APIs, Integration & Communication Infrastructure
+    rationale: Segment is the canonical customer data platform (CDP), collecting customer events and routing them to analytics, marketing automation, and data tools. The taxonomy explicitly includes CDPs under Marketing, Revenue & Attribution Analytics, and Segment's primary buyer is marketing operations and growth teams.
+tags: null
+links:
+  website: http://segment.com
+  linkedin: https://www.linkedin.com/company/segment-io/
+  twitter: https://twitter.com/segment
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/segment-io
+  github: null
+founders:
+  - name: Ilya Volodarsky
+    role: Founder
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/ilyavolodarsky/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/34414e818e9deded4682e7116971440c259e6165.jpg
+news:
+  - title: Segment founder on future of customer data management and acquisition by Twilio | VentureBeat
+    url: https://venturebeat.com/business/segment-founder-on-future-of-customer-data-management-and-acquisition-by-twilio/
+    date: Apr 06, 2021
+  - title: How Segment survived its brush with death to become a customer data infrastructure unicorn | VentureBeat
+    url: https://venturebeat.com/business/how-segment-survived-its-brush-death-become-customer-data-management-unicorn/
+    date: Dec 04, 2019
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 88
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/99f5abd1f15fa4ca4394b5781c98d8ff23db6f7b.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

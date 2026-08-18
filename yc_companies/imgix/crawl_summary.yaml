@@ -1,0 +1,18 @@
+slug: imgix
+name: Imgix
+website: https://www.imgix.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 1
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.imgix.com/
+    route: /
+    file: index.md
+    status: success
+    source: stealth
+    snapshotUrl: null
+images: []

@@ -1,0 +1,58 @@
+slug: soon
+name: Soon
+website: https://Soon.app
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://Soon.app
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.soon.app/product-features/auto-buying
+    route: /product-features/auto-buying
+    file: product-features/auto-buying.md
+    status: success
+    images_saved: 0
+  - url: https://www.soon.app/product-features/auto-selling
+    route: /product-features/auto-selling
+    file: product-features/auto-selling.md
+    status: success
+    images_saved: 0
+  - url: https://www.soon.app/product-features/reimburse-spending
+    route: /product-features/reimburse-spending
+    file: product-features/reimburse-spending.md
+    status: success
+    images_saved: 0
+  - url: https://www.soon.app/product-features/auto-pilot
+    route: /product-features/auto-pilot
+    file: product-features/auto-pilot.md
+    status: success
+    images_saved: 0
+  - url: https://www.soon.app/product-features/reinvestment
+    route: /product-features/reinvestment
+    file: product-features/reinvestment.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/623a5ab132431a7a5b762ebc/65de395118a6c083d29f7167_automated_cross-exchange.jpg
+    file: 01_65de395118a6c083d29f7167_automated_c.jpg
+  - url: https://cdn.prod.website-files.com/623a5ab132431a7a5b762ebc/65e3a77d200e9c39f980d670_zen-crypto.jpg
+    file: 02_65e3a77d200e9c39f980d670_zen-crypto.jpg
+  - url: https://cdn.prod.website-files.com/623a5ab132431a7a5b762ebc/65de3920d2a9da238427bb0a_Banner%20Home%205.webp
+    file: 03_65de3920d2a9da238427bb0a_Banner_20Ho.webp
+  - url: https://cdn.prod.website-files.com/623a5ab132431a7a5b762ebc/65de396ed9003274f38b322e_auto-crypto.jpg
+    file: 04_65de396ed9003274f38b322e_auto-crypto.jpg
+  - url: https://cdn.prod.website-files.com/623a5ab132431a7a5b762ebc/652641c1f54e751c3a65192f_soon-sync_dashboard.png
+    file: 05_652641c1f54e751c3a65192f_soon-sync_d.png
+  - url: https://cdn.prod.website-files.com/623a5ab132431a7a5b762ebc/65de3920d2a9da238427bb10_hero-img.jpg
+    file: 06_65de3920d2a9da238427bb10_hero-img.jpg
+  - url: https://cdn.prod.website-files.com/623a5ab132431a7a5b762ebc/62420f9315677ab4d5999432_soon-logo-black_final.svg
+    file: 07_62420f9315677ab4d5999432_soon-logo-b.svg
+  - url: https://cdn.prod.website-files.com/623a5ab132431a7a5b762ebc/633f6fb73f4ed259f86cfc12_Y%20Combinator.png
+    file: 08_633f6fb73f4ed259f86cfc12_Y_20Combina.png

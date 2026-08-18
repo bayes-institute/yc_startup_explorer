@@ -1,0 +1,19 @@
+slug: manifold-2
+name: Manifold
+website: https://www.manifoldindustries.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 0
+images_downloaded: 1
+skipped: null
+error: null
+pages:
+  - url: https://www.manifoldindustries.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+images:
+  - url: https://www.manifoldindustries.ai/timeless_logo.svg
+    file: 01_timeless_logo.svg

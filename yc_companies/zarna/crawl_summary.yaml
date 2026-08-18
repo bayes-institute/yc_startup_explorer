@@ -1,0 +1,58 @@
+slug: zarna
+name: Zarna
+website: https://www.zarnaai.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.zarnaai.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.zarnaai.com/platform#integrations
+    status: failed
+    error: |-
+      page.evaluate: TypeError: Cannot read properties of undefined (reading 'trim')
+          at eval (eval at 
+  - url: https://www.zarnaai.com/security
+    route: /security
+    file: security.md
+    status: success
+    images_saved: 0
+  - url: https://www.zarnaai.com/case-studies
+    route: /case-studies
+    file: case-studies.md
+    status: success
+    images_saved: 0
+  - url: https://www.zarnaai.com/product-updates
+    route: /product-updates
+    file: product-updates.md
+    status: success
+    images_saved: 0
+  - url: https://www.zarnaai.com/blog/how-to-build-agents-for-private-equity
+    route: /blog/how-to-build-agents-for-private-equity
+    file: blog/how-to-build-agents-for-private-equity.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.zarnaai.com/assets/ib-banking-hall.jpg
+    file: 01_ib-banking-hall.jpg
+  - url: https://www.zarnaai.com/assets/cta-london-night.jpg
+    file: 02_cta-london-night.jpg
+  - url: https://www.zarnaai.com/assets/f5fddcd4-2ceb-4256-910c-882ba06b3f8c.jpg
+    file: 03_f5fddcd4-2ceb-4256-910c-882ba06b3f8c.jpg
+  - url: https://www.zarnaai.com/assets/pe-reading-hall.jpg
+    file: 04_pe-reading-hall.jpg
+  - url: https://www.zarnaai.com/assets/pe-classical-hall.jpg
+    file: 05_pe-classical-hall.jpg
+  - url: https://www.zarnaai.com/assets/blog/table-meeting.jpg
+    file: 06_table-meeting.jpg
+  - url: https://www.zarnaai.com/assets/ib-bank-facade.jpg
+    file: 07_ib-bank-facade.jpg
+  - url: https://www.zarnaai.com/yc-badge.svg
+    file: 08_yc-badge.svg

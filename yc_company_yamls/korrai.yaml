@@ -1,0 +1,72 @@
+slug: korrai
+name: KorrAI
+url: https://www.ycombinator.com/companies/korrai
+tagline: Traceable AI for billion-dollar infrastructure.
+description: "We exist for the moments when the data is overwhelming, the timeline is unforgiving, and the decision can't wait, giving every stakeholder the clarity and confidence to act on high-stakes decisions across critical infrastructure, mining, and commercial insurance.\r\n\r\nTRAIL is the AI workspace for site risk assessments, investment decisions, hazard identification, and continuous monitoring across the full project lifecycle. It unifies geospatial data, geotechnical studies, proprietary satellite data pipelines, catastrophe model outputs, and engineering documentation into a single, traceable AI workspace. \r\n\r\nSo every analysis output, failure mode, and report is grounded in defense.\r\n\r\nBuilt for mining operations, risk engineers, underwriters, geotechnical consultants, and asset owners who can't afford to miss early signals.\r\n\r\nWe have worked with Zurich North America, Amazon Web Services, Stantec, TransAlta, Ramboll, Agnico Eagle, Hecla, and Eldorado Gold Corporation, and many more- across mining, data centers, energy infrastructure, and commercial property insurance."
+batch: W22
+batch_name: Winter 2022
+status: Active
+year_founded: 2022
+team_size: 24
+location: Toronto, Canada
+city: Toronto
+country: CA
+industries:
+  - Artificial Intelligence
+  - Construction
+  - Insurance
+  - Mining
+market_industries:
+  primary: AI
+  secondary: Financial Services
+  segment:
+    l1: Vertical Intelligence
+    l2: Industrial & Natural World
+    l3: Energy, Climate & Utilities
+    confidence: 0.57
+    adjacent: Vertical Intelligence > Financial Services & Insurance > Insurance Distribution & Operations
+    rationale: KorrAI's TRAIL platform provides AI-powered site risk assessment, geospatial analysis, and hazard identification for critical infrastructure and mining — physical industrial use cases. Commercial insurance is a secondary market served by the same data; the dominant workflow is infrastructure risk intelligence, closer to Industrial & Natural World.
+tags: null
+links:
+  website: https://www.korrai.com
+  linkedin: https://www.linkedin.com/company/korrai/
+  twitter: https://twitter.com/KorrAITech
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/korrai
+  github: null
+founders:
+  - name: Rahul Anand
+    role: Founder
+    bio: 'I am a technologist at heart with a passion for solving problems in the AI space. '
+    twitter: null
+    linkedin: https://www.linkedin.com/in/rahulanandnitk/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9f8b46d43108034394c720fd9e2721c7591bd87e.jpg
+  - name: Rob McEwan
+    role: Founder
+    bio: |-
+      My passion for knowledge and tinkering with technology quickly lead me to transition from a professional hockey career to the geosciences, where I found an absolute fascination with image sensors, spectroscopy, and working with geospatial data.
+
+      I am driven by the pursuit of commercially viable technologies and solutions for industries that are most critical to the transition to a sustainable economy. I believe in open data, collaboration, and strong digital privacy protections.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/robmcewan/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f0cf0b98dc7fd6e18fba970ad8c8af629f390f6c.jpg
+news:
+  - title: 'Asset Owners'' Perspective: Understanding Site Condition Risks in Data center Construction'
+    url: https://www.korrai.com/blog/asset-owners-perspective-understanding-site-condition-risks-in-hyperscale-construction
+    date: Jun 10, 2026
+  - title: How MICA and KorrAI Are Accelerating AI‑Enabled Mine Operations
+    url: https://www.korrai.com/blog/how-mica-and-korrai-are-accelerating-ai-enabled-mine-operations
+    date: Aug 31, 2025
+  - title: 'Understanding that sinking feeling: better managing subsidence risk | The Insurer'
+    url: https://www.theinsurer.com/ti/viewpoint/understanding-that-sinking-feeling-better-managing-subsidence-risk-2025-01-30/
+    date: Jul 31, 2025
+  - title: Raised $1.6M to build digital twins for the global natural resources sector
+    url: https://www.korrai.com/post/raised-1-6m-to-build-digital-twins-for-the-global-natural-resources-sector
+    date: Nov 23, 2022
+launches: []
+job_postings_count: 3
+meta:
+  company_id: 26138
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/33961621d8602321f304fcd55e4abfa80d7569d4.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

@@ -1,0 +1,60 @@
+slug: ploomber
+name: Ploomber
+url: https://www.ycombinator.com/companies/ploomber
+tagline: Heroku for AI
+description: We are building a cloud platform to help companies deploy and scale AI applications.
+batch: W22
+batch_name: Winter 2022
+status: Inactive
+year_founded: 2022
+team_size: 7
+location: New York City, NY
+city: New York City
+country: US
+industries:
+  - Developer Tools
+  - Machine Learning
+  - Analytics
+  - AI
+market_industries:
+  primary: AI
+  secondary: null
+  segment:
+    l1: Enabling AI
+    l2: Deploy & Control
+    l3: Inference, Serving & MLOps
+    confidence: 0.82
+    adjacent: Enabling AI > Build & Orchestrate > AI App Builders & APIs
+    rationale: Ploomber is a cloud platform for deploying and scaling AI applications — effectively Heroku for AI — targeting engineering teams that need production AI infrastructure. The direct customer is an AI builder seeking deployment infrastructure.
+tags: null
+links:
+  website: https://ploomber.io/
+  linkedin: https://www.linkedin.com/company/ploomber
+  twitter: https://twitter.com/ploomber
+  facebook: https://www.youtube.com/channel/UCaIS5BMlmeNQE4-Gn0xTDXQ
+  crunchbase: https://www.crunchbase.com/organization/ploomber
+  github: https://github.com/ploomber
+founders:
+  - name: Eduardo Blancas
+    role: Founder
+    bio: Eduardo Blancas is the co-founder and CEO of Ploomber, a technology company developing the most data scientist-friendly tooling on the planet. Originally from Mexico, Eduardo moved to the US in 2015 and spent some time in Chicago, New York, and Boston. Eduardo studied at Columbia University and Tec de Monterrey.
+    twitter: https://twitter.com/edublancas
+    linkedin: https://www.linkedin.com/in/edublancas
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/8d3de165ec32594a2ea0952f5edee76a60a86bab.jpg
+  - name: Ido Michael
+    role: Founder
+    bio: 'Ido is a founded Ploomber to help data scientists build faster. He''d been working at AWS leading data engineering/science teams. Single handedly he built 100’s of data pipelines during those customer engagements together with his team. Originally from Israel, he came to NY for his MS at Columbia University. He decided to build Ploomber since he constantly found that projects dedicated about 30% of their time just to refactor the dev work (prototype) into a production pipeline. '
+    twitter: null
+    linkedin: https://www.linkedin.com/in/ido-michael
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/62ff2c180ec1d3a578b30edc6d9241f1f5551fa9.jpg
+news: []
+launches:
+  - title: 'Ploomber: Heroku for AI'
+    url: https://www.ycombinator.com/launches/KVO-ploomber-heroku-for-ai
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 25975
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/b5abaea13a47b9e7cb04c8d183b6a2056824f626.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

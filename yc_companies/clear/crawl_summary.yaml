@@ -1,0 +1,58 @@
+slug: clear
+name: Clear
+website: https://getclearapp.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://getclearapp.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://getclearapp.com/about-us/about-us.html
+    route: /about-us/about-us.html
+    file: about-us/about-us.html.md
+    status: success
+    images_saved: 0
+  - url: https://getclearapp.com/blog/Product-of-the-week-double-cleaners
+    route: /blog/Product-of-the-week-double-cleaners
+    file: blog/Product-of-the-week-double-cleaners.md
+    status: success
+    images_saved: 0
+  - url: https://getclearapp.com/blog/Product-of-the-Week-Serums
+    route: /blog/Product-of-the-Week-Serums
+    file: blog/Product-of-the-Week-Serums.md
+    status: success
+    images_saved: 0
+  - url: https://getclearapp.com/premium
+    route: /premium
+    file: premium.md
+    status: success
+    images_saved: 0
+  - url: https://getclearapp.com/teledermatology
+    route: /teledermatology
+    file: teledermatology.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://uploads.getclearapp.com/website_assets/qr_with_dropper.png
+    file: 01_qr_with_dropper.png
+  - url: https://uploads.getclearapp.com/website_assets/screenshots/community_example2.png
+    file: 02_community_example2.png
+  - url: https://uploads.getclearapp.com/website_assets/screenshots/profile_example.png
+    file: 03_profile_example.png
+  - url: https://uploads.getclearapp.com/website_assets/screenshots/diary_example.png
+    file: 04_diary_example.png
+  - url: https://uploads.getclearapp.com/website_assets/brand_assets/dropper_logo.png
+    file: 05_dropper_logo.png
+  - url: https://uploads.getclearapp.com/website_assets/assets/Ellipse_ivory.svg
+    file: 06_Ellipse_ivory.svg
+  - url: https://uploads.getclearapp.com/website_assets/brand_assets/logo_large.png
+    file: 07_logo_large.png
+  - url: https://uploads.getclearapp.com/website_assets/social_logos/tiktok.svg
+    file: 08_tiktok.svg

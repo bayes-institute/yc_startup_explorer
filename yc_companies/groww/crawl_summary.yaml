@@ -1,0 +1,17 @@
+slug: groww
+name: Groww
+website: https://groww.in
+status: Public
+crawled_at: '2026-08-09'
+pages_visited: 0
+pages_failed: 1
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://groww.in
+    status: failed
+    error: |-
+      page.evaluate: TypeError: Cannot read properties of undefined (reading 'trim')
+          at eval (eval at 
+images: []

@@ -1,0 +1,17 @@
+slug: the-company-company
+name: The Company Company
+website: https://www.thecompany.company
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.thecompany.company
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+images: []

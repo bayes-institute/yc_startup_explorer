@@ -1,0 +1,61 @@
+slug: mito
+name: Mito
+url: https://www.ycombinator.com/companies/mito
+tagline: Cursor for data analysis
+description: "Mito is Cursor for data science. We’re building an AI enabled IDE to 10x the productivity of data people. Data analysts use Mito to automate reports without relying on internal engineering resources. \r\n\r\nMito is used by thousands of business analysts, data scientists, and automation engineers at some of the world's largest banks, private equity shops, and consulting firms. \r\n\r\nOpen source is key to our enterprise sales strategy. Mito is open source and built on top of Jupyter. That means getting started with Mito is as simple as running `pip install` and doesn't require enterprises to manager new infrastructure. \r\n\r\nCheck us out at: https://www.trymito.io/"
+batch: S20
+batch_name: Summer 2020
+status: Active
+year_founded: 2020
+team_size: 3
+location: New York City, NY
+city: New York City
+country: US
+industries:
+  - Developer Tools
+  - Analytics
+  - Open Source
+  - Data Science
+  - AI
+market_industries:
+  primary: AI
+  secondary: null
+  segment:
+    l1: Horizontal Work
+    l2: Software Engineering & IT
+    l3: Coding, Build & Documentation
+    confidence: 0.82
+    adjacent: Horizontal Work > Knowledge & Creation > Search, Research & Analytics
+    rationale: Mito is an AI-enabled IDE designed specifically for data scientists and analysts to automate reports and accelerate data work without relying on engineering resources, functioning as a coding assistant for the data workflow.
+tags: null
+links:
+  website: http://trymito.io
+  linkedin: null
+  twitter: https://x.com/MitoAIHQ
+  facebook: null
+  crunchbase: null
+  github: https://github.com/mito-ds
+founders:
+  - name: Aaron Diamond-Reivich
+    role: Founder
+    bio: |-
+      Hey! I'm a UPenn Alum where I studied computer science and management. I'm building low-code data science software for the next 1M data analysts with my best friend and twin brother. 
+
+      Excited to learn from & with other YC founders. Say hi!
+    twitter: https://twitter.com/_aaronDR
+    linkedin: https://www.linkedin.com/in/aaron-diamond-reivich/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ce8b60b12bd61610e1a60375cb480eae613c7b16.jpg
+  - name: Jake Diamond-Reivich
+    role: Founder
+    bio: Jake graduated with a BS in Finance @ Wharton. Before founding Mito, he helped launch a global personalization analytics tool at SAP. He's our head of growth, and manages our open source community as well as our sales pipeline.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/jacob-diamond-reivich-03ab62145/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/21e7aaf673fff445854cea35f7f0a9210496de82.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 22126
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/f1806ed31ccae256cd4739f203e4b05a30a49eea.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

@@ -1,0 +1,27 @@
+slug: comena
+name: Comena
+website: https://comena.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 3
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://comena.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://comena.ai/%C3%BCber-uns
+    route: /%C3%BCber-uns
+    file: '%C3%BCber-uns.md'
+    status: success
+    images_saved: 0
+  - url: https://comena.ai/datenschutz
+    route: /datenschutz
+    file: datenschutz.md
+    status: success
+    images_saved: 0
+images: []

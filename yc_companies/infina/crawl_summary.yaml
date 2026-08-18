@@ -1,0 +1,52 @@
+slug: infina
+name: Infina
+website: http://infina.vn
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 3
+pages_failed: 3
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://infina.vn
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://infina.vn/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://infina.vn/tai-khoan-sinh-loi
+    route: /tai-khoan-sinh-loi
+    file: tai-khoan-sinh-loi.md
+    status: success
+    images_saved: 0
+  - url: https://infina.vn/blog/
+    status: failed
+    error: "page.goto: Timeout 22000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://infina.vn/blog/\", wait"
+  - url: https://infina.vn/ho-tro/
+    status: failed
+    error: "page.goto: Timeout 22000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://infina.vn/ho-tro/\", wa"
+  - url: https://infina.vn/ve-chung-toi
+    status: failed
+    error: "page.goto: Timeout 22000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://infina.vn/ve-chung-toi"
+images:
+  - url: https://infina.vn/_astro/ai_banner_desktop.HSRD9W4J_Z12Rz1r.webp
+    file: 01_ai_banner_desktop_HSRD9W4J_Z12Rz1r.webp
+  - url: https://infina.vn/_astro/download_image.W4btPv1E_1lByzz.webp
+    file: 02_download_image_W4btPv1E_1lByzz.webp
+  - url: https://infina.vn/_astro/download_image.W4btPv1E_1lByzz.webp
+    file: 03_download_image_W4btPv1E_1lByzz.webp
+  - url: https://infina.vn/_astro/download_qrcode.DdYFqI2i_2n82ff.webp
+    file: 04_download_qrcode_DdYFqI2i_2n82ff.webp
+  - url: https://infina.vn/_astro/download_qrcode.DdYFqI2i_2n82ff.webp
+    file: 05_download_qrcode_DdYFqI2i_2n82ff.webp
+  - url: https://infina.vn/homepage/carousel_1.webp
+    file: 06_carousel_1.webp
+  - url: https://infina.vn/homepage/carousel_2.webp
+    file: 07_carousel_2.webp
+  - url: https://infina.vn/homepage/carousel_3.webp
+    file: 08_carousel_3.webp

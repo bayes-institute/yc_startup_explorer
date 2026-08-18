@@ -1,0 +1,47 @@
+slug: mars-auto
+name: Mars Auto
+website: https://marsauto.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 2
+pages_failed: 3
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://marsauto.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://marsauto.com/technology
+    route: /technology
+    file: technology.md
+    status: success
+    images_saved: 0
+  - url: https://marsauto.com/assets/2026_sandbox.pdf
+    status: failed
+    error: "page.goto: Download is starting\nCall log:\n\e[2m  - navigating to \"https://marsauto.com/assets/2026_sa"
+  - url: https://marsauto.com/assets/2026_sandbox2.pdf
+    status: failed
+    error: "page.goto: Download is starting\nCall log:\n\e[2m  - navigating to \"https://marsauto.com/assets/2026_sa"
+  - url: https://marsauto.com/assets/location_policy.pdf
+    status: failed
+    error: "page.goto: Download is starting\nCall log:\n\e[2m  - navigating to \"https://marsauto.com/assets/locatio"
+images:
+  - url: https://marsauto.com/assets/korea_map.jpg
+    file: 01_korea_map.jpg
+  - url: https://marsauto.com/assets/us_map.jpg
+    file: 02_us_map.jpg
+  - url: https://marsauto.com/assets/logo/republic_of_korea_army.png
+    file: 03_republic_of_korea_army.png
+  - url: https://marsauto.com/assets/logo/korea_post.png
+    file: 04_korea_post.png
+  - url: https://marsauto.com/assets/logo/lotte_global_logistics.png
+    file: 05_lotte_global_logistics.png
+  - url: https://marsauto.com/assets/logo/emart24.png
+    file: 06_emart24.png
+  - url: https://marsauto.com/assets/logo/hyundai_mobis.png
+    file: 07_hyundai_mobis.png
+  - url: https://marsauto.com/assets/logo/cj_logistics.png
+    file: 08_cj_logistics.png

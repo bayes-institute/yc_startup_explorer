@@ -1,0 +1,58 @@
+slug: roofr
+name: Roofr
+website: https://roofr.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://roofr.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 4
+  - url: https://roofr.com/roofr-demo
+    route: /roofr-demo
+    file: roofr-demo.md
+    status: success
+    images_saved: 4
+  - url: https://roofr.com/products
+    route: /products
+    file: products.md
+    status: success
+    images_saved: 0
+  - url: https://roofr.com/case-studies
+    route: /case-studies
+    file: case-studies.md
+    status: success
+    images_saved: 0
+  - url: https://roofr.com/faqs
+    route: /faqs
+    file: faqs.md
+    status: success
+    images_saved: 0
+  - url: https://roofr.com/product-hub
+    route: /product-hub
+    file: product-hub.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/6493173e3cea69ef8852e657/699ef4c8f75299fcac61adac_roofr-home-hero.webp
+    file: 01_699ef4c8f75299fcac61adac_roofr-home-.webp
+  - url: https://cdn.prod.website-files.com/6493173e3cea69ef8852e657/69d559469d41e32a1263d820_roofr-g2.png
+    file: 02_69d559469d41e32a1263d820_roofr-g2.png
+  - url: https://cdn.prod.website-files.com/6493173e3cea69ef8852e657/652d47384fa7711ffebef68e_Stars.svg
+    file: 03_652d47384fa7711ffebef68e_Stars.svg
+  - url: https://cdn.prod.website-files.com/6493173e3cea69ef8852e657/652d47384fa7711ffebef68e_Stars.svg
+    file: 04_652d47384fa7711ffebef68e_Stars.svg
+  - url: https://cdn.prod.website-files.com/6493173e3cea69ef8852e657/68dad2612057ddd26e30998b_roofr-demo-bg.svg
+    file: 05_68dad2612057ddd26e30998b_roofr-demo-.svg
+  - url: https://cdn.prod.website-files.com/6493173e3cea69ef8852e657/64a5d2f6d7949a4608ad7c36_footer-p-2000-min.webp
+    file: 06_64a5d2f6d7949a4608ad7c36_footer-p-20.webp
+  - url: https://cdn.prod.website-files.com/6493173e3cea69ef8852e657/6654dacf2368e39dd7168dd9_graphic-tab-roofr-crm-1.webp
+    file: 07_6654dacf2368e39dd7168dd9_graphic-tab.webp
+  - url: https://cdn.prod.website-files.com/6493173e3cea69ef8852e657/689647d3be412d9886f897a7_roofr-pete-talk-to-sales.png
+    file: 08_689647d3be412d9886f897a7_roofr-pete-.png

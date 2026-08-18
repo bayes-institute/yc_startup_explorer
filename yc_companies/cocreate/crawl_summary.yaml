@@ -1,0 +1,42 @@
+slug: cocreate
+name: cocreate
+website: https://cocreate.so
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://cocreate.so
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.cocreate.so/#showreel
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.cocreate.so/book-a-demo
+    route: /book-a-demo
+    file: book-a-demo.md
+    status: success
+    images_saved: 0
+  - url: https://www.cocreate.so/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://www.cocreate.so/blog/how-i-use-cocreate-on-set
+    route: /blog/how-i-use-cocreate-on-set
+    file: blog/how-i-use-cocreate-on-set.md
+    status: success
+    images_saved: 0
+  - url: https://www.cocreate.so/blog/what-is-an-nle
+    route: /blog/what-is-an-nle
+    file: blog/what-is-an-nle.md
+    status: success
+    images_saved: 0
+images: []

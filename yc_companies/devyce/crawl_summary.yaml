@@ -1,0 +1,58 @@
+slug: devyce
+name: Devyce
+website: https://devyce.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://devyce.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://devyce.com/features-plans
+    route: /features-plans
+    file: features-plans.md
+    status: success
+    images_saved: 0
+  - url: https://devyce.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://devyce.com/company
+    route: /company
+    file: company.md
+    status: success
+    images_saved: 0
+  - url: https://devyce.com/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://devyce.com/blog/4-features-of-devyce-that-will-set-your-small-business-apart
+    route: /blog/4-features-of-devyce-that-will-set-your-small-business-apart
+    file: blog/4-features-of-devyce-that-will-set-your-small-business-apart.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/66260a0b39d9ccc493165403/66266b66ffedbb659298c7be_devyce-illustration.png
+    file: 01_66266b66ffedbb659298c7be_devyce-illu.png
+  - url: https://cdn.prod.website-files.com/66260a0b39d9ccc493165403/6630fd06531cf5dfbdfd9ab3_Arrow--left.svg
+    file: 02_6630fd06531cf5dfbdfd9ab3_Arrow--left.svg
+  - url: https://cdn.prod.website-files.com/66260a0b39d9ccc493165403/6630fd04f81260291e38448f_Arrow--right.svg
+    file: 03_6630fd04f81260291e38448f_Arrow--righ.svg
+  - url: https://cdn.prod.website-files.com/66260a0b39d9ccc493165403/6628ce69974b512847bbb3d5_Checkmark--filled.svg
+    file: 04_6628ce69974b512847bbb3d5_Checkmark--.svg
+  - url: https://cdn.prod.website-files.com/66260a0b39d9ccc493165403/6628ce69974b512847bbb3d5_Checkmark--filled.svg
+    file: 05_6628ce69974b512847bbb3d5_Checkmark--.svg
+  - url: https://cdn.prod.website-files.com/66260a0b39d9ccc493165403/6628ce69974b512847bbb3d5_Checkmark--filled.svg
+    file: 06_6628ce69974b512847bbb3d5_Checkmark--.svg
+  - url: https://cdn.prod.website-files.com/66260a0b39d9ccc493165403/6628ce69974b512847bbb3d5_Checkmark--filled.svg
+    file: 07_6628ce69974b512847bbb3d5_Checkmark--.svg
+  - url: https://cdn.prod.website-files.com/66260a0b39d9ccc493165403/6628ce69974b512847bbb3d5_Checkmark--filled.svg
+    file: 08_6628ce69974b512847bbb3d5_Checkmark--.svg

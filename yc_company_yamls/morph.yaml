@@ -1,0 +1,74 @@
+slug: morph
+name: Morph
+url: https://www.ycombinator.com/companies/morph
+tagline: Fast Models Optimized for Coding Agents
+description: "Specialized inference, built for agent workloads\r\n\r\nFast Open-Source models: Kimi k3, Deepseek v4 flash, qwen 397b, at 200+ tps\r\nSpecialized models for applying edits, code search, compaction, and model routing"
+batch: S23
+batch_name: Summer 2023
+status: Active
+year_founded: 2025
+team_size: 3
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Artificial Intelligence
+  - Developer Tools
+  - Generative AI
+  - API
+  - AI
+market_industries:
+  primary: AI
+  secondary: null
+  segment:
+    l1: Enabling AI
+    l2: Models & Training
+    l3: Foundation & Domain Models
+    confidence: 0.7
+    adjacent: Enabling AI > Deploy & Control > Inference, Serving & MLOps
+    rationale: Morph provides fast open-source models (Kimi k3, Deepseek v4 flash, qwen 397b at 200+ tps) specifically optimized for coding agent workloads including edit application, code search, and compaction; the primary product is the specialized models themselves rather than the serving infrastructure.
+tags: null
+links:
+  website: https://morphllm.com
+  linkedin: https://www.linkedin.com/company/morphllm
+  twitter: https://twitter.com/morphllm
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Tejas Bhakta
+    role: Founder
+    bio: inference thats optimized for agents
+    twitter: https://twitter.com/tejasybhakta
+    linkedin: https://linkedin.com/in/tejas-bhakta
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c6f50e938c0f7e3a90a8e68bbcc0f5d615160f77.jpg
+news: []
+launches:
+  - title: 'Kimi K3 on Morph: near-Fable performance at 1/5 the cost'
+    url: https://www.ycombinator.com/launches/SAH-kimi-k3-on-morph-near-fable-performance-at-1-5-the-cost
+    date: null
+  - title: 'Reflexes API: Catch what agent logs miss'
+    url: https://www.ycombinator.com/launches/R4x-reflexes-api-catch-what-agent-logs-miss
+    date: null
+  - title: 'FlashCompact: A specialized model for context compaction'
+    url: https://www.ycombinator.com/launches/Pj8-flashcompact-a-specialized-model-for-context-compaction
+    date: null
+  - title: 'WarpGrep v2: Code Search Subagent -> #1 on SWE-Bench Pro'
+    url: https://www.ycombinator.com/launches/PZx-warpgrep-v2-code-search-subagent-1-on-swe-bench-pro
+    date: null
+  - title: 'WarpGrep: A 20x faster subagent to grep for code'
+    url: https://www.ycombinator.com/launches/Ovu-warpgrep-a-20x-faster-subagent-to-grep-for-code
+    date: null
+  - title: 'Morph: The "other models" you need to build coding agents like Cursor'
+    url: https://www.ycombinator.com/launches/NVI-morph-the-other-models-you-need-to-build-coding-agents-like-cursor
+    date: null
+job_postings_count: 2
+meta:
+  company_id: 29120
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/dedc5ca68422aae62a4f58f3a0823d0903b71997.png
+  primary_group_partner:
+    id: 24083
+    full_name: Tom Blomfield
+    avatar_thumb_url: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9ab7bdb23ee93545fc44ab122a4e3a59baa2619c.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAQC4NIECAFD7WTEAK%2F20260809%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20260809T071015Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjELf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJHMEUCIBVkyxvBxs4BAyXWMOfoVpGN%2B%2BXvas1WkN9BzELGFCuUAiEApsI0TW5g%2BO%2Fe82JxV0RdmIJv%2Byag2PVpySNhb4sXAD0q7gMIgP%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgwwMDYyMDE4MTEwNzIiDK1BNJtyXlhqv0R9wirCAxl9xHIXqwlCNgwirkPYBngm8nDslWRQhVlGLmQNM3ttf5BNzvVHYNUQq%2B8KZDd6fzebx4P8%2BoGegSbFVm5FGP%2Fk%2F36qZo3Twnhzd39b2JyKPZu19JCqKaIc4Rp%2F7k%2FOdWXPfJiaf1iR3vehFz8n0lKhM3Mx6mYyQeFPn3U9haVKZ9troa2XTPM6H28TCcNXy2gPcH4Dh3qW51dTeaER0tkU3KwxSrq9knQlPzj1od1X2olFSfO2bdRHYCR%2FzZiXiqKTK76Vxk7y5DBREFiB6DBfBZHwGZj6k7iBz42nrFPmp7mWjqv69BMLzYIssiXUxMnCkU8C30C7KxJlzTeb3Qjl0Rb4J5vIIZBwVAYvrS2jLntcJZRMHLPBCZnmMzUuzVvL3EVP5qUx%2FDyAVBOgyGxKd45EfJnQaUyCpq90c8HIMtNVGMmmoscBKLzT7SPkCVYih6qoabHME84GKLByrQtBX4Y9r669dHA1Y%2FsQbl5ogHJlfsO1Yk68BCDoBkXkd4kjdwYoEtCktzmkW6Y96e5382I%2BFmDc0OlOcZysNo%2BlcP3cZLq4J5KIct8VWMR3F05nexPF%2F9fw%2FR%2F2GGNTLTs6BjC3xuDTBjqlARIe8q6TX7h4Z6hcwPh%2Fs%2F5fhQVdTiL%2BMuBYXK4K3xxyGAlSysP8i2Hr7bIVHafhvV1wQ8xE4R3t9ue2uc%2FKDE4nGE7md6xCxkMTFRO9Axm1Fvcz2zCNYzObX8x43dutOugLSE6GOtByjLNvr9M0FC2CgIXNNieQ39VBmVegKLJNNFWtDpHTH6w%2Bx%2FFrrauTln7RsU161NdxttmqwfpA7azix42jcg%3D%3D&X-Amz-SignedHeaders=host&X-Amz-Signature=63d8fa411ac17f864dcb4546ae43042b3a9fe9a5912218cf1306cc1e3ebfe845
+    url: https://www.ycombinator.com/people/tom-blomfield
+  scraped_at: '2026-08-09'

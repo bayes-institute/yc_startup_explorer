@@ -1,0 +1,66 @@
+slug: caper
+name: Caper
+url: https://www.ycombinator.com/companies/caper
+tagline: Plug-and-play cashier-less retail powered by computer vision and AI
+description: Caper focuses on compacting Amazon-Go's technology (image recognition, sensor fusion and artificial intelligence) into a smart shopping cart, allowing each shopper to throw her groceries into the cart and self-checkout without cashiers. The technology is looking to fundamentally transform physical retail and rapidly scale into existing grocery stores.
+batch: W16
+batch_name: Winter 2016
+status: Acquired
+year_founded: null
+team_size: 15
+location: null
+city: null
+country: null
+industries:
+  - Artificial Intelligence
+  - Cashierless Checkout
+  - Computer Vision
+  - Retail Tech
+market_industries:
+  primary: AI
+  secondary: Commerce & Marketplaces
+  segment:
+    l1: Vertical Intelligence
+    l2: Movement & Commerce
+    l3: Retail & E-commerce Operations
+    confidence: 0.72
+    adjacent: Embodied AI > Industrial Autonomy > Industrial, Warehouse & Field Robots
+    rationale: Caper builds AI-powered smart shopping carts enabling cashier-less retail checkout — the primary value is the retail transaction experience, though the physical hardware creates a plausible Embodied AI classification.
+tags: null
+links:
+  website: https://www.caper.ai/
+  linkedin: null
+  twitter: null
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/queuehop
+  github: null
+founders:
+  - name: Lindon Gao
+    role: Founder/CEO
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/pub/lindon-gao/24/b31/1a1
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c40089129c492ef81f3aff1d4c8eda1b0bfbddc3.jpg
+  - name: Ahmed Beshry
+    role: Founder
+    bio: '-'
+    twitter: null
+    linkedin: https://ca.linkedin.com/in/ahmedbeshry
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/e06e54bed5d7514764bf77a2c529f2666de9a2f4.jpg
+  - name: Yilin Huang
+    role: Founder
+    bio: null
+    twitter: null
+    linkedin: null
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/0fbe46f3ffbe20ed44ca1a12fd25b81ee1bc1fa9.jpg
+news:
+  - title: Instacart acquires Caper AI, a smart cart and instant checkout startup, for $350M, as it moves deeper into physical retail tech – TechCrunch
+    url: https://techcrunch.com/2021/10/19/instacart-acquires-caper-ai-a-smart-cart-and-instant-checkout-startup-for-350m-as-it-moves-deeper-into-physical-retail-tech/
+    date: Oct 19, 2021
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 1058
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/45034c22d81491a4e49c2c46c3c822d2d820941d.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

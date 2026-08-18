@@ -1,0 +1,68 @@
+slug: invaria
+name: Invaria
+url: https://www.ycombinator.com/companies/invaria
+tagline: The next generation logging and observability platform
+description: "Invaria automates logging from code to storage. We make it possible to automatically add actionable, structured event logs across your entire codebase. OTel is automated instrumentation for the ideal world, Invaria is for everyone else.\r\n\r\nInvaria was founded by three engineers who know what good looks like when it comes to observability, but also know it's takes a lot of dev effort to do manually. "
+batch: S24
+batch_name: Summer 2024
+status: Inactive
+year_founded: 2024
+team_size: 3
+location: London, United Kingdom
+city: London
+country: GB
+industries:
+  - Artificial Intelligence
+  - Developer Tools
+  - DevOps
+market_industries:
+  primary: AI
+  secondary: null
+  segment:
+    l1: Horizontal Work
+    l2: Software Engineering & IT
+    l3: DevOps, SRE & IT Operations
+    confidence: 0.78
+    adjacent: Enabling AI > Deploy & Control > Evaluation, Observability & FinOps
+    rationale: Invaria automates logging from code to storage as a next-generation observability platform — a DevOps/SRE tool for engineering teams managing production infrastructure. The AI observability adjacent reflects its positioning as a potential AI-specific logging layer.
+tags: null
+links:
+  website: https://invaria.com
+  linkedin: https://www.linkedin.com/company/104537093
+  twitter: null
+  facebook: null
+  crunchbase: null
+  github: https://github.com/Patchwork-Tech/
+founders:
+  - name: Ben Hall
+    role: Founder
+    bio: |-
+      Working on something new - keen to connect with hardware-turned-software engineers.
+
+      Prior to Invaria, Ben spent almost 5 years at Palantir, mixing code and sales. Most recently he led the company's zero-to-one effort in the EMEA Utilities sector – an engineer in the deep end of sales. He was founding Principal Engineer at deep tech startup, Oxford Flow. The startup spun out of Oxford Uni's aerospace lab, where he had carried out his PhD research in jet engine aerodynamics. 
+    twitter: null
+    linkedin: https://www.linkedin.com/in/benjaminfhall
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/41887e5f58a5aa5f8393c5a5806b1eb53f1ccbc4.jpg
+  - name: Sam Kramer
+    role: Founder
+    bio: 'Prior Invaria, Sam spent six years at Palantir, splitting his time equally between product and business development. Sam has done everything from fixing availability bugs in Paxos protocol implementations to running relationships with customer IT. '
+    twitter: null
+    linkedin: https://www.linkedin.com/in/samuel-kramer-4263189a/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ab9b5d7feb0a5eb63f9b9370418678626ad1d503.jpg
+  - name: Alex Maass
+    role: Founder
+    bio: Prior to Invaria, Alex spent 9 years at Palantir as a Forward Deployed Engineering Lead and as a Production Engineering Manager. He has led globally distributed teams to deliver client facing projects across diverse industries. As a Production Engineering Manager, Alex led and grew the EMEA team and was responsible for special projects with some of Palantir's most critical clients. Prior to Palantir, Alex had hardware engineering internships at Nvidia and MSI.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/alexmaass/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/8b8a67597097e5d98338cd1a415343f56f869aae.jpg
+news: []
+launches:
+  - title: 'Patchwork Technologies: Automated logging from code to storage'
+    url: https://www.ycombinator.com/launches/Ld2-patchwork-technologies-automated-logging-from-code-to-storage
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 29641
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/07b72c4e012c5010eb399d3c3541a6ce75e1383e.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

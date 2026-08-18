@@ -1,0 +1,62 @@
+slug: intryc
+name: Intryc
+website: https://intryc.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://intryc.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.intryc.com/product/features/auto-qa
+    route: /product/features/auto-qa
+    file: product/features/auto-qa.md
+    status: success
+    images_saved: 0
+  - url: https://www.intryc.com/product/features/training-simulations
+    route: /product/features/training-simulations
+    file: product/features/training-simulations.md
+    status: success
+    images_saved: 0
+  - url: https://www.intryc.com/product/features/evaluation-insights
+    route: /product/features/evaluation-insights
+    file: product/features/evaluation-insights.md
+    status: success
+    images_saved: 0
+  - url: https://www.intryc.com/product/features/auto-coaching
+    route: /product/features/auto-coaching
+    file: product/features/auto-coaching.md
+    status: success
+    images_saved: 0
+  - url: https://www.intryc.com/customer-stories/case-study-how-sadapay-scaled-qa-efficiency-10x-with-intryc
+    route: /customer-stories/case-study-how-sadapay-scaled-qa-efficiency-10x-with-intryc
+    file: customer-stories/case-study-how-sadapay-scaled-qa-efficiency-10x-with-intryc.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/674d719e8500f0f696f4503f/6750661879a6bd789e07ca57_Noise%20BG.webp
+    file: 01_6750661879a6bd789e07ca57_Noise_20BG.webp
+  - url: https://cdn.prod.website-files.com/674d719e8500f0f696f4503f/6750661879a6bd789e07ca57_Noise%20BG.webp
+    file: 02_6750661879a6bd789e07ca57_Noise_20BG.webp
+  - url: https://cdn.prod.website-files.com/674d719e8500f0f696f4503f/6750661879a6bd789e07ca57_Noise%20BG.webp
+    file: 03_6750661879a6bd789e07ca57_Noise_20BG.webp
+  - url: https://cdn.prod.website-files.com/674d719e8500f0f696f4503f/6750661879a6bd789e07ca57_Noise%20BG.webp
+    file: 04_6750661879a6bd789e07ca57_Noise_20BG.webp
+  - url: >-
+      https://cdn.prod.website-files.com/674d719e8500f0f696f4503f/68d403b736a43da5ac83460a_4abb74f907e827237345c8311063a3e5_autoqa-feature-image.jpg
+    file: 05_68d403b736a43da5ac83460a_4abb74f907e.jpg
+  - url: >-
+      https://cdn.prod.website-files.com/674d719e8500f0f696f4503f/68d41292c5f98194a1be874e_21e554e5bd8484917f5d6dbc9cfa5dc6_simulations-feature-image.jpg
+    file: 06_68d41292c5f98194a1be874e_21e554e5bd8.jpg
+  - url: >-
+      https://cdn.prod.website-files.com/674d719e8500f0f696f4503f/68d412e56df496c355db2381_34489eab8eb50fd836f8a5b1bc37216b_auto-coaching-feature-image.jpg
+    file: 07_68d412e56df496c355db2381_34489eab8eb.jpg
+  - url: >-
+      https://cdn.prod.website-files.com/674d719e8500f0f696f4503f/68d412ccb44830982f10a5be_04e97595610a8b6af181a9f9a5a1e64d_insights-feature-image.jpg
+    file: 08_68d412ccb44830982f10a5be_04e97595610.jpg

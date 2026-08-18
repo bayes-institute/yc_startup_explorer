@@ -1,0 +1,57 @@
+slug: axoni
+name: Axoni
+url: https://www.ycombinator.com/companies/axoni
+tagline: Axoni is building the next generation of capital markets technology
+description: 'Axoni is a New York-based technology firm that builds multi-party workflows and infrastructure for some of the largest financial institutions in the world. Founded in 2013, the company offers core data infrastructure, application development, and automation tools. '
+batch: W14
+batch_name: Winter 2014
+status: Acquired
+year_founded: 2013
+team_size: 155
+location: New York City, NY
+city: New York City
+country: US
+industries:
+  - Fintech
+  - SaaS
+market_industries:
+  primary: Financial Services
+  secondary: Software
+  segment:
+    l1: Financial Infrastructure & Developer Tools
+    l2: Banking-as-a-Service & Embedded Finance
+    confidence: 0.52
+    adjacent: Financial Infrastructure & Developer Tools > Open Banking & Financial Data APIs
+    rationale: Axoni builds multi-party workflow infrastructure for large financial institutions in capital markets — post-trade and data infrastructure for institutional desks. No L2 fits perfectly; Banking-as-a-Service & Embedded Finance is the least-wrong choice since it provides capability infrastructure to financial institutions, though the institutional capital markets focus is a genuine white space in the taxonomy.
+tags: null
+links:
+  website: https://axoni.com
+  linkedin: https://www.linkedin.com/company/axoni/
+  twitter: https://twitter.com/axoni
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/axoni
+  github: https://github.com/Axoni
+founders:
+  - name: Greg Schvey
+    role: Founder/CEO
+    bio: Greg is a repeat entrepreneur and drives Axoni’s strategic execution. He previously co-founded TradeBlock and worked as a fixed income analyst at Citigroup. Greg holds a bachelor’s degree from Cornell University where he studied finance.
+    twitter: null
+    linkedin: null
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d62a7c5e825a339b299d13a4aec273319b0723af.jpg
+  - name: Jeffrey Schvey
+    role: Founder/CTO
+    bio: Jeff oversees all technology at Axoni. He previously co-founded TradeBlock and worked as the Engineering Lead in Raytheon’s strategy group. Jeff holds a master’s degree in engineering from Cornell University.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/jeffschvey/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/e3ce8b56378db0470d2bb2e98ac4473e13e5b01b.jpg
+news:
+  - title: Axoni Announces $20 Million Equity Financing Led by EJF Ventures with Participation from Laurion Capital, Communitas Capital, and Existing Investors - A X O N I
+    url: https://www.axoni.com/press/axoni-announces-20-million-equity-financing-led-by-ejf-ventures-with-participation-from-laurion-capital-communitas-capital-and-existing-investors/
+    date: Apr 26, 2023
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 597
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/8c4cc56e4a37201555dc18cf1c50c92082ad616b.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

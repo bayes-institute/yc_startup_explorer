@@ -1,0 +1,61 @@
+slug: top-road
+name: Top Road
+website: https://toproad.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://toproad.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://toproad.ai/blog/case-study-how-an-angolan-tech-agency-earned-its-first-1-000-in-the-openai-gpt-store
+    route: /blog/case-study-how-an-angolan-tech-agency-earned-its-first-1-000-in-the-openai-gpt-store
+    file: blog/case-study-how-an-angolan-tech-agency-earned-its-first-1-000-in-the-openai-gpt-store.md
+    status: success
+    images_saved: 0
+  - url: https://toproad.ai/blog/how-a-kenyan-scientist-made-his-first-1-000-in-the-openai-gpt-store
+    route: /blog/how-a-kenyan-scientist-made-his-first-1-000-in-the-openai-gpt-store
+    file: blog/how-a-kenyan-scientist-made-his-first-1-000-in-the-openai-gpt-store.md
+    status: success
+    images_saved: 0
+  - url: https://toproad.ai/faq
+    route: /faq
+    file: faq.md
+    status: success
+    images_saved: 0
+  - url: https://toproad.ai/blog/how-to-make-money-with-chatgpt-in-the-openai-gpt-store
+    route: /blog/how-to-make-money-with-chatgpt-in-the-openai-gpt-store
+    file: blog/how-to-make-money-with-chatgpt-in-the-openai-gpt-store.md
+    status: success
+    images_saved: 0
+  - url: https://toproad.ai/blog/one-of-the-earliest-gpt-creators-grew-to-more-than-10k-per-month
+    route: /blog/one-of-the-earliest-gpt-creators-grew-to-more-than-10k-per-month
+    file: blog/one-of-the-earliest-gpt-creators-grew-to-more-than-10k-per-month.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/67db7b681501865ec2709a38/6a26a880a2827253f7880e1c_Tech%20by%20Tech.png
+    file: 01_6a26a880a2827253f7880e1c_Tech_20by_2.png
+  - url: >-
+      https://cdn.prod.website-files.com/67db7b681501865ec2709a38/69bb47878c295aace9ca6046_blog%20image%20-%20AI%20gen.jpg
+    file: 02_69bb47878c295aace9ca6046_blog_20imag.jpg
+  - url: >-
+      https://cdn.prod.website-files.com/67db7b681501865ec2709a38/69bb3f1061f4dc831e4ac761_Blog%20Image%20-%20Search%20Terms.jpg
+    file: 03_69bb3f1061f4dc831e4ac761_Blog_20Imag.jpg
+  - url: >-
+      https://cdn.prod.website-files.com/67db7b681501865ec2709a38/6a6b0bbc63d0b4abf01ab1cf_top%20road%20x%20dr%20joseph%20odongo%20-%20thumbnail%20.png
+    file: 04_6a6b0bbc63d0b4abf01ab1cf_top_20road_.png
+  - url: https://cdn.prod.website-files.com/67db7b681501865ec27099b6/685e31d574d8c922ad6d0ec4_top%20road%20icon.png
+    file: 05_685e31d574d8c922ad6d0ec4_top_20road_.png
+  - url: https://cdn.prod.website-files.com/67db7b681501865ec27099b6/68497da27dd80bcd4c556689_japan.svg
+    file: 06_68497da27dd80bcd4c556689_japan.svg
+  - url: https://cdn.prod.website-files.com/67db7b681501865ec27099b6/68497f3bf8a68ca03496fcdc_organic%20chemistry.svg
+    file: 07_68497f3bf8a68ca03496fcdc_organic_20c.svg
+  - url: https://cdn.prod.website-files.com/67db7b681501865ec27099b6/68497da2eb5d8794e58fa10a_fortune%20teller.svg
+    file: 08_68497da2eb5d8794e58fa10a_fortune_20t.svg

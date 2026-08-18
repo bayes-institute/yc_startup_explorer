@@ -1,0 +1,63 @@
+slug: statuspage
+name: StatusPage
+url: https://www.ycombinator.com/companies/statuspage
+tagline: The best way to communicate with users around downtime.
+description: 'Statuspage is the #1 status and incident communication tool, acquired by Atlassian in 2016. For more information, check out our new LinkedIn page: https://www.linkedin.com/showcase/18261232/'
+batch: S13
+batch_name: Summer 2013
+status: Acquired
+year_founded: 2012
+team_size: null
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Monitoring
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: Observability, Reliability & DevOps Operations
+    confidence: 0.9
+    rationale: StatusPage (acquired by Atlassian) is the canonical incident communication and status page tool, used by SRE and DevOps teams to communicate downtime and service health to users and stakeholders.
+tags: null
+links:
+  website: http://statuspage.io
+  linkedin: null
+  twitter: null
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/statuspage
+  github: null
+founders:
+  - name: Steve Klein
+    role: Founder
+    bio: |-
+      Previously co-founded Statuspage (S13) doing design, front-end dev, had hand in growth/support/success. Acquired by Atlassian in 2016 and transitioned to PM.
+
+      Angel investing and working full-time w/ companies I invest in for a few months to help where I can.
+
+      https://www.stevekle.in/ - stklein89@gmail.com
+    twitter: https://twitter.com/stevenklein
+    linkedin: https://www.linkedin.com/in/steveklein89/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/8acaf9c0d90522bb93efd3a31710a25b8c307d78.jpg
+  - name: Scott Klein
+    role: Founder
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/sbklein/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2de8da4ab3bd9e88d2fa0156e2f52f0cddbf44c6.jpg
+  - name: Danny Olinsky
+    role: Founder
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/dannyolinsky
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d7ef7d1c1e2b36955ef19d863c1ea961bec4b61f.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 560
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/c2e481e1e8141276646830bd6bd0c5bbf27ad892.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

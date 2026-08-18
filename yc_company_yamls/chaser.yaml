@@ -1,0 +1,55 @@
+slug: chaser
+name: Chaser
+url: https://www.ycombinator.com/companies/chaser
+tagline: 'No code app builder. '
+description: Our users use our tool to build Zendesk, Salesforce, and Slack apps without an engineering background.
+batch: W19
+batch_name: Winter 2019
+status: Inactive
+year_founded: 2018
+team_size: 2
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - SaaS
+  - Finance
+  - E-commerce
+market_industries:
+  primary: Financial Services
+  secondary: Commerce & Marketplaces
+  segment:
+    l1: Financial Infrastructure & Developer Tools
+    l2: Lending & Credit Infrastructure
+    confidence: 0.5
+    adjacent: Business Finance & Treasury > Accounts Payable & Receivable Automation
+    rationale: Chaser is tagged as Financial Services in the YC corpus but its visible description describes a no-code app builder; the most plausible financial-services fit given its W19 batch and SaaS/Finance industry tags is workflow automation for financial operations, placed tentatively in Lending & Credit Infrastructure as the closest available bucket.
+tags: null
+links:
+  website: null
+  linkedin: null
+  twitter: null
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Albert Ho
+    role: Founder
+    bio: null
+    twitter: https://twitter.com/albeho
+    linkedin: https://www.linkedin.com/in/hoalbert
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c1522d5378ad277e64e14864f59c551d63101b86.jpg
+  - name: Tongbo Huang
+    role: Founder
+    bio: null
+    twitter: https://www.twitter.com/tongboh
+    linkedin: ' https://www.linkedin.com/in/tongbohuang'
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a629445268298f1a8743a6820043aae22fddff26.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 11964
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/058be588e50ccbc76306e259b78f8bfbfd54fb4d.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

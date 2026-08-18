@@ -1,0 +1,58 @@
+slug: redbrick-ai
+name: RedBrick AI
+website: https://redbrickai.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://redbrickai.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.redbrickai.com/whyredbrick
+    route: /whyredbrick
+    file: whyredbrick.md
+    status: success
+    images_saved: 0
+  - url: https://www.redbrickai.com/security
+    route: /security
+    file: security.md
+    status: success
+    images_saved: 0
+  - url: https://www.redbrickai.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.redbrickai.com/cohort
+    route: /cohort
+    file: cohort.md
+    status: success
+    images_saved: 0
+  - url: https://docs.redbrickai.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.redbrickai.com/index/fda.png
+    file: 01_fda.png
+  - url: https://www.redbrickai.com/index/cloud.png
+    file: 02_cloud.png
+  - url: https://www.redbrickai.com/index/compliance.png
+    file: 03_compliance.png
+  - url: https://www.redbrickai.com/index/shiny-logo.png
+    file: 04_shiny-logo.png
+  - url: https://www.redbrickai.com/index/left-sidebar.svg
+    file: 05_left-sidebar.svg
+  - url: https://www.redbrickai.com/index/right-sidebar.svg
+    file: 06_right-sidebar.svg
+  - url: https://www.redbrickai.com/index/toolbar.svg
+    file: 07_toolbar.svg
+  - url: https://www.redbrickai.com/logo/icon-only.png
+    file: 08_icon-only.png

@@ -1,0 +1,41 @@
+slug: compyle
+name: Compyle
+website: https://compyle.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 0
+images_downloaded: 2
+skipped: null
+error: null
+pages:
+  - url: https://compyle.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.compyle.ai/#platform
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.compyle.ai/demo
+    route: /demo
+    file: demo.md
+    status: success
+    images_saved: 0
+  - url: https://app.compyle.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://app.compyle.ai/forgot-password
+    route: /forgot-password
+    file: forgot-password.md
+    status: success
+    images_saved: 1
+images:
+  - url: https://app.compyle.ai/compyle-logo.svg?dpl=dpl_5f5UWTQxLEkhcmQHeBg1y4kL8f9r
+    file: 01_compyle-logo.svg
+  - url: https://app.compyle.ai/compyle-logo.svg?dpl=dpl_5f5UWTQxLEkhcmQHeBg1y4kL8f9r
+    file: 02_compyle-logo.svg

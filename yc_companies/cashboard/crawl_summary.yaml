@@ -1,0 +1,42 @@
+slug: cashboard
+name: Cashboard
+website: https://www.cashboard.co
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.cashboard.co
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://cashboard.co/#product
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://cashboard.co/case-studies/alpine-energy-services
+    route: /case-studies/alpine-energy-services
+    file: case-studies/alpine-energy-services.md
+    status: success
+    images_saved: 0
+  - url: https://cashboard.co/news/seed-round-fintop
+    route: /news/seed-round-fintop
+    file: news/seed-round-fintop.md
+    status: success
+    images_saved: 0
+  - url: https://cashboard.co/news
+    route: /news
+    file: news.md
+    status: success
+    images_saved: 0
+  - url: http://www.cashboard.co/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+images: []

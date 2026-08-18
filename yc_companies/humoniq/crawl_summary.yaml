@@ -1,0 +1,22 @@
+slug: humoniq
+name: Humoniq
+website: https://humoniq.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 2
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://humoniq.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://humoniq.ai/company/about
+    route: /company/about
+    file: company/about.md
+    status: success
+    images_saved: 0
+images: []

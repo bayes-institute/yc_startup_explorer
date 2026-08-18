@@ -1,0 +1,59 @@
+slug: trackingplan
+name: Trackingplan
+website: https://trackingplan.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://trackingplan.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.trackingplan.com/use-cases/data-analyst
+    route: /use-cases/data-analyst
+    file: use-cases/data-analyst.md
+    status: success
+    images_saved: 0
+  - url: https://www.trackingplan.com/use-cases/marketing
+    route: /use-cases/marketing
+    file: use-cases/marketing.md
+    status: success
+    images_saved: 0
+  - url: https://www.trackingplan.com/use-cases/developers
+    route: /use-cases/developers
+    file: use-cases/developers.md
+    status: success
+    images_saved: 0
+  - url: https://www.trackingplan.com/use-cases/trackingplan-for-agencies
+    route: /use-cases/trackingplan-for-agencies
+    file: use-cases/trackingplan-for-agencies.md
+    status: success
+    images_saved: 0
+  - url: https://www.trackingplan.com/customer-stories/how-elogia-scaled-value-with-trackingplan
+    route: /customer-stories/how-elogia-scaled-value-with-trackingplan
+    file: customer-stories/how-elogia-scaled-value-with-trackingplan.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/61efd60b8b04e884e03cbf83/6a0f28d57e26b6735aeb1b22_partners-navbar.png
+    file: 01_6a0f28d57e26b6735aeb1b22_partners-na.png
+  - url: https://cdn.prod.website-files.com/61efd60b8b04e884e03cbf83/6a10216e297f8e9da6d28ec6_customer-stories-elogia.png
+    file: 02_6a10216e297f8e9da6d28ec6_customer-st.png
+  - url: https://cdn.prod.website-files.com/61efd60b8b04e884e03cbf83/668fdff15c798d4f1d1c38de_Slider_01.webp
+    file: 03_668fdff15c798d4f1d1c38de_Slider_01.webp
+  - url: https://cdn.prod.website-files.com/61efd60b8b04e884e03cbf83/620b2ce1f2c761fb6b6babc0_IllustrationPilds.svg
+    file: 04_620b2ce1f2c761fb6b6babc0_Illustratio.svg
+  - url: https://cdn.prod.website-files.com/61efd60b8b04e884e03cbf83/67091d1fb7068db795c66d12_Dentsu.svg
+    file: 05_67091d1fb7068db795c66d12_Dentsu.svg
+  - url: >-
+      https://cdn.prod.website-files.com/61efd60b8b04e884e03cbf83/6920280ddfedd2ee4ce0c205_Schneider%20electric%20-%20dark.svg
+    file: 06_6920280ddfedd2ee4ce0c205_Schneider_2.svg
+  - url: https://cdn.prod.website-files.com/61efd60b8b04e884e03cbf83/684adf03ef64625c4029ae6a_havas-logo.svg
+    file: 07_684adf03ef64625c4029ae6a_havas-logo.svg
+  - url: https://cdn.prod.website-files.com/61efd60b8b04e884e03cbf83/645b7e652e6d6f25cffaac45_Isdin.svg
+    file: 08_645b7e652e6d6f25cffaac45_Isdin.svg

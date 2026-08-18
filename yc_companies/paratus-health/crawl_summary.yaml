@@ -1,0 +1,46 @@
+slug: paratus-health
+name: Paratus Health
+website: https://paratushealth.org/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 2
+skipped: null
+error: null
+pages:
+  - url: https://paratushealth.org/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://www.paratushealth.org/#how
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://www.paratushealth.org/compare/paratus-vs-definitive-healthcare
+    route: /compare/paratus-vs-definitive-healthcare
+    file: compare/paratus-vs-definitive-healthcare.md
+    status: success
+    images_saved: 0
+  - url: https://www.paratushealth.org/compare/paratus-vs-zoominfo
+    route: /compare/paratus-vs-zoominfo
+    file: compare/paratus-vs-zoominfo.md
+    status: success
+    images_saved: 0
+  - url: https://www.paratushealth.org/compare/paratus-vs-apollo
+    route: /compare/paratus-vs-apollo
+    file: compare/paratus-vs-apollo.md
+    status: success
+    images_saved: 0
+  - url: https://www.paratushealth.org/compare/paratus-vs-clay
+    route: /compare/paratus-vs-clay
+    file: compare/paratus-vs-clay.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.paratushealth.org/stanford-s.svg
+    file: 01_stanford-s.svg
+  - url: https://www.paratushealth.org/stanford-s.svg
+    file: 02_stanford-s.svg

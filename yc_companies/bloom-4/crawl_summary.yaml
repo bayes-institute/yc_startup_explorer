@@ -1,0 +1,59 @@
+slug: bloom-4
+name: Bloom
+website: https://bloom.diy/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://bloom.diy/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://bloom.diy/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 5
+  - url: https://bloom.diy/android
+    route: /android
+    file: android.md
+    status: success
+    images_saved: 1
+  - url: https://docs.bloom.diy/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://docs.bloom.diy/features
+    route: /features
+    file: features.md
+    status: success
+    images_saved: 1
+  - url: https://docs.bloom.diy/pricing-and-credits
+    route: /pricing-and-credits
+    file: pricing-and-credits.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://bloom.diy/s26-mock-tilted.webp
+    file: 02_s26-mock-tilted.webp
+  - url: https://bloom.diy/_next/static/media/bloom-logo-premium.cb192e79.webp
+    file: 02_bloom-logo-premium_cb192e79.webp
+  - url: https://bloom.diy/_next/static/media/bloom-logo-pro.a0d37645.webp
+    file: 03_bloom-logo-pro_a0d37645.webp
+  - url: https://bloom.diy/_next/static/media/bloom-logo-shaded.1891cada.webp
+    file: 04_bloom-logo-shaded_1891cada.webp
+  - url: https://bloom.diy/_next/static/media/bloom-logo-shaded.1891cada.webp
+    file: 05_bloom-logo-shaded_1891cada.webp
+  - url: https://bloom.diy/_next/static/media/bloom-logo-shaded.1891cada.webp
+    file: 06_bloom-logo-shaded_1891cada.webp
+  - url: https://bloom.diy/s26-mock.webp
+    file: 07_s26-mock.webp
+  - url: >-
+      https://mintcdn.com/bloom-eafef039/FFPKMkGhN_cDZ48F/images/preview-generation.jpg?fit=max&auto=format&n=FFPKMkGhN_cDZ48F&q=85&s=93c16c5ed9f6b4e2257434246f2bbcc8
+    file: 08_preview-generation.jpg

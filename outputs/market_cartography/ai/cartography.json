@@ -1,0 +1,698 @@
+{
+  "industry": "AI",
+  "slug": "ai",
+  "company_count": 2603,
+  "depth": "L1/L2/L3",
+  "primary_axis": "Customer and market locus — whether a company sells AI infrastructure to builders, AI-enhanced tools for a broad business function, AI solutions for a specific industry workflow, AI directly to individual consumers, or AI embedded in a physical machine.",
+  "candidate_axes": [
+    {
+      "axis": "Customer and market locus",
+      "structure": "Enabling AI / Horizontal Work / Vertical Intelligence / Personal AI / Embodied AI",
+      "why_works": "Competitive boundaries almost perfectly align with this axis: enabling-layer companies compete on latency, cost, and developer experience; horizontal players compete on workflow depth and integration breadth; vertical players compete on industry data, regulatory knowledge, and specialist distribution; consumer players compete on UX and virality; embodied players compete on hardware cost and physical reliability. Buyer personas, deal size, sales motion, and regulatory exposure are all distinct across the five zones.",
+      "why_fails": "A few companies genuinely straddle two zones (e.g., an AI voice platform that is both infrastructure and an end-user application), requiring a 'best home' rule."
+    },
+    {
+      "axis": "Infrastructure vs. Application",
+      "structure": "Infrastructure / Horizontal Application / Vertical Application",
+      "why_works": "Cleanly separates foundational layer companies from application companies; matches classic software-stack thinking.",
+      "why_fails": "Collapses the crucial Horizontal vs. Vertical distinction (a sales AI and a hospital billing AI are both 'applications' but face completely different competition, distribution, and regulatory environments). Also misses the Consumer / Embodied AI distinction."
+    },
+    {
+      "axis": "Modality of AI output",
+      "structure": "Language / Image / Video / Audio / Code / Multimodal / Robotic Action",
+      "why_works": "Matches model architecture differences; useful for tracking technology adoption curves.",
+      "why_fails": "Most commercial products use multiple modalities, making classification unstable. Does not reflect competitive boundaries (a voice sales agent and a voice infrastructure API compete in completely different markets despite sharing the audio modality)."
+    },
+    {
+      "axis": "Deployment model",
+      "structure": "API / SaaS / On-Premise / Embedded",
+      "why_works": "Reflects pricing, security, and procurement considerations; relevant for enterprise vs. SMB distinctions.",
+      "why_fails": "Deployment model is a product decision, not a market-level boundary. The same market (e.g., legal AI) contains SaaS, API, and on-premise players competing directly with each other."
+    },
+    {
+      "axis": "B2B vs. Consumer",
+      "structure": "B2B Enterprise / B2B SMB / B2C",
+      "why_works": "Reflects sales motion and unit economics clearly.",
+      "why_fails": "Too coarse; merges enabling infrastructure (sold to AI engineers) with vertical SaaS (sold to hospital CFOs) and horizontal SaaS (sold to CMOs), all of which are B2B but face entirely different markets."
+    }
+  ],
+  "taxonomy": [
+    {
+      "l1": "Enabling AI",
+      "definition": "Products bought to create, train, connect, deploy, evaluate, secure, or operate AI systems. The direct customer is an AI builder — a developer, data scientist, ML engineer, or AI product team.",
+      "boundary_in": "Infrastructure, platforms, tooling, and services whose value proposition is building or running AI rather than using AI for a business outcome.",
+      "boundary_out": "AI-powered applications that use enabling-layer tools but whose primary value is a business outcome (belongs in Horizontal Work, Vertical Intelligence, Personal AI, or Embodied AI).",
+      "estimated_count": 471,
+      "children": [
+        {
+          "l2": "Compute & Silicon",
+          "definition": "Hardware, cloud resources, and distributed systems that provide raw computational capacity for AI training and inference.",
+          "estimated_count": 35,
+          "children": [
+            {
+              "l3": "AI Accelerators & Semiconductors",
+              "definition": "Custom chips, accelerators, interconnects, and silicon design tools purpose-built for AI workloads.",
+              "estimated_count": 12
+            },
+            {
+              "l3": "Cloud, GPU & Distributed Compute",
+              "definition": "Cloud platforms, GPU marketplaces, schedulers, and distributed systems that provide scalable compute for AI training and inference.",
+              "estimated_count": 18
+            },
+            {
+              "l3": "Edge & Specialized Compute",
+              "definition": "On-device and workload-specific AI compute systems designed for low-latency or resource-constrained environments.",
+              "estimated_count": 5
+            }
+          ]
+        },
+        {
+          "l2": "Models & Training",
+          "definition": "Companies whose core product is a model itself (as a service) or tooling that adapts, optimizes, and improves models.",
+          "estimated_count": 75,
+          "children": [
+            {
+              "l3": "Foundation & Domain Models",
+              "definition": "General-purpose or domain-native model providers whose model is the primary commercial product, accessed via API or license.",
+              "estimated_count": 30
+            },
+            {
+              "l3": "Training, Fine-tuning & Optimization",
+              "definition": "Tooling and services for training from scratch, fine-tuning, compression, quantization, and adapting models to specific tasks or domains.",
+              "estimated_count": 30
+            },
+            {
+              "l3": "AI Research & Reasoning Systems",
+              "definition": "Research labs and systems advancing model reasoning, learning, planning, and autonomous cognition as the core product output.",
+              "estimated_count": 15
+            }
+          ]
+        },
+        {
+          "l2": "Data & Context",
+          "definition": "Platforms and services that create, manage, store, and retrieve the data and contextual knowledge that AI systems need to learn and operate.",
+          "estimated_count": 85,
+          "children": [
+            {
+              "l3": "Data Acquisition & Labeling",
+              "definition": "Human-in-the-loop or automated data sourcing, annotation, preference collection, and RLHF-grade feedback pipelines.",
+              "estimated_count": 20
+            },
+            {
+              "l3": "Synthetic & Multimodal Data",
+              "definition": "Generated or transformed datasets — synthetic text, images, video, sensor data — used for model development, augmentation, and testing.",
+              "estimated_count": 22
+            },
+            {
+              "l3": "Retrieval, Memory & Knowledge",
+              "definition": "Vector stores, RAG pipelines, memory layers, knowledge graphs, and search infrastructure that ground AI responses in external knowledge.",
+              "estimated_count": 25
+            },
+            {
+              "l3": "Data Pipelines & Transformation",
+              "definition": "ETL, data integration, feature engineering, and data-operations tooling built for the throughput and schema demands of AI workloads.",
+              "estimated_count": 18
+            }
+          ]
+        },
+        {
+          "l2": "Build & Orchestrate",
+          "definition": "Frameworks, runtimes, APIs, and execution environments that developers use to create, compose, and run AI applications and agents.",
+          "estimated_count": 185,
+          "children": [
+            {
+              "l3": "Agent Frameworks & Orchestration",
+              "definition": "Frameworks, runtimes, protocols (including MCP), and multi-agent orchestration systems for building and running autonomous AI agents.",
+              "estimated_count": 55
+            },
+            {
+              "l3": "AI App Builders & APIs",
+              "definition": "SDKs, APIs, low-code/no-code environments, and component libraries that developers use to create AI-powered applications without building from model layer up.",
+              "estimated_count": 55
+            },
+            {
+              "l3": "Browser & Computer-Use Infrastructure",
+              "definition": "Execution environments, browser automation, and interface layers that allow AI agents to operate software, navigate websites, and interact with desktop applications.",
+              "estimated_count": 25
+            },
+            {
+              "l3": "Voice & Speech Infrastructure",
+              "definition": "Platforms, APIs, and models for speech-to-text, text-to-speech, real-time audio processing, and voice agent development — the infrastructure layer on which voice AI applications are built. [New L3 added in 2603-company expansion, reflecting ~50 companies now in this space.]",
+              "estimated_count": 50
+            }
+          ]
+        },
+        {
+          "l2": "Deploy & Control",
+          "definition": "Tools and services that take AI systems into production and maintain quality, reliability, cost, and safety once deployed.",
+          "estimated_count": 91,
+          "children": [
+            {
+              "l3": "Inference, Serving & MLOps",
+              "definition": "Model deployment, serving infrastructure, scaling, caching, cost-optimization, and production ML operations platforms.",
+              "estimated_count": 20
+            },
+            {
+              "l3": "Evaluation, Observability & FinOps",
+              "definition": "Quality evaluation, LLM testing, tracing, monitoring, benchmarking, and cost management for AI systems in production.",
+              "estimated_count": 50
+            },
+            {
+              "l3": "AI Security, Safety & Governance",
+              "definition": "AI-specific security, red teaming, guardrails, policy enforcement, agent authorization, access control, and compliance tools that protect AI systems and their outputs.",
+              "estimated_count": 21
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "l1": "Horizontal Work",
+      "definition": "Cross-industry software that improves a broadly shared business function or knowledge workflow using AI. The buyer is a functional leader or knowledge worker, not an AI engineer and not an industry specialist.",
+      "boundary_in": "AI tools sold to roles that exist in most companies — sales, marketing, legal, finance, HR, IT, operations — where the core value is workflow acceleration, not industry-specific knowledge.",
+      "boundary_out": "Tools that require deep industry-specific data, regulatory knowledge, or specialist distribution channels (those belong in Vertical Intelligence). Tools for AI builders (Enabling AI). Consumer tools (Personal AI).",
+      "estimated_count": 808,
+      "children": [
+        {
+          "l2": "Software Engineering & IT",
+          "definition": "AI tools for software developers, QA engineers, security teams, DevOps, and IT operations — functions that build and run technology.",
+          "estimated_count": 160,
+          "children": [
+            {
+              "l3": "Coding, Build & Documentation",
+              "definition": "AI code generation, developer copilots, code understanding, automated documentation, and software-development acceleration tools.",
+              "estimated_count": 75
+            },
+            {
+              "l3": "Testing, Quality & App Security",
+              "definition": "AI-powered software QA, test generation, code review, vulnerability scanning, and application security workflows.",
+              "estimated_count": 55
+            },
+            {
+              "l3": "DevOps, SRE & IT Operations",
+              "definition": "AI for incident detection and response, on-call automation, cloud operations, IT support, and infrastructure reliability.",
+              "estimated_count": 30
+            }
+          ]
+        },
+        {
+          "l2": "Revenue",
+          "definition": "AI tools for the commercial engine — finding, winning, and retaining customers across sales, marketing, and support functions.",
+          "estimated_count": 235,
+          "children": [
+            {
+              "l3": "Sales & Prospecting",
+              "definition": "AI for lead generation, prospect research, outbound outreach, SDR automation, CRM enrichment, and deal execution.",
+              "estimated_count": 95
+            },
+            {
+              "l3": "Marketing, Advertising & Growth",
+              "definition": "AI for campaign creation and management, SEO/GEO optimization, advertising creative, brand strategy, and growth analytics.",
+              "estimated_count": 80
+            },
+            {
+              "l3": "Customer Support & Success",
+              "definition": "AI for contact-center automation, helpdesk triage, onboarding, churn prevention, and customer health scoring.",
+              "estimated_count": 60
+            }
+          ]
+        },
+        {
+          "l2": "Knowledge & Creation",
+          "definition": "AI tools for knowledge workers who need to find, synthesize, and produce information — research, communication, and content across any industry.",
+          "estimated_count": 175,
+          "children": [
+            {
+              "l3": "Search, Research & Analytics",
+              "definition": "Enterprise search, AI-powered research assistants, business intelligence, competitive intelligence, and decision-support tools.",
+              "estimated_count": 70
+            },
+            {
+              "l3": "Meetings, Documents & Collaboration",
+              "definition": "AI for meeting transcription and summarization, document creation and editing, inbox management, and team communication.",
+              "estimated_count": 70
+            },
+            {
+              "l3": "Content, Design & Media Production",
+              "definition": "Professional-grade AI for creating marketing content, design assets, audio, images, and video for business use.",
+              "estimated_count": 35
+            }
+          ]
+        },
+        {
+          "l2": "Business Operations",
+          "definition": "AI for the back-office and administrative functions that run a company — finance, legal, HR, and cross-functional workflow automation.",
+          "estimated_count": 238,
+          "children": [
+            {
+              "l3": "Finance, Accounting & Procurement",
+              "definition": "AI for corporate finance, accounts-payable/receivable, accounting, spend management, and procurement workflows.",
+              "estimated_count": 55
+            },
+            {
+              "l3": "Legal, Compliance & Risk",
+              "definition": "AI for legal work, contract review and drafting, regulatory compliance, audit, and enterprise risk management.",
+              "estimated_count": 65
+            },
+            {
+              "l3": "HR, Recruiting & Workforce",
+              "definition": "AI for talent acquisition, candidate screening, people operations, performance management, and workforce planning.",
+              "estimated_count": 40
+            },
+            {
+              "l3": "General Workflow & Back Office",
+              "definition": "Cross-functional workflow automation, RPA, and administrative process AI that does not fit a single function.",
+              "estimated_count": 60
+            },
+            {
+              "l3": "Enterprise Agents & AI Coworkers",
+              "definition": "Broad-purpose AI digital workers designed to handle multiple enterprise functions as autonomous or semi-autonomous assistants.",
+              "estimated_count": 18
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "l1": "Vertical Intelligence",
+      "definition": "AI products whose primary value derives from deep integration with the workflows, data, regulations, and distribution channels of a specific industry. The buyer is a domain professional, not a generic functional leader.",
+      "boundary_in": "Products that would lose most of their value outside the target industry; products that require industry-specific datasets, regulatory credentials, or specialist sales motion.",
+      "boundary_out": "AI tools bought by generic roles (legal, HR, finance) that happen to be in a specific company — if the tool works equally well across industries, it belongs in Horizontal Work.",
+      "estimated_count": 975,
+      "children": [
+        {
+          "l2": "Healthcare Delivery",
+          "definition": "AI for clinicians, care teams, hospitals, and health systems delivering direct patient care and managing the operational machinery of care delivery.",
+          "estimated_count": 185,
+          "children": [
+            {
+              "l3": "Clinical Care, Diagnostics & Documentation",
+              "definition": "Clinical decision support, medical imaging AI, diagnostic assistance, and clinician documentation (ambient notes, EHR integration).",
+              "estimated_count": 95
+            },
+            {
+              "l3": "Administration, RCM & Patient Access",
+              "definition": "AI for scheduling, patient intake, prior authorization, medical billing, revenue cycle management, and patient engagement.",
+              "estimated_count": 90
+            }
+          ]
+        },
+        {
+          "l2": "Life Sciences",
+          "definition": "AI for pharmaceutical, biotech, and research organizations advancing therapeutic discovery and laboratory science.",
+          "estimated_count": 70,
+          "children": [
+            {
+              "l3": "Drug Discovery & Biological R&D",
+              "definition": "AI for therapeutic discovery, protein structure prediction, genomics analysis, molecular design, and computational biology.",
+              "estimated_count": 42
+            },
+            {
+              "l3": "Labs, Trials & Biomanufacturing",
+              "definition": "AI for laboratory operations, clinical trial management, biomanufacturing optimization, and life-science quality systems.",
+              "estimated_count": 28
+            }
+          ]
+        },
+        {
+          "l2": "Financial Services & Insurance",
+          "definition": "AI for banks, lenders, insurers, asset managers, and other regulated financial institutions — including the compliance and identity functions that underpin them.",
+          "estimated_count": 200,
+          "children": [
+            {
+              "l3": "Banking, Lending, Payments & Investing",
+              "definition": "AI for core banking operations, credit underwriting, payments processing, wealth management, trading, debt collection, and capital-markets workflows.",
+              "estimated_count": 105
+            },
+            {
+              "l3": "Insurance Distribution & Operations",
+              "definition": "AI for insurance underwriting, brokerage, policy administration, claims processing, and insurance-specific customer operations.",
+              "estimated_count": 55
+            },
+            {
+              "l3": "Fraud, Identity & Financial Compliance",
+              "definition": "AI for AML, KYC, fraud detection, identity verification, and regulated financial controls.",
+              "estimated_count": 40
+            }
+          ]
+        },
+        {
+          "l2": "Industrial & Natural World",
+          "definition": "AI for physical production industries — manufacturing, energy, agriculture — and for materials science that underpins them.",
+          "estimated_count": 95,
+          "children": [
+            {
+              "l3": "Manufacturing, Quality & Maintenance",
+              "definition": "AI for production planning, process control, visual inspection, predictive maintenance, and factory operations.",
+              "estimated_count": 30
+            },
+            {
+              "l3": "Energy, Climate & Utilities",
+              "definition": "AI for energy systems optimization, grid management, climate intelligence, emissions tracking, and utility operations.",
+              "estimated_count": 35
+            },
+            {
+              "l3": "Agriculture & Food Systems",
+              "definition": "AI for crop management, farm operations, livestock monitoring, yield optimization, and food-supply chain intelligence.",
+              "estimated_count": 15
+            },
+            {
+              "l3": "Materials & Scientific Engineering",
+              "definition": "AI for materials discovery, simulation-driven design, semiconductor engineering, and scientific R&D that is not biological.",
+              "estimated_count": 15
+            }
+          ]
+        },
+        {
+          "l2": "Built World",
+          "definition": "AI for the planning, construction, and management of physical built assets — buildings, infrastructure, and land.",
+          "estimated_count": 95,
+          "children": [
+            {
+              "l3": "Construction & Field Operations",
+              "definition": "AI for construction estimating, project management, jobsite operations, permitting, and field-service coordination.",
+              "estimated_count": 55
+            },
+            {
+              "l3": "Real Estate, Architecture & Property",
+              "definition": "AI for property transactions, property management, architectural design, building intelligence, and land-use analysis.",
+              "estimated_count": 40
+            }
+          ]
+        },
+        {
+          "l2": "Movement & Commerce",
+          "definition": "AI for the physical and digital movement of goods, vehicles, and commerce — logistics, retail, automotive, and hospitality.",
+          "estimated_count": 130,
+          "children": [
+            {
+              "l3": "Logistics, Supply Chain & Fleet",
+              "definition": "AI for freight brokerage, warehousing, fleet routing, supply-chain visibility, and last-mile delivery operations.",
+              "estimated_count": 45
+            },
+            {
+              "l3": "Automotive & Mobility Services",
+              "definition": "AI for automotive retail, vehicle service, dealership operations, and mobility-as-a-service workflows (excluding autonomous machines).",
+              "estimated_count": 15
+            },
+            {
+              "l3": "Retail & E-commerce Operations",
+              "definition": "AI for merchandising, pricing, catalog management, marketplace operations, and in-store and online retail intelligence.",
+              "estimated_count": 45
+            },
+            {
+              "l3": "Restaurants, Hospitality & Travel",
+              "definition": "AI for restaurant management, hotel operations, hospitality workflows, and travel booking and planning.",
+              "estimated_count": 25
+            }
+          ]
+        },
+        {
+          "l2": "Public Sector",
+          "definition": "AI for government agencies, defense organizations, aerospace programs, and public-safety bodies — all subject to sovereign procurement and mission requirements.",
+          "estimated_count": 45,
+          "children": [
+            {
+              "l3": "Government & Public Administration",
+              "definition": "AI for civic services, permitting, benefits administration, public records, and government operations.",
+              "estimated_count": 22
+            },
+            {
+              "l3": "Defense, Aerospace & Public Safety",
+              "definition": "AI for defense mission software, intelligence analysis, space operations, emergency response, and law enforcement.",
+              "estimated_count": 23
+            }
+          ]
+        },
+        {
+          "l2": "Education & Training",
+          "definition": "AI for institutions, educators, and employers delivering learning — from K-12 classrooms to professional upskilling.",
+          "estimated_count": 95,
+          "children": [
+            {
+              "l3": "Institutional Learning & Teaching",
+              "definition": "AI for schools, universities, and teachers — curriculum design, student assessment, classroom tools, and institutional learning management.",
+              "estimated_count": 60
+            },
+            {
+              "l3": "Workforce & Skills Training",
+              "definition": "AI for employer-led training programs, skill assessment, coaching, and simulation for professional development.",
+              "estimated_count": 35
+            }
+          ]
+        },
+        {
+          "l2": "Media & Entertainment",
+          "definition": "AI for the commercial media and entertainment industries — tools for producers, studios, broadcasters, game developers, and professional sports organizations.",
+          "estimated_count": 60,
+          "children": [
+            {
+              "l3": "Media, Creator & Entertainment Operations",
+              "definition": "AI for professional media production, content distribution, rights management, and creator monetization operations.",
+              "estimated_count": 38
+            },
+            {
+              "l3": "Gaming & Sports Industry Tools",
+              "definition": "AI for game development studios, esports operations, and professional sports analytics and performance systems.",
+              "estimated_count": 22
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "l1": "Personal AI",
+      "definition": "AI products whose primary value is adopted and experienced by an individual consumer or prosumer in their personal life — not their professional role in an organization.",
+      "boundary_in": "Consumer-facing applications where the end-user pays directly or is the primary beneficiary; tools marketed to individuals rather than companies.",
+      "boundary_out": "Professional tools used by individual employees (those belong in Horizontal Work or Vertical Intelligence). Business productivity tools that happen to have individual licenses.",
+      "estimated_count": 217,
+      "children": [
+        {
+          "l2": "Assist & Discover",
+          "definition": "AI assistants, personal search engines, and knowledge tools for everyday consumer information needs.",
+          "estimated_count": 25,
+          "children": [
+            {
+              "l3": "Personal Assistants & Search",
+              "definition": "General-purpose AI assistants, consumer-grade search, and personal knowledge management for daily life.",
+              "estimated_count": 25
+            }
+          ]
+        },
+        {
+          "l2": "Create & Produce",
+          "definition": "AI tools for individual creative expression — writing, art, music, video, and design — used for personal projects.",
+          "estimated_count": 45,
+          "children": [
+            {
+              "l3": "Personal Creation & Productivity",
+              "definition": "Consumer writing assistants, image generators, music creators, video makers, and personal design tools used by individuals.",
+              "estimated_count": 45
+            }
+          ]
+        },
+        {
+          "l2": "Learn & Advance",
+          "definition": "AI tools that help individuals acquire knowledge, skills, and career advancement through personalized learning experiences.",
+          "estimated_count": 50,
+          "children": [
+            {
+              "l3": "Learning, Tutoring & Career",
+              "definition": "Personal AI tutors, language-learning apps, study assistants, job-search tools, and career coaching for individual users.",
+              "estimated_count": 50
+            }
+          ]
+        },
+        {
+          "l2": "Health & Wellbeing",
+          "definition": "AI tools for personal health monitoring, fitness coaching, nutrition, and mental wellness used by individual consumers.",
+          "estimated_count": 35,
+          "children": [
+            {
+              "l3": "Personal Health, Fitness & Wellness",
+              "definition": "AI-powered personal health guidance, fitness coaching, nutrition tracking, and mental wellbeing applications for consumers.",
+              "estimated_count": 35
+            }
+          ]
+        },
+        {
+          "l2": "Relate & Belong",
+          "definition": "AI products that mediate or enhance social interaction, community, and interpersonal connection.",
+          "estimated_count": 25,
+          "children": [
+            {
+              "l3": "Social, Companionship & Communication",
+              "definition": "AI social discovery, virtual companions, conversational partners, dating assistance, and community experience tools.",
+              "estimated_count": 25
+            }
+          ]
+        },
+        {
+          "l2": "Play & Experience",
+          "definition": "AI tools for consumer entertainment — games, interactive stories, characters, and immersive experiences.",
+          "estimated_count": 25,
+          "children": [
+            {
+              "l3": "Games & Entertainment",
+              "definition": "Consumer games, AI-powered interactive storytelling, virtual characters, and entertainment experiences built for individual enjoyment.",
+              "estimated_count": 25
+            }
+          ]
+        },
+        {
+          "l2": "Manage Life",
+          "definition": "AI tools that help individuals manage practical life tasks — finances, shopping, home, and lifestyle decisions.",
+          "estimated_count": 12,
+          "children": [
+            {
+              "l3": "Personal Finance, Shopping & Home",
+              "definition": "Consumer AI for personal budgeting, shopping assistance, travel planning, home management, and lifestyle optimization.",
+              "estimated_count": 12
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "l1": "Embodied AI",
+      "definition": "AI whose core product value requires sensing, deciding, or acting in the physical world through a machine — robots, drones, autonomous vehicles, and AI-native physical hardware.",
+      "boundary_in": "Products where the physical hardware and its AI autonomy are inseparable from the value proposition; companies that must manufacture or certify physical machines.",
+      "boundary_out": "Software used to manage physical assets (fleet management software belongs in Vertical Intelligence > Movement & Commerce). Simulation software without a physical product.",
+      "estimated_count": 90,
+      "children": [
+        {
+          "l2": "Robotics Platforms",
+          "definition": "Foundation-level robotics hardware, enabling components (sensors, actuators, control systems), and general robot platforms that other systems build on.",
+          "estimated_count": 15,
+          "children": [
+            {
+              "l3": "General Robotics & Enabling Hardware",
+              "definition": "Robot foundation models, general-purpose robotic platforms, sensing hardware, and enabling components for robotic systems.",
+              "estimated_count": 15
+            }
+          ]
+        },
+        {
+          "l2": "Industrial Autonomy",
+          "definition": "AI-powered robots deployed in factories, warehouses, agriculture, and field operations to automate physical labor.",
+          "estimated_count": 30,
+          "children": [
+            {
+              "l3": "Industrial, Warehouse & Field Robots",
+              "definition": "Physical robots for manufacturing, warehouse picking, agricultural automation, and industrial field operations.",
+              "estimated_count": 30
+            }
+          ]
+        },
+        {
+          "l2": "Autonomous Mobility",
+          "definition": "Self-driving vehicles, autonomous drones, and navigation systems that move people or goods through physical space without human control.",
+          "estimated_count": 20,
+          "children": [
+            {
+              "l3": "Vehicles, Drones & Navigation",
+              "definition": "Autonomous ground vehicles, commercial drones, aerial delivery systems, and the navigation autonomy software that powers them.",
+              "estimated_count": 20
+            }
+          ]
+        },
+        {
+          "l2": "Medical & Care Robotics",
+          "definition": "Robotic systems that physically assist with medical procedures, rehabilitation, or patient care.",
+          "estimated_count": 8,
+          "children": [
+            {
+              "l3": "Medical, Surgical & Care Robots",
+              "definition": "Surgical robots, rehabilitation exoskeletons, and robotic systems that deliver or support direct patient care.",
+              "estimated_count": 8
+            }
+          ]
+        },
+        {
+          "l2": "Defense & Space Autonomy",
+          "definition": "Autonomous physical systems built for defense missions, space operations, and aerospace applications.",
+          "estimated_count": 10,
+          "children": [
+            {
+              "l3": "Defense, Aerospace & Space Systems",
+              "definition": "Autonomous defense hardware, unmanned systems for defense missions, spacecraft, and aerospace physical AI systems.",
+              "estimated_count": 10
+            }
+          ]
+        },
+        {
+          "l2": "Consumer Robotics",
+          "definition": "AI-powered robots designed for domestic, personal, and consumer use cases.",
+          "estimated_count": 7,
+          "children": [
+            {
+              "l3": "Home & Consumer Robots",
+              "definition": "Domestic robots, personal companion robots, and consumer-facing robotic devices for home and personal use.",
+              "estimated_count": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "taxonomy_evolution_notes": {
+    "from_1310_to_2603": "The 5-primary structure is validated and unchanged. The primary expansion adds 1,293 companies across all five zones, with proportionally strong growth in Enabling AI (Build & Orchestrate) and Vertical Intelligence (Healthcare, Financial Services, Education, Built World).",
+    "new_l3_added": [
+      {
+        "path": "Enabling AI > Build & Orchestrate > Voice & Speech Infrastructure",
+        "rationale": "The 1,310-company corpus had voice companies scattered across AI App Builders, Agent Frameworks, and several horizontal/vertical segments. The expanded corpus reveals ~50 companies whose primary product is voice-layer infrastructure: speech-to-text APIs (AssemblyAI), text-to-speech synthesis (Miso Labs, Lyrebird, Uberduck), voice agent platforms (PlayAI, Vocode, Vogent, Dialogus), on-prem voice models (Kugelaudio), and audio data for AI labs (David AI, Panels, Specific Labs). These companies sell to developers building voice experiences, not to end-users, and they compete primarily with each other and with the voice APIs of large model providers. The critical mass warrants a dedicated L3."
+      }
+    ],
+    "l3_expanded_scope_notes": [
+      {
+        "path": "Enabling AI > Deploy & Control > AI Security, Safety & Governance",
+        "note": "Now explicitly includes AI agent authorization and access control (e.g., Multifactor, Clawvisor, Wato). As agentic systems proliferate, a growing cohort of companies provides identity, policy, and access-control primitives specifically for AI agents acting autonomously. This is captured within the existing L3 scope as it is still a security/governance concern; however, if this cluster reaches 15+ dedicated companies in a future expansion, splitting into a separate L3 should be considered."
+      },
+      {
+        "path": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+        "note": "Count has grown from ~27 to ~55, driven by a proliferation of open-source and commercial agent frameworks, MCP server ecosystems, and multi-agent coordination platforms. The L3 definition is retained as written since all belong here."
+      },
+      {
+        "path": "Vertical Intelligence > Education & Training",
+        "note": "Count has more than doubled (from ~19 to ~95). Education AI has emerged as one of the fastest-growing verticals, particularly for personalized tutoring and institutional learning. The existing two L3s (Institutional and Workforce) absorb the growth without splitting."
+      },
+      {
+        "path": "Vertical Intelligence > Built World > Construction & Field Operations",
+        "note": "Count has grown substantially (from ~18 to ~55), with many new companies targeting construction finance, estimating, permitting, and jobsite documentation. The segment is now one of the denser L3s in Vertical Intelligence."
+      }
+    ]
+  },
+  "crowded_areas": [
+    "Vertical Intelligence > Financial Services & Insurance > Banking, Lending, Payments & Investing (~105 companies)",
+    "Horizontal Work > Revenue > Sales & Prospecting (~95 companies)",
+    "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation (~95 companies)",
+    "Vertical Intelligence > Healthcare Delivery > Administration, RCM & Patient Access (~90 companies)",
+    "Horizontal Work > Revenue > Marketing, Advertising & Growth (~80 companies)",
+    "Horizontal Work > Software Engineering & IT > Coding, Build & Documentation (~75 companies)",
+    "Horizontal Work > Knowledge & Creation > Search, Research & Analytics (~70 companies)",
+    "Horizontal Work > Knowledge & Creation > Meetings, Documents & Collaboration (~70 companies)",
+    "Horizontal Work > Business Operations > Legal, Compliance & Risk (~65 companies)",
+    "Horizontal Work > Revenue > Customer Support & Success (~60 companies)",
+    "Vertical Intelligence > Education & Training > Institutional Learning & Teaching (~60 companies)",
+    "Horizontal Work > Business Operations > General Workflow & Back Office (~60 companies)",
+    "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration (~55 companies)",
+    "Enabling AI > Build & Orchestrate > AI App Builders & APIs (~55 companies)",
+    "Vertical Intelligence > Built World > Construction & Field Operations (~55 companies)",
+    "Horizontal Work > Business Operations > Finance, Accounting & Procurement (~55 companies)",
+    "Vertical Intelligence > Financial Services & Insurance > Insurance Distribution & Operations (~55 companies)",
+    "Enabling AI > Deploy & Control > Evaluation, Observability & FinOps (~50 companies)",
+    "Enabling AI > Build & Orchestrate > Voice & Speech Infrastructure (~50 companies) [new segment]"
+  ],
+  "white_spaces": [
+    "Embodied AI > Medical & Care Robotics (~8 companies) — surgical and rehabilitation robots are high-value targets but remain nascent in YC portfolio",
+    "Embodied AI > Consumer Robotics (~7 companies) — home robotics still early despite clear consumer demand signals",
+    "Vertical Intelligence > Public Sector > Government & Public Administration (~22 companies) — vast government IT market remains underpenetrated by AI startups",
+    "Vertical Intelligence > Movement & Commerce > Automotive & Mobility Services (~15 companies) — car dealership and mobility-as-a-service AI is sparse given the size of the automotive market",
+    "Vertical Intelligence > Industrial & Natural World > Agriculture & Food Systems (~15 companies) — underrepresented relative to the agricultural economy's scale",
+    "Vertical Intelligence > Industrial & Natural World > Materials & Scientific Engineering (~15 companies) — materials AI and scientific simulation are sparse despite deep applicability",
+    "Personal AI > Manage Life > Personal Finance, Shopping & Home (~12 companies) — consumer finance and shopping AI remains sparse relative to user demand",
+    "Enabling AI > Compute & Silicon > Edge & Specialized Compute (~5 companies) — on-device AI is a major trend but YC has few edge-compute infrastructure companies",
+    "Vertical Intelligence > Media & Entertainment > Gaming & Sports Industry Tools (~22 companies) — professional sports and game-studio AI is underdeveloped relative to industry size"
+  ],
+  "market_synthesis": "The 2,603-company AI corpus confirms the 5-primary market structure is durable: competitive boundaries, buyer personas, and distribution dynamics remain sharply distinct across Enabling AI, Horizontal Work, Vertical Intelligence, Personal AI, and Embodied AI. The most significant structural insight from the expanded corpus is the emergence of Voice & Speech Infrastructure as a distinct supply layer within Enabling AI, now large enough (~50 companies) to warrant separation from general API/SDK tooling, driven by the proliferation of voice agents across both B2B and consumer contexts. The second structural signal is the rise of agentic systems as the dominant product archetype across all five primaries — agent frameworks in Enabling AI, enterprise AI coworkers in Horizontal Work, autonomous vertical agents in healthcare and finance, personal AI assistants in Personal AI, and increasingly capable robots in Embodied AI — though this is an architectural shift within existing segments rather than a new primary axis. Vertical Intelligence remains the most crowded zone (~975 companies, 37% of corpus), reflecting that most near-term AI monetization is happening through deep integration with specific industry workflows rather than at the platform layer."
+}

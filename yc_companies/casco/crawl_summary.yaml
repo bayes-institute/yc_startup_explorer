@@ -1,0 +1,58 @@
+slug: casco
+name: Casco
+website: https://casco.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://casco.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://casco.com/features
+    route: /features
+    file: features.md
+    status: success
+    images_saved: 0
+  - url: https://casco.com/features/email-triage
+    route: /features/email-triage
+    file: features/email-triage.md
+    status: success
+    images_saved: 0
+  - url: https://casco.com/features/mcp
+    route: /features/mcp
+    file: features/mcp.md
+    status: success
+    images_saved: 0
+  - url: https://casco.com/features/context-refinement
+    route: /features/context-refinement
+    file: features/context-refinement.md
+    status: success
+    images_saved: 0
+  - url: https://casco.com/features/slack-bot
+    route: /features/slack-bot
+    file: features/slack-bot.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://casco.com/logo-wide.svg
+    file: 01_logo-wide.svg
+  - url: https://casco.com/logo-wide.svg
+    file: 02_logo-wide.svg
+  - url: https://casco.com/casco-x-owasp.svg
+    file: 03_casco-x-owasp.svg
+  - url: https://casco.com/customers/archil.svg
+    file: 04_archil.svg
+  - url: https://casco.com/customers/scout.svg
+    file: 05_scout.svg
+  - url: https://casco.com/customers/sixtyfour.svg
+    file: 06_sixtyfour.svg
+  - url: https://casco.com/customers/whop.svg
+    file: 07_whop.svg
+  - url: https://casco.com/customers/archil.svg
+    file: 08_archil.svg

@@ -1,0 +1,46 @@
+slug: structured-ai
+name: Structured AI
+website: https://www.getstructured.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 2
+pages_failed: 4
+images_downloaded: 6
+skipped: null
+error: null
+pages:
+  - url: https://www.getstructured.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 6
+  - url: https://getstructured.ai/features/
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://getstructured.ai/featu"
+  - url: https://getstructured.ai/faq/
+    route: /faq/
+    file: faq.md
+    status: success
+    images_saved: 0
+  - url: https://getstructured.ai/about/
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://getstructured.ai/about"
+  - url: https://getstructured.ai/security/
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://getstructured.ai/secur"
+  - url: https://getstructured.ai/blog/structured-ai-4-2m-seed-round/
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://getstructured.ai/blog/"
+images:
+  - url: https://getstructured.ai/images/hero-bg-0.jpg
+    file: 01_hero-bg-0.jpg
+  - url: https://getstructured.ai/images/client-salas-obrien.svg
+    file: 03_client-salas-obrien.svg
+  - url: https://getstructured.ai/images/client-syska-hennessy-v2.webp
+    file: 04_client-syska-hennessy-v2.webp
+  - url: https://getstructured.ai/images/client-auld-white-h.webp
+    file: 05_client-auld-white-h.webp
+  - url: https://getstructured.ai/images/feature-docuchat.webp
+    file: 07_feature-docuchat.webp
+  - url: https://getstructured.ai/images/feature-custom-checks.webp
+    file: 08_feature-custom-checks.webp

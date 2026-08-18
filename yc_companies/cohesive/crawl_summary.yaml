@@ -1,0 +1,42 @@
+slug: cohesive
+name: Cohesive
+website: https://getcohesiveai.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://getcohesiveai.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://getcohesiveai.com/api-docs
+    route: /api-docs
+    file: api-docs.md
+    status: success
+    images_saved: 0
+  - url: https://getcohesiveai.com/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://getcohesiveai.com/blog/how-to-find-high-value-local-niches
+    route: /blog/how-to-find-high-value-local-niches
+    file: blog/how-to-find-high-value-local-niches.md
+    status: success
+    images_saved: 0
+  - url: https://getcohesiveai.com/blog/how-to-generate-leads-from-google-maps-a-step-by-step-guide
+    route: /blog/how-to-generate-leads-from-google-maps-a-step-by-step-guide
+    file: blog/how-to-generate-leads-from-google-maps-a-step-by-step-guide.md
+    status: success
+    images_saved: 0
+  - url: https://getcohesiveai.com/blog/local-service-marketing-common-problems-and-solutions
+    route: /blog/local-service-marketing-common-problems-and-solutions
+    file: blog/local-service-marketing-common-problems-and-solutions.md
+    status: success
+    images_saved: 0
+images: []

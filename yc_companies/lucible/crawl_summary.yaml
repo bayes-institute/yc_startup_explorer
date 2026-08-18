@@ -1,0 +1,44 @@
+slug: lucible
+name: Lucible
+website: https://luciblefi.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 3
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://luciblefi.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.luciblefi.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.luciblefi.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/66fcd0b29deab155028ea66e/6732d7135d39d28b203e14a6_Lucible%20Logo.svg
+    file: 01_6732d7135d39d28b203e14a6_Lucible_20L.svg
+  - url: https://cdn.prod.website-files.com/66fcd0b29deab155028ea66e/6732dab97127bfcaef04e6d5_lucible-logo-light-bg.svg
+    file: 02_6732dab97127bfcaef04e6d5_lucible-log.svg
+  - url: https://cdn.prod.website-files.com/66fcd0b29deab155028ea66e/66fcd0b29deab155028ea859_icons8-cycle-96.png
+    file: 03_66fcd0b29deab155028ea859_icons8-cycl.png
+  - url: https://cdn.prod.website-files.com/66fcd0b29deab155028ea66e/66fcd0b29deab155028ea83b_driftly-logo-dark-bg.svg
+    file: 04_66fcd0b29deab155028ea83b_driftly-log.svg
+  - url: >-
+      https://cdn.prod.website-files.com/66fcd0b29deab155028ea66e/66fcd0b29deab155028ea87e_Screen%20Shot%202024-06-06%20at%204.43.45%20PM.png
+    file: 05_66fcd0b29deab155028ea87e_Screen_20Sh.png
+  - url: https://cdn.prod.website-files.com/66fcd0b29deab155028ea66e/66fcd0b29deab155028ea745_Vector%2025%20(Stroke).svg
+    file: 06_66fcd0b29deab155028ea745_Vector_2025.svg
+  - url: https://cdn.prod.website-files.com/66fcd0b29deab155028ea66e/66fcd0b29deab155028ea745_Vector%2025%20(Stroke).svg
+    file: 07_66fcd0b29deab155028ea745_Vector_2025.svg
+  - url: https://cdn.prod.website-files.com/66fcd0b29deab155028ea66e/66fcd0b29deab155028ea745_Vector%2025%20(Stroke).svg
+    file: 08_66fcd0b29deab155028ea745_Vector_2025.svg

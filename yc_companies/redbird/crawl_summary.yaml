@@ -1,0 +1,56 @@
+slug: redbird
+name: Redbird
+website: https://www.redbird.io
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.redbird.io
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.redbird.io/solutions/customer-success/
+    route: /solutions/customer-success/
+    file: solutions/customer-success.md
+    status: success
+    images_saved: 0
+  - url: https://www.redbird.io/solutions/product/
+    status: failed
+    error: "page.goto: Timeout 22000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.redbird.io/solutio"
+  - url: https://www.redbird.io/solutions/enterprise/
+    route: /solutions/enterprise/
+    file: solutions/enterprise.md
+    status: success
+    images_saved: 0
+  - url: https://www.redbird.io/product/connectors/
+    route: /product/connectors/
+    file: product/connectors.md
+    status: success
+    images_saved: 0
+  - url: https://www.redbird.io/product/data-prep/
+    route: /product/data-prep/
+    file: product/data-prep.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/62ddc74749d62326e8b7171e/631b650525387e7cc42a93e2_melissa%20davies.png
+    file: 01_631b650525387e7cc42a93e2_melissa_20d.png
+  - url: https://cdn.prod.website-files.com/62ddc74749d62326e8b7171e/62f691b87b9d8d2c1cd0bb4b_Idil%20Cakim.png
+    file: 02_62f691b87b9d8d2c1cd0bb4b_Idil_20Caki.png
+  - url: https://cdn.prod.website-files.com/62ddc74749d62326e8b7171e/62f543f27ff2dd90bb0826be_chris%20witherspoon.jpeg
+    file: 03_62f543f27ff2dd90bb0826be_chris_20wit.jpeg
+  - url: https://www.redbird.io/redbird-logo-dark.svg
+    file: 04_redbird-logo-dark.svg
+  - url: https://www.redbird.io/logos/mondelez.png
+    file: 05_mondelez.png
+  - url: https://www.redbird.io/screenshots/transparent-and-repeatable-workflows.svg
+    file: 06_transparent-and-repeatable-workflows.svg
+  - url: https://www.redbird.io/screenshots/conversational-ai-interface.svg
+    file: 07_conversational-ai-interface.svg
+  - url: https://www.redbird.io/screenshots/human-in-the-loop-collaboration.svg
+    file: 08_human-in-the-loop-collaboration.svg

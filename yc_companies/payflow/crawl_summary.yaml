@@ -1,0 +1,60 @@
+slug: payflow
+name: Payflow
+website: https://www.payflow.es/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.payflow.es/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.payflow.es/footer/faq
+    route: /footer/faq
+    file: footer/faq.md
+    status: success
+    images_saved: 4
+  - url: https://www.payflow.es/es/payflow
+    route: /es/payflow
+    file: es/payflow.md
+    status: success
+    images_saved: 0
+  - url: https://www.payflow.es/es/retribucion-flexible
+    route: /es/retribucion-flexible
+    file: es/retribucion-flexible.md
+    status: success
+    images_saved: 0
+  - url: https://www.payflow.es/es/sobre-nosotros
+    route: /es/sobre-nosotros
+    file: es/sobre-nosotros.md
+    status: success
+    images_saved: 0
+  - url: https://www.payflow.es/footer/usuarios
+    route: /footer/usuarios
+    file: footer/usuarios.md
+    status: success
+    images_saved: 4
+images:
+  - url: >-
+      https://cdn.prod.website-files.com/6044f1e731fd086115d71bf9/64a56e6ea66d740e692618f4_Payflow_New%20logo_Horizontal_Original%20Light%20Blue.svg
+    file: 01_64a56e6ea66d740e692618f4_Payflow_New.svg
+  - url: https://cdn.prod.website-files.com/6278d3f176f7a02289443845/6278d3f176f7a09201443875_Group%208.svg
+    file: 02_6278d3f176f7a09201443875_Group_208.svg
+  - url: https://cdn.prod.website-files.com/6044f1e731fd086115d71bf9/6059aaf2aa0e67f76969ea76_hogar.svg
+    file: 03_6059aaf2aa0e67f76969ea76_hogar.svg
+  - url: https://cdn.prod.website-files.com/6044f1e731fd086115d71bf9/6059f2efb31ca368d08d4f05_seguiridad.svg
+    file: 04_6059f2efb31ca368d08d4f05_seguiridad.svg
+  - url: >-
+      https://cdn.prod.website-files.com/6044f1e731fd086115d71bf9/64a56e6ea66d740e692618f4_Payflow_New%20logo_Horizontal_Original%20Light%20Blue.svg
+    file: 05_64a56e6ea66d740e692618f4_Payflow_New.svg
+  - url: https://cdn.prod.website-files.com/6278d3f176f7a02289443845/6278d3f176f7a09201443875_Group%208.svg
+    file: 06_6278d3f176f7a09201443875_Group_208.svg
+  - url: https://cdn.prod.website-files.com/6044f1e731fd086115d71bf9/6059aaf2aa0e67f76969ea76_hogar.svg
+    file: 07_6059aaf2aa0e67f76969ea76_hogar.svg
+  - url: https://cdn.prod.website-files.com/6044f1e731fd086115d71bf9/6059f2efb31ca368d08d4f05_seguiridad.svg
+    file: 08_6059f2efb31ca368d08d4f05_seguiridad.svg

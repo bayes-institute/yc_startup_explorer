@@ -1,0 +1,55 @@
+slug: grin
+name: Grin
+url: https://www.ycombinator.com/companies/grin
+tagline: Mobility and payments platform for Latin America
+description: A micromobility and payments company focused in Latin America with operations in Brazil, Mexico, Colombia, Chile, Uruguay, Argentina  and Peru
+batch: S18
+batch_name: Summer 2018
+status: Acquired
+year_founded: null
+team_size: 300
+location: Mexico City, Mexico
+city: Mexico City
+country: MX
+industries:
+  - Payments
+  - Latin America
+  - Mobility
+market_industries:
+  primary: Financial Services
+  secondary: Transportation & Logistics
+  segment:
+    l1: Payments & Money Movement
+    l2: Merchant Acceptance & Payment Processing
+    confidence: 0.55
+    adjacent: Banking & Accounts > Consumer Neobanks & Digital Banking
+    rationale: Grin is a micromobility company for LatAm that also operates payments infrastructure — the financial component is embedded payments for mobility services rather than a standalone fintech product. Classified in payments with low confidence given the primary business is scooter/bike mobility.
+tags: null
+links:
+  website: http://www.ongrin.com
+  linkedin: null
+  twitter: null
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/grin-scooters
+  github: null
+founders:
+  - name: Sergio Romo
+    role: Founder/CEO
+    bio: Grin S18. Investor in Mercury, Rappi, Solugen, Nowports, Jeeves, Speak and 100+ companies. Mostly YC.
+    twitter: http://www.x.com/romotif
+    linkedin: https://www.linkedin.com/in/sergioromo/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a5aed7234c688ac2189e8153c104668c6e635f80.jpg
+  - name: Jonathan Lewy
+    role: Founder
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/jonathanlewy
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f4f7383ac2ac165d9bb54a5b4e0aca4a75a6769c.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 2013
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/545aa7905bce45b76122eec22fc8ce59bb9e0398.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

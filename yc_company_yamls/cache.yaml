@@ -1,0 +1,57 @@
+slug: cache
+name: Cache
+url: https://www.ycombinator.com/companies/cache
+tagline: Online convenience stores fulfilled by tiny, automated dark stores.
+description: Online convenience stores on DoorDash, UberEats. We use automated dark stores to pass items to delivery drivers.
+batch: S21
+batch_name: Summer 2021
+status: Inactive
+year_founded: 2021
+team_size: 2
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Marketplace
+  - Delivery
+market_industries:
+  primary: Transportation & Logistics
+  secondary: Commerce & Marketplaces
+  segment:
+    l1: Consumer On-Demand Delivery
+    l2: Grocery, Quick Commerce & Dark Stores
+    confidence: 0.9
+    rationale: Automated dark stores delivering convenience items in under 30 minutes; quick-commerce operator.
+tags: null
+links:
+  website: http://www.grabcache.com
+  linkedin: null
+  twitter: null
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Christopher Wu
+    role: Founder
+    bio: 'Most recently led BizDev at DoorDash for Ghost Kitchens. Prior to that that I managed one of the Lyft ride types. Before that Ops & Compliance at Funding Circle.  Education: BA, JD.'
+    twitter: null
+    linkedin: https://www.linkedin.com/in/christopher-wu-b00a5719/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9a08e06d05bb9b4a8d8068dcfea3df1867797453.jpg
+  - name: Jimmy Young
+    role: Founder
+    bio: |
+      Grew up in Sydney, Australia. Previously product lead for DashPass & Affordability @ DoorDash. Before that product @ Lyft. Before that product @ Twitch. Before that product @ freelancer.com Before that studied CS and chemical engineering at USyd. 
+    twitter: https://twitter.com/jimm_y_oung
+    linkedin: https://www.linkedin.com/in/jimmyyoungsydney/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9f1fd31e67951dbfaf6bd0c5baec5509c8ff51f9.jpg
+news:
+  - title: ' Same-day delivery for all | Product Hunt'
+    url: https://www.producthunt.com/newsletter/9043-same-day-delivery-for-all
+    date: Aug 09, 2021
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 24867
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/ebb13dfb1a79e44155fd12a652c355332462603f.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

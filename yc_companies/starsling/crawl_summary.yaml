@@ -1,0 +1,58 @@
+slug: starsling
+name: StarSling
+website: https://starsling.dev/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://starsling.dev/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 5
+  - url: https://starsling.dev/customers/better-auth
+    route: /customers/better-auth
+    file: customers/better-auth.md
+    status: success
+    images_saved: 2
+  - url: https://starsling.dev/customers/mastra
+    route: /customers/mastra
+    file: customers/mastra.md
+    status: success
+    images_saved: 1
+  - url: https://starsling.dev/customers/partcl
+    route: /customers/partcl
+    file: customers/partcl.md
+    status: success
+    images_saved: 0
+  - url: https://starsling.dev/customers
+    route: /customers
+    file: customers.md
+    status: success
+    images_saved: 0
+  - url: https://docs.starsling.dev/security/data-handling
+    route: /security/data-handling
+    file: security/data-handling.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://starsling.dev/images/logos/partcl-wordmark.svg
+    file: 01_partcl-wordmark.svg
+  - url: https://starsling.dev/images/yc.png
+    file: 02_yc.png
+  - url: https://starsling.dev/images/yc.png
+    file: 03_yc.png
+  - url: https://starsling.dev/images/logos/better-auth-wordmark.svg
+    file: 04_better-auth-wordmark.svg
+  - url: https://starsling.dev/images/logos/mastra-wordmark.svg
+    file: 05_mastra-wordmark.svg
+  - url: https://starsling.dev/images/logos/better-auth-wordmark.svg
+    file: 06_better-auth-wordmark.svg
+  - url: https://starsling.dev/images/customers/bereket.jpg
+    file: 07_bereket.jpg
+  - url: https://starsling.dev/images/logos/mastra-wordmark.svg
+    file: 08_mastra-wordmark.svg

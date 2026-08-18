@@ -1,0 +1,58 @@
+slug: guide-labs
+name: Guide Labs
+website: https://www.guidelabs.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.guidelabs.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.guidelabs.ai/about-us/
+    route: /about-us/
+    file: about-us.md
+    status: success
+    images_saved: 0
+  - url: https://platform.guidelabs.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.guidelabs.ai/blog/
+    route: /blog/
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://www.guidelabs.ai/post/dataloader-how-we-built/
+    route: /post/dataloader-how-we-built/
+    file: post/dataloader-how-we-built.md
+    status: success
+    images_saved: 0
+  - url: https://www.guidelabs.ai/papers/scaling-inherently-interpretable-language-models/
+    route: /papers/scaling-inherently-interpretable-language-models/
+    file: papers/scaling-inherently-interpretable-language-models.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.guidelabs.ai/_astro/thumbnail.CWsvBtbn_ZDSo61.svg
+    file: 01_thumbnail_CWsvBtbn_ZDSo61.svg
+  - url: https://www.guidelabs.ai/_astro/pioneer_logo.DRo8QhD1_23Ezac.webp
+    file: 02_pioneer_logo_DRo8QhD1_23Ezac.webp
+  - url: https://www.guidelabs.ai/_astro/pioneer_logo.DRo8QhD1_23Ezac.webp
+    file: 03_pioneer_logo_DRo8QhD1_23Ezac.webp
+  - url: https://www.guidelabs.ai/_astro/Tectonic_Ventures.o2m5RW4x_Z1niVhI.webp
+    file: 04_Tectonic_Ventures_o2m5RW4x_Z1niVhI.webp
+  - url: https://www.guidelabs.ai/_astro/Tectonic_Ventures.o2m5RW4x_Z1niVhI.webp
+    file: 05_Tectonic_Ventures_o2m5RW4x_Z1niVhI.webp
+  - url: https://www.guidelabs.ai/_astro/logo_lombardstreet_venture.hJH4oETW_1pHEJf.webp
+    file: 06_logo_lombardstreet_venture_hJH4oETW_.webp
+  - url: https://www.guidelabs.ai/_astro/logo_lombardstreet_venture.hJH4oETW_1pHEJf.webp
+    file: 07_logo_lombardstreet_venture_hJH4oETW_.webp
+  - url: https://www.guidelabs.ai/_astro/YC-Logo.DOhGmWbu_ZsUuYH.svg
+    file: 08_YC-Logo_DOhGmWbu_ZsUuYH.svg

@@ -1,0 +1,42 @@
+slug: may-mobility
+name: May Mobility
+website: http://maymobility.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: http://maymobility.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://maymobility.com/our-solutions/
+    route: /our-solutions/
+    file: our-solutions.md
+    status: success
+    images_saved: 0
+  - url: https://maymobility.com/our-solutions/ride-hail/
+    route: /our-solutions/ride-hail/
+    file: our-solutions/ride-hail.md
+    status: success
+    images_saved: 0
+  - url: https://maymobility.com/our-solutions/cities/
+    route: /our-solutions/cities/
+    file: our-solutions/cities.md
+    status: success
+    images_saved: 0
+  - url: https://maymobility.com/our-solutions/commercial/
+    route: /our-solutions/commercial/
+    file: our-solutions/commercial.md
+    status: success
+    images_saved: 0
+  - url: https://maymobility.com/cybersecurity/
+    route: /cybersecurity/
+    file: cybersecurity.md
+    status: success
+    images_saved: 0
+images: []

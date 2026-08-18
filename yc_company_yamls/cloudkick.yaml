@@ -1,0 +1,45 @@
+slug: cloudkick
+name: Cloudkick
+url: https://www.ycombinator.com/companies/cloudkick
+tagline: null
+description: Cloudkick is system to manage cloud servers, such as the Rackspace Cloud and Amazon's EC2.  Cloudkick provides an easy to use monitoring/alerting solution to support your production infrastructure on the cloud.  Cloudkick also gives you a window into your cloud deployment by providing detailed graphs on the health of your servers, and tools to categorize and keep information about what each server is doing.  Cloudkick's mission is to make cloud servers easy to use, where ever the customer needs them.
+batch: W09
+batch_name: Winter 2009
+status: Acquired
+year_founded: null
+team_size: 11
+location: San Francisco
+city: San Francisco
+country: US
+industries: null
+market_industries:
+  primary: Healthcare
+  secondary: null
+  segment:
+    l1: Health IT & Operations
+    l2: 'Clinical Systems: EHR, Practice Management & Documentation'
+    confidence: 0.55
+    rationale: Cloud infrastructure company with no specific healthcare product; included in corpus by error. Minimal healthcare relevance.
+tags: null
+links:
+  website: http://cloudkick.com
+  linkedin: null
+  twitter: null
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/cloudkick
+  github: null
+founders:
+  - name: Logan Welliver
+    role: Founder
+    bio: null
+    twitter: null
+    linkedin: null
+    avatar: /avatars/thumb/missing.png
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 275
+  small_logo_url: null
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

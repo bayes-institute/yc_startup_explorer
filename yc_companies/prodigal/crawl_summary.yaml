@@ -1,0 +1,61 @@
+slug: prodigal
+name: Prodigal
+website: https://prodigaltech.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://prodigaltech.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 6
+  - url: https://www.prodigaltech.com/omnichannel-platform
+    route: /omnichannel-platform
+    file: omnichannel-platform.md
+    status: success
+    images_saved: 2
+  - url: https://www.prodigaltech.com/our-story
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.prodigaltech.com/o"
+  - url: https://www.prodigaltech.com/demo
+    route: /demo
+    file: demo.md
+    status: success
+    images_saved: 0
+  - url: https://www.prodigaltech.com/request-demo
+    route: /request-demo
+    file: request-demo.md
+    status: success
+    images_saved: 0
+  - url: https://www.prodigaltech.com/all-case-studies-and-e-books
+    route: /all-case-studies-and-e-books
+    file: all-case-studies-and-e-books.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/5fcb3bbf6fdac54bdd345a59/6830629ddaa389d0c086e61a_Dynamic%20prioritization.png
+    file: 01_6830629ddaa389d0c086e61a_Dynamic_20p.png
+  - url: >-
+      https://cdn.prod.website-files.com/5fcb3bbf6fdac54bdd345a59/6830629d3de4a824d39e3927_Agent%20co%20pilot%20and%20training.png
+    file: 02_6830629d3de4a824d39e3927_Agent_20co_.png
+  - url: >-
+      https://cdn.prod.website-files.com/5fcb3bbf6fdac55b7a345a8e/6a7328eb1003ff8c2cea7748_6c620914-865e-4529-9068-3b7b12a9318e.png
+    file: 03_6a7328eb1003ff8c2cea7748_6c620914-86.png
+  - url: >-
+      https://cdn.prod.website-files.com/5fcb3bbf6fdac55b7a345a8e/6a7328eb1003ff8c2cea7748_6c620914-865e-4529-9068-3b7b12a9318e.png
+    file: 04_6a7328eb1003ff8c2cea7748_6c620914-86.png
+  - url: >-
+      https://cdn.prod.website-files.com/5fcb3bbf6fdac55b7a345a8e/6a7328eb1003ff8c2cea7748_6c620914-865e-4529-9068-3b7b12a9318e.png
+    file: 05_6a7328eb1003ff8c2cea7748_6c620914-86.png
+  - url: >-
+      https://cdn.prod.website-files.com/5fcb3bbf6fdac55b7a345a8e/6a733248494e616fade9f2d4_698f86082b6b8f6f5acb7773_Purchasing%20Power%20Logo.webp
+    file: 06_6a733248494e616fade9f2d4_698f86082b6.webp
+  - url: https://cdn.prod.website-files.com/5fcb3bbf6fdac54bdd345a59/6818aed2ac143ed671398f2b_Dialer_Strategy.png
+    file: 07_6818aed2ac143ed671398f2b_Dialer_Stra.png
+  - url: https://cdn.prod.website-files.com/5fcb3bbf6fdac54bdd345a59/6818aef64f6ae3742ce79218_Deliverability.png
+    file: 08_6818aef64f6ae3742ce79218_Deliverabil.png

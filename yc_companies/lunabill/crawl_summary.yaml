@@ -1,0 +1,44 @@
+slug: lunabill
+name: LunaBill
+website: https://lunabill.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 1
+skipped: null
+error: null
+pages:
+  - url: https://lunabill.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://www.lunabill.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.lunabill.com/faq
+    route: /faq
+    file: faq.md
+    status: success
+    images_saved: 0
+  - url: https://www.lunabill.com/case-study
+    route: /case-study
+    file: case-study.md
+    status: success
+    images_saved: 0
+  - url: https://www.lunabill.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.lunabill.com/#how
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.lunabill.com/yc.svg?dpl=dpl_F43ee2Aa3uvDKpinjwaGHYURu12u
+    file: 01_yc.svg

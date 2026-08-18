@@ -1,0 +1,722 @@
+[
+  {
+    "slug": "cryptoseal",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Security, Identity & Access Infrastructure",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "CryptoSeal provides VPN-as-a-service and server key management, squarely in security infrastructure sold to technical operators. The product is a security primitive protecting network traffic rather than a business workflow tool."
+  },
+  {
+    "slug": "cuboh",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Hospitality, Food & Retail Operations",
+    "l3": null,
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "Cuboh manages third-party delivery online orders for restaurants, a workflow native to the food service industry that cannot be repositioned across other sectors. The product integrates with delivery platforms specific to hospitality operations."
+  },
+  {
+    "slug": "cue",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Revenue & Customer Engagement Software > Customer Support, Success & Onboarding",
+    "rationale": "Cue (formerly Greplin) is a personal productivity app that surfaces information from email, contacts, and calendar to help users manage their day. The primary value is knowledge-worker productivity and information retrieval across accounts."
+  },
+  {
+    "slug": "cumbuca",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Fintech & Financial Services Infrastructure",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": "Developer Platform & Infrastructure > APIs, Integration & Communication Infrastructure",
+    "rationale": "Cumbuca provides direct Central Bank connectivity for Brazilian Open Finance and Pix systems under a financial license, encoding deep regulatory and compliance requirements native to financial services infrastructure. It is an infratech bank for developers rather than a horizontal API."
+  },
+  {
+    "slug": "curvenote",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Scientific, Media & Specialized Domain Software",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": "Business Operations & Productivity Software > Collaboration, Productivity & Knowledge Management",
+    "rationale": "Curvenote builds scientific communication and publishing tools with interactive graphs and reproducibility features, serving researchers and engineers in academic and scientific domains. The product is purpose-built for scientific workflows and publishing norms."
+  },
+  {
+    "slug": "cymmetria",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Security, Identity & Access Infrastructure",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Cymmetria delivers deception technology (MazeRunner, ActiveSOC) that detects lateral movement and hunts attackers inside enterprise perimeters, a pure security infrastructure product sold to security operations teams."
+  },
+  {
+    "slug": "d_model",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.52,
+    "adjacent": "Data Analytics & Intelligence Software > Product & Digital Analytics",
+    "rationale": "d_model focuses on model interpretability, reinforcement learning, and alignment research tooling ('look inside the model'), positioning it as developer/researcher tooling for the ML development lifecycle. Available information is very sparse, making this a low-confidence placement."
+  },
+  {
+    "slug": "dagger",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": "Developer Platform & Infrastructure > Cloud, Hosting & Deployment Infrastructure",
+    "rationale": "Dagger is a programmable CI/CD engine that runs pipelines in containers and enables local testing with portability across CI providers. It sits squarely in the software development lifecycle as a developer-facing CI/CD tooling product."
+  },
+  {
+    "slug": "data-mechanics",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Databases, Storage & Data Engineering Infrastructure",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": "Developer Platform & Infrastructure > Cloud, Hosting & Deployment Infrastructure",
+    "rationale": "Data Mechanics was a managed Spark-on-Kubernetes platform for data engineering workloads, purchased by data engineers to run large-scale distributed data processing. It is data infrastructure rather than an analytics or business operations tool."
+  },
+  {
+    "slug": "dataform",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Databases, Storage & Data Engineering Infrastructure",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": "Data Analytics & Intelligence Software > Data Quality, Governance & Pipeline Operations",
+    "rationale": "Dataform helps data teams build, version-control, and deploy SQL pipelines inside data warehouses (Snowflake, BigQuery, Redshift), functioning as data engineering infrastructure for the transformation layer of the modern data stack."
+  },
+  {
+    "slug": "datamode",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Data Quality, Governance & Pipeline Operations",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Developer Platform & Infrastructure > Observability, Reliability & DevOps Operations",
+    "rationale": "Datamode is a diagnostics tool for data engineers to identify and fix problems in data pipelines, focused on improving data quality and pipeline reliability. Its output is insight into pipeline health rather than a data delivery primitive."
+  },
+  {
+    "slug": "datanitro",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.62,
+    "adjacent": "Business Operations & Productivity Software > No-Code, Low-Code & Internal Tools Platforms",
+    "rationale": "DataNitro integrates Excel with Python, primarily serving technical users who want to automate Excel workflows or run sophisticated calculations programmatically. The buyer is a developer or quantitative analyst embedding Python logic into spreadsheets."
+  },
+  {
+    "slug": "datashare",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Business Intelligence & Self-Service Analytics",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Developer Platform & Infrastructure > APIs, Integration & Communication Infrastructure",
+    "rationale": "DataShare is an embedded analytics and dashboarding platform that lets SaaS companies embed charts, P&L dashboards, and data exports directly into their products via an enterprise-grade data warehouse backend. Its core output is analytics insight delivered inside applications."
+  },
+  {
+    "slug": "datlo",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Marketing, Revenue & Attribution Analytics",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Revenue & Customer Engagement Software > CRM, Sales Intelligence & Deal Execution",
+    "rationale": "Datlo is a geointelligence platform that helps sales and marketing teams find new customers and distribution channels without needing data scientists. The primary output is market insight that drives go-to-market expansion."
+  },
+  {
+    "slug": "datree",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Security, Identity & Access Infrastructure",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Developer Platform & Infrastructure > Build, Test & Developer Experience",
+    "rationale": "Datree prevents Kubernetes misconfigurations from reaching production by automating policy checks in CI/CD pipelines, enforcing infrastructure security standards. The product is security posture management for Kubernetes configurations."
+  },
+  {
+    "slug": "deed",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "HR, People Operations & Workforce Management",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Vertical & Industry-Specific Software > Government, Nonprofit & Social Impact",
+    "rationale": "Deed is a corporate giving and volunteering platform used by companies like Airbnb, Stripe, and DoorDash to improve employee retention through workplace giving programs, placing it in the HR/people operations category as an employee benefits tool."
+  },
+  {
+    "slug": "deepgrove",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.50,
+    "adjacent": "Data Analytics & Intelligence Software > Business Intelligence & Self-Service Analytics",
+    "rationale": "DeepGrove's tagline 'Frontier Intelligence. On Any Device.' and AI-focused website suggest developer tooling in the ML/AI space, but no product description is available. Classified with very low confidence as developer tooling pending more information."
+  },
+  {
+    "slug": "defer",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Cloud, Hosting & Deployment Infrastructure",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Developer Platform & Infrastructure > Build, Test & Developer Experience",
+    "rationale": "Defer provides a zero-infrastructure background job and workflow processing platform for Node.js, enabling developers to offload async work without managing queues or infrastructure. It is a managed background processing runtime bought by DevOps or backend engineering teams."
+  },
+  {
+    "slug": "demo-gorilla",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Sales Enablement, Coaching & Revenue Intelligence",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Demo Gorilla is a browser extension for live SaaS demos that delivers real-time talking points, competitive insights, and feature explanations to sales reps during product demonstrations, directly improving sales execution quality."
+  },
+  {
+    "slug": "denormalized",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Databases, Storage & Data Engineering Infrastructure",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": "Data Analytics & Intelligence Software > Data Quality, Governance & Pipeline Operations",
+    "rationale": "Denormalized is a serverless real-time data platform that enables SQL-based stream processing without managing complex infrastructure like Flink, bought by engineers needing fast real-time data query capabilities."
+  },
+  {
+    "slug": "depot",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": "Developer Platform & Infrastructure > Cloud, Hosting & Deployment Infrastructure",
+    "rationale": "Depot is a build acceleration platform that speeds up Docker container builds and GitHub Actions up to 40x, serving engineering teams who need faster CI build times. It sits squarely in the developer build tooling category."
+  },
+  {
+    "slug": "devcycle",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "DevCycle is a feature flag management platform built specifically for developers to control feature releases and deployments without accumulating technical debt. Feature flagging is a core developer lifecycle tool in the build and ship phase."
+  },
+  {
+    "slug": "devflight",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Databases, Storage & Data Engineering Infrastructure",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Vertical & Industry-Specific Software > Scientific, Media & Specialized Domain Software",
+    "rationale": "DevFlight provides managed equipment data pipelines for manufacturers, categorized by YC as Data Engineering, making it a data pipeline infrastructure product for industrial IoT data. The manufacturing specificity creates some overlap with vertical software."
+  },
+  {
+    "slug": "dex",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "CRM, Sales Intelligence & Deal Execution",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Business Operations & Productivity Software > Collaboration, Productivity & Knowledge Management",
+    "rationale": "Dex is a personal CRM that tracks relationships and reminds users to follow up with contacts, functioning as lightweight relationship management and sales pipeline tooling for individuals and professionals."
+  },
+  {
+    "slug": "dexter",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Finance, Accounting & Procurement Software",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Data Analytics & Intelligence Software > Business Intelligence & Self-Service Analytics",
+    "rationale": "Dexter provides spend intelligence for complex enterprises, using AI agents to mine supplier invoices and contracts to surface consolidation opportunities, contract leakage, and off-contract spend — a procurement analytics and cost management tool."
+  },
+  {
+    "slug": "didit",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Security, Identity & Access Infrastructure",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": "Vertical & Industry-Specific Software > Fintech & Financial Services Infrastructure",
+    "rationale": "Didit offers a single API for KYC, KYB, AML, biometrics, and fraud powered by 1,000+ data sources, sold to developers and businesses as identity verification infrastructure. It is a security and identity primitive in the developer infrastructure layer."
+  },
+  {
+    "slug": "dime",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Dime (Autotest) automatically generates comprehensive E2E integration tests for websites with minimal developer effort, solving the testing gap in the software development lifecycle for engineering teams."
+  },
+  {
+    "slug": "dioxus-labs",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Dioxus Labs provides a Rust-based cross-platform app development framework that lets developers build and deploy apps for web, desktop, mobile, and AR/VR from a single codebase, a developer productivity tool for the build phase."
+  },
+  {
+    "slug": "disclosures-io",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Real Estate, Construction & Field Operations",
+    "l3": null,
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "disclosures.io is a listing toolkit specific to residential real estate transactions, helping sellers get homes to market faster and enabling buyers to make informed offers within the real estate transaction workflow."
+  },
+  {
+    "slug": "ditto",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": "Business Operations & Productivity Software > Collaboration, Productivity & Knowledge Management",
+    "rationale": "Ditto manages copy and text strings across a product from design to production, sitting in the developer build lifecycle as a tool that bridges design systems and engineering teams. Its workflow spans design handoff and production deployments."
+  },
+  {
+    "slug": "diversion",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Vertical & Industry-Specific Software > Scientific, Media & Specialized Domain Software",
+    "rationale": "Diversion is a cloud-native alternative to Git and Perforce for digital entertainment studios working with large files and complex assets in games, animation, and virtual production. Despite its vertical focus, the core product is version control developer tooling."
+  },
+  {
+    "slug": "docbot",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Customer Support, Success & Onboarding",
+    "l3": null,
+    "confidence": 0.50,
+    "adjacent": "Business Operations & Productivity Software > Collaboration, Productivity & Knowledge Management",
+    "rationale": "Docbot's name and W19 vintage suggest a documentation chatbot or support automation product; with no description available, placement is speculative based on naming conventions and the customer support tooling trend of that era."
+  },
+  {
+    "slug": "docker",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Cloud, Hosting & Deployment Infrastructure",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": "Developer Platform & Infrastructure > Build, Test & Developer Experience",
+    "rationale": "Docker is the world's leading software container platform, enabling developers to package and run applications in isolated containers across any environment. It is foundational cloud and deployment infrastructure used by every engineering team."
+  },
+  {
+    "slug": "dockup",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": "Developer Platform & Infrastructure > Cloud, Hosting & Deployment Infrastructure",
+    "rationale": "Dockup provides on-demand ephemeral environments that let engineering teams manually test every code change with a full tech stack before merging, a developer testing and review workflow tool."
+  },
+  {
+    "slug": "documents-me",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": "Developer Platform & Infrastructure > Security, Identity & Access Infrastructure",
+    "rationale": "Documents.Me provides client-side encrypted file sharing and collaboration for enterprises, functioning primarily as a secure file sync and sharing tool for knowledge workers rather than as security infrastructure for developers."
+  },
+  {
+    "slug": "dojah-inc",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Security, Identity & Access Infrastructure",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": "Vertical & Industry-Specific Software > Fintech & Financial Services Infrastructure",
+    "rationale": "Dojah provides anti-fraud infrastructure via APIs for identity verification, KYC/KYB, biometrics, and transaction monitoring sold to fintechs and digital businesses. It is a developer-facing security and identity primitive."
+  },
+  {
+    "slug": "dome",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Fintech & Financial Services Infrastructure",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Developer Platform & Infrastructure > APIs, Integration & Communication Infrastructure",
+    "rationale": "Dome provides a unified API for prediction markets (Kalshi, Polymarket), giving developers infrastructure to access, trade, and build on financial prediction markets. The regulatory and data assets are native to financial services."
+  },
+  {
+    "slug": "doppler",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Security, Identity & Access Infrastructure",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Doppler is a secrets management platform that serves as the central source of truth for API keys, database credentials, and environment configuration across all languages and infrastructure. It is a core security infrastructure primitive for engineering teams."
+  },
+  {
+    "slug": "doublehq",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Finance, Accounting & Procurement Software",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Double makes practice management software for bookkeepers to manage their clients' back-office operations, sitting squarely in the finance and accounting software category serving financial professionals."
+  },
+  {
+    "slug": "draft",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Developer Platform & Infrastructure > Build, Test & Developer Experience",
+    "rationale": "Draft is an online word processor with version control and multi-user collaboration features, a productivity and document collaboration tool for knowledge workers."
+  },
+  {
+    "slug": "draftbit",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "No-Code, Low-Code & Internal Tools Platforms",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Developer Platform & Infrastructure > Build, Test & Developer Experience",
+    "rationale": "Draftbit is a visual no-code mobile app builder that exports source code, targeting non-developers who want to create mobile apps without writing code. It competes with other no-code app builders in the internal tools and app creation market."
+  },
+  {
+    "slug": "drdroid",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Observability, Reliability & DevOps Operations",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "DrDroid builds AI agents for platform and infrastructure teams to automate triage, debugging, and remediation during on-call incidents, directly in the observability and reliability operations category for SRE and DevOps teams."
+  },
+  {
+    "slug": "dripos",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Hospitality, Food & Retail Operations",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Dripos is an all-in-one coffee shop operating platform with POS, employee scheduling, and mobile ordering, purpose-built for cafes and native to the food service industry."
+  },
+  {
+    "slug": "dropbox",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Dropbox is a cloud file sync and smart workspace platform for knowledge workers, enabling file sharing, collaboration, and asynchronous work across teams in any industry."
+  },
+  {
+    "slug": "easel",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Business Operations & Productivity Software > No-Code, Low-Code & Internal Tools Platforms",
+    "rationale": "Easel is a visual web design tool that improves the design-to-development workflow for the web, functioning as developer-adjacent tooling at the design and prototyping stage of the software build lifecycle."
+  },
+  {
+    "slug": "echo-locker",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.52,
+    "adjacent": "Developer Platform & Infrastructure > APIs, Integration & Communication Infrastructure",
+    "rationale": "Echo Locker is an Android lock screen platform that filters and delivers notifications to reduce interruption, closest to a productivity tool for knowledge workers though it is primarily a consumer app. Low confidence due to poor taxonomy fit."
+  },
+  {
+    "slug": "echoes-hq",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Observability, Reliability & DevOps Operations",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": "Data Analytics & Intelligence Software > Business Intelligence & Self-Service Analytics",
+    "rationale": "Echoes HQ gives engineering leaders visibility into how engineering efforts align with business goals and their delivery impacts, functioning as an engineering metrics and observability tool for DevOps and engineering management."
+  },
+  {
+    "slug": "eden",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Business Operations & Productivity Software > HR, People Operations & Workforce Management",
+    "rationale": "Eden provides workplace software for desk booking, room scheduling, and visitor management, enabling modern hybrid offices to manage physical workspace resources — a collaboration and facilities productivity tool."
+  },
+  {
+    "slug": "edge",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Legal, Compliance & Document Automation",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Edge uses AI to assist IP professionals with trademark clearance searches and patent drafting, automating specialized legal workflows native to intellectual property law practice."
+  },
+  {
+    "slug": "edgebit",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Security, Identity & Access Infrastructure",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": "Developer Platform & Infrastructure > Build, Test & Developer Experience",
+    "rationale": "EdgeBit automates software dependency vulnerability analysis and security updates, helping engineering teams manage their software supply chain security. It is a security tooling product for the software development pipeline."
+  },
+  {
+    "slug": "ekho-labs",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Business Intelligence & Self-Service Analytics",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": "Business Operations & Productivity Software > Finance, Accounting & Procurement Software",
+    "rationale": "Ekho Labs provides supply chain disruption intelligence giving companies early warning about freight issues and optimal rerouting options, primarily delivering decision-support insight rather than automating a workflow. The output is data-driven decision intelligence for procurement and operations leaders."
+  },
+  {
+    "slug": "electroneek",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "No-Code, Low-Code & Internal Tools Platforms",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Business Operations & Productivity Software > Legal, Compliance & Document Automation",
+    "rationale": "ElectroNeek provides RPA workflows and Intelligent Document Processing for enterprises, enabling non-developers to automate business processes and extract structured data from documents without writing code."
+  },
+  {
+    "slug": "elementary",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Data Quality, Governance & Pipeline Operations",
+    "l3": null,
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "Elementary is an open-source data observability platform that detects data quality problems in data warehouses before end users encounter them, directly serving data engineering teams managing data pipeline reliability."
+  },
+  {
+    "slug": "elucify",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "CRM, Sales Intelligence & Deal Execution",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Data Analytics & Intelligence Software > Data Quality, Governance & Pipeline Operations",
+    "rationale": "Elucify is a CRM data enrichment and cleaning API that automatically maintains accurate sales contact data to enable salespeople to focus on selling. Despite data quality mechanics, its primary buyer and use case are sales organizations."
+  },
+  {
+    "slug": "embeddables",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "No-Code, Low-Code & Internal Tools Platforms",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": "Revenue & Customer Engagement Software > Customer Support, Success & Onboarding",
+    "rationale": "Embeddables is a low-code funnel and onboarding flow builder that replaces form builders like Typeform, allowing non-engineers to create custom interactive flows without writing code. Its positioning spans no-code tools and customer onboarding."
+  },
+  {
+    "slug": "ember-robotics",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Observability, Reliability & DevOps Operations",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": "Vertical & Industry-Specific Software > Scientific, Media & Specialized Domain Software",
+    "rationale": "Ember Robotics provides hardware and system observability tools for robots and IoT devices, self-described as 'Datadog for robots.' The core function is observability and monitoring, though targeted specifically at hardware/robotics teams."
+  },
+  {
+    "slug": "endla",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Scientific, Media & Specialized Domain Software",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Endla provides specialized well-design optimization software for oil and gas engineers, encoding domain-specific reservoir engineering workflows and objectives that cannot be repositioned outside the energy industry."
+  },
+  {
+    "slug": "engines",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Cloud, Hosting & Deployment Infrastructure",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Developer Platform & Infrastructure > Build, Test & Developer Experience",
+    "rationale": "Engines is an AI platform engineer that containerizes codebases and debugs Terraform infrastructure code, helping developers set up complex monorepos and deployment environments — infrastructure automation for DevOps and platform teams."
+  },
+  {
+    "slug": "enso",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Data Quality, Governance & Pipeline Operations",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": "Data Analytics & Intelligence Software > Business Intelligence & Self-Service Analytics",
+    "rationale": "Enso Analytics is a self-service data prep and blend platform that transforms complex data processes into repeatable workflows for data teams, focusing on data preparation quality and pipeline management."
+  },
+  {
+    "slug": "enveloop",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "APIs, Integration & Communication Infrastructure",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Enveloop is a developer-focused email and SMS API that simplifies sending transactional messages from applications, directly competing with SendGrid and Mailgun as communication infrastructure for engineering teams."
+  },
+  {
+    "slug": "envkey",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Security, Identity & Access Infrastructure",
+    "l3": null,
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "EnvKey is an end-to-end encrypted secrets and configuration manager for developers to store API keys and database credentials with granular least-privilege access, a core secrets management infrastructure primitive."
+  },
+  {
+    "slug": "enzyme",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Healthcare, Life Sciences & Regulated Industries",
+    "l3": null,
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "Enzyme provides quality management system software and QA/RA consulting for life science companies navigating FDA approval and ongoing regulatory compliance, deeply encoding healthcare regulatory knowledge that cannot be repositioned to other industries."
+  },
+  {
+    "slug": "escape",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Security, Identity & Access Infrastructure",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": "Developer Platform & Infrastructure > Build, Test & Developer Experience",
+    "rationale": "Escape uses AI agents to discover, test, and remediate API security vulnerabilities directly in engineering workflows, replacing legacy security scanners with automated offensive security tooling for engineering and security teams."
+  },
+  {
+    "slug": "estimote-inc",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "APIs, Integration & Communication Infrastructure",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": "Vertical & Industry-Specific Software > Real Estate, Construction & Field Operations",
+    "rationale": "Estimote provides SpaceTimeOS and IoT sensor hardware with a cloud platform for real-time location tracking of assets and people, functioning as spatial data and communication infrastructure for developers building location-aware applications."
+  },
+  {
+    "slug": "etleap",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Databases, Storage & Data Engineering Infrastructure",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": "Data Analytics & Intelligence Software > Data Quality, Governance & Pipeline Operations",
+    "rationale": "Etleap is a managed ETL platform that automates data pipeline setup and maintenance for loading data from sources into warehouses, serving data engineers who need reliable ingestion infrastructure."
+  },
+  {
+    "slug": "everest",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "No-Code, Low-Code & Internal Tools Platforms",
+    "l3": null,
+    "confidence": 0.50,
+    "adjacent": "Data Analytics & Intelligence Software > Business Intelligence & Self-Service Analytics",
+    "rationale": "Everest (everestagi.com) is a B2B software startup founded by ex-Netflix/Twitter Ads/DoorDash alumni, suggesting AI-powered business automation; with no product description available, this is a speculative low-confidence placement."
+  },
+  {
+    "slug": "evidence",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Business Intelligence & Self-Service Analytics",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": "Developer Platform & Infrastructure > Build, Test & Developer Experience",
+    "rationale": "Evidence is an open-source code-based BI tool that builds polished data products with SQL and markdown, directly competing with drag-and-drop BI tools like Looker and Metabase for business intelligence use cases."
+  },
+  {
+    "slug": "explo",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Business Intelligence & Self-Service Analytics",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Explo is an embedded analytics platform that lets SaaS companies build white-labeled customer-facing dashboards and embedded report builders, competing directly with Looker Embed and Metabase in the embedded BI market."
+  },
+  {
+    "slug": "expo",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": "Developer Platform & Infrastructure > Cloud, Hosting & Deployment Infrastructure",
+    "rationale": "Expo is a platform that lets developers write cross-platform apps in JavaScript (React Native) and provides cloud services (EAS) for building and shipping to app stores, a developer toolchain for the mobile software development lifecycle."
+  },
+  {
+    "slug": "fable",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": "Developer Platform & Infrastructure > Build, Test & Developer Experience",
+    "rationale": "Fable is a command center for product teams that keeps specs, decisions, and product documentation fresh and current, functioning as a knowledge management and product collaboration tool for PMs."
+  },
+  {
+    "slug": "farel",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Hospitality, Food & Retail Operations",
+    "l3": null,
+    "confidence": 0.83,
+    "adjacent": "Vertical & Industry-Specific Software > Fintech & Financial Services Infrastructure",
+    "rationale": "Farel replaces fragmented airline legacy systems with an integrated OS covering reservations, pricing, revenue management, and departure control — a domain-native vertical platform for the airline industry, classified under hospitality as the closest available segment."
+  },
+  {
+    "slug": "fastgen",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.68,
+    "adjacent": "Business Operations & Productivity Software > No-Code, Low-Code & Internal Tools Platforms",
+    "rationale": "Fastgen is a low-code API and workflow builder with integrated Postgres ('Webflow for the Backend'), primarily targeting developers who want to rapidly build custom backends without boilerplate code. It straddles developer tooling and no-code platforms."
+  },
+  {
+    "slug": "fastjvm",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "FastJVM analyzes JVM bytecode and applies automatic optimization (parallelization) to deliver runtime speedups, a developer infrastructure tool that improves application performance at the language runtime layer."
+  },
+  {
+    "slug": "fathomdb",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Databases, Storage & Data Engineering Infrastructure",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "FathomDB offers database-as-a-service, handling routine database administration tasks so engineers can focus on application-level concerns — a managed database infrastructure product for backend teams."
+  },
+  {
+    "slug": "featurepeek",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "FeaturePeek creates deployment preview environments for frontend teams with annotation, screenshot, and bug-tracking features layered on top, accelerating the code review and QA cycle in the software development lifecycle."
+  },
+  {
+    "slug": "federacy",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Security, Identity & Access Infrastructure",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Federacy is a penetration testing and bug bounty platform that connects security researchers with companies to find vulnerabilities, a security infrastructure product for security teams."
+  },
+  {
+    "slug": "fern",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Developer Platform & Infrastructure > APIs, Integration & Communication Infrastructure",
+    "rationale": "Fern generates typed SDKs and API documentation for companies like Square, Webflow, and ElevenLabs, improving the developer experience for API consumers. It sits in the developer build and DX tooling space."
+  },
+  {
+    "slug": "fieldproxy",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "No-Code, Low-Code & Internal Tools Platforms",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Vertical & Industry-Specific Software > Real Estate, Construction & Field Operations",
+    "rationale": "Fieldproxy is self-described as 'Retool for Field Teams,' providing no-code mobile app building for organizations to manage field operations, placing it squarely in the no-code/low-code internal tools category."
+  },
+  {
+    "slug": "fifthtry",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Developer Platform & Infrastructure > Build, Test & Developer Experience",
+    "rationale": "FifthTry is a documentation tool that integrates with GitHub to enforce documentation updates before code is deployed, targeting the documentation rot problem for engineering teams. While it integrates with developer workflows, its core value is knowledge management."
+  },
+  {
+    "slug": "fig",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "Fig adds autocomplete, visual apps, and shortcuts to the terminal, directly improving developer productivity and experience in the command-line environment where developers spend much of their build and deployment time."
+  }
+]

@@ -1,0 +1,42 @@
+slug: alai
+name: Alai
+website: https://getalai.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://getalai.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://getalai.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://getalai.com/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://getalai.com/blog/how-enterprise-teams-replace-powerpoint-with-ai
+    route: /blog/how-enterprise-teams-replace-powerpoint-with-ai
+    file: blog/how-enterprise-teams-replace-powerpoint-with-ai.md
+    status: success
+    images_saved: 0
+  - url: https://getalai.com/blog/best-ai-productivity-tools
+    route: /blog/best-ai-productivity-tools
+    file: blog/best-ai-productivity-tools.md
+    status: success
+    images_saved: 0
+  - url: https://getalai.com/blog/how-to-use-chatgpt-to-make-a-powerpoint-presentation
+    route: /blog/how-to-use-chatgpt-to-make-a-powerpoint-presentation
+    file: blog/how-to-use-chatgpt-to-make-a-powerpoint-presentation.md
+    status: success
+    images_saved: 0
+images: []

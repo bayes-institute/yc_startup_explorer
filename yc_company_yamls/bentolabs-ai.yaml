@@ -1,0 +1,53 @@
+slug: bentolabs-ai
+name: BentoLabs AI
+url: https://www.ycombinator.com/companies/bentolabs-ai
+tagline: Monitoring and learning layer for long-running agents
+description: "BentoLabs is the monitoring and learning layer for long-running agents. We detect when agents silently fail or drift from the user's goal, system prompt, or tool contracts, show affected users and root cause, and suggest the prompt, skill, or harness fix.\r\n\r\nAs more teams deploy agents, keeping them reliable in production becomes mission-critical. Bento sits directly in the production loop and gives teams the operational leverage required to scale agent ecosystems without scaling human firefighting alongside them. The result is a system that turns opaque agents into agents that can be monitored, debugged, and improved continuously.\r\n\r\nThe founders learned this problem at Emergent (YC S24), where they built and operated production coding agents used by 5M+ users. Abhinav was hire #1 and helped Emergent hit SWE-Bench #1 and scale from $0 to $100M ARR in just 8 months. Kaushik was hire #2, led full-stack engineering at Emergent, and was key to building the infrastructure that made production agents reliable, observable, and debuggable. Bento's self-learning engine has also lifted ARC-AGI-3 (internal) by 2.6x and Terminal-Bench 2.0 (internal) from 42.2% to 52.4% pass@1 with the same model, tools, and budget."
+batch: P26
+batch_name: Spring 2026
+status: Active
+year_founded: 2026
+team_size: 5
+location: San Francisco
+city: San Francisco
+country: US
+industries: null
+market_industries:
+  primary: AI
+  secondary: null
+  segment:
+    l1: Enabling AI
+    l2: Deploy & Control
+    l3: Evaluation, Observability & FinOps
+    confidence: 0.9
+    rationale: BentoLabs provides a monitoring and learning layer specifically for long-running agents, detecting silent failures—a clear fit for the evaluation and observability segment within the AI deployment layer.
+tags: null
+links:
+  website: https://bentolabs.ai/
+  linkedin: https://www.linkedin.com/company/bentolabs-ai
+  twitter: https://x.com/BentoLabsAI
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Kaushik ASP
+    role: Founder
+    bio: 'Kaushik was hire #2 at Emergent (YC S24), where he led full-stack engineering, built the initial infrastructure for long-running agents, and shipped the mobile-dev agent that converted ~50% better than any other. Previously Decathlon, Pazcare, and Synup.'
+    twitter: https://x.com/kacppian
+    linkedin: https://linkedin.com/in/kaushik-asp-b0b422bb
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5b9a5d4f81f5ad88d6f3d161ff4638fc69ae02b8.jpg
+news: []
+launches:
+  - title: 'BentoLabs AI: Monitoring and Learning layer for long-running agents'
+    url: https://www.ycombinator.com/launches/Qcw-bentolabs-ai-monitoring-and-learning-layer-for-long-running-agents
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 31423
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/7ff7747818f703617e1cd9444a5600eef3511337.png
+  primary_group_partner:
+    id: 5628
+    full_name: Nicolas Dessaigne
+    avatar_thumb_url: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2827f95ab4f63f6fc0195211105d03de01ff1381.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAQC4NIECAHTTYEZQD%2F20260809%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20260809T071206Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjELf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJGMEQCIE9LQcOpoGsAx%2FLWVPcdcQ0iVbY3uCgom8ToygyR2dhrAiAEw7jbW8lrngG4nvuvTnvbB2aC%2BPSnZPfmsz8vR6GLBiruAwiA%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F8BEAAaDDAwNjIwMTgxMTA3MiIM7rE8QT%2FsEDxclskwKsIDB%2BQ4Rk6d%2BHGJO2u1Cqo9Iee0VY4uoaycH%2FdOY5XMSDsk0ZB0FS%2By7TE%2FyU7mtYTeTbziUtCxSAaUMh%2BMTDWkJKLmA1wF%2FerSepi75HgPoPzDthw1mTdP4EczTgYd08KMbp5sqhbFwZgY%2BmpxtUXUA7yBId0H1R1npuq8rWIBqjaTlxNpvpL%2BeOPnae4VLDDmBKB%2BFm3me5wo0iwyMk3Lhzt%2BuNcB46oIk598ACVTThUKOUrXydN3DP%2FMf8X0bk46pxYiC6YbfEOF%2BuLxJA4ON08Uq3hrQF5Q53gc5m7dSKhLjAvPJ7rlK%2BjF5cHqrDod0cdt1BolJgwK6l7Rw576v%2BmNWq%2BRJHWrMUQRE5Eh2dciDA93oqFo6F9DU6ReN3W4awGqByklOfGp9er2wSwehd07Sx%2BQWcqJbBDEo9q92IRl8ziZ%2FneMwuXyAzAJq5BIMJ6BMqXouBvoIKuQN9XvrlYM7OgXW4HQr11eB38Nt2%2B0xCp97XxhvimhYT7TZJ4G66q8%2BJ0AtJrtCoZvQfpij6ajIQlQh81VQxHTjqOFNQ%2FK2eKVU4UPQh%2BS8GWSNsqOvhTuy5c7G%2FmiVbr6fdN0LsGQMLbP4NMGOqYBeCW%2FCpPiPBYcERUzj43SAWyUn%2BcERXsHeawmlnOsb9tq93cALDf9j7mk%2BtJwbquDMIm8KFJsYz5x7pkfOWXaRVPsRDz4WePk7Q1hgqbIwOJyyCycwiWNfJES0cI1pqejLTkWStcRMnc6IE56UM2Imw%2FTAnBv1vZgP4A%2FS5WVdWljjzh%2F9W76j16gKFfl%2FmhMwSqD%2Bq4ZfsL9o3Zp7HoV34nurfI%2FNw%3D%3D&X-Amz-SignedHeaders=host&X-Amz-Signature=08eb494657aec33ce3b172cc045e797fb4cdeb3e25915895480eee9c53803394
+    url: https://www.ycombinator.com/people/nicolas-dessaigne
+  scraped_at: '2026-08-09'

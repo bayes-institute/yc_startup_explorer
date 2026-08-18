@@ -1,0 +1,58 @@
+slug: lamin
+name: Lamin
+website: https://lamin.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://lamin.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 7
+  - url: https://lamin.ai/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://lamin.ai/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://docs.lamin.ai/security
+    route: /security
+    file: security.md
+    status: success
+    images_saved: 1
+  - url: https://docs.lamin.ai/integrations
+    route: /integrations
+    file: integrations.md
+    status: success
+    images_saved: 0
+  - url: https://docs.lamin.ai/faq
+    route: /faq
+    file: faq.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://lamin.ai/_app/immutable/assets/CNV2.CVUqtuRt.webp
+    file: 01_CNV2_CVUqtuRt.webp
+  - url: https://lamin.ai/landing/logos/ens-ulm.webp
+    file: 02_ens-ulm.webp
+  - url: https://lamin.ai/landing/logos/pfizer.svg
+    file: 03_pfizer.svg
+  - url: https://lamin.ai/_app/immutable/assets/CNV1.B0FKVoXW.webp
+    file: 04_CNV1_B0FKVoXW.webp
+  - url: https://lamin-site-assets.s3.amazonaws.com/.lamindb/XSzhWUb0EoHOejiw0003.png
+    file: 05_XSzhWUb0EoHOejiw0003.png
+  - url: https://lamin.ai/_app/immutable/assets/access-control.VlKCk6G_.webp
+    file: 06_access-control_VlKCk6G_.webp
+  - url: https://lamin.ai/landing/logos/navatx.webp
+    file: 08_navatx.webp
+  - url: https://lamin-site-assets.s3.amazonaws.com/.lamindb/jo0O8ip85njL4wYj0000.png
+    file: 08_jo0O8ip85njL4wYj0000.png

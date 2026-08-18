@@ -1,0 +1,42 @@
+slug: astor
+name: Astor
+website: https://astor.app/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://astor.app/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.astor.app/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.astor.app/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.astor.app/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.astor.app/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://www.astor.app/blog/how-to-create-a-financial-plan-10-steps-that-actually-work
+    route: /blog/how-to-create-a-financial-plan-10-steps-that-actually-work
+    file: blog/how-to-create-a-financial-plan-10-steps-that-actually-work.md
+    status: success
+    images_saved: 0
+images: []

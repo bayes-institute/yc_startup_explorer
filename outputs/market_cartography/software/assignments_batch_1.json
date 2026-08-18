@@ -1,0 +1,722 @@
+[
+  {
+    "slug": "bitsample",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.50,
+    "adjacent": null,
+    "rationale": "No description or tagline is available for BitSample (W08, Inactive). The name suggests possible developer tooling; classified in the most common default bucket for early YC software companies with insufficient data."
+  },
+  {
+    "slug": "blitziq",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Sales Enablement, Coaching & Revenue Intelligence",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Revenue & Customer Engagement Software > CRM, Sales Intelligence & Deal Execution",
+    "rationale": "BlitzIQ is a note-taking workspace designed specifically for B2B sales teams, fitting squarely in the sales enablement category. Its sales-specific design distinguishes it from general note-taking tools."
+  },
+  {
+    "slug": "blitzllama",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Product & Digital Analytics",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": "Revenue & Customer Engagement Software > Customer Support, Success & Onboarding",
+    "rationale": "Blitzllama collects in-product user feedback through SDK integration, enabling product teams to get highly contextual answers to improve retention and engagement. The core value is product analytics insight, not workflow automation."
+  },
+  {
+    "slug": "blockspring",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "No-Code, Low-Code & Internal Tools Platforms",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": "Developer Platform & Infrastructure > APIs, Integration & Communication Infrastructure",
+    "rationale": "Blockspring lets non-technical users integrate APIs into spreadsheets and productivity tools without code, fitting the no-code/low-code category. While it has an API integration angle, the primary buyer is a business user rather than a developer."
+  },
+  {
+    "slug": "bloom-4",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Cloud, Hosting & Deployment Infrastructure",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": "Business Operations & Productivity Software > No-Code, Low-Code & Internal Tools Platforms",
+    "rationale": "Bloom lets users vibe-code and deploy cross-platform apps with a managed backend instantly, making it primarily a deployment and hosting infrastructure for app development. The automatic backend provisioning distinguishes it from pure no-code builders."
+  },
+  {
+    "slug": "bluelight",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Real Estate, Construction & Field Operations",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Data Analytics & Intelligence Software > Business Intelligence & Self-Service Analytics",
+    "rationale": "Bluelight provides real-time analytics specifically for home service contractors in the trades, a field operations vertical. Its domain focus on home service contractors places it in industry-specific software rather than generic BI."
+  },
+  {
+    "slug": "bonsai",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Finance, Accounting & Procurement Software",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Business Operations & Productivity Software > Collaboration, Productivity & Knowledge Management",
+    "rationale": "Bonsai is back-office software for freelancers and small businesses covering client management, work delivery, invoicing, and financial tracking. The financial tracking and get-paid-on-time focus makes Finance & Accounting the best fit."
+  },
+  {
+    "slug": "booko",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Sales Enablement, Coaching & Revenue Intelligence",
+    "l3": null,
+    "confidence": 0.62,
+    "adjacent": "Vertical & Industry-Specific Software > Hospitality, Food & Retail Operations",
+    "rationale": "Booko dynamically prices time slots for bookable-time businesses to maximize revenue from unused capacity, making it a revenue operations tool. Its close integration with booking systems in hospitality and leisure gives it a plausible vertical classification."
+  },
+  {
+    "slug": "booktrope",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Scientific, Media & Specialized Domain Software",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Booktrope is a book publishing platform employing a 'Team Publishing' model, serving the literary/media production domain with specialized publishing workflows. This fits the media and specialized domain category."
+  },
+  {
+    "slug": "brace",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Cloud, Hosting & Deployment Infrastructure",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Brace is a website hosting platform that syncs with Dropbox for easy website updates and deployment, with draft and production environment management. This is a clear cloud hosting and deployment infrastructure product."
+  },
+  {
+    "slug": "bracket",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Data Quality, Governance & Pipeline Operations",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": "Developer Platform & Infrastructure > APIs, Integration & Communication Infrastructure",
+    "rationale": "Bracket provides two-way data synchronization between business tools like Salesforce/Airtable and backend databases, functioning as an operational data pipeline. Its focus on keeping data consistent across systems fits the data pipeline operations category."
+  },
+  {
+    "slug": "brainboard",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Cloud, Hosting & Deployment Infrastructure",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Developer Platform & Infrastructure > Build, Test & Developer Experience",
+    "rationale": "Brainboard is a collaborative visual designer for cloud infrastructure and infrastructure-as-code, targeting engineers managing cloud environments. Its primary use case is cloud infrastructure design and management."
+  },
+  {
+    "slug": "breadcrumbs-io",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "CRM, Sales Intelligence & Deal Execution",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Data Analytics & Intelligence Software > Marketing, Revenue & Attribution Analytics",
+    "rationale": "Breadcrumbs is a no-code lead scoring engine that analyzes customer and prospect data to identify hidden revenue opportunities and help sales teams prioritize. Lead scoring is a core CRM and sales intelligence function."
+  },
+  {
+    "slug": "briefer",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Business Intelligence & Self-Service Analytics",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Developer Platform & Infrastructure > Databases, Storage & Data Engineering Infrastructure",
+    "rationale": "Briefer is a collaborative data platform for data scientists and analysts to build interactive visualizations and data apps using SQL and Python with a Notion-like interface. This fits the BI and self-service analytics segment."
+  },
+  {
+    "slug": "brite",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "HR, People Operations & Workforce Management",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Brite is employee benefits education software that helps benefits brokerages build digital benefit guides to drive employee enrollment and understanding. Benefits education and enrollment is squarely an HR/people operations function."
+  },
+  {
+    "slug": "brushes",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Scientific, Media & Specialized Domain Software",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": null,
+    "rationale": "Brushes is an iPad drawing and illustration software application for creative professionals, fitting the specialized media and creative domain software category."
+  },
+  {
+    "slug": "buildbuddy",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "BuildBuddy provides enterprise features for Bazel, an open-source build system, squarely in the build and developer experience category. Build system tooling is the core of the Build, Test & Developer Experience segment."
+  },
+  {
+    "slug": "buildjet",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": "Developer Platform & Infrastructure > Cloud, Hosting & Deployment Infrastructure",
+    "rationale": "BuildJet makes CI faster by running GitHub Actions on high-performance Gaming CPU cloud infrastructure. CI acceleration is a core Build, Test & Developer Experience product."
+  },
+  {
+    "slug": "bun",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Bun is an all-in-one JavaScript toolkit for building, installing, running, and testing JavaScript/TypeScript applications. It is a developer runtime and build tool targeting engineering productivity."
+  },
+  {
+    "slug": "bunkyr",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Security, Identity & Access Infrastructure",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Bunkyr provides a hardware-secured API enabling companies to protect user data with zero-knowledge encryption and robust account recovery. This is security infrastructure sold to engineering teams as an API primitive."
+  },
+  {
+    "slug": "cadence",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Events, Community & Lifecycle Engagement",
+    "l3": null,
+    "confidence": 0.68,
+    "adjacent": "Business Operations & Productivity Software > HR, People Operations & Workforce Management",
+    "rationale": "Cadence provided team-building events for remote companies, a product serving employee engagement and culture. While it has HR adjacency, its event-based delivery model fits Events & Community Engagement best."
+  },
+  {
+    "slug": "cakework",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Cloud, Hosting & Deployment Infrastructure",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Developer Platform & Infrastructure > APIs, Integration & Communication Infrastructure",
+    "rationale": "Cakework provides an API enabling developer platforms to add serverless cloud hosting for custom user code without an infrastructure team. This is a cloud hosting infrastructure product sold to platform builders."
+  },
+  {
+    "slug": "canary-technologies",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Hospitality, Food & Retail Operations",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Canary Technologies modernizes the hospitality tech stack by digitizing paper-based workflows in hotels, trusted by Four Seasons, Wyndham, and Ace Hotel Group. This is a textbook hospitality vertical software company."
+  },
+  {
+    "slug": "canix",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Healthcare, Life Sciences & Regulated Industries",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Canix builds compliance and operations software specifically for the cannabis industry, covering compliance regulation, sales, and cultivation operations. Cannabis compliance is a regulated industry vertical requiring domain-specific knowledge."
+  },
+  {
+    "slug": "captivateiq",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Sales Enablement, Coaching & Revenue Intelligence",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": "Business Operations & Productivity Software > Finance, Accounting & Procurement Software",
+    "rationale": "CaptivateIQ is incentive compensation management software that designs, deploys, and adapts commission plans for sales teams. ICM is a core sales enablement and revenue operations tool."
+  },
+  {
+    "slug": "capture",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Capture is a personal operating system for note-taking, task management, and goal planning for knowledge workers. This fits squarely in productivity and knowledge management tools."
+  },
+  {
+    "slug": "carbon-12-labs",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "APIs, Integration & Communication Infrastructure",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": "Vertical & Industry-Specific Software > Fintech & Financial Services Infrastructure",
+    "rationale": "Carbon-12 Labs built a Global Payouts API for startups, a developer-facing API infrastructure product for payment disbursements. While fintech-adjacent, payouts APIs are primarily developer infrastructure primitives."
+  },
+  {
+    "slug": "cascade",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.60,
+    "adjacent": "Data Analytics & Intelligence Software > Data Quality, Governance & Pipeline Operations",
+    "rationale": "Cascade helps companies use proprietary data and workflows to fine-tune and align AI models for their specific use cases, functioning as an ML build and training pipeline tool. This is borderline but best fits developer build tooling for AI systems."
+  },
+  {
+    "slug": "cashboard",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Finance, Accounting & Procurement Software",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": null,
+    "rationale": "Cashboard positions itself as 'Inventing the solo CFO,' suggesting a financial management and planning tool for individual operators or small businesses. Finance & Accounting is the strongest fit with the information available."
+  },
+  {
+    "slug": "castle-2",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Security, Identity & Access Infrastructure",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Castle detects and blocks bots, automated account takeovers, fake accounts, and policy-violating behavior for online platforms. This is developer-facing security infrastructure for platform protection."
+  },
+  {
+    "slug": "castled-io",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Marketing Automation, Email & Growth",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Data Analytics & Intelligence Software > Marketing, Revenue & Attribution Analytics",
+    "rationale": "Castled.io is a Customer Engagement Platform (CEP) similar to Braze and CustomerIO but built on top of cloud data warehouses, enabling marketers to engage customers across channels. Its core function is marketing automation and lifecycle engagement."
+  },
+  {
+    "slug": "caution",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Cloud, Hosting & Deployment Infrastructure",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Developer Platform & Infrastructure > Security, Identity & Access Infrastructure",
+    "rationale": "Caution is a hosting platform using confidential computing/secure enclaves to deploy workloads with cryptographic proof of code integrity. While security is central, the primary product is a hosting/deployment platform for sensitive workloads."
+  },
+  {
+    "slug": "celest",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Cloud, Hosting & Deployment Infrastructure",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Celest is a backend-as-a-service for Flutter and Dart developers, enabling them to declaratively define their backend and infrastructure in Dart. This is a cloud deployment infrastructure product for mobile developers."
+  },
+  {
+    "slug": "chartio",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Business Intelligence & Self-Service Analytics",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Chartio is a cloud-based data exploration and dashboard tool that lets users connect data and create visualizations without SQL knowledge. This is a canonical business intelligence and self-service analytics product."
+  },
+  {
+    "slug": "chordio",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.68,
+    "adjacent": "Business Operations & Productivity Software > No-Code, Low-Code & Internal Tools Platforms",
+    "rationale": "Chordio is a UI prototyping workbench that lets non-technical product teams prototype new experiences on top of existing products using Claude Code. While it enables non-technical users, it runs in developer environments and is a build-time design tool."
+  },
+  {
+    "slug": "cinapse",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Scientific, Media & Specialized Domain Software",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Cinapse builds production scheduling software for film and TV, a highly specialized workflow tool native to the entertainment industry. Film production scheduling is a textbook example of specialized domain software."
+  },
+  {
+    "slug": "citus-data",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Databases, Storage & Data Engineering Infrastructure",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Citus Data provides a distributed PostgreSQL extension and managed database service for scaling multi-tenant applications and real-time analytics. This is a canonical database infrastructure product."
+  },
+  {
+    "slug": "clad",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Real Estate, Construction & Field Operations",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Business Operations & Productivity Software > Finance, Accounting & Procurement Software",
+    "rationale": "Clad is project management and billing software specifically for infrastructure contractors (utilities, internet, power networks), automating project tracking, payments, and permitting. This is domain-native field operations and construction software."
+  },
+  {
+    "slug": "clad-labs",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": null,
+    "rationale": "Clad Labs is an AI-powered IDE providing free code generation from developer workflows. Developer IDE tooling fits squarely in the Build, Test & Developer Experience category."
+  },
+  {
+    "slug": "clara-labs",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "No-Code, Low-Code & Internal Tools Platforms",
+    "l3": null,
+    "confidence": 0.62,
+    "adjacent": "Business Operations & Productivity Software > Collaboration, Productivity & Knowledge Management",
+    "rationale": "Clara Labs is a human-in-the-loop assistant automating repetitive business tasks. While it blends automation and productivity, it functions as a general business workflow automation tool closest to the no-code/automation category."
+  },
+  {
+    "slug": "clay",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Scientific, Media & Specialized Domain Software",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Developer Platform & Infrastructure > Build, Test & Developer Experience",
+    "rationale": "Clay is collaborative 3D design software aimed at enabling anyone to create in 3D together. 3D design is a specialized creative professional workflow fitting the media and specialized domain category."
+  },
+  {
+    "slug": "clearbrain",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Marketing Automation, Email & Growth",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Data Analytics & Intelligence Software > Marketing, Revenue & Attribution Analytics",
+    "rationale": "ClearBrain is a self-serve AI platform for growth marketing that predicts and retargets users when most likely to purchase, used by Fortune 1000 companies for personalization at scale. This is a marketing automation and growth tool."
+  },
+  {
+    "slug": "clearspace",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.60,
+    "adjacent": null,
+    "rationale": "Clearspace provides tools for families to understand and control screen time usage, functioning as a digital wellness and productivity tool. While consumer-oriented, it fits most naturally in the productivity and knowledge management category."
+  },
+  {
+    "slug": "clew",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Developer Platform & Infrastructure > APIs, Integration & Communication Infrastructure",
+    "rationale": "Clew provides a unified file system letting employees see and organize files across all their work cloud apps from one place. This is a knowledge management and collaboration tool for workplace productivity."
+  },
+  {
+    "slug": "clickpass",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Security, Identity & Access Infrastructure",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Clickpass provides single sign-on services enabling users to authenticate across multiple websites with a single password. SSO is a core identity and access infrastructure product."
+  },
+  {
+    "slug": "close",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "CRM, Sales Intelligence & Deal Execution",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Close is a CRM with built-in sales communication tools (calling, email, SMS) designed for startups and SMBs. This is a textbook CRM and sales execution product."
+  },
+  {
+    "slug": "cloudanix",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Security, Identity & Access Infrastructure",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Cloudanix is a cloud and container security platform helping DevOps teams secure their multi-cloud infrastructure. Cloud security posture management is a core security infrastructure product for engineering teams."
+  },
+  {
+    "slug": "cloudant",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Databases, Storage & Data Engineering Infrastructure",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Cloudant is a distributed NoSQL database-as-a-service enabling developers to scale web and mobile apps without managing databases. This is a canonical managed database infrastructure product."
+  },
+  {
+    "slug": "cloudchipr",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Observability, Reliability & DevOps Operations",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Cloudchipr is an actionable FinOps platform that controls multi-cloud spending 24/7 with AI agents, helping engineering teams manage cloud cost visibility and optimization. Cloud cost management falls within DevOps operations and observability."
+  },
+  {
+    "slug": "cloudstitch",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "No-Code, Low-Code & Internal Tools Platforms",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Developer Platform & Infrastructure > APIs, Integration & Communication Infrastructure",
+    "rationale": "Cloudstitch connects web/mobile apps to Google Spreadsheets as a no-code database, replacing custom databases with a spreadsheet backend. This is a no-code/low-code platform enabling developers and non-developers to build data-driven apps."
+  },
+  {
+    "slug": "cloudthread",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Observability, Reliability & DevOps Operations",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Cloudthread is an analytics platform helping engineering teams build cost-efficiently in the cloud by tracking and attributing cloud costs to engineering teams. Cloud cost analytics and attribution is a DevOps operations function."
+  },
+  {
+    "slug": "clutch",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": "Data Analytics & Intelligence Software > Product & Digital Analytics",
+    "rationale": "Clutch builds A/B testing tools and hot-update frameworks for native iOS and Android apps, enabling developers to run experiments and iterate faster. Mobile app testing and experimentation tools fit the Build, Test & Developer Experience category."
+  },
+  {
+    "slug": "coast",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Sales Enablement, Coaching & Revenue Intelligence",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": "Revenue & Customer Engagement Software > CRM, Sales Intelligence & Deal Execution",
+    "rationale": "Coast is an AI-powered demo platform for API-first companies to sell, market, and implement technical products with visual and interactive demos. Demo experience platforms are a core sales enablement tool."
+  },
+  {
+    "slug": "coasts",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Coasts provides isolated local development runtimes for git worktrees, enabling multiple AI agents to build and test in parallel without conflicts. Local development environment tooling is squarely in the Build, Test & Developer Experience category."
+  },
+  {
+    "slug": "cocoon",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Events, Community & Lifecycle Engagement",
+    "l3": null,
+    "confidence": 0.58,
+    "adjacent": null,
+    "rationale": "Cocoon provides a private social space for important groups to stay close and communicate, functioning as a community and social engagement platform. While consumer-oriented, it fits most closely in community and lifecycle engagement."
+  },
+  {
+    "slug": "codestream",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "CodeStream is a developer collaboration platform integrating code reviews directly into the IDE, eliminating friction in the code review process. IDE-integrated code review is a core Build, Test & Developer Experience tool."
+  },
+  {
+    "slug": "collections",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": null,
+    "rationale": "Collections is a cross-platform personal content manager providing unified access to files across cloud services like Dropbox, Google Drive, and social apps. This is a knowledge management and productivity tool."
+  },
+  {
+    "slug": "compose",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Databases, Storage & Data Engineering Infrastructure",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Compose is a fully-managed database platform supporting PostgreSQL, Redis, MongoDB, and other databases for developers to deploy, host, and scale their data layer. This is a canonical managed database infrastructure product."
+  },
+  {
+    "slug": "compound-writing",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Events, Community & Lifecycle Engagement",
+    "l3": null,
+    "confidence": 0.68,
+    "adjacent": "Business Operations & Productivity Software > Collaboration, Productivity & Knowledge Management",
+    "rationale": "Foster (compound-writing) is a community-powered writing workflow platform for writers, editors, and experts. The community-driven content creation model fits Events & Community Engagement more than general productivity."
+  },
+  {
+    "slug": "comprehend",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Healthcare, Life Sciences & Regulated Industries",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Comprehend is a clinical intelligence software platform accelerating clinical trials by providing analytics and automation for clinical operations, data management, and medical review teams. This is domain-native healthcare and life sciences software."
+  },
+  {
+    "slug": "cone",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Finance, Accounting & Procurement Software",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": "Vertical & Industry-Specific Software > Scientific, Media & Specialized Domain Software",
+    "rationale": "Cone is an AI-powered work OS for professional service businesses (especially accounting firms) unifying proposals, tasks, billing, payments, and client engagement. Its core workflow focus on accounting processes places it in Finance & Accounting."
+  },
+  {
+    "slug": "confident-lims",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Healthcare, Life Sciences & Regulated Industries",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Confident LIMS is a Laboratory Information Management System serving high-throughput labs in regulated industries (cannabis, agriculture, food), with 60%+ market share in US cannabis labs. This is regulated industry vertical software with domain-specific compliance requirements."
+  },
+  {
+    "slug": "contrast",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Contrast is a developer handoff tool integrated with Storybook that connects design tokens, Figma components, and Stories for frontend inspection. This is a frontend build and developer experience tool."
+  },
+  {
+    "slug": "controlhub",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Finance, Accounting & Procurement Software",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "ControlHub is procure-to-pay SaaS automating purchase requests, approvals, purchase orders, and AP processing for mid-size companies. Procurement and AP automation is a canonical finance and procurement software use case."
+  },
+  {
+    "slug": "converge",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Marketing, Revenue & Attribution Analytics",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Converge is a unified marketing measurement stack for B2C online stores, consolidating customer data collection, attribution, identity resolution, and analytics into one platform. This is a textbook marketing measurement and attribution analytics product."
+  },
+  {
+    "slug": "convex",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Real Estate, Construction & Field Operations",
+    "l3": null,
+    "confidence": 0.55,
+    "adjacent": null,
+    "rationale": "Convex's tagline describes it as 'Software for the commercial services industry'; with no further description available, this is classified in the closest vertical for commercial/field services. Confidence is low given minimal available information."
+  },
+  {
+    "slug": "convictional",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Convictional is a company brain replacing Slack, bringing goals, email, meetings, chat, and knowledge search into one place for team alignment. This is a team collaboration and knowledge management platform."
+  },
+  {
+    "slug": "convox",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Cloud, Hosting & Deployment Infrastructure",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Convox provides an open-source cloud deployment and management platform enabling teams to deploy apps in their own cloud accounts. This is a PaaS/deployment infrastructure tool for DevOps and engineering teams."
+  },
+  {
+    "slug": "convoy-2",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "APIs, Integration & Communication Infrastructure",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Convoy is a webhooks gateway for engineering teams to securely send, receive, and manage millions of webhooks with retries, rate limiting, and circuit breaking. Webhook infrastructure is a canonical APIs and integration infrastructure product."
+  },
+  {
+    "slug": "copia",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Hospitality, Food & Retail Operations",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": null,
+    "rationale": "Copia builds technology for food businesses (cafeterias, food management companies) to efficiently donate surplus prepared food, serving the food service industry with domain-specific logistics software. The buyer and domain are firmly in food and hospitality operations."
+  },
+  {
+    "slug": "coreos",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Cloud, Hosting & Deployment Infrastructure",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": "Developer Platform & Infrastructure > Databases, Storage & Data Engineering Infrastructure",
+    "rationale": "CoreOS created Container Linux and etcd, open-source tools for containerized applications and distributed systems infrastructure. Container OS and Kubernetes infrastructure tooling is core cloud and deployment infrastructure."
+  },
+  {
+    "slug": "corsair",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "APIs, Integration & Communication Infrastructure",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Business Operations & Productivity Software > No-Code, Low-Code & Internal Tools Platforms",
+    "rationale": "Corsair connects apps to hundreds of APIs, enabling developers to build custom agents, dashboards, and workflows with integrations. This is an embedded integration platform for developer teams."
+  },
+  {
+    "slug": "cortex",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Developer Platform & Infrastructure > Observability, Reliability & DevOps Operations",
+    "rationale": "Cortex is an internal developer portal that catalogs, scores, and improves service quality and velocity for engineering teams. Internal developer portals are a Build, Test & Developer Experience product that eliminates 'developer tax.'"
+  },
+  {
+    "slug": "costream",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Product & Digital Analytics",
+    "l3": null,
+    "confidence": 0.52,
+    "adjacent": "Developer Platform & Infrastructure > APIs, Integration & Communication Infrastructure",
+    "rationale": "Costream focuses on 'indexing human dialogue through digital products,' suggesting a platform that captures and analyzes conversations within digital products for product insight. Limited information makes this a low-confidence classification in product analytics."
+  },
+  {
+    "slug": "courier",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "APIs, Integration & Communication Infrastructure",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Courier is a developer notification API enabling teams to build multi-channel notifications (email, push, SMS, Slack) with a single API call and visual template designer. This is a canonical notification and communication infrastructure API."
+  },
+  {
+    "slug": "coverified",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Healthcare, Life Sciences & Regulated Industries",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Business Operations & Productivity Software > Legal, Compliance & Document Automation",
+    "rationale": "CoVerified builds COVID-19 compliance verification software using test results, vaccine records, and symptom data for organizations. Health compliance and verification is a healthcare/regulated industry vertical product."
+  },
+  {
+    "slug": "crocodoc",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "APIs, Integration & Communication Infrastructure",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Business Operations & Productivity Software > Legal, Compliance & Document Automation",
+    "rationale": "Crocodoc provides document viewing and collaboration technology as an embeddable API for web and mobile apps (HTML5 viewer for PDFs, Office files). As a developer-facing document rendering API, it fits the APIs and integration infrastructure category."
+  },
+  {
+    "slug": "cron",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Cron is a next-generation calendar app for professionals and teams, acquired by Notion. Calendar management and scheduling tools are canonical collaboration and productivity software."
+  },
+  {
+    "slug": "crouton",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Business Operations & Productivity Software > HR, People Operations & Workforce Management",
+    "rationale": "Crouton is a living org map that helps founders and operators understand how people, teams, roles, and ownership fit together at growing companies. Organizational knowledge management is a collaboration and knowledge management product."
+  },
+  {
+    "slug": "crow",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "APIs, Integration & Communication Infrastructure",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": "Business Operations & Productivity Software > No-Code, Low-Code & Internal Tools Platforms",
+    "rationale": "Crow's launch describes 'Let users control your app through chat,' a developer API enabling natural language/chat control of any application. This is a developer-facing integration API that adds conversational interfaces to existing products."
+  }
+]

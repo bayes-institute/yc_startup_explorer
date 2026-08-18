@@ -1,0 +1,39 @@
+slug: napkin-math
+name: Napkin Math
+website: https://napkinmath.club
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 3
+pages_failed: 2
+images_downloaded: 3
+skipped: null
+error: null
+pages:
+  - url: https://napkinmath.club
+    route: /
+    file: index.md
+    status: success
+    images_saved: 2
+  - url: https://napkinmath.club/features
+    route: /features
+    file: features.md
+    status: success
+    images_saved: 1
+  - url: https://napkinmath.club/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://napkinmath.club/android
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://napkinmath.club/androi"
+  - url: https://napkinmath.club/nutritionist
+    status: failed
+    error: 'page.evaluate: Execution context was destroyed, most likely because of a navigation'
+images:
+  - url: https://napkinmath.club/google-play-badge.svg?dpl=dpl_CtdBFokspPhByDTZHDBDwyvQ9xPx
+    file: 01_google-play-badge.svg
+  - url: https://napkinmath.club/appstore_badge.svg?dpl=dpl_CtdBFokspPhByDTZHDBDwyvQ9xPx
+    file: 02_appstore_badge.svg
+  - url: https://napkinmath.club/appstore_badge.svg?dpl=dpl_CtdBFokspPhByDTZHDBDwyvQ9xPx
+    file: 03_appstore_badge.svg

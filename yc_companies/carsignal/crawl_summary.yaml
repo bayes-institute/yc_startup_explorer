@@ -1,0 +1,54 @@
+slug: carsignal
+name: CarSignal
+website: https://www.trycarsignal.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 6
+skipped: null
+error: null
+pages:
+  - url: https://www.trycarsignal.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 3
+  - url: https://trycarsignal.com/#features
+    route: /
+    file: index.md
+    status: success
+    images_saved: 3
+  - url: https://trycarsignal.com/features/estimates
+    route: /features/estimates
+    file: features/estimates.md
+    status: success
+    images_saved: 0
+  - url: https://trycarsignal.com/features/inspections
+    route: /features/inspections
+    file: features/inspections.md
+    status: success
+    images_saved: 0
+  - url: https://trycarsignal.com/features/mobile
+    route: /features/mobile
+    file: features/mobile.md
+    status: success
+    images_saved: 0
+  - url: https://trycarsignal.com/features/booking
+    route: /features/booking
+    file: features/booking.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://trycarsignal.com/partners/stripe.svg
+    file: 01_stripe.svg
+  - url: https://trycarsignal.com/partners/partstech.svg
+    file: 02_partstech.svg
+  - url: https://trycarsignal.com/partners/plaid.svg
+    file: 03_plaid.svg
+  - url: https://trycarsignal.com/partners/stripe.svg
+    file: 04_stripe.svg
+  - url: https://trycarsignal.com/partners/partstech.svg
+    file: 05_partstech.svg
+  - url: https://trycarsignal.com/partners/plaid.svg
+    file: 06_plaid.svg

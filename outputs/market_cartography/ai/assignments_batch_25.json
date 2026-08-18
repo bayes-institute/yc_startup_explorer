@@ -1,0 +1,722 @@
+[
+  {
+    "slug": "scout-4",
+    "l1": "Vertical Intelligence",
+    "l2": "Education & Training",
+    "l3": "Institutional Learning & Teaching",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Scout is an AI-powered student information system for K-12 schools, serving institutional buyers (schools and districts) with core administrative and learning-management functions. The buyer is an educational institution, and the product would lose value entirely outside the K-12 context."
+  },
+  {
+    "slug": "screenpipe",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Meetings, Documents & Collaboration",
+    "confidence": 0.65,
+    "adjacent": "Personal AI > Assist & Discover > Personal Assistants & Search",
+    "rationale": "Screenpipe records work activity and converts it into a searchable memory layer, functioning as a cross-application knowledge capture tool for knowledge workers. The professional workflow framing (learning 'how you work') tilts it toward horizontal productivity, though it could serve individual consumers as a personal AI assistant."
+  },
+  {
+    "slug": "scribd",
+    "l1": "Personal AI",
+    "l2": "Learn & Advance",
+    "l3": "Learning, Tutoring & Career",
+    "confidence": 0.72,
+    "adjacent": "Vertical Intelligence > Media & Entertainment > Media, Creator & Entertainment Operations",
+    "rationale": "Scribd is a consumer subscription library offering ebooks, audiobooks, magazines, and podcasts to individuals for personal reading and learning. Its direct-to-consumer model and individual learning value proposition align with Personal AI, though its content-platform nature also touches the media vertical."
+  },
+  {
+    "slug": "scribe",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Scribe is an AI-powered sales development representative and inside sales assistant designed to automate outbound sales tasks for inside sales teams. The product squarely targets the sales function that exists across industries."
+  },
+  {
+    "slug": "scritch",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Clinical Care, Diagnostics & Documentation",
+    "confidence": 0.68,
+    "adjacent": null,
+    "rationale": "Scritch builds the AI operating system for veterinary medicine, which is a specialized clinical domain with its own diagnostic and documentation workflows. There is no dedicated veterinary segment, and the closest fit is Clinical Care within Healthcare Delivery, though the buyer is a veterinarian rather than a human-health clinician."
+  },
+  {
+    "slug": "seals-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Logistics, Supply Chain & Fleet",
+    "confidence": 0.68,
+    "adjacent": "Horizontal Work > Business Operations > Enterprise Agents & AI Coworkers",
+    "rationale": "Seals AI deploys AI employees specifically for wholesalers and distributors, automating the quoting, ordering, and operational tasks that are native to distribution businesses. The specificity to wholesale/distribution channels places it in logistics and supply-chain vertical intelligence rather than generic enterprise agent tooling."
+  },
+  {
+    "slug": "searchlight",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "HR, Recruiting & Workforce",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Searchlight provides talent AI focused on improving quality of hire, a recruiting and people-operations function that exists across all industries. The buyer is an HR or talent acquisition leader, not an industry specialist."
+  },
+  {
+    "slug": "secoda",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Search, Research & Analytics",
+    "confidence": 0.75,
+    "adjacent": "Enabling AI > Data & Context > Data Pipelines & Transformation",
+    "rationale": "Secoda is the AI layer for analytics, enabling non-technical employees to find and understand data without a technical background — a knowledge-discovery and business intelligence function applicable across industries. The data-catalog/search framing places it in horizontal analytics rather than enabling-layer data infrastructure."
+  },
+  {
+    "slug": "second",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Second provides AI-native enterprise codebase maintenance including automated migrations and code-level operations, targeting software engineering teams. The core value is code quality and developer productivity, firmly in the software engineering horizontal."
+  },
+  {
+    "slug": "seeing-systems",
+    "l1": "Embodied AI",
+    "l2": "Defense & Space Autonomy",
+    "l3": "Defense, Aerospace & Space Systems",
+    "confidence": 0.90,
+    "adjacent": "Vertical Intelligence > Public Sector > Defense, Aerospace & Public Safety",
+    "rationale": "Seeing Systems engineers inexpensive, autonomous strike drones for defence missions — physical hardware whose AI autonomy is inseparable from the value proposition. The defence mission context places it in Embodied AI's Defense & Space Autonomy segment."
+  },
+  {
+    "slug": "seerslab",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.62,
+    "adjacent": "Vertical Intelligence > Media & Entertainment > Media, Creator & Entertainment Operations",
+    "rationale": "Seerslab provides AR technologies and content APIs to app developers, positioning itself as a developer-facing enabling layer for augmented reality experiences. While the content angle has a media flavour, the primary customer is a developer integrating AR into their own product."
+  },
+  {
+    "slug": "segmed",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Acquisition & Labeling",
+    "confidence": 0.70,
+    "adjacent": "Vertical Intelligence > Life Sciences > Labs, Trials & Biomanufacturing",
+    "rationale": "Segmed provides at-scale access to novel clinical data for health innovation, functioning as a data-access and data-sourcing platform for AI developers and researchers in healthcare and life sciences. The product sells data to builders rather than delivering clinical outcomes directly."
+  },
+  {
+    "slug": "segments-ai",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Acquisition & Labeling",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Segments.ai is a dataset annotation and labeling platform for robotics and automotive computer vision teams, directly providing the human-in-the-loop and annotation tooling that trains AI models. The buyer is an ML engineer building vision systems."
+  },
+  {
+    "slug": "sei-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Sei AI is an AI operations platform built specifically for mortgage lenders, servicers, and banks, automating workflows native to the mortgage and banking industry. The regulatory and operational specificity makes it a clear vertical intelligence play in banking and lending."
+  },
+  {
+    "slug": "sekilo",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Agriculture & Food Systems",
+    "confidence": 0.72,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Logistics, Supply Chain & Fleet",
+    "rationale": "Sekilo builds an AI-powered halal protein supply chain for foodservice, operating in the food production and supply domain where agricultural and food-system expertise is essential. The food-supply-chain framing also has logistics overlap, but the food-systems specialization is the primary differentiator."
+  },
+  {
+    "slug": "selfin",
+    "l1": "Personal AI",
+    "l2": "Manage Life",
+    "l3": "Personal Finance, Shopping & Home",
+    "confidence": 0.65,
+    "adjacent": "Vertical Intelligence > Financial Services & Insurance > Banking, Lending, Payments & Investing",
+    "rationale": "Selfin is described as the first AI Bank offering personalised recommendations directly to individual users, positioning it as a consumer-facing personal finance product rather than a B2B banking platform. The direct-to-consumer benefit and personalisation framing aligns with Personal AI's Manage Life segment."
+  },
+  {
+    "slug": "sellraze",
+    "l1": "Personal AI",
+    "l2": "Manage Life",
+    "l3": "Personal Finance, Shopping & Home",
+    "confidence": 0.80,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Retail & E-commerce Operations",
+    "rationale": "SellRaze is an AI-powered selling assistant that helps individual people sell their own items online quickly, serving individual consumers rather than retail businesses. The peer-to-peer reselling use case is a personal life management task."
+  },
+  {
+    "slug": "semantics3",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Retail & E-commerce Operations",
+    "confidence": 0.72,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Logistics, Supply Chain & Fleet",
+    "rationale": "Semantics3 provides data APIs and AI for ecommerce and cross-border logistics, with core products including retail feeds, UPC lookups, and product catalog data specifically for e-commerce operators. The primary buyer is an e-commerce or logistics company, placing it in the retail/commerce vertical."
+  },
+  {
+    "slug": "semantix",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Semantix focuses on AI for medical billing, which is a core revenue cycle management function in healthcare delivery. The buyer is a healthcare provider or billing department, and the product is specific to healthcare administrative operations."
+  },
+  {
+    "slug": "semble-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Construction & Field Operations",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Semble AI is the operating system for construction businesses, providing a live platform for construction project management and operations. The buyer is a construction company, and the product is deeply specific to construction workflows and regulatory complexity."
+  },
+  {
+    "slug": "sendbird",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Customer Support & Success",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Sendbird provides an AI agent for customer support that goes beyond simple ticket resolution to delight customers, targeting the contact-center and customer-success function that exists across industries. The buyer is a CX or support leader, not an industry specialist."
+  },
+  {
+    "slug": "sendme-inc",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Agriculture & Food Systems",
+    "confidence": 0.52,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Restaurants, Hospitality & Travel",
+    "rationale": "Sendme is an on-demand provider of clean meat to households and food businesses, operating in the food supply and delivery domain. The food-system focus places it in Agriculture & Food Systems, though the on-demand delivery model also overlaps with hospitality and food-service."
+  },
+  {
+    "slug": "sennu-ai",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Enterprise Agents & AI Coworkers",
+    "confidence": 0.60,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Sennu AI's stated mission is to turn traditional companies into AI companies by building AI systems that transform business operations broadly — a multi-function AI implementation play. The broad enterprise automation framing best fits the Enterprise Agents & AI Coworkers category, though the enabling/platform angle is plausible."
+  },
+  {
+    "slug": "senpai-gg",
+    "l1": "Personal AI",
+    "l2": "Play & Experience",
+    "l3": "Games & Entertainment",
+    "confidence": 0.75,
+    "adjacent": "Vertical Intelligence > Media & Entertainment > Gaming & Sports Industry Tools",
+    "rationale": "SenpAI.GG is a personal AI gaming coach for individual PC gamers, providing personalized performance analytics and coaching directly to consumer players. The direct-to-consumer product experience for individual gamers places it in Personal AI, though the esports/gaming industry tool angle is also plausible."
+  },
+  {
+    "slug": "sensei",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Acquisition & Labeling",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Sensei helps robotics companies scale and outsource training data collection — a pure data acquisition and labeling service for AI developers building robotic systems. The buyer is a robotics ML team that needs training data at scale."
+  },
+  {
+    "slug": "senso",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.62,
+    "adjacent": "Horizontal Work > Revenue > Marketing, Advertising & Growth",
+    "rationale": "Senso describes itself as building the infrastructure for the agentic web, helping companies manage their presence and representation as AI agents replace traditional search. The infrastructure positioning places it in enabling AI for agent ecosystems, though the GEO/brand visibility use case also connects to marketing."
+  },
+  {
+    "slug": "sensorsurf",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Testing, Quality & App Security",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "SensorSurf (Technician) resolves PR check failures instantly with AI, helping engineering teams get pull requests merged faster by diagnosing CI failures. This is a developer-facing quality and testing tool applicable across software engineering teams."
+  },
+  {
+    "slug": "sentiyen",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Sentiyen builds GPT-based AI assistants trained on customer content and deployed as conversational interfaces — a white-label AI application builder for businesses that want custom AI assistants. The company's value is enabling others to create AI-powered products from their own knowledge."
+  },
+  {
+    "slug": "sentrial",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Sentrial is explicitly positioned as 'Datadog for Agent Reliability' — a monitoring and observability platform for AI products in production. This is a canonical Evaluation, Observability & FinOps product in the enabling AI layer."
+  },
+  {
+    "slug": "sepal-ai",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Acquisition & Labeling",
+    "confidence": 0.78,
+    "adjacent": "Enabling AI > Data & Context > Synthetic & Multimodal Data",
+    "rationale": "Sepal AI is a data research company building data development products for advanced AI, focusing on the data collection and curation pipelines that enable AI capability advancement. The buyer is an AI lab or research team, and the product is squarely in the data acquisition space."
+  },
+  {
+    "slug": "sepsis-scout",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Clinical Care, Diagnostics & Documentation",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Sepsis Scout builds wearable AI technology to predict and prevent sepsis outside the hospital, combining medical devices and clinical decision support into a diagnostic and monitoring product. The clinical outcomes focus and medical device nature firmly place it in healthcare clinical care."
+  },
+  {
+    "slug": "sequin",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.78,
+    "adjacent": null,
+    "rationale": "Sequin builds compliance-first AI voice agents to automate collections calls — a debt-collections workflow that is native to the banking and lending industry with significant regulatory requirements. The specificity to financial collections automation places it in the banking and lending vertical."
+  },
+  {
+    "slug": "serafis",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Serafis builds narrative intelligence for investors by mining petabytes of data to deliver financial market super-intelligence, targeting asset managers and capital markets professionals. The buyer is a financial markets specialist and the product is purpose-built for investment decision-making."
+  },
+  {
+    "slug": "serif-health",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Serif Health provides healthcare price transparency APIs and data products, helping patients and payers navigate the cost of healthcare — a function that sits at the intersection of patient access and revenue cycle management. The healthcare-specific regulatory data and API focus confirms the vertical classification."
+  },
+  {
+    "slug": "serra",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "HR, Recruiting & Workforce",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Serra is a 24/7 AI recruiter that fully automates candidate sourcing and outreach, targeting the talent acquisition function that exists across industries. The horizontal recruiting use case and generic role buyer (TA leader) are canonical HR horizontal work."
+  },
+  {
+    "slug": "servo7",
+    "l1": "Embodied AI",
+    "l2": "Industrial Autonomy",
+    "l3": "Industrial, Warehouse & Field Robots",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Servo7 deploys physical robots in warehouses to automate container unloading — a robotic system whose value is inseparable from the physical hardware and autonomous movement in warehouse environments. This is a canonical industrial warehouse robotics play."
+  },
+  {
+    "slug": "sf-tensor",
+    "l1": "Enabling AI",
+    "l2": "Compute & Silicon",
+    "l3": "Cloud, GPU & Distributed Compute",
+    "confidence": 0.62,
+    "adjacent": "Enabling AI > Models & Training > Training, Fine-tuning & Optimization",
+    "rationale": "SF Tensor provides infrastructure for AI labs to focus on research, enabling teams to build new model architectures without infrastructure overhead. The lab-facing compute/infrastructure positioning suggests compute infrastructure, though the training and research workflow angle also overlaps with model training tooling."
+  },
+  {
+    "slug": "shape",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Search, Research & Analytics",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Shape lets knowledge workers get data insights without writing SQL — a natural-language analytics and business intelligence tool applicable across industries. The buyer is any non-technical business user who needs to query data, a quintessential horizontal analytics product."
+  },
+  {
+    "slug": "shape-shapescale",
+    "l1": "Personal AI",
+    "l2": "Health & Wellbeing",
+    "l3": "Personal Health, Fitness & Wellness",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "ShapeScale is a personal 3D body scanner and fitness tracker for individuals, providing AI-powered body composition analysis and fitness progress monitoring. The direct-to-consumer health and fitness focus is a clear Personal AI health and wellness product."
+  },
+  {
+    "slug": "shaped",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Retrieval, Memory & Knowledge",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Shaped is a real-time retrieval engine for search, feeds, and AI agents — a developer-facing platform for connecting data, training ranking models, and querying results in real time. The retrieval infrastructure positioning targeting developers and AI products is a clear fit for Retrieval, Memory & Knowledge."
+  },
+  {
+    "slug": "sharpe",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Sharpe provides AI agents for quantitative research and financial data science, bundling market data and AI tools to help traders go from idea to profit rapidly. The buyer is a financial trader or quant, and the product is specific to capital markets workflows."
+  },
+  {
+    "slug": "sharpestminds",
+    "l1": "Vertical Intelligence",
+    "l2": "Education & Training",
+    "l3": "Workforce & Skills Training",
+    "confidence": 0.72,
+    "adjacent": "Personal AI > Learn & Advance > Learning, Tutoring & Career",
+    "rationale": "SharpestMinds is a peer-to-peer mentorship program for data scientists using income-share agreements, functioning as professional skills development for practitioners entering the field. The employer-adjacent, skills-and-career-development model aligns better with workforce training than personal consumer tutoring."
+  },
+  {
+    "slug": "shasta-health",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Shasta Health builds AI calling and browser agents for healthcare, automating patient calls, insurance verification, and administrative workflows. These are core patient access and revenue-cycle automation functions specific to healthcare delivery."
+  },
+  {
+    "slug": "shelf-engine",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Retail & E-commerce Operations",
+    "confidence": 0.78,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Agriculture & Food Systems",
+    "rationale": "Shelf Engine helps grocery stores optimize purchasing of perishable foods through AI demand forecasting, directly serving the retail merchandising and inventory function. The grocery retail buyer and perishable food focus place it in retail operations, with a secondary connection to food systems."
+  },
+  {
+    "slug": "shepherd-2",
+    "l1": "Vertical Intelligence",
+    "l2": "Education & Training",
+    "l3": "Institutional Learning & Teaching",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Shepherd is a personalized learning assistant for schools to provide to students, targeting institutional K-12 and higher-education buyers. The school-procurement model and classroom learning context firmly place it in Institutional Learning & Teaching."
+  },
+  {
+    "slug": "sherloq",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.75,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Search, Research & Analytics",
+    "rationale": "Sherloq provides a shared SQL query repository and knowledge base that integrates directly into SQL editors, serving data engineers and analysts who need to manage and reuse queries across teams. The developer tooling and SQL-centric workflow place it primarily in the software engineering horizontal."
+  },
+  {
+    "slug": "shipamax",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Logistics, Supply Chain & Fleet",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Shipamax provides end-to-end document automation for logistics organizations, using AI to parse and structure logistics documents into actionable data. The product is deeply specific to logistics operations and document workflows, requiring supply-chain domain expertise."
+  },
+  {
+    "slug": "shipblu",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Logistics, Supply Chain & Fleet",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "ShipBlu provides Amazon-level logistics infrastructure for e-commerce companies in the MENA region, including last-mile delivery and supply-chain operations. The logistics-as-a-service model for e-commerce fulfillment is a clear logistics and supply chain vertical product."
+  },
+  {
+    "slug": "shiru",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Agriculture & Food Systems",
+    "confidence": 0.72,
+    "adjacent": "Vertical Intelligence > Life Sciences > Drug Discovery & Biological R&D",
+    "rationale": "Shiru uses ML to create novel functional proteins for sustainable food production, applying computational biology to food ingredient discovery. The food-system and sustainable protein application angle places it in Agriculture & Food Systems, though the protein engineering methodology overlaps with biological R&D."
+  },
+  {
+    "slug": "shofo",
+    "l1": "Vertical Intelligence",
+    "l2": "Media & Entertainment",
+    "l3": "Media, Creator & Entertainment Operations",
+    "confidence": 0.68,
+    "adjacent": "Personal AI > Play & Experience > Games & Entertainment",
+    "rationale": "Shofo aggregated billions of videos to build the world's largest video library, operating as a media content platform. The content aggregation and distribution role places it in the media industry vertical, though the consumer entertainment use case also gives it a Personal AI adjacent."
+  },
+  {
+    "slug": "short-story",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Retail & E-commerce Operations",
+    "confidence": 0.68,
+    "adjacent": "Personal AI > Manage Life > Personal Finance, Shopping & Home",
+    "rationale": "Short Story is an AI-powered style discovery and e-commerce platform for petite women, operating as a specialized online retailer with ML-driven personalization. The e-commerce merchandising and catalog intelligence functions place it in retail operations, though the individual shopping experience also resembles a consumer personal AI product."
+  },
+  {
+    "slug": "shortbread",
+    "l1": "Personal AI",
+    "l2": "Play & Experience",
+    "l3": "Games & Entertainment",
+    "confidence": 0.75,
+    "adjacent": "Vertical Intelligence > Media & Entertainment > Media, Creator & Entertainment Operations",
+    "rationale": "Shortbread is a consumer app for reading AI-enhanced romance comics, positioning itself as a Netflix-style entertainment experience for individual users. The direct-to-consumer entertainment product places it in Personal AI's Games & Entertainment segment."
+  },
+  {
+    "slug": "shortloop",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Automotive & Mobility Services",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "ShortLoop is an AI phone system that captures revenue opportunities for car dealerships, automating inbound call handling to convert more leads into sales. The dealership-specific automotive retail workflow is the core value proposition."
+  },
+  {
+    "slug": "shotput",
+    "l1": "Embodied AI",
+    "l2": "Industrial Autonomy",
+    "l3": "Industrial, Warehouse & Field Robots",
+    "confidence": 0.68,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Logistics, Supply Chain & Fleet",
+    "rationale": "Shotput develops AI and robotics to completely automate warehouse operations, combining physical robots with fulfillment software. The robotic automation of physical warehouse tasks places the core value in Embodied AI's industrial warehouse category, though the logistics software component overlaps with the movement and commerce vertical."
+  },
+  {
+    "slug": "shotwellai",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.78,
+    "adjacent": null,
+    "rationale": "Shotwell.ai is the observability layer for robotics, receiving video data from robotics companies and detecting operational failures — a monitoring and quality-assurance platform for AI systems in production. The observability positioning for AI products places it in Deploy & Control regardless of the robotics-specific application domain."
+  },
+  {
+    "slug": "shuttle",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Shuttle is a developer platform for building backends fast, focused on revolutionizing the developer experience for backend construction. The developer-facing application-building platform positions it in AI App Builders & APIs within the enabling AI layer."
+  },
+  {
+    "slug": "sid",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Retrieval, Memory & Knowledge",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "SID is an AI research lab training models that can retrieve and reason over vast amounts of data, with retrieval as the core research and commercial output. The retrieval model and infrastructure focus for AI systems places it squarely in Retrieval, Memory & Knowledge."
+  },
+  {
+    "slug": "sidenote",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Meetings, Documents & Collaboration",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Sidenote automates meeting follow-up by converting meeting notes into drafted emails, calendar invites, and tickets — a canonical meeting-to-action productivity tool for knowledge workers. The meeting summarization and downstream action automation is a textbook Meetings, Documents & Collaboration product."
+  },
+  {
+    "slug": "sieve",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Synthetic & Multimodal Data",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Sieve is an AI research lab exclusively focused on video data for frontier AI training, producing the multimodal video datasets that AI labs need. The video-data-for-AI-training mission is a canonical Synthetic & Multimodal Data play in the enabling layer."
+  },
+  {
+    "slug": "sieveai",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.72,
+    "adjacent": "Enabling AI > Data & Context > Data Acquisition & Labeling",
+    "rationale": "Sieve (sieve AI) solves data cleaning specifically for hedge funds and investment firms, providing clean financial data via API or Excel. While there is a data-cleaning enabling-AI angle, the exclusive focus on hedge-fund and investment-firm buyers makes this a vertical intelligence product for capital markets."
+  },
+  {
+    "slug": "sift",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Fraud, Identity & Financial Compliance",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Sift is the leader in Digital Trust & Safety, providing fraud detection and risk management solutions for digital businesses and financial services companies. The fraud detection and trust/safety domain with financial compliance requirements places it clearly in Fraud, Identity & Financial Compliance."
+  },
+  {
+    "slug": "siftly",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Siftly helps brands measure, improve, and scale their visibility inside AI assistants like ChatGPT — effectively generative engine optimization (GEO) for marketing. The brand discoverability and growth function for marketing teams places it in Marketing, Advertising & Growth."
+  },
+  {
+    "slug": "sigmamind-ai",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Voice & Speech Infrastructure",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Revenue > Customer Support & Success",
+    "rationale": "SigmaMind AI is a platform for building voice AI agents purpose-built for contact centers, selling to developers and businesses that need to construct voice-based call-center agents. The platform/infrastructure nature for building voice products places it in Voice & Speech Infrastructure, though the contact-center application gives it a customer support adjacent."
+  },
+  {
+    "slug": "sigmanticai",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Materials & Scientific Engineering",
+    "confidence": 0.80,
+    "adjacent": "Horizontal Work > Software Engineering & IT > Coding, Build & Documentation",
+    "rationale": "SigmanticAI is the Cursor for chip design — an AI-native hardware development assistant that automates RTL design to deliver silicon-ready chip designs. Chip design is a highly specialized semiconductor engineering domain that fits Materials & Scientific Engineering in the vertical industrial taxonomy."
+  },
+  {
+    "slug": "signadot",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Software Engineering & IT > Testing, Quality & App Security",
+    "rationale": "Signadot provides scalable validation infrastructure for AI agents — a Kubernetes-native platform that lets AI coding agents verify code changes at scale in production-like environments. The AI-production validation and reliability function places it in the Deploy & Control enabling layer."
+  },
+  {
+    "slug": "sigopt",
+    "l1": "Enabling AI",
+    "l2": "Models & Training",
+    "l3": "Training, Fine-tuning & Optimization",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "SigOpt is an Optimization-as-a-Service platform that tunes AI research pipelines and model hyperparameters, serving data scientists and ML teams who need to optimize their training workflows. The hyperparameter optimization and training-pipeline tuning focus is a clear Training, Fine-tuning & Optimization product."
+  },
+  {
+    "slug": "sila",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Sila is the agent-native messaging platform that defines standards for how companies work in the agentic era, providing the communication infrastructure layer for AI agents to interact with enterprise systems. The agent orchestration and messaging protocol positioning places it firmly in Agent Frameworks & Orchestration."
+  },
+  {
+    "slug": "silimate",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Materials & Scientific Engineering",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Silimate builds AI-native tools and agent-driven workflows for frontend chip design, helping Fortune 500 semiconductor teams accelerate RTL design and debugging. The semiconductor engineering domain and chip-design specificity are classic Materials & Scientific Engineering vertical applications."
+  },
+  {
+    "slug": "silkchart",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "SilkChart analyzes sales calls, measures playbook execution quality, and surfaces coaching insights proactively to help sales teams win more deals. The sales coaching and playbook-execution analytics function is applicable across industries and targets sales leaders."
+  },
+  {
+    "slug": "silmaril",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "AI Security, Safety & Governance",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Silmaril is the first self-improving security system for AI agents, understanding application context to protect agentic systems from attack and misuse. The AI-native security and agent protection mission is a canonical AI Security, Safety & Governance product in the enabling layer."
+  },
+  {
+    "slug": "silogy",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Materials & Scientific Engineering",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Silogy is an AI-powered test and debug platform for chip developers, enabling simulation and debugging of chip designs — a highly specialized semiconductor engineering workflow. The chip-design domain specificity and semiconductor buyer confirm the Materials & Scientific Engineering vertical classification."
+  },
+  {
+    "slug": "silurian",
+    "l1": "Enabling AI",
+    "l2": "Models & Training",
+    "l3": "Foundation & Domain Models",
+    "confidence": 0.70,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Energy, Climate & Utilities",
+    "rationale": "Silurian builds foundation models for simulating Earth, starting with weather — the model itself is the primary commercial product, accessed for climate and weather prediction use cases. As a domain-native model provider whose model is the core product, it fits Foundation & Domain Models, though the Earth-simulation application strongly overlaps with energy and climate intelligence."
+  },
+  {
+    "slug": "sim",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Sim is an open-source platform for building and deploying AI agent workflows, used by 70,000+ developers to construct and run agent-based systems. The developer-facing agent workflow orchestration platform is a canonical Agent Frameworks & Orchestration product."
+  },
+  {
+    "slug": "simantic",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.62,
+    "adjacent": "Enabling AI > Build & Orchestrate > Browser & Computer-Use Infrastructure",
+    "rationale": "Simantic modernizes embedded firmware development with hardware simulation designed for AI agents to test and validate firmware at scale. The simulation-based testing and validation function for AI systems in production is closest to Evaluation, Observability & FinOps, with a secondary connection to computer-use infrastructure."
+  },
+  {
+    "slug": "simbie-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Simbie AI's tagline 'We get patients to their next appointment' indicates a patient scheduling and appointment-access automation product for healthcare providers. Patient access and scheduling automation is a core Administration, RCM & Patient Access function in healthcare delivery."
+  },
+  {
+    "slug": "simcare",
+    "l1": "Vertical Intelligence",
+    "l2": "Education & Training",
+    "l3": "Workforce & Skills Training",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "SimCare provides AI avatars for training clinical skills in healthcare and behavioral health, serving employers and institutions that need to scale professional clinical training programs. The clinical skills training and simulation for healthcare professionals is employer-led workforce development."
+  },
+  {
+    "slug": "simple-ai",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.78,
+    "adjacent": "Enabling AI > Build & Orchestrate > Voice & Speech Infrastructure",
+    "rationale": "Simple AI builds AI voice agents that sell — knowing every product SKU and engaging customers through voice to drive revenue. The sales-automation application for commercial teams places it in Sales & Prospecting, though the voice technology platform angle gives it an enabling AI adjacent."
+  },
+  {
+    "slug": "simplex",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Simplex builds AI agents to handle provider enrollment with payors end-to-end — a healthcare-specific administrative workflow involving credentialing and payer contracting. Provider enrollment is a core Revenue Cycle Management and administrative function in healthcare delivery."
+  },
+  {
+    "slug": "simplify",
+    "l1": "Personal AI",
+    "l2": "Learn & Advance",
+    "l3": "Learning, Tutoring & Career",
+    "confidence": 0.80,
+    "adjacent": "Horizontal Work > Business Operations > HR, Recruiting & Workforce",
+    "rationale": "Simplify helps a billion people build their dream career with AI-enabled job-search infrastructure, targeting individual job seekers rather than employer recruiting teams. The direct consumer career benefit and billion-person scale aspiration position it as a Personal AI product for learning and career advancement."
+  },
+  {
+    "slug": "simplylisted",
+    "l1": "Personal AI",
+    "l2": "Manage Life",
+    "l3": "Personal Finance, Shopping & Home",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "SimplyListed makes it easy for individuals to sell their stuff by taking a photo, serving individual consumers with a personal resale assistant. The peer-to-peer consumer resale use case is a personal life management task in the shopping and home management domain."
+  }
+]

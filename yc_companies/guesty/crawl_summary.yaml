@@ -1,0 +1,58 @@
+slug: guesty
+name: Guesty
+website: http://www.guesty.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://www.guesty.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.guesty.com/features/enterprise-management-hub/
+    route: /features/enterprise-management-hub/
+    file: features/enterprise-management-hub.md
+    status: success
+    images_saved: 0
+  - url: https://www.guesty.com/features/payment-solutions/
+    route: /features/payment-solutions/
+    file: features/payment-solutions.md
+    status: success
+    images_saved: 0
+  - url: https://www.guesty.com/features/guesty-priceoptimizer/
+    route: /features/guesty-priceoptimizer/
+    file: features/guesty-priceoptimizer.md
+    status: success
+    images_saved: 0
+  - url: https://www.guesty.com/features/ai-for-short-term-rentals/
+    route: /features/ai-for-short-term-rentals/
+    file: features/ai-for-short-term-rentals.md
+    status: success
+    images_saved: 0
+  - url: https://www.guesty.com/features/unified-inbox/
+    route: /features/unified-inbox/
+    file: features/unified-inbox.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.guesty.com/images/testimonial-shape-1-border.svg
+    file: 01_testimonial-shape-1-border.svg
+  - url: https://www.guesty.com/images/testimonial-shape-2-border.svg
+    file: 02_testimonial-shape-2-border.svg
+  - url: https://www.guesty.com/images/testimonial-shape-2-border.svg
+    file: 03_testimonial-shape-2-border.svg
+  - url: https://www.guesty.com/images/testimonial-shape-3-border.svg
+    file: 04_testimonial-shape-3-border.svg
+  - url: https://www.guesty.com/images/testimonial-shape-4-border.svg
+    file: 05_testimonial-shape-4-border.svg
+  - url: https://cms-cdn.guesty.com/wp-content/uploads/2026/03/g2-46.svg
+    file: 06_g2-46.svg
+  - url: https://cms-cdn.guesty.com/wp-content/uploads/2026/03/trustpilot-45.svg
+    file: 07_trustpilot-45.svg
+  - url: https://cms-cdn.guesty.com/wp-content/uploads/2025/11/pr-02.svg
+    file: 08_pr-02.svg

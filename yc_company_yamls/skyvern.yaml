@@ -1,0 +1,99 @@
+slug: skyvern
+name: Skyvern
+url: https://www.ycombinator.com/companies/skyvern
+tagline: Open Source AI Agent to automate browser workflows via an API
+description: "Skyvern helps companies automate browser based workflows using LLMs and Computer Vision, fully automating manual workflows and replacing brittle or unreliable scripts.\r\n\r\nExamples include:\r\n1. Automating materials procurement from commerce websites\r\n2. Completing complex multi-step workflows (ie getting an insurance quote from Geico.com)\r\n3. Automatically logging into portals and downloading invoices\r\n4. Navigating legacy content systems to do data extraction or data entry"
+batch: S23
+batch_name: Summer 2023
+status: Active
+year_founded: 2023
+team_size: 10
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Artificial Intelligence
+  - Robotic Process Automation
+  - Workflow Automation
+  - Open Source
+  - API
+market_industries:
+  primary: AI
+  secondary: null
+  segment:
+    l1: Enabling AI
+    l2: Build & Orchestrate
+    l3: Browser & Computer-Use Infrastructure
+    confidence: 0.92
+    adjacent: Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration
+    rationale: Skyvern is an open-source API for automating browser-based workflows using LLMs and Computer Vision — canonical browser/computer-use infrastructure sold to developers building automation workflows.
+tags: null
+links:
+  website: https://www.skyvern.com/
+  linkedin: https://www.linkedin.com/company/95726232
+  twitter: https://x.com/skyvernai
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Suchintan Singh
+    role: Founder
+    bio: |-
+      I'm the founder of Skyvern. We help companies automate complex workflows using AI agents and computer vision.
+
+      In the past, I've built the ML Platforms at both Faire and Gopuff, which generated over $100M of GMV across their two businesses, 
+
+      I also love bad jokes and puns, so if you have any or are in the need of any feel free to hit me up!
+    twitter: https://x.com/itssuchintan
+    linkedin: https://www.linkedin.com/in/suchintansingh/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/e6e042c66b8d37bbdbefedec94f3d36e11cbdfda.jpg
+  - name: Shuchang Zheng
+    role: Founder
+    bio: |-
+      I am the CTO and cofounder of Skyvern. For the past 5 years, I've been building developer and platform tools.
+
+      At Lyft, I built testing tools (simulation platform, load test framework, and end to end test framework) used by 1000+ engineers to boost dev productivity, ensure Lyft doesn't go down during peak events, and reduce infra cost.
+
+      At Patreon, I helped scale the payment and db infra to process 20M+ transactions per month and free 100+ engineers from the 3-day monthly code freeze 
+    twitter: null
+    linkedin: https://linkedin.com/in/shuchang-zheng-76784958
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ff5b3572753bb2ab538c8c114dbd6cad084790f6.jpg
+news: []
+launches:
+  - title: 'Rustwright: Rewrite of Playwright in rust that uses 70% less memory (and is 2.55x faster)'
+    url: https://www.ycombinator.com/launches/RXn-rustwright-rewrite-of-playwright-in-rust-that-uses-70-less-memory-and-is-2-55x-faster
+    date: null
+  - title: 'Skyvern: Asking AI to build scrapers should be easy right?'
+    url: https://www.ycombinator.com/launches/Odo-skyvern-asking-ai-to-build-scrapers-should-be-easy-right
+    date: null
+  - title: 📊 Web Bench - A new way to compare AI Browser Agents
+    url: https://www.ycombinator.com/launches/NdK-web-bench-a-new-way-to-compare-ai-browser-agents
+    date: null
+  - title: '🐉 Skyvern MCP Server: let agents control your browser'
+    url: https://www.ycombinator.com/launches/NDG-skyvern-mcp-server-let-agents-control-your-browser
+    date: null
+  - title: Skyvern 2.0 - State-of-the-art web navigation with 85.8% on WebVoyager Eval
+    url: https://www.ycombinator.com/launches/MbX-skyvern-2-0-state-of-the-art-web-navigation-with-85-8-on-webvoyager-eval
+    date: null
+  - title: '🐉 Skyvern''s Contact Form Agent: Automate contact form submissions with AI'
+    url: https://www.ycombinator.com/launches/MQI-skyvern-s-contact-form-agent-automate-contact-form-submissions-with-ai
+    date: null
+  - title: "🐉\_Skyvern Cloud - Open source AI Agent to automate browser based workflows"
+    url: https://www.ycombinator.com/launches/LEg-skyvern-cloud-open-source-ai-agent-to-automate-browser-based-workflows
+    date: null
+  - title: "🐉\_Skyvern - Automate Browser-based workflows with AI"
+    url: https://www.ycombinator.com/launches/KCf-skyvern-automate-browser-based-workflows-with-ai
+    date: null
+  - title: 🐉 Wyvern AI - Increase revenue in marketplaces with better product ranking
+    url: https://www.ycombinator.com/launches/IvI-wyvern-ai-increase-revenue-in-marketplaces-with-better-product-ranking
+    date: null
+job_postings_count: 3
+meta:
+  company_id: 28887
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/87d977bf0d4b7032c71830901e118beb0ca9946c.png
+  primary_group_partner:
+    id: 5628
+    full_name: Nicolas Dessaigne
+    avatar_thumb_url: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2827f95ab4f63f6fc0195211105d03de01ff1381.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAQC4NIECAOX6GUJ3K%2F20260809%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20260809T071027Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjELf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJHMEUCIAxi8A3RCXXUyPnzQq%2FuFMN0Gdto0Bem4tnS04GYFOS2AiEAnmWTseXRLkuwUMK7dM7fWvGyPg17RRVx%2BjUHCjQIK6wq7gMIgP%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgwwMDYyMDE4MTEwNzIiDMQax5mpsDSmZ8G0LCrCA6x%2FnG4y%2B4IgRTnUXxEfnUH8dOPuz4biKMXX%2FJAYWGDgMtN0lWX8GSUwsVj1QZEKcFydYKH%2F2YXInSR%2BDi04u1NKLRjw%2BEByAIj8X2FOjSeyySGKetJAoGqfMm6kaxLxfPUueKy8X672SuICh%2FZtx5J%2Bv1QoN5Szuq8D%2BiKjClSZ17839V6G2R9FunL%2BKfUkrHdKgPPnRvcKWIfyS%2FDa8h1A8ZgBar3s0yKF%2B29J7c8q%2B%2ByXpUT%2FEwdBt5nbDGIey9QNCtoVPfNBFAHcfclyUzKahtLdyp4RIsA%2Ba%2BknKVEEThylwLMTPjCpQAsbPp9Y%2BjP98Om2kZRCtM%2FqNO4RN9W%2BzWZ5eatc8R8DJFdOGx6vKpGezJ2WLOLR90ddEYoKdrvz64gtxtndRWEReDLLEH8OkF6lY84RLpe6srS3XCZviiFVaEvwe1IL75cy4xkzmiHBqvgEu3guFn1%2FNoNqhHLhh8oGk%2BeX%2B7L3cAfeoPYi%2FtHWpUFYvyQZPI6YwNB8Cu7MZ5sCwUijAe5YItCzUGCPGxYFTZClXB9R%2BbCxvrFvVbUomi2ZyeZ60glhIU%2B8%2B7Dcb3SdczX0T3lABezOc5CpujC4xuDTBjqlAYH1ZW400PSe1LGCChR%2Fi%2BNHsTzGuSsAnsvJ0xw9qHkE%2FcttgfkZKBjf9tk09VL%2FXcQiC62n%2B%2F8TND%2BgtjDTOiQicgHWZ1vHA52pP6aTxmk41w8JWsT4CzGoB6Ns%2BpPrVroCcA8KNyE1nPki%2FGIfc1Bh2NIQ4ACwtblSP4VsQYjRbhs%2FRSLcCKYa4ZZqowzRecUWLOxnbU%2FslB972k1CTfBpjCLddg%3D%3D&X-Amz-SignedHeaders=host&X-Amz-Signature=b1ae870d069df06f8827247229c0fbd1e70619595965eda8c5cd04e3d893f41f
+    url: https://www.ycombinator.com/people/nicolas-dessaigne
+  scraped_at: '2026-08-09'

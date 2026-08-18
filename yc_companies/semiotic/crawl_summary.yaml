@@ -1,0 +1,66 @@
+slug: semiotic
+name: Semiotic
+website: http://semiotic.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://semiotic.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.semiotic.com/#pricing
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.semiotic.com/auth?returnTo=/
+    route: /auth
+    file: auth.md
+    status: success
+    images_saved: 0
+  - url: https://semiotic.com/templates
+    route: /templates
+    file: templates.md
+    status: success
+    images_saved: 0
+  - url: https://semiotic.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.semiotic.com/auth
+    route: /auth
+    file: auth.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://vzbrljnjkmcpeelovpal.supabase.co/storage/v1/object/public/project-assets/a8d8b8f2-682b-4c60-9557-afddac09cb6c/pasted-1784866568103.png
+    file: 01_pasted-1784866568103.png
+  - url: >-
+      https://vzbrljnjkmcpeelovpal.supabase.co/storage/v1/object/public/project-assets/cf407ad7-0568-42c1-a242-9eecd67b4156/Semiotic-Logo-1784678070860.svg
+    file: 02_Semiotic-Logo-1784678070860.svg
+  - url: >-
+      https://vzbrljnjkmcpeelovpal.supabase.co/storage/v1/object/public/project-assets/cf407ad7-0568-42c1-a242-9eecd67b4156/Semiotic-Logo-1784678070860.svg
+    file: 03_Semiotic-Logo-1784678070860.svg
+  - url: >-
+      https://vzbrljnjkmcpeelovpal.supabase.co/storage/v1/object/public/project-assets/4fec65d3-faf2-469f-a78c-a2d36742bf54/Aside-1784914246291.png
+    file: 04_Aside-1784914246291.png
+  - url: >-
+      https://vzbrljnjkmcpeelovpal.supabase.co/storage/v1/object/public/project-assets/4fec65d3-faf2-469f-a78c-a2d36742bf54/Oura-Ring-1784919022500.png
+    file: 05_Oura-Ring-1784919022500.png
+  - url: >-
+      https://vzbrljnjkmcpeelovpal.supabase.co/storage/v1/object/public/project-assets/4fec65d3-faf2-469f-a78c-a2d36742bf54/Duna-1784914253766.png
+    file: 06_Duna-1784914253766.png
+  - url: >-
+      https://vzbrljnjkmcpeelovpal.supabase.co/storage/v1/object/public/project-assets/4fec65d3-faf2-469f-a78c-a2d36742bf54/Legora-1784914257328.png
+    file: 07_Legora-1784914257328.png
+  - url: >-
+      https://vzbrljnjkmcpeelovpal.supabase.co/storage/v1/object/public/project-assets/4fec65d3-faf2-469f-a78c-a2d36742bf54/Cursor-Hero-1784918893835.png
+    file: 08_Cursor-Hero-1784918893835.png

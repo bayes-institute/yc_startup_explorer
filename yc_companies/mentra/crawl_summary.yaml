@@ -1,0 +1,33 @@
+slug: mentra
+name: Mentra
+website: https://mentra.glass
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://mentra.glass
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+images:
+  - url: https://mentraglass.com/assets/mentra_hero_1.webp
+    file: 01_mentra_hero_1.webp
+  - url: https://mentraglass.com/assets/badges/google_play_badge.png
+    file: 02_google_play_badge.png
+  - url: https://mentraglass.com/assets/mentra_live_compare.webp
+    file: 03_mentra_live_compare.webp
+  - url: https://mentraglass.com/assets/meta_rayban_compare.png
+    file: 04_meta_rayban_compare.png
+  - url: https://mentraglass.com/assets/white_mentra_logo.svg
+    file: 05_white_mentra_logo.svg
+  - url: https://mentraglass.com/assets/white_mentra_logo.svg
+    file: 06_white_mentra_logo.svg
+  - url: https://mentraglass.com/assets/white_mentra_logo.svg
+    file: 07_white_mentra_logo.svg
+  - url: https://mentraglass.com/assets/mentra_logo.svg
+    file: 08_mentra_logo.svg

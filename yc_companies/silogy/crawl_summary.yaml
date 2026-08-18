@@ -1,0 +1,46 @@
+slug: silogy
+name: Silogy
+website: https://silogy.io
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 2
+skipped: null
+error: null
+pages:
+  - url: https://silogy.io
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://docs.silogy.io/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://silogy.io/accessibility
+    route: /accessibility
+    file: accessibility.md
+    status: success
+    images_saved: 0
+  - url: https://docs.silogy.io/setup
+    route: /setup
+    file: setup.md
+    status: success
+    images_saved: 1
+  - url: https://docs.silogy.io/configuration-reference
+    route: /configuration-reference
+    file: configuration-reference.md
+    status: success
+    images_saved: 0
+  - url: https://docs.silogy.io/model-reference
+    route: /model-reference
+    file: model-reference.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://docs.silogy.io/assets/images/viv-overview-1b95b3d88bb7d5b9b87328c970584b98.png
+    file: 01_viv-overview-1b95b3d88bb7d5b9b87328c.png
+  - url: https://docs.silogy.io/assets/images/openai-permissions-57c0ccc9ea68e2657ec679ec68bd17b2.png
+    file: 02_openai-permissions-57c0ccc9ea68e2657.png

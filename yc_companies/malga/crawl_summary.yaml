@@ -1,0 +1,42 @@
+slug: malga
+name: Malga
+website: https://malga.io/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://malga.io/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://malga.io/contato
+    route: /contato
+    file: contato.md
+    status: success
+    images_saved: 0
+  - url: https://malga.io/orquestracao-de-pagamentos
+    route: /orquestracao-de-pagamentos
+    file: orquestracao-de-pagamentos.md
+    status: success
+    images_saved: 0
+  - url: https://malga.io/infraestrutura-de-pagamentos-white-label
+    route: /infraestrutura-de-pagamentos-white-label
+    file: infraestrutura-de-pagamentos-white-label.md
+    status: success
+    images_saved: 0
+  - url: https://malga.io/processador-de-pagamentos-subadquirencia
+    route: /processador-de-pagamentos-subadquirencia
+    file: processador-de-pagamentos-subadquirencia.md
+    status: success
+    images_saved: 0
+  - url: https://docs.malga.io/documentations/type-tables/payment-methods-by-providers
+    route: /documentations/type-tables/payment-methods-by-providers
+    file: documentations/type-tables/payment-methods-by-providers.md
+    status: success
+    images_saved: 0
+images: []

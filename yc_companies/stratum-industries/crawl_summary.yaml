@@ -1,0 +1,27 @@
+slug: stratum-industries
+name: Stratum Industries
+website: https://stratumindustries.co/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 3
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://stratumindustries.co/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://stratumindustries.co/demo
+    route: /demo
+    file: demo.md
+    status: success
+    images_saved: 0
+  - url: https://stratumindustries.co/vision
+    route: /vision
+    file: vision.md
+    status: success
+    images_saved: 0
+images: []

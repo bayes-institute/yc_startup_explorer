@@ -1,0 +1,37 @@
+slug: patent-watch
+name: Patent Watch
+website: https://www.patentwatch.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 3
+pages_failed: 0
+images_downloaded: 5
+skipped: null
+error: null
+pages:
+  - url: https://www.patentwatch.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 3
+  - url: https://www.patentwatch.ai/news
+    route: /news
+    file: news.md
+    status: success
+    images_saved: 1
+  - url: https://www.patentwatch.ai/news/patentwatch-raises-2-8m-seed-round
+    route: /news/patentwatch-raises-2-8m-seed-round
+    file: news/patentwatch-raises-2-8m-seed-round.md
+    status: success
+    images_saved: 1
+images:
+  - url: https://www.patentwatch.ai/_app/immutable/assets/test-logo.DSR1lG8k.svg
+    file: 01_test-logo_DSR1lG8k.svg
+  - url: https://www.patentwatch.ai/_app/immutable/assets/test-logo.DSR1lG8k.svg
+    file: 02_test-logo_DSR1lG8k.svg
+  - url: https://www.patentwatch.ai/_app/immutable/assets/landing-wood-abstract.aLYmu6Zm.png
+    file: 03_landing-wood-abstract_aLYmu6Zm.png
+  - url: https://www.patentwatch.ai/images/news/patentwatch-raises-2-8m-seed-round.png
+    file: 04_patentwatch-raises-2-8m-seed-round.png
+  - url: https://www.patentwatch.ai/images/news/patentwatch-raises-2-8m-seed-round.png
+    file: 05_patentwatch-raises-2-8m-seed-round.png

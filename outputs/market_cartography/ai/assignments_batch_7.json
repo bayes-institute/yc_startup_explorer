@@ -1,0 +1,722 @@
+[
+  {
+    "slug": "cubic",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Testing, Quality & App Security",
+    "confidence": 0.90,
+    "adjacent": "Horizontal Work > Software Engineering & IT > Coding, Build & Documentation",
+    "rationale": "Cubic is an AI-powered code review platform that helps software teams manage the volume and quality of code review. Code review quality assurance maps squarely to the Testing, Quality & App Security segment."
+  },
+  {
+    "slug": "cuckoo-labs",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Meetings, Documents & Collaboration",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Revenue > Sales & Prospecting",
+    "rationale": "Cuckoo is a real-time AI translator used in Zoom and in-person meetings for sales, marketing, and support discussions, making it primarily a meeting-enhancement tool. The sales-meeting use case gives Sales & Prospecting plausibility, but the product is a general meeting translation layer."
+  },
+  {
+    "slug": "curacel",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Insurance Distribution & Operations",
+    "confidence": 0.72,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Administration, RCM & Patient Access",
+    "rationale": "Curacel builds AI-driven infrastructure to automate claims processing, fraud reduction, and operations for payors and TPAs, placing it squarely in insurance operations. The healthcare side (provider operations) creates plausibility for the adjacent segment."
+  },
+  {
+    "slug": "curebase",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Labs, Trials & Biomanufacturing",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Curebase is an eClinical platform for sponsors, CROs, and research sites to launch and manage clinical studies with AI-powered ePRO and eConsent tools, directly serving the clinical trial management market."
+  },
+  {
+    "slug": "customeros",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "CustomerOS uncovers high-fit leads by scoring pipeline against ICP profiles and identifying silently-engaged prospects, a core sales prospecting and lead intelligence workflow."
+  },
+  {
+    "slug": "cyberdesk",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Browser & Computer-Use Infrastructure",
+    "confidence": 0.88,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Cyberdesk is a self-learning computer use agent for developers to automate desktop workflows, sold to builders as infrastructure for computer-use automation — the canonical Browser & Computer-Use Infrastructure product."
+  },
+  {
+    "slug": "cyble",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Testing, Quality & App Security",
+    "confidence": 0.78,
+    "adjacent": "Enabling AI > Deploy & Control > AI Security, Safety & Governance",
+    "rationale": "Cyble is an AI-native cybersecurity platform providing detection, protection, and remediation across the digital attack surface, targeting enterprise security teams. It operates as an application-layer security product rather than an AI-system security tool."
+  },
+  {
+    "slug": "d-id",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Content, Design & Media Production",
+    "confidence": 0.68,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "D-ID enables creators and developers to generate realistic AI personas and video via platform and APIs, primarily serving content production use cases. The developer API angle gives Enabling AI plausibility, but the core value is media content generation."
+  },
+  {
+    "slug": "dabble",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Retail & E-commerce Operations",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Dabble is a virtual photo studio powered by CGI and computer vision for e-commerce product photography, directly serving retail merchandising and catalog operations."
+  },
+  {
+    "slug": "dagworks-inc",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.82,
+    "adjacent": "Enabling AI > Deploy & Control > Evaluation, Observability & FinOps",
+    "rationale": "DAGWorks provides open-source tools and services for building reliable AI agents and applications with an integrated development and observability experience, serving AI builders constructing agent systems."
+  },
+  {
+    "slug": "daily",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Voice & Speech Infrastructure",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Daily provides real-time voice, video, and AI SDKs and global infrastructure for developers building voice and video AI agents, making it a voice/multimodal infrastructure provider for builders."
+  },
+  {
+    "slug": "dailybot",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Meetings, Documents & Collaboration",
+    "confidence": 0.70,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Dailybot is a team coordination platform where people and AI agents work side-by-side on standups and work visibility, fitting best as a team communication and collaboration tool. The workflow automation dimension gives General Workflow plausibility."
+  },
+  {
+    "slug": "dalus",
+    "l1": "Vertical Intelligence",
+    "l2": "Public Sector",
+    "l3": "Defense, Aerospace & Public Safety",
+    "confidence": 0.70,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Materials & Scientific Engineering",
+    "rationale": "Dalus is AI-powered systems engineering software for modeling and validating complex systems in aerospace, defense, and robotics — markets that require domain-specific requirements tracing and mission-critical validation. The robotics/industrial angle creates adjacency."
+  },
+  {
+    "slug": "daqstra",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Materials & Scientific Engineering",
+    "confidence": 0.68,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Manufacturing, Quality & Maintenance",
+    "rationale": "Daqstra is an AI-native orchestration layer for physical R&D testing across aerospace, energy, and robotics, serving engineers managing test infrastructure for experimental and scientific engineering work. The manufacturing/maintenance process dimension gives that L3 plausibility."
+  },
+  {
+    "slug": "daridev",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Inference, Serving & MLOps",
+    "confidence": 0.75,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "dari.dev is a routing layer that trains custom models to maintain agent performance while minimizing token costs — fundamentally an inference optimization and cost management tool for AI systems in production."
+  },
+  {
+    "slug": "darkgrade",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.63,
+    "adjacent": "Enabling AI > Data & Context > Synthetic & Multimodal Data",
+    "rationale": "Darkgrade builds a protocol for LLMs to directly interface with image sensors — an enabling-layer connectivity primitive for developers building vision AI applications. The data/context dimension is adjacent since the protocol is about grounding LLMs in real-time sensor data."
+  },
+  {
+    "slug": "darmiyan",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Clinical Care, Diagnostics & Documentation",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Darmiyan provides novel quantitative virtual microscopy from MRI for early detection of Alzheimer's disease, a clear AI diagnostic tool for clinical medicine."
+  },
+  {
+    "slug": "darsel",
+    "l1": "Vertical Intelligence",
+    "l2": "Education & Training",
+    "l3": "Institutional Learning & Teaching",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Darsel is an AI-powered math education chatbot for K12 students in developing countries, delivered via SMS and messaging apps — a direct institutional learning supplement for resource-constrained schools."
+  },
+  {
+    "slug": "dart",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "General Workflow & Back Office",
+    "confidence": 0.80,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Meetings, Documents & Collaboration",
+    "rationale": "Dart is an AI-native project management tool enabling teams to chat with AI to create tasks, plan roadmaps, and generate reports — a cross-functional workflow automation product that does not fit a single business function."
+  },
+  {
+    "slug": "dartboard",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Logistics, Supply Chain & Fleet",
+    "confidence": 0.72,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Manufacturing, Quality & Maintenance",
+    "rationale": "Dartboard is an AI-native remote operations center for hardware fleets, pairing human operators with AI agents to diagnose and fix fleet issues — primarily a fleet management and operations product."
+  },
+  {
+    "slug": "dashblock",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Pipelines & Transformation",
+    "confidence": 0.72,
+    "adjacent": "Enabling AI > Build & Orchestrate > Browser & Computer-Use Infrastructure",
+    "rationale": "Dashblock turns any website into an API by collecting structured data programmatically, serving as web-based data extraction and pipeline infrastructure. The browser automation angle creates a plausible secondary classification."
+  },
+  {
+    "slug": "dashdive",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Dashdive attributes AI/LLM and cloud costs to customers, teams, and products at the endpoint level — a direct FinOps tool for AI systems in production."
+  },
+  {
+    "slug": "dashlabs-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.82,
+    "adjacent": "Vertical Intelligence > Life Sciences > Labs, Trials & Biomanufacturing",
+    "rationale": "Dashlabs.ai provides cashier, booking, instrument integration, and reporting software for diagnostic laboratories and clinics — administrative and operational software for healthcare delivery settings."
+  },
+  {
+    "slug": "dashworks",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Search, Research & Analytics",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Dashworks is an enterprise AI search and knowledge hub that unifies documents, messages, and tickets across company applications, a clear AI-powered enterprise search product."
+  },
+  {
+    "slug": "data-driven-bioscience",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Clinical Care, Diagnostics & Documentation",
+    "confidence": 0.80,
+    "adjacent": "Vertical Intelligence > Life Sciences > Drug Discovery & Biological R&D",
+    "rationale": "Data Driven Bioscience focuses on cancer diagnosis — making it 10x faster and cheaper — which maps to AI-driven clinical diagnostics. The bioscience framing gives Life Sciences adjacency."
+  },
+  {
+    "slug": "datacurve",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Acquisition & Labeling",
+    "confidence": 0.82,
+    "adjacent": "Enabling AI > Data & Context > Synthetic & Multimodal Data",
+    "rationale": "Datacurve generates expert-quality coding data at scale for fine-tuning LLMs — a human-expert data creation service that feeds model training pipelines, fitting the Data Acquisition & Labeling segment."
+  },
+  {
+    "slug": "datafold",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Pipelines & Transformation",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Datafold uses agentic AI to automate data engineering tasks including testing, code reviews, and data platform migrations — directly serving the data pipeline and transformation space for AI workloads."
+  },
+  {
+    "slug": "datafruit",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Meetings, Documents & Collaboration",
+    "confidence": 0.63,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Datafruit helps enterprise delivery teams capture conversations, structure project scope, and improve engagement profitability — primarily a document and knowledge capture tool for software implementation projects."
+  },
+  {
+    "slug": "dataglade",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Dataglade is a stock research platform that uses AI to generate financial analyses and models for public companies, eliminating manual review of filings — a direct investment research tool for the financial services industry."
+  },
+  {
+    "slug": "dataherald",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Dataherald provides an NL-to-SQL API that developers embed into their products to enable natural language data querying — a classic API component for AI-powered application builders."
+  },
+  {
+    "slug": "dataland",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Customer Support & Success",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Dataland is an applied AI lab delivering AI agents for customer support and complex operations, with proven multi-million ARR from support automation — a clear Customer Support & Success play."
+  },
+  {
+    "slug": "dataleap",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Enterprise Agents & AI Coworkers",
+    "confidence": 0.80,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Dataleap is an agentic operating system for the enterprise that enables business teams (sales, ops, HR) to automate knowledge work — a broad-purpose AI digital worker platform."
+  },
+  {
+    "slug": "datasaur",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Enterprise Agents & AI Coworkers",
+    "confidence": 0.65,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Datasaur currently builds and integrates private AI and agents for enterprise and government organizations, positioning itself as an enterprise AI deployment partner. The earlier data annotation platform gives Enabling AI plausibility."
+  },
+  {
+    "slug": "datasuite",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Acquisition & Labeling",
+    "confidence": 0.82,
+    "adjacent": "Enabling AI > Data & Context > Synthetic & Multimodal Data",
+    "rationale": "DataSuite provides dataset management for AI trainers with tools to collect and manage multi-terabyte multimedia datasets and train generative models, serving the data creation and curation layer for AI development."
+  },
+  {
+    "slug": "datoric",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Acquisition & Labeling",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Datoric provides security-first custom training data for voice models, robotics, and world models — managing full-pipeline data collection from contributor recruitment through quality control and rights management."
+  },
+  {
+    "slug": "datrics",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Datrics (HCP) automates healthcare insurance claims processing using generative AI — improving coding accuracy and reducing processing time, a direct revenue cycle management application."
+  },
+  {
+    "slug": "david-ai",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Synthetic & Multimodal Data",
+    "confidence": 0.80,
+    "adjacent": "Enabling AI > Data & Context > Data Acquisition & Labeling",
+    "rationale": "David AI provides data for audio AI — multimodal training data specifically for audio model development, fitting the synthetic and multimodal data segment. The data acquisition/labeling nature of audio data collection creates adjacency."
+  },
+  {
+    "slug": "dawn-industries",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Manufacturing, Quality & Maintenance",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Dawn Industries' VIM platform connects to PLCs, robots, CNC machines, and sensors to automatically diagnose and fix industrial automation cell faults — a predictive maintenance and quality control tool for factory operations."
+  },
+  {
+    "slug": "dayflow",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Meetings, Documents & Collaboration",
+    "confidence": 0.70,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Dayflow automatically generates detailed work logs for founders and engineers — a productivity and documentation tool that captures work activity. The cross-functional workflow angle gives General Workflow adjacency."
+  },
+  {
+    "slug": "dayjob",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Logistics, Supply Chain & Fleet",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Dayjob is an AI scheduling agent for short haul trucks that integrates with ERPs to continuously re-optimize routes in real time — a direct freight and fleet routing optimization product."
+  },
+  {
+    "slug": "deasy-labs",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Retrieval, Memory & Knowledge",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Data & Context > Data Pipelines & Transformation",
+    "rationale": "Deasy Labs provides metadata orchestration for AI workflows and RAG pipelines — creating and embedding high-quality metadata to improve retrieval and contextual grounding in AI systems."
+  },
+  {
+    "slug": "decawork",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "AI Security, Safety & Governance",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Software Engineering & IT > DevOps, SRE & IT Operations",
+    "rationale": "Decawork is an agent control plane for IT teams to deploy, govern, and maintain AI agents across the enterprise — a governance and policy enforcement layer specifically for AI agents."
+  },
+  {
+    "slug": "decipher-ai",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Testing, Quality & App Security",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Decipher AI generates E2E tests, maintains them as code ships, and catches bugs before customers do — a QA automation agent that maps directly to the Testing, Quality & App Security segment."
+  },
+  {
+    "slug": "decisional-ai",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Enterprise Agents & AI Coworkers",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Decisional AI builds self-healing automation agents that work with the apps businesses already use, described explicitly as 'AI Coworkers for Business Automation' — a clear Enterprise Agents & AI Coworkers product."
+  },
+  {
+    "slug": "decoda-health",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Decoda Health is an all-in-one EMR and practice management platform built for med spas, wellness clinics, and aesthetic practices — combining scheduling, charting, payments, and patient communication in a purpose-built clinical administrative system."
+  },
+  {
+    "slug": "decohere",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.70,
+    "adjacent": "Enabling AI > Compute & Silicon > Cloud, GPU & Distributed Compute",
+    "rationale": "Decohere builds product and infrastructure for real-time generative AI, enabling customers to iterate toward their creative vision without long GPU jobs. It primarily serves builders needing real-time AI generation capabilities."
+  },
+  {
+    "slug": "dedalus-labs",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.72,
+    "adjacent": "Enabling AI > Compute & Silicon > Cloud, GPU & Distributed Compute",
+    "rationale": "Dedalus Labs provides a persistent compute runtime for long-running stateful AI agents that never sleep — an agent execution environment fitting the Agent Frameworks & Orchestration category as a specialized agent runtime."
+  },
+  {
+    "slug": "deep-interactions",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Deep Interactions is a collaborative AI app builder for teams that ships working AI products — a low-to-no-code environment for creating AI-powered applications without building from the model layer."
+  },
+  {
+    "slug": "deep24",
+    "l1": "Personal AI",
+    "l2": "Assist & Discover",
+    "l3": "Personal Assistants & Search",
+    "confidence": 0.68,
+    "adjacent": "Personal AI > Health & Wellbeing > Personal Health, Fitness & Wellness",
+    "rationale": "Deep24 is an AI coach that syncs with personal data sources and builds life improvement plans — a broad personal AI assistant for daily life. The wellness coaching dimension gives Health & Wellbeing adjacency."
+  },
+  {
+    "slug": "deepaware-ai-robotics-center-of-silicon-valley",
+    "l1": "Embodied AI",
+    "l2": "Robotics Platforms",
+    "l3": "General Robotics & Enabling Hardware",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "DeepAware AI is a robotics marketplace for enterprises and researchers providing robots, parts, reinforcement learning environments, and teleoperation data collection — a robotics enabling hardware and platform company."
+  },
+  {
+    "slug": "deepgram",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Voice & Speech Infrastructure",
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Deepgram builds foundational AI for speech transcription and understanding via API — the archetypal voice/speech infrastructure company providing STT and audio understanding capabilities to developers."
+  },
+  {
+    "slug": "deepnight",
+    "l1": "Embodied AI",
+    "l2": "Defense & Space Autonomy",
+    "l3": "Defense, Aerospace & Space Systems",
+    "confidence": 0.60,
+    "adjacent": "Embodied AI > Robotics Platforms > General Robotics & Enabling Hardware",
+    "rationale": "Deepnight builds next-generation night vision devices with AI — physical AI-enhanced optical hardware most commonly associated with defense and military applications. The sensing hardware angle gives Robotics Platforms adjacency."
+  },
+  {
+    "slug": "deepnote",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.80,
+    "adjacent": "Enabling AI > Data & Context > Data Pipelines & Transformation",
+    "rationale": "Deepnote is a collaborative data science notebook platform for data scientists — a developer/data science tool for exploration and code-centric work. The data pipeline work done in notebooks gives Data Pipelines adjacency."
+  },
+  {
+    "slug": "deepsilicon",
+    "l1": "Enabling AI",
+    "l2": "Compute & Silicon",
+    "l3": "AI Accelerators & Semiconductors",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "deepsilicon provides software and hardware to run neural networks faster and cheaper — a hardware acceleration and silicon-level optimization company for AI workloads."
+  },
+  {
+    "slug": "deepsim-inc",
+    "l1": "Enabling AI",
+    "l2": "Compute & Silicon",
+    "l3": "AI Accelerators & Semiconductors",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "DeepSim builds an AI thermal physics simulator for AI chip design, validating with Intel — a silicon design tool that directly supports the AI chip design workflow, fitting the Accelerators & Semiconductors segment definition."
+  },
+  {
+    "slug": "deepsource",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Testing, Quality & App Security",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "DeepSource is a unified DevSecOps platform that automatically scans and fixes code for quality and security issues with Autofix™ AI — a direct code quality and application security tool."
+  },
+  {
+    "slug": "deeptrace",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "DevOps, SRE & IT Operations",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Deeptrace builds AI agents that investigate and resolve production alerts end-to-end, pinpointing root causes of incidents — a core SRE and on-call automation product."
+  },
+  {
+    "slug": "definite",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Definite enables finance teams to build back-office agents on a live unified model of their books by connecting ERP, ledger, payroll, and payments — a finance operations and accounting automation platform."
+  },
+  {
+    "slug": "degla-inc",
+    "l1": "Embodied AI",
+    "l2": "Autonomous Mobility",
+    "l3": "Vehicles, Drones & Navigation",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Degla converts natural language into multi-drone mission execution with fully autonomous drone swarms — an autonomous aerial vehicle and navigation autonomy system."
+  },
+  {
+    "slug": "degrees-of-freedom",
+    "l1": "Vertical Intelligence",
+    "l2": "Education & Training",
+    "l3": "Institutional Learning & Teaching",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Degrees of Freedom offers an affordable higher education alternative blending virtual, traditional, and VR learning with Ivy League professors — an AI-enabled institutional learning model."
+  },
+  {
+    "slug": "delfino-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Delfino AI automates the repetitive phone calls that provider offices make to payors — a direct administrative automation tool for healthcare revenue cycle and prior authorization workflows."
+  },
+  {
+    "slug": "delineate",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Labs, Trials & Biomanufacturing",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Delineate builds AI agents to design better clinical trials faster, processing existing trial research into specialized datasets — a direct clinical trial design and management tool for the life sciences industry."
+  },
+  {
+    "slug": "delt-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "delt.ai is a digital banking and payments platform for businesses in Latam with KYC-compliant onboarding and payment gateway integrations — a neobank serving the Latam business payments market."
+  },
+  {
+    "slug": "demodesk",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Demodesk provides AI-powered sales meeting software with call summarization, CRM automation, and personalized sales coaching — a direct sales enablement and coaching platform."
+  },
+  {
+    "slug": "demospace",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Pipelines & Transformation",
+    "confidence": 0.65,
+    "adjacent": "Enabling AI > Data & Context > Retrieval, Memory & Knowledge",
+    "rationale": "Demospace (operating as Fabra) focused on importing data from customer data warehouses — a data integration and ETL product for connecting enterprise data sources. Limited public information reduces confidence."
+  },
+  {
+    "slug": "dench-com",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.67,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Dench is an AI CRM with full-service deployment including data migration, schema configuration, and AI agent setup — primarily serving sales pipeline and customer relationship management workflows."
+  },
+  {
+    "slug": "denki",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Legal, Compliance & Risk",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Business Operations > Finance, Accounting & Procurement",
+    "rationale": "Denki is a full-stack AI financial audit firm that automates internal audit planning, testing, and documentation to comply with financial regulations — a compliance and audit automation product."
+  },
+  {
+    "slug": "denta",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Denta is a practice management platform that puts dental practices on autopilot, handling accounting, front desk operations, and insurance payment posting — dental administrative and practice operations software."
+  },
+  {
+    "slug": "deployparagon",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Manufacturing, Quality & Maintenance",
+    "confidence": 0.68,
+    "adjacent": "Horizontal Work > Revenue > Sales & Prospecting",
+    "rationale": "Paragon is an AI growth engine for industrial distributors and manufacturers, freeing up staff and growing revenue — it targets the industrial vertical specifically but has a sales/revenue automation angle that creates adjacency."
+  },
+  {
+    "slug": "derya",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Logistics, Supply Chain & Fleet",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Derya is an AI-native logistics office handling booking, coordination, and freight financing for startups through enterprises — a comprehensive logistics operations and supply chain outsourcing platform."
+  },
+  {
+    "slug": "design-arena",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.72,
+    "adjacent": "Enabling AI > Data & Context > Data Acquisition & Labeling",
+    "rationale": "Design Arena is the world's largest crowdsourced benchmark for AI-generated design — an evaluation and benchmarking platform for AI systems. The crowdsourced preference data collection gives Data Acquisition adjacency."
+  },
+  {
+    "slug": "designbase",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Content, Design & Media Production",
+    "confidence": 0.75,
+    "adjacent": "Horizontal Work > Software Engineering & IT > Coding, Build & Documentation",
+    "rationale": "Designbase is an interface design tool that produces designs immediately available as code — a design and development tool primarily serving the content creation and interface design workflow, with coding adjacency."
+  },
+  {
+    "slug": "dev-tools-ai",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Testing, Quality & App Security",
+    "confidence": 0.82,
+    "adjacent": "Enabling AI > Build & Orchestrate > Browser & Computer-Use Infrastructure",
+    "rationale": "Dev Tools AI powers web and mobile automation testing using LLMs and computer vision — a QA and test automation platform for software engineering teams."
+  },
+  {
+    "slug": "devfast",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "/dev/fast is an AI-native code forge for developers that reduces token costs and cuts mean time-in-review by 2x — a developer productivity and code development acceleration tool."
+  },
+  {
+    "slug": "dialect-2",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "General Workflow & Back Office",
+    "confidence": 0.80,
+    "adjacent": "Horizontal Work > Revenue > Sales & Prospecting",
+    "rationale": "Dialect automates response generation for forms, RFPs, and complex business communications using company internal knowledge — a cross-functional document response automation tool that spans sales (RFP) and general back-office workflows."
+  },
+  {
+    "slug": "dialogus",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Voice & Speech Infrastructure",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Dialogus builds voice agent infrastructure for enterprises — connecting phone systems, CRMs, databases, monitoring, and compliance specifically for production voice agent deployments, making it a pure voice infrastructure company."
+  },
+  {
+    "slug": "dialtone",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Business Operations > Enterprise Agents & AI Coworkers",
+    "rationale": "Dialtone connects agentic workflows to 100+ first-party data, action, and event connectors for enterprise tools — an agent orchestration and integration infrastructure layer for building enterprise AI workflows."
+  },
+  {
+    "slug": "diana",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Enterprise Agents & AI Coworkers",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Diana is a business-ready AI assistant embedded in Slack (the OpenClaw platform) designed to give employees an AI coworker — a direct enterprise AI coworker product."
+  },
+  {
+    "slug": "diffuse-bio",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Drug Discovery & Biological R&D",
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Diffuse Bio builds generative AI for protein design with the mission to engineer new and useful proteins — a direct drug discovery and biological R&D platform in the life sciences."
+  },
+  {
+    "slug": "diffusion-studio",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Content, Design & Media Production",
+    "confidence": 0.85,
+    "adjacent": "Personal AI > Create & Produce > Personal Creation & Productivity",
+    "rationale": "Diffusion Studio is a professional-grade browser-based video editor using WebCodecs and WebGPU — a professional content creation tool for media production. The individual creator use case gives Personal AI adjacency."
+  }
+]

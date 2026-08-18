@@ -1,0 +1,43 @@
+slug: flux-auto
+name: Flux Auto
+website: https://fluxauto.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 3
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://fluxauto.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://fluxauto.ai/index.html
+    route: /index.html
+    file: index.html.md
+    status: success
+    images_saved: 0
+  - url: https://fluxauto.ai/odin.html
+    route: /odin.html
+    file: odin.html.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://fluxauto.ai/images/factory.jpg
+    file: 01_factory.jpg
+  - url: https://fluxauto.ai/images/dc.jpg
+    file: 02_dc.jpg
+  - url: https://fluxauto.ai/images/tsv.png
+    file: 03_tsv.png
+  - url: https://fluxauto.ai/images/daimler.png
+    file: 04_daimler.png
+  - url: https://fluxauto.ai/images/daimler.png
+    file: 05_daimler.png
+  - url: https://fluxauto.ai/images/daimler.png
+    file: 06_daimler.png
+  - url: https://fluxauto.ai/images/daimler.png
+    file: 07_daimler.png
+  - url: https://fluxauto.ai/images/bajaj.png
+    file: 08_bajaj.png

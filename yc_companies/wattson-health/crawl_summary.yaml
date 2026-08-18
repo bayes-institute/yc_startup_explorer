@@ -1,0 +1,59 @@
+slug: wattson-health
+name: Wattson Health
+website: https://www.wattsonhealth.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.wattsonhealth.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.wattsonhealth.com/solutions/revenue-recovery
+    route: /solutions/revenue-recovery
+    file: solutions/revenue-recovery.md
+    status: success
+    images_saved: 0
+  - url: https://www.wattsonhealth.com/solutions/ai-patient-access
+    route: /solutions/ai-patient-access
+    file: solutions/ai-patient-access.md
+    status: success
+    images_saved: 0
+  - url: https://www.wattsonhealth.com/solutions/ai-patient-engagement
+    route: /solutions/ai-patient-engagement
+    file: solutions/ai-patient-engagement.md
+    status: success
+    images_saved: 0
+  - url: https://www.wattsonhealth.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.wattsonhealth.com/demo
+    route: /demo
+    file: demo.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://www.wattsonhealth.com/marketing/product-preview/revenue-recovery-value-proof-v6.png?dpl=dpl_4TnZ3TgQraHRrsF8kUgpWv8P8R1N
+    file: 01_revenue-recovery-value-proof-v6.png
+  - url: https://www.wattsonhealth.com/marketing/integrations/epic.svg?dpl=dpl_4TnZ3TgQraHRrsF8kUgpWv8P8R1N
+    file: 02_epic.svg
+  - url: https://www.wattsonhealth.com/marketing/integrations/slack.svg?dpl=dpl_4TnZ3TgQraHRrsF8kUgpWv8P8R1N
+    file: 03_slack.svg
+  - url: https://www.wattsonhealth.com/marketing/integrations/stripe.svg?dpl=dpl_4TnZ3TgQraHRrsF8kUgpWv8P8R1N
+    file: 04_stripe.svg
+  - url: https://www.wattsonhealth.com/marketing/integrations/autotask.svg?dpl=dpl_4TnZ3TgQraHRrsF8kUgpWv8P8R1N
+    file: 05_autotask.svg
+  - url: https://www.wattsonhealth.com/marketing/integrations/salesforce.svg?dpl=dpl_4TnZ3TgQraHRrsF8kUgpWv8P8R1N
+    file: 06_salesforce.svg
+  - url: https://www.wattsonhealth.com/marketing/integrations/pioneerrx.svg?dpl=dpl_4TnZ3TgQraHRrsF8kUgpWv8P8R1N
+    file: 07_pioneerrx.svg
+  - url: https://www.wattsonhealth.com/brand/wattson_robot.svg?dpl=dpl_4TnZ3TgQraHRrsF8kUgpWv8P8R1N
+    file: 08_wattson_robot.svg

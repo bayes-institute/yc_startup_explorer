@@ -1,0 +1,58 @@
+slug: crimson
+name: Crimson
+website: https://crimson.law
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://crimson.law
+    route: /
+    file: index.md
+    status: success
+    images_saved: 5
+  - url: https://www.crimson.law/#features
+    route: /
+    file: index.md
+    status: success
+    images_saved: 3
+  - url: https://www.crimson.law/case-studies
+    route: /case-studies
+    file: case-studies.md
+    status: success
+    images_saved: 0
+  - url: https://www.crimson.law/security
+    route: /security
+    file: security.md
+    status: success
+    images_saved: 0
+  - url: https://www.crimson.law/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.crimson.law/request-demo
+    route: /request-demo
+    file: request-demo.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.crimson.law/images/Duncan-Speller.png?dpl=dpl_EAAFQthmid5Y7xzVfjNUPSgWtr32
+    file: 01_Duncan-Speller.png
+  - url: https://www.crimson.law/images/maeve_hanna_3004637_2026x1520.jpg?dpl=dpl_EAAFQthmid5Y7xzVfjNUPSgWtr32
+    file: 02_maeve_hanna_3004637_2026x1520.jpg
+  - url: https://www.crimson.law/images/maeve_hanna_3004637_2026x1520.jpg?dpl=dpl_EAAFQthmid5Y7xzVfjNUPSgWtr32
+    file: 03_maeve_hanna_3004637_2026x1520.jpg
+  - url: https://www.crimson.law/images/hayley-anderson.jpg?dpl=dpl_EAAFQthmid5Y7xzVfjNUPSgWtr32
+    file: 05_hayley-anderson.jpg
+  - url: https://www.crimson.law/images/Chris-Charlesworth.png?dpl=dpl_EAAFQthmid5Y7xzVfjNUPSgWtr32
+    file: 06_Chris-Charlesworth.png
+  - url: https://www.crimson.law/images/Duncan-Speller.png?dpl=dpl_EAAFQthmid5Y7xzVfjNUPSgWtr32
+    file: 06_Duncan-Speller.png
+  - url: https://www.crimson.law/images/maeve_hanna_3004637_2026x1520.jpg?dpl=dpl_EAAFQthmid5Y7xzVfjNUPSgWtr32
+    file: 07_maeve_hanna_3004637_2026x1520.jpg
+  - url: https://www.crimson.law/images/maeve_hanna_3004637_2026x1520.jpg?dpl=dpl_EAAFQthmid5Y7xzVfjNUPSgWtr32
+    file: 08_maeve_hanna_3004637_2026x1520.jpg

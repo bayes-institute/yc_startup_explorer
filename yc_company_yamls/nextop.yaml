@@ -1,0 +1,51 @@
+slug: nextop
+name: Nextop
+url: https://www.ycombinator.com/companies/nextop
+tagline: Nextop optimizes the path between your app and backend. Client…
+description: |-
+  Nextop IO is a mobile content delivery network (CDN) that optimizes the path between mobile applications and back ends. It offers a client-side networking library that integrates with iOS and Android operating systems; network of proxies that speaks a custom protocol to optimize delivery times, throughput, and data and battery usage; and metrics to visually monitor and debug connection quality in its users’ applications.
+
+  Nextop IO was launched in 2014.
+batch: W15
+batch_name: Winter 2015
+status: Inactive
+year_founded: null
+team_size: 2
+location: null
+city: null
+country: null
+industries:
+  - Developer Tools
+  - DevOps
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: Cloud, Hosting & Deployment Infrastructure
+    confidence: 0.85
+    adjacent: Developer Platform & Infrastructure > APIs, Integration & Communication Infrastructure
+    rationale: Nextop is a mobile CDN that optimizes network paths between mobile apps and backends — network delivery infrastructure for developer teams building mobile applications.
+tags: null
+links:
+  website: http://nextop.io
+  linkedin: null
+  twitter: null
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/nextop-io
+  github: null
+founders:
+  - name: Brien Colwell
+    role: Founder/CEO
+    bio: 2023-present working on privacy and security. 2015-2022 Co-Founder and CTO HeadSpin (global device infrastructure); YC W15 Nextop; prior startup engineer and HCI researcher
+    twitter: null
+    linkedin: https://linkedin.com/in/briencolwell
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/431a02e9b689105c99cc058222677f4829f65bbf.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 819
+  small_logo_url: null
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

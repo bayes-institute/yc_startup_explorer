@@ -1,0 +1,22 @@
+# CrediBook Career
+
+**URL:** https://credibook.com/career
+**Description:** Sail with us. We’re on a voyage to establish a digital ecosystem in the Indonesian economic seas.
+
+---
+
+## Sailing Through Unlimited Possibilities
+
+We’re on a voyage to establish a digital ecosystem in the Indonesian economic seas
+
+#### What We Do
+
+We do some things for the sea that is the Indonesian economy.
+
+#### Who We Are
+
+A bunch of sailors who know their part to keep the ship running.
+
+#### Inside Our Ship
+
+Our ship stood tall with our CrediValues.

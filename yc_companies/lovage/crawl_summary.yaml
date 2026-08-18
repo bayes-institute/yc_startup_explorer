@@ -1,0 +1,29 @@
+slug: lovage
+name: Lovage
+website: https://getlovage.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 3
+pages_failed: 0
+images_downloaded: 1
+skipped: null
+error: null
+pages:
+  - url: https://getlovage.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.getlovage.com/#pricing
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://app.getlovage.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+images:
+  - url: https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg
+    file: 01_download-on-the-app-store.svg

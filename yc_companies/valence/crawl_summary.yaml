@@ -1,0 +1,21 @@
+slug: valence
+name: Valence
+website: https://valence.trade
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 0
+images_downloaded: 2
+skipped: null
+error: null
+pages:
+  - url: https://valence.trade
+    route: /
+    file: index.md
+    status: success
+    images_saved: 2
+images:
+  - url: https://valence.trade/polymarket-logo.svg
+    file: 01_polymarket-logo.svg
+  - url: https://valence.trade/yc-logo.svg
+    file: 02_yc-logo.svg

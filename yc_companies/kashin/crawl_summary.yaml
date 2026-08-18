@@ -1,0 +1,58 @@
+slug: kashin
+name: Kashin
+website: https://kashin.app/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 4
+pages_failed: 2
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://kashin.app/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://kashin.app/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://kashin.app/nosotros
+    route: /nosotros
+    file: nosotros.md
+    status: success
+    images_saved: 0
+  - url: https://kashin.app/centro-de-asistencia
+    route: /centro-de-asistencia
+    file: centro-de-asistencia.md
+    status: success
+    images_saved: 0
+  - url: https://kashin.app/billetera-faq
+    status: failed
+    error: |-
+      page.evaluate: TypeError: Cannot read properties of undefined (reading 'trim')
+          at eval (eval at 
+  - url: https://kashin.app/preguntas-frecuentes
+    status: failed
+    error: |-
+      page.evaluate: TypeError: Cannot read properties of undefined (reading 'trim')
+          at eval (eval at 
+images:
+  - url: https://kashin.app/_next/static/media/Financial.0d7be6f5.svg
+    file: 01_Financial_0d7be6f5.svg
+  - url: https://kashin.app/_next/static/media/Rapidos.994808eb.svg
+    file: 02_Rapidos_994808eb.svg
+  - url: https://kashin.app/_next/static/media/Seguros.24a7a41f.svg
+    file: 03_Seguros_24a7a41f.svg
+  - url: https://kashin.app/_next/static/media/Monto.563f4c66.svg
+    file: 04_Monto_563f4c66.svg
+  - url: https://kashin.app/_next/static/media/referidos.50438a85.svg
+    file: 05_referidos_50438a85.svg
+  - url: https://kashin.app/_next/static/media/prestamos-escalera.33f4513e.svg
+    file: 06_prestamos-escalera_33f4513e.svg
+  - url: https://kashin.app/_next/static/media/intereses.ab94d92d.svg
+    file: 07_intereses_ab94d92d.svg
+  - url: https://kashin.app/_next/static/media/kashin-logo.357dc2e6.svg
+    file: 08_kashin-logo_357dc2e6.svg

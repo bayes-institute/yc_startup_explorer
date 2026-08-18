@@ -1,0 +1,50 @@
+slug: atlia
+name: Atlia
+website: https://www.atlia.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 4
+skipped: null
+error: null
+pages:
+  - url: https://www.atlia.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 4
+  - url: https://www.atlia.com/about/
+    route: /about/
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.atlia.com/blog/
+    route: /blog/
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://www.atlia.com/airbnb-property-management-fort-lauderdale/
+    route: /airbnb-property-management-fort-lauderdale/
+    file: airbnb-property-management-fort-lauderdale.md
+    status: success
+    images_saved: 0
+  - url: https://www.atlia.com/about/?market=fort-lauderdale
+    route: /about/
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.atlia.com/airbnb-property-management-san-diego/
+    route: /airbnb-property-management-san-diego/
+    file: airbnb-property-management-san-diego.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.atlia.com/atlia-closing-hotel.png
+    file: 01_atlia-closing-hotel.png
+  - url: https://www.atlia.com/property-cards/local-operator.webp
+    file: 02_local-operator.webp
+  - url: https://www.atlia.com/property-cards/owner-control.webp
+    file: 03_owner-control.webp
+  - url: https://www.atlia.com/property-cards/property-memory.webp
+    file: 04_property-memory.webp

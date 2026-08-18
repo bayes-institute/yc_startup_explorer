@@ -1,0 +1,76 @@
+slug: ezdubs
+name: EzDubs
+url: https://www.ycombinator.com/companies/ezdubs
+tagline: Real-time speech translation
+description: "EzDubs is a real-time speech translator. Our proprietary models translate speech without waiting for complete sentences, clone voices on the fly (without enrollments), and even replicate emotions in the translated language. \r\n\r\nOur iOS and Android apps translate live phone calls, automatically dub voice messages, and auto-translate text conversations so that you can communicate seamlessly across languages, with your voice and emotions. Thousands of users use EzDubs to communicate with friends and family who speak different languages, manage offshore teams, and even have relationships across languages. \r\n\r\nVisit https://ezdubs.ai to download our app and try a live demo of our real-time speech translator, or reach out to explore how EzDubs can integrate with your communication stack to enable live multilingual conversations. "
+batch: W23
+batch_name: Winter 2023
+status: Acquired
+year_founded: 2022
+team_size: 6
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Generative AI
+  - API
+  - Telecommunications
+  - AI
+market_industries:
+  primary: AI
+  secondary: Telecommunications
+  segment:
+    l1: Personal AI
+    l2: Assist & Discover
+    l3: Personal Assistants & Search
+    confidence: 0.65
+    adjacent: Enabling AI > Build & Orchestrate > Voice & Speech Infrastructure
+    rationale: EzDubs is a consumer iOS/Android app for real-time speech translation of live phone calls and voice messages, with thousands of personal users communicating with friends and family across languages. The product is consumer-facing personal utility, though the underlying voice/translation models also have infrastructure potential.
+tags: null
+links:
+  website: http://www.ezdubs.ai
+  linkedin: null
+  twitter: https://twitter.com/ezdubs_bot/with_replies
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Padmanabhan (Paddy) Krishnamurthy
+    role: Founder
+    bio: 'Building EzDubs: real-time speech translation. Acquired by Cisco in 2025. '
+    twitter: https://twitter.com/PadmanabhanKri
+    linkedin: https://www.linkedin.com/in/padmanabhan-krishnamurthy/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/b1a6940c243f3d753933284df7911f0f7416e233.jpg
+  - name: Amrutavarsh Kinagi
+    role: Founder
+    bio: ML researcher and co-founder of EzDubs, building real-time speech translation for live, expressive conversations. Holds an MSCS degree from Columbia (Speech AI researcher) and a BS from HKUST in CS + Math. Previously co-founded Helen AI, an award-winning lip-reading tool for the hearing impaired (HKUST President’s Cup, IET YPEC, Runner-up Dyson Award Hong Kong). Led HKUST robotics work on autonomous systems (Runner-up, ROBO-ONE Japan; 1st Class Award, NXP Cup 2018).
+    twitter: https://twitter.com/amrutavarsh
+    linkedin: https://www.linkedin.com/in/amrutavarsh-kinagi/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/dd6dc4f4fcdc883a1cd99455a1481125b712f84a.jpg
+news:
+  - title: Cisco acquires translation startup EzDubs | TechCrunch
+    url: https://techcrunch.com/2025/11/17/cisco-acquires-translation-startup-ezdubs/
+    date: Nov 17, 2025
+  - title: YC-backed EzDubs is chasing consumer market for translation
+    url: https://techcrunch.com/2024/12/11/yc-backed-ezdubs-is-chasing-consumer-market-for-trasnaltion/
+    date: Dec 11, 2024
+  - title: El català s’incorpora a EzDubs - exterior
+    url: https://exterior.cat/noticies/el-catala-sincorpora-a-ezdubs/
+    date: Mar 03, 2023
+  - title: 'El català s’incorpora a EzDubs, una aplicació web de doblatge automàtic simultani i en diferit | Notícies de Plataforma per la Llengua | Plataforma per la Llengua '
+    url: https://www.plataforma-llengua.cat/que-fem/noticies/5723/el-catala-sincorpora-a-ezdubs-una-aplicacio-web-de-doblatge-automatic-simultani-i-en-diferit
+    date: Mar 01, 2023
+launches:
+  - title: EzDubs - Real-time AI dubbing with voice preservation
+    url: https://www.ycombinator.com/launches/HoW-ezdubs-real-time-ai-dubbing-with-voice-preservation
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 27883
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/f522d127247f205dc3f18f39bd1ca96301cbefe9.png
+  primary_group_partner:
+    id: 28441
+    full_name: Jared Friedman
+    avatar_thumb_url: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/72ea194512fa6b6cbd5979e7e4e1e209513aa311.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAQC4NIECAI4HOD357%2F20260809%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20260809T070739Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjELf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJHMEUCIQCSrTZHRUTuOJAFpSKZETQm7Ut%2BlFHjZUjNtlQSre6HrwIgazQhcMExRBuWk%2FBcgfUyLS6aiiDp4KqzgMjCEjS%2FM4Uq7gMIgP%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgwwMDYyMDE4MTEwNzIiDKrOWmDJF8VAvk3EGCrCAzr2suDp86ntqD14oklqBM7v6Ph8QQlN17RARlEETwLw6KgfRGOKJpYfG7F7Qr%2Fp2tCcGAFxicvzk6sFJT2OvRDhIyV4MqT3ZlVlcusYVhymNeVuz8PPwJ6LVpHe8JDF1v2uzocVWPnt%2FQ8KXv8w5mUunatmIUbSiPVJ%2BJgev4r7Mn%2FfJvk1Z7NyfWkWQ1TO%2FShQQ6lFVBm867fuqBPhIkif66gU4P3GS1k%2FxqnVIlC%2BYptkSJMt2AkZOUVZSjgehgpOCNNA7nTalPP7iYXfl8lpWZ26ONpnDMbtya1g1%2FNsFMoP%2Fthrd7ZkfGoKFOgWFUPN1qVrJr9Axy%2F36SIqR3gZBIdA2mxfXQ27SxPnsiHvBdCr4Uht9doRsU61rUjiFzLWRTAMFDpNCXfhdAXZf6JA7AroUyiSzcxnXXIL9PfNgstXYBrdV1%2FXtdyFUe%2FdhBrmbctTBrW2BV9odi4f8G9pV%2B4pTWzsg2Rrq7XAElU%2BKKOIpYiUkNis76Pzn4ymr165o1TNX33dq60LacRPQKp5UnSibwyPL%2BYWvkXSfbgOqA3j5Pgzg9v3m%2F6Gxe%2BckMVEOOKB1t15JeeaFEyu2cFgMDC3xuDTBjqlAa4Gmub%2BVm3gqjbrb5FbuvCzrLVkgmdWUeT3%2BO0csVC%2Bk6wycjPSPObaTetK7%2FwtGtNSxsJgMxcXxJ9wfckQ1zWlPDRO1BhBAtYKmtMMX76ZoQVL50OlUKiRgqS4x2Jev8yO%2B20VdbGwSgZACH%2Fnu%2BBsdd3oawGKiPNMhmuhnUcP8QYn4iSlhMOJDQ0MmvC6rezex63ESPbqshv%2FvJLxByp%2F1Ks2Ig%3D%3D&X-Amz-SignedHeaders=host&X-Amz-Signature=8c14c15c56a7250050634e543d2395e7dce818f40c29bbc104747518b1650a04
+    url: https://www.ycombinator.com/people/jared-friedman
+  scraped_at: '2026-08-09'

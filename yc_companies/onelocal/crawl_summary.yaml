@@ -1,0 +1,42 @@
+slug: onelocal
+name: OneLocal
+website: https://onelocal.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://onelocal.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.onelocal.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.onelocal.com/how-it-works
+    route: /how-it-works
+    file: how-it-works.md
+    status: success
+    images_saved: 0
+  - url: https://www.onelocal.com/integrations
+    route: /integrations
+    file: integrations.md
+    status: success
+    images_saved: 0
+  - url: https://www.onelocal.com/resources#case-studies
+    route: /resources
+    file: resources.md
+    status: success
+    images_saved: 0
+  - url: https://www.onelocal.com/resources/case-studies/vtina-case-study
+    route: /resources/case-studies/vtina-case-study
+    file: resources/case-studies/vtina-case-study.md
+    status: success
+    images_saved: 0
+images: []

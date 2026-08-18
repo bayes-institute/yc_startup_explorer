@@ -1,0 +1,42 @@
+slug: courier
+name: Courier
+website: https://www.courier.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.courier.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.courier.com/platform/journeys-customer-engagement-platform
+    route: /platform/journeys-customer-engagement-platform
+    file: platform/journeys-customer-engagement-platform.md
+    status: success
+    images_saved: 0
+  - url: https://www.courier.com/use-cases/twilio
+    route: /use-cases/twilio
+    file: use-cases/twilio.md
+    status: success
+    images_saved: 0
+  - url: https://www.courier.com/use-cases/trusted-health-workforce-management
+    route: /use-cases/trusted-health-workforce-management
+    file: use-cases/trusted-health-workforce-management.md
+    status: success
+    images_saved: 0
+  - url: https://www.courier.com/use-cases/nav-banking-notifications-fintech
+    route: /use-cases/nav-banking-notifications-fintech
+    file: use-cases/nav-banking-notifications-fintech.md
+    status: success
+    images_saved: 0
+  - url: https://www.courier.com/solutions/customer-journeys
+    route: /solutions/customer-journeys
+    file: solutions/customer-journeys.md
+    status: success
+    images_saved: 0
+images: []

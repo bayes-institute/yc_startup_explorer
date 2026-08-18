@@ -1,0 +1,206 @@
+{
+  "industry": "Professional Services",
+  "slug": "professional_services",
+  "company_count": 179,
+  "depth": "L1/L2",
+  "primary_axis": "The functional business domain being served — HR/People, Sales/Revenue, Legal/Compliance, or Finance/Back-Office — which determines the buyer persona, regulatory environment, data moat, and competitive set.",
+  "candidate_axes": [
+    {
+      "axis": "Functional Business Domain",
+      "structure": "Four distinct domains: HR & People Operations, Sales & Revenue Operations, Legal & Compliance Technology, Business Finance & Administration. Each maps to a different C-suite buyer (CHRO, CRO/CMO, GC, CFO).",
+      "why_works": "Companies within a domain share the same buyer, the same workflow context, and directly competitive products. Payroll companies never compete with ad-tech companies. Regulatory requirements differ sharply (HIPAA for HR health data, securities law for equity management, advertising regulations for ad-tech). This axis explains ~95% of real competitive boundaries.",
+      "why_fails": "Some companies span domains (Rippling covers HR + IT + Finance; Firstbase.io covers incorporation + accounting; Common Paper sits at the Sales/Legal boundary), requiring judgment calls on primary classification."
+    },
+    {
+      "axis": "Infrastructure vs. Application Layer",
+      "structure": "Infrastructure: API/data plumbing for other software (Kombo unified HR API, Vessel GTM integration platform, Chert iMessage infra, Mailwarm email deliverability). Application: end-user workflows (most of the corpus).",
+      "why_works": "Infrastructure players have developer buyers, usage-based pricing, and network-effect moats that differ fundamentally from SaaS applications.",
+      "why_fails": "Only ~5% of the corpus is true infrastructure; this axis leaves 170 companies in one undifferentiated bucket and cannot drive the primary segmentation."
+    },
+    {
+      "axis": "Buyer Company Stage (Startup / SMB / Enterprise)",
+      "structure": "Startup-focused: Clerky, Pulley, Dover, Firstbase.io. SMB-focused: Contalink, BrioHR, malibou, OneLocal, Runa. Enterprise-focused: Lattice, Lever, SimpleLegal, Optimizely.",
+      "why_works": "Drives real differences in sales motion, pricing, product complexity, and competitive dynamics.",
+      "why_fails": "Most companies serve multiple stages or migrate upmarket over time; the axis is a secondary attribute within domains, not the primary competitive divider."
+    },
+    {
+      "axis": "Workflow Stage (Acquire / Operate / Comply / Analyse)",
+      "structure": "Acquisition stage (hiring, customer acquisition, company formation), Operations stage (payroll, campaign execution, contract management), Compliance stage (immigration, legal risk, advertising privacy), Analytics stage (people analytics, marketing attribution, market research).",
+      "why_works": "Captures temporal position in the business process and identifies adjacent expansion paths.",
+      "why_fails": "Stage is cross-functional — a 'compliance' node would contain both HR immigration tools and legal risk software with no shared buyer; the axis conflates unrelated competitive markets."
+    },
+    {
+      "axis": "Tech-Enabled Services vs. Pure SaaS",
+      "structure": "Tech-enabled services augment or replace human professionals (Atrium law firm, HireArt staffing, Howdy.com team building, Rethoric LinkedIn agency, Dover recruiting services). Pure SaaS: Gusto, Lever, Lattice, etc.",
+      "why_works": "Reveals fundamentally different unit economics, gross margin profiles, and scalability trajectories; investors and strategists care about this distinction.",
+      "why_fails": "The large majority of the corpus is SaaS; this axis creates one very large bucket and one small one, adding modest taxonomic value as a secondary dimension."
+    }
+  ],
+  "taxonomy": [
+    {
+      "l1": "HR & People Operations",
+      "definition": "Software and services that help organizations hire, pay, develop, and retain their workforce — covering the full employee lifecycle from sourcing through offboarding.",
+      "boundary_in": "Payroll processors, HRIS platforms, ATS tools, job marketplaces, staffing agencies, technical assessment tools, performance management, compensation planning, employee benefits and perks administration, global mobility and immigration.",
+      "boundary_out": "Consulting firms without a software product, general ERP systems (NetSuite, SAP) whose professional services module is incidental, consumer career tools that are purely job seeker-facing with no enterprise revenue model.",
+      "children": [
+        {
+          "l2": "Payroll, HRIS & Global Employment",
+          "definition": "Systems of record that process wages, administer benefits, manage employee data, and ensure payroll tax compliance — including employer-of-record (EOR) services for international hiring.",
+          "boundary_in": "Payroll engines, HRIS platforms, EOR services, benefit administration, immigration and global mobility management, HR data integration APIs, earned-wage-access products tied to employer payroll.",
+          "boundary_out": "Recruiting pipelines and ATS tools (even if bundled in the same vendor), standalone benefits marketplaces without payroll processing, general expense management not tied to employee payroll.",
+          "representative_companies": ["Gusto", "Rippling", "Deel", "Plane", "Runa", "Humi", "malibou", "Onfolk", "Hammr", "Shor", "Zenefits", "Ascen", "BrioHR", "StafBook", "Localyze", "Teleborder", "Kombo", "peopleCQ"]
+        },
+        {
+          "l2": "Talent Acquisition & Workforce Sourcing",
+          "definition": "Platforms that help organizations find, attract, and engage candidates — including applicant tracking systems, job boards, recruiting-agency software, staffing marketplaces, and services that place workers.",
+          "boundary_in": "ATS software, talent CRMs, job marketplaces, recruitment agency platforms, staffing platforms, employee referral tools, job aggregators, resume and profile tools for job seekers, offshore engineer sourcing, global talent marketplaces, career accelerators with employer-facing revenue.",
+          "boundary_out": "Interview scheduling tools that sit inside ATS (boundary is fuzzy), technical skills assessment tools (own sub-segment), onboarding modules of HRIS platforms.",
+          "representative_companies": ["Ashby", "Lever", "Dover", "Gem", "Crew", "Candidately", "HireSweet", "Humanly", "Emi Labs", "Dealls", "Kalibrr", "ModernLoop", "The Muse", "Jopwell", "Bits to Atoms", "Bluecrew", "HireArt", "YouTeam", "Howdy.com", "Outtalent", "Awesomic", "Hiration", "PowerUs", "Flo", "StrongIntro", "Hackermeter", "Joberator", "Snaptalent", "Fastpad", "Talentdrop", "Key Values", "Pathrise"]
+        },
+        {
+          "l2": "Candidate Assessment & Technical Screening",
+          "definition": "Tools that evaluate whether candidates can actually do the job through coding challenges, work simulations, async technical tasks, or skills-based assessments — distinct from resume review or recruiter conversations.",
+          "boundary_in": "Developer coding platforms, async take-home assessments, work sample simulations, skills certification products, AI-graded technical evaluations.",
+          "boundary_out": "ATS platforms that include basic screening questionnaires, video interview tools without structured evaluation rubrics, background check services.",
+          "representative_companies": ["HackerRank", "Hatchways", "Litmus", "Loop Support", "Interviewed", "Saffron", "Py"]
+        },
+        {
+          "l2": "Employee Performance, Engagement & Development",
+          "definition": "Software that measures and improves what employees do once hired — covering goal-setting, performance reviews, continuous feedback, learning management, skills development, people analytics, and workplace safety and culture.",
+          "boundary_in": "Performance review tools, OKR/goal platforms, continuous feedback tools, 360-degree review software, people analytics, collaboration analytics, LMS platforms, skills management, workplace harassment prevention, employee recognition, employee digital safety, accommodation management.",
+          "boundary_out": "Payroll and compensation data (adjacent but operational), ATS and onboarding (belong to talent acquisition), standalone benefits platforms.",
+          "representative_companies": ["Lattice", "Impraise", "Nestor", "eqtble", "Worklytics", "MicroEval", "WorkRamp", "Disclo", "tEQuitable", "Tall Poppy", "Fond", "Advantage Club", "Syncro", "Unsaddl"]
+        },
+        {
+          "l2": "Compensation Planning & Workforce Intelligence",
+          "definition": "Tools for strategic workforce and compensation decisions — headcount planning, merit cycle management, salary benchmarking, offer letter generation, and org design — sitting above the transactional payroll layer.",
+          "boundary_in": "Headcount and backfill planning tools, compensation benchmarking platforms, offer letter and equity communication tools, org design platforms, salary data marketplaces.",
+          "boundary_out": "Payroll execution (separate sub-segment), HR analytics that focus on engagement rather than compensation decisions, general FP&A software.",
+          "representative_companies": ["CandorIQ", "CompUp", "Complete", "Agentnoon"]
+        }
+      ]
+    },
+    {
+      "l1": "Sales, Marketing & Revenue Operations",
+      "definition": "Platforms and services that help businesses find customers, engage them, convert them, and grow revenue — spanning CRM, outbound sales, marketing automation, digital advertising, content, and sales productivity tools.",
+      "boundary_in": "CRM software, sales engagement platforms, lead data and intelligence, marketing automation, digital ad networks and management, content and SEO tools, event marketing, demo and proposal tools, sales commission management, marketing attribution analytics.",
+      "boundary_out": "ERP systems with incidental CRM modules, customer success software (post-sale), HR recruiting tools even when they involve outbound outreach to candidates, BI tools without a revenue-generation focus.",
+      "children": [
+        {
+          "l2": "CRM, Sales Execution & Pipeline Management",
+          "definition": "Systems that serve as the record of customer relationships and manage the end-to-end sales process — from first contact through closed deal, including pipeline visibility, deal coaching, and CRM hygiene.",
+          "boundary_in": "CRM platforms, sales-process enforcement tools, deal management software, live-chat and conversational sales tools, inbound lead routing and scheduling, messaging infrastructure for sales conversations.",
+          "boundary_out": "Marketing automation (focuses on campaigns not pipeline), lead data platforms without CRM workflow, post-sale customer success platforms.",
+          "representative_companies": ["Apollo.io", "Cedar", "Relate", "Twenty", "Laserfocus", "Olark", "Salesform", "rift", "Chert", "PhoneSys"]
+        },
+        {
+          "l2": "Lead Intelligence & Outbound Engagement",
+          "definition": "Tools that source prospect data, automate multi-channel outreach (email, LinkedIn, SMS), and book meetings — effectively the 'top of funnel' automation layer.",
+          "boundary_in": "Lead data enrichment platforms, outbound email/LinkedIn automation, prospecting and sequencing tools, intent data providers, local business data and outreach.",
+          "boundary_out": "CRM workflow tools (below lead generation), inbound marketing automation (different buyer motion), market research tools (buyers are researchers, not salespeople).",
+          "representative_companies": ["Dreach", "Origami", "SuperSend", "Slik", "StackLead", "Resquared", "Blaze", "Mailwarm"]
+        },
+        {
+          "l2": "Marketing Automation & Campaign Management",
+          "definition": "Platforms that orchestrate campaigns across email, SMS, and other channels — including loyalty marketing, event marketing, social media management, A/B testing, and CRM for local businesses.",
+          "boundary_in": "Email and SMS marketing platforms, loyalty and retention programs, event marketing platforms, social media scheduling and testing, local business CRM, omni-channel campaign orchestration.",
+          "boundary_out": "Paid advertising management (separate sub-segment), pure SEO tools, CRM pipeline tools (different workflow stage).",
+          "representative_companies": ["Hive", "Circa", "500friends", "HockeyStack", "Optimizely", "OneLocal", "OwnLocal", "LocalOn", "Naytev", "Hublo"]
+        },
+        {
+          "l2": "Digital Advertising & Performance Marketing",
+          "definition": "Platforms that create, distribute, target, and measure paid advertising — covering mobile ad networks, programmatic targeting, social ad management, influencer marketing, and immersive ad formats.",
+          "boundary_in": "Mobile ad networks, VR and interactive ad formats, programmatic and privacy-safe ad targeting, multi-platform paid social ad management, UGC and influencer collaboration platforms, AI-generated social video ads, out-of-home digital advertising.",
+          "boundary_out": "Marketing automation (organic channels), content and SEO tools, attribution analytics that measure rather than execute advertising.",
+          "representative_companies": ["Heyzap", "Motionlead", "OmniVirt", "URX", "Mth Sense", "Plai", "Grabb-It", "Permutive", "LeanMarket", "InstaAgent", "Chute", "Popular Pays", "Bluma", "AdThrow", "TapEngage", "Optilly/Installmonetizer"]
+        },
+        {
+          "l2": "Content Marketing, SEO & Organic Growth",
+          "definition": "Tools that help companies grow through organic search and content — covering keyword research, SERP monitoring, AI search visibility, content strategy, and managed LinkedIn content services.",
+          "boundary_in": "SEO intelligence platforms, content marketing analytics, AI search optimization, brand LinkedIn content management, publisher monetization infrastructure, marketing attribution analysis.",
+          "boundary_out": "Paid advertising (separate sub-segment), marketing automation platforms (campaign-focused not search-focused), general analytics without content focus.",
+          "representative_companies": ["DemandSphere", "Positional", "Maintouch", "Geostar", "Rethoric", "CoinTent", "Interstate Analytics"]
+        },
+        {
+          "l2": "Sales Enablement, Demo & Proposal Tools",
+          "definition": "Productivity tools that help sales reps convert pipeline — including interactive product demos, personalized proposal documents, sales commission management, and commercial contract standardization.",
+          "boundary_in": "Interactive demo platforms, AI demo agents, demo analytics, sales document and proposal tools, sales commission calculators, standardized commercial contract platforms.",
+          "boundary_out": "CRM workflow tools (focus on pipeline, not sales materials), marketing automation (campaign-focused), legal contract management software (separate legal domain).",
+          "representative_companies": ["Navattic", "Karumi", "Manatee", "Quickcard", "Common Paper", "Compgun"]
+        },
+        {
+          "l2": "Market Research & Consumer Intelligence",
+          "definition": "Platforms that help marketing, product, and strategy teams understand buyers before campaigns or product decisions — through AI consumer simulations, mobile surveys, and behavioral prediction.",
+          "boundary_in": "AI customer twin platforms, consumer simulation tools, mobile research survey platforms, prediction market platforms for business KPIs.",
+          "boundary_out": "Post-campaign attribution analytics (belong to marketing automation), business due diligence and background checks (belong to Finance/B-O), people analytics (belong to HR).",
+          "representative_companies": ["Auxos", "Foresight", "MetricWire", "Fluid Markets"]
+        }
+      ]
+    },
+    {
+      "l1": "Legal Services & Compliance Technology",
+      "definition": "Software and tech-enabled services that deliver legal outcomes — from company formation and commercial contracts to consumer dispute resolution, immigration, e-signatures, and AI-powered legal research.",
+      "boundary_in": "Company formation platforms, cap table and equity management, commercial contract tools, e-signature platforms, legal practice management, immigration compliance, consumer dispute resolution, will and estate planning, AI legal research and case discovery.",
+      "boundary_out": "Compliance modules inside HR platforms (belong to HR if the primary buyer is HR), general data privacy or security tools (belong to cybersecurity or IT), sales contract negotiation tools where legal review is minimal.",
+      "children": [
+        {
+          "l2": "Corporate & Startup Legal Operations",
+          "definition": "Tools for the legal and operational infrastructure of businesses — entity formation, cap table management, commercial contract standardization, e-signatures, immigration workflows, and in-house legal operations software.",
+          "boundary_in": "Company incorporation APIs, cap table and equity management, e-signature platforms, standardized commercial contract templates and platforms, in-house legal spend and matter management, immigration case management, cross-border tax compliance platforms, tech-enabled law firms serving businesses.",
+          "boundary_out": "Consumer-facing legal products (see next sub-segment), litigation support tools (separate focus), general document management without legal-specific workflow.",
+          "representative_companies": ["Clerky", "Beglaubigt.de", "Pulley", "Caribou", "Keynua", "ROGER", "SimpleLegal", "Atrium", "Spire Law", "jEugene", "Common Paper", "Firstbase.io"]
+        },
+        {
+          "l2": "Consumer Legal Services & Access to Justice",
+          "definition": "Platforms that help individual consumers navigate legal situations — flight compensation claims, parking tickets, divorce mediation, wills, debt lawsuits — often with a contingency or pay-on-success model.",
+          "boundary_in": "Consumer-facing legal claim filing, dispute resolution guidance, will and estate planning for individuals, divorce mediation platforms, debt lawsuit response tools, lawyer referral and matching for individuals.",
+          "boundary_out": "Legal software sold to law firms or corporate legal departments, business dispute resolution (belongs to corporate legal operations).",
+          "representative_companies": ["AirHelp", "Fixed", "Wevorce", "Willing", "Solo", "Lawdingo"]
+        },
+        {
+          "l2": "Legal Intelligence & AI-Powered Research",
+          "definition": "AI tools that help lawyers and legal teams find cases, extract data from documents, assess litigation value, and conduct due diligence at scale — primarily sold to law firms and legal professionals.",
+          "boundary_in": "Plaintiff case discovery platforms, AI document review and extraction for litigation, legal research automation, class action data aggregation, legal talent platforms.",
+          "boundary_out": "General legal ops software that manages workflows without AI-powered research (belongs to corporate legal), business background checks (belong to Finance/B-O).",
+          "representative_companies": ["Darrow", "Kalinda", "Flo"]
+        }
+      ]
+    },
+    {
+      "l1": "Business Finance & Back-Office Operations",
+      "definition": "Software that manages a company's financial records, procurement, accounts payable, and the operational intelligence that CFOs and controllers rely on — plus services for business due diligence and income verification.",
+      "boundary_in": "Bookkeeping and accounting automation, accounts payable and procurement, B2B spend management, business background checks and due diligence, income and employment verification, market research tools used by finance and strategy teams.",
+      "boundary_out": "Payroll processing (belongs to HR, even though it feeds accounting), banking and lending products (fintech rather than professional services), general BI tools without professional-services workflow context.",
+      "children": [
+        {
+          "l2": "Accounting, Procurement & Financial Administration",
+          "definition": "Platforms that automate a company's financial back-office — bookkeeping, accounts payable, procurement workflows, B2B spend approval, and multi-entity tax compliance.",
+          "boundary_in": "Autonomous accounting software, AP/AR automation, procurement-to-pay platforms, B2B spend management, all-in-one financial back-office for startups, country-specific accounting compliance SaaS.",
+          "boundary_out": "Payroll engines (HR sub-segment), standalone banking or treasury products, FP&A and budgeting tools without accounting transaction handling.",
+          "representative_companies": ["Tabula", "Contalink", "Saldor", "Zip", "Every"]
+        },
+        {
+          "l2": "Business Due Diligence & Verification Services",
+          "definition": "Platforms that help businesses verify the identity, financial standing, and compliance profile of counterparties — including background checks on companies, income verification for lenders, and business intelligence from public records.",
+          "boundary_in": "Corporate background check platforms using public records, income and employment data networks for financial institutions, business compliance intelligence.",
+          "boundary_out": "Consumer credit bureaus (regulated fintech), HR background checks on employees (belong to HR/talent acquisition), general data analytics platforms.",
+          "representative_companies": ["PANADATA", "Buró de Ingresos"]
+        }
+      ]
+    }
+  ],
+  "crowded_areas": [
+    "HR / Talent Acquisition & Workforce Sourcing — the single most crowded segment, with 30+ companies across ATS platforms, job marketplaces, staffing agencies, and specialized vertical recruiting tools",
+    "HR / Payroll, HRIS & Global Employment — intense competition between Gusto, Rippling, Deel, and a dozen regional clones (Humi for Canada, malibou for France, Runa for LatAm, Onfolk for UK, Hammr for construction) all racing to own payroll infrastructure",
+    "Sales / Lead Intelligence & Outbound Engagement — highly saturated with Apollo.io as the category anchor and many smaller outbound automation tools (SuperSend, Slik, Dreach, Origami) differentiating only on channel or AI capability",
+    "Sales / Digital Advertising & Performance Marketing — fragmented with many acquired or inactive companies, legacy ad-network players and newer AI-native social ad tools creating a crowded but consolidating space"
+  ],
+  "white_spaces": [
+    "HR for regulated verticals — construction (Hammr is an exception), healthcare, government contracting, and unionized workforces lack purpose-built payroll and compliance tools",
+    "Consumer legal services in emerging markets — AirHelp and Fixed address Western markets; no clear YC company serves complex consumer legal workflows in LatAm, SEA, or Africa",
+    "Mid-market legal operations — SimpleLegal and Atrium serve opposite ends; the 100–2,000 employee company with a small in-house legal team lacks a purpose-built platform",
+    "Procurement and spend intelligence for the mid-market — only Zip and Saldor appear in this corpus; the space between Excel and full enterprise procurement suites is underdeveloped",
+    "Workforce intelligence at the intersection of HR and Finance — tools that connect headcount planning (HR) with financial forecasting (CFO) remain immature, with CandorIQ as a nascent entrant"
+  ],
+  "market_synthesis": "The Professional Services technology corpus is dominated by two large, intricate clusters — HR & People Operations and Sales & Revenue Operations — that together account for more than 70% of companies and reflect the two largest recurring expenditure categories for most businesses (people and customer acquisition). Legal technology is the most structurally differentiated segment, splitting cleanly between corporate-legal infrastructure (cap tables, formation, contracts) and consumer-facing access-to-justice products that share almost no buyers, workflows, or competitive dynamics. The overall market is advancing rapidly toward AI-native automation of work that was historically done by specialized professionals — payroll accountants, recruiters, legal associates, media buyers — with the most durable moats built on regulatory compliance certifications, proprietary employment or salary data networks, and deep workflow integration rather than AI models alone."
+}

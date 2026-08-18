@@ -1,0 +1,602 @@
+[
+  {
+    "slug": "atlasgrid",
+    "l1": "Urban Mobility & Passenger Transportation",
+    "l2": "Transit Technology, City Planning & Parking",
+    "confidence": 0.2,
+    "adjacent": null,
+    "rationale": "Mobile app UI analytics company; minimal fit to transportation taxonomy despite being included in corpus."
+  },
+  {
+    "slug": "atob",
+    "l1": "Fleet & Carrier Operations Technology",
+    "l2": "Fleet Payments, Telematics & Data Infrastructure",
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Fuel card and payments infrastructure for trucking industry; core fleet operations support."
+  },
+  {
+    "slug": "avion",
+    "l1": "Next-Generation Transport Technologies",
+    "l2": "Drone & Aerial Delivery",
+    "confidence": 0.9,
+    "adjacent": "Commercial Freight & Supply Chain Intelligence",
+    "rationale": "Drone-based autonomous eVTOL for medical supply delivery; next-gen transport technology."
+  },
+  {
+    "slug": "bensen",
+    "l1": "Consumer On-Demand Delivery",
+    "l2": "Food & Restaurant Delivery",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Restaurant takeout and delivery ordering platform; consumer-facing food delivery."
+  },
+  {
+    "slug": "bentocart",
+    "l1": "E-commerce & Merchant Fulfillment",
+    "l2": "Parcel Shipping, Last-Mile APIs & Delivery Orchestration",
+    "confidence": 0.8,
+    "adjacent": "Consumer On-Demand Delivery",
+    "rationale": "Last-mile delivery platform optimized for perishables; bridges merchant fulfillment and consumer delivery."
+  },
+  {
+    "slug": "beu-delivery",
+    "l1": "Consumer On-Demand Delivery",
+    "l2": "Food & Restaurant Delivery",
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "African food delivery marketplace; direct consumer ordering from restaurants."
+  },
+  {
+    "slug": "biggerpicture",
+    "l1": "Fleet & Carrier Operations Technology",
+    "l2": "Transport Management, Scheduling & Workforce Software",
+    "confidence": 0.9,
+    "adjacent": null,
+    "rationale": "TMS for scheduling pickups/deliveries between trucking and warehousing operations."
+  },
+  {
+    "slug": "bitesight",
+    "l1": "Consumer On-Demand Delivery",
+    "l2": "Food & Restaurant Delivery",
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Food delivery app connecting consumers to nearby restaurants; consumer-first delivery marketplace."
+  },
+  {
+    "slug": "bloomthat",
+    "l1": "Consumer On-Demand Delivery",
+    "l2": "On-Demand Services & Regional Super Apps",
+    "confidence": 0.85,
+    "adjacent": "Consumer On-Demand Delivery/Food & Restaurant Delivery",
+    "rationale": "On-demand flower delivery service; consumer-facing on-demand service platform."
+  },
+  {
+    "slug": "bluecargo",
+    "l1": "Commercial Freight & Supply Chain Intelligence",
+    "l2": "Digital Freight Forwarding & Cargo Brokerage",
+    "confidence": 0.9,
+    "adjacent": null,
+    "rationale": "Digital freight platform for complex cargo transactions; shipper-side freight forwarding."
+  },
+  {
+    "slug": "boosted",
+    "l1": "Next-Generation Transport Technologies",
+    "l2": "Electric, Hybrid & Alternative Propulsion Vehicles",
+    "confidence": 0.9,
+    "adjacent": null,
+    "rationale": "Electric vehicle hardware company for last-mile transport; alternative propulsion vehicle manufacturer."
+  },
+  {
+    "slug": "breadfast",
+    "l1": "Consumer On-Demand Delivery",
+    "l2": "Grocery, Quick Commerce & Dark Stores",
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Quick-commerce grocery delivery in under 60 minutes from dark stores; emerging-market grocery delivery."
+  },
+  {
+    "slug": "byte",
+    "l1": "Consumer On-Demand Delivery",
+    "l2": "Food & Restaurant Delivery",
+    "confidence": 0.9,
+    "adjacent": null,
+    "rationale": "Dark kitchen food delivery platform; consumer-facing meal delivery aggregator."
+  },
+  {
+    "slug": "cache",
+    "l1": "Consumer On-Demand Delivery",
+    "l2": "Grocery, Quick Commerce & Dark Stores",
+    "confidence": 0.9,
+    "adjacent": null,
+    "rationale": "Automated dark stores delivering convenience items in under 30 minutes; quick-commerce operator."
+  },
+  {
+    "slug": "calii",
+    "l1": "Consumer On-Demand Delivery",
+    "l2": "Grocery, Quick Commerce & Dark Stores",
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Full-stack grocery delivery in under 2 hours from micro-fulfillment centers; emerging-market quick commerce."
+  },
+  {
+    "slug": "cargo",
+    "l1": null,
+    "l2": null,
+    "confidence": 0.0,
+    "adjacent": null,
+    "rationale": "GTM workforce platform unrelated to transportation/logistics; incorrectly included in corpus."
+  },
+  {
+    "slug": "caviar",
+    "l1": "Consumer On-Demand Delivery",
+    "l2": "Food & Restaurant Delivery",
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Restaurant food delivery marketplace; consumer-facing food delivery service."
+  },
+  {
+    "slug": "chariot",
+    "l1": "Urban Mobility & Passenger Transportation",
+    "l2": "Ride-hailing, Commute & Shared Mobility Services",
+    "confidence": 0.9,
+    "adjacent": null,
+    "rationale": "Private mass-transit commuting service; shared ride-hailing for commuters."
+  },
+  {
+    "slug": "cheetah",
+    "l1": "Commercial Freight & Supply Chain Intelligence",
+    "l2": "Supply Chain Visibility, Risk & Procurement Intelligence",
+    "confidence": 0.7,
+    "adjacent": null,
+    "rationale": "Small business logistics/supply chain tool; procurement and supply chain visibility."
+  },
+  {
+    "slug": "chowdeck",
+    "l1": "Consumer On-Demand Delivery",
+    "l2": "Food & Restaurant Delivery",
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "African food delivery marketplace; consumer-focused restaurant delivery platform."
+  },
+  {
+    "slug": "chrt",
+    "l1": "E-commerce & Merchant Fulfillment",
+    "l2": "Parcel Shipping, Last-Mile APIs & Delivery Orchestration",
+    "confidence": 0.85,
+    "adjacent": "Commercial Freight & Supply Chain Intelligence",
+    "rationale": "Time-critical same-day logistics platform; merchant-facing last-mile delivery orchestration."
+  },
+  {
+    "slug": "cleanly",
+    "l1": "Consumer On-Demand Delivery",
+    "l2": "On-Demand Services & Regional Super Apps",
+    "confidence": 0.9,
+    "adjacent": null,
+    "rationale": "On-demand laundry delivery service; consumer-facing on-demand services."
+  },
+  {
+    "slug": "clicoh",
+    "l1": "E-commerce & Merchant Fulfillment",
+    "l2": "Fulfillment Networks & 3PL Technology",
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "3PL network for same-day/next-day fulfillment in LatAm; merchant-facing fulfillment infrastructure."
+  },
+  {
+    "slug": "cofactr",
+    "l1": "Commercial Freight & Supply Chain Intelligence",
+    "l2": "Supply Chain Visibility, Risk & Procurement Intelligence",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Electronics supply chain and procurement logistics platform; enterprise supply chain optimization."
+  },
+  {
+    "slug": "corvus-robotics",
+    "l1": "Fleet & Carrier Operations Technology",
+    "l2": "Fleet Payments, Telematics & Data Infrastructure",
+    "confidence": 0.8,
+    "adjacent": "Next-Generation Transport Technologies",
+    "rationale": "Autonomous warehouse drones for inventory tracking; fleet operations automation technology."
+  },
+  {
+    "slug": "cumulus-labs",
+    "l1": null,
+    "l2": null,
+    "confidence": 0.0,
+    "adjacent": null,
+    "rationale": "AI/ML inference platform unrelated to transportation; incorrectly included in corpus."
+  },
+  {
+    "slug": "curo",
+    "l1": "Next-Generation Transport Technologies",
+    "l2": "Electric, Hybrid & Alternative Propulsion Vehicles",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "EV charger leasing platform for electric fleet vehicles; EV charging infrastructure for fleets."
+  },
+  {
+    "slug": "curri",
+    "l1": "E-commerce & Merchant Fulfillment",
+    "l2": "Parcel Shipping, Last-Mile APIs & Delivery Orchestration",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "On-demand construction/industrial logistics with nationwide fleet; specialized last-mile delivery."
+  },
+  {
+    "slug": "dgi-apparel",
+    "l1": "Commercial Freight & Supply Chain Intelligence",
+    "l2": "Supply Chain Visibility, Risk & Procurement Intelligence",
+    "confidence": 0.6,
+    "adjacent": null,
+    "rationale": "Blank apparel supply chain aggregator; B2B supply chain visibility tool for procurement."
+  },
+  {
+    "slug": "drivingforce",
+    "l1": "Fleet & Carrier Operations Technology",
+    "l2": "Transport Management, Scheduling & Workforce Software",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "All-in-one workforce management for trucking companies; fleet operations software."
+  },
+  {
+    "slug": "duffl",
+    "l1": "Consumer On-Demand Delivery",
+    "l2": "Grocery, Quick Commerce & Dark Stores",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "10-minute convenience delivery to college students; quick-commerce dark store operator."
+  },
+  {
+    "slug": "easypost",
+    "l1": "E-commerce & Merchant Fulfillment",
+    "l2": "Parcel Shipping, Last-Mile APIs & Delivery Orchestration",
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Shipping API/infrastructure for merchants; carrier integration and last-mile orchestration."
+  },
+  {
+    "slug": "eden-farm",
+    "l1": "Commercial Freight & Supply Chain Intelligence",
+    "l2": "Supply Chain Visibility, Risk & Procurement Intelligence",
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "B2B agricultural supply chain connecting farmers to restaurants; supply chain intermediary."
+  },
+  {
+    "slug": "embark",
+    "l1": "Urban Mobility & Passenger Transportation",
+    "l2": "Transit Technology, City Planning & Parking",
+    "confidence": 0.9,
+    "adjacent": null,
+    "rationale": "Public transit navigation app; urban transit information and ticketing."
+  },
+  {
+    "slug": "embark-trucks",
+    "l1": "Next-Generation Transport Technologies",
+    "l2": "Autonomous Ground Vehicles & Delivery Robots",
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Self-driving truck software; autonomous ground vehicle technology."
+  },
+  {
+    "slug": "enveritas",
+    "l1": "Commercial Freight & Supply Chain Intelligence",
+    "l2": "Supply Chain Visibility, Risk & Procurement Intelligence",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Supply chain risk verification and compliance; enterprise supply chain intelligence."
+  },
+  {
+    "slug": "envyl",
+    "l1": "Consumer On-Demand Delivery",
+    "l2": "On-Demand Services & Regional Super Apps",
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "Peer-to-peer international delivery service; consumer-facing parcel delivery network."
+  },
+  {
+    "slug": "faction",
+    "l1": "Next-Generation Transport Technologies",
+    "l2": "Autonomous Ground Vehicles & Delivery Robots",
+    "confidence": 0.9,
+    "adjacent": null,
+    "rationale": "Right-sized autonomous delivery vehicles; autonomous ground robotics for last-mile."
+  },
+  {
+    "slug": "factored-quality",
+    "l1": "Commercial Freight & Supply Chain Intelligence",
+    "l2": "Supply Chain Visibility, Risk & Procurement Intelligence",
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "QC/compliance operations platform for brands; supply chain quality and risk management."
+  },
+  {
+    "slug": "fancy",
+    "l1": "Consumer On-Demand Delivery",
+    "l2": "Grocery, Quick Commerce & Dark Stores",
+    "confidence": 0.9,
+    "adjacent": null,
+    "rationale": "Quick-commerce grocery/convenience delivery under 30 minutes; dark store operator."
+  },
+  {
+    "slug": "feather",
+    "l1": "Consumer On-Demand Delivery",
+    "l2": "On-Demand Services & Regional Super Apps",
+    "confidence": 0.7,
+    "adjacent": null,
+    "rationale": "Furniture rental with reverse logistics; consumer-facing on-demand service with logistics."
+  },
+  {
+    "slug": "fetch",
+    "l1": "Urban Mobility & Passenger Transportation",
+    "l2": "Ride-hailing, Commute & Shared Mobility Services",
+    "confidence": 0.6,
+    "adjacent": null,
+    "rationale": "Truck rental marketplace; shared vehicle access for consumers."
+  },
+  {
+    "slug": "first",
+    "l1": "E-commerce & Merchant Fulfillment",
+    "l2": "Parcel Shipping, Last-Mile APIs & Delivery Orchestration",
+    "confidence": 0.9,
+    "adjacent": null,
+    "rationale": "Delivery OS for merchants; multi-carrier delivery orchestration platform."
+  },
+  {
+    "slug": "flexport",
+    "l1": "Commercial Freight & Supply Chain Intelligence",
+    "l2": "Digital Freight Forwarding & Cargo Brokerage",
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Digital global freight forwarder; enterprise shipper logistics platform."
+  },
+  {
+    "slug": "flextock",
+    "l1": "E-commerce & Merchant Fulfillment",
+    "l2": "Fulfillment Networks & 3PL Technology",
+    "confidence": 0.9,
+    "adjacent": null,
+    "rationale": "3PL fulfillment network in MENA/Africa; merchant inventory warehousing and delivery."
+  },
+  {
+    "slug": "flightcaster",
+    "l1": "Specialized Transport Sectors",
+    "l2": "Aviation & Air Travel Technology",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Flight delay prediction for airlines; aviation operations intelligence."
+  },
+  {
+    "slug": "flirtey",
+    "l1": "Next-Generation Transport Technologies",
+    "l2": "Drone & Aerial Delivery",
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Commercial drone delivery service and operator; autonomous aerial logistics."
+  },
+  {
+    "slug": "flowspace",
+    "l1": "E-commerce & Merchant Fulfillment",
+    "l2": "Fulfillment Networks & 3PL Technology",
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "3PL network with fulfillment software for e-commerce; distributed fulfillment orchestration."
+  },
+  {
+    "slug": "flytenow",
+    "l1": "Urban Mobility & Passenger Transportation",
+    "l2": "Ride-hailing, Commute & Shared Mobility Services",
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "Private plane ride-sharing; shared aircraft transportation for passengers."
+  },
+  {
+    "slug": "fresh-factory",
+    "l1": "E-commerce & Merchant Fulfillment",
+    "l2": "Fulfillment Networks & 3PL Technology",
+    "confidence": 0.9,
+    "adjacent": null,
+    "rationale": "Cold-chain fulfillment network for perishables; specialized 3PL for temperature-controlled goods."
+  },
+  {
+    "slug": "freterium",
+    "l1": "Fleet & Carrier Operations Technology",
+    "l2": "Transport Management, Scheduling & Workforce Software",
+    "confidence": 0.9,
+    "adjacent": null,
+    "rationale": "Collaborative TMS platform for logistics companies; real-time fleet visibility and scheduling."
+  },
+  {
+    "slug": "gaiia",
+    "l1": null,
+    "l2": null,
+    "confidence": 0.0,
+    "adjacent": null,
+    "rationale": "Telecom OS platform; not transportation-related and incorrectly included in corpus."
+  },
+  {
+    "slug": "getcho",
+    "l1": "E-commerce & Merchant Fulfillment",
+    "l2": "Parcel Shipping, Last-Mile APIs & Delivery Orchestration",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Reliability layer for last-mile delivery of high-value goods; delivery performance optimization."
+  },
+  {
+    "slug": "golorry",
+    "l1": "Commercial Freight & Supply Chain Intelligence",
+    "l2": "Digital Freight Forwarding & Cargo Brokerage",
+    "confidence": 0.9,
+    "adjacent": null,
+    "rationale": "Digital trucking marketplace for inter-city transport in India; freight brokerage platform."
+  },
+  {
+    "slug": "greywing",
+    "l1": "Specialized Transport Sectors",
+    "l2": "Maritime & Ocean Freight Technology",
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Operating system for maritime vessel management; specialized shipping operations software."
+  },
+  {
+    "slug": "happilabs",
+    "l1": null,
+    "l2": null,
+    "confidence": 0.0,
+    "adjacent": null,
+    "rationale": "Lab management for biotech companies; not transportation-related and incorrectly included in corpus."
+  },
+  {
+    "slug": "heroku",
+    "l1": null,
+    "l2": null,
+    "confidence": 0.0,
+    "adjacent": null,
+    "rationale": "Cloud PaaS platform; not transportation-related and incorrectly included in corpus."
+  },
+  {
+    "slug": "hop-aero",
+    "l1": "Next-Generation Transport Technologies",
+    "l2": "Drone & Aerial Delivery",
+    "confidence": 0.8,
+    "adjacent": "Specialized Transport Sectors/Space & Orbital Logistics",
+    "rationale": "Rocket cargo delivery system; next-gen high-speed transport for remote locations."
+  },
+  {
+    "slug": "indemni",
+    "l1": "Commercial Freight & Supply Chain Intelligence",
+    "l2": "Supply Chain Visibility, Risk & Procurement Intelligence",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Cargo theft prevention and supply chain security; enterprise supply chain risk management."
+  },
+  {
+    "slug": "jellyfish-art",
+    "l1": null,
+    "l2": null,
+    "confidence": 0.0,
+    "adjacent": null,
+    "rationale": "Live jellyfish aquarium commerce; not transportation-related and incorrectly included in corpus."
+  },
+  {
+    "slug": "justo",
+    "l1": "Consumer On-Demand Delivery",
+    "l2": "Food & Restaurant Delivery",
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "Restaurant ordering and delivery platform in LatAm; consumer-facing food delivery."
+  },
+  {
+    "slug": "kamion",
+    "l1": "Commercial Freight & Supply Chain Intelligence",
+    "l2": "Digital Freight Forwarding & Cargo Brokerage",
+    "confidence": 0.9,
+    "adjacent": null,
+    "rationale": "Digital trucking marketplace for Turkey; freight brokerage connecting shippers to trucks."
+  },
+  {
+    "slug": "keychain-logistics",
+    "l1": "Commercial Freight & Supply Chain Intelligence",
+    "l2": "Digital Freight Forwarding & Cargo Brokerage",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Software marketplace connecting shippers to independent truckers; freight brokerage network."
+  },
+  {
+    "slug": "kisan-network",
+    "l1": "Commercial Freight & Supply Chain Intelligence",
+    "l2": "Supply Chain Visibility, Risk & Procurement Intelligence",
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "Integrated agricultural supply chain connecting farmers to businesses; agri-supply chain platform."
+  },
+  {
+    "slug": "kobo360",
+    "l1": "Commercial Freight & Supply Chain Intelligence",
+    "l2": "Digital Freight Forwarding & Cargo Brokerage",
+    "confidence": 0.9,
+    "adjacent": null,
+    "rationale": "African supply chain platform connecting shippers to carriers; digital freight forwarding."
+  },
+  {
+    "slug": "krave-mart",
+    "l1": "Consumer On-Demand Delivery",
+    "l2": "Grocery, Quick Commerce & Dark Stores",
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Quick-commerce grocery delivery in minutes in Pakistan; emerging-market rapid delivery."
+  },
+  {
+    "slug": "lezzoo",
+    "l1": "Consumer On-Demand Delivery",
+    "l2": "On-Demand Services & Regional Super Apps",
+    "confidence": 0.85,
+    "adjacent": "Consumer On-Demand Delivery/Food & Restaurant Delivery",
+    "rationale": "Super-app for on-demand delivery in Iraq; multi-vertical consumer delivery platform."
+  },
+  {
+    "slug": "lightmeter",
+    "l1": null,
+    "l2": null,
+    "confidence": 0.0,
+    "adjacent": null,
+    "rationale": "Email delivery infrastructure for sales; not transportation-related and incorrectly included in corpus."
+  },
+  {
+    "slug": "lob",
+    "l1": null,
+    "l2": null,
+    "confidence": 0.0,
+    "adjacent": null,
+    "rationale": "Direct mail automation platform; not transportation-related and incorrectly included in corpus."
+  },
+  {
+    "slug": "lugg",
+    "l1": "Consumer On-Demand Delivery",
+    "l2": "On-Demand Services & Regional Super Apps",
+    "confidence": 0.9,
+    "adjacent": null,
+    "rationale": "On-demand moving and delivery service for consumer goods; last-mile furniture/goods delivery."
+  },
+  {
+    "slug": "lvl5",
+    "l1": "Next-Generation Transport Technologies",
+    "l2": "Autonomous Ground Vehicles & Delivery Robots",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "HD mapping for autonomous vehicles; enabling infrastructure for self-driving technology."
+  },
+  {
+    "slug": "magicbus",
+    "l1": "Urban Mobility & Passenger Transportation",
+    "l2": "Ride-hailing, Commute & Shared Mobility Services",
+    "confidence": 0.9,
+    "adjacent": null,
+    "rationale": "Vanpool coordination platform for commuters; shared mobility service for commuting."
+  },
+  {
+    "slug": "manifold-2",
+    "l1": "Fleet & Carrier Operations Technology",
+    "l2": "Transport Management, Scheduling & Workforce Software",
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "Warehouse robotics for picking/loading operations; fleet operations automation."
+  },
+  {
+    "slug": "mason",
+    "l1": null,
+    "l2": null,
+    "confidence": 0.0,
+    "adjacent": null,
+    "rationale": "Smart device platform infrastructure; not transportation-related and incorrectly included in corpus."
+  },
+  {
+    "slug": "meter-feeder",
+    "l1": "Fleet & Carrier Operations Technology",
+    "l2": "Transport Management, Scheduling & Workforce Software",
+    "confidence": 0.65,
+    "adjacent": "Urban Mobility & Passenger Transportation",
+    "rationale": "Fleet parking compliance tool; operational management for vehicle fleet compliance."
+  }
+]

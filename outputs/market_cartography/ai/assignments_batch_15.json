@@ -1,0 +1,722 @@
+[
+  {
+    "slug": "legalos",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Legal, Compliance & Risk",
+    "confidence": 0.72,
+    "adjacent": "Vertical Intelligence > Public Sector > Government & Public Administration",
+    "rationale": "LegalOS is an AI-native immigration law firm that automates legal petition workflows — core legal work targeting law firms and clients navigating regulatory/government processes. Immigration law is a specialized legal domain but the product is fundamentally legal workflow AI, best housed in the cross-industry Legal, Compliance & Risk segment."
+  },
+  {
+    "slug": "legion-health",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Clinical Care, Diagnostics & Documentation",
+    "confidence": 0.88,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Administration, RCM & Patient Access",
+    "rationale": "Legion Health delivers autonomous medical care starting with psychiatry, combining AI clinical decision support with direct care delivery and even regulatory authorization for AI prescribing. This is deeply clinical — it is automating the clinical labor itself, not just the administrative layer."
+  },
+  {
+    "slug": "legionfarm",
+    "l1": "Vertical Intelligence",
+    "l2": "Media & Entertainment",
+    "l3": "Gaming & Sports Industry Tools",
+    "confidence": 0.82,
+    "adjacent": "Personal AI > Play & Experience > Games & Entertainment",
+    "rationale": "LFCarry (formerly Legionfarm) is an AI-powered marketplace for professional gamers to offer coaching, carry, and companionship in AAA games — squarely a gaming-industry B2B platform connecting pros with paying clients, not a consumer game itself."
+  },
+  {
+    "slug": "legora",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Legal, Compliance & Risk",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Legora is explicitly an AI workspace for law firms and legal professionals that automates repetitive legal tasks and surfaces legal data — a clear fit for Legal, Compliance & Risk within Business Operations."
+  },
+  {
+    "slug": "lemonbox",
+    "l1": "Personal AI",
+    "l2": "Health & Wellbeing",
+    "l3": "Personal Health, Fitness & Wellness",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "LemonBox uses generative AI to create personalized daily supplement packs for individual consumers based on dietary habits, health goals, and biometric data — a direct-to-consumer personal health product with subscription delivery."
+  },
+  {
+    "slug": "lemonlime",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "General Workflow & Back Office",
+    "confidence": 0.72,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "LemonLime enables any business to deploy custom AI automations in minutes by learning from existing tools — a cross-functional workflow automation product targeting business operators, not a specific function or vertical."
+  },
+  {
+    "slug": "lemonslice",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Voice & Speech Infrastructure",
+    "confidence": 0.68,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Content, Design & Media Production",
+    "rationale": "LemonSlice provides interactive avatar models that give voice agents a face — real-time interactive video infrastructure built for voice agent developers, positioning it in the voice/speech infrastructure layer. The adjacent is media production given its video rendering capability."
+  },
+  {
+    "slug": "letter-ai",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Revenue > Marketing, Advertising & Growth",
+    "rationale": "Letter AI is a B2B revenue acceleration platform that automates collateral creation and sales training/coaching for sellers — primarily serving the sales function with training, coaching, and content enablement tools."
+  },
+  {
+    "slug": "letterbook",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Customer Support & Success",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Letterbook is explicitly an AI-native customer support platform positioned as an alternative to Zendesk, Freshdesk, and Intercom — a clear fit for Customer Support & Success."
+  },
+  {
+    "slug": "letterdrop",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Revenue > Marketing, Advertising & Growth",
+    "rationale": "Letterdrop identifies warm leads from conversations and drafts personalized outbound for hot prospects — a sales intelligence and outbound automation product focused on booking meetings and filling pipelines."
+  },
+  {
+    "slug": "levocred-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Levocred AI is a Company Brain for credit teams, plugging into loan tapes, credit agreements, and servicer reports — purpose-built for credit/lending workflows at financial institutions."
+  },
+  {
+    "slug": "lexi",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Legal, Compliance & Risk",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Lexi is an AI operating system for legal teams, law firms, and in-house counsel covering legal research, drafting, document review, and contract redlining — a comprehensive legal workflow AI platform."
+  },
+  {
+    "slug": "lexius",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Real Estate, Architecture & Property",
+    "confidence": 0.65,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Retail & E-commerce Operations",
+    "rationale": "Lexius turns corporate security cameras into AI security guards for large real estate portfolios, detecting shoplifting and incidents — primarily building intelligence for property and retail environments. The borderline arises because its end-users span retail and real estate."
+  },
+  {
+    "slug": "lexter-ai",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Legal, Compliance & Risk",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Lexter is the first legal LLM company in Brazil, already serving top law firms — a legal AI product with a geographic focus, clearly in Legal, Compliance & Risk."
+  },
+  {
+    "slug": "lifecast",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Content, Design & Media Production",
+    "confidence": 0.67,
+    "adjacent": "Vertical Intelligence > Media & Entertainment > Media, Creator & Entertainment Operations",
+    "rationale": "Lifecast makes software tools for creating state-of-the-art 3D VR video for film, robotics, and immersive media — professional content creation tooling that spans industries, best housed in Content, Design & Media Production."
+  },
+  {
+    "slug": "lifelike",
+    "l1": "Personal AI",
+    "l2": "Create & Produce",
+    "l3": "Personal Creation & Productivity",
+    "confidence": 0.50,
+    "adjacent": "Enabling AI > Models & Training > Foundation & Domain Models",
+    "rationale": "Lifelike is an inactive S23 company tagged under Generative AI with no product description available; based on the lifelike.app URL and founders' AI/ML research backgrounds, it most plausibly targeted consumer generative AI creation. Confidence is low due to insufficient information."
+  },
+  {
+    "slug": "liftigniter",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.78,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Retail & E-commerce Operations",
+    "rationale": "LiftIgniter uses ML personalization to optimize dynamic digital properties for publishers and retailers in real time — a cross-industry ML-powered personalization and growth tool primarily serving marketing and content recommendation use cases."
+  },
+  {
+    "slug": "light-anchor",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.65,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Light Anchor builds AI-run consumer brands, using AI to replace brand managers, marketers, and operators — primarily an AI-native marketing and brand management operation, though it is borderline as an autonomous business operations platform."
+  },
+  {
+    "slug": "lighthouz-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Logistics, Supply Chain & Fleet",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Lighthouz AI automates AP, AR, and collections for freight brokers — back-office AI deeply embedded in the freight brokerage vertical's financial operations."
+  },
+  {
+    "slug": "lightly",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Acquisition & Labeling",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Lightly helps ML teams label the right data by finding anomalies and failure patterns in datasets and improving dataset quality for model retraining — a direct fit for Data Acquisition & Labeling in the enabling layer."
+  },
+  {
+    "slug": "lightscreen-ai",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "HR, Recruiting & Workforce",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Lightscreen AI provides a voice and video AI interviewer for companies to identify skilled candidates — a recruiting and hiring automation tool serving the HR function."
+  },
+  {
+    "slug": "lightski",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "General Workflow & Back Office",
+    "confidence": 0.78,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Lightski deploys AI agents to replace document-heavy enterprise workflows broadly across intake and operations — a cross-functional workflow automation product without a single functional home."
+  },
+  {
+    "slug": "lightsprint",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.80,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Lightsprint is a collaborative platform for software teams to plan, preview, and ship with cloud agents — a product development acceleration tool for engineering teams."
+  },
+  {
+    "slug": "lighttwist",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Content, Design & Media Production",
+    "confidence": 0.80,
+    "adjacent": "Vertical Intelligence > Media & Entertainment > Media, Creator & Entertainment Operations",
+    "rationale": "LightTwist provides a realistic virtual video studio for recording and streaming shows with remote guests — professional-grade video production tooling for content creators and media professionals."
+  },
+  {
+    "slug": "ligo-biosciences",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Drug Discovery & Biological R&D",
+    "confidence": 0.72,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Materials & Scientific Engineering",
+    "rationale": "Ligo Biosciences builds next-generation deep-learning models for enzyme design to reduce the cost of chemical manufacturing — biological protein engineering that sits at the intersection of life sciences and chemical/materials science, primarily classified under Drug Discovery & Biological R&D given the enzyme/protein focus."
+  },
+  {
+    "slug": "lilac",
+    "l1": "Enabling AI",
+    "l2": "Compute & Silicon",
+    "l3": "Cloud, GPU & Distributed Compute",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Lilac taps idle GPUs from cloud providers and enterprises to provide cheaper inference compute — a GPU marketplace/compute arbitrage platform in the cloud and distributed compute layer."
+  },
+  {
+    "slug": "lilac-labs",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Restaurants, Hospitality & Travel",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Lilac Labs automates the drive-thru order-taking role for Quick Service Restaurants using voice AI — a highly specific vertical solution for QSR operations."
+  },
+  {
+    "slug": "linc",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Logistics, Supply Chain & Fleet",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Linc is an AI copilot for shippers, carriers, and brokers that parses inbound emails and documents to automate logistics vendor workflows — deeply embedded in freight and supply chain operations."
+  },
+  {
+    "slug": "lingodotdev",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Content, Design & Media Production",
+    "rationale": "Lingo.dev is a localization engineering platform where engineering teams build stateful translation APIs with glossaries and brand voice — developer-facing infrastructure for software localization, best housed under Coding & Documentation."
+  },
+  {
+    "slug": "linkgrep",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Search, Research & Analytics",
+    "confidence": 0.68,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Meetings, Documents & Collaboration",
+    "rationale": "LinkGrep is an AI browser copilot for teams that helps with knowledge sharing and information access across the web — a team knowledge search and research tool, though the collaboration angle makes it borderline with Meetings & Documents."
+  },
+  {
+    "slug": "linum",
+    "l1": "Enabling AI",
+    "l2": "Models & Training",
+    "l3": "Foundation & Domain Models",
+    "confidence": 0.70,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Content, Design & Media Production",
+    "rationale": "Linum builds generative video models — the core product is the generative model itself (accessed as infrastructure), placing it in Foundation & Domain Models rather than an application layer."
+  },
+  {
+    "slug": "linzumi",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.72,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Linzumi is a team chat interface for engineering teams to direct and coordinate dozens of AI coding agents — a collaboration and management layer for software development with AI, serving the engineering function."
+  },
+  {
+    "slug": "lio",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Lio builds a multi-agent procurement workforce for enterprise companies — procurement automation is a clear fit for Finance, Accounting & Procurement within Business Operations."
+  },
+  {
+    "slug": "litellm",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "LiteLLM is an open-source LLM Gateway with 50K+ stars that provides a unified API for calling 100+ LLM providers — a foundational SDK/API layer for AI application developers."
+  },
+  {
+    "slug": "liva-ai",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Acquisition & Labeling",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Liva AI collects targeted audio and video training data for model labs — a data acquisition service supplying training datasets to frontier AI companies."
+  },
+  {
+    "slug": "liveflow",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "LiveFlow is a unified AI-ERP and FP&A platform targeting the accounting and finance industry — clearly Finance, Accounting & Procurement within Business Operations."
+  },
+  {
+    "slug": "lizza",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Lizza's AI assistant finds, contacts, and manages collaborations with content creators for D2C brands — influencer/creator marketing automation that directly serves the marketing and growth function."
+  },
+  {
+    "slug": "llm-stats",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "LLM Stats builds independent, contamination-proof AI benchmarks and maintains the most complete LLM leaderboard — an evaluation infrastructure company for the AI builder community."
+  },
+  {
+    "slug": "locata",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Locata automates the referral management process for Primary Care clinics using AI agents — a healthcare administrative workflow product focused on patient access and referral coordination."
+  },
+  {
+    "slug": "locke",
+    "l1": "Vertical Intelligence",
+    "l2": "Public Sector",
+    "l3": "Government & Public Administration",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Business Operations > Legal, Compliance & Risk",
+    "rationale": "Locke builds an AI-native government affairs firm — its core value is in how companies engage with government processes, placing it in the Public Sector vertical. The adjacent is Legal/Compliance given the regulatory engagement nature."
+  },
+  {
+    "slug": "locus",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.72,
+    "adjacent": "Enabling AI > Deploy & Control > AI Security, Safety & Governance",
+    "rationale": "Locus provides payment infrastructure for AI agents — financial execution capability that enables autonomous agents to complete open-ended workflows, sitting within the agent enablement layer."
+  },
+  {
+    "slug": "logical",
+    "l1": "Personal AI",
+    "l2": "Assist & Discover",
+    "l3": "Personal Assistants & Search",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Meetings, Documents & Collaboration",
+    "rationale": "Logical is a proactive desktop copilot for everyday tasks — a personal AI assistant that watches context and reduces friction for individual use, positioned as consumer/personal rather than enterprise."
+  },
+  {
+    "slug": "logosguard",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "AI Security, Safety & Governance",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "LogosGuard is a sensitive data redaction layer that intercepts prompts before they reach AI tools like ChatGPT and Claude — a classic AI security and privacy guardrail product in the Deploy & Control layer."
+  },
+  {
+    "slug": "loopfour",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.80,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Loopfour provides deterministic, auditable automation for finance workflows that teams dread — specifically targeting accounting and finance process automation, though the cross-functional automation angle slightly pulls toward General Workflow."
+  },
+  {
+    "slug": "lopus",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Search, Research & Analytics",
+    "confidence": 0.75,
+    "adjacent": "Horizontal Work > Business Operations > Finance, Accounting & Procurement",
+    "rationale": "Lopus is a headless data team that provides AI-driven business intelligence without hallucinations — a research and analytics product serving knowledge workers who need reliable data analysis."
+  },
+  {
+    "slug": "lotas",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Lotas is AI for quantitative trading — a capital markets and trading application embedded in the financial services vertical."
+  },
+  {
+    "slug": "lovage",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Customer Support & Success",
+    "confidence": 0.65,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Restaurants, Hospitality & Travel",
+    "rationale": "Lovage automatically fills empty appointment slots for beauty professionals through outreach to clients — primarily a customer acquisition and retention tool for small service businesses. The beauty-specific focus is borderline vertical, but the core mechanic (client engagement, appointment filling) generalizes across service industries."
+  },
+  {
+    "slug": "lua-global-inc",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Enterprise Agents & AI Coworkers",
+    "confidence": 0.68,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Lua is described as a mid-market agent platform delivering enterprise AI reliability — positioned as an AI digital worker deployment platform for businesses rather than a developer framework, fitting Enterprise Agents & AI Coworkers."
+  },
+  {
+    "slug": "luca",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Retail & E-commerce Operations",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Luca is a modern pricing engine for retailers — a specialized vertical AI tool for merchandise pricing strategy in retail operations."
+  },
+  {
+    "slug": "luca-iq",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.78,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Luca IQ is an API-first tax calculator and IRS-authorized e-filing engine for CPAs and accounting firms — tax and accounting infrastructure primarily serving the finance and accounting function, with an enabling-layer API component."
+  },
+  {
+    "slug": "lucent",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Search, Research & Analytics",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Revenue > Marketing, Advertising & Growth",
+    "rationale": "Lucent is an AI product manager that automatically improves products by analyzing user behavior sessions — a product analytics and behavioral intelligence tool that helps teams make data-driven product decisions."
+  },
+  {
+    "slug": "lucidic-ai",
+    "l1": "Enabling AI",
+    "l2": "Models & Training",
+    "l3": "Training, Fine-tuning & Optimization",
+    "confidence": 0.70,
+    "adjacent": "Enabling AI > Models & Training > AI Research & Reasoning Systems",
+    "rationale": "Lucidic AI is developing a new paradigm for teaching models through experience-based learning — fundamental model training methodology research, placed in Training & Optimization with an adjacent in AI Research & Reasoning."
+  },
+  {
+    "slug": "luciq",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.75,
+    "adjacent": "Horizontal Work > Software Engineering & IT > Testing, Quality & App Security",
+    "rationale": "Luciq (formerly Instabug) is an agentic observability platform for mobile that uses AI agents to detect, prioritize, and resolve issues across the app lifecycle — an AI-powered observability and quality management product."
+  },
+  {
+    "slug": "lucis",
+    "l1": "Personal AI",
+    "l2": "Health & Wellbeing",
+    "l3": "Personal Health, Fitness & Wellness",
+    "confidence": 0.85,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "Lucis is a Function Health equivalent for Europe, combining AI with blood testing to deliver actionable personal health insights — a direct-to-consumer personal health AI product."
+  },
+  {
+    "slug": "lumari",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Logistics, Supply Chain & Fleet",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Business Operations > Finance, Accounting & Procurement",
+    "rationale": "Lumari is an AI Digital Workers platform for supply chain, purpose-built for direct materials procurement and supply chain execution — vertical supply chain automation with some overlap into procurement."
+  },
+  {
+    "slug": "lume-2",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Pipelines & Transformation",
+    "confidence": 0.68,
+    "adjacent": "Horizontal Work > Software Engineering & IT > Coding, Build & Documentation",
+    "rationale": "Lume speeds up customer data implementation by helping teams analyze, map, and ingest customer data 87% faster — a data integration and transformation tool that accelerates API data onboarding for technical teams."
+  },
+  {
+    "slug": "lumeria",
+    "l1": "Personal AI",
+    "l2": "Health & Wellbeing",
+    "l3": "Personal Health, Fitness & Wellness",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Lumeria is an 'Oura Ring for skin' — a consumer AI product that analyzes skin and delivers personalized skincare insights, directly targeting individual users' health and wellness."
+  },
+  {
+    "slug": "lumetric",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Search, Research & Analytics",
+    "rationale": "Lumetric is an AI analyst for deal teams that builds models, decks, and cleans data — deal teams are primarily M&A, private equity, and investment banking professionals, placing this in financial services rather than generic analytics."
+  },
+  {
+    "slug": "lumina",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "HR, Recruiting & Workforce",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Lumina is an AI+human powered job platform in Southeast Asia with 1.5 million workers helping 30K companies recruit and optimize — a recruiting and workforce platform serving the HR function."
+  },
+  {
+    "slug": "luminal",
+    "l1": "Enabling AI",
+    "l2": "Models & Training",
+    "l3": "Training, Fine-tuning & Optimization",
+    "confidence": 0.78,
+    "adjacent": "Enabling AI > Compute & Silicon > Cloud, GPU & Distributed Compute",
+    "rationale": "Luminal builds an ML framework and compiler that generates optimized GPU code, achieving 10x model speed improvements — a model optimization and compilation tool for the enabling infrastructure layer."
+  },
+  {
+    "slug": "lumona",
+    "l1": "Personal AI",
+    "l2": "Assist & Discover",
+    "l3": "Personal Assistants & Search",
+    "confidence": 0.75,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Search, Research & Analytics",
+    "rationale": "Lumona is an AI-enabled consumer search engine that surfaces social media insights for product research decisions — a consumer-facing discovery and search product, though it serves knowledge workers too."
+  },
+  {
+    "slug": "lunabill",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "LunaBill builds AI voice callers for healthcare billing teams to automate insurance claim follow-up calls — directly targeting the revenue cycle management and billing operations of healthcare organizations."
+  },
+  {
+    "slug": "lunajoy-health",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Clinical Care, Diagnostics & Documentation",
+    "confidence": 0.82,
+    "adjacent": "Personal AI > Health & Wellbeing > Personal Health, Fitness & Wellness",
+    "rationale": "LunaJoy Health is an AI-powered care platform for precision mental health starting with women — clinical care delivery combining intelligent automation with specialized care, primarily a clinical healthcare product."
+  },
+  {
+    "slug": "lunavo",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Logistics, Supply Chain & Fleet",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Lunavo is the AI assistant for freight carriers, plugging into their toolstack to run carrier operations — a deeply vertical logistics product for carriers."
+  },
+  {
+    "slug": "luthor",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Legal, Compliance & Risk",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Revenue > Marketing, Advertising & Growth",
+    "rationale": "Luthor provides real-time governance for enterprise communications, reviewing and enforcing marketing content compliance — a compliance and regulatory enforcement product for enterprise communications, with a marketing adjacent."
+  },
+  {
+    "slug": "lynx",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "DevOps, SRE & IT Operations",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Lynx is an AI platform that investigates and resolves engineering incidents and production outages directly in the environment — a clear DevOps and SRE tool for incident response and operations reliability."
+  },
+  {
+    "slug": "lyrebird",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Voice & Speech Infrastructure",
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Lyrebird offers next-generation speech synthesis technologies for developers — a pure-play text-to-speech infrastructure company that is the canonical example of Voice & Speech Infrastructure."
+  },
+  {
+    "slug": "lysto",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.75,
+    "adjacent": "Horizontal Work > Revenue > Marketing, Advertising & Growth",
+    "rationale": "Lysto is a revenue intelligence platform for startups that provides automatic insights and drives revenue growth — primarily serving the sales and revenue development function with intelligence tooling."
+  },
+  {
+    "slug": "macadamia",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.72,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Macadamia builds AI agents for complex engineering projects, automating both engineering and business processes — primarily a software development acceleration tool for engineering teams, with a process automation component."
+  },
+  {
+    "slug": "mach9",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Construction & Field Operations",
+    "confidence": 0.85,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Materials & Scientific Engineering",
+    "rationale": "Mach9 is AI CAD software for civil engineering that automates feature extraction for modeling and understanding the built world — civil engineering and infrastructure modeling fits Construction & Field Operations."
+  },
+  {
+    "slug": "machine0",
+    "l1": "Enabling AI",
+    "l2": "Compute & Silicon",
+    "l3": "Cloud, GPU & Distributed Compute",
+    "confidence": 0.75,
+    "adjacent": "Enabling AI > Build & Orchestrate > Browser & Computer-Use Infrastructure",
+    "rationale": "machine0 provides CLI-provisioned cloud VMs billed by the minute specifically for AI agents — agent compute infrastructure that primarily provides scalable cloud compute, though the agent-specific use case creates an adjacent with browser and computer-use infrastructure."
+  },
+  {
+    "slug": "macromoltek",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Drug Discovery & Biological R&D",
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Macromoltek is a computational antibody design company doing de novo drug design — a textbook Life Sciences > Drug Discovery company using computational biology."
+  },
+  {
+    "slug": "madethis",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Browser & Computer-Use Infrastructure",
+    "confidence": 0.68,
+    "adjacent": "Horizontal Work > Business Operations > Enterprise Agents & AI Coworkers",
+    "rationale": "MadeThis (formerly Castari) is the runtime for agents that need a computer — described as 'Vercel for AI Agents' providing agent execution infrastructure, placing it in Browser & Computer-Use Infrastructure. The autonomous business platform angle also suggests Enterprise AI Coworkers."
+  },
+  {
+    "slug": "mage-legal",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Legal, Compliance & Risk",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Mage Legal provides automatic AI legal diligence across data rooms — surfacing red flags, drafting memos, and comparing redlines for M&A and legal due diligence workflows."
+  },
+  {
+    "slug": "magic",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "General Workflow & Back Office",
+    "confidence": 0.65,
+    "adjacent": "Horizontal Work > Business Operations > Enterprise Agents & AI Coworkers",
+    "rationale": "Magic is a platform for accessing quality virtual assistants to scale businesses — an AI-augmented VA service for cross-functional business tasks, best housed in General Workflow & Back Office given its broad mandate."
+  },
+  {
+    "slug": "magic-hour",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Content, Design & Media Production",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Magic Hour is a professional AI video generation platform that combines the best AI video models into a single workflow for creating amazing videos — a professional content creation tool."
+  },
+  {
+    "slug": "magic-loops",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.70,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Magic Loops enables automating tasks with natural language combined with code — a no-code/low-code AI application builder that allows anyone to create automations, sitting in the AI App Builders layer."
+  },
+  {
+    "slug": "magic-patterns",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Content, Design & Media Production",
+    "rationale": "Magic Patterns is an AI design tool for product teams to go from idea to production — enabling product and engineering teams to iterate on UI/product designs rapidly, primarily serving the software development function."
+  },
+  {
+    "slug": "magicflow",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Magicflow is a Gen AI evaluation and curation platform for prompt engineers and AI data scientists to run experiments at scale and perfect AI pipelines — a clear AI evaluation and observability tool."
+  },
+  {
+    "slug": "magicode",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "MagiCode is an AI frontend engineer agent that writes, reviews, and rigorously tests code before pushing PRs — a coding AI agent directly serving software development teams."
+  }
+]

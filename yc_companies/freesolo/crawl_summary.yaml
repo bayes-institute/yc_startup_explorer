@@ -1,0 +1,46 @@
+slug: freesolo
+name: Freesolo
+website: https://freesolo.co
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 2
+skipped: null
+error: null
+pages:
+  - url: https://freesolo.co
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://platform.freesolo.co/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://platform.freesolo.co/forgot-password
+    route: /forgot-password
+    file: forgot-password.md
+    status: success
+    images_saved: 1
+  - url: https://freesolo.co/flash
+    route: /flash
+    file: flash.md
+    status: success
+    images_saved: 0
+  - url: https://freesolo.co/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://docs.freesolo.co/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://platform.freesolo.co/_next/static/media/lockup.0ik4x--d92ipa.svg?dpl=dpl_3GsUckbkiEN34QTxTR57id3GUNkn
+    file: 01_lockup_0ik4x--d92ipa.svg
+  - url: https://platform.freesolo.co/_next/static/media/lockup.0ik4x--d92ipa.svg?dpl=dpl_3GsUckbkiEN34QTxTR57id3GUNkn
+    file: 02_lockup_0ik4x--d92ipa.svg

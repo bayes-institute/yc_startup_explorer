@@ -1,0 +1,107 @@
+{
+  "industry": "Telecommunications",
+  "slug": "telecommunications",
+  "company_count": 12,
+  "depth": "L1/L2",
+  "primary_axis": "Position in the telecom value chain: whether companies build and operate the connectivity layer or build software applications that run on top of existing network infrastructure.",
+  "candidate_axes": [
+    {
+      "axis": "Value chain position (chosen)",
+      "structure": "Network/connectivity layer → Application/software layer",
+      "why_works": "Defines fundamentally different capital structures, regulatory obligations, competitive dynamics, and buyer relationships. Network builders face spectrum licensing, CAPEX-heavy tower deployments, and carrier negotiations; software companies face SaaS metrics, API costs, and workflow integration. This boundary also predicts which competitors, acquirers, and investors a company encounters.",
+      "why_fails": "MVNOs and IoT networks blur the line by renting infrastructure while operating as virtual carriers; ISP-enablement tools (Necto) support builders without being builders themselves, requiring a distinct sub-segment."
+    },
+    {
+      "axis": "Buyer type (B2B vs. Consumer)",
+      "structure": "Business buyers → Consumer end-users",
+      "why_works": "Cleanly separates business software tools (Devyce, Profig, Sendblue, Smobi) from consumer connectivity services (fluke, Tizeti, Wifi Dabba, Somos).",
+      "why_fails": "Does not capture the infrastructure vs. application divide; a consumer ISP and a consumer MVNO have very different competitive dynamics despite sharing a buyer type. Fails to explain Beep (B2B IoT) or Necto (B2B ISP tooling)."
+    },
+    {
+      "axis": "Geography (Developed vs. Emerging Markets)",
+      "structure": "Developed-market companies → Emerging-market companies",
+      "why_works": "Strong secondary signal — most connectivity companies target emerging markets where incumbent infrastructure is weak, while most software companies operate in developed markets.",
+      "why_fails": "Geography is a deployment choice, not a fundamental market boundary. It does not separate network-layer from application-layer businesses and cannot explain companies with mixed or evolving geographies."
+    },
+    {
+      "axis": "Technology type (Mobile, Broadband, IoT, Messaging)",
+      "structure": "Mobile cellular → Fixed broadband → IoT sensor networks → Business messaging",
+      "why_works": "Captures the underlying protocol and technology stack, which drives regulatory regimes, vendor partnerships, and hardware requirements.",
+      "why_fails": "Too granular and creates artificial overlaps — a mobile MVNO and a mobile messaging app both appear under 'mobile' despite being in completely different competitive arenas. Crossing the infrastructure/application boundary is the bigger distinction."
+    }
+  ],
+  "taxonomy": [
+    {
+      "l1": "Connectivity Services",
+      "definition": "Companies that build, operate, or directly enable the physical or virtual infrastructure for internet and mobile connectivity, including broadband ISPs, MVNOs, IoT networks, and the tooling to launch them.",
+      "boundary_in": "Broadband ISPs, wireless ISPs, mobile virtual network operators, IoT-specific cellular networks, and platforms for launching ISPs. The defining test is whether the company's product delivers or enables raw connectivity.",
+      "boundary_out": "Application software that uses connectivity but does not provide it. Business messaging tools, virtual phone number apps, and professional networking platforms are excluded even if they depend on telecom infrastructure.",
+      "children": [
+        {
+          "l2": "Emerging Market Broadband",
+          "definition": "Fixed or fixed-wireless ISPs targeting underserved urban populations in developing regions, often using unlicensed spectrum, solar power, or decentralized architecture to achieve affordable, high-availability broadband where incumbent carriers have failed or overpriced.",
+          "boundary_in": "Somos (Colombia, unlicensed-spectrum radio at 1 Gbps), Tizeti (Nigeria, solar-powered Wi-Fi towers), Wifi Dabba (India, decentralized broadband for humans and machines).",
+          "boundary_out": "Developed-market ISPs; mobile operators providing cellular data rather than fixed broadband; IoT networks focused on machine data rather than general-purpose internet access."
+        },
+        {
+          "l2": "Mobile Connectivity & MVNOs",
+          "definition": "Mobile operators or virtual operators that provide consumer or business mobile service by renting spectrum and infrastructure from incumbents, competing on pricing transparency, digital-first experience, or flexible plan structures.",
+          "boundary_in": "fluke (Brazil, digital MVNO with 50% lower CAC vs. incumbents), Volk Wireless (wireless connectivity, exact positioning undisclosed at time of corpus collection).",
+          "boundary_out": "Fixed broadband ISPs; business phone number applications that do not hold carrier relationships or SIM infrastructure; IoT connectivity platforms."
+        },
+        {
+          "l2": "IoT & Sensor Networks",
+          "definition": "Connectivity platforms purpose-built for machine-to-machine communication, deploying battery-powered sensors that transmit location, environmental, and operational data over cellular or low-power wireless networks for industrial and commercial use.",
+          "boundary_in": "Beep (cellular-connected IoT sensors with 10-year battery life, reporting GPS, temperature, moisture, pressure, altitude, and motion).",
+          "boundary_out": "General-purpose broadband ISPs; business messaging platforms; analytics software without embedded hardware or connectivity."
+        },
+        {
+          "l2": "ISP Enablement & Infrastructure Tooling",
+          "definition": "Platforms and toolkits that provide the software, hardware, or operational components needed to launch and run an ISP, acting as an enabler for network operators rather than operating a network themselves.",
+          "boundary_in": "Necto (ISP starter kit — all components required to start an ISP).",
+          "boundary_out": "ISPs that actually build and operate their own networks; business communications software with no network-launch function."
+        }
+      ]
+    },
+    {
+      "l1": "Business Communications Software",
+      "definition": "Application-layer software that leverages existing telecom infrastructure to deliver business communication tools — virtual phone systems, business messaging platforms, and CRM-integrated calling — without owning or operating the underlying network.",
+      "boundary_in": "Virtual business phone systems, PBX replacements, SMS/iMessage/RCS business messaging platforms, and CRM-integrated voice tools targeting B2B buyers. Defined by the absence of network ownership and the presence of business workflow integration.",
+      "boundary_out": "Companies that own or operate connectivity infrastructure; consumer-facing MVNOs or ISPs; general-purpose SMS APIs without specific B2B workflow focus; professional networking platforms not tied to messaging or calls.",
+      "children": [
+        {
+          "l2": "Business Voice & Virtual Phone Systems",
+          "definition": "Software that virtualizes business phone numbers, calls, and PBX capabilities, allowing companies to manage voice communication through cloud platforms with analytics, transcription, call tracking, and CRM integration.",
+          "boundary_in": "Devyce (business phone numbers in an app, instant provisioning, analytics portal, hybrid-work focus), Profig (transcription, call tracking, voice broadcasting, CRM integration).",
+          "boundary_out": "SMS or rich-messaging platforms focused on text channels; IoT connectivity; consumer mobile operators; full UCaaS suites that include video and team collaboration."
+        },
+        {
+          "l2": "Business Messaging Platforms",
+          "definition": "Software platforms that enable companies to send rich, interactive, or channel-specific messages — iMessage, RCS, or SMS — to prospects and customers for sales engagement, lead nurturing, and marketing workflows.",
+          "boundary_in": "Sendblue (iMessage for sales — virtual iMessage business lines with 70% higher response rates), Smobi (AI-powered RCS business messaging with branded, personalized content).",
+          "boundary_out": "Voice-only phone systems; general-purpose programmable SMS APIs (e.g., Twilio) without a specific B2B sales/marketing workflow layer; IoT data-transmission networks."
+        }
+      ]
+    },
+    {
+      "l1": "Network Intelligence & Professional Networks",
+      "definition": "Platforms that map or analyze communication and relationship networks to surface actionable intelligence, sitting adjacent to telecommunications but without delivering connectivity or communication services directly.",
+      "boundary_in": "Index (professional relationship mapping using public and private relationship data to surface warm introductions via colleague networks).",
+      "boundary_out": "ISPs, MVNOs, IoT networks, business phone systems, and messaging tools. This segment captures companies categorized under telecom whose core product is relationship-graph analytics rather than connectivity or communication delivery.",
+      "children": []
+    }
+  ],
+  "crowded_areas": [
+    "Emerging Market Broadband — three companies (Somos, Tizeti, Wifi Dabba) attacking structurally similar problems in distinct geographies (Colombia, Nigeria, India), creating a tight ideological cluster with shared investment thesis but non-overlapping serviceable markets.",
+    "Business Messaging Platforms — two companies (Sendblue on iMessage, Smobi on RCS) both targeting B2B messaging workflows, with high channel-substitutability risk as Apple, Google, and carriers normalize cross-channel interoperability."
+  ],
+  "white_spaces": [
+    "Developed-market residential or enterprise broadband innovation — no YC company competes against US/EU cable or fiber incumbents",
+    "Carrier-grade infrastructure and network management — 5G network slicing, private LTE/5G for enterprises, SD-WAN, and open-RAN tooling are absent",
+    "Telecom cybersecurity — SIM-swap prevention, SS7 vulnerability mitigation, roaming fraud, and identity verification at the carrier layer",
+    "Voice AI and conversational IVR — AI-native call-center, IVR replacement, and real-time voice AI for carrier-grade deployments",
+    "Number portability, telephone fraud analytics, and STIR/SHAKEN-layer compliance tooling",
+    "Satellite and rural connectivity — LEO/GEO broadband aggregation and ground-terminal innovation for rural or maritime use cases"
+  ],
+  "market_synthesis": "The YC telecom portfolio reveals a bifurcated bet: roughly half the companies are infrastructure-first connectivity plays targeting emerging markets where incumbent networks are expensive, absent, or technically deficient, while the other half are software-first tools commoditizing traditional telecom functions — phone systems, business messaging — for B2B buyers in developed markets. The infrastructure segment is geographically distributed (Latin America, Africa, South Asia) but shares a common thesis that leapfrog technology such as unlicensed-spectrum radio, solar-powered Wi-Fi towers, and decentralized architectures can out-compete legacy carriers on cost. The software segment reflects the broader SaaS-ification of telecoms, where API-first startups displace legacy PBX and carrier messaging without touching the network layer. Conspicuously absent are plays in enterprise networking (SD-WAN, private 5G), carrier-grade security, satellite connectivity, and voice AI — areas representing large incumbent spend with minimal YC representation."
+}

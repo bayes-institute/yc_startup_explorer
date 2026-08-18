@@ -1,0 +1,58 @@
+slug: siftly
+name: Siftly
+website: https://siftly.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://siftly.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://siftly.ai/features/ai-brand-monitoring
+    route: /features/ai-brand-monitoring
+    file: features/ai-brand-monitoring.md
+    status: success
+    images_saved: 0
+  - url: https://siftly.ai/features/ai-citation-tracking
+    route: /features/ai-citation-tracking
+    file: features/ai-citation-tracking.md
+    status: success
+    images_saved: 0
+  - url: https://siftly.ai/features/chatgpt-visibility
+    route: /features/chatgpt-visibility
+    file: features/chatgpt-visibility.md
+    status: success
+    images_saved: 0
+  - url: https://siftly.ai/features/competitor-benchmarking
+    route: /features/competitor-benchmarking
+    file: features/competitor-benchmarking.md
+    status: success
+    images_saved: 0
+  - url: https://siftly.ai/features/share-of-voice
+    route: /features/share-of-voice
+    file: features/share-of-voice.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://siftly.ai/images/landing/bird_envelope.webp
+    file: 01_bird_envelope.webp
+  - url: https://siftly.ai/images/landing/customer-logos/compup.png
+    file: 02_compup.png
+  - url: https://siftly.ai/images/landing/customer-logos/compup.png
+    file: 03_compup.png
+  - url: https://siftly.ai/images/landing/customer-logos/memorystore.png
+    file: 04_memorystore.png
+  - url: https://siftly.ai/images/landing/customer-logos/memorystore.png
+    file: 05_memorystore.png
+  - url: https://siftly.ai/images/landing/customer-logos/contractsai.png
+    file: 06_contractsai.png
+  - url: https://siftly.ai/images/landing/customer-logos/contractsai.png
+    file: 07_contractsai.png
+  - url: https://siftly.ai/images/landing/customer-logos/echoleads.png
+    file: 08_echoleads.png

@@ -1,0 +1,42 @@
+slug: laika
+name: LAIKA
+website: https://laika.com.co/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://laika.com.co/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://laika.com.co/services
+    route: /services
+    file: services.md
+    status: success
+    images_saved: 0
+  - url: https://laika.com.co/promociones
+    route: /promociones
+    file: promociones.md
+    status: success
+    images_saved: 0
+  - url: https://laika.com.co/tiendas
+    route: /tiendas
+    file: tiendas.md
+    status: success
+    images_saved: 0
+  - url: https://laika.com.co/membership
+    route: /membership
+    file: membership.md
+    status: success
+    images_saved: 0
+  - url: https://laika.com.co/perros
+    route: /perros
+    file: perros.md
+    status: success
+    images_saved: 0
+images: []

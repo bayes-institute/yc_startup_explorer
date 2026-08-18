@@ -1,0 +1,26 @@
+slug: opusense-ai
+name: Opusense AI
+website: https://www.opusense.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 2
+pages_failed: 0
+images_downloaded: 2
+skipped: null
+error: null
+pages:
+  - url: https://www.opusense.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 2
+  - url: https://www.opusense.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.opusense.com/images/opusense-icon.svg
+    file: 01_opusense-icon.svg
+  - url: https://www.opusense.com/images/opusense-icon.svg
+    file: 02_opusense-icon.svg

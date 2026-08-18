@@ -1,0 +1,58 @@
+slug: veria-labs
+name: Veria Labs
+website: https://verialabs.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://verialabs.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://verialabs.com/case-studies/stoffel
+    route: /case-studies/stoffel
+    file: case-studies/stoffel.md
+    status: success
+    images_saved: 0
+  - url: https://verialabs.com/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://verialabs.com/blog/hacking-a16z
+    route: /blog/hacking-a16z
+    file: blog/hacking-a16z.md
+    status: success
+    images_saved: 0
+  - url: https://verialabs.com/blog/technical-breakdown-of-jolt
+    route: /blog/technical-breakdown-of-jolt
+    file: blog/technical-breakdown-of-jolt.md
+    status: success
+    images_saved: 0
+  - url: https://verialabs.com/blog/forging-transactions-on-aleo
+    route: /blog/forging-transactions-on-aleo
+    file: blog/forging-transactions-on-aleo.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://verialabs.com/static/clients-logos/Phantom-Logo-Black.svg
+    file: 01_Phantom-Logo-Black.svg
+  - url: https://verialabs.com/static/ycomb.png
+    file: 02_ycomb.png
+  - url: https://verialabs.com/static/clients-logos/infisical.svg
+    file: 03_infisical.svg
+  - url: https://verialabs.com/static/clients-logos/tempo.svg
+    file: 04_tempo.svg
+  - url: https://verialabs.com/static/clients-logos/pydantic.svg
+    file: 05_pydantic.svg
+  - url: https://verialabs.com/static/clients-logos/stoffel.svg
+    file: 06_stoffel.svg
+  - url: https://verialabs.com/static/clients-logos/posthog-logo-black.svg
+    file: 07_posthog-logo-black.svg
+  - url: https://verialabs.com/static/clients-logos/calcom.svg
+    file: 08_calcom.svg

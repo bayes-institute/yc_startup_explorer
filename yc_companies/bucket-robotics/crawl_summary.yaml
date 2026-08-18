@@ -1,0 +1,52 @@
+slug: bucket-robotics
+name: Bucket Robotics
+website: https://bucket.bot
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 3
+pages_failed: 3
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://bucket.bot
+    route: /
+    file: index.md
+    status: success
+    images_saved: 3
+  - url: https://www.bucket.bot/platform
+    route: /platform
+    file: platform.md
+    status: success
+    images_saved: 2
+  - url: https://www.bucket.bot/Bucket_Robotics_MVPro_Feature.pdf
+    status: failed
+    error: "page.goto: Download is starting\nCall log:\n\e[2m  - navigating to \"https://www.bucket.bot/Bucket_Robot"
+  - url: https://www.bucket.bot/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 3
+  - url: https://www.bucket.bot/deployments
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.bucket.bot/deploym"
+  - url: https://www.bucket.bot/company
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.bucket.bot/company"
+images:
+  - url: https://www.bucket.bot/assets/darkmode_logo-BgLGjdwn.png
+    file: 01_darkmode_logo-BgLGjdwn.png
+  - url: https://www.bucket.bot/assets/q1_kit_final_hero-DWBLBNxQ.png
+    file: 02_q1_kit_final_hero-DWBLBNxQ.png
+  - url: https://www.bucket.bot/assets/awardable-badge-white-D-mk9dCM.png
+    file: 03_awardable-badge-white-D-mk9dCM.png
+  - url: https://www.bucket.bot/assets/darkmode_logo-BgLGjdwn.png
+    file: 04_darkmode_logo-BgLGjdwn.png
+  - url: https://www.bucket.bot/assets/awardable-badge-white-D-mk9dCM.png
+    file: 05_awardable-badge-white-D-mk9dCM.png
+  - url: https://www.bucket.bot/assets/q1_kit_final_hero-DWBLBNxQ.png
+    file: 06_q1_kit_final_hero-DWBLBNxQ.png
+  - url: https://www.bucket.bot/assets/darkmode_logo-BgLGjdwn.png
+    file: 07_darkmode_logo-BgLGjdwn.png
+  - url: https://www.bucket.bot/assets/awardable-badge-white-D-mk9dCM.png
+    file: 08_awardable-badge-white-D-mk9dCM.png

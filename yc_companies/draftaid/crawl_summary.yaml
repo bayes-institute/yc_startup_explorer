@@ -1,0 +1,58 @@
+slug: draftaid
+name: Draftaid
+website: https://draftaid.io/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://draftaid.io/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 7
+  - url: https://draftaid.io/product
+    route: /product
+    file: product.md
+    status: success
+    images_saved: 1
+  - url: https://draftaid.io/integrations
+    route: /integrations
+    file: integrations.md
+    status: success
+    images_saved: 0
+  - url: https://draftaid.io/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://draftaid.io/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://draftaid.io/blog/why-2d-drawings-still-matter/
+    route: /blog/why-2d-drawings-still-matter/
+    file: blog/why-2d-drawings-still-matter.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.unicornplatform.com/static/img/twemoji/1f468-1f3fb-200d-1f3eb.svg
+    file: 01_1f468-1f3fb-200d-1f3eb.svg
+  - url: https://cdn.unicornplatform.com/static/img/twemoji/1f468-1f3fb-200d-1f527.svg
+    file: 02_1f468-1f3fb-200d-1f527.svg
+  - url: https://cdn.unicornplatform.com/static/img/twemoji/1f3cd.svg
+    file: 03_1f3cd.svg
+  - url: https://cdn.unicornplatform.com/static/img/twemoji/1f528.svg
+    file: 04_1f528.svg
+  - url: https://cdn.unicornplatform.com/static/img/twemoji/1f6a7.svg
+    file: 05_1f6a7.svg
+  - url: https://cdn.unicornplatform.com/static/img/icons/corner-top--blue.svg
+    file: 06_corner-top--blue.svg
+  - url: https://cdn.unicornplatform.com/static/img/twemoji/1f914.svg
+    file: 07_1f914.svg
+  - url: https://cdn.unicornplatform.com/static/img/icons/corner-top--blue.svg
+    file: 08_corner-top--blue.svg

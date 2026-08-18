@@ -1,0 +1,42 @@
+slug: parley
+name: Parley
+website: https://parley.so
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://parley.so
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.parley.so/about.v2
+    route: /about.v2
+    file: about.v2.md
+    status: success
+    images_saved: 0
+  - url: https://www.parley.so/solutions/drafting
+    route: /solutions/drafting
+    file: solutions/drafting.md
+    status: success
+    images_saved: 0
+  - url: https://www.parley.so/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://app.parley.so/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.parley.so/waitlist
+    route: /waitlist
+    file: waitlist.md
+    status: success
+    images_saved: 0
+images: []

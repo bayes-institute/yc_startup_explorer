@@ -1,0 +1,58 @@
+slug: fifth-door
+name: Fifth Door
+website: https://fifthdoor.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://fifthdoor.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 7
+  - url: https://fifthdoor.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 1
+  - url: https://play.fifthdoor.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://play.fifthdoor.com/discover/p/salad-suspect
+    route: /discover/p/salad-suspect
+    file: discover/p/salad-suspect.md
+    status: success
+    images_saved: 0
+  - url: https://play.fifthdoor.com/discover/p/dungeon-blitz
+    route: /discover/p/dungeon-blitz
+    file: discover/p/dungeon-blitz.md
+    status: success
+    images_saved: 0
+  - url: https://play.fifthdoor.com/discover/p/grift-tree
+    route: /discover/p/grift-tree
+    file: discover/p/grift-tree.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.magicpatterns.com/patterns/generated-images/5ccd43da-eff3-4ec4-9183-39aed7d87849.jpg
+    file: 01_5ccd43da-eff3-4ec4-9183-39aed7d87849.jpg
+  - url: https://cdn.magicpatterns.com/patterns/generated-images/d91ae333-b5af-48b4-9d0c-1f42fccc7c64.jpg
+    file: 02_d91ae333-b5af-48b4-9d0c-1f42fccc7c64.jpg
+  - url: https://cdn.magicpatterns.com/patterns/generated-images/7df4607d-ecf1-4767-9b91-018f73d0dd76.jpg
+    file: 03_7df4607d-ecf1-4767-9b91-018f73d0dd76.jpg
+  - url: https://cdn.magicpatterns.com/patterns/generated-images/7e0b1557-9b1c-4641-8fe1-faf64644c029.jpg
+    file: 04_7e0b1557-9b1c-4641-8fe1-faf64644c029.jpg
+  - url: https://cdn.magicpatterns.com/uploads/oaMs6zp7hbUHVrxri2Qay2/fifth-door-dooter-logo.png
+    file: 05_fifth-door-dooter-logo.png
+  - url: https://cdn.magicpatterns.com/patterns/generated-images/de92a71b-960b-4ece-b1c4-e6314088c32d.jpg
+    file: 06_de92a71b-960b-4ece-b1c4-e6314088c32d.jpg
+  - url: https://cdn.magicpatterns.com/uploads/8dB8M4GqHB66FgPhzt2tyW/Group_44.png
+    file: 07_Group_44.png
+  - url: https://cdn.magicpatterns.com/uploads/8dB8M4GqHB66FgPhzt2tyW/Group_44.png
+    file: 08_Group_44.png

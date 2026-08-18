@@ -1,0 +1,65 @@
+slug: unravel-carbon
+name: Unravel Carbon
+website: http://unravelcarbon.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://unravelcarbon.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.unravelcarbon.com/product-tour
+    route: /product-tour
+    file: product-tour.md
+    status: success
+    images_saved: 0
+  - url: https://www.unravelcarbon.com/ai-agents/ai-overview
+    route: /ai-agents/ai-overview
+    file: ai-agents/ai-overview.md
+    status: success
+    images_saved: 0
+  - url: https://www.unravelcarbon.com/product-carbon-footprint
+    route: /product-carbon-footprint
+    file: product-carbon-footprint.md
+    status: success
+    images_saved: 0
+  - url: https://www.unravelcarbon.com/solutions/fashion-consumer-goods
+    route: /solutions/fashion-consumer-goods
+    file: solutions/fashion-consumer-goods.md
+    status: success
+    images_saved: 0
+  - url: https://www.unravelcarbon.com/solutions/manufacturing
+    route: /solutions/manufacturing
+    file: solutions/manufacturing.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://cdn.prod.website-files.com/6533d795f73c37686196a031/6983fa14ef07e96a7e697592_6702e8c5e10e2d91ed336461_logo_big_dutchman_colored%209.png
+    file: 01_6983fa14ef07e96a7e697592_6702e8c5e10.png
+  - url: >-
+      https://cdn.prod.website-files.com/6533d795f73c37686196a031/6983fa3df1ca3d355dff6f6c_6702e8c5e10e2d91ed336461_logo_big_dutchman_colored%209%20(2).png
+    file: 02_6983fa3df1ca3d355dff6f6c_6702e8c5e10.png
+  - url: >-
+      https://cdn.prod.website-files.com/6533d795f73c37686196a031/6982e2e2d1c09729f9a219ab_6702e8c5e10e2d91ed336461_logo_big_dutchman_colored%207.png
+    file: 03_6982e2e2d1c09729f9a219ab_6702e8c5e10.png
+  - url: >-
+      https://cdn.prod.website-files.com/6533d795f73c37686196a031/67db8269e333bb7421a1f19c_8b852c5421982f0e8273d8f9862e35f6_ai-agents-image.webp
+    file: 04_67db8269e333bb7421a1f19c_8b852c54219.webp
+  - url: >-
+      https://cdn.prod.website-files.com/6533d795f73c37686196a031/6856566fe92310d8af5ad0e3_AI%20agent%20sustainability%20platform.webp
+    file: 05_6856566fe92310d8af5ad0e3_AI_20agent_.webp
+  - url: >-
+      https://cdn.prod.website-files.com/6533d795f73c37686196a031/67db8b30de70e7ebcb363353_2a1151b888f50aefdc9e3e324b257463_carbon-management-platform.webp
+    file: 06_67db8b30de70e7ebcb363353_2a1151b888f.webp
+  - url: >-
+      https://cdn.prod.website-files.com/6533d795f73c37686196a031/68563def795a0d1903791367_AI%20agents%20sustainability%20footprint.webp
+    file: 07_68563def795a0d1903791367_AI_20agents.webp
+  - url: https://cdn.prod.website-files.com/6533d795f73c37686196a031/67dd0e9a9e440f9b30ca8181_hero-graphic-1.webp
+    file: 08_67dd0e9a9e440f9b30ca8181_hero-graphi.webp

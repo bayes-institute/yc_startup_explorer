@@ -1,0 +1,37 @@
+slug: avelis-health
+name: Avelis Health
+website: https://avelishealth.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://avelishealth.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.avelishealth.com/#how-it-works
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.avelishealth.com/podcast
+    route: /podcast
+    file: podcast.md
+    status: success
+    images_saved: 0
+  - url: https://www.avelishealth.com/podcast/navigating-tpa-operations
+    route: /podcast/navigating-tpa-operations
+    file: podcast/navigating-tpa-operations.md
+    status: success
+    images_saved: 0
+  - url: https://www.avelishealth.com/podcast/ai-in-payment-integrity
+    route: /podcast/ai-in-payment-integrity
+    file: podcast/ai-in-payment-integrity.md
+    status: success
+    images_saved: 0
+images: []

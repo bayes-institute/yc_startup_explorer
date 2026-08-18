@@ -1,0 +1,44 @@
+slug: quotain
+name: Quotain
+website: https://quotain.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 1
+skipped: null
+error: null
+pages:
+  - url: https://quotain.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.quotain.com/en/solutions/product-launches
+    route: /en/solutions/product-launches
+    file: en/solutions/product-launches.md
+    status: success
+    images_saved: 0
+  - url: https://www.quotain.com/es/solutions/product-launches
+    route: /es/solutions/product-launches
+    file: es/solutions/product-launches.md
+    status: success
+    images_saved: 0
+  - url: https://www.quotain.com/en/customers
+    route: /en/customers
+    file: en/customers.md
+    status: success
+    images_saved: 1
+  - url: https://www.quotain.com/demo
+    route: /demo
+    file: demo.md
+    status: success
+    images_saved: 0
+  - url: https://www.quotain.com/en/product/ai-sales-simulations
+    route: /en/product/ai-sales-simulations
+    file: en/product/ai-sales-simulations.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.sanity.io/images/gylcl847/production/fed480058d01aad4f72795948d4c0ea0c0b08471-1238x200.svg
+    file: 01_fed480058d01aad4f72795948d4c0ea0c0b0.svg

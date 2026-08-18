@@ -1,0 +1,58 @@
+slug: asayer
+name: OpenReplay
+website: https://www.openreplay.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.openreplay.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://openreplay.com/product/feature/session-replay
+    route: /product/feature/session-replay
+    file: product/feature/session-replay.md
+    status: success
+    images_saved: 0
+  - url: https://openreplay.com/product/feature/developer-tools
+    route: /product/feature/developer-tools
+    file: product/feature/developer-tools.md
+    status: success
+    images_saved: 0
+  - url: https://openreplay.com/product/feature/co-browsing
+    route: /product/feature/co-browsing
+    file: product/feature/co-browsing.md
+    status: success
+    images_saved: 0
+  - url: https://openreplay.com/product/feature/conversion-funnels
+    route: /product/feature/conversion-funnels
+    file: product/feature/conversion-funnels.md
+    status: success
+    images_saved: 0
+  - url: https://openreplay.com/product/feature/heatmaps
+    route: /product/feature/heatmaps
+    file: product/feature/heatmaps.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://blog.openreplay.com/images/open-source-session-replay-tools/images/hero.png
+    file: 01_hero.png
+  - url: https://blog.openreplay.com/images/create-useful-bug-reports/images/hero.png
+    file: 02_hero.png
+  - url: https://openreplay.com/product-shots/landing/session-replay/session-replay.svg
+    file: 03_session-replay.svg
+  - url: https://openreplay.com/clients/client-tekion.svg
+    file: 04_client-tekion.svg
+  - url: https://openreplay.com/clients/client-asus.svg
+    file: 05_client-asus.svg
+  - url: https://openreplay.com/clients/client-mercedes.svg
+    file: 06_client-mercedes.svg
+  - url: https://openreplay.com/clients/client-lg-u.svg
+    file: 07_client-lg-u.svg
+  - url: https://openreplay.com/clients/client-zscaler.svg
+    file: 08_client-zscaler.svg

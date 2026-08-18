@@ -1,0 +1,58 @@
+slug: f2
+name: F2
+website: http://f2.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://f2.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://platform.f2.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://f2.ai/case-studies
+    route: /case-studies
+    file: case-studies.md
+    status: success
+    images_saved: 0
+  - url: https://f2.ai/case-studies/how-decathlon-capital-streamlined-deal-diligence-with-f2
+    route: /case-studies/how-decathlon-capital-streamlined-deal-diligence-with-f2
+    file: case-studies/how-decathlon-capital-streamlined-deal-diligence-with-f2.md
+    status: success
+    images_saved: 0
+  - url: https://f2.ai/case-studies/how-revtek-capital-doubled-deal-throughput-and-scaled-underwriting-workflows-with-f2
+    route: /case-studies/how-revtek-capital-doubled-deal-throughput-and-scaled-underwriting-workflows-with-f2
+    file: case-studies/how-revtek-capital-doubled-deal-throughput-and-scaled-underwriting-workflows-with-f2.md
+    status: success
+    images_saved: 0
+  - url: https://f2.ai/case-studies/how-revtek-capital-screens-deals
+    route: /case-studies/how-revtek-capital-screens-deals
+    file: case-studies/how-revtek-capital-screens-deals.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://f2.ai/images/logos/bain.svg?dpl=dpl_6mBB9L7fVBPFSmgewQeWUmHQxo8u
+    file: 01_bain.svg
+  - url: https://f2.ai/images/logos/bain.svg?dpl=dpl_6mBB9L7fVBPFSmgewQeWUmHQxo8u
+    file: 02_bain.svg
+  - url: https://f2.ai/images/logos/westernalliancebank.svg?dpl=dpl_6mBB9L7fVBPFSmgewQeWUmHQxo8u
+    file: 03_westernalliancebank.svg
+  - url: https://f2.ai/images/logos/westernalliancebank.svg?dpl=dpl_6mBB9L7fVBPFSmgewQeWUmHQxo8u
+    file: 04_westernalliancebank.svg
+  - url: https://f2.ai/images/logos/liveoakbank.svg?dpl=dpl_6mBB9L7fVBPFSmgewQeWUmHQxo8u
+    file: 05_liveoakbank.svg
+  - url: https://f2.ai/images/logos/liveoakbank.svg?dpl=dpl_6mBB9L7fVBPFSmgewQeWUmHQxo8u
+    file: 06_liveoakbank.svg
+  - url: https://f2.ai/images/logos/monarch.svg?dpl=dpl_6mBB9L7fVBPFSmgewQeWUmHQxo8u
+    file: 07_monarch.svg
+  - url: https://f2.ai/images/logos/monarch.svg?dpl=dpl_6mBB9L7fVBPFSmgewQeWUmHQxo8u
+    file: 08_monarch.svg

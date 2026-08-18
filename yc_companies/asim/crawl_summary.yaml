@@ -1,0 +1,58 @@
+slug: asim
+name: aSim
+website: https://asim.sh/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://asim.sh/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 7
+  - url: https://asim.sh/@joe/foot-rater
+    route: /@joe/foot-rater
+    file: '@joe/foot-rater.md'
+    status: success
+    images_saved: 1
+  - url: https://asim.sh/@dli/digicam
+    route: /@dli/digicam
+    file: '@dli/digicam.md'
+    status: success
+    images_saved: 0
+  - url: https://asim.sh/@rizzleroc/new-video-gym
+    route: /@rizzleroc/new-video-gym
+    file: '@rizzleroc/new-video-gym.md'
+    status: success
+    images_saved: 0
+  - url: https://asim.sh/@dli/s/333414/face-slash
+    route: /@dli/s/333414/face-slash
+    file: '@dli/s/333414/face-slash.md'
+    status: success
+    images_saved: 0
+  - url: https://asim.sh/@dli/s/334078/the-group-rot
+    route: /@dli/s/334078/the-group-rot
+    file: '@dli/s/334078/the-group-rot.md'
+    status: success
+    images_saved: 0
+images:
+  - url: https://s.asim.sh/images/ZnJ2PifR3x5zsoDYkhwFX.jpeg
+    file: 01_ZnJ2PifR3x5zsoDYkhwFX.jpeg
+  - url: https://s.asim.sh/images/ZiwOmaOlPTJ0IgSojljKJ.jpeg
+    file: 02_ZiwOmaOlPTJ0IgSojljKJ.jpeg
+  - url: https://s.asim.sh/images/_R1N_q5KQIRA8iGsoL5Kc.jpeg
+    file: 03__R1N_q5KQIRA8iGsoL5Kc.jpeg
+  - url: https://s.asim.sh/images/UwfBXFGCUZ4yxThz7EeYO.jpeg
+    file: 04_UwfBXFGCUZ4yxThz7EeYO.jpeg
+  - url: https://s.asim.sh/images/XAhfGSXpBvBtdi00q8H-g.jpeg
+    file: 05_XAhfGSXpBvBtdi00q8H-g.jpeg
+  - url: https://s.asim.sh/images/omr1h-ftuWDhHpyOFU92Z.jpeg
+    file: 06_omr1h-ftuWDhHpyOFU92Z.jpeg
+  - url: https://s.asim.sh/images/xt16ZMP3qaJaSM7BcHg6O.jpeg
+    file: 07_xt16ZMP3qaJaSM7BcHg6O.jpeg
+  - url: https://s.asim.sh/images/_R1N_q5KQIRA8iGsoL5Kc.jpeg
+    file: 08__R1N_q5KQIRA8iGsoL5Kc.jpeg

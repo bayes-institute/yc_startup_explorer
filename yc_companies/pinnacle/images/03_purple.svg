@@ -1,0 +1,84 @@
+<svg width="1195" height="160" viewBox="0 0 1195 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="auroraOrgGrad1" x1="0%" y1="0%" x2="100%" y2="50%">
+      <stop offset="0%" stop-color="#6366f1" />
+      <stop offset="30%" stop-color="#8b5cf6" />
+      <stop offset="60%" stop-color="#c084fc" />
+      <stop offset="100%" stop-color="#f0abfc" />
+    </linearGradient>
+    <linearGradient id="auroraOrgGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c084fc" stop-opacity="0.5" />
+      <stop offset="50%" stop-color="#e879f9" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#c084fc" stop-opacity="0.5" />
+    </linearGradient>
+    <filter id="auroraOrgGlow" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="4" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+    <filter id="softBlob">
+      <feGaussianBlur stdDeviation="3" />
+    </filter>
+  </defs>
+
+  <!-- Soft organic blobs in background -->
+  <ellipse cx="250" cy="50" rx="200" ry="70" fill="url(#auroraOrgGrad2)" filter="url(#softBlob)" />
+  <ellipse cx="750" cy="40" rx="250" ry="80" fill="url(#auroraOrgGrad2)" filter="url(#softBlob)" />
+  <ellipse cx="1050" cy="60" rx="180" ry="60" fill="url(#auroraOrgGrad2)" filter="url(#softBlob)" />
+
+  <!-- Aurora background layer -->
+  <path d="M0 100
+    Q200 50, 400 80
+    T800 60
+    T1195 90
+    L1195 0 L0 0 Z"
+    fill="url(#auroraOrgGrad2)" opacity="0.5" />
+
+  <!-- Main aurora wave -->
+  <path d="M0 120
+    Q150 70, 300 100
+    Q450 130, 600 90
+    Q750 50, 900 85
+    Q1050 120, 1195 80
+    L1195 0 L0 0 Z"
+    fill="url(#auroraOrgGrad1)"
+    filter="url(#auroraOrgGlow)" />
+
+  <!-- Shimmer effects -->
+  <path d="M100 90 Q300 60, 500 85" stroke="white" stroke-width="2" stroke-opacity="0.15" fill="none" stroke-linecap="round" />
+  <path d="M600 70 Q800 100, 1000 75" stroke="white" stroke-width="2" stroke-opacity="0.1" fill="none" stroke-linecap="round" />
+  <path d="M200 110 Q400 80, 600 100" stroke="white" stroke-width="1" stroke-opacity="0.1" fill="none" stroke-linecap="round" />
+
+  <!-- Subtle message bubbles with text lines -->
+  <g opacity="0.3">
+    <rect x="130" y="30" width="55" height="24" rx="12" fill="white" />
+    <rect x="140" y="38" width="28" height="3" rx="1.5" fill="#c084fc" />
+    <rect x="140" y="45" width="20" height="3" rx="1.5" fill="#d8b4fe" />
+  </g>
+
+  <g opacity="0.4">
+    <rect x="500" y="35" width="60" height="26" rx="13" fill="white" />
+    <rect x="512" y="44" width="32" height="3" rx="1.5" fill="#c084fc" />
+    <rect x="512" y="51" width="22" height="3" rx="1.5" fill="#d8b4fe" />
+  </g>
+
+  <g opacity="0.25">
+    <rect x="850" y="45" width="50" height="22" rx="11" fill="white" />
+    <rect x="860" y="52" width="26" height="3" rx="1.5" fill="#c084fc" />
+    <rect x="860" y="58" width="18" height="3" rx="1.5" fill="#d8b4fe" />
+  </g>
+
+  <g opacity="0.35">
+    <rect x="320" y="85" width="48" height="22" rx="11" fill="white" />
+    <rect x="330" y="92" width="24" height="3" rx="1.5" fill="#c084fc" />
+    <rect x="330" y="98" width="16" height="3" rx="1.5" fill="#d8b4fe" />
+  </g>
+
+  <g opacity="0.28">
+    <rect x="1000" y="60" width="52" height="24" rx="12" fill="white" />
+    <rect x="1010" y="68" width="28" height="3" rx="1.5" fill="#c084fc" />
+    <rect x="1010" y="75" width="18" height="3" rx="1.5" fill="#d8b4fe" />
+  </g>
+</svg>

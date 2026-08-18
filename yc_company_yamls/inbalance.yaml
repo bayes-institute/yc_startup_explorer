@@ -1,0 +1,51 @@
+slug: inbalance
+name: inBalance
+url: https://www.ycombinator.com/companies/inbalance
+tagline: Electricity price forecasts for energy storage, ev charging, etc.
+description: We use machine learning to accurately forecast electricity prices. Our live customers, including Enel, use our software to improve revenue by millions of dollars per year.
+batch: W21
+batch_name: Winter 2021
+status: Acquired
+year_founded: 2020
+team_size: 10
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Energy Storage
+  - SaaS
+  - Climate
+market_industries:
+  primary: Energy & Climate
+  secondary: Software
+  segment:
+    l1: Grid Intelligence & Energy Systems
+    l2: Energy Trading, Procurement & Markets
+    confidence: 0.88
+    rationale: Machine learning platform for electricity price forecasting. Helps energy storage and EV charging optimize revenue through market participation.
+tags: null
+links:
+  website: https://inbalanceresearch.com
+  linkedin: null
+  twitter: null
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Thomas Marge
+    role: Founder
+    bio: 'Thomas is co-founder and CEO of Rewbi, which uses AI to optimize grid-connected battery storage. He previously founded inBalance, a YC W21 company, which was acquired by Stem (NYSE: STEM) in January of 2023. He led battery storage optimization and forecasting for Stem. He completed part of a Pure Mathematics PhD at University of Cambridge, which he left to build inBalance. He holds a Masters in Applied Mathematics and B.S.E. in Pure and Applied Mathematics from Johns Hopkins, graduating early.'
+    twitter: null
+    linkedin: https://linkedin.com/in/thomas-marge
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1e928aa8f09dd229ceedcffa08968ba2649d89e7.jpg
+news:
+  - title: InBalance Research forecasts demand for energy suppliers to ensure they optimize distribution • TechCrunch
+    url: https://techcrunch.com/2021/03/15/inbalance-research-forecasts-demand-for-energy-suppliers-to-ensure-they-optimize-distribution/
+    date: Mar 15, 2021
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 23318
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/99290b7945e22f2dcc0d8b0286db8221c37245e7.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

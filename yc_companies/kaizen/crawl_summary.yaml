@@ -1,0 +1,66 @@
+slug: kaizen
+name: Kaizen
+website: https://kaizenautomation.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://kaizenautomation.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.kaizenautomation.com/#usecases-new
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://trust.kaizenautomation.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://docs.kaizenautomation.com/introduction
+    route: /introduction
+    file: introduction.md
+    status: success
+    images_saved: 0
+  - url: https://docs.kaizenautomation.com/integrations/slack
+    route: /integrations/slack
+    file: integrations/slack.md
+    status: success
+    images_saved: 0
+  - url: https://www.kaizenautomation.com/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 8
+images:
+  - url: >-
+      https://rwqqrnsxhishecvdnalx.supabase.co/storage/v1/render/image/public/assets/18c2bb6e-f969-42ec-b708-a1fa6d3692d3/7c51cd06-befe-4d6b-a8a6-771ea3c2d18b.jpg?resize=contain
+    file: 01_7c51cd06-befe-4d6b-a8a6-771ea3c2d18b.jpg
+  - url: >-
+      https://rwqqrnsxhishecvdnalx.supabase.co/storage/v1/render/image/public/assets/18c2bb6e-f969-42ec-b708-a1fa6d3692d3/741ce85e-fe13-4ed5-97b8-784948c03769.jpg?resize=contain
+    file: 02_741ce85e-fe13-4ed5-97b8-784948c03769.jpg
+  - url: >-
+      https://rwqqrnsxhishecvdnalx.supabase.co/storage/v1/render/image/public/assets/18c2bb6e-f969-42ec-b708-a1fa6d3692d3/6fd0a825-6393-4a1a-9a11-64e53830f13a.jpg?resize=contain
+    file: 03_6fd0a825-6393-4a1a-9a11-64e53830f13a.jpg
+  - url: >-
+      https://rwqqrnsxhishecvdnalx.supabase.co/storage/v1/render/image/public/assets/18c2bb6e-f969-42ec-b708-a1fa6d3692d3/2a0dc984-c204-4a04-8215-167240b154f9.jpg?resize=contain
+    file: 04_2a0dc984-c204-4a04-8215-167240b154f9.jpg
+  - url: >-
+      https://rwqqrnsxhishecvdnalx.supabase.co/storage/v1/render/image/public/assets/18c2bb6e-f969-42ec-b708-a1fa6d3692d3/39a49b12-a44b-4f64-97ad-29d534954c89.jpg?resize=contain
+    file: 05_39a49b12-a44b-4f64-97ad-29d534954c89.jpg
+  - url: >-
+      https://rwqqrnsxhishecvdnalx.supabase.co/storage/v1/render/image/public/assets/18c2bb6e-f969-42ec-b708-a1fa6d3692d3/a3b9df57-5189-41c2-8523-f3ab0d47f5ce.jpg?resize=contain
+    file: 06_a3b9df57-5189-41c2-8523-f3ab0d47f5ce.jpg
+  - url: >-
+      https://rwqqrnsxhishecvdnalx.supabase.co/storage/v1/render/image/public/assets/18c2bb6e-f969-42ec-b708-a1fa6d3692d3/b9f96271-2685-4f1a-b3d1-c9f98fb3cec8.jpg?resize=contain
+    file: 07_b9f96271-2685-4f1a-b3d1-c9f98fb3cec8.jpg
+  - url: >-
+      https://rwqqrnsxhishecvdnalx.supabase.co/storage/v1/render/image/public/assets/18c2bb6e-f969-42ec-b708-a1fa6d3692d3/e68589da-3d36-49f0-b89b-ecb2d4e8a408.jpg?resize=contain
+    file: 08_e68589da-3d36-49f0-b89b-ecb2d4e8a408.jpg

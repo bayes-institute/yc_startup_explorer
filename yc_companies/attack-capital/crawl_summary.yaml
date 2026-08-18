@@ -1,0 +1,42 @@
+slug: attack-capital
+name: Attack Capital
+website: https://attack.capital/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://attack.capital/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://attack.capital/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://attack.capital/who-we-are
+    route: /who-we-are
+    file: who-we-are.md
+    status: success
+    images_saved: 0
+  - url: https://attack.capital/invest
+    route: /invest
+    file: invest.md
+    status: success
+    images_saved: 0
+  - url: https://attack.capital/investment-thesis
+    route: /investment-thesis
+    file: investment-thesis.md
+    status: success
+    images_saved: 0
+  - url: https://attack.capital/investment-thesis/invest-in-enterprise-software
+    route: /investment-thesis/invest-in-enterprise-software
+    file: investment-thesis/invest-in-enterprise-software.md
+    status: success
+    images_saved: 0
+images: []

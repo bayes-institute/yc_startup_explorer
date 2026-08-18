@@ -1,0 +1,70 @@
+slug: mux
+name: Mux
+url: https://www.ycombinator.com/companies/mux
+tagline: Video infrastructure for developers
+description: "Mux is an API-first video platform designed by experts to make world-class video streaming and analytics possible for every development team. Self-optimizing videos take the guesswork out of encodings, delivery, and renditions. Mux makes your video look beautiful on every device, every time.\r\n\r\nWe offer two products, Mux Video and Mux Data.\r\n\r\nMux Video is a simple API to advanced video streaming. Powered by data and designed by video experts, Mux Video makes beautiful video possible for every development team. Post a video or live stream with a single API call, and watch it within seconds. Mux Video handles the encoding, storage, and delivery. QoE and performance analytics provided by Mux Data is included by default for every Mux video stream.This real-time data is used to create the right renditions for every device and title, resulting in greater reliability and better viewer experiences.\r\n\r\nMux Data is a Quality of Experience analytics platform that measures the performance metrics that actually matter to viewers: rebuffering, startup time, video quality, and errors. Our intuitive dashboard quickly gives users the insight to find issues and make improvements through features like A/B testing, industry-wide scores, alerts, and detailed information about every single video view. The product works out of the box on HTML5, iOS, Android, and major OTT platforms. All data is available via exports and APIs, making it easy to integrate Mux Data into other systems."
+batch: W16
+batch_name: Winter 2016
+status: Active
+year_founded: 2016
+team_size: 95
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Developer Tools
+  - Video
+  - API
+market_industries:
+  primary: Software
+  secondary: Media & Entertainment
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: APIs, Integration & Communication Infrastructure
+    confidence: 0.85
+    adjacent: Vertical & Industry-Specific Software > Scientific, Media & Specialized Domain Software
+    rationale: Mux is an API-first video infrastructure platform for developers — providing streaming, encoding, and analytics as developer APIs. The buyer is a developer or engineering team building video into their product.
+tags: null
+links:
+  website: http://mux.com
+  linkedin: https://www.linkedin.com/company/mux/
+  twitter: https://twitter.com/muxhq
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/mux-2
+  github: https://github.com/muxinc
+founders:
+  - name: Jon Dahl
+    role: Founder/CEO
+    bio: Jon is a former engineer and current startup founder at Mux (video for developers). He built software early in the life of Mux, but accidentally dropped the production database and was made CEO. Before Mux, Jon was co-founder at Zencoder until the company was acquired. He’s proud to say he never dropped the production database at Zencoder.
+    twitter: https://twitter.com/jondahl
+    linkedin: https://www.linkedin.com/in/zencoder
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6cc2cc3e41c94dc6a9b65ddd47a451fd92bd4fec.jpg
+  - name: Adam Brown
+    role: Founder
+    bio: 'Co-founder and CTO.  Previously worked at multiple companies building large scale video streaming, transcoding, and 3D rendering cloud systems.   Liked doing that so much, he decided to do it all again from scratch at Mux.  '
+    twitter: null
+    linkedin: https://www.linkedin.com/in/adam-brown-7452b03a/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/db74ed628ecfe038836a946268f42bd1b0715303.jpg
+  - name: Steve Heffernan
+    role: Founder/Head of Product
+    bio: Founder of Zencoder (YC W'10, acquired) and Mux (YC W'16). Creator of the popular web video player Video.js. Father of 2 kids, 3 months apart in age, same biological mother (figure that one out).
+    twitter: https://twitter.com/heff
+    linkedin: https://www.linkedin.com/in/heffernan
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ef5ac504bc024c23a3c6b82b6e8eccf0d64b2a38.jpg
+  - name: Matthew McClure
+    role: Founder
+    bio: Co-founder and Head of Technology & Community. I'm also a core-contributor to Video.js, the biggest HTML5 video framework, and the organizer of Demuxed, the largest video-focused dev conference/community in the world.
+    twitter: https://twitter.com/matt_mcclure
+    linkedin: https://www.linkedin.com/profile/view?id=AAIAAAJfgWIBGxc9zShLz4cBthEtfFkCOgyYI78
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/3e315b616284f8e57850781fe9d8d233a419887d.jpg
+news: []
+launches:
+  - title: 'Mux Player: The <video> tag with Mux superpowers'
+    url: https://www.ycombinator.com/launches/Gwk-mux-player-the-video-tag-with-mux-superpowers
+    date: null
+job_postings_count: 1
+meta:
+  company_id: 972
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/7f3a9eb63a2c18f13705cd10ff1859e90dbff5bb.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

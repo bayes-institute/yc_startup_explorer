@@ -1,0 +1,43 @@
+slug: qualgent
+name: QualGent
+website: https://www.qualgent.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.qualgent.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.qualgent.ai/about-us
+    route: /about-us
+    file: about-us.md
+    status: success
+    images_saved: 0
+  - url: https://www.qualgent.ai/book-demo
+    route: /book-demo
+    file: book-demo.md
+    status: success
+    images_saved: 0
+  - url: https://www.qualgent.ai/guides
+    route: /guides
+    file: guides.md
+    status: success
+    images_saved: 0
+  - url: https://www.qualgent.ai/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: >-
+      https://www.qualgent.ai/blog/your-qa-team-tested-every-feature-before-release-you-still-had-app-crashes-and-bugs-heres-why
+    route: /blog/your-qa-team-tested-every-feature-before-release-you-still-had-app-crashes-and-bugs-heres-why
+    file: blog/your-qa-team-tested-every-feature-before-release-you-still-had-app-crashes-and-bugs-heres-why.md
+    status: success
+    images_saved: 0
+images: []

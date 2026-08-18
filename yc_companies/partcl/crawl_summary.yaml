@@ -1,0 +1,44 @@
+slug: partcl
+name: Partcl
+website: https://partcl.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 1
+skipped: null
+error: null
+pages:
+  - url: https://partcl.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://partcl.com/products/boson
+    route: /products/boson
+    file: products/boson.md
+    status: success
+    images_saved: 0
+  - url: https://partcl.com/products/nucleus
+    route: /products/nucleus
+    file: products/nucleus.md
+    status: success
+    images_saved: 0
+  - url: https://partcl.com/products/rtl-so
+    route: /products/rtl-so
+    file: products/rtl-so.md
+    status: success
+    images_saved: 0
+  - url: https://partcl.com/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://api.partcl.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://partcl.com/assets/logo-DTisaloW.png
+    file: 01_logo-DTisaloW.png

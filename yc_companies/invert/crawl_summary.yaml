@@ -1,0 +1,58 @@
+slug: invert
+name: Invert
+website: http://www.invertbio.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://www.invertbio.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://invertbio.com/product/integrations
+    route: /product/integrations
+    file: product/integrations.md
+    status: success
+    images_saved: 0
+  - url: https://invertbio.com/case-studies/bioreactor-platforms
+    route: /case-studies/bioreactor-platforms
+    file: case-studies/bioreactor-platforms.md
+    status: success
+    images_saved: 0
+  - url: https://invertbio.com/showcase
+    route: /showcase
+    file: showcase.md
+    status: success
+    images_saved: 0
+  - url: https://invertbio.com/showcase/richelle-2022-digital-twin-cho
+    route: /showcase/richelle-2022-digital-twin-cho
+    file: showcase/richelle-2022-digital-twin-cho.md
+    status: success
+    images_saved: 0
+  - url: https://invertbio.com/showcase/real-time-mvda-batch-monitoring
+    route: /showcase/real-time-mvda-batch-monitoring
+    file: showcase/real-time-mvda-batch-monitoring.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://invertbio.com/invert-wordmark.svg
+    file: 01_invert-wordmark.svg
+  - url: https://invertbio.com/invert-wordmark.svg
+    file: 02_invert-wordmark.svg
+  - url: https://invertbio.com/logos/getinge-applikon.svg?dpl=dpl_EDzK2eKnPvEni2p15Fewm53zkJym
+    file: 03_getinge-applikon.svg
+  - url: https://invertbio.com/logos/infors-ht.svg?dpl=dpl_EDzK2eKnPvEni2p15Fewm53zkJym
+    file: 04_infors-ht.svg
+  - url: https://invertbio.com/logos/labware.svg?dpl=dpl_EDzK2eKnPvEni2p15Fewm53zkJym
+    file: 05_labware.svg
+  - url: https://invertbio.com/logos/apprentice.svg?dpl=dpl_EDzK2eKnPvEni2p15Fewm53zkJym
+    file: 06_apprentice.svg
+  - url: https://invertbio.com/logos/getinge-applikon.svg?dpl=dpl_EDzK2eKnPvEni2p15Fewm53zkJym
+    file: 07_getinge-applikon.svg
+  - url: https://invertbio.com/logos/infors-ht.svg?dpl=dpl_EDzK2eKnPvEni2p15Fewm53zkJym
+    file: 08_infors-ht.svg

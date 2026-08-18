@@ -1,0 +1,58 @@
+slug: pgdog
+name: PgDog
+website: https://pgdog.dev
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://pgdog.dev
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://docs.pgdog.dev/features/connection-pooler/
+    route: /features/connection-pooler/
+    file: features/connection-pooler.md
+    status: success
+    images_saved: 0
+  - url: https://docs.pgdog.dev/features/load-balancer/
+    route: /features/load-balancer/
+    file: features/load-balancer.md
+    status: success
+    images_saved: 0
+  - url: https://docs.pgdog.dev/features/sharding/
+    route: /features/sharding/
+    file: features/sharding.md
+    status: success
+    images_saved: 0
+  - url: https://docs.pgdog.dev/features/connection-pooler/?q=
+    route: /features/connection-pooler/
+    file: features/connection-pooler.md
+    status: success
+    images_saved: 0
+  - url: https://docs.pgdog.dev/features/
+    route: /features/
+    file: features.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://pgdog.dev/assets/images/logo2.png?v=e4b642246c
+    file: 01_logo2.png
+  - url: https://pgdog.dev/assets/images/logo2.png?v=e4b642246c
+    file: 02_logo2.png
+  - url: https://pgdog.dev/assets/images/brand-cb.png?v=2dcfc6a7af
+    file: 03_brand-cb.png
+  - url: https://pgdog.dev/assets/images/brand-reducto-g.png?v=4d67b06731
+    file: 04_brand-reducto-g.png
+  - url: https://pgdog.dev/assets/images/brand-span-g.png?v=d72df93f26
+    file: 05_brand-span-g.png
+  - url: https://pgdog.dev/assets/images/brand-huntress.png?v=7ee39ff7e5
+    file: 06_brand-huntress.png
+  - url: https://pgdog.dev/assets/images/brand-tripstack-g.png?v=508f101d86
+    file: 07_brand-tripstack-g.png
+  - url: https://pgdog.dev/assets/images/brand-bitstack-g.png?v=288f169de7
+    file: 08_brand-bitstack-g.png

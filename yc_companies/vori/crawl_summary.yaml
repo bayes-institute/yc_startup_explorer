@@ -1,0 +1,59 @@
+slug: vori
+name: Vori
+website: https://www.vori.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.vori.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.vori.com/blog/grocery-store-management-software-features-2026
+    route: /blog/grocery-store-management-software-features-2026
+    file: blog/grocery-store-management-software-features-2026.md
+    status: success
+    images_saved: 0
+  - url: https://www.vori.com/products
+    route: /products
+    file: products.md
+    status: success
+    images_saved: 0
+  - url: https://www.vori.com/customer-stories
+    route: /customer-stories
+    file: customer-stories.md
+    status: success
+    images_saved: 0
+  - url: https://www.vori.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.vori.com/book-demo
+    route: /book-demo
+    file: book-demo.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://cdn.prod.website-files.com/696a48a7323254ea5a7ab891/69f8beb4bd211e1175fb52f6_Screenshot%202026-05-04%20at%2010.43.33%E2%80%AFAM.png
+    file: 01_69f8beb4bd211e1175fb52f6_Screenshot_.png
+  - url: https://cdn.prod.website-files.com/696a48a7323254ea5a7ab884/696a48a7323254ea5a7ab8a6_image.svg
+    file: 02_696a48a7323254ea5a7ab8a6_image.svg
+  - url: https://cdn.prod.website-files.com/696a48a7323254ea5a7ab884/696a48a7323254ea5a7ab8a6_image.svg
+    file: 03_696a48a7323254ea5a7ab8a6_image.svg
+  - url: https://cdn.prod.website-files.com/696a48a7323254ea5a7ab884/696a48a7323254ea5a7ab8a6_image.svg
+    file: 04_696a48a7323254ea5a7ab8a6_image.svg
+  - url: https://cdn.prod.website-files.com/696a48a7323254ea5a7ab884/696a48a7323254ea5a7ab8a6_image.svg
+    file: 05_696a48a7323254ea5a7ab8a6_image.svg
+  - url: https://cdn.prod.website-files.com/696a48a7323254ea5a7ab884/696a48a7323254ea5a7ab8a6_image.svg
+    file: 06_696a48a7323254ea5a7ab8a6_image.svg
+  - url: https://cdn.prod.website-files.com/696a48a7323254ea5a7ab884/696a48a7323254ea5a7ab8a6_image.svg
+    file: 07_696a48a7323254ea5a7ab8a6_image.svg
+  - url: https://cdn.prod.website-files.com/696a48a7323254ea5a7ab884/696a48a7323254ea5a7ab8a6_image.svg
+    file: 08_696a48a7323254ea5a7ab8a6_image.svg

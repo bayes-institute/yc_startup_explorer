@@ -1,0 +1,62 @@
+slug: kitekraft
+name: Kitekraft
+website: http://www.kitekraft.de
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://www.kitekraft.de
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.kitekraft.de/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.kitekraft.de/faq
+    route: /faq
+    file: faq.md
+    status: success
+    images_saved: 0
+  - url: https://www.kitekraft.de/de/faq
+    route: /de/faq
+    file: de/faq.md
+    status: success
+    images_saved: 0
+  - url: https://www.kitekraft.de/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.kitekraft.de/airborne-wind-energy
+    route: /airborne-wind-energy
+    file: airborne-wind-energy.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://cdn.prod.website-files.com/60a7e7bc31a1214a325709bc/60aba25a64a1bce0f6a534fa_2_ESF_WhiteText_GreyScaleFlag_NoBackground.png
+    file: 01_60aba25a64a1bce0f6a534fa_2_ESF_White.png
+  - url: >-
+      https://cdn.prod.website-files.com/60a7e7bc31a1214a325709bc/60aba25a64a1bce0f6a534fa_2_ESF_WhiteText_GreyScaleFlag_NoBackground.png
+    file: 02_60aba25a64a1bce0f6a534fa_2_ESF_White.png
+  - url: https://cdn.prod.website-files.com/60a7e7bc31a1214a325709bc/60aba4572e2360069f827169_BMWi_White.png
+    file: 03_60aba4572e2360069f827169_BMWi_White.png
+  - url: https://cdn.prod.website-files.com/60a7e7bc31a1214a325709bc/60aba4572e2360069f827169_BMWi_White.png
+    file: 04_60aba4572e2360069f827169_BMWi_White.png
+  - url: >-
+      https://cdn.prod.website-files.com/60a7e7bc31a1214a325709bc/60aba212f3078c7fb84c419e_EIT-CKIC-Logo_White_NoEUFlag_HighQuality.png
+    file: 05_60aba212f3078c7fb84c419e_EIT-CKIC-Lo.png
+  - url: >-
+      https://cdn.prod.website-files.com/60a7e7bc31a1214a325709bc/60aba212f3078c7fb84c419e_EIT-CKIC-Logo_White_NoEUFlag_HighQuality.png
+    file: 06_60aba212f3078c7fb84c419e_EIT-CKIC-Lo.png
+  - url: https://cdn.prod.website-files.com/60a7e7bc31a1214a325709bc/6181473eb48e34a3b20e29d4_HorizontalAlignment.png
+    file: 07_6181473eb48e34a3b20e29d4_HorizontalA.png
+  - url: https://cdn.prod.website-files.com/60a7e7bc31a1214a325709bc/6181473eb48e34a3b20e29d4_HorizontalAlignment.png
+    file: 08_6181473eb48e34a3b20e29d4_HorizontalA.png

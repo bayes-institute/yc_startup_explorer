@@ -1,0 +1,58 @@
+slug: palettehq
+name: PaletteHQ
+website: https://palettehq.com/en
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://palettehq.com/en
+    route: /en
+    file: en.md
+    status: success
+    images_saved: 0
+  - url: https://www.palettehq.com/product
+    route: /product
+    file: product.md
+    status: success
+    images_saved: 7
+  - url: https://www.palettehq.com/demo
+    route: /demo
+    file: demo.md
+    status: success
+    images_saved: 1
+  - url: https://www.palettehq.com/integrations
+    route: /integrations
+    file: integrations.md
+    status: success
+    images_saved: 0
+  - url: https://www.palettehq.com/how-to-automate-sales-commissions-calculation-in-salesforce
+    route: /how-to-automate-sales-commissions-calculation-in-salesforce
+    file: how-to-automate-sales-commissions-calculation-in-salesforce.md
+    status: success
+    images_saved: 0
+  - url: https://www.palettehq.com/security
+    route: /security
+    file: security.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/63c701495e4a6c7be1b65020/63d9184331c54351a39d6ed4_Try-Palette.webp
+    file: 01_63d9184331c54351a39d6ed4_Try-Palette.webp
+  - url: https://cdn.prod.website-files.com/63c701495e4a6c7be1b65020/63d91759cccd49102363fba8_BackGround%20CTA.jpeg
+    file: 02_63d91759cccd49102363fba8_BackGround_.jpeg
+  - url: https://cdn.prod.website-files.com/63c701495e4a6c7be1b65020/63c801eabc45dd6d5a8cdca4_Section-1.webp
+    file: 03_63c801eabc45dd6d5a8cdca4_Section-1.webp
+  - url: https://cdn.prod.website-files.com/63c701495e4a6c7be1b65020/63c801e917e602d0dfdf92c7_Section-2.webp
+    file: 04_63c801e917e602d0dfdf92c7_Section-2.webp
+  - url: https://cdn.prod.website-files.com/63c701495e4a6c7be1b65020/63c70c686b4b8f5c32c19977_Logo_Palette.webp
+    file: 05_63c70c686b4b8f5c32c19977_Logo_Palett.webp
+  - url: https://cdn.prod.website-files.com/63c701495e4a6c7be1b65020/63c70c686b4b8f5c32c19977_Logo_Palette.webp
+    file: 06_63c70c686b4b8f5c32c19977_Logo_Palett.webp
+  - url: https://cdn.prod.website-files.com/63c701495e4a6c7be1b65020/63c801ead463239dd076708e_Section-3.webp
+    file: 07_63c801ead463239dd076708e_Section-3.webp
+  - url: https://cdn.prod.website-files.com/63c701495e4a6c7be1b65020/63d13fb9f294b9320cdfaa88_Avatar%20%233.webp
+    file: 08_63d13fb9f294b9320cdfaa88_Avatar_20_2.webp

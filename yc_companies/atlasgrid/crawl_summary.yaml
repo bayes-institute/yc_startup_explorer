@@ -1,0 +1,21 @@
+slug: atlasgrid
+name: AtlasGrid
+website: https://atlasgrid.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 0
+images_downloaded: 2
+skipped: null
+error: null
+pages:
+  - url: https://atlasgrid.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 2
+images:
+  - url: https://www.atlasgrid.ai/new%20sh%20screens%20for%20atlas/safehouseMobileApp_Weclome.png
+    file: 01_safehouseMobileApp_Weclome.png
+  - url: https://www.atlasgrid.ai/new%20sh%20screens%20for%20atlas/safehouseMobileApp_onboarding2.png
+    file: 03_safehouseMobileApp_onboarding2.png

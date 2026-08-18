@@ -1,0 +1,35 @@
+slug: chiron
+name: Chiron
+website: https://projectchiron.org
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 3
+pages_failed: 2
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://projectchiron.org
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://projectchiron.org/about-us
+    route: /about-us
+    file: about-us.md
+    status: success
+    images_saved: 0
+  - url: https://projectchiron.org/why
+    route: /why
+    file: why.md
+    status: success
+    images_saved: 0
+  - url: https://projectchiron.org/vision
+    status: failed
+    error: |-
+      page.evaluate: TypeError: Cannot read properties of undefined (reading 'trim')
+          at eval (eval at 
+  - url: https://projectchiron.org/super-tutoring
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://projectchiron.org/supe"
+images: []

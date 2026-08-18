@@ -1,0 +1,42 @@
+slug: ruvo
+name: Ruvo
+website: https://ruvo.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 5
+images_downloaded: 5
+skipped: null
+error: null
+pages:
+  - url: https://ruvo.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 5
+  - url: https://ruvo.com/pricing
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://ruvo.com/pricing\", wai"
+  - url: https://ruvo.com/about-us
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://ruvo.com/about-us\", wa"
+  - url: https://ruvo.com/resources/contractors-and-businesses/how-to-receive-money-from-abroad
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://ruvo.com/resources/con"
+  - url: https://ruvo.com/personal
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://ruvo.com/personal\", wa"
+  - url: https://ruvo.com/business
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://ruvo.com/business\", wa"
+images:
+  - url: https://ss0-res-assets.s3.us-east-1.amazonaws.com/ellipse-right.svg
+    file: 01_ellipse-right.svg
+  - url: https://ss0-res-assets.s3.us-east-1.amazonaws.com/ellipse-left.svg
+    file: 02_ellipse-left.svg
+  - url: https://ss0-res-assets.s3.us-east-1.amazonaws.com/qr-code.svg
+    file: 03_qr-code.svg
+  - url: https://ss0-res-assets.s3.us-east-1.amazonaws.com/app-store.svg
+    file: 04_app-store.svg
+  - url: https://ss0-res-assets.s3.us-east-1.amazonaws.com/google-play.svg
+    file: 05_google-play.svg

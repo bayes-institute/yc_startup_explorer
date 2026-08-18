@@ -1,0 +1,58 @@
+slug: superbar
+name: Superbar
+website: http://www.superbar.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://www.superbar.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://superbar.ai/how-it-works
+    route: /how-it-works
+    file: how-it-works.md
+    status: success
+    images_saved: 0
+  - url: https://superbar.ai/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://superbar.ai/demo
+    route: /demo
+    file: demo.md
+    status: success
+    images_saved: 0
+  - url: https://superbar.ai/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://superbar.ai/security
+    route: /security
+    file: security.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://superbar.ai/__l5e/assets-v1/4f262e5d-7549-4031-8785-60fb99f524f4/tshepo-feed-new-arrivals.png
+    file: 01_tshepo-feed-new-arrivals.png
+  - url: https://www.tshepo.shop/cdn/shop/files/TSP1026_02_02_Father_s_Day_Image_Selection_WIP_01-19.png?width=1100
+    file: 02_TSP1026_02_02_Father_s_Day_Image_Sel.png
+  - url: https://www.tshepo.shop/cdn/shop/files/TSP1026_02_02_Father_s_Day_Image_Selection_WIP_01-19.png?width=1100
+    file: 03_TSP1026_02_02_Father_s_Day_Image_Sel.png
+  - url: https://www.tshepo.shop/cdn/shop/files/MonogramJersey_Navy_01.jpg?width=1100
+    file: 04_MonogramJersey_Navy_01.jpg
+  - url: https://www.tshepo.shop/cdn/shop/files/14_MonogramJerseyMan_WomanNavy_LowRes-11.png?width=1100
+    file: 05_14_MonogramJerseyMan_WomanNavy_LowRe.png
+  - url: https://www.tshepo.shop/cdn/shop/files/TSP1023_22_BlackCardiganMan_WIP_01-03.png?width=1100
+    file: 06_TSP1023_22_BlackCardiganMan_WIP_01-0.png
+  - url: https://www.tshepo.shop/cdn/shop/files/WeThePeopleWhiteTee_01_19bcefa6-a5ce-42fb-806d-74d1838b5835.jpg?width=1100
+    file: 07_WeThePeopleWhiteTee_01_19bcefa6-a5ce.jpg
+  - url: https://www.tshepo.shop/cdn/shop/files/Vaal_1.jpg?width=1100
+    file: 08_Vaal_1.jpg

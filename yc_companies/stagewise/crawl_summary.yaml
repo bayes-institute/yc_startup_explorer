@@ -1,0 +1,58 @@
+slug: stagewise
+name: stagewise
+website: https://stagewise.io
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://stagewise.io
+    route: /
+    file: index.md
+    status: success
+    images_saved: 5
+  - url: https://stagewise.io/use-cases/deepseek
+    route: /use-cases/deepseek
+    file: use-cases/deepseek.md
+    status: success
+    images_saved: 3
+  - url: https://stagewise.io/use-cases/glm
+    route: /use-cases/glm
+    file: use-cases/glm.md
+    status: success
+    images_saved: 0
+  - url: https://stagewise.io/use-cases/kimi
+    route: /use-cases/kimi
+    file: use-cases/kimi.md
+    status: success
+    images_saved: 0
+  - url: https://stagewise.io/use-cases/minimax
+    route: /use-cases/minimax
+    file: use-cases/minimax.md
+    status: success
+    images_saved: 0
+  - url: https://stagewise.io/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://stagewise.io/provider-logos/openai.svg?dpl=dpl_9EXVvzCVuvjLBUE4UEMGHheFdXEW
+    file: 01_openai.svg
+  - url: https://stagewise.io/provider-logos/qwen.svg?dpl=dpl_9EXVvzCVuvjLBUE4UEMGHheFdXEW
+    file: 02_qwen.svg
+  - url: https://stagewise.io/provider-logos/openrouter.svg?dpl=dpl_9EXVvzCVuvjLBUE4UEMGHheFdXEW
+    file: 03_openrouter.svg
+  - url: https://stagewise.io/provider-logos/deepseek.svg?dpl=dpl_9EXVvzCVuvjLBUE4UEMGHheFdXEW
+    file: 04_deepseek.svg
+  - url: https://stagewise.io/provider-logos/claude.svg?dpl=dpl_9EXVvzCVuvjLBUE4UEMGHheFdXEW
+    file: 05_claude.svg
+  - url: https://stagewise.io/news/file-pipeline-overview.png
+    file: 06_file-pipeline-overview.png
+  - url: https://stagewise.io/news/file-pipeline-image-transform.png
+    file: 07_file-pipeline-image-transform.png
+  - url: https://stagewise.io/logo-with-text.svg?dpl=dpl_9EXVvzCVuvjLBUE4UEMGHheFdXEW
+    file: 08_logo-with-text.svg

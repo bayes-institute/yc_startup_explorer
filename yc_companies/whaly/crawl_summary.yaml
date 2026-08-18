@@ -1,0 +1,42 @@
+slug: whaly
+name: Whaly
+website: https://whaly.io
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://whaly.io
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://whaly.io/en-us/use-cases
+    route: /en-us/use-cases
+    file: en-us/use-cases.md
+    status: success
+    images_saved: 0
+  - url: https://whaly.io/en-us/use-cases/danone
+    route: /en-us/use-cases/danone
+    file: en-us/use-cases/danone.md
+    status: success
+    images_saved: 0
+  - url: https://whaly.io/en-us/use-cases/lactel
+    route: /en-us/use-cases/lactel
+    file: en-us/use-cases/lactel.md
+    status: success
+    images_saved: 0
+  - url: https://whaly.io/en-us/use-cases/not-so-dark
+    route: /en-us/use-cases/not-so-dark
+    file: en-us/use-cases/not-so-dark.md
+    status: success
+    images_saved: 0
+  - url: https://whaly.io/en-us/use-cases/tropicana
+    route: /en-us/use-cases/tropicana
+    file: en-us/use-cases/tropicana.md
+    status: success
+    images_saved: 0
+images: []

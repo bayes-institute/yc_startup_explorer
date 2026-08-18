@@ -1,0 +1,58 @@
+slug: garage-2
+name: Garage
+website: https://www.shopgarage.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.shopgarage.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 6
+  - url: https://www.shopgarage.com/listing/2023-Freightliner-G-S-Products-11b034b7-cfec-41c6-a002-8fa30f173550
+    route: /listing/2023-Freightliner-G-S-Products-11b034b7-cfec-41c6-a002-8fa30f173550
+    file: listing/2023-Freightliner-G-S-Products-11b034b7-cfec-41c6-a002-8fa30f173550.md
+    status: success
+    images_saved: 0
+  - url: https://www.shopgarage.com/listing/2024-Freightliner-G-S-Products-e07a3f2a-12b7-4e8f-b880-59da4fef5983
+    route: /listing/2024-Freightliner-G-S-Products-e07a3f2a-12b7-4e8f-b880-59da4fef5983
+    file: listing/2024-Freightliner-G-S-Products-e07a3f2a-12b7-4e8f-b880-59da4fef5983.md
+    status: success
+    images_saved: 0
+  - url: https://www.shopgarage.com/listing/2019-Case-TV370-Compact-Track-08a77788-eb29-44b0-91fe-3be381285b5b
+    route: /listing/2019-Case-TV370-Compact-Track-08a77788-eb29-44b0-91fe-3be381285b5b
+    file: listing/2019-Case-TV370-Compact-Track-08a77788-eb29-44b0-91fe-3be381285b5b.md
+    status: success
+    images_saved: 0
+  - url: https://www.shopgarage.com/listing/2005-Case-580M-Series-3-c1d04f43-b7d6-4d58-b07d-1fb2aab53b19
+    route: /listing/2005-Case-580M-Series-3-c1d04f43-b7d6-4d58-b07d-1fb2aab53b19
+    file: listing/2005-Case-580M-Series-3-c1d04f43-b7d6-4d58-b07d-1fb2aab53b19.md
+    status: success
+    images_saved: 0
+  - url: https://www.shopgarage.com/sell
+    route: /sell
+    file: sell.md
+    status: success
+    images_saved: 2
+images:
+  - url: https://www.shopgarage.com/images/industry/fire.jpg
+    file: 01_fire.jpg
+  - url: https://www.shopgarage.com/images/industry/ems.jpg
+    file: 02_ems.jpg
+  - url: https://www.shopgarage.com/images/industry/fire.jpg
+    file: 03_fire.jpg
+  - url: https://www.shopgarage.com/images/industry/ems.jpg
+    file: 04_ems.jpg
+  - url: https://www.shopgarage.com/images/industry/heavy-duty.jpg
+    file: 05_heavy-duty.jpg
+  - url: https://www.shopgarage.com/images/industry/heavy-duty.jpg
+    file: 06_heavy-duty.jpg
+  - url: https://www.shopgarage.com/logos/media/bbb.png
+    file: 07_bbb.png
+  - url: https://www.shopgarage.com/logos/media/bbb.png
+    file: 08_bbb.png

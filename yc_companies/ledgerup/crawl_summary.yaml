@@ -1,0 +1,59 @@
+slug: ledgerup
+name: LedgerUp
+website: https://ledgerup.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://ledgerup.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.ledgerup.ai/product/automate-contract-to-cash
+    route: /product/automate-contract-to-cash
+    file: product/automate-contract-to-cash.md
+    status: success
+    images_saved: 0
+  - url: https://www.ledgerup.ai/product/automate-collections
+    route: /product/automate-collections
+    file: product/automate-collections.md
+    status: success
+    images_saved: 0
+  - url: https://www.ledgerup.ai/product/usage
+    route: /product/usage
+    file: product/usage.md
+    status: success
+    images_saved: 0
+  - url: https://www.ledgerup.ai/product/meet-ari
+    route: /product/meet-ari
+    file: product/meet-ari.md
+    status: success
+    images_saved: 0
+  - url: https://www.ledgerup.ai/solutions/revenue-recognition
+    route: /solutions/revenue-recognition
+    file: solutions/revenue-recognition.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.ledgerup.ai/netsuite-logo.svg
+    file: 01_netsuite-logo.svg
+  - url: https://www.ledgerup.ai/netsuite-logo.svg
+    file: 02_netsuite-logo.svg
+  - url: >-
+      https://cdn.prod.website-files.com/68c89b86dcf34a64422402ea/696abdcfd641ff7e84d33fba_LedgerUp%20Logo%20w%20name%20(3).svg
+    file: 03_696abdcfd641ff7e84d33fba_LedgerUp_20.svg
+  - url: https://www.ledgerup.ai/stripe.svg
+    file: 04_stripe.svg
+  - url: https://www.ledgerup.ai/slack.svg
+    file: 05_slack.svg
+  - url: https://www.ledgerup.ai/stripe.svg
+    file: 06_stripe.svg
+  - url: https://www.ledgerup.ai/stripe.svg
+    file: 07_stripe.svg
+  - url: https://www.ledgerup.ai/docusign-square.svg
+    file: 08_docusign-square.svg

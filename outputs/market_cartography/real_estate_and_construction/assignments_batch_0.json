@@ -1,0 +1,758 @@
+[
+  {
+    "slug": "42floors",
+    "l1": "Real Estate Transaction & Marketplace",
+    "l2": "Commercial Real Estate",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": "Real Estate Transaction & Marketplace > Agent & Developer Enablement",
+    "rationale": "Commercial real estate search and discovery platform for office space. Clear buyer is corporate occupiers and commercial brokers seeking transaction support."
+  },
+  {
+    "slug": "aalo",
+    "l1": "Property Operations & Management",
+    "l2": "Home Services & Improvement",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": "Property Operations & Management > Smart Building & Access Technology",
+    "rationale": "Modular furniture for design-focused consumers suggests home improvement/decoration product, though limited description. Likely post-occupancy residential enhancement."
+  },
+  {
+    "slug": "aldara",
+    "l1": "Property Operations & Management",
+    "l2": "Property Management & Compliance",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "HOA management with automation is core property operations software. Primary buyer is HOA administrators managing recurring workflows across multiple units."
+  },
+  {
+    "slug": "atmos",
+    "l1": "Construction Technology",
+    "l2": "Physical Construction & Delivery",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Real Estate Transaction & Marketplace > Residential Purchase & Sales",
+    "rationale": "Online homebuilding process suggests tech-enabled construction delivery or direct developer role. Factory-built modular housing approach fits physical construction category."
+  },
+  {
+    "slug": "avoice",
+    "l1": "Construction Technology",
+    "l2": "Design & Engineering Tools",
+    "l3": null,
+    "confidence": 0.94,
+    "adjacent": null,
+    "rationale": "AI-native workspace automating architectural work, managing $300M in active projects. Primary buyer is architecture firms; automates design documentation and non-design work."
+  },
+  {
+    "slug": "bolster",
+    "l1": "Construction Technology",
+    "l2": "Materials, Equipment & Supply Chain",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "B2B marketplace for residential construction materials and services with 114k+ items. Buyers are contractors and subcontractors sourcing materials for active projects."
+  },
+  {
+    "slug": "botbuilt",
+    "l1": "Construction Technology",
+    "l2": "Physical Construction & Delivery",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Robotic construction systems for residential housing. Direct builder using proprietary hardware and software as competitive weapon; operator not vendor."
+  },
+  {
+    "slug": "boxouse",
+    "l1": "Construction Technology",
+    "l2": "Physical Construction & Delivery",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Factory-built portable modular homes. Direct developer/manufacturer using manufacturing process innovation to deliver affordable housing."
+  },
+  {
+    "slug": "buildzoom",
+    "l1": "Property Operations & Management",
+    "l2": "Home Services & Improvement",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Marketplace connecting homeowners with licensed contractors for remodeling and home improvement. Serves individual homeowners post-occupancy on discrete jobs."
+  },
+  {
+    "slug": "bulldozair",
+    "l1": "Construction Technology",
+    "l2": "Project Management & Workforce Operations",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Collaborative construction project management platform for real estate and industrial asset owners. Manages on-site coordination, compliance, and delivery timelines."
+  },
+  {
+    "slug": "bystreet",
+    "l1": "Real Estate Finance, Investment & Data",
+    "l2": "Property Data & Market Intelligence",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Hotel ownership data platform. Aggregates property and ownership data sold as standalone intelligence to hotel brands, operators, and investors."
+  },
+  {
+    "slug": "cash-flow-portal",
+    "l1": "Real Estate Finance, Investment & Data",
+    "l2": "Investment Management & Syndication",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Investment management platform for real estate syndicators and investors. Core product is capital raise management, investor relations, and deal documentation."
+  },
+  {
+    "slug": "castle",
+    "l1": "Property Operations & Management",
+    "l2": "Property Management & Compliance",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Rental property management using automation. Manages tenant relations, rent collection, and maintenance for landlord portfolios post-acquisition."
+  },
+  {
+    "slug": "claimspotting",
+    "l1": "Real Estate Transaction & Marketplace",
+    "l2": "Residential Purchase & Sales",
+    "l3": null,
+    "confidence": 0.55,
+    "adjacent": "Real Estate Finance, Investment & Data > Alternative Buyer Financing",
+    "rationale": "Limited corpus description (no tagline/description). Slug suggests claim-based mechanics; could relate to property claims or title/transaction verification."
+  },
+  {
+    "slug": "cocrafter",
+    "l1": "Construction Technology",
+    "l2": "Materials, Equipment & Supply Chain",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "B2B construction marketplace matching contractors and subcontractors in Germany. Digital procurement platform for contractor-to-contractor resource sourcing."
+  },
+  {
+    "slug": "craftwork",
+    "l1": "Property Operations & Management",
+    "l2": "Home Services & Improvement",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Tech-enabled home painting franchise serving individual homeowners. Operates as direct service provider using software to improve customer and operator experience post-occupancy."
+  },
+  {
+    "slug": "cribspot",
+    "l1": "Real Estate Transaction & Marketplace",
+    "l2": "Rental Discovery & Leasing",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Online platform for college students and managers to find and lease off-campus housing. Core workflow matches rental supply with tenant demand."
+  },
+  {
+    "slug": "culdesac",
+    "l1": "Construction Technology",
+    "l2": "Physical Construction & Delivery",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Property Operations & Management > Managed Housing & Co-living",
+    "rationale": "Real estate developer and operator designing and building walkable communities. Operates across design, construction, and long-term management; primary value in physical delivery."
+  },
+  {
+    "slug": "deako",
+    "l1": "Property Operations & Management",
+    "l2": "Smart Building & Access Technology",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Modular smart lighting system for residential buildings. Hardware-software infrastructure for connected access control installed post-occupancy."
+  },
+  {
+    "slug": "dill",
+    "l1": "Construction Technology",
+    "l2": "Materials, Equipment & Supply Chain",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Helps construction suppliers automate accounts receivable and payments. B2B financial/procurement infrastructure serving contractor-supplier relationships during construction."
+  },
+  {
+    "slug": "doorport",
+    "l1": "Property Operations & Management",
+    "l2": "Smart Building & Access Technology",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Smart apartment access system acquired by Alarm.com. IoT hardware enabling connected access control installed in occupied residential buildings."
+  },
+  {
+    "slug": "driver",
+    "l1": null,
+    "l2": null,
+    "l3": null,
+    "confidence": 0.0,
+    "adjacent": null,
+    "rationale": "Software development tool (codebase documentation). Not a real estate or construction company—misclassified in corpus. Anomaly per taxonomy notes."
+  },
+  {
+    "slug": "electric-air-2",
+    "l1": "Property Operations & Management",
+    "l2": "Home Services & Improvement",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Tech-enabled heat pump installation contractor. Delivers home upgrade services directly to individual homeowners post-occupancy on retrofit jobs."
+  },
+  {
+    "slug": "equipmentshare",
+    "l1": "Construction Technology",
+    "l2": "Materials, Equipment & Supply Chain",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Equipment rental and fleet tracking software for construction contractors. B2B digital marketplace for sourcing and managing construction equipment during projects."
+  },
+  {
+    "slug": "express-building",
+    "l1": "Construction Technology",
+    "l2": "Construction Finance & Payments",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Financing for residential developers' construction pipelines in Southeast Asia. Capital product targeting active construction execution and development-stage housing finance."
+  },
+  {
+    "slug": "galactic-resource-utilization-space-inc-gru-space",
+    "l1": "Construction Technology",
+    "l2": "Physical Construction & Delivery",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": null,
+    "rationale": "Robotic lunar construction company. Extreme edge case: physical structure delivery using proprietary hardware/software in space. Placed here as extreme extension of construction delivery."
+  },
+  {
+    "slug": "gobuild-fka-brick",
+    "l1": "Construction Technology",
+    "l2": "Construction Finance & Payments",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Payments and working capital solution for small construction companies. Financial infrastructure for contractor cash flow during active construction execution."
+  },
+  {
+    "slug": "green-canopy-node",
+    "l1": "Construction Technology",
+    "l2": "Physical Construction & Delivery",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Factory-built modular homes with integrated developer and contractor services. Tech-enabled manufacturing and assembly kits for rapid housing delivery."
+  },
+  {
+    "slug": "hippobuild",
+    "l1": "Construction Technology",
+    "l2": "Project Management & Workforce Operations",
+    "l3": null,
+    "confidence": 0.86,
+    "adjacent": null,
+    "rationale": "Operating system automating back-office and supply chain for SMB construction companies in LATAM. Manages project coordination and materials sourcing."
+  },
+  {
+    "slug": "hogaru",
+    "l1": "Property Operations & Management",
+    "l2": "Home Services & Improvement",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Tech-enabled home services (cleaning, maintenance) platform in LATAM. Direct service provider for home maintenance and upkeep post-occupancy."
+  },
+  {
+    "slug": "homebase",
+    "l1": "Real Estate Finance, Investment & Data",
+    "l2": "Alternative Buyer Financing",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Rent-to-own financing for home buyers in Southeast Asia. Primary product is non-traditional financing pathway with structured capital; transaction platform is secondary."
+  },
+  {
+    "slug": "homebreeze",
+    "l1": "Property Operations & Management",
+    "l2": "Home Services & Improvement",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "AI-powered platform for scoping home upgrades (energy efficiency, HVAC). Connects homeowners with contractors for post-occupancy improvement projects."
+  },
+  {
+    "slug": "homeflow",
+    "l1": "Property Operations & Management",
+    "l2": "Property Management & Compliance",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Insurance management platform for large real estate investor portfolios. Compliance and financial operations for portfolio-level property management."
+  },
+  {
+    "slug": "homestead",
+    "l1": "Real Estate Transaction & Marketplace",
+    "l2": "Residential Purchase & Sales",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": "Construction Technology > Physical Construction & Delivery",
+    "rationale": "Platform enabling homeowners to develop and split lots (SB9 in California). Facilitates property sales/development transactions; matches buyer with opportunity."
+  },
+  {
+    "slug": "hutsy",
+    "l1": "Real Estate Transaction & Marketplace",
+    "l2": "Residential Purchase & Sales",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Hybrid agent-tech platform automating home buying process. Core workflow matches buyers with properties and streamlines end-to-end transaction."
+  },
+  {
+    "slug": "inspectify",
+    "l1": "Real Estate Transaction & Marketplace",
+    "l2": "Residential Purchase & Sales",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Home inspection platform supporting transaction workflows. Inspections are integral to residential purchase process; buyers and agents are primary users."
+  },
+  {
+    "slug": "ivy-homes",
+    "l1": "Real Estate Transaction & Marketplace",
+    "l2": "Residential Purchase & Sales",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Instant-offer (iBuyer) model for residential home purchases in India. Facilitates buyer-seller matching with pricing intelligence and liquidity."
+  },
+  {
+    "slug": "kanda",
+    "l1": "Construction Technology",
+    "l2": "Construction Finance & Payments",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Property Operations & Management > Home Services & Improvement",
+    "rationale": "Affirm-style financing for contractors offering homeowner financing for remodels. Finances active construction execution (renovation phase) not post-occupancy improvements."
+  },
+  {
+    "slug": "kuna-systems",
+    "l1": "Property Operations & Management",
+    "l2": "Smart Building & Access Technology",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Smart outdoor camera/light fixture with intercom. IoT hardware installed in residential buildings for access control and security post-occupancy."
+  },
+  {
+    "slug": "materee",
+    "l1": "Construction Technology",
+    "l2": "Materials, Equipment & Supply Chain",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "E-commerce platform for construction materials procurement in Indonesia. B2B marketplace digitizing supplier selection during active construction projects."
+  },
+  {
+    "slug": "material-depot",
+    "l1": "Property Operations & Management",
+    "l2": "Home Services & Improvement",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": null,
+    "rationale": "Home decor materials (tiles, laminates) retail to Indian homeowners. Consumer-facing materials marketplace for residential renovation and improvement post-occupancy."
+  },
+  {
+    "slug": "movity",
+    "l1": "Real Estate Finance, Investment & Data",
+    "l2": "Property Data & Market Intelligence",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Real estate data visualization and neighborhood intelligence. Aggregates geodata sold as standalone product to inform buyer decisions; acquired by Trulia."
+  },
+  {
+    "slug": "munily",
+    "l1": "Property Operations & Management",
+    "l2": "Smart Building & Access Technology",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Access control management app for gated communities in LATAM. IoT coordination layer for residential community access post-occupancy."
+  },
+  {
+    "slug": "new-story",
+    "l1": "Construction Technology",
+    "l2": "Physical Construction & Delivery",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Mission-driven housing developer building thousands of homes across LATAM. Operator integrating design, construction, and property management; technology-enabled builder."
+  },
+  {
+    "slug": "oico",
+    "l1": "Construction Technology",
+    "l2": "Materials, Equipment & Supply Chain",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "B2B marketplace for construction materials in Brazil. One-stop supplier selection and order management for large contractors during active projects."
+  },
+  {
+    "slug": "onsite-pro",
+    "l1": "Property Operations & Management",
+    "l2": "Home Services & Improvement",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Construction Technology > Project Management & Workforce Operations",
+    "rationale": "Digital proposal and sales tool for HVAC contractors serving homeowners. Ambiguous: could be equipment distribution (construction) or homeowner retrofit (operations)."
+  },
+  {
+    "slug": "outfit",
+    "l1": "Property Operations & Management",
+    "l2": "Home Services & Improvement",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": null,
+    "rationale": "DIY home renovation kits with materials and instructions. Post-occupancy home improvement product for individual homeowners on discrete upgrade projects."
+  },
+  {
+    "slug": "pippin-rent-the-backyard",
+    "l1": "Construction Technology",
+    "l2": "Physical Construction & Delivery",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Autonomous homebuilding factory for rapid housing construction. Tech-enabled manufacturing for large-scale physical delivery; operator not software vendor."
+  },
+  {
+    "slug": "plangrid",
+    "l1": "Construction Technology",
+    "l2": "Design & Engineering Tools",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": "Construction Technology > Project Management & Workforce Operations",
+    "rationale": "Cloud-based construction collaboration platform for blueprints, specs, and field reports. Primary data artifact is blueprint/plan; placed in design documentation."
+  },
+  {
+    "slug": "propreturns",
+    "l1": "Real Estate Transaction & Marketplace",
+    "l2": "Commercial Real Estate",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "End-to-end commercial property transaction platform in India. Matches buyers/sellers with properties and enables transaction workflow for commercial assets."
+  },
+  {
+    "slug": "pulppo",
+    "l1": "Real Estate Transaction & Marketplace",
+    "l2": "Agent & Developer Enablement",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "CRM and analytics platform for real estate agents/brokerages in LATAM. Operating system for sales professionals with listing management and valuation tools."
+  },
+  {
+    "slug": "quantierra",
+    "l1": "Real Estate Finance, Investment & Data",
+    "l2": "Investment Management & Syndication",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Real estate investment sourcing and underwriting for developers. Sources and analyzes investment opportunities; revenue from deal facilitation."
+  },
+  {
+    "slug": "rabbet",
+    "l1": "Construction Technology",
+    "l2": "Construction Finance & Payments",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Construction finance document management and compliance platform. Serves lenders and developers managing construction-stage financing workflows."
+  },
+  {
+    "slug": "remi",
+    "l1": "Property Operations & Management",
+    "l2": "Home Services & Improvement",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Marketplace connecting homeowners with roofers for roofing services. Post-occupancy home maintenance and improvement platform for individual homeowners."
+  },
+  {
+    "slug": "rendalomaq",
+    "l1": "Construction Technology",
+    "l2": "Materials, Equipment & Supply Chain",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Tech-powered equipment rental platform for construction and mining in LATAM. B2B marketplace for contractor equipment sourcing during active projects."
+  },
+  {
+    "slug": "rentobo",
+    "l1": "Real Estate Transaction & Marketplace",
+    "l2": "Rental Discovery & Leasing",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Platform matching landlords and tenants for rental leasing. Core workflow manages property listings and tenant application processing for lease transactions."
+  },
+  {
+    "slug": "repacket",
+    "l1": null,
+    "l2": null,
+    "l3": null,
+    "confidence": 0.0,
+    "adjacent": null,
+    "rationale": "Employee security/cybersecurity software. Not a real estate or construction company—misclassified in corpus. Anomaly per taxonomy notes."
+  },
+  {
+    "slug": "rezi",
+    "l1": "Real Estate Transaction & Marketplace",
+    "l2": "Rental Discovery & Leasing",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Automated multi-channel rental marketplace guaranteeing rent for landlords. Matches property supply with tenant demand and automates leasing workflows."
+  },
+  {
+    "slug": "roofr",
+    "l1": "Property Operations & Management",
+    "l2": "Home Services & Improvement",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Sales and proposal software for roofers serving homeowners. Post-occupancy roofing services; primary buyers are roofers selling to individual homeowners."
+  },
+  {
+    "slug": "sakneen",
+    "l1": "Real Estate Transaction & Marketplace",
+    "l2": "Agent & Developer Enablement",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": "Real Estate Transaction & Marketplace > Residential Purchase & Sales",
+    "rationale": "Shopify for real estate developers. Operating system for developer sales and marketing; sold to developers/brokers rather than accessed by end buyers."
+  },
+  {
+    "slug": "smart-alto",
+    "l1": "Real Estate Transaction & Marketplace",
+    "l2": "Agent & Developer Enablement",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "Appointment setting tool for real estate leads/agents. Workflow automation for agent sales pipeline management and lead qualification."
+  },
+  {
+    "slug": "spaces-life",
+    "l1": "Real Estate Transaction & Marketplace",
+    "l2": "Rental Discovery & Leasing",
+    "l3": null,
+    "confidence": 0.50,
+    "adjacent": "Property Operations & Management > Managed Housing & Co-living",
+    "rationale": "No corpus description available (null tagline/description). Slug suggests rental/residential spaces; low confidence due to limited information."
+  },
+  {
+    "slug": "starcity",
+    "l1": "Property Operations & Management",
+    "l2": "Managed Housing & Co-living",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Co-living brand providing furnished, managed residential units. Operator curating resident experience and bundling services; competes with landlords not software."
+  },
+  {
+    "slug": "start-closing",
+    "l1": "Construction Technology",
+    "l2": "Project Management & Workforce Operations",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Project and customer tracking tool for restoration roofing contractors. Manages contractor workflows during active restoration/construction projects."
+  },
+  {
+    "slug": "stealth-worker",
+    "l1": null,
+    "l2": null,
+    "l3": null,
+    "confidence": 0.0,
+    "adjacent": null,
+    "rationale": "Cybersecurity contractor staffing service. Not a real estate or construction company—misclassified in corpus. Anomaly per taxonomy notes."
+  },
+  {
+    "slug": "subvysion",
+    "l1": "Construction Technology",
+    "l2": "Design & Engineering Tools",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "3D underground utility mapping for contractors. Design-phase tool helping construction planners avoid utility strikes during project planning and execution."
+  },
+  {
+    "slug": "tangobuilder",
+    "l1": "Construction Technology",
+    "l2": "Design & Engineering Tools",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "AI-native structural engineering automation tool. Automates design and engineering work; primary buyers are structural engineers and architecture firms."
+  },
+  {
+    "slug": "taxproper",
+    "l1": "Property Operations & Management",
+    "l2": "Property Management & Compliance",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Property tax management platform for large real estate owners. Automates tax compliance and appeals for operating property portfolios."
+  },
+  {
+    "slug": "techmate",
+    "l1": "Property Operations & Management",
+    "l2": "Home Services & Improvement",
+    "l3": null,
+    "confidence": 0.68,
+    "adjacent": null,
+    "rationale": "On-demand tech support service for small businesses and startups. Ambiguous positioning; classified as home services given tagline mentions home technology support."
+  },
+  {
+    "slug": "tenant-turner",
+    "l1": "Real Estate Transaction & Marketplace",
+    "l2": "Rental Discovery & Leasing",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Platform helping property managers eliminate vacancy through multi-channel listing and tenant qualification. Automates rental leasing workflow."
+  },
+  {
+    "slug": "terminal-use",
+    "l1": "Construction Technology",
+    "l2": "Design & Engineering Tools",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Digital twin platform for data center construction. Design and planning tool helping contractors visualize and deliver complex construction projects on time."
+  },
+  {
+    "slug": "topkey",
+    "l1": "Property Operations & Management",
+    "l2": "Property Management & Compliance",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Financial operations platform for hospitality property managers. Expense management and financial workflows for operating hotel and hospitality properties."
+  },
+  {
+    "slug": "travo",
+    "l1": "Real Estate Finance, Investment & Data",
+    "l2": "Property Data & Market Intelligence",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Comprehensive real estate data infrastructure providing ownership, zoning, rental comps, and financials. Data sold as standalone product to professional decision-makers."
+  },
+  {
+    "slug": "trayd",
+    "l1": "Construction Technology",
+    "l2": "Project Management & Workforce Operations",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Construction payroll and compliance platform for specialty contractors. Operating system for project-level workforce and back-office management."
+  },
+  {
+    "slug": "trusty",
+    "l1": "Real Estate Transaction & Marketplace",
+    "l2": "Residential Purchase & Sales",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Agent-to-agent network for home discovery and off-market sales. Marketplace connecting agents and homeowners to facilitate property transactions."
+  },
+  {
+    "slug": "union-apartment",
+    "l1": "Property Operations & Management",
+    "l2": "Managed Housing & Co-living",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Furnished co-living apartments for international students. Operator providing curated residential experience and bundled services post-occupancy."
+  },
+  {
+    "slug": "vernox",
+    "l1": "Construction Technology",
+    "l2": "Project Management & Workforce Operations",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Production planning software for construction teams. Coordinates construction workflows, track completion, and manage constraints during active projects."
+  },
+  {
+    "slug": "viya",
+    "l1": "Property Operations & Management",
+    "l2": "Managed Housing & Co-living",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": "Real Estate Transaction & Marketplace > Rental Discovery & Leasing",
+    "rationale": "Furnished apartment leases with bundled services in LATAM. Operator providing managed housing with ancillary services; competes with landlords."
+  },
+  {
+    "slug": "vobi",
+    "l1": "Construction Technology",
+    "l2": "Project Management & Workforce Operations",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "All-in-one project management for SMB construction companies in LATAM. Coordinates planning, procurement, and customer collaboration during active construction."
+  },
+  {
+    "slug": "x3-builders",
+    "l1": "Construction Technology",
+    "l2": "Physical Construction & Delivery",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Vertically-integrated tech-enabled commercial contractor (Aecore). Operator delivering construction services with proprietary technology and design team."
+  },
+  {
+    "slug": "you-got-listings-inc",
+    "l1": "Real Estate Transaction & Marketplace",
+    "l2": "Rental Discovery & Leasing",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Multi-channel apartment listing platform for brokerages and managers. Automates rental marketing and property discovery across platforms."
+  },
+  {
+    "slug": "zerodown",
+    "l1": "Real Estate Finance, Investment & Data",
+    "l2": "Alternative Buyer Financing",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Real Estate Transaction & Marketplace > Residential Purchase & Sales",
+    "rationale": "Alternative financing pathway for home buyers without large down payments. Primary product is financing structure; enables buyer purchase pathways."
+  },
+  {
+    "slug": "zeus",
+    "l1": "Property Operations & Management",
+    "l2": "Managed Housing & Co-living",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Tech-enabled property manager for corporate rentals. Operator managing furnished rental units and corporate housing relationships post-occupancy."
+  },
+  {
+    "slug": "ziffyhomes",
+    "l1": "Property Operations & Management",
+    "l2": "Managed Housing & Co-living",
+    "l3": null,
+    "confidence": 0.86,
+    "adjacent": null,
+    "rationale": "Managed corporate housing for young professionals in India. Operator curating community and services for resident populations."
+  }
+]

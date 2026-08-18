@@ -1,0 +1,69 @@
+slug: cruise
+name: Cruise
+url: https://www.ycombinator.com/companies/cruise
+tagline: Self-driving cars.
+description: Cruise is building the world’s most advanced, all-electric, self-driving car technology to safely connect people with the places, things, and experiences they care about. Self-driving cars will help save lives, reimagine cities, redefine time in transit, and restore freedom of movement for individuals who live in dense urban settings. Acquired by GM in 2016.
+batch: W14
+batch_name: Winter 2014
+status: Acquired
+year_founded: 2013
+team_size: 3000
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Autonomous Delivery
+  - Machine Learning
+  - Climate
+  - AI
+  - Self-Driving Vehicles
+market_industries:
+  primary: AI
+  secondary: Transportation & Logistics
+  segment:
+    l1: Embodied AI
+    l2: Autonomous Mobility
+    l3: Vehicles, Drones & Navigation
+    confidence: 0.98
+    rationale: Cruise builds fully autonomous, all-electric self-driving car technology — the canonical embodied AI autonomous mobility product.
+tags: null
+links:
+  website: http://getcruise.com
+  linkedin: https://www.linkedin.com/company/getcruise/
+  twitter: https://twitter.com/Cruise
+  facebook: https://www.facebook.com/cruiseautomation/
+  crunchbase: https://www.crunchbase.com/organization/cruise
+  github: null
+founders:
+  - name: Kyle Vogt
+    role: Founder/CEO
+    bio: Kyle started Cruise in 2013, eventually selling it to GM for $1 billion. He stayed on and led Cruise to a $30 billion valuation, over $7 billion in investment, and 250,000 fully driverless rides delivered. Kyle also co-founded Twitch (acquired by Amazon), Socialcam (acquired by Autodesk), and Justin.tv. Kyle studied computer science and electrical engineering at MIT.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/kylevogt/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/02bfc17bb6bdb80c6e86608a0da0d31a18fad0f2.jpg
+  - name: Daniel Kan
+    role: Founder/COO
+    bio: Built Exec (W12), Cruise (W14), now Fifth Door (F25)
+    twitter: null
+    linkedin: https://www.linkedin.com/in/danielkan
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5892151ebb8056a8d73a27951ce9573e078f48d0.jpg
+news:
+  - title: Cruise's CEO says self-driving cars will soon take over roads | Fortune
+    url: https://fortune.com/2023/03/16/gm-cruise-kyle-vogt-driverless-cars-autonomous-vehicles/
+    date: Mar 16, 2023
+  - title: Upset by high prices, GM's Cruise develops its own chips for self-driving cars | Reuters
+    url: https://www.reuters.com/business/autos-transportation/upset-by-high-prices-gms-cruise-develops-its-own-chips-self-driving-cars-2022-09-14/
+    date: Sep 19, 2022
+  - title: Cruise, loaded with another $1.35B from Softbank, opens up driverless ride-hailing to the public – TechCrunch
+    url: https://techcrunch.com/2022/02/01/cruise-loaded-with-another-1-35b-from-softbank-opens-up-driverless-ride-hailing-to-the-public/?tpcc=tcplustwitter
+    date: Feb 01, 2022
+  - title: Cruise lays out its plan for ‘how’ it will make robotaxis a reality – TechCrunch
+    url: https://techcrunch.com/2021/11/05/cruise-lays-out-its-plan-for-how-it-will-make-robotaxis-a-reality/
+    date: Nov 05, 2021
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 590
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/b9aae9ad065dcf8b7a07d47b45a0667c6953810b.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

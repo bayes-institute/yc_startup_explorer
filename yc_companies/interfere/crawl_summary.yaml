@@ -1,0 +1,42 @@
+slug: interfere
+name: Interfere
+website: https://interfere.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://interfere.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://interfere.com/product/engineers
+    route: /product/engineers
+    file: product/engineers.md
+    status: success
+    images_saved: 0
+  - url: https://interfere.com/product/designers
+    route: /product/designers
+    file: product/designers.md
+    status: success
+    images_saved: 0
+  - url: https://interfere.com/product/product-managers
+    route: /product/product-managers
+    file: product/product-managers.md
+    status: success
+    images_saved: 0
+  - url: https://interfere.com/product/gtm
+    route: /product/gtm
+    file: product/gtm.md
+    status: success
+    images_saved: 0
+  - url: https://interfere.com/docs
+    route: /docs
+    file: docs.md
+    status: success
+    images_saved: 0
+images: []

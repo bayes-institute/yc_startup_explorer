@@ -1,0 +1,61 @@
+slug: million
+name: Million
+url: https://www.ycombinator.com/companies/million
+tagline: Tools for agent verification
+description: "Remember the first time you hit  and your code actually worked? Something that didn't exist before, now alive on your screen.\r\n\r\nToday, coding agents can do that, orders of magnitude faster. But their verification is shallow at best. The faster agents generate code, the wider the gap grows. Nothing verifies software at the speed agents ship code.\r\n\r\nWe believe verification unlocks long-horizon coding agents: agents that run for days and prove their work as they go."
+batch: W24
+batch_name: Winter 2024
+status: Active
+year_founded: 2023
+team_size: 5
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Artificial Intelligence
+market_industries:
+  primary: AI
+  secondary: null
+  segment:
+    l1: Enabling AI
+    l2: Deploy & Control
+    l3: Evaluation, Observability & FinOps
+    confidence: 0.72
+    adjacent: Enabling AI > Deploy & Control > AI Security, Safety & Governance
+    rationale: Million provides tools for agent verification — testing and confirming that AI agent code and outputs actually work correctly — an evaluation/quality assurance product for the agentic AI layer.
+tags: null
+links:
+  website: https://million.dev
+  linkedin: https://www.linkedin.com/company/millionco
+  twitter: https://x.com/milliondotjs
+  facebook: null
+  crunchbase: null
+  github: https://github.com/millionco
+founders:
+  - name: Aiden Bai
+    role: Founder
+    bio: i'm a huge web performance + react internals nerd
+    twitter: https://twitter.com/aidenybai
+    linkedin: https://linkedin.com/in/aidenbai
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/dee865b1959af761ca0e2fac249b1312a1dba2b1.jpg
+  - name: Nisarg Patel
+    role: Founder
+    bio: working on million.dev
+    twitter: https://twitter.com/nisargptel
+    linkedin: https://linkedin.com/in/nisargptel
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7090b0053cfe6b0fe6dc04d57c1f83d9380dfcb6.jpg
+news: []
+launches:
+  - title: Million Lint – Grammarly for performance
+    url: https://www.ycombinator.com/launches/KWq-million-lint-grammarly-for-performance
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 29516
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/cf5c5c98069c0ec6b53c093dd68742e6a1c17ae9.png
+  primary_group_partner:
+    id: 28441
+    full_name: Jared Friedman
+    avatar_thumb_url: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/72ea194512fa6b6cbd5979e7e4e1e209513aa311.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAQC4NIECAEPJHQMGB%2F20260809%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20260809T070827Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjELf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJHMEUCIA2yrIGhJhiF3v7fIVelAt6WJ0ID26embfgC9s%2BZLDYRAiEA6XfQ7sptBshMI5SQkcVqVCOz5oVDnMmJXEtPChNpk08q7gMIgP%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgwwMDYyMDE4MTEwNzIiDLCOZAKO%2B1ngDEnwaCrCA20pi2K1YljuAdq3K400bQ1gKFKman8pifDFpKpnlg6YjHgbbnC7WW7cWbyYQsbeLCcfE7WVHI3tjaIGdHMqpP7XVXDgJ0JKNsQdi0fazmk4l6o7rHKkmFXdX%2BxdN7PgU7TVI2S2VrIIwqp3qDUN9z2azjObiHOACd1fd42DvJ5005ZtswxVRYjEeUlbn7BlDdjuzmiVBqKPOAUioDjSeHWGqVa0YXnq7C4%2F687Adte8U7o3WDCcMmoAma4SJ3v7jP33oYV8d2U7R755yT7Q3XB8%2FJoVUu%2Bu9ERwU5nsj893THBOnvZLrlRaBSrY%2BsmPrLMOFEcm2hDxoT06fL1UdhnlGJqv1oZ7k5NKbKYwcKzxGiWIBcXHTLfQad%2FsMC19E0HWs6Di7w5kqoy0Wfk8qvwRi588UD5d849xh65%2FozkjKBH07WzYU5b0be%2BA%2BSPc%2BJUAjINH5jBSksFdAze%2BrWQgT6HAn80CTrUXPdiXMEQ6Zpjv25NGJFtqhrDoAce1NrJvvmBKjouTdaJnpC44MD0nueDQ7ztIYfqsa6k4bJK8kedKXw7gOaB3c%2BAFsTnCFId17tKXcYUiB19bKpC1lDm9yDDBzeDTBjqlAUoGxIap7XDWaOXmahf3g9PfFNXGofrw5KzKtm1%2Flcx8DjBeigNLDZMogLkBdrPHgGHTF8SrTe6R9sKku%2BIi95RMnJwRLkVpS4fh7YrQniYbJhbtKQZ0Hd3ZXvIoEa3tOL99woq%2FXHRyPg7CK0j7lukGolHQ%2Flm2%2FEaakpRp835J6XHyx8hfTK%2BLtoLkbyneFyZ5GiC9jul21Jfh6M0iSSDqsM1bug%3D%3D&X-Amz-SignedHeaders=host&X-Amz-Signature=cc041ee8ce14684c570f22bfd08beec44b0e31d93d8955fe51d8171b40bf34a2
+    url: https://www.ycombinator.com/people/jared-friedman
+  scraped_at: '2026-08-09'

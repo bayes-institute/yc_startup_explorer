@@ -1,0 +1,58 @@
+slug: pingo
+name: Pingo
+website: https://pingo.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://pingo.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://pingo.ai/get-app
+    route: /get-app
+    file: get-app.md
+    status: success
+    images_saved: 0
+  - url: https://pingo.ai/learn-english
+    route: /learn-english
+    file: learn-english.md
+    status: success
+    images_saved: 0
+  - url: https://pingo.ai/learn-spanish
+    route: /learn-spanish
+    file: learn-spanish.md
+    status: success
+    images_saved: 0
+  - url: https://pingo.ai/learn-french
+    route: /learn-french
+    file: learn-french.md
+    status: success
+    images_saved: 0
+  - url: https://pingo.ai/learn-german
+    route: /learn-german
+    file: learn-german.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://pingo.ai/icons/moments/checklist.svg
+    file: 01_checklist.svg
+  - url: https://pingo.ai/languages/english.svg
+    file: 02_english.svg
+  - url: https://pingo.ai/languages/spanish.svg
+    file: 03_spanish.svg
+  - url: https://pingo.ai/languages/french.svg
+    file: 04_french.svg
+  - url: https://pingo.ai/languages/german.svg
+    file: 05_german.svg
+  - url: https://pingo.ai/languages/japanese.svg
+    file: 06_japanese.svg
+  - url: https://pingo.ai/languages/korean.svg
+    file: 07_korean.svg
+  - url: https://pingo.ai/icons/moments/travel.svg
+    file: 08_travel.svg

@@ -1,0 +1,48 @@
+slug: standard-machines
+name: Standard Machines
+website: https://standardmachines.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 4
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://standardmachines.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 3
+  - url: https://www.standardmachines.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 3
+  - url: https://www.standardmachines.com/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 1
+  - url: https://www.standardmachines.com/launch
+    route: /launch
+    file: launch.md
+    status: success
+    images_saved: 1
+images:
+  - url: https://www.standardmachines.com/blog/sequioas.png
+    file: 01_sequioas.png
+  - url: https://www.standardmachines.com/_app/immutable/assets/hero-sequoias.CLYkReOk.jpg
+    file: 02_hero-sequoias_CLYkReOk.jpg
+  - url: https://www.standardmachines.com/_app/immutable/assets/standard-machines-logo.Dc92TwCz.png
+    file: 03_standard-machines-logo_Dc92TwCz.png
+  - url: https://www.standardmachines.com/_app/immutable/assets/hero-sequoias.CLYkReOk.jpg
+    file: 04_hero-sequoias_CLYkReOk.jpg
+  - url: https://www.standardmachines.com/_app/immutable/assets/standard-machines-logo.Dc92TwCz.png
+    file: 05_standard-machines-logo_Dc92TwCz.png
+  - url: https://www.standardmachines.com/blog/sequioas.png
+    file: 06_sequioas.png
+  - url: https://www.standardmachines.com/_app/immutable/assets/blog-bridge.D82dHaD4.png
+    file: 07_blog-bridge_D82dHaD4.png
+  - url: https://www.standardmachines.com/blog/sequioas.png
+    file: 08_sequioas.png

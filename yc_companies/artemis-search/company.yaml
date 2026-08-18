@@ -1,0 +1,64 @@
+slug: artemis-search
+name: Artemis Search
+url: https://www.ycombinator.com/companies/artemis-search
+tagline: A search technology that actually finds what you’re looking for.
+description: "Artemis Search is a vector database search with a twist. We use special-purpose deep-learning models instead of using textual / semantic similarity to evaluate how good a search result is.\r\n\r\nThis enables us to actually reason how well search results match the intent of the search query, eliminating the problems that come from evaluating search results on how much they look like the search query."
+batch: S22
+batch_name: Summer 2022
+status: Active
+year_founded: 2021
+team_size: 3
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Artificial Intelligence
+  - Machine Learning
+  - SaaS
+  - B2B
+  - Search
+tags: null
+links:
+  website: https://search-artemis.com/
+  linkedin: https://www.linkedin.com/company/search-artemis
+  twitter: null
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Austin McCoy
+    role: Founder
+    bio: >-
+      Austin is a Caltech CS graduate with an emphasis in applied mathematics and finance. Austin has an academic
+      background developing and publishing computer graphics technology and machine learning models at Caltech's
+      Aerospace Robotics and Control (ARCL) laboratory. Austin also has experience launching and selling several small
+      technology businesses ($100k - $1M ARR) centered around developing and selling B2B and B2C software products.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/austin-mccoy-833600229/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7e2b5d37a856a3a6ac6422a57220edd8c664fcaa.jpg
+  - name: Manvir Singh
+    role: Founder
+    bio: >-
+      Manvir is a self-taught software engineer who specializes in building robust and intuitive technology accessible
+      to clients from all backgrounds. He has coordinated with his co-founder, Austin, on previous ventures and looks
+      forward to bringing his experience to bear with Artemis.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/manvir-singh-abb298247/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5c1de568e5bc43f567f2cd40177ec5a5ca6092d6.jpg
+news: []
+launches:
+  - title: 'Umbria: Get designer-grade docs fast'
+    url: https://www.ycombinator.com/launches/Jbm-umbria-get-designer-grade-docs-fast
+    date: null
+  - title: 'Artemis: Data Science Project Management'
+    url: https://www.ycombinator.com/launches/HNQ-artemis-data-science-project-management
+    date: null
+  - title: 'Artemis: Retool for desktop applications'
+    url: https://www.ycombinator.com/launches/GvK-artemis-retool-for-desktop-applications
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 27042
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/002e53ddce5bb4318d71a6b7c48c2417fb3ad159.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

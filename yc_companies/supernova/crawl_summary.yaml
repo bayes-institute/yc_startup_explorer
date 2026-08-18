@@ -1,0 +1,56 @@
+slug: supernova
+name: Supernova
+website: https://supernova.io
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 7
+skipped: null
+error: null
+pages:
+  - url: https://supernova.io
+    route: /
+    file: index.md
+    status: success
+    images_saved: 2
+  - url: https://www.supernova.io/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.supernova.io/enterprise
+    route: /enterprise
+    file: enterprise.md
+    status: success
+    images_saved: 1
+  - url: https://www.supernova.io/customers
+    route: /customers
+    file: customers.md
+    status: success
+    images_saved: 4
+  - url: https://www.supernova.io/request-a-demo
+    route: /request-a-demo
+    file: request-a-demo.md
+    status: success
+    images_saved: 0
+  - url: https://www.supernova.io/integrations
+    route: /integrations
+    file: integrations.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.supernova.io/static/images/homepage/diagramme.svg
+    file: 01_diagramme.svg
+  - url: https://www.supernova.io/static/images/homepage/diagramme-mobile.svg
+    file: 02_diagramme-mobile.svg
+  - url: https://www.supernova.io/static/images/enterprise/soc2.svg
+    file: 03_soc2.svg
+  - url: https://www.supernova.io/static/images/customers/meistertask/logo-mds-dark.svg
+    file: 04_logo-mds-dark.svg
+  - url: https://www.supernova.io/static/images/customers/iterable/logo-aurora-design-system-dark.svg
+    file: 05_logo-aurora-design-system-dark.svg
+  - url: https://www.supernova.io/static/images/customers/carlsberg/logo-malty-dark.svg
+    file: 06_logo-malty-dark.svg
+  - url: https://www.supernova.io/static/images/customers/alma-career/logo-jobs-dark.svg
+    file: 07_logo-jobs-dark.svg

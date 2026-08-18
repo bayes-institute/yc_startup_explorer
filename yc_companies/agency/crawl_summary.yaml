@@ -1,0 +1,58 @@
+slug: agency
+name: Agency
+website: https://GetAgency.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://GetAgency.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://getagency.com/platform/grc-integrations
+    route: /platform/grc-integrations
+    file: platform/grc-integrations.md
+    status: success
+    images_saved: 0
+  - url: https://getagency.com/challenges/byod-security
+    route: /challenges/byod-security
+    file: challenges/byod-security.md
+    status: success
+    images_saved: 0
+  - url: https://getagency.com/offerings/enterprise
+    route: /offerings/enterprise
+    file: offerings/enterprise.md
+    status: success
+    images_saved: 0
+  - url: https://getagency.com/platform/verse-c2
+    route: /platform/verse-c2
+    file: platform/verse-c2.md
+    status: success
+    images_saved: 0
+  - url: https://getagency.com/platform/umberto
+    route: /platform/umberto
+    file: platform/umberto.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://getagency.com/images/carousel/twelvelabs.png
+    file: 01_twelvelabs.png
+  - url: https://getagency.com/images/carousel/twelvelabs.png
+    file: 02_twelvelabs.png
+  - url: https://getagency.com/images/carousel/texto-logo.svg
+    file: 03_texto-logo.svg
+  - url: https://getagency.com/images/carousel/texto-logo.svg
+    file: 04_texto-logo.svg
+  - url: https://getagency.com/images/carousel/citadel.png
+    file: 05_citadel.png
+  - url: https://getagency.com/images/carousel/citadel.png
+    file: 06_citadel.png
+  - url: https://getagency.com/images/carousel/charta.png
+    file: 07_charta.png
+  - url: https://getagency.com/images/carousel/charta.png
+    file: 08_charta.png

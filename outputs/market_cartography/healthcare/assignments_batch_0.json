@@ -1,0 +1,722 @@
+[
+  {
+    "slug": "1849-bio",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "Drug Discovery Platforms & Tools",
+    "l3": "Proteomics, Synthetic Biology & Platform Reagents",
+    "confidence": 0.55,
+    "adjacent": "Consumer Health & Wellness > Nutraceuticals, Supplements & Consumer Biotech > Engineered Probiotics & Functional Biologics",
+    "rationale": "1849 Bio engineers microbes for metal extraction in mining—an industrial synthetic biology application rather than a healthcare product. The closest taxonomic home is the synthetic biology platform bucket, though this is a poor fit; the company is not meaningfully a healthcare business."
+  },
+  {
+    "slug": "54gene",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "Genomics, Gene Therapy & Cell Engineering",
+    "l3": "Genomics Tools, Sequencing & Bioinformatics",
+    "confidence": 0.75,
+    "adjacent": "Diagnostics & Medical Devices > In Vitro Diagnostics & Genetic Testing > Genetic, Prenatal & Reproductive Testing",
+    "rationale": "54Gene is an African genomics research and services company aggregating underrepresented genomic data to advance precision medicine; it operates primarily as a genomics research and data services platform. A secondary read as a diagnostic testing company is plausible given its commercial lab services."
+  },
+  {
+    "slug": "7cups",
+    "l1": "Care Delivery & Telehealth",
+    "l2": "Specialty Telehealth & Virtual Clinics",
+    "l3": "Mental & Behavioral Health Care Delivery",
+    "confidence": 0.72,
+    "adjacent": "Consumer Health & Wellness > Mental & Behavioral Wellness Apps > Meditation, Mindfulness & Sleep Apps",
+    "rationale": "7 Cups connects users to trained (though not necessarily licensed) listeners for emotional support and mental health conversations; the taxonomy explicitly places it in Mental & Behavioral Health Care Delivery. Its peer-support, non-clinical listener model gives it a secondary Consumer Health positioning."
+  },
+  {
+    "slug": "99dresses",
+    "l1": "Consumer Health & Wellness",
+    "l2": "Fitness, Nutrition & Longevity",
+    "l3": "Nutrition, Weight & Chronic Lifestyle Management",
+    "confidence": 0.50,
+    "adjacent": null,
+    "rationale": "99dresses is a women's fashion trading platform with no discernible healthcare focus and appears to be misclassified in the healthcare corpus. Assigned to the nearest consumer-facing wellness bucket at minimum confidence."
+  },
+  {
+    "slug": "abinitio-bio",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "Drug Discovery Platforms & Tools",
+    "l3": "Lab Automation & Biomanufacturing",
+    "confidence": 0.88,
+    "adjacent": "Life Sciences & Biotechnology > Drug Discovery Platforms & Tools > Computational Drug Discovery & AI Platforms",
+    "rationale": "AbInitio Bio builds foundation models that predict biomanufacturing outcomes for pharma and CDMOs, directly accelerating cell-therapy and biologic manufacturing decisions. This firmly sits in lab automation and biomanufacturing, with a secondary AI/computational drug discovery read given the model-centric approach."
+  },
+  {
+    "slug": "able-health",
+    "l1": "Health Insurance & Benefits",
+    "l2": "Value-Based Care, Analytics & Cost Containment",
+    "l3": "Value-Based Program Management",
+    "confidence": 0.92,
+    "adjacent": "Health IT & Operations > Revenue Cycle Management & Billing > Medical Coding & Claims Automation",
+    "rationale": "Able Health is a software platform that helps physician organizations manage HEDIS measures, Medicare quality metrics, and value-based contracts—a textbook value-based program management tool. The taxonomy explicitly places it in this segment."
+  },
+  {
+    "slug": "actipulse-neuroscience",
+    "l1": "Diagnostics & Medical Devices",
+    "l2": "Medical Devices: Interventional, Implantable & Surgical",
+    "l3": "Cardiovascular & Neurological Devices",
+    "confidence": 0.90,
+    "adjacent": "Care Delivery & Telehealth > Specialty Telehealth & Virtual Clinics > Chronic Disease & Specialty Condition Clinics",
+    "rationale": "Actipulse makes a home-use transcranial magnetic stimulation device for depression, Alzheimer's, and Parkinson's—a neurological medical device in FDA pivotal trials. The taxonomy places it in Cardiovascular & Neurological Devices; a secondary framing as a home-based chronic disease care delivery tool is plausible."
+  },
+  {
+    "slug": "acx",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "Drug Discovery Platforms & Tools",
+    "l3": "Proteomics, Synthetic Biology & Platform Reagents",
+    "confidence": 0.52,
+    "adjacent": null,
+    "rationale": "ACX develops biological crop-protection products for agriculture—not a healthcare company. Assigned to the synthetic biology tools bucket as the nearest taxonomic fit, at minimum confidence."
+  },
+  {
+    "slug": "adaptyv",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "Drug Discovery Platforms & Tools",
+    "l3": "Lab Automation & Biomanufacturing",
+    "confidence": 0.90,
+    "adjacent": "Life Sciences & Biotechnology > Drug Discovery Platforms & Tools > Proteomics, Synthetic Biology & Platform Reagents",
+    "rationale": "Adaptyv builds fully automated protein foundries for synthesizing and testing protein designs; the taxonomy explicitly includes it in Lab Automation & Biomanufacturing. A secondary home in Proteomics & Platform Reagents reflects the protein engineering platform angle."
+  },
+  {
+    "slug": "adialante",
+    "l1": "Diagnostics & Medical Devices",
+    "l2": "Medical Imaging & Visualization",
+    "l3": "Imaging Hardware & Point-of-Care Imaging",
+    "confidence": 0.93,
+    "adjacent": "Diagnostics & Medical Devices > In Vitro Diagnostics & Genetic Testing > Liquid Biopsy & Cancer Diagnostics",
+    "rationale": "Adialante has redesigned MRI from the ground up to build a mobile, low-cost MRI unit for cancer screening worldwide—squarely imaging hardware and point-of-care imaging. The taxonomy explicitly includes it here."
+  },
+  {
+    "slug": "adventris-pharmaceuticals",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "Therapeutics Pipeline",
+    "l3": "Oncology & Immuno-Oncology",
+    "confidence": 0.97,
+    "adjacent": null,
+    "rationale": "Adventris develops off-the-shelf cancer vaccines targeting KRAS, a canonical oncology drug candidate advancing toward commercialization. The taxonomy explicitly includes this company in Oncology & Immuno-Oncology."
+  },
+  {
+    "slug": "aidy",
+    "l1": "Care Delivery & Telehealth",
+    "l2": "Specialty Telehealth & Virtual Clinics",
+    "l3": "Chronic Disease & Specialty Condition Clinics",
+    "confidence": 0.72,
+    "adjacent": "Consumer Health & Wellness > Fitness, Nutrition & Longevity > Nutrition, Weight & Chronic Lifestyle Management",
+    "rationale": "Aidy is a mobile app that uses clinical disease-severity indices to help patients manage chronic conditions like IBD; it bridges consumer self-tracking and clinical care management. The taxonomy lists it in Chronic Disease & Specialty Condition Clinics, though its app-only, no-clinician model gives a secondary consumer health read."
+  },
+  {
+    "slug": "akute-health",
+    "l1": "Health IT & Operations",
+    "l2": "Clinical Systems: EHR, Practice Management & Documentation",
+    "l3": "EHR & Practice Management Platforms",
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "Akute Health is an automation-first EMR and clinical infrastructure platform for digital health and direct primary care companies. The taxonomy explicitly classifies it here."
+  },
+  {
+    "slug": "alfie",
+    "l1": "Care Delivery & Telehealth",
+    "l2": "Specialty Telehealth & Virtual Clinics",
+    "l3": "Chronic Disease & Specialty Condition Clinics",
+    "confidence": 0.82,
+    "adjacent": "Consumer Health & Wellness > Fitness, Nutrition & Longevity > Nutrition, Weight & Chronic Lifestyle Management",
+    "rationale": "Alfie is a virtual medical program for precision weight-loss with licensed clinicians prescribing and managing medications—a clinical chronic disease (metabolic) specialty clinic. The distinction from a consumer weight-loss app is the licensed clinical team and prescription management."
+  },
+  {
+    "slug": "alga-biosciences",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "Drug Discovery Platforms & Tools",
+    "l3": "Proteomics, Synthetic Biology & Platform Reagents",
+    "confidence": 0.52,
+    "adjacent": null,
+    "rationale": "Alga Biosciences uses synthetic biology to reduce methane emissions from cattle—an agricultural/environmental application with no healthcare product. Assigned to synthetic biology tools as the nearest taxonomic fit at minimum confidence."
+  },
+  {
+    "slug": "alixia",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "Therapeutics Pipeline",
+    "l3": "Oncology & Immuno-Oncology",
+    "confidence": 0.90,
+    "adjacent": "Life Sciences & Biotechnology > Therapeutics Pipeline > Immunology, Autoimmune & Inflammation",
+    "rationale": "Alixia develops compounds that disrupt metabolic and inflammatory triggers in the tumor microenvironment to address cancer drug resistance—a cancer therapeutic. The tumor immunology focus gives a secondary immunology/inflammation angle."
+  },
+  {
+    "slug": "allotrope-medical",
+    "l1": "Diagnostics & Medical Devices",
+    "l2": "Medical Devices: Interventional, Implantable & Surgical",
+    "l3": "Surgical Tools, Endoscopy & Tissue Repair",
+    "confidence": 0.85,
+    "adjacent": "Diagnostics & Medical Devices > Medical Devices: Interventional, Implantable & Surgical > Urology, Orthopedics & Specialty Devices",
+    "rationale": "Allotrope Medical's electrical stimulation platform is delivered through surgical instruments to identify anatomic structures and diagnose disease states intraoperatively. The taxonomy explicitly includes it in Surgical Tools, Endoscopy & Tissue Repair."
+  },
+  {
+    "slug": "almond",
+    "l1": "Care Delivery & Telehealth",
+    "l2": "Specialty Telehealth & Virtual Clinics",
+    "l3": "Women's, Reproductive & Sexual Health",
+    "confidence": 0.92,
+    "adjacent": "Care Delivery & Telehealth > Primary, Urgent & Multispecialty Care > Virtual & In-Person Primary Care",
+    "rationale": "Almond is an OB/GYN care provider with both in-person offices and telehealth—a specialty care delivery model focused on women's health. The taxonomy places women's reproductive care delivery in this segment."
+  },
+  {
+    "slug": "altay-therapeutics",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "Therapeutics Pipeline",
+    "l3": "Neurology, Rare Disease & Metabolic Disorders",
+    "confidence": 0.82,
+    "adjacent": "Life Sciences & Biotechnology > Therapeutics Pipeline > Oncology & Immuno-Oncology",
+    "rationale": "Altay develops small molecule drugs for chronic liver diseases—primarily liver fibrosis (a metabolic/fibrous disorder). The liver cancer angle gives it a secondary Oncology read, but the primary focus on fibrosis fits Metabolic Disorders best."
+  },
+  {
+    "slug": "amby-health",
+    "l1": "Consumer Health & Wellness",
+    "l2": "Fitness, Nutrition & Longevity",
+    "l3": "Fitness & Performance Tracking",
+    "confidence": 0.70,
+    "adjacent": "Consumer Health & Wellness > Fitness, Nutrition & Longevity > Nutrition, Weight & Chronic Lifestyle Management",
+    "rationale": "Amby is a proactive health coaching app that reads wearable data and texts personalized recommendations to users—a consumer-facing fitness and health optimization tool. The line between performance tracking and lifestyle management is thin here."
+  },
+  {
+    "slug": "amulyte",
+    "l1": "Care Delivery & Telehealth",
+    "l2": "Home Care, Senior & Post-Acute Services",
+    "l3": "Senior Care & Aging Services",
+    "confidence": 0.82,
+    "adjacent": "Diagnostics & Medical Devices > Wearables, Sensors & Remote Monitoring Hardware > Continuous Physiological Monitoring",
+    "rationale": "Amulyte is a remote monitoring and fall-detection system for seniors enabling aging in place—a senior care enabling technology. The taxonomy includes it in Senior Care & Aging Services; the hardware sensor aspect gives a secondary wearables read."
+  },
+  {
+    "slug": "ananya-health",
+    "l1": "Diagnostics & Medical Devices",
+    "l2": "Medical Devices: Interventional, Implantable & Surgical",
+    "l3": "Urology, Orthopedics & Specialty Devices",
+    "confidence": 0.78,
+    "adjacent": "Diagnostics & Medical Devices > Medical Devices: Interventional, Implantable & Surgical > Surgical Tools, Endoscopy & Tissue Repair",
+    "rationale": "Ananya Health makes a portable cryoablation device to prevent cervical cancer by freezing abnormal cells—a procedure-enabling specialty medical device. The taxonomy includes it in Urology, Orthopedics & Specialty Devices; a secondary Surgical Tools read is plausible."
+  },
+  {
+    "slug": "anchor-health",
+    "l1": "Health IT & Operations",
+    "l2": "Workforce Management, Scheduling & Staffing",
+    "l3": "Clinical Workforce Scheduling & Optimization",
+    "confidence": 0.65,
+    "adjacent": "Care Delivery & Telehealth > Home Care, Senior & Post-Acute Services > Home Health & In-Home Care Delivery",
+    "rationale": "Anchor Health provides software, hardware, and operating solutions for home health care agencies and distributed provider networks—primarily a workflow and operations enablement tool for home health providers. The thin description makes classification uncertain; the home care delivery framing is an equally plausible alternative."
+  },
+  {
+    "slug": "andson-biotech",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "Drug Discovery Platforms & Tools",
+    "l3": "Lab Automation & Biomanufacturing",
+    "confidence": 0.87,
+    "adjacent": null,
+    "rationale": "Andson Biotech develops mass spectrometry tools that help pharma companies measure difficult-to-detect chemicals during drug development and manufacturing quality control—a lab tool for biomanufacturing workflows. The taxonomy explicitly includes it here."
+  },
+  {
+    "slug": "angle-health",
+    "l1": "Health Insurance & Benefits",
+    "l2": "Health Insurance Products & Plan Design",
+    "l3": "Employer & SMB Health Insurance",
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Angle Health is a tech-enabled health insurance carrier targeting startups and SMBs. The taxonomy explicitly includes it in Employer & SMB Health Insurance."
+  },
+  {
+    "slug": "anja-health",
+    "l1": "Consumer Health & Wellness",
+    "l2": "Fitness, Nutrition & Longevity",
+    "l3": "Longevity, Stem Cells & Anti-Aging",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Anja Health offers cord blood, cord tissue, and placenta stem cell banking directly to expecting parents—a consumer longevity and stem cell banking service. The taxonomy explicitly includes it in Longevity, Stem Cells & Anti-Aging."
+  },
+  {
+    "slug": "ansa-biotechnologies",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "Drug Discovery Platforms & Tools",
+    "l3": "Proteomics, Synthetic Biology & Platform Reagents",
+    "confidence": 0.83,
+    "adjacent": "Life Sciences & Biotechnology > Genomics, Gene Therapy & Cell Engineering > Genomics Tools, Sequencing & Bioinformatics",
+    "rationale": "Ansa Biotechnologies develops enzymatic DNA synthesis technology that enables faster, cleaner DNA production for therapeutics, diagnostics, and biomanufacturing. The taxonomy places DNA synthesis in Proteomics, Synthetic Biology & Platform Reagents; a secondary Genomics Tools read is plausible given enabling role in sequencing workflows."
+  },
+  {
+    "slug": "aoa-dx-inc",
+    "l1": "Diagnostics & Medical Devices",
+    "l2": "In Vitro Diagnostics & Genetic Testing",
+    "l3": "Liquid Biopsy & Cancer Diagnostics",
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "AOA Dx is developing a blood-based biomarker test for early-stage ovarian cancer detection using proprietary glycolipid technology—a textbook liquid biopsy cancer diagnostic. The taxonomy explicitly includes it here."
+  },
+  {
+    "slug": "apero-health",
+    "l1": "Health IT & Operations",
+    "l2": "Revenue Cycle Management & Billing",
+    "l3": "Patient Payments, Collections & RCM Infrastructure",
+    "confidence": 0.85,
+    "adjacent": "Health IT & Operations > Revenue Cycle Management & Billing > Medical Coding & Claims Automation",
+    "rationale": "Apero Health provides eligibility verification, claims submission, and patient payment processing for healthcare practices—core RCM infrastructure. The taxonomy places it in Patient Payments, Collections & RCM Infrastructure."
+  },
+  {
+    "slug": "apollo-health",
+    "l1": "Health IT & Operations",
+    "l2": "Clinical Systems: EHR, Practice Management & Documentation",
+    "l3": "EHR & Practice Management Platforms",
+    "confidence": 0.50,
+    "adjacent": null,
+    "rationale": "Apollo Health (S15, Inactive) has no product description or industry tags available; founders subsequently built Superblocks (developer tools). Placed in Health IT EHR as a generic healthcare tech assignment at minimum confidence pending further data."
+  },
+  {
+    "slug": "apprentice-health",
+    "l1": "Health IT & Operations",
+    "l2": "Hospital Operations & Administrative Software",
+    "l3": "Hospital Logistics & Asset Management",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Apprentice Health deploys location beacons in hospitals to track patients and clinicians, measure workflow inefficiencies, and recommend operational improvements. The taxonomy explicitly includes it in Hospital Logistics & Asset Management."
+  },
+  {
+    "slug": "arintra",
+    "l1": "Health IT & Operations",
+    "l2": "Revenue Cycle Management & Billing",
+    "l3": "Medical Coding & Claims Automation",
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "Arintra automates medical coding using clinical AI, converting patient charts into insurance claims with 96% accuracy and zero human intervention. The taxonomy explicitly includes it in Medical Coding & Claims Automation."
+  },
+  {
+    "slug": "artos",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "Life Sciences Services & CRO",
+    "l3": "Regulatory Affairs & Clinical Documentation",
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "Artos is an AI document-drafting platform that converts life sciences data into regulatory submissions (FDA filings, clinical documents) in minutes. The taxonomy explicitly includes it in Regulatory Affairs & Clinical Documentation."
+  },
+  {
+    "slug": "asher-bio",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "Therapeutics Pipeline",
+    "l3": "Oncology & Immuno-Oncology",
+    "confidence": 0.85,
+    "adjacent": "Life Sciences & Biotechnology > Therapeutics Pipeline > Immunology, Autoimmune & Inflammation",
+    "rationale": "Asher Bio develops precisely targeted immunotherapies using a cis-targeting platform primarily aimed at cancer; the platform also has autoimmune applications giving a secondary Immunology & Inflammation read. The taxonomy explicitly places it in Oncology & Immuno-Oncology."
+  },
+  {
+    "slug": "astek-diagnostics-inc",
+    "l1": "Diagnostics & Medical Devices",
+    "l2": "In Vitro Diagnostics & Genetic Testing",
+    "l3": "Infectious Disease, Microbiome & POC Diagnostics",
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "Astek Diagnostics builds a one-hour antibiotic sensitivity testing platform for bacterial sepsis, guiding antibiotic prescribing at point-of-care. The taxonomy explicitly includes it in Infectious Disease, Microbiome & POC Diagnostics."
+  },
+  {
+    "slug": "atlas-discovery",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "Drug Discovery Platforms & Tools",
+    "l3": "Computational Drug Discovery & AI Platforms",
+    "confidence": 0.82,
+    "adjacent": "Life Sciences & Biotechnology > Life Sciences Services & CRO > Clinical Trials Operations & Data",
+    "rationale": "Atlas Discovery predicts human response to drugs in clinical trials using AI—a computational platform for improving trial outcomes and drug selection. The taxonomy includes it in both Computational Drug Discovery and Clinical Trials Operations; the primary home is computational drug discovery."
+  },
+  {
+    "slug": "atmana",
+    "l1": "Consumer Health & Wellness",
+    "l2": "Mental & Behavioral Wellness Apps",
+    "l3": "Addiction & Behavioral Change Apps",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Atmana helps millennials reduce technology addictions (gaming, pornography, social media) through blocking tools and peer support—a consumer-facing behavioral change and addiction management app. The taxonomy explicitly includes it in Addiction & Behavioral Change Apps."
+  },
+  {
+    "slug": "atomic-alchemy",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "Drug Discovery Platforms & Tools",
+    "l3": "Lab Automation & Biomanufacturing",
+    "confidence": 0.65,
+    "adjacent": "Pharmaceutical Services & Drug Access > Drug Delivery Technologies & Novel Formulations > Injectable Devices & Smart Delivery Systems",
+    "rationale": "Atomic Alchemy builds nuclear reactors to produce radioisotopes for nuclear medicine diagnostics and cancer treatment—a biomanufacturing/materials production company for the pharmaceutical supply chain. No perfect taxonomy home exists; Lab Automation & Biomanufacturing is the closest given the large-scale isotope production angle."
+  },
+  {
+    "slug": "auricle",
+    "l1": "Diagnostics & Medical Devices",
+    "l2": "Medical Devices: Interventional, Implantable & Surgical",
+    "l3": "Cardiovascular & Neurological Devices",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Auricle builds a neurostimulation implant to restore hearing in patients between hearing aids and cochlear implants—an implantable neurological/auditory device. The taxonomy explicitly includes it in Cardiovascular & Neurological Devices."
+  },
+  {
+    "slug": "avelis-health",
+    "l1": "Health Insurance & Benefits",
+    "l2": "Value-Based Care, Analytics & Cost Containment",
+    "l3": "Medical Cost Containment & Claims Auditing",
+    "confidence": 0.78,
+    "adjacent": "Health IT & Operations > Hospital Operations & Administrative Software > Healthcare Claims Auditing & Fraud Detection",
+    "rationale": "Avelis Health audits medical claims on behalf of self-insured employers and health plans to detect inflated charges and recover overpayments. The taxonomy places it in both the payer-side cost containment bucket and Health IT claims auditing; the employer/payer buyer makes the Insurance & Benefits home primary."
+  },
+  {
+    "slug": "avro-life-science",
+    "l1": "Pharmaceutical Services & Drug Access",
+    "l2": "Drug Delivery Technologies & Novel Formulations",
+    "l3": "Transdermal & Non-Invasive Delivery",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Avro Life Science develops skin patches for generic drug delivery—a transdermal drug delivery format. The taxonomy explicitly includes it in Transdermal & Non-Invasive Delivery."
+  },
+  {
+    "slug": "axle-health",
+    "l1": "Health IT & Operations",
+    "l2": "Workforce Management, Scheduling & Staffing",
+    "l3": "Clinical Workforce Scheduling & Optimization",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Axle Health provides scheduling, workforce management SaaS, and logistics optimization software specifically for home healthcare providers—a clinical workforce scheduling tool. The home health focus is a specialization within the workforce management bucket."
+  },
+  {
+    "slug": "b12-labs",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "Drug Discovery Platforms & Tools",
+    "l3": "Computational Drug Discovery & AI Platforms",
+    "confidence": 0.78,
+    "adjacent": "Life Sciences & Biotechnology > Drug Discovery Platforms & Tools > Lab Automation & Biomanufacturing",
+    "rationale": "b12 Labs uses an autonomous AI agent to design and make difficult molecules in a robotic lab, accelerating early-stage drug discovery from years to months. The taxonomy includes it in both Computational Drug Discovery and Lab Automation; the AI-driven molecular design aspect is the primary differentiator."
+  },
+  {
+    "slug": "bby",
+    "l1": "Diagnostics & Medical Devices",
+    "l2": "Medical Devices: Interventional, Implantable & Surgical",
+    "l3": "Surgical Tools, Endoscopy & Tissue Repair",
+    "confidence": 0.55,
+    "adjacent": "Health IT & Operations > Hospital Operations & Administrative Software > Hospital Logistics & Asset Management",
+    "rationale": "BBy builds a condensing device that powders breast milk for hospital NICUs, preserving immunological activity and eliminating defrosting workflows—a hospital-use medical device. No taxonomy segment perfectly covers NICU equipment; Surgical Tools & Tissue Repair is the least-bad Medical Devices catch-all, with Hospital Logistics as an alternative framing."
+  },
+  {
+    "slug": "benchling",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "Drug Discovery Platforms & Tools",
+    "l3": "Proteomics, Synthetic Biology & Platform Reagents",
+    "confidence": 0.85,
+    "adjacent": "Life Sciences & Biotechnology > Drug Discovery Platforms & Tools > Lab Automation & Biomanufacturing",
+    "rationale": "Benchling is a life sciences R&D cloud platform covering molecular biology, protein engineering, and experiment data management for biotech companies. The taxonomy includes it in Proteomics, Synthetic Biology & Platform Reagents; lab automation is a secondary fit given its experiment tracking role."
+  },
+  {
+    "slug": "bikanta",
+    "l1": "Diagnostics & Medical Devices",
+    "l2": "In Vitro Diagnostics & Genetic Testing",
+    "l3": "Liquid Biopsy & Cancer Diagnostics",
+    "confidence": 0.72,
+    "adjacent": "Life Sciences & Biotechnology > Drug Discovery Platforms & Tools > Proteomics, Synthetic Biology & Platform Reagents",
+    "rationale": "Bikanta develops nanodiamond-based fluorescence imaging technology for cancer detection and medical diagnostics, with 100-fold signal improvement over conventional fluorescence. The taxonomy places it in Liquid Biopsy & Cancer Diagnostics; its platform reagent/tool nature gives a secondary drug discovery read."
+  },
+  {
+    "slug": "billiontoone",
+    "l1": "Diagnostics & Medical Devices",
+    "l2": "In Vitro Diagnostics & Genetic Testing",
+    "l3": "Genetic, Prenatal & Reproductive Testing",
+    "confidence": 0.90,
+    "adjacent": "Diagnostics & Medical Devices > In Vitro Diagnostics & Genetic Testing > Liquid Biopsy & Cancer Diagnostics",
+    "rationale": "BillionToOne has developed a DNA molecular counter enabling a next-generation NIPT (Unity Screen) for prenatal carrier and aneuploidy screening. The taxonomy explicitly includes it in Genetic, Prenatal & Reproductive Testing; the liquid biopsy cancer application is a secondary product line."
+  },
+  {
+    "slug": "biobot-analytics",
+    "l1": "Diagnostics & Medical Devices",
+    "l2": "In Vitro Diagnostics & Genetic Testing",
+    "l3": "Infectious Disease, Microbiome & POC Diagnostics",
+    "confidence": 0.82,
+    "adjacent": "Health IT & Operations > Healthcare Data Infrastructure & APIs > Healthcare Data Cleaning, Analytics & Provider Data",
+    "rationale": "Biobot Analytics measures biomarkers in wastewater to detect opioid use, COVID-19 prevalence, and population health trends—a population-level infectious disease and microbiome surveillance platform. The analytics infrastructure framing is a secondary home."
+  },
+  {
+    "slug": "biocartesian",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "Drug Discovery Platforms & Tools",
+    "l3": "Proteomics, Synthetic Biology & Platform Reagents",
+    "confidence": 0.78,
+    "adjacent": "Diagnostics & Medical Devices > In Vitro Diagnostics & Genetic Testing > Liquid Biopsy & Cancer Diagnostics",
+    "rationale": "Biocartesian combines microscopy and new chemistries to create digital molecular maps of diseased tissue, enabling 50x more molecular visibility for disease biology research and drug discovery. The taxonomy includes it in Proteomics, Synthetic Biology & Platform Reagents as a research tool; its cancer tissue imaging application creates a secondary diagnostic read."
+  },
+  {
+    "slug": "biocogniv",
+    "l1": "Health IT & Operations",
+    "l2": "Clinical Systems: EHR, Practice Management & Documentation",
+    "l3": "Clinical Communication & Workflow Tools",
+    "confidence": 0.50,
+    "adjacent": "Diagnostics & Medical Devices > Medical Devices: Interventional, Implantable & Surgical > Cardiovascular & Neurological Devices",
+    "rationale": "Biocogniv (S20, Acquired) has no product description; the founder's NIH computational physics background and 'biocogniv' naming suggest brain/cognitive health AI. Placed in Health IT clinical workflow tools at minimum confidence; a neurological device or diagnostics alternative is equally plausible."
+  },
+  {
+    "slug": "biographicon",
+    "l1": "Health IT & Operations",
+    "l2": "Healthcare Data Infrastructure & APIs",
+    "l3": "Interoperability, Medical Records & Data Exchange",
+    "confidence": 0.50,
+    "adjacent": null,
+    "rationale": "Biographicon (S07, Inactive) has no product description; its name suggests a biographical health data or medical records platform. Placed in Healthcare Data Infrastructure at minimum confidence based on naming inference."
+  },
+  {
+    "slug": "blank-bio",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "Drug Discovery Platforms & Tools",
+    "l3": "Computational Drug Discovery & AI Platforms",
+    "confidence": 0.82,
+    "adjacent": "Life Sciences & Biotechnology > Life Sciences Services & CRO > Clinical Trials Operations & Data",
+    "rationale": "Blank Bio trains RNA foundation models to predict patient response to treatment in clinical trials, aiming to help pharma make better clinical decisions. The taxonomy places it in both Computational Drug Discovery and Clinical Trials Operations; its primary product is an AI platform for drug discovery/trial prediction."
+  },
+  {
+    "slug": "bloomapi",
+    "l1": "Health IT & Operations",
+    "l2": "Healthcare Data Infrastructure & APIs",
+    "l3": "Interoperability, Medical Records & Data Exchange",
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "BloomAPI simplifies medical records transfer by replacing fax and courier workflows with digital exchange—a core interoperability and data exchange platform. The taxonomy explicitly includes it here."
+  },
+  {
+    "slug": "blueberry-pediatrics",
+    "l1": "Care Delivery & Telehealth",
+    "l2": "Pediatric & Specialized Population Care",
+    "l3": "Pediatric Physical Care",
+    "confidence": 0.88,
+    "adjacent": "Care Delivery & Telehealth > Primary, Urgent & Multispecialty Care > Virtual & In-Person Primary Care",
+    "rationale": "Blueberry Pediatrics delivers concierge pediatric primary care with at-home diagnostics and always-available pediatricians. The taxonomy explicitly includes it in both Pediatric Physical Care and Virtual Primary Care; its exclusive pediatric focus makes the specialized pediatric segment primary."
+  },
+  {
+    "slug": "bodyport",
+    "l1": "Diagnostics & Medical Devices",
+    "l2": "Wearables, Sensors & Remote Monitoring Hardware",
+    "l3": "Continuous Physiological Monitoring",
+    "confidence": 0.90,
+    "adjacent": "Diagnostics & Medical Devices > Medical Devices: Interventional, Implantable & Surgical > Cardiovascular & Neurological Devices",
+    "rationale": "Bodyport's cardiovascular sensing scale continuously measures cardiac output, congestion, and heart rate to predict and prevent heart failure hospitalizations—a clinical-grade remote monitoring device. The taxonomy explicitly includes it in Continuous Physiological Monitoring."
+  },
+  {
+    "slug": "brave-care",
+    "l1": "Care Delivery & Telehealth",
+    "l2": "Pediatric & Specialized Population Care",
+    "l3": "Pediatric Physical Care",
+    "confidence": 0.92,
+    "adjacent": "Care Delivery & Telehealth > Primary, Urgent & Multispecialty Care > Virtual & In-Person Primary Care",
+    "rationale": "Brave Care operates kid-only primary and urgent care clinics with digital services—a pediatric-specific care delivery model. The taxonomy explicitly includes it in Pediatric Physical Care."
+  },
+  {
+    "slug": "breathe-well-being",
+    "l1": "Consumer Health & Wellness",
+    "l2": "Fitness, Nutrition & Longevity",
+    "l3": "Nutrition, Weight & Chronic Lifestyle Management",
+    "confidence": 0.85,
+    "adjacent": "Care Delivery & Telehealth > Specialty Telehealth & Virtual Clinics > Chronic Disease & Specialty Condition Clinics",
+    "rationale": "Breathe Well-being is a digital lifestyle program to prevent/manage chronic diseases through weight loss, delivered remotely via app and phone coaching—essentially a consumer-facing nutrition and lifestyle management platform. The taxonomy explicitly includes it here."
+  },
+  {
+    "slug": "brick-health",
+    "l1": "Care Delivery & Telehealth",
+    "l2": "Primary, Urgent & Multispecialty Care",
+    "l3": "Virtual & In-Person Primary Care",
+    "confidence": 0.68,
+    "adjacent": "Health IT & Operations > Healthcare Data Infrastructure & APIs > Interoperability, Medical Records & Data Exchange",
+    "rationale": "Brick Health builds in-person medical infrastructure (diagnostics, phlebotomy, nursing) that complements virtual care—effectively a care delivery infrastructure model. It is not Health IT since it provides actual clinical services; Primary Care infrastructure is the closest fit."
+  },
+  {
+    "slug": "bristle",
+    "l1": "Consumer Health & Wellness",
+    "l2": "At-Home Testing & Self-Monitoring",
+    "l3": "General Wellness & Environmental Testing",
+    "confidence": 0.78,
+    "adjacent": "Diagnostics & Medical Devices > Wearables, Sensors & Remote Monitoring Hardware > At-Home Diagnostic Devices & Test Kits",
+    "rationale": "Bristle offers at-home oral health testing, coaching, and care—a consumer self-monitoring service for the oral microbiome. The taxonomy places general at-home wellness testing in Consumer Health; a secondary clinical diagnostic device read is plausible for the test kit component."
+  },
+  {
+    "slug": "caelum-health",
+    "l1": "Care Delivery & Telehealth",
+    "l2": "Specialty Telehealth & Virtual Clinics",
+    "l3": "Chronic Disease & Specialty Condition Clinics",
+    "confidence": 0.85,
+    "adjacent": "Consumer Health & Wellness > Fitness, Nutrition & Longevity > Nutrition, Weight & Chronic Lifestyle Management",
+    "rationale": "Caelum Health treats chronic digestive diseases (IBS) with clinically proven digital therapeutics delivered by physicians and coaches—a condition-specific virtual clinic. The taxonomy explicitly includes it in Chronic Disease & Specialty Condition Clinics."
+  },
+  {
+    "slug": "call9",
+    "l1": "Care Delivery & Telehealth",
+    "l2": "Home Care, Senior & Post-Acute Services",
+    "l3": "Senior Care & Aging Services",
+    "confidence": 0.72,
+    "adjacent": "Care Delivery & Telehealth > Primary, Urgent & Multispecialty Care > Virtual & In-Person Primary Care",
+    "rationale": "Call9 delivers telemedicine-enabled emergency medicine and palliative care to patients at skilled nursing facility bedsides—a care delivery model for post-acute and senior care settings. The care setting (SNFs) and patient population (senior/post-acute) makes Senior Care the primary home over general urgent care."
+  },
+  {
+    "slug": "camber-2",
+    "l1": "Health IT & Operations",
+    "l2": "Clinical Systems: EHR, Practice Management & Documentation",
+    "l3": "Clinical Communication & Workflow Tools",
+    "confidence": 0.72,
+    "adjacent": "Care Delivery & Telehealth > Specialty Telehealth & Virtual Clinics > Mental & Behavioral Health Care Delivery",
+    "rationale": "Camber builds admin automation software for behavioral health clinicians to streamline manual workflows—Health IT sold to care providers, not a care delivery product itself. The behavioral health focus gives a secondary care delivery read."
+  },
+  {
+    "slug": "candid-health",
+    "l1": "Health IT & Operations",
+    "l2": "Revenue Cycle Management & Billing",
+    "l3": "Medical Coding & Claims Automation",
+    "confidence": 0.90,
+    "adjacent": "Health IT & Operations > Revenue Cycle Management & Billing > Patient Payments, Collections & RCM Infrastructure",
+    "rationale": "Candid Health is a revenue cycle automation platform—its tagline is explicit and it automates the full claims and billing workflow for healthcare providers. The taxonomy includes it in Medical Coding & Claims Automation."
+  },
+  {
+    "slug": "careledger",
+    "l1": "Health Insurance & Benefits",
+    "l2": "Value-Based Care, Analytics & Cost Containment",
+    "l3": "Healthcare Price Transparency & Marketplace",
+    "confidence": 0.68,
+    "adjacent": "Health Insurance & Benefits > Benefits Administration & Health Plan Navigation > Health Plan Navigation & Enrollment",
+    "rationale": "CareLedger helps employers identify high-value providers by price and motivates employees to choose lower-cost quality care—a price transparency and cost management tool for employer health benefit spend. The line with health plan navigation is thin; the employer cost-containment angle makes price transparency the primary fit."
+  },
+  {
+    "slug": "caremessage",
+    "l1": "Health IT & Operations",
+    "l2": "Patient Engagement & Care Coordination",
+    "l3": "Patient Messaging, Engagement & Navigation",
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "CareMessage is a patient engagement platform serving 20M low-income patients through SMS/messaging, data, and interoperability tools for health centers. The taxonomy explicitly includes it in Patient Messaging, Engagement & Navigation."
+  },
+  {
+    "slug": "careoasis",
+    "l1": "Care Delivery & Telehealth",
+    "l2": "Home Care, Senior & Post-Acute Services",
+    "l3": "Senior Care & Aging Services",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "CareOasis is a platform for getting paid for family caregiving—connecting family caregivers to compensation programs for care of elderly or disabled relatives. The taxonomy includes it in Senior Care & Aging Services."
+  },
+  {
+    "slug": "carerev",
+    "l1": "Health IT & Operations",
+    "l2": "Workforce Management, Scheduling & Staffing",
+    "l3": "Healthcare Staffing Marketplaces",
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "CareRev is a direct marketplace connecting healthcare facilities to local clinical professionals for on-demand shifts, cutting out staffing agency middlemen. The taxonomy explicitly includes it in Healthcare Staffing Marketplaces."
+  },
+  {
+    "slug": "carrot-fertility",
+    "l1": "Health Insurance & Benefits",
+    "l2": "Benefits Administration & Health Plan Navigation",
+    "l3": "Specialty Benefits Platforms",
+    "confidence": 0.90,
+    "adjacent": "Care Delivery & Telehealth > Specialty Telehealth & Virtual Clinics > Women's, Reproductive & Sexual Health",
+    "rationale": "Carrot Fertility is an employer-facing fertility benefit platform covering IVF, egg freezing, and LGBT+ conception—a specialty benefits product sold to employers. The taxonomy explicitly includes it in Specialty Benefits Platforms; a secondary care delivery framing applies to the patient-facing fertility services."
+  },
+  {
+    "slug": "catena-biosciences",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "Drug Discovery Platforms & Tools",
+    "l3": "Proteomics, Synthetic Biology & Platform Reagents",
+    "confidence": 0.75,
+    "adjacent": "Life Sciences & Biotechnology > Genomics, Gene Therapy & Cell Engineering > Cell Therapy & Cellular Reprogramming",
+    "rationale": "Catena's enzymatic protein coupling platform enables modular bioconjugation of antibodies, CRISPR proteins, and cell surfaces—a protein engineering platform technology for drug discovery. The cell surface modification and therapeutic protein applications give a secondary cell therapy read."
+  },
+  {
+    "slug": "cb-therapeutics",
+    "l1": "Consumer Health & Wellness",
+    "l2": "Nutraceuticals, Supplements & Consumer Biotech",
+    "l3": "Engineered Probiotics & Functional Biologics",
+    "confidence": 0.80,
+    "adjacent": "Life Sciences & Biotechnology > Drug Discovery Platforms & Tools > Lab Automation & Biomanufacturing",
+    "rationale": "CB Therapeutics engineers microbes to produce high-value natural products for medicines, supplements, and wellness products through biomanufacturing—primarily targeting the consumer nutraceutical and supplement market. The biomanufacturing platform gives a secondary life sciences tools read."
+  },
+  {
+    "slug": "certainly-health",
+    "l1": "Health Insurance & Benefits",
+    "l2": "Value-Based Care, Analytics & Cost Containment",
+    "l3": "Healthcare Price Transparency & Marketplace",
+    "confidence": 0.85,
+    "adjacent": "Health Insurance & Benefits > Benefits Administration & Health Plan Navigation > Health Plan Navigation & Enrollment",
+    "rationale": "Certainly Health is a marketplace that predicts and guarantees out-of-pocket costs for health providers based on insurance—a consumer-facing price transparency and cost-certainty platform. The taxonomy explicitly includes it in Healthcare Price Transparency & Marketplace."
+  },
+  {
+    "slug": "charge-running",
+    "l1": "Consumer Health & Wellness",
+    "l2": "Fitness, Nutrition & Longevity",
+    "l3": "Fitness & Performance Tracking",
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "Charge Running hosts live virtual running classes with certified run coaches tracking participants' pace and distance—a consumer fitness and performance platform. The taxonomy explicitly includes it in Fitness & Performance Tracking."
+  },
+  {
+    "slug": "chorus-sleep",
+    "l1": "Consumer Health & Wellness",
+    "l2": "Mental & Behavioral Wellness Apps",
+    "l3": "Meditation, Mindfulness & Sleep Apps",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Chorus Sleep is a mobile app and coaching program helping employees sleep better through sleep coaching, lessons, and relaxing audio—a consumer sleep wellness app. The taxonomy explicitly includes it in Meditation, Mindfulness & Sleep Apps."
+  },
+  {
+    "slug": "circle-medical",
+    "l1": "Care Delivery & Telehealth",
+    "l2": "Primary, Urgent & Multispecialty Care",
+    "l3": "Virtual & In-Person Primary Care",
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "Circle Medical is a digital-first primary care practice offering video and in-person visits—a textbook virtual and hybrid primary care provider. The taxonomy explicitly includes it here."
+  },
+  {
+    "slug": "circumvent",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "Drug Discovery Platforms & Tools",
+    "l3": "Computational Drug Discovery & AI Platforms",
+    "confidence": 0.72,
+    "adjacent": "Life Sciences & Biotechnology > Therapeutics Pipeline > Neurology, Rare Disease & Metabolic Disorders",
+    "rationale": "Circumvent uses insights from monogenic disorders to inform and solve complex polygenic diseases—a computational/platform approach to drug discovery and target identification. A secondary therapeutics pipeline read applies given the disease focus."
+  },
+  {
+    "slug": "cisterna-biologics",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "RNA & Nucleic Acid Technologies",
+    "l3": "mRNA Therapeutics & Manufacturing",
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "Cisterna Biologics develops proprietary technologies to improve mRNA quality, quantity, longevity, and cost for therapeutic applications—a core mRNA manufacturing and quality platform. The taxonomy explicitly includes it here."
+  },
+  {
+    "slug": "clear-gene",
+    "l1": "Diagnostics & Medical Devices",
+    "l2": "In Vitro Diagnostics & Genetic Testing",
+    "l3": "Liquid Biopsy & Cancer Diagnostics",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Clear Gene's tests determine surgical margin clearance—whether surgeons have removed all cancer tissue—making it a molecular cancer diagnostic used intraoperatively or post-surgery. The taxonomy explicitly includes it in Liquid Biopsy & Cancer Diagnostics."
+  },
+  {
+    "slug": "clear-genetics",
+    "l1": "Diagnostics & Medical Devices",
+    "l2": "In Vitro Diagnostics & Genetic Testing",
+    "l3": "Genetic, Prenatal & Reproductive Testing",
+    "confidence": 0.80,
+    "adjacent": "Health IT & Operations > Patient Engagement & Care Coordination > Clinical Decision Support & Reference Tools",
+    "rationale": "Clear Genetics builds patient-centric software to scale delivery of genetic counseling and services at health systems and labs—enabling genetic testing delivery at scale. The taxonomy includes it in Genetic, Prenatal & Reproductive Testing; a Health IT clinical decision support read applies to its software-for-providers angle."
+  },
+  {
+    "slug": "clinikally",
+    "l1": "Care Delivery & Telehealth",
+    "l2": "Specialty Telehealth & Virtual Clinics",
+    "l3": "Chronic Disease & Specialty Condition Clinics",
+    "confidence": 0.82,
+    "adjacent": "Pharmaceutical Services & Drug Access > Digital Pharmacy & Prescription Fulfillment > Consumer Digital Pharmacies",
+    "rationale": "Clinikally is India's telehealth platform for dermatology care with AI-powered treatment plans and Rx-grade products—a specialty dermatology virtual clinic. Its integrated online pharmacy gives a secondary pharmaceutical services read."
+  },
+  {
+    "slug": "clipboard",
+    "l1": "Health IT & Operations",
+    "l2": "Workforce Management, Scheduling & Staffing",
+    "l3": "Healthcare Staffing Marketplaces",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Clipboard is an app-based marketplace connecting healthcare workplaces to nurses, CNAs, and allied health workers for on-demand shifts—the leading marketplace in Long-Term Care staffing. The taxonomy explicitly includes it in Healthcare Staffing Marketplaces."
+  }
+]

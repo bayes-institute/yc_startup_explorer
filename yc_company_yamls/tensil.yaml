@@ -1,0 +1,50 @@
+slug: tensil
+name: Tensil
+url: https://www.ycombinator.com/companies/tensil
+tagline: We turn machine learning models into custom hardware.
+description: Tensil automates machine learning hardware accelerator design. Our goal is to enable ML in every device. We've developed an algorithm that can design the best hardware accelerator for your machine learning model, unlocking 10x better performance per watt-dollar than GPUs and other hardware accelerators. Our technology enables our customers to create unbeatable products with Tensil custom hardware at the core.
+batch: S19
+batch_name: Summer 2019
+status: Inactive
+year_founded: 2019
+team_size: 2
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Edge Computing Semiconductors
+  - Hardware
+  - Open Source
+  - AI
+market_industries:
+  primary: AI
+  secondary: Manufacturing
+  segment:
+    l1: Enabling AI
+    l2: Compute & Silicon
+    l3: AI Accelerators & Semiconductors
+    confidence: 0.95
+    rationale: Tensil automates ML hardware accelerator design to enable AI in every device — a purpose-built AI hardware design tool fitting AI Accelerators & Semiconductors.
+tags: null
+links:
+  website: https://www.tensil.ai
+  linkedin: null
+  twitter: null
+  facebook: null
+  crunchbase: null
+  github: https://github.com/tensil-ai
+founders:
+  - name: Tom Alcorn
+    role: Founder
+    bio: Machine learning enthusiast, self-taught hardware hacker
+    twitter: null
+    linkedin: https://www.linkedin.com/in/tdbalcorn/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7df74fe3221be7d16ef42dc3b88d0cac270454ac.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 12737
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/3aefe6d1c4f47d9ef26a3296e1724c3efe9bd5ac.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

@@ -1,0 +1,42 @@
+slug: simple-ai
+name: Simple AI
+website: https://www.usesimple.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.usesimple.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.usesimple.ai/use-cases/customer-surveys
+    route: /use-cases/customer-surveys
+    file: use-cases/customer-surveys.md
+    status: success
+    images_saved: 0
+  - url: https://www.usesimple.ai/use-cases/sales
+    route: /use-cases/sales
+    file: use-cases/sales.md
+    status: success
+    images_saved: 0
+  - url: https://www.usesimple.ai/use-cases/lead-qualification
+    route: /use-cases/lead-qualification
+    file: use-cases/lead-qualification.md
+    status: success
+    images_saved: 0
+  - url: https://www.usesimple.ai/use-cases/debt-collection
+    route: /use-cases/debt-collection
+    file: use-cases/debt-collection.md
+    status: success
+    images_saved: 0
+  - url: https://www.usesimple.ai/use-cases/data-collection
+    route: /use-cases/data-collection
+    file: use-cases/data-collection.md
+    status: success
+    images_saved: 0
+images: []

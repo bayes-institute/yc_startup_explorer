@@ -1,0 +1,42 @@
+slug: throxy
+name: throxy
+website: https://throxy.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://throxy.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://throxy.com/about-us
+    route: /about-us
+    file: about-us.md
+    status: success
+    images_saved: 0
+  - url: https://throxy.com/solutions/lead-finding-and-qualification
+    route: /solutions/lead-finding-and-qualification
+    file: solutions/lead-finding-and-qualification.md
+    status: success
+    images_saved: 0
+  - url: https://throxy.com/solutions/cold-calling
+    route: /solutions/cold-calling
+    file: solutions/cold-calling.md
+    status: success
+    images_saved: 0
+  - url: https://throxy.com/solutions/messaging
+    route: /solutions/messaging
+    file: solutions/messaging.md
+    status: success
+    images_saved: 0
+  - url: https://throxy.com/solutions/deliverability
+    route: /solutions/deliverability
+    file: solutions/deliverability.md
+    status: success
+    images_saved: 0
+images: []

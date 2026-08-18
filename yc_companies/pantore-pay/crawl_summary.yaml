@@ -1,0 +1,71 @@
+slug: pantore-pay
+name: Pantore Pay
+website: https://www.pantorepay.com.br
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 7
+pages_failed: 0
+images_downloaded: 8
+error: null
+pages:
+  - url: https://www.pantorepay.com.br
+    route: /
+    file: index.md
+    status: success
+    images: 0
+  - url: https://pantorepay.com.br/cases-de-sucesso
+    route: /cases-de-sucesso
+    file: cases-de-sucesso.md
+    status: success
+    images: 6
+  - url: https://pantorepay.com.br/case/caso-de-sucesso-do-carrinho-de-acai/
+    route: /case/caso-de-sucesso-do-carrinho-de-acai/
+    file: case/caso-de-sucesso-do-carrinho-de-acai.md
+    status: success
+    images: 2
+  - url: https://pantorepay.com.br/case/caso-de-sucesso-do-sonho-do-espeto/
+    route: /case/caso-de-sucesso-do-sonho-do-espeto/
+    file: case/caso-de-sucesso-do-sonho-do-espeto.md
+    status: success
+    images: 0
+  - url: https://pantorepay.com.br/case/casos-de-sucesso-pastelaria-sabor-da-praca/
+    route: /case/casos-de-sucesso-pastelaria-sabor-da-praca/
+    file: case/casos-de-sucesso-pastelaria-sabor-da-praca.md
+    status: success
+    images: 0
+  - url: >-
+      https://pantorepay.com.br/case/caso-de-sucesso-hamburgueria-grill-prime-sabor-e-inovacao-impulsionados-pela-pantore-pay/
+    route: /case/caso-de-sucesso-hamburgueria-grill-prime-sabor-e-inovacao-impulsionados-pela-pantore-pay/
+    file: case/caso-de-sucesso-hamburgueria-grill-prime-sabor-e-inovacao-impulsionados-pela-pantore-pay.md
+    status: success
+    images: 0
+  - url: https://pantorepay.com.br/case/caso-de-sucesso-frango-carioca/
+    route: /case/caso-de-sucesso-frango-carioca/
+    file: case/caso-de-sucesso-frango-carioca.md
+    status: success
+    images: 0
+images:
+  - url: https://pantorepay.com.br/wp-content/uploads/2025/12/Cases-com-fotografia-1.webp
+    file: 01_Cases-com-fotografia-1.webp
+    alt: Caso de sucesso
+  - url: https://pantorepay.com.br/wp-content/uploads/2025/12/Cases-com-fotografia.webp
+    file: 02_Cases-com-fotografia.webp
+    alt: Caso de sucesso
+  - url: https://pantorepay.com.br/wp-content/uploads/2025/09/casa-pastel-logo-1.webp
+    file: 03_casa-pastel-logo-1.webp
+    alt: Casos de Sucesso
+  - url: https://pantorepay.com.br/wp-content/uploads/2025/08/Cases-com-fotografia-2.webp
+    file: 04_Cases-com-fotografia-2.webp
+    alt: caso de sucesso
+  - url: https://pantorepay.com.br/wp-content/uploads/2025/08/Cases-com-fotografia-1.webp
+    file: 05_Cases-com-fotografia-1.webp
+    alt: CASO DE SUCESSO
+  - url: https://pantorepay.com.br/wp-content/uploads/2025/08/Cases-com-fotografia.webp
+    file: 06_Cases-com-fotografia.webp
+    alt: Caso de sucesso
+  - url: https://pantorepay.com.br/wp-content/uploads/2023/04/pantore-pay.svg
+    file: 07_pantore-pay.svg
+    alt: Pantore Pay
+  - url: https://pantorepay.com.br/wp-content/uploads/2023/04/pantore-pay.svg
+    file: 08_pantore-pay.svg
+    alt: Pantore Pay

@@ -1,0 +1,58 @@
+slug: yassir
+name: Yassir
+website: https://yassir.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://yassir.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 3
+  - url: https://yassir.com/en/about-us
+    route: /en/about-us
+    file: en/about-us.md
+    status: success
+    images_saved: 5
+  - url: https://yassir.com/en
+    route: /en
+    file: en.md
+    status: success
+    images_saved: 0
+  - url: https://yassir.com/en/business
+    route: /en/business
+    file: en/business.md
+    status: success
+    images_saved: 0
+  - url: https://yassir.com/en/career
+    route: /en/career
+    file: en/career.md
+    status: success
+    images_saved: 0
+  - url: https://chauffeur.yassir.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://yassir.com/images/common/iphone-frame.svg
+    file: 01_iphone-frame.svg
+  - url: https://yassir.com/images/common/logo-yassir-forward-symbol.svg
+    file: 02_logo-yassir-forward-symbol.svg
+  - url: https://yassir.com/images/common/logo-yassir-forward-symbol.svg
+    file: 03_logo-yassir-forward-symbol.svg
+  - url: https://yassir.com/images/common/timeline.svg
+    file: 04_timeline.svg
+  - url: https://yassir.com/images/common/years.svg
+    file: 05_years.svg
+  - url: https://yassir.com/images/common/road.svg
+    file: 06_road.svg
+  - url: https://yassir.com/images/common/vector-desktop.svg
+    file: 07_vector-desktop.svg
+  - url: https://yassir.com/images/common/logo-yassir-forward-dark.svg
+    file: 08_logo-yassir-forward-dark.svg

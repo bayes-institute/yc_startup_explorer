@@ -1,0 +1,18 @@
+slug: future-fields
+name: Future Fields
+website: https://www.futurefields.io/about
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 1
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.futurefields.io/about
+    route: /
+    file: index.md
+    status: success
+    source: stealth
+    snapshotUrl: null
+images: []

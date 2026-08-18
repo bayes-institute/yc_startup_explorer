@@ -1,0 +1,58 @@
+slug: happl
+name: Happl
+website: https://happl.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://happl.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 7
+  - url: https://happl.com/demo
+    route: /demo
+    file: demo.md
+    status: success
+    images_saved: 1
+  - url: https://happl.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://happl.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://happl.com/benefits
+    route: /benefits
+    file: benefits.md
+    status: success
+    images_saved: 0
+  - url: https://happl.com/spend
+    route: /spend
+    file: spend.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/62f3ec776d43f24bab1af55a/67b3863514ac6aa90524f1a8_Hyper-intelligent.png
+    file: 01_67b3863514ac6aa90524f1a8_Hyper-intel.png
+  - url: https://cdn.prod.website-files.com/62f3ec776d43f24bab1af55a/67b38635d3fda89d9c1c760a_Integrated.png
+    file: 02_67b38635d3fda89d9c1c760a_Integrated.png
+  - url: https://cdn.prod.website-files.com/62f3ec776d43f24bab1af55a/68022fd16eeefda9215cbcbc_Happl%20Hootsuite.svg
+    file: 04_68022fd16eeefda9215cbcbc_Happl_20Hoo.svg
+  - url: https://cdn.prod.website-files.com/62f3ec776d43f24bab1af55a/68022fd16eeefda9215cbcbc_Happl%20Hootsuite.svg
+    file: 05_68022fd16eeefda9215cbcbc_Happl_20Hoo.svg
+  - url: https://cdn.prod.website-files.com/62f3ec776d43f24bab1af55a/68022fd16eeefda9215cbcbc_Happl%20Hootsuite.svg
+    file: 06_68022fd16eeefda9215cbcbc_Happl_20Hoo.svg
+  - url: https://cdn.prod.website-files.com/62f3ec776d43f24bab1af55a/68022fd16eeefda9215cbcbc_Happl%20Hootsuite.svg
+    file: 07_68022fd16eeefda9215cbcbc_Happl_20Hoo.svg
+  - url: https://cdn.prod.website-files.com/62f3ec776d43f24bab1af55a/67b37d9c1f016b9f186d2cff_Prolific.svg
+    file: 08_67b37d9c1f016b9f186d2cff_Prolific.svg
+  - url: https://cdn.prod.website-files.com/62f3ec776d43f24bab1af55a/69415c8a22d60ef8fd0a0154_Prolific%20Logo%20SVG.svg
+    file: 08_69415c8a22d60ef8fd0a0154_Prolific_20.svg

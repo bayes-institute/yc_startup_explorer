@@ -1,0 +1,61 @@
+slug: forerunner-ai
+name: Forerunner AI
+url: https://www.ycombinator.com/companies/forerunner-ai
+tagline: AI that gets aircraft flying faster
+description: Forerunner is the AI-powered platform for aircraft maintenance, repair, and overhaul.
+batch: F24
+batch_name: Fall 2024
+status: Active
+year_founded: 2024
+team_size: 2
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Airlines
+  - Aerospace
+  - AI
+market_industries:
+  primary: AI
+  secondary: Manufacturing
+  segment:
+    l1: Vertical Intelligence
+    l2: Public Sector
+    l3: Defense, Aerospace & Public Safety
+    confidence: 0.72
+    adjacent: Vertical Intelligence > Industrial & Natural World > Manufacturing, Quality & Maintenance
+    rationale: Forerunner AI is an AI platform for aircraft maintenance, repair, and overhaul (MRO), which sits within the aerospace domain. The aviation MRO industry is typically classified under aerospace/defense rather than generic manufacturing.
+tags: null
+links:
+  website: https://tryforerunner.com
+  linkedin: https://www.linkedin.com/company/tryforerunner/
+  twitter: https://x.com/TryForerunner
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Yash Kadadi
+    role: Founder
+    bio: |-
+      Prev. Software/Autonomy/ML at Anduril, SpaceX, and NASA |
+      Stanford BS CS '25, MS CS '26 (on leave)
+    twitter: null
+    linkedin: https://linkedin.com/in/yashkadadi
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/61dd1e8893ca6d6f65f7d8d79f9c757baccc170c.jpg
+  - name: Will Nida
+    role: Founder
+    bio: Stanford BS '25 (Physics + CS). Prev. Starship Propulsion Engineering @ SpaceX, Plasma Propulsion Research @ Stanford
+    twitter: https://x.com/willnida0
+    linkedin: https://linkedin.com/in/william-nida
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/088a3d13c32b1a604dc4303a36ba4d9d61b03e9c.jpg
+news: []
+launches:
+  - title: Forerunner - Copilot for aerospace engineers
+    url: https://www.ycombinator.com/launches/M96-forerunner-copilot-for-aerospace-engineers
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 30110
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/683490b8ed63456c153999da3c193d23b5d08e78.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

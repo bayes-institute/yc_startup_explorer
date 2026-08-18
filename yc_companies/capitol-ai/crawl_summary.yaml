@@ -1,0 +1,42 @@
+slug: capitol-ai
+name: Capitol AI
+website: https://www.capitol.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.capitol.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.capitol.ai/features
+    route: /features
+    file: features.md
+    status: success
+    images_saved: 0
+  - url: https://www.capitol.ai/blog/the-case-for-automating-due-diligence-across-the-enterprise
+    route: /blog/the-case-for-automating-due-diligence-across-the-enterprise
+    file: blog/the-case-for-automating-due-diligence-across-the-enterprise.md
+    status: success
+    images_saved: 0
+  - url: https://www.capitol.ai/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.capitol.ai/case-studies/politico
+    route: /case-studies/politico
+    file: case-studies/politico.md
+    status: success
+    images_saved: 0
+  - url: https://www.capitol.ai/blog/why-ai%E2%80%99s-future-depends-on-design-not-just-models
+    route: /blog/why-ai%E2%80%99s-future-depends-on-design-not-just-models
+    file: blog/why-ai%E2%80%99s-future-depends-on-design-not-just-models.md
+    status: success
+    images_saved: 0
+images: []

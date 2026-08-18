@@ -1,0 +1,43 @@
+slug: polymath
+name: Polymath
+website: https://polymathlabs.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 0
+images_downloaded: 3
+skipped: null
+error: null
+pages:
+  - url: https://polymathlabs.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://polymathlabs.ai/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 1
+  - url: https://trust.polymathlabs.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://polymathlabs.ai/blog/horizon-swe
+    route: /blog/horizon-swe
+    file: blog/horizon-swe.md
+    status: success
+    images_saved: 1
+  - url: https://polymathlabs.ai/introducing-polymath
+    route: /introducing-polymath
+    file: introducing-polymath.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://polymathlabs.ai/Polymath%20Logo%20Thick.svg
+    file: 01_Polymath_20Logo_20Thick.svg
+  - url: https://polymathlabs.ai/Polymath%20Logo%20Thick.svg
+    file: 02_Polymath_20Logo_20Thick.svg
+  - url: https://polymathlabs.ai/blog-images/environment-explainer.png
+    file: 03_environment-explainer.png

@@ -1,0 +1,33 @@
+slug: morphoai
+name: MorphoAI
+website: https://morpho.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 3
+pages_failed: 0
+images_downloaded: 2
+skipped: null
+error: null
+pages:
+  - url: https://morpho.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://www.morpho.ai/cart
+    route: /cart
+    file: cart.md
+    status: success
+    images_saved: 0
+  - url: https://www.morpho.ai/#page
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+images:
+  - url: >-
+      https://images.squarespace-cdn.com/content/v1/67db76d01483f203a69a1fbe/ae18cf40-593c-405e-9951-d559fed8265c/MorphoAI+logo+final.png
+    file: 01_MorphoAI_logo_final.png
+  - url: >-
+      https://images.squarespace-cdn.com/content/v1/67db76d01483f203a69a1fbe/ae18cf40-593c-405e-9951-d559fed8265c/MorphoAI+logo+final.png
+    file: 02_MorphoAI_logo_final.png

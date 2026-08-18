@@ -1,0 +1,20 @@
+slug: tagsafe
+name: Tagsafe
+website: http://www.tagsafe.io
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 1
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: http://www.tagsafe.io
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://app.tagsafe.io/registrations/new
+    status: failed
+    error: "page.goto: net::ERR_NAME_NOT_RESOLVED at https://app.tagsafe.io/registrations/new\nCall log:\n\e[2m  - "
+images: []

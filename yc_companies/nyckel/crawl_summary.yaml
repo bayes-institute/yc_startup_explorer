@@ -1,0 +1,58 @@
+slug: nyckel
+name: Nyckel
+website: https://www.nyckel.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.nyckel.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.nyckel.com/solutions/
+    route: /solutions/
+    file: solutions.md
+    status: success
+    images_saved: 0
+  - url: https://www.nyckel.com/solutions/content-moderation/
+    route: /solutions/content-moderation/
+    file: solutions/content-moderation.md
+    status: success
+    images_saved: 0
+  - url: https://www.nyckel.com/solutions/sort-and-organize/
+    route: /solutions/sort-and-organize/
+    file: solutions/sort-and-organize.md
+    status: success
+    images_saved: 0
+  - url: https://www.nyckel.com/solutions/check-quality/
+    route: /solutions/check-quality/
+    file: solutions/check-quality.md
+    status: success
+    images_saved: 0
+  - url: https://www.nyckel.com/solutions/route-and-triage/
+    route: /solutions/route-and-triage/
+    file: solutions/route-and-triage.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.nyckel.com/assets/images/demo-group-photo.png
+    file: 01_demo-group-photo.png
+  - url: https://www.nyckel.com/assets/images/client-logos/pmg.webp
+    file: 02_pmg.webp
+  - url: https://www.nyckel.com/assets/images/client-logos/gardyn.webp
+    file: 03_gardyn.webp
+  - url: https://www.nyckel.com/assets/images/client-logos/gust.webp
+    file: 04_gust.webp
+  - url: https://www.nyckel.com/assets/images/client-logos/pulse.webp
+    file: 05_pulse.webp
+  - url: https://www.nyckel.com/assets/images/client-logos/square.webp
+    file: 06_square.webp
+  - url: https://www.nyckel.com/assets/images/client-logos/retailhub.webp
+    file: 07_retailhub.webp
+  - url: https://www.nyckel.com/assets/images/client-logos/helloprint.webp
+    file: 08_helloprint.webp

@@ -1,0 +1,58 @@
+slug: instinct-space
+name: Instinct Space
+website: https://www.instinct-space.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.instinct-space.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 2
+  - url: https://www.instinct-space.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 2
+  - url: https://www.instinct-space.com/technology
+    route: /technology
+    file: technology.md
+    status: success
+    images_saved: 2
+  - url: https://www.instinct-space.com/news
+    route: /news
+    file: news.md
+    status: success
+    images_saved: 2
+  - url: https://www.instinct-space.com/fly-with-us
+    route: /fly-with-us
+    file: fly-with-us.md
+    status: success
+    images_saved: 0
+  - url: https://www.instinct-space.com/news/instinct-space-polimak-space-lunar-regolith-partnership
+    route: /news/instinct-space-polimak-space-lunar-regolith-partnership
+    file: news/instinct-space-polimak-space-lunar-regolith-partnership.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.instinct-space.com/_next/static/media/DARKMODO-LOGO.512c951a.svg
+    file: 01_DARKMODO-LOGO_512c951a.svg
+  - url: https://www.instinct-space.com/_next/static/media/DARKMODO-LOGO.512c951a.svg
+    file: 02_DARKMODO-LOGO_512c951a.svg
+  - url: https://www.instinct-space.com/_next/static/media/DARKMODO-LOGO.512c951a.svg
+    file: 03_DARKMODO-LOGO_512c951a.svg
+  - url: https://www.instinct-space.com/_next/static/media/DARKMODO-LOGO.512c951a.svg
+    file: 04_DARKMODO-LOGO_512c951a.svg
+  - url: https://www.instinct-space.com/_next/static/media/DARKMODO-LOGO.512c951a.svg
+    file: 05_DARKMODO-LOGO_512c951a.svg
+  - url: https://www.instinct-space.com/_next/static/media/DARKMODO-LOGO.512c951a.svg
+    file: 06_DARKMODO-LOGO_512c951a.svg
+  - url: https://www.instinct-space.com/_next/static/media/DARKMODO-LOGO.512c951a.svg
+    file: 07_DARKMODO-LOGO_512c951a.svg
+  - url: https://www.instinct-space.com/_next/static/media/DARKMODO-LOGO.512c951a.svg
+    file: 08_DARKMODO-LOGO_512c951a.svg

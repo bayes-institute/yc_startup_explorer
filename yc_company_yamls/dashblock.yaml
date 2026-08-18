@@ -1,0 +1,56 @@
+slug: dashblock
+name: Dashblock
+url: https://www.ycombinator.com/companies/dashblock
+tagline: Turn any website into an API
+description: Dashblock is the easiest way to access websites programmatically and collect structured data.
+batch: S19
+batch_name: Summer 2019
+status: Inactive
+year_founded: 2019
+team_size: 3
+location: Paris, France
+city: Paris
+country: FR
+industries:
+  - Developer Tools
+  - Machine Learning
+  - Robotic Process Automation
+market_industries:
+  primary: AI
+  secondary: null
+  segment:
+    l1: Enabling AI
+    l2: Data & Context
+    l3: Data Pipelines & Transformation
+    confidence: 0.72
+    adjacent: Enabling AI > Build & Orchestrate > Browser & Computer-Use Infrastructure
+    rationale: Dashblock turns any website into an API by collecting structured data programmatically, serving as web-based data extraction and pipeline infrastructure. The browser automation angle creates a plausible secondary classification.
+tags: null
+links:
+  website: https://dashblock.com
+  linkedin: https://www.linkedin.com/company/dashblock
+  twitter: https://twitter.com/DashblockHQ
+  facebook: https://www.facebook.com/DashblockHQ
+  crunchbase: null
+  github: https://github.com/dashblock
+founders:
+  - name: Maxime Corbani
+    role: Founder
+    bio: After studying engineering between France and Brazil, I worked as a consultant in different European countries, founded a consulting firm in Paris (Symolia), and finally started Dashblock to offer an RPA solution to startups.
+    twitter: https://twitter.com/mxcrbn
+    linkedin: https://www.linkedin.com/in/maxime-corbani-10664ba0/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/08aca2ae6726da3038181872a4a24410f62c0384.jpg
+  - name: Hugues Pouillot
+    role: Founder
+    bio: Product Engineer
+    twitter: null
+    linkedin: https://www.linkedin.com/in/huguespouillot/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/03ceb8df479770b2696c6c8a5d1a2a8a9bd5ed37.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 12613
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/51f8695f18bceaae54b2384727e02f76debf98df.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

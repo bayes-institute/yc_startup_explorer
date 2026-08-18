@@ -1,0 +1,56 @@
+slug: cheers
+name: Cheers
+website: https://www.cheers.tech
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 7
+skipped: null
+error: null
+pages:
+  - url: https://www.cheers.tech
+    route: /
+    file: index.md
+    status: success
+    images_saved: 4
+  - url: https://www.cheers.tech/solutions/ai-visibility-platform
+    route: /solutions/ai-visibility-platform
+    file: solutions/ai-visibility-platform.md
+    status: success
+    images_saved: 0
+  - url: https://www.cheers.tech/solutions
+    route: /solutions
+    file: solutions.md
+    status: success
+    images_saved: 1
+  - url: https://www.cheers.tech/solutions/hvac
+    route: /solutions/hvac
+    file: solutions/hvac.md
+    status: success
+    images_saved: 2
+  - url: https://www.cheers.tech/solutions/plumbing
+    route: /solutions/plumbing
+    file: solutions/plumbing.md
+    status: success
+    images_saved: 0
+  - url: https://www.cheers.tech/solutions/roofing
+    route: /solutions/roofing
+    file: solutions/roofing.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.cheers.tech/logos/redesign/home/exact/nav-wordmark.svg?dpl=dpl_F4XRp2fyy7CGhuxeBX6tPJALYRMT
+    file: 01_nav-wordmark.svg
+  - url: https://www.cheers.tech/logos/redesign/home/exact/nav-wordmark.svg?dpl=dpl_F4XRp2fyy7CGhuxeBX6tPJALYRMT
+    file: 02_nav-wordmark.svg
+  - url: https://www.cheers.tech/logos/clients/intermountain-home-services-logo.svg?dpl=dpl_F4XRp2fyy7CGhuxeBX6tPJALYRMT
+    file: 03_intermountain-home-services-logo.svg
+  - url: https://www.cheers.tech/logos/clients/intermountain-home-services-logo.svg?dpl=dpl_F4XRp2fyy7CGhuxeBX6tPJALYRMT
+    file: 04_intermountain-home-services-logo.svg
+  - url: https://www.cheers.tech/logos/clients/action-furnace-logo.svg?dpl=dpl_F4XRp2fyy7CGhuxeBX6tPJALYRMT
+    file: 05_action-furnace-logo.svg
+  - url: https://www.cheers.tech/logos/clients/action-furnace-logo.svg?dpl=dpl_F4XRp2fyy7CGhuxeBX6tPJALYRMT
+    file: 06_action-furnace-logo.svg
+  - url: https://www.cheers.tech/logos/clients/action-furnace-logo.svg?dpl=dpl_F4XRp2fyy7CGhuxeBX6tPJALYRMT
+    file: 07_action-furnace-logo.svg

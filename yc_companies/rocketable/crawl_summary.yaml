@@ -1,0 +1,19 @@
+slug: rocketable
+name: Rocketable
+website: https://www.rocketable.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 0
+images_downloaded: 1
+skipped: null
+error: null
+pages:
+  - url: https://www.rocketable.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+images:
+  - url: https://www.rocketable.com/Logo80Blk.png
+    file: 01_Logo80Blk.png

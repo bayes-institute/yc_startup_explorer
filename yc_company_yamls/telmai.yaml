@@ -1,0 +1,65 @@
+slug: telmai
+name: Telmai
+url: https://www.ycombinator.com/companies/telmai
+tagline: Automated data observability and quality for Data Lake
+description: Telmai is a Data observability and Data Quality platform designed for Open architecture. It monitors data stored/managed in any data system, such as a data lake or data warehouse, in its raw format at scale without sampling
+batch: S21
+batch_name: Summer 2021
+status: Active
+year_founded: 2020
+team_size: 12
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Analytics
+  - AI
+  - ML
+market_industries:
+  primary: AI
+  secondary: null
+  segment:
+    l1: Enabling AI
+    l2: Data & Context
+    l3: Data Pipelines & Transformation
+    confidence: 0.7
+    adjacent: Enabling AI > Deploy & Control > Evaluation, Observability & FinOps
+    rationale: Telmai monitors and enforces data quality across open-architecture data lakes — data quality infrastructure for AI/analytics pipelines; production observability and evaluation is a close adjacent.
+tags: null
+links:
+  website: https://www.telm.ai/
+  linkedin: https://www.linkedin.com/company/telmai
+  twitter: https://twitter.com/telmai1
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Mona Rakibe
+    role: Founder
+    bio: |+
+      Started Telmai in November 2020 with a vision to improve data quality.
+      Prior to Telmai spend 5 years at a Data management start-up as director of product management. 
+
+    twitter: null
+    linkedin: https://www.linkedin.com/in/monarakibe/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ad63abd07d293c44039137cf6304c32cf25318bd.jpg
+  - name: Maxim Lukichev
+    role: Founder
+    bio: Data Science and Engineering Leader with over 15 years of experience in various environments including startups and Fortune 500 companies
+    twitter: null
+    linkedin: http://linkedin.com/in/maximlukichev
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/8a9fccf97ea63769b3a9b57d0ea5c3eb7b58e9a2.jpg
+news:
+  - title: Data observability startup Telmai raises $5.5M in oversubscribed seed round - SiliconANGLE
+    url: https://siliconangle.com/2023/06/15/data-observability-startup-telmai-raises-5-5m-oversubscribed-seed-round/
+    date: Jun 15, 2023
+  - title: Telmai Announces $2.8 Million Seed From .406 Partners, Zetta Venture Partners, Y Combinator & others
+    url: https://www.telm.ai/post/telmai-announces-2-8-million-seed-from-406-partners-zetta-venture-partners-y-combinator-others
+    date: Oct 26, 2021
+launches: []
+job_postings_count: 2
+meta:
+  company_id: 24573
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/263d4d84c92376ed8c755e0f7348f5c855dc3ec8.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

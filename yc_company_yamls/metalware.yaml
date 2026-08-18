@@ -1,0 +1,57 @@
+slug: metalware
+name: Metalware
+url: https://www.ycombinator.com/companies/metalware
+tagline: Firmware cybersecurity
+description: "Metalware develops advanced firmware security solutions for critical infrastructure, protecting industries like aerospace, defense, automotive, telecom, and healthcare from cyber threats.\r\n\r\nOur product is an automated, intelligent binary fuzzer that enables organizations to efficiently discover and remediate security weaknesses in hardware products before deployment."
+batch: S23
+batch_name: Summer 2023
+status: Active
+year_founded: 2023
+team_size: 4
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - DevSecOps
+  - Hardware
+  - GovTech
+  - Cybersecurity
+  - Enterprise
+market_industries:
+  primary: Software
+  secondary: Manufacturing
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: Security, Identity & Access Infrastructure
+    confidence: 0.87
+    adjacent: Vertical & Industry-Specific Software > Healthcare, Life Sciences & Regulated Industries
+    rationale: Metalware develops firmware cybersecurity solutions for critical infrastructure, protecting industrial systems at the software security layer. Its product is an infrastructure security primitive sold to engineering and security teams.
+tags: null
+links:
+  website: https://www.metalware.com/
+  linkedin: https://www.linkedin.com/company/metalwareinc
+  twitter: https://twitter.com/metalwareinc
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/metalware
+  github: https://github.com/metalware-inc
+founders:
+  - name: Ryan Chow
+    role: Founder
+    bio: Co-founder & CEO of Metalware. Previously SpaceX, JHU APL.
+    twitter: https://twitter.com/ryanchowww
+    linkedin: https://linkedin.com/in/chowryan
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/0c52029f0b5f3263354745532d7f9c141026b194.jpg
+  - name: Andrew Nedea
+    role: Founder
+    bio: Co-founder & CTO of Metalware. Previously SpaceX, Amazon Robotics, Autodesk.
+    twitter: null
+    linkedin: https://linkedin.com/in/andrew-nedea-404b38131
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f714cc378a1178107248eb18b5ebfeb0c065f391.jpg
+news: []
+launches: []
+job_postings_count: 1
+meta:
+  company_id: 28927
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/17a2d106f9cdebdba12fd6e7d00d9e948e77f5be.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

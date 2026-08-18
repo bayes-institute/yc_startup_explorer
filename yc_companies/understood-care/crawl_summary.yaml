@@ -1,0 +1,60 @@
+slug: understood-care
+name: Understood Care
+website: https://understoodcare.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://understoodcare.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://understoodcare.com/pricing/
+    route: /pricing/
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://understoodcare.com/faq/
+    route: /faq/
+    file: faq.md
+    status: success
+    images_saved: 0
+  - url: https://understoodcare.com/about/
+    route: /about/
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: >-
+      https://understoodcare.com/care-guides/how-a-patient-advocate-keeps-your-chronic-care-management-plan-from-falling-apart-between-doctors/
+    route: /care-guides/how-a-patient-advocate-keeps-your-chronic-care-management-plan-from-falling-apart-between-doctors/
+    file: care-guides/how-a-patient-advocate-keeps-your-chronic-care-management-plan-from-falling-apart-between-doctors.md
+    status: success
+    images_saved: 0
+  - url: >-
+      https://understoodcare.com/care-guides/how-a-patient-advocate-preps-you-for-a-diagnostic-test-denial-before-it-happens/
+    route: /care-guides/how-a-patient-advocate-preps-you-for-a-diagnostic-test-denial-before-it-happens/
+    file: care-guides/how-a-patient-advocate-preps-you-for-a-diagnostic-test-denial-before-it-happens.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://understoodcare.com/images/trustpilot-stars-1024x212.png
+    file: 01_trustpilot-stars-1024x212.png
+  - url: https://understoodcare.com/images/image-4.webp
+    file: 02_image-4.webp
+  - url: https://understoodcare.com/images/2ebae690-39e1-434e-bcbd-f756fcbad5a4_large.webp
+    file: 03_2ebae690-39e1-434e-bcbd-f756fcbad5a4.webp
+  - url: https://understoodcare.com/images/senior-woman-waving-tiny.webp
+    file: 04_senior-woman-waving-tiny.webp
+  - url: https://understoodcare.com/images/image-68.webp
+    file: 05_image-68.webp
+  - url: https://understoodcare.com/images/image-63.webp
+    file: 06_image-63.webp
+  - url: https://understoodcare.com/images/image-64.webp
+    file: 07_image-64.webp
+  - url: https://understoodcare.com/images/image-67.webp
+    file: 08_image-67.webp

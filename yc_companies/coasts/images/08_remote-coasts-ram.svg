@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" fill="none">
+  <style>
+    text { font-family: 'JetBrains Mono', 'Fira Code', 'SF Mono', monospace; }
+  </style>
+
+  <!-- ===== Laptop on fire (centered, top) ===== -->
+  <g transform="translate(200, 6)">
+    <text x="100" y="12" text-anchor="middle" font-size="26">🔥</text>
+    <rect x="30" y="20" width="140" height="90" rx="8" fill="white" stroke="#4a5260" stroke-width="2.5"/>
+    <rect x="38" y="28" width="124" height="74" rx="4" fill="#fee2e2" stroke="#4a5260" stroke-width="1"/>
+    <text x="100" y="58" text-anchor="middle" font-size="12" font-weight="700" fill="#dc2626">CPU: 98%</text>
+    <text x="100" y="76" text-anchor="middle" font-size="12" font-weight="700" fill="#dc2626">MEM: 48/48GB</text>
+    <text x="100" y="94" text-anchor="middle" font-size="11">🔥🔥🔥</text>
+    <path d="M16 112 C16 109 20 106 24 106 L176 106 C180 106 184 109 184 112 L190 126 C190 132 186 136 180 136 L20 136 C14 136 10 132 10 126 Z"
+      fill="white" stroke="#4a5260" stroke-width="2.5"/>
+    <rect x="76" y="130" width="48" height="3" rx="1.5" fill="#4a5260"/>
+  </g>
+
+  <!-- ===== Four coast boxes in a row (bottom) ===== -->
+  <!-- coast-1 -->
+  <g transform="translate(10, 170)">
+    <rect x="0" y="12" width="136" height="108" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+    <rect x="6" y="4" width="58" height="16" rx="4" fill="#f2f7ff"/>
+    <text x="10" y="15" font-size="9" font-weight="700" fill="#dc2626" letter-spacing="0.4">COAST-1</text>
+    <g transform="translate(8, 26)">
+      <rect width="120" height="18" rx="3" fill="white" stroke="#c2d1e4" stroke-width="1"/>
+      <text x="6" y="13" font-size="9" font-weight="600" fill="#39526f">postgres</text>
+    </g>
+    <g transform="translate(8, 47)">
+      <rect width="120" height="18" rx="3" fill="white" stroke="#c2d1e4" stroke-width="1"/>
+      <text x="6" y="13" font-size="9" font-weight="600" fill="#39526f">redis</text>
+    </g>
+    <g transform="translate(8, 68)">
+      <rect width="120" height="18" rx="3" fill="white" stroke="#c2d1e4" stroke-width="1"/>
+      <text x="6" y="13" font-size="9" font-weight="600" fill="#39526f">worker / api / web</text>
+    </g>
+    <g transform="translate(8, 94)">
+      <rect width="120" height="22" rx="5" fill="#fef2f2" stroke="#dc262630" stroke-width="1"/>
+      <text x="8" y="15" font-size="11" font-weight="700" fill="#dc2626">12 GB RAM</text>
+    </g>
+  </g>
+
+  <!-- coast-2 -->
+  <g transform="translate(156, 170)">
+    <rect x="0" y="12" width="136" height="108" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+    <rect x="6" y="4" width="58" height="16" rx="4" fill="#f2f7ff"/>
+    <text x="10" y="15" font-size="9" font-weight="700" fill="#dc2626" letter-spacing="0.4">COAST-2</text>
+    <g transform="translate(8, 26)">
+      <rect width="120" height="18" rx="3" fill="white" stroke="#c2d1e4" stroke-width="1"/>
+      <text x="6" y="13" font-size="9" font-weight="600" fill="#39526f">postgres</text>
+    </g>
+    <g transform="translate(8, 47)">
+      <rect width="120" height="18" rx="3" fill="white" stroke="#c2d1e4" stroke-width="1"/>
+      <text x="6" y="13" font-size="9" font-weight="600" fill="#39526f">redis</text>
+    </g>
+    <g transform="translate(8, 68)">
+      <rect width="120" height="18" rx="3" fill="white" stroke="#c2d1e4" stroke-width="1"/>
+      <text x="6" y="13" font-size="9" font-weight="600" fill="#39526f">worker / api / web</text>
+    </g>
+    <g transform="translate(8, 94)">
+      <rect width="120" height="22" rx="5" fill="#fef2f2" stroke="#dc262630" stroke-width="1"/>
+      <text x="8" y="15" font-size="11" font-weight="700" fill="#dc2626">12 GB RAM</text>
+    </g>
+  </g>
+
+  <!-- coast-3 -->
+  <g transform="translate(302, 170)">
+    <rect x="0" y="12" width="136" height="108" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+    <rect x="6" y="4" width="58" height="16" rx="4" fill="#f2f7ff"/>
+    <text x="10" y="15" font-size="9" font-weight="700" fill="#dc2626" letter-spacing="0.4">COAST-3</text>
+    <g transform="translate(8, 26)">
+      <rect width="120" height="18" rx="3" fill="white" stroke="#c2d1e4" stroke-width="1"/>
+      <text x="6" y="13" font-size="9" font-weight="600" fill="#39526f">postgres</text>
+    </g>
+    <g transform="translate(8, 47)">
+      <rect width="120" height="18" rx="3" fill="white" stroke="#c2d1e4" stroke-width="1"/>
+      <text x="6" y="13" font-size="9" font-weight="600" fill="#39526f">redis</text>
+    </g>
+    <g transform="translate(8, 68)">
+      <rect width="120" height="18" rx="3" fill="white" stroke="#c2d1e4" stroke-width="1"/>
+      <text x="6" y="13" font-size="9" font-weight="600" fill="#39526f">worker / api / web</text>
+    </g>
+    <g transform="translate(8, 94)">
+      <rect width="120" height="22" rx="5" fill="#fef2f2" stroke="#dc262630" stroke-width="1"/>
+      <text x="8" y="15" font-size="11" font-weight="700" fill="#dc2626">12 GB RAM</text>
+    </g>
+  </g>
+
+  <!-- coast-4 -->
+  <g transform="translate(448, 170)">
+    <rect x="0" y="12" width="136" height="108" rx="8" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
+    <rect x="6" y="4" width="58" height="16" rx="4" fill="#f2f7ff"/>
+    <text x="10" y="15" font-size="9" font-weight="700" fill="#dc2626" letter-spacing="0.4">COAST-4</text>
+    <g transform="translate(8, 26)">
+      <rect width="120" height="18" rx="3" fill="white" stroke="#c2d1e4" stroke-width="1"/>
+      <text x="6" y="13" font-size="9" font-weight="600" fill="#39526f">postgres</text>
+    </g>
+    <g transform="translate(8, 47)">
+      <rect width="120" height="18" rx="3" fill="white" stroke="#c2d1e4" stroke-width="1"/>
+      <text x="6" y="13" font-size="9" font-weight="600" fill="#39526f">redis</text>
+    </g>
+    <g transform="translate(8, 68)">
+      <rect width="120" height="18" rx="3" fill="white" stroke="#c2d1e4" stroke-width="1"/>
+      <text x="6" y="13" font-size="9" font-weight="600" fill="#39526f">worker / api / web</text>
+    </g>
+    <g transform="translate(8, 94)">
+      <rect width="120" height="22" rx="5" fill="#fef2f2" stroke="#dc262630" stroke-width="1"/>
+      <text x="8" y="15" font-size="11" font-weight="700" fill="#dc2626">12 GB RAM</text>
+    </g>
+  </g>
+
+  <!-- Bottom label -->
+  <text x="300" y="315" text-anchor="middle" font-size="12" font-weight="600" fill="#39526f">Total: 48 GB RAM on your laptop</text>
+</svg>

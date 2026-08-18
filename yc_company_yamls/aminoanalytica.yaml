@@ -1,0 +1,67 @@
+slug: aminoanalytica
+name: AminoAnalytica
+url: https://www.ycombinator.com/companies/aminoanalytica
+tagline: The AI scientist for always-on biodefense
+description: We design point-of-care molecular diagnostics for emerging biological threats - in weeks, not 12+ months.
+batch: S24
+batch_name: Summer 2024
+status: Active
+year_founded: 2024
+team_size: 3
+location: London, United Kingdom
+city: London
+country: GB
+industries:
+  - Nanosensors
+  - Synthetic Biology
+  - Biotech
+  - Diagnostics
+  - Therapeutics
+market_industries:
+  primary: AI
+  secondary: Healthcare
+  segment:
+    l1: Vertical Intelligence
+    l2: Public Sector
+    l3: Defense, Aerospace & Public Safety
+    confidence: 0.65
+    adjacent: Vertical Intelligence > Life Sciences > Labs, Trials & Biomanufacturing
+    rationale: AminoAnalytica designs rapid point-of-care molecular diagnostics for emerging biological threats with a biodefense mission, serving national security and public health preparedness markets. The biodefense mission and threat-response positioning align it with defense and public safety AI over general life sciences R&D.
+tags: null
+links:
+  website: https://www.aminoanalytica.com
+  linkedin: https://www.linkedin.com/company/aminoanalytica/
+  twitter: https://x.com/aminoanalytica
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Abhi Rajendran
+    role: CEO & Co-founder
+    bio: Teaching AI to fold proteins
+    twitter: https://x.com/amino_abhi
+    linkedin: https://linkedin.com/in/abhirajen
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c6cde30a5338ea7fc8ed39ee13871b9843ccdddd.jpg
+  - name: Adam Wu
+    role: CTO & Co-founder
+    bio: |-
+      Building the smartest protein engineer in the world.
+
+      Shameless plug: check out 'adwuu' on spotify for a good time
+    twitter: https://x.com/adaminoacid
+    linkedin: https://linkedin.com/in/akhwu
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6da79f1592a746e918638e3b0d0ef923773e7594.jpg
+news: []
+launches:
+  - title: 'Amina: The Agentic Protein Engineer'
+    url: https://www.ycombinator.com/launches/Nw9-amina-the-agentic-protein-engineer
+    date: null
+  - title: "🧬\_AminoAnalytica – Next generation proteins engineered with *protein* language models"
+    url: https://www.ycombinator.com/launches/LVy-aminoanalytica-next-generation-proteins-engineered-with-protein-language-models
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 29694
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/f7d5463656052d09bd1bc697531992af867d844c.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

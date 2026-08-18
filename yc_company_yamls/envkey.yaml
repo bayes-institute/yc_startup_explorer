@@ -1,0 +1,46 @@
+slug: envkey
+name: EnvKey
+url: https://www.ycombinator.com/companies/envkey
+tagline: End-to-end encrypted configuration and secrets management
+description: "EnvKey is a developer-friendly, cross-platform, end-to-end encrypted configuration and secrets manager. It can be used to store API keys, database credentials, and other application config securely. \r\n\r\nEnvKey makes it easy to grant least-privilege access to the developers and servers that need it from a user-friendly UI. Integration takes minutes.\r\n\r\nUsing EnvKey ensures that no 3rd party, including EnvKey itself, ever has access to your secrets. \r\n\r\nIt takes a part of your system that used to be error-prone and insecure and makes it just work."
+batch: W18
+batch_name: Winter 2018
+status: Inactive
+year_founded: null
+team_size: 2
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Security
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: Security, Identity & Access Infrastructure
+    confidence: 0.93
+    rationale: EnvKey is an end-to-end encrypted secrets and configuration manager for developers to store API keys and database credentials with granular least-privilege access, a core secrets management infrastructure primitive.
+tags: null
+links:
+  website: https://envkey.com
+  linkedin: null
+  twitter: https://twitter.com/EnvKeyConfig
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/envkey
+  github: https://github.com/envkey
+founders:
+  - name: Dane Schneider
+    role: Founder
+    bio: Developer and startup guy.
+    twitter: https://twitter.com/Danenania
+    linkedin: https://www.linkedin.com/in/daneschneider/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ba562eb997a46ebeffbff368b6df2b45dd8da700.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 1786
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/1e132ca0e6ddbcae5090360eedff8684f41d05ef.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

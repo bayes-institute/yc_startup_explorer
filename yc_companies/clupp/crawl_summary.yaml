@@ -1,0 +1,58 @@
+slug: clupp
+name: Clupp
+website: http://clupp.com.mx/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://clupp.com.mx/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://clupp.com.mx/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 2
+  - url: https://clupp.com.mx/autos
+    route: /autos
+    file: autos.md
+    status: success
+    images_saved: 1
+  - url: https://clupp.com.mx/motos
+    route: /motos
+    file: motos.md
+    status: success
+    images_saved: 2
+  - url: https://clupp.com.mx/seguro-para-bicicleta
+    route: /seguro-para-bicicleta
+    file: seguro-para-bicicleta.md
+    status: success
+    images_saved: 2
+  - url: https://clupp.com.mx/seguro-para-scooter
+    route: /seguro-para-scooter
+    file: seguro-para-scooter.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://clupp.com.mx/wordpress/wp-content/uploads/2022/03/BotonClupp.png
+    file: 01_BotonClupp.png
+  - url: https://clupp.com.mx/wordpress/wp-content/uploads/2022/10/Page-01-B.png
+    file: 02_Page-01-B.png
+  - url: https://clupp.com.mx/wordpress/wp-content/uploads/2022/03/BotonClupp.png
+    file: 03_BotonClupp.png
+  - url: https://clupp.com.mx/wordpress/wp-content/uploads/2022/03/BotonClupp.png
+    file: 04_BotonClupp.png
+  - url: https://clupp.com.mx/wordpress/wp-content/uploads/2022/10/Group-266.png
+    file: 05_Group-266.png
+  - url: https://clupp.com.mx/wordpress/wp-content/uploads/2022/03/BotonClupp.png
+    file: 06_BotonClupp.png
+  - url: https://clupp.com.mx/wordpress/wp-content/uploads/2024/01/Disen%CC%83o-sin-ti%CC%81tulo-11.png
+    file: 07_Disen_CC_83o-sin-ti_CC_81tulo-11.png
+  - url: https://clupp.com.mx/wordpress/wp-content/uploads/2022/03/BotonClupp.png
+    file: 08_BotonClupp.png

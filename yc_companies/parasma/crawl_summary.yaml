@@ -1,0 +1,58 @@
+slug: parasma
+name: Parasma
+website: https://parasma.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://parasma.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://parasma.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://parasma.com/news/parasma-backed-by-y-combinator
+    route: /news/parasma-backed-by-y-combinator
+    file: news/parasma-backed-by-y-combinator.md
+    status: success
+    images_saved: 0
+  - url: https://parasma.com/research
+    route: /research
+    file: research.md
+    status: success
+    images_saved: 0
+  - url: https://parasma.com/news
+    route: /news
+    file: news.md
+    status: success
+    images_saved: 0
+  - url: https://parasma.com/research/consciousness-and-suffering
+    route: /research/consciousness-and-suffering
+    file: research/consciousness-and-suffering.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://parasma.com/featured/smithsonian.svg
+    file: 01_smithsonian.svg
+  - url: https://parasma.com/featured/smithsonian.svg
+    file: 02_smithsonian.svg
+  - url: https://parasma.com/wordmark_white.png
+    file: 03_wordmark_white.png
+  - url: https://parasma.com/featured/new-scientist.svg
+    file: 04_new-scientist.svg
+  - url: https://parasma.com/featured/new-scientist.svg
+    file: 05_new-scientist.svg
+  - url: https://parasma.com/featured/the-economist.svg
+    file: 06_the-economist.svg
+  - url: https://parasma.com/featured/the-economist.svg
+    file: 07_the-economist.svg
+  - url: https://parasma.com/featured/lbc.svg
+    file: 08_lbc.svg

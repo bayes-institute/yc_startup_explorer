@@ -1,0 +1,69 @@
+slug: inconvo
+name: Inconvo
+url: https://www.ycombinator.com/companies/inconvo
+tagline: Build chat-with-data agents for customer-facing applications
+description: "Inconvo is the open-source platform for building data agents on production data. With safe queries, permissions, and structured outputs.\r\n\r\nUse Inconvo to build and deploy data agents that query production databases and can be called directly from your application. You get safe query execution, permissions, stateful conversations, and observability out of the box."
+batch: S23
+batch_name: Summer 2023
+status: Active
+year_founded: 2023
+team_size: 2
+location: Limerick, Ireland
+city: Limerick
+country: IE
+industries:
+  - Artificial Intelligence
+  - Developer Tools
+  - Analytics
+  - API
+market_industries:
+  primary: AI
+  secondary: null
+  segment:
+    l1: Enabling AI
+    l2: Build & Orchestrate
+    l3: AI App Builders & APIs
+    confidence: 0.82
+    adjacent: Enabling AI > Data & Context > Retrieval, Memory & Knowledge
+    rationale: Inconvo is an open-source platform for building data agents on production data with safe queries and permissions, enabling developers to build chat-with-data agents for customer-facing applications. This is a developer-facing platform for building AI-powered applications.
+tags: null
+links:
+  website: https://inconvo.com
+  linkedin: https://www.linkedin.com/company/inconvoai
+  twitter: null
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Eoghan Mulcahy
+    role: Founder
+    bio: 'Co-founder of Inconvo '
+    twitter: null
+    linkedin: https://linkedin.com/in/eoghan-mulcahy
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7ff19867067d1703d0f567694ee725542cc8d350.jpg
+  - name: Liam Mulcahy
+    role: Founder
+    bio: Co-founder
+    twitter: null
+    linkedin: https://linkedin.com/in/liam-mulcahy-418001174
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/8dc7299a418449aab17f1a5f3571248e5e83d537.jpg
+news: []
+launches:
+  - title: '📶 Inconvo: Open source AI agent for customer-facing chat-with-data'
+    url: https://www.ycombinator.com/launches/PPI-inconvo-open-source-ai-agent-for-customer-facing-chat-with-data
+    date: null
+  - title: 'Inconvo ⚟: Build MCP servers for SaaS customers'
+    url: https://www.ycombinator.com/launches/Oar-inconvo-build-mcp-servers-for-saas-customers
+    date: null
+  - title: 'Inconvo: AI agents for customer-facing analytics'
+    url: https://www.ycombinator.com/launches/OHM-inconvo-ai-agents-for-customer-facing-analytics
+    date: null
+  - title: 'Inconvo: Ask-AI for customer-facing analytics'
+    url: https://www.ycombinator.com/launches/Mtd-inconvo-ask-ai-for-customer-facing-analytics
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 29103
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/42126d50fed615bc74167d22b4985b25e9d25fad.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

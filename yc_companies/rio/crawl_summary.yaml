@@ -1,0 +1,58 @@
+slug: rio
+name: Rio
+website: https://www.rio.trade
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.rio.trade
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.rio.trade/about-us
+    route: /about-us
+    file: about-us.md
+    status: success
+    images_saved: 0
+  - url: https://www.rio.trade/en/about-us
+    route: /en/about-us
+    file: en/about-us.md
+    status: success
+    images_saved: 0
+  - url: https://www.rio.trade/es/about-us
+    route: /es/about-us
+    file: es/about-us.md
+    status: success
+    images_saved: 0
+  - url: https://www.rio.trade/stablecoin-fx
+    route: /stablecoin-fx
+    file: stablecoin-fx.md
+    status: success
+    images_saved: 0
+  - url: https://www.rio.trade/liquidity-provisions
+    route: /liquidity-provisions
+    file: liquidity-provisions.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.rio.trade/images/Bitstamp-Logo.png
+    file: 01_Bitstamp-Logo.png
+  - url: https://www.rio.trade/images/Logo-02.svg
+    file: 02_Logo-02.svg
+  - url: https://www.rio.trade/images/FalconX-Logo.png
+    file: 03_FalconX-Logo.png
+  - url: https://www.rio.trade/images/Fireblocks-Logo.png
+    file: 04_Fireblocks-Logo.png
+  - url: https://www.rio.trade/images/Coinbase-Logo.png
+    file: 05_Coinbase-Logo.png
+  - url: https://www.rio.trade/images/Coinbase-Logo-1.png
+    file: 06_Coinbase-Logo-1.png
+  - url: https://www.rio.trade/images/Logo-08.svg
+    file: 07_Logo-08.svg
+  - url: https://www.rio.trade/images/Logo-09.svg
+    file: 08_Logo-09.svg

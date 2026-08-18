@@ -1,0 +1,56 @@
+slug: orchid-ai
+name: Orchid
+website: https://orchid.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 7
+skipped: null
+error: null
+pages:
+  - url: https://orchid.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 7
+  - url: https://orchid.ai/case-studies
+    route: /case-studies
+    file: case-studies.md
+    status: success
+    images_saved: 0
+  - url: https://orchid.ai/faq
+    route: /faq
+    file: faq.md
+    status: success
+    images_saved: 0
+  - url: https://orchid.ai/case-studies/agency-owners
+    route: /case-studies/agency-owners
+    file: case-studies/agency-owners.md
+    status: success
+    images_saved: 0
+  - url: https://orchid.ai/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://status.orchid.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://orchid.ai/illustrations/channels/iphone-17-pro-silver.png
+    file: 01_iphone-17-pro-silver.png
+  - url: https://orchid.ai/illustrations/channels/orchid-icon.png
+    file: 02_orchid-icon.png
+  - url: https://orchid.ai/branded/aruba_party.webp
+    file: 03_aruba_party.webp
+  - url: https://orchid.ai/logos/providers/gmail.svg
+    file: 04_gmail.svg
+  - url: https://orchid.ai/branded/aruba.webp
+    file: 05_aruba.webp
+  - url: https://orchid.ai/branded/beach.jpeg
+    file: 06_beach.jpeg
+  - url: https://orchid.ai/branded/tartine.jpeg
+    file: 07_tartine.jpeg

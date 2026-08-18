@@ -1,0 +1,34 @@
+slug: housewarming
+name: Housewarming
+website: https://housewarming.me
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 1
+images_downloaded: 7
+skipped: null
+error: null
+pages:
+  - url: https://housewarming.me
+    route: /
+    file: index.md
+    status: success
+    images_saved: 7
+  - url: https://housewarming.me/tos.pdf
+    status: failed
+    error: "page.goto: Download is starting\nCall log:\n\e[2m  - navigating to \"https://housewarming.me/tos.pdf\", w"
+images:
+  - url: https://housewarming.me/landing/images/app-store.png
+    file: 01_app-store.png
+  - url: https://housewarming.me/landing/images/app-store.png
+    file: 02_app-store.png
+  - url: https://housewarming.me/landing/images/circle%201.png
+    file: 03_circle_201.png
+  - url: https://housewarming.me/landing/images/circle%203.png
+    file: 04_circle_203.png
+  - url: https://housewarming.me/landing/images/circle%204.png
+    file: 05_circle_204.png
+  - url: https://housewarming.me/landing/images/circle%205.png
+    file: 06_circle_205.png
+  - url: https://housewarming.me/landing/images/circle%202.png
+    file: 07_circle_202.png

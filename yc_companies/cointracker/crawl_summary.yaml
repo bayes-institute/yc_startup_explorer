@@ -1,0 +1,62 @@
+slug: cointracker
+name: CoinTracker
+website: https://cointracker.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://cointracker.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://www.cointracker.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 4
+  - url: https://www.cointracker.com/security
+    route: /security
+    file: security.md
+    status: success
+    images_saved: 0
+  - url: https://www.cointracker.com/features
+    route: /features
+    file: features.md
+    status: success
+    images_saved: 0
+  - url: https://www.cointracker.com/integrations
+    route: /integrations
+    file: integrations.md
+    status: success
+    images_saved: 3
+  - url: https://www.cointracker.com/prices
+    route: /prices
+    file: prices.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://cdn.sanity.io/images/kn0uy6kh/production/0766373f3d3c612ffe8daed4e22540636e27de0e-800x800.jpg?auto=format&fit=max&q=75&w=400
+    file: 01_0766373f3d3c612ffe8daed4e22540636e27.jpg
+  - url: >-
+      https://cdn.sanity.io/images/kn0uy6kh/production/c2d31abdcd42b27de796684b13de2c0996811b06-900x900.webp?auto=format&fit=max&q=75&w=656
+    file: 02_c2d31abdcd42b27de796684b13de2c099681.webp
+  - url: >-
+      https://cdn.sanity.io/images/kn0uy6kh/production/c8cdfed93dd6cd78363e45850c03bcb6698a37aa-1360x1361.webp?auto=format&crop=entropy&fit=crop&h=656&q=75&w=656
+    file: 03_c8cdfed93dd6cd78363e45850c03bcb6698a.webp
+  - url: >-
+      https://cdn.sanity.io/images/kn0uy6kh/production/4aa6ea11372ca9129a1b9e40134c9fe9d2536bfa-1200x358.png?auto=format&fit=max&q=75&w=600
+    file: 04_4aa6ea11372ca9129a1b9e40134c9fe9d253.png
+  - url: https://cdn.sanity.io/images/kn0uy6kh/production/77ec71afa456a0658b03fbb88cebdf835b76c0fd-147x22.svg
+    file: 05_77ec71afa456a0658b03fbb88cebdf835b76.svg
+  - url: https://cdn.cointracker.com/static/images/exchanges/uphold.png?v=6
+    file: 06_uphold.png
+  - url: https://cdn.cointracker.com/static/images/wallets/ledger.png
+    file: 07_ledger.png
+  - url: https://cdn.cointracker.com/crypto-icons/manual/base-chain.svg
+    file: 08_base-chain.svg

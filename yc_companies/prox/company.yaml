@@ -1,0 +1,59 @@
+slug: prox
+name: Prox
+url: https://www.ycombinator.com/companies/prox
+tagline: AI technical support for complex physical products
+description: "Every product ever sold needs support at some point. That support falls into one of two buckets.\r\n\r\nBucket 1: Simple stuff. T-shirts, screen protectors, keyboards. You buy it, it shows up, maybe you ask “where's my order?” once. This is solved. Zendesk and a hundred other horizontal companies solved it.\r\n\r\nBucket 2: Hard stuff. $20,000 industrial heaters. HVAC systems. CNC machines. Car parts. Products where buying wrong means your building doesn't have heat or your manufacturing line is down. Support for these products can only be performed by highly trained domain specialists and there aren't enough of them.\r\n\r\nIf you're selling EV charging stations, your support person needs to be a certified electrician who understands local power grids, installation codes, and compatibility matrices. You can't hire this off the street. You can't outsource it overseas.\r\n\r\nYou'd think LLMs would have solved this by now. They haven't. Three years into the LLM era, penetration in this industry is very low & the reason is twofold.\r\n\r\nFirst, off-the-shelf models don't actually understand these products. The knowledge lives in 48-page technical manuals buried on some manufacturer's website in terrible formatting — wiring schematics, compatibility matrices, installation diagrams that can only make sense visually. A general-purpose LLM can't draw you the diagram showing how to connect terminal A to terminal B. It doesn't have the spatial understanding or the product-specific reasoning to be a real technical advisor. So companies still rely entirely on human experts.\r\n\r\nSecond, even if the models were good enough, there are no harnesses to make them useful in the business.\r\n\r\nNo engine to capture deep technical knowledge about complex physical products and keep it updated. No way for a company to offload tribal knowledge from their senior technicians into a system. No way to see what questions customers are actually asking and feed that back into the knowledge base. No generative multimodal presentation and no expressive voice support.\r\n\r\nProx is building the best technical product expert for extremely complicated physical products.\r\n\r\nA multimodal agent that can draw wiring schemes, share CAD models, process incoming videos from a technician in the field, and support people over the phone with voice that can pass the Turing test. To get there, we're solving multimodal knowledge graph building at a very deep level. A huge portion of your work will be developing SOTA knowledge engines that can truly understand complex physical products.\r\n"
+batch: F25
+batch_name: Fall 2025
+status: Active
+year_founded: 2025
+team_size: 7
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Artificial Intelligence
+  - Customer Success
+  - E-commerce
+  - Customer Support
+tags: null
+links:
+  website: https://useprox.com
+  linkedin: https://www.linkedin.com/company/prox-inc/
+  twitter: https://x.com/try_prox
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Dima Yanovsky
+    role: Founder
+    bio: mit '25
+    twitter: https://x.com/yanovskyd
+    linkedin: https://www.linkedin.com/in/yanovsk/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1650d391fc2ac0d8c718b1da7c24334235295877.jpg
+  - name: Gregory Makodzeba
+    role: Founder
+    bio: |-
+      > founded Rektoff (built security systems protecting >$100B; clients: Solana) 
+      > led DevRel at Runtime Verification (among clients: NASA, Boeing)
+      > grew up in a family distribution business
+      > studied aviation management and computer science
+    twitter: https://www.x.com/youfelll
+    linkedin: https://www.linkedin.com/in/gregory-makodzeba/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/aa9d3c45e6f32c18695807e61009287a9f22b96b.jpg
+news: []
+launches:
+  - title: 'Prox: digital co-workers for logistics operations'
+    url: https://www.ycombinator.com/launches/Oow-prox-digital-co-workers-for-logistics-operations
+    date: null
+job_postings_count: 5
+meta:
+  company_id: 30592
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/243748cd44668d7819fa6c9fccf9c7ae41fe71ea.png
+  primary_group_partner:
+    id: 36180
+    full_name: Harj Taggar
+    avatar_thumb_url: >-
+      https://bookface-images.s3.us-west-2.amazonaws.com/avatars/961d8c4637cf3d7d343edaf1aeab035cb12ec157.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAQC4NIECAEPJHQMGB%2F20260809%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20260809T071502Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjELf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJHMEUCIA2yrIGhJhiF3v7fIVelAt6WJ0ID26embfgC9s%2BZLDYRAiEA6XfQ7sptBshMI5SQkcVqVCOz5oVDnMmJXEtPChNpk08q7gMIgP%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgwwMDYyMDE4MTEwNzIiDLCOZAKO%2B1ngDEnwaCrCA20pi2K1YljuAdq3K400bQ1gKFKman8pifDFpKpnlg6YjHgbbnC7WW7cWbyYQsbeLCcfE7WVHI3tjaIGdHMqpP7XVXDgJ0JKNsQdi0fazmk4l6o7rHKkmFXdX%2BxdN7PgU7TVI2S2VrIIwqp3qDUN9z2azjObiHOACd1fd42DvJ5005ZtswxVRYjEeUlbn7BlDdjuzmiVBqKPOAUioDjSeHWGqVa0YXnq7C4%2F687Adte8U7o3WDCcMmoAma4SJ3v7jP33oYV8d2U7R755yT7Q3XB8%2FJoVUu%2Bu9ERwU5nsj893THBOnvZLrlRaBSrY%2BsmPrLMOFEcm2hDxoT06fL1UdhnlGJqv1oZ7k5NKbKYwcKzxGiWIBcXHTLfQad%2FsMC19E0HWs6Di7w5kqoy0Wfk8qvwRi588UD5d849xh65%2FozkjKBH07WzYU5b0be%2BA%2BSPc%2BJUAjINH5jBSksFdAze%2BrWQgT6HAn80CTrUXPdiXMEQ6Zpjv25NGJFtqhrDoAce1NrJvvmBKjouTdaJnpC44MD0nueDQ7ztIYfqsa6k4bJK8kedKXw7gOaB3c%2BAFsTnCFId17tKXcYUiB19bKpC1lDm9yDDBzeDTBjqlAUoGxIap7XDWaOXmahf3g9PfFNXGofrw5KzKtm1%2Flcx8DjBeigNLDZMogLkBdrPHgGHTF8SrTe6R9sKku%2BIi95RMnJwRLkVpS4fh7YrQniYbJhbtKQZ0Hd3ZXvIoEa3tOL99woq%2FXHRyPg7CK0j7lukGolHQ%2Flm2%2FEaakpRp835J6XHyx8hfTK%2BLtoLkbyneFyZ5GiC9jul21Jfh6M0iSSDqsM1bug%3D%3D&X-Amz-SignedHeaders=host&X-Amz-Signature=0c7ce56ab95d706d9cb26d2480382541f071e6ccc227d01ecfe60fb57f4c9d19
+    url: https://www.ycombinator.com/people/harj-taggar
+  scraped_at: '2026-08-09'

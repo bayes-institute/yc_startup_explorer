@@ -1,0 +1,68 @@
+slug: glasskube
+name: Glasskube
+url: https://www.ycombinator.com/companies/glasskube
+tagline: Ship self-hosted software with Distr
+description: "Managing enterprise software deployments shouldn’t feel like a balancing act. At Glasskube, we make deploying, managing, and updating software in on-premises, VPC, and air-gapped environments easier than ever.\r\n\r\nOur Mission:\r\nWe empower software vendors to deliver exceptional customer experiences with less complexity. Whether you’re onboarding new clients, rolling out updates, or troubleshooting issues, our Software Distribution Platform streamlines every step.\r\n\r\nThe founders have been best friends for over 15 years, lived together in college, and even had a startup together. Philip was the CTO of a European Kubernetes-based company that was acquired in 2022."
+batch: S24
+batch_name: Summer 2024
+status: Active
+year_founded: 2023
+team_size: 3
+location: null
+city: null
+country: null
+industries: null
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: Cloud, Hosting & Deployment Infrastructure
+    confidence: 0.82
+    rationale: Glasskube (Distr) is a software distribution platform that simplifies deploying, managing, and updating enterprise software in on-premises, VPC, and air-gapped environments—cloud/infrastructure tooling for software vendors to deliver their products. The buyer is a DevOps or platform engineering team managing enterprise software distribution.
+tags: null
+links:
+  website: https://distr.sh/
+  linkedin: https://www.linkedin.com/company/glasskube/
+  twitter: https://twitter.com/glasskube
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/glasskube
+  github: github.com/glasskube/distr/
+founders:
+  - name: Louis Weston
+    role: Founder/President
+    bio: Business, Law, and Compliance background. Before Glasskube, I advanced from intern to legal counsel at a fintech startup with over 100 employees in three years, negotiating contracts with Apple, Deutsche Bank, and Volkswagen, and building a compliance and security system according to ISO standards.
+    twitter: https://twitter.com/thekubernaut
+    linkedin: https://linkedin.com/in/louiswaefler
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/768f7ef63d3b11aea7de2c8df2784e25d8de7190.jpg
+  - name: Philip Miglinci
+    role: Founder
+    bio: |
+      Open-Source and Kubernetes ❤️
+
+      Ironman finisher 🏊 🚴 🏃
+
+      Before working on Glasskube, I built:
+       - Mission-critical alerting infrastructure in Europe as CTO
+       - PCR testing and analytics software as part of my Master thesis
+    twitter: https://twitter.com/pmigat
+    linkedin: https://linkedin.com/in/pmigat
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/0e2d994dcc7cb590958470b860803e3445e8bcf4.jpg
+news: []
+launches:
+  - title: Distr – The Open Source Control Plane for Self-Managed, BYOC, and On-Prem Deployments
+    url: https://www.ycombinator.com/launches/NVF-distr-the-open-source-control-plane-for-self-managed-byoc-and-on-prem-deployments
+    date: null
+  - title: Glasskube - Open source package manager for Kubernetes
+    url: https://www.ycombinator.com/launches/LE0-glasskube-open-source-package-manager-for-kubernetes
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 29586
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/c9fd82d6ad8c83a6a8a30a2f1f88b9186d91f977.png
+  primary_group_partner:
+    id: 8363
+    full_name: Tyler Bosmeny
+    avatar_thumb_url: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/674adb0d570fff873fb48cfa8ccfcd7890555579.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAQC4NIECAOX6GUJ3K%2F20260809%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20260809T070821Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjELf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJHMEUCIAxi8A3RCXXUyPnzQq%2FuFMN0Gdto0Bem4tnS04GYFOS2AiEAnmWTseXRLkuwUMK7dM7fWvGyPg17RRVx%2BjUHCjQIK6wq7gMIgP%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgwwMDYyMDE4MTEwNzIiDMQax5mpsDSmZ8G0LCrCA6x%2FnG4y%2B4IgRTnUXxEfnUH8dOPuz4biKMXX%2FJAYWGDgMtN0lWX8GSUwsVj1QZEKcFydYKH%2F2YXInSR%2BDi04u1NKLRjw%2BEByAIj8X2FOjSeyySGKetJAoGqfMm6kaxLxfPUueKy8X672SuICh%2FZtx5J%2Bv1QoN5Szuq8D%2BiKjClSZ17839V6G2R9FunL%2BKfUkrHdKgPPnRvcKWIfyS%2FDa8h1A8ZgBar3s0yKF%2B29J7c8q%2B%2ByXpUT%2FEwdBt5nbDGIey9QNCtoVPfNBFAHcfclyUzKahtLdyp4RIsA%2Ba%2BknKVEEThylwLMTPjCpQAsbPp9Y%2BjP98Om2kZRCtM%2FqNO4RN9W%2BzWZ5eatc8R8DJFdOGx6vKpGezJ2WLOLR90ddEYoKdrvz64gtxtndRWEReDLLEH8OkF6lY84RLpe6srS3XCZviiFVaEvwe1IL75cy4xkzmiHBqvgEu3guFn1%2FNoNqhHLhh8oGk%2BeX%2B7L3cAfeoPYi%2FtHWpUFYvyQZPI6YwNB8Cu7MZ5sCwUijAe5YItCzUGCPGxYFTZClXB9R%2BbCxvrFvVbUomi2ZyeZ60glhIU%2B8%2B7Dcb3SdczX0T3lABezOc5CpujC4xuDTBjqlAYH1ZW400PSe1LGCChR%2Fi%2BNHsTzGuSsAnsvJ0xw9qHkE%2FcttgfkZKBjf9tk09VL%2FXcQiC62n%2B%2F8TND%2BgtjDTOiQicgHWZ1vHA52pP6aTxmk41w8JWsT4CzGoB6Ns%2BpPrVroCcA8KNyE1nPki%2FGIfc1Bh2NIQ4ACwtblSP4VsQYjRbhs%2FRSLcCKYa4ZZqowzRecUWLOxnbU%2FslB972k1CTfBpjCLddg%3D%3D&X-Amz-SignedHeaders=host&X-Amz-Signature=1e990b08b7a89a05ade68431bc6016fb09f81286500886d7644c7dad6bd4e66b
+    url: https://www.ycombinator.com/people/tyler-bosmeny
+  scraped_at: '2026-08-09'

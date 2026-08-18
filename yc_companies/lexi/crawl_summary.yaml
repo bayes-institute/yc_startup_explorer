@@ -1,0 +1,56 @@
+slug: lexi
+name: Lexi
+website: https://getlexi.io/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 7
+skipped: null
+error: null
+pages:
+  - url: https://getlexi.io/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 5
+  - url: https://www.getlexi.io/solutions/law-firms
+    route: /solutions/law-firms
+    file: solutions/law-firms.md
+    status: success
+    images_saved: 0
+  - url: https://www.getlexi.io/solutions/in-house
+    route: /solutions/in-house
+    file: solutions/in-house.md
+    status: success
+    images_saved: 0
+  - url: https://www.getlexi.io/solutions/corporate
+    route: /solutions/corporate
+    file: solutions/corporate.md
+    status: success
+    images_saved: 0
+  - url: https://www.getlexi.io/solutions/litigation
+    route: /solutions/litigation
+    file: solutions/litigation.md
+    status: success
+    images_saved: 0
+  - url: https://www.getlexi.io/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 2
+images:
+  - url: https://www.getlexi.io/lovable_logo_black.svg
+    file: 01_lovable_logo_black.svg
+  - url: https://www.getlexi.io/lovable_logo_black.svg
+    file: 02_lovable_logo_black.svg
+  - url: https://www.getlexi.io/lovable_logo_black.svg
+    file: 03_lovable_logo_black.svg
+  - url: https://www.getlexi.io/lovable_logo_black.svg
+    file: 04_lovable_logo_black.svg
+  - url: https://www.getlexi.io/lovable_logo_black.svg
+    file: 05_lovable_logo_black.svg
+  - url: https://www.getlexi.io/Nvidia-Horizontal-Black-Logo.wine.svg
+    file: 06_Nvidia-Horizontal-Black-Logo_wine.svg
+  - url: https://www.getlexi.io/lovable_logo_black.svg
+    file: 07_lovable_logo_black.svg

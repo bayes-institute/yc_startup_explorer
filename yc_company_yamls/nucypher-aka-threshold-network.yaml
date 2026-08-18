@@ -1,0 +1,53 @@
+slug: nucypher-aka-threshold-network
+name: NuCypher (aka Threshold Network)
+url: https://www.ycombinator.com/companies/nucypher-aka-threshold-network
+tagline: Network for decentralized threshold cryptography and end-to-end…
+description: NuCypher is one of two founding teams of the Threshold Network, which hosts tBTC, TACo, Random Beacon & tUSD. Since 2017, NuCypher has pioneered cryptographic primitives for end-to-end encrypted data sharing, including Proxy Re-Encryption and Threshold Access Control (TACo), novel cryptoeconomic mechanisms (e.g. Stable Yield). and original network/governance architectures (including a historic on-chain merger). TACo, our flagship product, is running on over 120 nodes with ~$80m of associated economic security, has paying adopting developers and major infrastructure partners (Ceramic, Irys, Textile, Unlock), and has been decentralized from genesis (mainnet launch in Jan 2024).
+batch: S16
+batch_name: Summer 2016
+status: Active
+year_founded: 2015
+team_size: 10
+location: Austin, TX
+city: Austin
+country: US
+industries:
+  - Cryptography
+  - Privacy
+market_industries:
+  primary: Financial Services
+  secondary: null
+  segment:
+    l1: Crypto & Digital Assets
+    l2: Web3 Financial Infrastructure & Security
+    confidence: 0.85
+    rationale: NuCypher/Threshold Network provides decentralized threshold cryptography, proxy re-encryption, and access control infrastructure for blockchain applications — foundational web3 security infrastructure. The taxonomy explicitly lists NuCypher as a DeFi example.
+tags: null
+links:
+  website: https://threshold.network/
+  linkedin: null
+  twitter: https://twitter.com/TheTNetwork
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/nucypher
+  github: https://github.com/nucypher
+founders:
+  - name: MacLane Wilkison
+    role: Founder/CEO
+    bio: null
+    twitter: https://twitter.com/maclanewilkison
+    linkedin: https://www.linkedin.com/pub/maclane-wilkison/13/70a/677
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/bb89221187fd16c1d525ab7ca52c75baa417d2de.jpg
+news:
+  - title: Threshold Network launches a trust-minimized bitcoin bridge
+    url: https://www.axios.com/2023/01/31/threshold-network-bitcoin-ethereum-bridge
+    date: Jan 31, 2023
+launches:
+  - title: tBTC 💸 The truly decentralized bridge between Bitcoin and Ethereum
+    url: https://www.ycombinator.com/launches/Hv7-tbtc-the-truly-decentralized-bridge-between-bitcoin-and-ethereum
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 1183
+  small_logo_url: null
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

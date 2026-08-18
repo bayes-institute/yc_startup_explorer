@@ -1,0 +1,42 @@
+slug: clarm
+name: Clarm
+website: https://www.clarm.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.clarm.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.clarm.com/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://www.clarm.com/blog/articles/how-to-build-an-internal-ai-agent-for-operations
+    route: /blog/articles/how-to-build-an-internal-ai-agent-for-operations
+    file: blog/articles/how-to-build-an-internal-ai-agent-for-operations.md
+    status: success
+    images_saved: 0
+  - url: https://www.clarm.com/blog/articles/how-to-add-an-approval-step-to-an-ai-agent
+    route: /blog/articles/how-to-add-an-approval-step-to-an-ai-agent
+    file: blog/articles/how-to-add-an-approval-step-to-an-ai-agent.md
+    status: success
+    images_saved: 0
+  - url: https://www.clarm.com/blog/articles/why-we-moved-from-inbound-to-agent-builder
+    route: /blog/articles/why-we-moved-from-inbound-to-agent-builder
+    file: blog/articles/why-we-moved-from-inbound-to-agent-builder.md
+    status: success
+    images_saved: 0
+  - url: https://www.clarm.com/blog/articles/how-to-build-an-ai-agent-with-your-company-data
+    route: /blog/articles/how-to-build-an-ai-agent-with-your-company-data
+    file: blog/articles/how-to-build-an-ai-agent-with-your-company-data.md
+    status: success
+    images_saved: 0
+images: []

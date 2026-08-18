@@ -1,0 +1,42 @@
+slug: topo
+name: Topo
+website: https://www.topo.io/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.topo.io/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.topo.io/customers/how-sifflet-booked-nike-walmart-and-bose-with-smarter-outbound
+    route: /customers/how-sifflet-booked-nike-walmart-and-bose-with-smarter-outbound
+    file: customers/how-sifflet-booked-nike-walmart-and-bose-with-smarter-outbound.md
+    status: success
+    images_saved: 0
+  - url: https://www.topo.io/why-topo
+    route: /why-topo
+    file: why-topo.md
+    status: success
+    images_saved: 0
+  - url: https://www.topo.io/customers
+    route: /customers
+    file: customers.md
+    status: success
+    images_saved: 0
+  - url: https://www.topo.io/customers/how-14-ai-replaced-3-hours-of-daily-research-with-ai-powered-outbound
+    route: /customers/how-14-ai-replaced-3-hours-of-daily-research-with-ai-powered-outbound
+    file: customers/how-14-ai-replaced-3-hours-of-daily-research-with-ai-powered-outbound.md
+    status: success
+    images_saved: 0
+  - url: https://www.topo.io/customers/how-cabinet-replaced-their-outbound-agency-with-topo
+    route: /customers/how-cabinet-replaced-their-outbound-agency-with-topo
+    file: customers/how-cabinet-replaced-their-outbound-agency-with-topo.md
+    status: success
+    images_saved: 0
+images: []

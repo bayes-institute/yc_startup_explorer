@@ -1,0 +1,42 @@
+slug: praxos
+name: Praxos
+website: https://praxos.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://praxos.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.praxos.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.praxos.ai/praxos-for-sms
+    route: /praxos-for-sms
+    file: praxos-for-sms.md
+    status: success
+    images_saved: 0
+  - url: https://www.praxos.ai/praxos-for-whatsapp
+    route: /praxos-for-whatsapp
+    file: praxos-for-whatsapp.md
+    status: success
+    images_saved: 0
+  - url: https://www.praxos.ai/praxos-for-telegram
+    route: /praxos-for-telegram
+    file: praxos-for-telegram.md
+    status: success
+    images_saved: 0
+  - url: https://www.praxos.ai/praxos-for-slack
+    route: /praxos-for-slack
+    file: praxos-for-slack.md
+    status: success
+    images_saved: 0
+images: []

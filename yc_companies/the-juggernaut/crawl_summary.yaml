@@ -1,0 +1,30 @@
+slug: the-juggernaut
+name: The Juggernaut
+website: https://www.thejuggernaut.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 3
+pages_failed: 1
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.thejuggernaut.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.thejuggernaut.com/events
+    route: /events
+    file: events.md
+    status: success
+    images_saved: 0
+  - url: https://www.thejuggernaut.com/subscribe
+    route: /subscribe
+    file: subscribe.md
+    status: success
+    images_saved: 0
+  - url: https://shop.thejuggernaut.com/
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://shop.thejuggernaut.com"
+images: []

@@ -1,0 +1,56 @@
+[
+  {
+    "slug": "molagri",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "Drug Discovery Platforms & Tools",
+    "l3": "Proteomics, Synthetic Biology & Platform Reagents",
+    "confidence": 0.35,
+    "adjacent": null,
+    "rationale": "Biopesticide developer using synthetic biology to engineer targeted pest control compounds. Best fit is synthetic biology tools within Life Sciences, though this is primarily agricultural biotech outside the healthcare value chain."
+  },
+  {
+    "slug": "muffin-data",
+    "l1": "Health IT & Operations",
+    "l2": "Healthcare Data Infrastructure & APIs",
+    "l3": "Healthcare Data Cleaning, Analytics & Provider Data",
+    "confidence": 0.25,
+    "adjacent": null,
+    "rationale": "CPG supply chain and sales analytics platform. Misclassified as healthcare; does not belong in healthcare taxonomy—it is consumer packaged goods data infrastructure."
+  },
+  {
+    "slug": "ohm",
+    "l1": "Diagnostics & Medical Devices",
+    "l2": "Wearables, Sensors & Remote Monitoring Hardware",
+    "l3": "Continuous Physiological Monitoring",
+    "confidence": 0.20,
+    "adjacent": null,
+    "rationale": "Smart automotive battery management device. Does not belong in healthcare taxonomy; this is automotive hardware, not medical or physiological sensing."
+  },
+  {
+    "slug": "ordinary-seafood",
+    "l1": "Consumer Health & Wellness",
+    "l2": "Nutraceuticals, Supplements & Consumer Biotech",
+    "l3": "Engineered Probiotics & Functional Biologics",
+    "confidence": 0.30,
+    "adjacent": null,
+    "rationale": "Plant-based seafood alternative using biotechnology. Fits wellness/functional food consumer category, though primary product is food, not health supplement or biologic."
+  },
+  {
+    "slug": "origin",
+    "l1": "Consumer Health & Wellness",
+    "l2": "Fitness, Nutrition & Longevity",
+    "l3": "Nutrition, Weight & Chronic Lifestyle Management",
+    "confidence": 0.35,
+    "adjacent": null,
+    "rationale": "Office smoothie kiosk for workplace nutrition. Best fit is consumer nutrition/wellness, though core business is food-service commerce, not clinical nutrition or health management."
+  },
+  {
+    "slug": "prophecy-sciences",
+    "l1": "Health IT & Operations",
+    "l2": "Workforce Management, Scheduling & Staffing",
+    "l3": "Clinical Workforce Scheduling & Optimization",
+    "confidence": 0.40,
+    "adjacent": null,
+    "rationale": "Neuroscience-based workplace performance assessment using cognitive testing and biosensors. Assigned to workforce management as closest healthcare-adjacent domain, though product is HR/talent optimization, not clinical."
+  }
+]

@@ -1,0 +1,60 @@
+slug: cone
+name: Cone
+website: https://www.getcone.io
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.getcone.io
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.getcone.io/customers
+    route: /customers
+    file: customers.md
+    status: success
+    images_saved: 0
+  - url: https://www.getcone.io/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.getcone.io/proposal-software
+    route: /proposal-software
+    file: proposal-software.md
+    status: success
+    images_saved: 0
+  - url: https://www.getcone.io/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://www.getcone.io/blog/how-to-write-a-video-production-proposal
+    route: /blog/how-to-write-a-video-production-proposal
+    file: blog/how-to-write-a-video-production-proposal.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/63de24b6e4e25f3d9febe919/664376fe0653ce723c108d37_PM.webp
+    file: 01_664376fe0653ce723c108d37_PM.webp
+  - url: https://cdn.prod.website-files.com/63de24b6e4e25f3d9febe919/65f02769f7e7c72acd34e72b_Duncan-customer.webp
+    file: 02_65f02769f7e7c72acd34e72b_Duncan-cust.webp
+  - url: https://cdn.prod.website-files.com/65faa6920d140c7afab4ff95/663c9293d41b50d196a0b2be_Group%201000003931.png
+    file: 03_663c9293d41b50d196a0b2be_Group_20100.png
+  - url: https://cdn.prod.website-files.com/65faa6920d140c7afab4ff95/663b44e81d9e4ffbbf3f3ea2_Group%201073712967.svg
+    file: 04_663b44e81d9e4ffbbf3f3ea2_Group_20107.svg
+  - url: https://cdn.prod.website-files.com/65faa6920d140c7afab4ff95/663b44e81d9e4ffbbf3f3ea2_Group%201073712967.svg
+    file: 05_663b44e81d9e4ffbbf3f3ea2_Group_20107.svg
+  - url: https://cdn.prod.website-files.com/65faa6920d140c7afab4ff95/663b44e81d9e4ffbbf3f3ea2_Group%201073712967.svg
+    file: 06_663b44e81d9e4ffbbf3f3ea2_Group_20107.svg
+  - url: >-
+      https://cdn.prod.website-files.com/6411a4497d16bc664d7d60f7/687f739c86298b2b036e9838_thumb_square_ca9cef22028efedb421b958d84699420.webp
+    file: 07_687f739c86298b2b036e9838_thumb_squar.webp
+  - url: >-
+      https://cdn.prod.website-files.com/6411a4497d16bc664d7d60f7/687f739c86298b2b036e9838_thumb_square_ca9cef22028efedb421b958d84699420.webp
+    file: 08_687f739c86298b2b036e9838_thumb_squar.webp

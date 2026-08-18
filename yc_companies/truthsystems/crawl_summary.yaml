@@ -1,0 +1,42 @@
+slug: truthsystems
+name: truthsystems
+website: https://www.truthsystems.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 2
+pages_failed: 2
+images_downloaded: 7
+skipped: null
+error: null
+pages:
+  - url: https://www.truthsystems.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 7
+  - url: https://www.truthsystems.ai/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://agg-case-study.truthsystems.ai/
+    status: failed
+    error: "page.goto: net::ERR_NAME_NOT_RESOLVED at https://agg-case-study.truthsystems.ai/\nCall log:\n\e[2m  - n"
+  - url: https://www.truthsystems.ai/security
+    status: failed
+    error: 'page.evaluate: Execution context was destroyed, most likely because of a navigation'
+images:
+  - url: https://www.truthsystems.ai/logos/outlook.svg
+    file: 01_outlook.svg
+  - url: https://www.truthsystems.ai/logos/outlook.svg
+    file: 02_outlook.svg
+  - url: https://www.truthsystems.ai/logos/imanage.svg
+    file: 03_imanage.svg
+  - url: https://www.truthsystems.ai/logos/microsoft.svg
+    file: 04_microsoft.svg
+  - url: https://www.truthsystems.ai/logos/imanage.svg
+    file: 05_imanage.svg
+  - url: https://www.truthsystems.ai/logos/microsoft.svg
+    file: 06_microsoft.svg
+  - url: https://www.truthsystems.ai/logos/intapp.svg
+    file: 07_intapp.svg

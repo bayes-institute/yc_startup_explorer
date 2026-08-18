@@ -1,0 +1,60 @@
+slug: theseus
+name: Theseus
+website: https://theseus.us
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://theseus.us
+    route: /
+    file: index.md
+    status: success
+    images_saved: 2
+  - url: https://www.theseus.us/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 2
+  - url: https://www.theseus.us/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 2
+  - url: https://www.theseus.us/technology
+    route: /technology
+    file: technology.md
+    status: success
+    images_saved: 1
+  - url: https://www.theseus.us/cyclops
+    route: /cyclops
+    file: cyclops.md
+    status: success
+    images_saved: 1
+  - url: https://docs.theseus.us/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://cdn.prod.website-files.com/679ce8faa835bf53624cc14d/679ce8faa835bf53624cc18a_4e5f9de48f46c2101c5e28c4f5b2c454_home-breakfree-drone.png
+    file: 01_679ce8faa835bf53624cc18a_4e5f9de48f4.png
+  - url: https://cdn.prod.website-files.com/679ce8faa835bf53624cc14d/679ce8faa835bf53624cc1a6_hero-measurement.svg
+    file: 02_679ce8faa835bf53624cc1a6_hero-measur.svg
+  - url: https://cdn.prod.website-files.com/679ce8faa835bf53624cc174/679ce8faa835bf53624cc19b_Frame%201597883291.jpg
+    file: 03_679ce8faa835bf53624cc19b_Frame_20159.jpg
+  - url: https://cdn.prod.website-files.com/679ce8faa835bf53624cc174/679ce8faa835bf53624cc1c0_Frame%201597883292.jpg
+    file: 04_679ce8faa835bf53624cc1c0_Frame_20159.jpg
+  - url: >-
+      https://cdn.prod.website-files.com/679ce8faa835bf53624cc14d/679ce8faa835bf53624cc18a_4e5f9de48f46c2101c5e28c4f5b2c454_home-breakfree-drone.png
+    file: 05_679ce8faa835bf53624cc18a_4e5f9de48f4.png
+  - url: https://cdn.prod.website-files.com/679ce8faa835bf53624cc14d/679ce8faa835bf53624cc1a6_hero-measurement.svg
+    file: 06_679ce8faa835bf53624cc1a6_hero-measur.svg
+  - url: https://cdn.prod.website-files.com/679ce8faa835bf53624cc14d/679ce8faa835bf53624cc1a1_dark-squares.png
+    file: 07_679ce8faa835bf53624cc1a1_dark-square.png
+  - url: https://cdn.prod.website-files.com/679ce8faa835bf53624cc14d/69c790a2f8c34c556bf9c929_2026-03-28_01-20.png
+    file: 08_69c790a2f8c34c556bf9c929_2026-03-28_.png

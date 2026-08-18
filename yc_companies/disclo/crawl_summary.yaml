@@ -1,0 +1,58 @@
+slug: disclo
+name: Disclo
+website: http://www.disclo.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://www.disclo.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.disclo.com/use-case/rto
+    route: /use-case/rto
+    file: use-case/rto.md
+    status: success
+    images_saved: 0
+  - url: https://www.disclo.com/use-case/pregnancy
+    route: /use-case/pregnancy
+    file: use-case/pregnancy.md
+    status: success
+    images_saved: 0
+  - url: https://www.disclo.com/use-case/mental-health
+    route: /use-case/mental-health
+    file: use-case/mental-health.md
+    status: success
+    images_saved: 0
+  - url: https://www.disclo.com/use-case/gen-z
+    route: /use-case/gen-z
+    file: use-case/gen-z.md
+    status: success
+    images_saved: 0
+  - url: https://www.disclo.com/use-case
+    route: /use-case
+    file: use-case.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/6971e6b26fc108c3cd844472/6971e6b26fc108c3cd844999_Workday.svg
+    file: 01_6971e6b26fc108c3cd844999_Workday.svg
+  - url: https://cdn.prod.website-files.com/6971e6b26fc108c3cd844472/6971e6b26fc108c3cd844999_Workday.svg
+    file: 02_6971e6b26fc108c3cd844999_Workday.svg
+  - url: https://cdn.prod.website-files.com/6971e6b26fc108c3cd844472/6971e6b26fc108c3cd84499d_Paychex.svg
+    file: 03_6971e6b26fc108c3cd84499d_Paychex.svg
+  - url: https://cdn.prod.website-files.com/6971e6b26fc108c3cd844472/6971e6b26fc108c3cd84499d_Paychex.svg
+    file: 04_6971e6b26fc108c3cd84499d_Paychex.svg
+  - url: https://cdn.prod.website-files.com/6971e6b26fc108c3cd844472/6971e6b26fc108c3cd844991_Nmbrs.svg
+    file: 05_6971e6b26fc108c3cd844991_Nmbrs.svg
+  - url: https://cdn.prod.website-files.com/6971e6b26fc108c3cd844472/6971e6b26fc108c3cd844991_Nmbrs.svg
+    file: 06_6971e6b26fc108c3cd844991_Nmbrs.svg
+  - url: https://cdn.prod.website-files.com/6971e6b26fc108c3cd844472/6971e6b26fc108c3cd844980_Sapling.svg
+    file: 07_6971e6b26fc108c3cd844980_Sapling.svg
+  - url: https://cdn.prod.website-files.com/6971e6b26fc108c3cd844472/6971e6b26fc108c3cd844980_Sapling.svg
+    file: 08_6971e6b26fc108c3cd844980_Sapling.svg

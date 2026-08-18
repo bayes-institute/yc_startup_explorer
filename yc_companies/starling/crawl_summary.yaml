@@ -1,0 +1,46 @@
+slug: starling
+name: Starling
+website: https://starlingmedical.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 5
+images_downloaded: 7
+skipped: null
+error: null
+pages:
+  - url: https://starlingmedical.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 7
+  - url: https://wp2.starlingmedical.com/2024/12/09/simple-daily-habits-to-prevent-utis-and-why-they-actually-work/
+    status: failed
+    error: "page.goto: Timeout 22000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://wp2.starlingmedical.co"
+  - url: https://wp2.starlingmedical.com/
+    status: failed
+    error: "page.goto: Timeout 22000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://wp2.starlingmedical.co"
+  - url: https://starlingmedical.com/technology/
+    status: failed
+    error: "page.goto: Timeout 22000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://starlingmedical.com/te"
+  - url: https://starlingmedical.com/pete/
+    status: failed
+    error: "page.goto: Timeout 22000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://starlingmedical.com/pe"
+  - url: https://wp2.starlingmedical.com/for-providers/
+    status: failed
+    error: "page.goto: Timeout 22000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://wp2.starlingmedical.co"
+images:
+  - url: https://wp2.starlingmedical.com/wp-content/uploads/2024/08/Starling-logo.png
+    file: 01_Starling-logo.png
+  - url: https://wp2.starlingmedical.com/wp-content/uploads/2024/08/StarlingsqareBirdAlonefulltrans-1.png
+    file: 02_StarlingsqareBirdAlonefulltrans-1.png
+  - url: https://wp2.starlingmedical.com/wp-content/uploads/2024/08/Starling-logo.png
+    file: 03_Starling-logo.png
+  - url: https://wp2.starlingmedical.com/wp-content/uploads/2024/10/UrinDx-light-blue-blob-no-shadow.png
+    file: 04_UrinDx-light-blue-blob-no-shadow.png
+  - url: https://wp2.starlingmedical.com/wp-content/uploads/2024/10/patient-dr-blob-home-2.png
+    file: 05_patient-dr-blob-home-2.png
+  - url: https://wp2.starlingmedical.com/wp-content/uploads/2024/10/patients-blob-home-3.png
+    file: 06_patients-blob-home-3.png
+  - url: https://wp2.starlingmedical.com/wp-content/uploads/2024/12/Daily-habits-to-prevent-utis.jpg
+    file: 07_Daily-habits-to-prevent-utis.jpg

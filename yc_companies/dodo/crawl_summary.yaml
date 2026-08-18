@@ -1,0 +1,58 @@
+slug: dodo
+name: Dodo
+website: https://www.dodo.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.dodo.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://dodo.ai/enterprise
+    route: /enterprise
+    file: enterprise.md
+    status: success
+    images_saved: 0
+  - url: https://dodo.ai/book-demo
+    route: /book-demo
+    file: book-demo.md
+    status: success
+    images_saved: 0
+  - url: https://dodo.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://dodo.ai/vet
+    route: /vet
+    file: vet.md
+    status: success
+    images_saved: 0
+  - url: https://dodo.ai/dental
+    route: /dental
+    file: dental.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://dodo.ai/assets/industry-vet-tzC21pHj.jpg
+    file: 01_industry-vet-tzC21pHj.jpg
+  - url: https://dodo.ai/assets/industry-dental-DErl8ObL.jpg
+    file: 02_industry-dental-DErl8ObL.jpg
+  - url: https://dodo.ai/assets/dodo-hero-poster-tDuXYxhf.jpg
+    file: 03_dodo-hero-poster-tDuXYxhf.jpg
+  - url: https://dodo.ai/assets/cornerstone-CBmSV-RO.png
+    file: 04_cornerstone-CBmSV-RO.png
+  - url: https://dodo.ai/assets/ezyvet-0dqcXYYp.svg
+    file: 05_ezyvet-0dqcXYYp.svg
+  - url: https://dodo.ai/assets/avimark-RIPz-X81.png
+    file: 06_avimark-RIPz-X81.png
+  - url: https://dodo.ai/assets/digitail-BNHKvcY3.webp
+    file: 07_digitail-BNHKvcY3.webp
+  - url: https://dodo.ai/assets/daysmart-vet-DKPsM-1J.png
+    file: 08_daysmart-vet-DKPsM-1J.png

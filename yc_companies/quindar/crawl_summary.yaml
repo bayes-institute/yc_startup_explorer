@@ -1,0 +1,58 @@
+slug: quindar
+name: Quindar
+website: https://www.quindar.space
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.quindar.space
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://quindar.space/products/
+    route: /products/
+    file: products.md
+    status: success
+    images_saved: 0
+  - url: https://quindar.space/national-security/
+    route: /national-security/
+    file: national-security.md
+    status: success
+    images_saved: 0
+  - url: https://quindar.space/integrations/
+    route: /integrations/
+    file: integrations.md
+    status: success
+    images_saved: 0
+  - url: https://quindar.space/about-us/
+    route: /about-us/
+    file: about-us.md
+    status: success
+    images_saved: 0
+  - url: https://quindar.space/security
+    route: /security
+    file: security.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://quindar.space/wp-content/uploads/2026/04/01_04-Platform-Graphic-.gif
+    file: 01_01_04-Platform-Graphic-.gif
+  - url: https://quindar.space/wp-content/uploads/2026/03/ae8df64bb7f6d647e11bf50c14215ceddcc675ea.png
+    file: 02_ae8df64bb7f6d647e11bf50c14215ceddcc6.png
+  - url: https://quindar.space/wp-content/uploads/2026/03/c9cbba9136c0002b07f5782b3f102c2bae23eddb.png
+    file: 03_c9cbba9136c0002b07f5782b3f102c2bae23.png
+  - url: https://quindar.space/wp-content/uploads/2026/04/video.png
+    file: 04_video.png
+  - url: https://quindar.space/wp-content/uploads/2026/03/105b52c1fc9e2512be3da6bd449703c5703af99d.png
+    file: 05_105b52c1fc9e2512be3da6bd449703c5703a.png
+  - url: https://quindar.space/wp-content/uploads/2026/03/d96c4bb74f2257237248e0f3194d75ad7746ec34.png
+    file: 06_d96c4bb74f2257237248e0f3194d75ad7746.png
+  - url: https://quindar.space/wp-content/uploads/2026/03/7262804533ff913caf0a596287572918180d01eb.png
+    file: 07_7262804533ff913caf0a596287572918180d.png
+  - url: https://quindar.space/wp-content/uploads/2026/03/8145a5070fcf8b26f63b71f1369b6cd3c97a18e3.png
+    file: 08_8145a5070fcf8b26f63b71f1369b6cd3c97a.png

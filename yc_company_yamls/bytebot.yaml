@@ -1,0 +1,56 @@
+slug: bytebot
+name: Bytebot
+url: https://www.ycombinator.com/companies/bytebot
+tagline: Bytebot is the open source container for AI desktop agents.
+description: "Bytebot simplifies and streamlines the development of computer use agents with a ready made container for desktop automation, including APIs for mouse movements, keyboard input, and screenshot capture. \r\n\r\nThe container enables developers to build robust, dynamic computer use agents that can be configured and run anywhere."
+batch: S21
+batch_name: Summer 2021
+status: Acquired
+year_founded: 2021
+team_size: 3
+location: Boston
+city: Boston
+country: US
+industries:
+  - Generative AI
+  - Robotic Process Automation
+  - SaaS
+  - AI
+  - AI Assistant
+market_industries:
+  primary: AI
+  secondary: null
+  segment:
+    l1: Enabling AI
+    l2: Build & Orchestrate
+    l3: Browser & Computer-Use Infrastructure
+    confidence: 0.9
+    adjacent: Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration
+    rationale: Bytebot is an open-source container for AI desktop agents providing APIs for mouse movements and desktop automation — infrastructure for developers building computer-use agents.
+tags: null
+links:
+  website: https://www.bytebot.ai/
+  linkedin: https://www.linkedin.com/company/bytebot-ai/
+  twitter: null
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Carl Atupem
+    role: Founder
+    bio: |
+      Founder, CEO at Bytebot
+    twitter: null
+    linkedin: https://www.linkedin.com/in/carl-atupem-94873245/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d1bd41b13aeeacc95fe6ba041fb95af8c8650f0f.jpg
+news: []
+launches:
+  - title: 'Bytebot: The easiest way to get web data'
+    url: https://www.ycombinator.com/launches/LGM-bytebot-the-easiest-way-to-get-web-data
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 24817
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/98cd71fc795fe80387da92b38a105f7c275db52d.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

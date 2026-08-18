@@ -1,0 +1,61 @@
+slug: typewise
+name: Typewise
+website: https://typewise.app
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://typewise.app
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.typewise.app/customers
+    route: /customers
+    file: customers.md
+    status: success
+    images_saved: 0
+  - url: >-
+      https://www.typewise.app/demo-booking?source=https%3A%2F%2Fwww.typewise.app%2F&source_page=https%3A%2F%2Fwww.typewise.app%2Fcustomers&source_label=customers&cta_id=navbar
+    route: /demo-booking
+    file: demo-booking.md
+    status: success
+    images_saved: 0
+  - url: >-
+      https://www.typewise.app/demo-booking?source=https%3A%2F%2Fwww.typewise.app%2Fcustomers&source_page=https%3A%2F%2Fwww.typewise.app%2Fcustomers&source_label=customers&cta_id=CTA+footer
+    route: /demo-booking
+    file: demo-booking.md
+    status: success
+    images_saved: 0
+  - url: >-
+      https://www.typewise.app/demo-booking?source_page=https%3A%2F%2Fwww.typewise.app%2Fcustomers&source_label=customers&cta_id=site-footer-demo&source=https%3A%2F%2Fwww.typewise.app%2Fcustomers
+    route: /demo-booking
+    file: demo-booking.md
+    status: success
+    images_saved: 0
+  - url: https://www.typewise.app/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.typewise.app/assets/homepage/system-orchestration.png
+    file: 01_system-orchestration.png
+  - url: https://www.typewise.app/assets/homepage/natural-language-instructions-1.png
+    file: 02_natural-language-instructions-1.png
+  - url: https://www.typewise.app/assets/homepage/hybrid-intelligence-3.png
+    file: 03_hybrid-intelligence-3.png
+  - url: https://www.typewise.app/assets/shared/backgrounds/dots-bg-hero.svg
+    file: 04_dots-bg-hero.svg
+  - url: https://www.typewise.app/assets/shared/backgrounds/dots-bg-hero.svg
+    file: 05_dots-bg-hero.svg
+  - url: https://www.typewise.app/assets/shared/ui/brack-ch.png
+    file: 06_brack-ch.png
+  - url: https://www.typewise.app/assets/shared/ui/planzer-image.png
+    file: 07_planzer-image.png
+  - url: https://www.typewise.app/assets/shared/ui/stef-main-img.png
+    file: 08_stef-main-img.png

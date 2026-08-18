@@ -1,0 +1,722 @@
+[
+  {
+    "slug": "joberator",
+    "l1": "HR & People Operations",
+    "l2": "Talent Acquisition & Workforce Sourcing",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Sales, Marketing & Revenue Operations > Lead Intelligence & Outbound Engagement",
+    "rationale": "STEM-focused job matching marketplace. Primary function is workforce sourcing/job marketplace."
+  },
+  {
+    "slug": "jopwell",
+    "l1": "HR & People Operations",
+    "l2": "Talent Acquisition & Workforce Sourcing",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Career marketplace for underrepresented communities. Core function is matching job seekers with employers."
+  },
+  {
+    "slug": "kalibrr",
+    "l1": "HR & People Operations",
+    "l2": "Talent Acquisition & Workforce Sourcing",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Southeast Asian job marketplace connecting talent to employers. Clear talent acquisition platform."
+  },
+  {
+    "slug": "kalinda",
+    "l1": "Legal Services & Compliance Technology",
+    "l2": "Legal Intelligence & AI-Powered Research",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "AI platform for class action law firms to extract and analyze plaintiff data. Clear fit in legal research."
+  },
+  {
+    "slug": "karumi",
+    "l1": "Sales, Marketing & Revenue Operations",
+    "l2": "Sales Enablement, Demo & Proposal Tools",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "AI demo agent delivering personalized product demos in sales calls. Direct fit in sales enablement."
+  },
+  {
+    "slug": "key-values",
+    "l1": "HR & People Operations",
+    "l2": "Talent Acquisition & Workforce Sourcing",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": null,
+    "rationale": "Job marketplace for developers to find value-aligned teams. Recruitment/job matching platform."
+  },
+  {
+    "slug": "keynua",
+    "l1": "Legal Services & Compliance Technology",
+    "l2": "Corporate & Startup Legal Operations",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "E-signature platform with identity verification for Latin America. Legal operations/contract infrastructure."
+  },
+  {
+    "slug": "kombo",
+    "l1": "HR & People Operations",
+    "l2": "Payroll, HRIS & Global Employment",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Unified API integrating HR, payroll, and recruiting software. Infrastructure layer for HR ecosystem."
+  },
+  {
+    "slug": "laserfocus",
+    "l1": "Sales, Marketing & Revenue Operations",
+    "l2": "CRM, Sales Execution & Pipeline Management",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "Salesforce process optimization for sales teams. CRM workflow and pipeline management tool."
+  },
+  {
+    "slug": "lattice",
+    "l1": "HR & People Operations",
+    "l2": "Employee Performance, Engagement & Development",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "People success platform for performance management and feedback. Enterprise HR for employee development."
+  },
+  {
+    "slug": "lawdingo",
+    "l1": "Legal Services & Compliance Technology",
+    "l2": "Consumer Legal Services & Access to Justice",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Lawyer matching platform for individuals seeking legal services. Consumer-facing legal marketplace."
+  },
+  {
+    "slug": "leanmarket",
+    "l1": "Sales, Marketing & Revenue Operations",
+    "l2": "Digital Advertising & Performance Marketing",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": null,
+    "rationale": "Mobile advertising platform with performance reporting. Digital ad network for mobile placements."
+  },
+  {
+    "slug": "lever",
+    "l1": "HR & People Operations",
+    "l2": "Talent Acquisition & Workforce Sourcing",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Market-leading ATS platform combining applicant tracking with talent CRM. Quintessential talent acquisition."
+  },
+  {
+    "slug": "litmus-hiring",
+    "l1": "HR & People Operations",
+    "l2": "Candidate Assessment & Technical Screening",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Async technical assessment with environment context. Specialized in engineering candidate evaluation."
+  },
+  {
+    "slug": "localon",
+    "l1": "Sales, Marketing & Revenue Operations",
+    "l2": "Marketing Automation & Campaign Management",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": null,
+    "rationale": "CRM tool for small businesses. Local business marketing/CRM for SMBs."
+  },
+  {
+    "slug": "localyze",
+    "l1": "HR & People Operations",
+    "l2": "Payroll, HRIS & Global Employment",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Global mobility platform managing relocation and compliance. International employment/EOR platform."
+  },
+  {
+    "slug": "loop-support",
+    "l1": "HR & People Operations",
+    "l2": "Candidate Assessment & Technical Screening",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "Pre-employment assessments for entry-level support roles. Candidate screening/assessment tool."
+  },
+  {
+    "slug": "mailwarm",
+    "l1": "Sales, Marketing & Revenue Operations",
+    "l2": "Lead Intelligence & Outbound Engagement",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": null,
+    "rationale": "Email deliverability and warmup tool for outbound outreach. Infrastructure for sales outreach."
+  },
+  {
+    "slug": "maintouch",
+    "l1": "Sales, Marketing & Revenue Operations",
+    "l2": "Content Marketing, SEO & Organic Growth",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "SEO and AI search optimization platform. Content marketing and organic search optimization."
+  },
+  {
+    "slug": "malibou",
+    "l1": "HR & People Operations",
+    "l2": "Payroll, HRIS & Global Employment",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "All-in-one payroll and HR platform for French SMBs. Regional payroll and HRIS solution."
+  },
+  {
+    "slug": "manatee",
+    "l1": "Sales, Marketing & Revenue Operations",
+    "l2": "Sales Enablement, Demo & Proposal Tools",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Analytics for interactive demo engagement and conversion. Demo tracking and enablement."
+  },
+  {
+    "slug": "metricwire",
+    "l1": "Sales, Marketing & Revenue Operations",
+    "l2": "Market Research & Consumer Intelligence",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": null,
+    "rationale": "Mobile survey platform for market research. Consumer/market research insights tool."
+  },
+  {
+    "slug": "microeval",
+    "l1": "HR & People Operations",
+    "l2": "Employee Performance, Engagement & Development",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": null,
+    "rationale": "Performance review management platform. HR tool for conducting performance reviews."
+  },
+  {
+    "slug": "modernloop",
+    "l1": "HR & People Operations",
+    "l2": "Talent Acquisition & Workforce Sourcing",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": null,
+    "rationale": "Recruiting operations and candidate experience automation. Recruiting operations tool."
+  },
+  {
+    "slug": "motionlead",
+    "l1": "Sales, Marketing & Revenue Operations",
+    "l2": "Digital Advertising & Performance Marketing",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "Animated interactive mobile ads. Digital advertising for immersive mobile formats."
+  },
+  {
+    "slug": "mth-sense",
+    "l1": "Sales, Marketing & Revenue Operations",
+    "l2": "Digital Advertising & Performance Marketing",
+    "l3": null,
+    "confidence": 0.68,
+    "adjacent": null,
+    "rationale": "Mobile on-device audience profiling and ad-serving. Ad-tech targeting platform."
+  },
+  {
+    "slug": "navattic",
+    "l1": "Sales, Marketing & Revenue Operations",
+    "l2": "Sales Enablement, Demo & Proposal Tools",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Interactive product demo platform for sales teams. Direct fit in sales enablement/demos."
+  },
+  {
+    "slug": "naytev",
+    "l1": "Sales, Marketing & Revenue Operations",
+    "l2": "Marketing Automation & Campaign Management",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "Social media A/B testing and publishing automation. Marketing automation for social content."
+  },
+  {
+    "slug": "nestor",
+    "l1": "HR & People Operations",
+    "l2": "Employee Performance, Engagement & Development",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": null,
+    "rationale": "Skills-based talent management and analytics platform. HR tool for skills identification and deployment."
+  },
+  {
+    "slug": "nugget",
+    "l1": "HR & People Operations",
+    "l2": "Talent Acquisition & Workforce Sourcing",
+    "l3": null,
+    "confidence": 0.55,
+    "adjacent": "Sales, Marketing & Revenue Operations > Lead Intelligence & Outbound Engagement",
+    "rationale": "Inactive company with no description. Classified by default; confidence is low."
+  },
+  {
+    "slug": "olark",
+    "l1": "Sales, Marketing & Revenue Operations",
+    "l2": "CRM, Sales Execution & Pipeline Management",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": null,
+    "rationale": "Live chat software for sales and service. Real-time communication for sales conversations."
+  },
+  {
+    "slug": "omnivirt",
+    "l1": "Sales, Marketing & Revenue Operations",
+    "l2": "Digital Advertising & Performance Marketing",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "360 VR advertising platform for brands and publishers. Digital ad network for VR/360 formats."
+  },
+  {
+    "slug": "onelocal",
+    "l1": "Sales, Marketing & Revenue Operations",
+    "l2": "Marketing Automation & Campaign Management",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": null,
+    "rationale": "CRM and marketing automation for local businesses. Local business marketing platform."
+  },
+  {
+    "slug": "onfolk",
+    "l1": "HR & People Operations",
+    "l2": "Payroll, HRIS & Global Employment",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "UK payroll and HR platform. Regional payroll and HRIS for UK market."
+  },
+  {
+    "slug": "optilly-installmonetizer",
+    "l1": "Sales, Marketing & Revenue Operations",
+    "l2": "Digital Advertising & Performance Marketing",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": null,
+    "rationale": "Facebook ads optimization platform. Ad-tech optimization tool (inactive)."
+  },
+  {
+    "slug": "optimizely",
+    "l1": "Sales, Marketing & Revenue Operations",
+    "l2": "Marketing Automation & Campaign Management",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Sales, Marketing & Revenue Operations > Digital Advertising & Performance Marketing",
+    "rationale": "All-in-one marketing operating system. Marketing automation with composable architecture."
+  },
+  {
+    "slug": "origami-2",
+    "l1": "Sales, Marketing & Revenue Operations",
+    "l2": "Lead Intelligence & Outbound Engagement",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "AI-powered lead finding and enrichment. Top-of-funnel prospecting platform."
+  },
+  {
+    "slug": "outtalent",
+    "l1": "HR & People Operations",
+    "l2": "Talent Acquisition & Workforce Sourcing",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Global talent marketplace from emerging markets. International talent acquisition."
+  },
+  {
+    "slug": "ownlocal",
+    "l1": "Sales, Marketing & Revenue Operations",
+    "l2": "Marketing Automation & Campaign Management",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": null,
+    "rationale": "Marketing automation for local media companies. Local business marketing platform."
+  },
+  {
+    "slug": "panadata",
+    "l1": "Business Finance & Back-Office Operations",
+    "l2": "Business Due Diligence & Verification Services",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Corporate background checks using public records. Business due diligence platform."
+  },
+  {
+    "slug": "partnered",
+    "l1": "Sales, Marketing & Revenue Operations",
+    "l2": "Lead Intelligence & Outbound Engagement",
+    "l3": null,
+    "confidence": 0.60,
+    "adjacent": null,
+    "rationale": "Business development automation platform. B2B partnership/business development platform."
+  },
+  {
+    "slug": "pathrise",
+    "l1": "HR & People Operations",
+    "l2": "Talent Acquisition & Workforce Sourcing",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": null,
+    "rationale": "Career coaching and job search automation for job seekers. Consumer-facing but job-seeker focused."
+  },
+  {
+    "slug": "peoplecq",
+    "l1": "HR & People Operations",
+    "l2": "Payroll, HRIS & Global Employment",
+    "l3": null,
+    "confidence": 0.68,
+    "adjacent": "Business Finance & Back-Office Operations > Business Due Diligence & Verification Services",
+    "rationale": "Wage advance/financial wellness for employees. Payroll-adjacent employee financial service."
+  },
+  {
+    "slug": "permutive",
+    "l1": "Sales, Marketing & Revenue Operations",
+    "l2": "Digital Advertising & Performance Marketing",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "Privacy-safe data infrastructure for advertising. Ad-tech infrastructure for targeting."
+  },
+  {
+    "slug": "petasales",
+    "l1": "Sales, Marketing & Revenue Operations",
+    "l2": "Lead Intelligence & Outbound Engagement",
+    "l3": null,
+    "confidence": 0.55,
+    "adjacent": null,
+    "rationale": "Inactive company with no description. Classified by default; confidence is low."
+  },
+  {
+    "slug": "phonesys",
+    "l1": "Sales, Marketing & Revenue Operations",
+    "l2": "CRM, Sales Execution & Pipeline Management",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": null,
+    "rationale": "Phone system for sales teams. Sales communication infrastructure."
+  },
+  {
+    "slug": "plai",
+    "l1": "Sales, Marketing & Revenue Operations",
+    "l2": "Digital Advertising & Performance Marketing",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "AI-powered ad creation and optimization. Performance marketing optimization tool."
+  },
+  {
+    "slug": "plane",
+    "l1": "HR & People Operations",
+    "l2": "Payroll, HRIS & Global Employment",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "All-in-one payroll and compliance platform for global teams. Modern payroll infrastructure."
+  },
+  {
+    "slug": "pollground",
+    "l1": "Sales, Marketing & Revenue Operations",
+    "l2": "Market Research & Consumer Intelligence",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": null,
+    "rationale": "Online polls and surveys platform. Crowdsourced research/polling tool."
+  },
+  {
+    "slug": "poppy",
+    "l1": "HR & People Operations",
+    "l2": "Talent Acquisition & Workforce Sourcing",
+    "l3": null,
+    "confidence": 0.50,
+    "adjacent": null,
+    "rationale": "Childcare marketplace platform. Workforce-adjacent services marketplace (boundary case)."
+  },
+  {
+    "slug": "popular-pays",
+    "l1": "Sales, Marketing & Revenue Operations",
+    "l2": "Digital Advertising & Performance Marketing",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Influencer collaboration and content management. UGC and influencer marketing platform."
+  },
+  {
+    "slug": "positional",
+    "l1": "Sales, Marketing & Revenue Operations",
+    "l2": "Content Marketing, SEO & Organic Growth",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Content marketing and SEO optimization platform. SEO and content strategy tool."
+  },
+  {
+    "slug": "powerus",
+    "l1": "HR & People Operations",
+    "l2": "Talent Acquisition & Workforce Sourcing",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "Job marketplace for skilled blue-collar workers. Blue-collar talent marketplace."
+  },
+  {
+    "slug": "prompt",
+    "l1": "HR & People Operations",
+    "l2": "Employee Performance, Engagement & Development",
+    "l3": null,
+    "confidence": 0.55,
+    "adjacent": null,
+    "rationale": "Inactive company helping professionals manage relationships. Vague; classified in HR engagement."
+  },
+  {
+    "slug": "pulley",
+    "l1": "Legal Services & Compliance Technology",
+    "l2": "Corporate & Startup Legal Operations",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "HR & People Operations > Compensation Planning & Workforce Intelligence",
+    "rationale": "Cap table and equity management platform for founders. Startup legal/operational infrastructure."
+  },
+  {
+    "slug": "py",
+    "l1": "HR & People Operations",
+    "l2": "Candidate Assessment & Technical Screening",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "Skills assessment and evaluation platform for hiring. Candidate assessment for tech hiring."
+  },
+  {
+    "slug": "quickcard",
+    "l1": "Sales, Marketing & Revenue Operations",
+    "l2": "Sales Enablement, Demo & Proposal Tools",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": null,
+    "rationale": "Personalized sales documents and materials. Sales enablement for dynamic proposals."
+  },
+  {
+    "slug": "relate",
+    "l1": "Sales, Marketing & Revenue Operations",
+    "l2": "CRM, Sales Execution & Pipeline Management",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "All-in-one CRM for B2B sales and marketing teams. Sales execution and pipeline management."
+  },
+  {
+    "slug": "resquared",
+    "l1": "Sales, Marketing & Revenue Operations",
+    "l2": "Marketing Automation & Campaign Management",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Sales, Marketing & Revenue Operations > Lead Intelligence & Outbound Engagement",
+    "rationale": "Marketing automation for local business outreach. Local business marketing automation."
+  },
+  {
+    "slug": "rethoric",
+    "l1": "Sales, Marketing & Revenue Operations",
+    "l2": "Content Marketing, SEO & Organic Growth",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "LinkedIn content strategy and scheduling service. Brand content management."
+  },
+  {
+    "slug": "rift",
+    "l1": "Sales, Marketing & Revenue Operations",
+    "l2": "Lead Intelligence & Outbound Engagement",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Sales, Marketing & Revenue Operations > CRM, Sales Execution & Pipeline Management",
+    "rationale": "B2B lead routing, qualification, and scheduling. Lead capture and routing."
+  },
+  {
+    "slug": "rippling",
+    "l1": "HR & People Operations",
+    "l2": "Payroll, HRIS & Global Employment",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": "Business Finance & Back-Office Operations > Accounting, Procurement & Financial Administration",
+    "rationale": "All-in-one HR, payroll, IT, and finance platform. Comprehensive payroll and HRIS."
+  },
+  {
+    "slug": "robohr",
+    "l1": "HR & People Operations",
+    "l2": "Payroll, HRIS & Global Employment",
+    "l3": null,
+    "confidence": 0.55,
+    "adjacent": null,
+    "rationale": "Inactive company with no description. Classified by name; confidence is low."
+  },
+  {
+    "slug": "roger",
+    "l1": "Legal Services & Compliance Technology",
+    "l2": "Corporate & Startup Legal Operations",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Modern e-signature platform for contracts. Fast e-signature for business contracting."
+  },
+  {
+    "slug": "runa",
+    "l1": "HR & People Operations",
+    "l2": "Payroll, HRIS & Global Employment",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Cloud-based payroll and HR platform for Latin America. Regional payroll and HRIS."
+  },
+  {
+    "slug": "saffron",
+    "l1": "HR & People Operations",
+    "l2": "Candidate Assessment & Technical Screening",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "AI-native technical assessment for engineers using AI in coding. Modern engineering screening."
+  },
+  {
+    "slug": "saldor",
+    "l1": "Business Finance & Back-Office Operations",
+    "l2": "Accounting, Procurement & Financial Administration",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "AI-powered procurement and accounts payable platform. Financial back-office automation."
+  },
+  {
+    "slug": "salesform",
+    "l1": "Sales, Marketing & Revenue Operations",
+    "l2": "Lead Intelligence & Outbound Engagement",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Sales, Marketing & Revenue Operations > CRM, Sales Execution & Pipeline Management",
+    "rationale": "Lead qualification, routing, and conversion platform. Inbound lead management."
+  },
+  {
+    "slug": "scentbird",
+    "l1": null,
+    "l2": null,
+    "l3": null,
+    "confidence": 0.0,
+    "adjacent": null,
+    "rationale": "Fragrance subscription service. Out of scope; belongs to consumer e-commerce."
+  },
+  {
+    "slug": "shor",
+    "l1": "HR & People Operations",
+    "l2": "Payroll, HRIS & Global Employment",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "International payroll and EOR platform for founders. Global employment service."
+  },
+  {
+    "slug": "simplelegal",
+    "l1": "Legal Services & Compliance Technology",
+    "l2": "Corporate & Startup Legal Operations",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Legal spend, matter, and IP management for in-house counsel. Legal operations software."
+  },
+  {
+    "slug": "slik",
+    "l1": "Sales, Marketing & Revenue Operations",
+    "l2": "Lead Intelligence & Outbound Engagement",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "Email outreach automation for lead generation. Outbound prospecting platform."
+  },
+  {
+    "slug": "snaptalent",
+    "l1": "HR & People Operations",
+    "l2": "Talent Acquisition & Workforce Sourcing",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": null,
+    "rationale": "Distributed job advertisement network for developer listings. Job marketplace platform."
+  },
+  {
+    "slug": "solo",
+    "l1": "Legal Services & Compliance Technology",
+    "l2": "Consumer Legal Services & Access to Justice",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Platform helping consumers resolve debt and legal documents. Consumer legal services."
+  },
+  {
+    "slug": "spire-law",
+    "l1": "Legal Services & Compliance Technology",
+    "l2": "Corporate & Startup Legal Operations",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": null,
+    "rationale": "Tech-enabled business and employment litigation law firm. Professional services law firm."
+  },
+  {
+    "slug": "stacklead",
+    "l1": "Sales, Marketing & Revenue Operations",
+    "l2": "Lead Intelligence & Outbound Engagement",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": null,
+    "rationale": "Lead research and enrichment service. Lead intelligence platform for sales."
+  },
+  {
+    "slug": "stafbook",
+    "l1": "HR & People Operations",
+    "l2": "Payroll, HRIS & Global Employment",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "HR and expense management platform for Southeast Asian SMEs. Regional HRIS solution."
+  },
+  {
+    "slug": "strongintro",
+    "l1": "HR & People Operations",
+    "l2": "Talent Acquisition & Workforce Sourcing",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": null,
+    "rationale": "Employee referral and recruiting tool. Talent sourcing via employee networks."
+  },
+  {
+    "slug": "supersend",
+    "l1": "Sales, Marketing & Revenue Operations",
+    "l2": "Lead Intelligence & Outbound Engagement",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Multi-channel outreach automation platform. Outbound engagement prospecting."
+  },
+  {
+    "slug": "syncro",
+    "l1": "HR & People Operations",
+    "l2": "Employee Performance, Engagement & Development",
+    "l3": null,
+    "confidence": 0.60,
+    "adjacent": null,
+    "rationale": "Internal communications and culture intelligence platform. Workplace culture tool."
+  }
+]

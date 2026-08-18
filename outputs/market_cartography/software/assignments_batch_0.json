@@ -1,0 +1,722 @@
+[
+  {
+    "slug": "3dot",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.50,
+    "adjacent": "Developer Platform & Infrastructure > Build, Test & Developer Experience",
+    "rationale": "3dot describes itself as a think-tank that develops ideas, products and services using newest technologies for partner companies, which most closely maps to knowledge-work and productivity consulting. Insufficient public description to assign with high confidence."
+  },
+  {
+    "slug": "42",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Hospitality, Food & Retail Operations",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Data Analytics & Intelligence Software > Business Intelligence & Self-Service Analytics",
+    "rationale": "42 is an analytics stack explicitly built for DTC/wholesale brands and omnichannel retailers with built-in retail-native metrics (stores, eCommerce, wholesale, buyer/supplier meetings). The product is domain-native to retail rather than general-purpose BI."
+  },
+  {
+    "slug": "abbot",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Customer Support, Success & Onboarding",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Business Operations & Productivity Software > Collaboration, Productivity & Knowledge Management",
+    "rationale": "Abbot explicitly helps customer-facing teams monitor responsiveness, summarize customer conversations, and suggest next steps in Slack — core customer success functionality. It competes directly with customer success management tools."
+  },
+  {
+    "slug": "accessowl",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Security, Identity & Access Infrastructure",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Business Operations & Productivity Software > HR, People Operations & Workforce Management",
+    "rationale": "AccessOwl automates SaaS account provisioning and permissioning for IT teams and SOC2 compliance, which is squarely identity and access management infrastructure sold to IT/security buyers."
+  },
+  {
+    "slug": "accord",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Sales Enablement, Coaching & Revenue Intelligence",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Revenue & Customer Engagement Software > CRM, Sales Intelligence & Deal Execution",
+    "rationale": "Accord is a revenue excellence platform that converts top-seller behaviors into playbooks for reps, automates account research, and builds CFO-proof business cases — core sales enablement and revenue operations functionality."
+  },
+  {
+    "slug": "actiondesk",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Business Intelligence & Self-Service Analytics",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Business Operations & Productivity Software > No-Code, Low-Code & Internal Tools Platforms",
+    "rationale": "Actiondesk positions as 'as easy as a spreadsheet, as powerful as a BI tool' for accessing live data in one place — a self-service analytics product for business users requiring no SQL depth."
+  },
+  {
+    "slug": "acunote",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.50,
+    "adjacent": "Developer Platform & Infrastructure > Build, Test & Developer Experience",
+    "rationale": "Acunote has no public description; the name suggests note-taking or project tracking productivity software. Classified based on the company name and general software context with low confidence."
+  },
+  {
+    "slug": "adgrok",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Marketing Automation, Email & Growth",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "AdGrok automates keyword selection and bidding on Google AdWords for business owners — a clear search engine marketing (SEM) automation tool used by marketers to drive paid acquisition."
+  },
+  {
+    "slug": "aerofs",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Developer Platform & Infrastructure > Security, Identity & Access Infrastructure",
+    "rationale": "AeroFS is an enterprise file sync and share solution with Dropbox-like UX that deploys on the customer's own infrastructure, targeting enterprise collaboration with strong security requirements."
+  },
+  {
+    "slug": "aerotime",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Aerotime is a modern calendar for priority management, goal setting, time blocking, and reducing meeting fragmentation — squarely a knowledge-worker productivity and collaboration tool."
+  },
+  {
+    "slug": "afternoon-co",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Finance, Accounting & Procurement Software",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Afternoon.co provides AI-powered managed bookkeeping, tax, and compliance for ecommerce brands and startups, integrating with sales and inventory systems — a clear finance and accounting automation product."
+  },
+  {
+    "slug": "agency-tool-company",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Cloud, Hosting & Deployment Infrastructure",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Developer Platform & Infrastructure > Build, Test & Developer Experience",
+    "rationale": "Agency Tool Company ships deployment tooling and CI-as-a-service for robotics companies, solving the specific problem of getting software updates to field-deployed robots efficiently — fundamentally a deployment infrastructure product."
+  },
+  {
+    "slug": "ahazou",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Marketing Automation, Email & Growth",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Vertical & Industry-Specific Software > Hospitality, Food & Retail Operations",
+    "rationale": "Ahazou is an all-in-one platform for local businesses in Latam to connect online with customers, promote their brand, build reputation, and sell — primarily a marketing and growth tool for local businesses."
+  },
+  {
+    "slug": "airpair",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Business Operations & Productivity Software > Collaboration, Productivity & Knowledge Management",
+    "rationale": "AirPair connects developers with on-demand software experts via video chat to accelerate software development, targeting engineering teams directly as a developer productivity service."
+  },
+  {
+    "slug": "airshared",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.50,
+    "adjacent": null,
+    "rationale": "Airshared has no description and minimal public information; tagged as SaaS and linked to a site called getcycle.com. Defaulted to collaboration/productivity as the broadest software bucket with very low confidence."
+  },
+  {
+    "slug": "alana",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "HR, People Operations & Workforce Management",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": "Vertical & Industry-Specific Software > Hospitality, Food & Retail Operations",
+    "rationale": "Alana is an HR-focused ERP for retail, manufacturing, and hospitality companies in LATAM, with modules for shift planning, check-in/out, performance management, and career planning — core HR and workforce management."
+  },
+  {
+    "slug": "alex",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Alex is an AI coding assistant sidebar for Xcode, directly analogous to Cursor but for iOS/macOS development — a developer productivity tool in the IDE category."
+  },
+  {
+    "slug": "algolia",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "APIs, Integration & Communication Infrastructure",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": "Developer Platform & Infrastructure > Databases, Storage & Data Engineering Infrastructure",
+    "rationale": "Algolia is a hosted search and discovery API for developers across e-commerce, media, and SaaS — a developer-facing infrastructure primitive where the output is reliable, fast search capability."
+  },
+  {
+    "slug": "algoviral",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Marketing Automation, Email & Growth",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "AlgoViral runs the entire social content and growth loop for startups — creating, publishing, and managing organic content at scale and turning winners into ads — a marketing automation and growth service."
+  },
+  {
+    "slug": "alpaca",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Fintech & Financial Services Infrastructure",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": "Developer Platform & Infrastructure > APIs, Integration & Communication Infrastructure",
+    "rationale": "Alpaca is a licensed financial services company providing API infrastructure for stock and crypto brokerage, requiring financial licensing and operating in a domain defined by financial regulation — clearly fintech-native infrastructure."
+  },
+  {
+    "slug": "alterya",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Fintech & Financial Services Infrastructure",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Developer Platform & Infrastructure > Security, Identity & Access Infrastructure",
+    "rationale": "Alterya prevents APP fraud for financial institutions, fintechs, and crypto providers by detecting scams; while it is security software, its buyers and regulatory context are exclusively financial services, making it fintech-native."
+  },
+  {
+    "slug": "amberbox-gunshot-detection",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Government, Nonprofit & Social Impact",
+    "l3": null,
+    "confidence": 0.60,
+    "adjacent": "Vertical & Industry-Specific Software > Real Estate, Construction & Field Operations",
+    "rationale": "AmberBox is an indoor gunshot detection system that informs law enforcement and first responders; it serves public safety and emergency response use cases that straddle government/civic and physical security verticals."
+  },
+  {
+    "slug": "ambition",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Sales Enablement, Coaching & Revenue Intelligence",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Ambition provides coaching and gamification tools powered by sales activity data to motivate employees, empower managers as coaches, and help sales teams hit quota — a textbook sales enablement and coaching product."
+  },
+  {
+    "slug": "amiato",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Data Quality, Governance & Pipeline Operations",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Developer Platform & Infrastructure > Databases, Storage & Data Engineering Infrastructure",
+    "rationale": "Amiato bridges unstructured NoSQL data to structured BI tools in real-time with zero setup — an operational data pipeline product that enables analytics on previously inaccessible data."
+  },
+  {
+    "slug": "amplitude",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Product & Digital Analytics",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": "Data Analytics & Intelligence Software > Marketing, Revenue & Attribution Analytics",
+    "rationale": "Amplitude pioneered digital analytics and product analytics, with product analytics, experiment, CDP, and session replay all centered on understanding user behavior in digital products — the canonical product analytics platform."
+  },
+  {
+    "slug": "anasen",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Business Intelligence & Self-Service Analytics",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Anasen explicitly makes data analysis easy and accessible to non-technical business users — a self-service analytics product whose primary value is lowering the barrier to data exploration."
+  },
+  {
+    "slug": "anjuna",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Security, Identity & Access Infrastructure",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Anjuna provides hardware-grade application and data protection using secure enclaves, enabling IT teams to lift-and-shift applications into encrypted environments — infrastructure-level security primitives for engineers and security teams."
+  },
+  {
+    "slug": "answerly",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Marketing Automation, Email & Growth",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": "Revenue & Customer Engagement Software > Customer Support, Success & Onboarding",
+    "rationale": "Answerly (InboxQ) helps businesses find and answer questions from potential customers on social media, supporting brand engagement and lead nurturing — primarily a growth and marketing tool."
+  },
+  {
+    "slug": "answerthis",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Scientific, Media & Specialized Domain Software",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "AnswerThis is a scientific discovery platform used by 200,000+ researchers for literature review, paper search, and research gap analysis — a specialized professional tool native to the academic research workflow."
+  },
+  {
+    "slug": "anyvite",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Events, Community & Lifecycle Engagement",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Business Operations & Productivity Software > Collaboration, Productivity & Knowledge Management",
+    "rationale": "Anyvite is an event invitation creation and group organization platform covering the full event lifecycle — a classic event management and engagement tool."
+  },
+  {
+    "slug": "apollo",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "APIs, Integration & Communication Infrastructure",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": "Developer Platform & Infrastructure > Build, Test & Developer Experience",
+    "rationale": "Apollo GraphQL provides open-source and commercial GraphQL client, server, and gateway technologies downloaded 17M+ times/month, used by Fortune 500 companies — a developer API infrastructure platform."
+  },
+  {
+    "slug": "apoxy",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Cloud, Hosting & Deployment Infrastructure",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": "Developer Platform & Infrastructure > Security, Identity & Access Infrastructure",
+    "rationale": "Apoxy is a programmable edge platform that simplifies connectivity, security, and custom logic deployment for distributed applications across Kubernetes and other platforms — cloud networking and deployment infrastructure."
+  },
+  {
+    "slug": "apozy",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Security, Identity & Access Infrastructure",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Apozy is a browser defense platform that sandboxes malicious websites in real-time using Native Browser Isolation technology, protecting employees from phishing and malware — security infrastructure deployed to engineering/IT teams."
+  },
+  {
+    "slug": "appcanary",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Security, Identity & Access Infrastructure",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": "Developer Platform & Infrastructure > Observability, Reliability & DevOps Operations",
+    "rationale": "Appcanary monitors app server dependencies for known vulnerabilities and notifies teams when updates are needed — a developer-facing security tool for dependency and vulnerability management."
+  },
+  {
+    "slug": "appcubator",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "No-Code, Low-Code & Internal Tools Platforms",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Developer Platform & Infrastructure > Build, Test & Developer Experience",
+    "rationale": "Appcubator lets users create web applications with drag-and-drop without learning to code — a no-code web application builder positioned for non-developers."
+  },
+  {
+    "slug": "appharbor",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Cloud, Hosting & Deployment Infrastructure",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": "Developer Platform & Infrastructure > Build, Test & Developer Experience",
+    "rationale": "AppHarbor is a .NET PaaS that builds, tests, and deploys code on a scalable cloud platform from Git pushes — a cloud deployment and hosting infrastructure product for developers."
+  },
+  {
+    "slug": "appjet",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Business Operations & Productivity Software > No-Code, Low-Code & Internal Tools Platforms",
+    "rationale": "AppJet is an online programming tool for building simple web apps using JavaScript on both client and server — a developer tool in the IDE/platform space, though with some no-code overlap."
+  },
+  {
+    "slug": "apptimize",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Product & Digital Analytics",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Developer Platform & Infrastructure > Build, Test & Developer Experience",
+    "rationale": "Apptimize provides A/B testing, instant updates, and personalized staged rollouts for native iOS/Android apps — a product analytics and experimentation platform for mobile product teams."
+  },
+  {
+    "slug": "aptible",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Cloud, Hosting & Deployment Infrastructure",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": "Developer Platform & Infrastructure > Security, Identity & Access Infrastructure",
+    "rationale": "Aptible is a secure, compliant PaaS that removes the need for developers to manage infrastructure on AWS/GCP/Azure — a cloud hosting and deployment platform with strong compliance features."
+  },
+  {
+    "slug": "aravolta",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Observability, Reliability & DevOps Operations",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Aravolta provides a single-pane-of-glass monitoring and control software for data centers, tracking uptime, PUE, energy metering, and resource utilization — observability and operations tooling for data center infrastructure."
+  },
+  {
+    "slug": "archbee",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Archbee builds knowledge portals that are easy to navigate, search, share, and contribute to — a documentation and knowledge management platform for teams."
+  },
+  {
+    "slug": "archon",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Legal, Compliance & Document Automation",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Vertical & Industry-Specific Software > Government, Nonprofit & Social Impact",
+    "rationale": "Archon helps software companies navigate and accelerate FedRAMP federal compliance certification from 16 to 6 months — a regulatory compliance and certification service that fits legal/compliance automation."
+  },
+  {
+    "slug": "arengu",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Security, Identity & Access Infrastructure",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Revenue & Customer Engagement Software > Customer Support, Success & Onboarding",
+    "rationale": "Arengu helps developers build frictionless signup and authentication flows that boost conversion rates — primarily a developer-facing identity and authentication infrastructure tool for building user onboarding."
+  },
+  {
+    "slug": "args",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Args describes itself as 'A better GitHub' — a source code collaboration and review platform directly in the developer experience category."
+  },
+  {
+    "slug": "armory",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": "Developer Platform & Infrastructure > Cloud, Hosting & Deployment Infrastructure",
+    "rationale": "Armory provides continuous deployment solutions that let teams safely and confidently deploy every application — a CD platform in the developer experience and CI/CD tooling space."
+  },
+  {
+    "slug": "arpio",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Observability, Reliability & DevOps Operations",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": "Developer Platform & Infrastructure > Cloud, Hosting & Deployment Infrastructure",
+    "rationale": "Arpio is a SaaS that eliminates downtime for AWS applications by enabling rapid recovery from any outage — a reliability and disaster recovery tool for DevOps/SRE teams."
+  },
+  {
+    "slug": "arroyo",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Databases, Storage & Data Engineering Infrastructure",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Arroyo is a serverless stream processing platform built on an open-source streaming engine that transforms Kafka streams using SQL — data engineering infrastructure for real-time stream processing."
+  },
+  {
+    "slug": "artie",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Databases, Storage & Data Engineering Infrastructure",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": "Data Analytics & Intelligence Software > Data Quality, Governance & Pipeline Operations",
+    "rationale": "Artie streams data from production databases to data warehouses in real-time using CDC (change data capture) — a data engineering infrastructure product for keeping warehouses synchronized."
+  },
+  {
+    "slug": "asayer",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Product & Digital Analytics",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": "Developer Platform & Infrastructure > Observability, Reliability & DevOps Operations",
+    "rationale": "OpenReplay (formerly Asayer) is an open-source session replay tool that competes with FullStory and LogRocket — a product analytics and user behavior recording tool for product teams."
+  },
+  {
+    "slug": "aspect",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Business Operations & Productivity Software > No-Code, Low-Code & Internal Tools Platforms",
+    "rationale": "Aspect is a tool for building and publishing user interfaces quickly — a developer-facing UI building tool in the developer experience space."
+  },
+  {
+    "slug": "asterlab",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Scientific, Media & Specialized Domain Software",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Aster is an autonomous research lab using thousands of AI research agents to automate open-ended scientific research — a specialized platform for scientific R&D workflows."
+  },
+  {
+    "slug": "atlas-2",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Customer Support, Success & Onboarding",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": "Developer Platform & Infrastructure > Observability, Reliability & DevOps Operations",
+    "rationale": "Atlas is an all-in-one customer support platform explicitly positioned as a Zendesk/Intercom replacement with session recording, bug tracking, and omnichannel support — clearly customer support and success software."
+  },
+  {
+    "slug": "atomized",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Cloud, Hosting & Deployment Infrastructure",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Atomized connects GitHub repos to AWS accounts and automatically deploys and manages cloud infrastructure on behalf of developers — a cloud deployment and infrastructure management platform."
+  },
+  {
+    "slug": "attune",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Attune builds blazingly fast build tools requiring zero migration effort, targeting the compile/build bottleneck in developer velocity — a direct build acceleration product in the SDLC tooling space."
+  },
+  {
+    "slug": "audiobeta",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Scientific, Media & Specialized Domain Software",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": "Revenue & Customer Engagement Software > Events, Community & Lifecycle Engagement",
+    "rationale": "AudioBeta develops web applications helping bands communicate with fans and plan tours — a niche media/entertainment vertical tool for musicians, though it has overlap with community/events platforms."
+  },
+  {
+    "slug": "aurorin-cad",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Scientific, Media & Specialized Domain Software",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": "Developer Platform & Infrastructure > Build, Test & Developer Experience",
+    "rationale": "Aurorin CAD is an AI-native CAD software built from scratch for mechanical engineers, modernizing a specialized professional workflow that is domain-native to engineering and manufacturing."
+  },
+  {
+    "slug": "authy",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Security, Identity & Access Infrastructure",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Authy is a Two-Factor Authentication platform used by 11,000+ websites — a classic security infrastructure primitive sold to developers and security teams to replace passwords."
+  },
+  {
+    "slug": "automate-ads",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Marketing Automation, Email & Growth",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Automate Ads automates, optimizes, and unifies digital advertising campaigns — squarely a marketing automation and advertising optimization tool."
+  },
+  {
+    "slug": "autostep",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "No-Code, Low-Code & Internal Tools Platforms",
+    "l3": null,
+    "confidence": 0.68,
+    "adjacent": "Business Operations & Productivity Software > Collaboration, Productivity & Knowledge Management",
+    "rationale": "Autostep maps company workflows, finds bottlenecks, and fixes them by building agents inside existing tools — a process intelligence and workflow automation platform for business operations."
+  },
+  {
+    "slug": "avenue",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Business Intelligence & Self-Service Analytics",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Developer Platform & Infrastructure > Observability, Reliability & DevOps Operations",
+    "rationale": "Avenue lets business/operations teams set up set-and-forget data alerts from databases and warehouses, described as 'Datadog/PagerDuty for operations teams' — primarily a data alerting and monitoring tool for business users."
+  },
+  {
+    "slug": "aviator",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Aviator automates merge workflows and keeps builds healthy, used by Slack, Square, Figma and others — a developer productivity tool focused on the CI/CD and code review workflow."
+  },
+  {
+    "slug": "avo",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Data Quality, Governance & Pipeline Operations",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Data Analytics & Intelligence Software > Product & Digital Analytics",
+    "rationale": "Avo fixes data quality in product analytics by managing tracking plans, keeping schemas in sync, and monitoring analytics implementations for IKEA, Wolt, and others — data quality and governance tooling for analytics pipelines."
+  },
+  {
+    "slug": "axolo",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Axolo integrates with Slack to deliver real-time code review notifications and streamline PR discussions — a developer experience tool specifically for the code review workflow."
+  },
+  {
+    "slug": "backtype",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Marketing, Revenue & Attribution Analytics",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": "Data Analytics & Intelligence Software > Business Intelligence & Self-Service Analytics",
+    "rationale": "BackType was an analytics company acquired by Twitter in 2011; the company name and Twitter acquirer suggest social media analytics or marketing measurement, though minimal description is available."
+  },
+  {
+    "slug": "banner",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Real Estate, Construction & Field Operations",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Banner is explicitly an operating system for real estate teams — managing communications, workflows, spreadsheets, and file-sharing from acquisition to disposition — domain-native real estate operations software."
+  },
+  {
+    "slug": "bannerman",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Real Estate, Construction & Field Operations",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": "Business Operations & Productivity Software > HR, People Operations & Workforce Management",
+    "rationale": "Bannerman helps businesses hire and manage security guard services with scheduling, attendance, and incident reporting — a field operations and workforce management platform for the physical security industry."
+  },
+  {
+    "slug": "bayes",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Business Intelligence & Self-Service Analytics",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Bayes was a data visualization and exploration tool (acquired by Airtable in 2021) — a self-service analytics and BI product as confirmed by the Data Visualization industry tag in the YAML."
+  },
+  {
+    "slug": "beau",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Customer Support, Success & Onboarding",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Business Operations & Productivity Software > No-Code, Low-Code & Internal Tools Platforms",
+    "rationale": "Beau helps build and automate customer-facing processes — collecting forms, accepting payments, requesting details, and approving steps — primarily a customer workflow and onboarding tool."
+  },
+  {
+    "slug": "belvo",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Fintech & Financial Services Infrastructure",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": "Developer Platform & Infrastructure > APIs, Integration & Communication Infrastructure",
+    "rationale": "Belvo is an open finance API platform for Latam explicitly described as 'Plaid for Latam', enabling companies to access end-users' financial information — financial services infrastructure requiring financial data access agreements."
+  },
+  {
+    "slug": "bento",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Customer Support, Success & Onboarding",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Bento empowers B2B SaaS companies to deliver in-product onboarding 10x faster — onboarding guides, progress tracking, and co-worker collaboration features are classic customer onboarding and activation software."
+  },
+  {
+    "slug": "berbix",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Security, Identity & Access Infrastructure",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": "Vertical & Industry-Specific Software > Fintech & Financial Services Infrastructure",
+    "rationale": "Berbix provides ID verification and proprietary fraud detection APIs to online platforms — a security infrastructure primitive for identity verification sold to engineering and trust-and-safety teams."
+  },
+  {
+    "slug": "better-auth",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Security, Identity & Access Infrastructure",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Better Auth is an authentication framework for TypeScript that lets developers implement everything from simple to enterprise-grade auth flows directly on their own database — a clear authentication infrastructure primitive."
+  },
+  {
+    "slug": "bewell-digital",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Healthcare, Life Sciences & Regulated Industries",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "BeWell Digital is building the operating system for diagnosis, targeting radiology workflows and the 4 billion scans generated annually — a clinical workflow platform native to the healthcare and medical imaging domain."
+  },
+  {
+    "slug": "billforward",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Finance, Accounting & Procurement Software",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Revenue & Customer Engagement Software > CRM, Sales Intelligence & Deal Execution",
+    "rationale": "BillForward is a subscription billing and rate plan management platform for recurring-payment businesses — a finance and billing automation product that handles invoicing and revenue analysis."
+  },
+  {
+    "slug": "binary-thumb",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.45,
+    "adjacent": null,
+    "rationale": "Binary Thumb (Grid) has no description or meaningful metadata; the name 'Grid' suggests a spreadsheet or data grid tool which would fit collaboration/productivity, but confidence is very low."
+  },
+  {
+    "slug": "biorender",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Scientific, Media & Specialized Domain Software",
+    "l3": null,
+    "confidence": 0.97,
+    "adjacent": null,
+    "rationale": "BioRender is the world's first tool for scientists to create professional scientific figures and visuals, explicitly described as 'Figma/Canva for scientists' — a specialized creative tool native to the scientific research domain."
+  },
+  {
+    "slug": "birdie",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "CRM, Sales Intelligence & Deal Execution",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Revenue & Customer Engagement Software > Sales Enablement, Coaching & Revenue Intelligence",
+    "rationale": "Birdie connects LinkedIn to CRM to automate and track LinkedIn outreach with activity analytics and workflow automation for sales reps — a sales intelligence and outreach tool for account executives."
+  },
+  {
+    "slug": "bitmovin",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Scientific, Media & Specialized Domain Software",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Developer Platform & Infrastructure > APIs, Integration & Communication Infrastructure",
+    "rationale": "Bitmovin provides video encoding and streaming player APIs specifically for OTT providers — specialized media infrastructure that is domain-native to video/OTT production workflows rather than general-purpose developer APIs."
+  },
+  {
+    "slug": "bitnami",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Cloud, Hosting & Deployment Infrastructure",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": "Developer Platform & Infrastructure > Build, Test & Developer Experience",
+    "rationale": "Bitnami packages and deploys server applications across cloud platforms, reducing the barrier to deploying 120+ ready-to-run applications — a cloud application packaging and deployment infrastructure product."
+  },
+  {
+    "slug": "bitrise",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Bitrise is a hosted CI/CD platform specifically for mobile app development that automates building, testing, and deployment — a canonical mobile developer CI/CD tool in the developer experience category."
+  }
+]

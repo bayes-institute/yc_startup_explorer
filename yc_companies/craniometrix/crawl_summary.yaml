@@ -1,0 +1,33 @@
+slug: craniometrix
+name: Craniometrix
+website: https://craniometrix.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://craniometrix.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+images:
+  - url: https://www.craniometrix.com/assets/img/practices/center-for-neurosciences.svg
+    file: 01_center-for-neurosciences.svg
+  - url: https://www.craniometrix.com/assets/img/practices/center-for-neurosciences.svg
+    file: 02_center-for-neurosciences.svg
+  - url: https://www.craniometrix.com/assets/img/practices/center-for-neurosciences.svg
+    file: 03_center-for-neurosciences.svg
+  - url: https://www.craniometrix.com/assets/img/practices/center-for-neurosciences.svg
+    file: 04_center-for-neurosciences.svg
+  - url: https://www.craniometrix.com/assets/img/practices/memory-treatment-centers.svg
+    file: 05_memory-treatment-centers.svg
+  - url: https://www.craniometrix.com/assets/img/practices/memory-treatment-centers.svg
+    file: 06_memory-treatment-centers.svg
+  - url: https://www.craniometrix.com/assets/img/practices/memory-treatment-centers.svg
+    file: 07_memory-treatment-centers.svg
+  - url: https://www.craniometrix.com/assets/img/practices/memory-treatment-centers.svg
+    file: 08_memory-treatment-centers.svg

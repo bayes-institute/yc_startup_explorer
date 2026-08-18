@@ -1,0 +1,37 @@
+slug: exin-therapeutics
+name: Exin Therapeutics
+website: https://www.exintherapeutics.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.exintherapeutics.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.exintherapeutics.com/science
+    route: /science
+    file: science.md
+    status: success
+    images_saved: 0
+  - url: https://www.exintherapeutics.com/team
+    route: /team
+    file: team.md
+    status: success
+    images_saved: 0
+  - url: https://www.exintherapeutics.com/news
+    route: /news
+    file: news.md
+    status: success
+    images_saved: 0
+  - url: https://www.exintherapeutics.com/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+images: []

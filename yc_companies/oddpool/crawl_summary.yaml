@@ -1,0 +1,48 @@
+slug: oddpool
+name: Oddpool
+website: https://www.oddpool.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 3
+skipped: null
+error: null
+pages:
+  - url: https://www.oddpool.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.oddpool.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.oddpool.com/chat
+    route: /chat
+    file: chat.md
+    status: success
+    images_saved: 0
+  - url: https://www.oddpool.com/explore
+    route: /explore
+    file: explore.md
+    status: success
+    images_saved: 3
+  - url: https://www.oddpool.com/polymarket/what-price-will-bitcoin-hit-in-august-2026
+    route: /polymarket/what-price-will-bitcoin-hit-in-august-2026
+    file: polymarket/what-price-will-bitcoin-hit-in-august-2026.md
+    status: success
+    images_saved: 0
+  - url: https://docs.oddpool.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.oddpool.com/oddpool-logo.png
+    file: 01_oddpool-logo.png
+  - url: https://www.oddpool.com/oddpool-logo.png
+    file: 02_oddpool-logo.png
+  - url: https://www.oddpool.com/oddpool-logo.png
+    file: 03_oddpool-logo.png

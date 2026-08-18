@@ -1,0 +1,66 @@
+slug: darsel
+name: Darsel
+website: http://darsel.tech
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://darsel.tech
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.darsel.tech/faqs
+    route: /faqs
+    file: faqs.md
+    status: success
+    images_saved: 0
+  - url: https://www.darsel.tech/cart
+    route: /cart
+    file: cart.md
+    status: success
+    images_saved: 0
+  - url: https://www.darsel.tech/#page
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.darsel.tech/join
+    route: /join
+    file: join.md
+    status: success
+    images_saved: 0
+  - url: https://www.darsel.tech/home
+    route: /home
+    file: home.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://images.squarespace-cdn.com/content/v1/5eb716bf1e54267d65b89b93/1597195531388-U5JODWVT8SOPSLCNLS7B/Triangles+Background.png
+    file: 01_Triangles_Background.png
+  - url: >-
+      https://images.squarespace-cdn.com/content/v1/5eb716bf1e54267d65b89b93/fb5661e0-22fb-4bdd-83b8-507158064957/Darsel+Nigeria+-+101.jpg
+    file: 02_Darsel_Nigeria_-_101.jpg
+  - url: >-
+      https://images.squarespace-cdn.com/content/v1/5eb716bf1e54267d65b89b93/1624981394736-0IDB4VKP9L0OFECPCDN8/4+Mobile+inbox-pana.png
+    file: 03_4_Mobile_inbox-pana.png
+  - url: >-
+      https://images.squarespace-cdn.com/content/v1/5eb716bf1e54267d65b89b93/1624981312805-Y9ASJO53W7YV2W1WKTTL/6+Online+test-pana.png
+    file: 04_6_Online_test-pana.png
+  - url: >-
+      https://images.squarespace-cdn.com/content/v1/5eb716bf1e54267d65b89b93/1624981424232-EY5PI3QBR8WKE8MOIW2Q/5+Sent+Message-pana.png
+    file: 05_5_Sent_Message-pana.png
+  - url: >-
+      https://images.squarespace-cdn.com/content/v1/5eb716bf1e54267d65b89b93/1624979170990-8FSMDQ9D4WX9XRFM53L6/1+Mathematics-pana.png
+    file: 06_1_Mathematics-pana.png
+  - url: >-
+      https://images.squarespace-cdn.com/content/v1/5eb716bf1e54267d65b89b93/1624979203018-74SS0KZHET9PNQ2WT1P5/2+Data+extraction-pana.png
+    file: 07_2_Data_extraction-pana.png
+  - url: >-
+      https://images.squarespace-cdn.com/content/v1/5eb716bf1e54267d65b89b93/1624979239552-NU5NP7DKW31JQYIP7U1H/3+Call+center-pana.png
+    file: 08_3_Call_center-pana.png

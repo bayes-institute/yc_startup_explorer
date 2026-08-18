@@ -1,0 +1,65 @@
+slug: trebol
+name: Trébol
+website: https://gotrebol.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://gotrebol.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.gotrebol.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.gotrebol.com/plataforma-onboarding-digital-empresas
+    route: /plataforma-onboarding-digital-empresas
+    file: plataforma-onboarding-digital-empresas.md
+    status: success
+    images_saved: 0
+  - url: https://www.gotrebol.com/ocr-creditos-hipotecarios
+    route: /ocr-creditos-hipotecarios
+    file: ocr-creditos-hipotecarios.md
+    status: success
+    images_saved: 0
+  - url: https://www.gotrebol.com/ocr-creditos-nomina
+    route: /ocr-creditos-nomina
+    file: ocr-creditos-nomina.md
+    status: success
+    images_saved: 0
+  - url: https://www.gotrebol.com/plataforma-validacion-documentos
+    route: /plataforma-validacion-documentos
+    file: plataforma-validacion-documentos.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://cdn.prod.website-files.com/688cc62acf1029ebaaf58370/69793de01f1590cadef25bcb_46713d40a8fcf999c35f9b39a939ab8a_trebol_logo.png
+    file: 01_69793de01f1590cadef25bcb_46713d40a8f.png
+  - url: >-
+      https://cdn.prod.website-files.com/688cc62acf1029ebaaf58370/69618ddfe5a8d2e3ad4c3906_Onboarding-de-empresas-trebol.gif
+    file: 02_69618ddfe5a8d2e3ad4c3906_Onboarding-.gif
+  - url: >-
+      https://cdn.prod.website-files.com/688cc62acf1029ebaaf58370/69618f039443073106d404d8_Obten-expedientes-correctos-trebol.gif
+    file: 03_69618f039443073106d404d8_Obten-exped.gif
+  - url: >-
+      https://cdn.prod.website-files.com/688cc62acf1029ebaaf58370/69618f039443073106d404d8_Obten-expedientes-correctos-trebol.gif
+    file: 04_69618f039443073106d404d8_Obten-exped.gif
+  - url: >-
+      https://cdn.prod.website-files.com/688cc62acf1029ebaaf58370/69618f53409bdf7eef811115_Valida-contra-fuentes-oficiales-trebol.gif
+    file: 05_69618f53409bdf7eef811115_Valida-cont.gif
+  - url: >-
+      https://cdn.prod.website-files.com/688cc62acf1029ebaaf58370/695f16596f865fae30d6fc9f_%E2%81%A0Clara-cliente-trebol.png
+    file: 06_695f16596f865fae30d6fc9f__E2_81_A0Cl.png
+  - url: >-
+      https://cdn.prod.website-files.com/688cc62acf1029ebaaf58370/695f165914e8e7eba07007be_%E2%81%A0Actinver-cliente-trebol.png
+    file: 07_695f165914e8e7eba07007be__E2_81_A0Ac.png
+  - url: https://cdn.prod.website-files.com/688cc62acf1029ebaaf58370/695f1659b2f2bb313933d49a_Finsus-cliente-trebol.png
+    file: 08_695f1659b2f2bb313933d49a_Finsus-clie.png

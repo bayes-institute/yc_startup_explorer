@@ -1,0 +1,36 @@
+slug: rdash
+name: RDash
+website: https://www.rdash.io
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 2
+pages_failed: 0
+images_downloaded: 7
+skipped: null
+error: null
+pages:
+  - url: https://www.rdash.io
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: http://link.rdash.io/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 7
+images:
+  - url: https://app.rdash.io/assets/login-page-image-3-BeJ66Sjw.webp
+    file: 01_login-page-image-3-BeJ66Sjw.webp
+  - url: https://app.rdash.io/assets/login-page-image-6-DKUeIhAd.webp
+    file: 02_login-page-image-6-DKUeIhAd.webp
+  - url: https://app.rdash.io/assets/login-page-image-2-q8jasY11.webp
+    file: 03_login-page-image-2-q8jasY11.webp
+  - url: https://app.rdash.io/assets/login-page-image-4-DqVisjJ4.webp
+    file: 04_login-page-image-4-DqVisjJ4.webp
+  - url: https://app.rdash.io/assets/login-page-image-5-D7EQJzJq.webp
+    file: 05_login-page-image-5-D7EQJzJq.webp
+  - url: https://app.rdash.io/assets/login-page-image-1-CG8fTDQu.webp
+    file: 06_login-page-image-1-CG8fTDQu.webp
+  - url: https://app.rdash.io/assets/all-task-done-img9-B53OPlt4.webp
+    file: 07_all-task-done-img9-B53OPlt4.webp

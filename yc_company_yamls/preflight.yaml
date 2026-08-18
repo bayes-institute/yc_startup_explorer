@@ -1,0 +1,54 @@
+slug: preflight
+name: Preflight
+url: https://www.ycombinator.com/companies/preflight
+tagline: No-code Web Apps testing for everyone
+description: "PreFlight is a No-code web testing tool for anyone. Preflight is 20x faster than writing Selenium and Cypress tests. Maintaining Selenium/Cypress tests is also a big challenge. Preflight solves this problem by understanding how users understand any page and adapt to the changes and update the selectors if the test passes.\r\n\r\nIt's also super easy to set up end-to-end tests that depend on each other with Preflight's Workflow feature. You can orchestrate which test should run after another.\r\n\r\nCreating API tests has never been so easy. Preflight prepopulates API tests from UI tests' network calls. So, you can set up API tests in minutes. "
+batch: W19
+batch_name: Winter 2019
+status: Acquired
+year_founded: 2018
+team_size: 5
+location: Chicago, IL
+city: Chicago
+country: US
+industries:
+  - Developer Tools
+  - SaaS
+  - B2B
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: Build, Test & Developer Experience
+    confidence: 0.87
+    rationale: Preflight is a no-code web application testing platform for QA teams — a testing and developer experience tool in the pre-deployment SDLC.
+tags: null
+links:
+  website: http://preflight.com
+  linkedin: https://www.linkedin.com/company/preflight
+  twitter: https://twitter.com/preflight_
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/preflight
+  github: null
+founders:
+  - name: Mustafa Bayramoglu
+    role: Founder
+    bio: Mustafa is an accomplished software engineer with a strong background in high-performance computing. As the first engineer at ShipBob, Mustafa played a crucial role in scaling the engineering team from a single member to over 40 engineers. His expertise and passion for innovation have led him to create Preflight, a game-changing tool in the software testing industry. Mustafa holds a Master's degree in High Performance Computing, further solidifying his dedication to creating efficient and power
+    twitter: null
+    linkedin: https://linkedin.com/in/mustafa-bayramoglu-717a9197
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/12e3de71b23b3e7345002e3fe683759eb363d7c3.jpg
+news:
+  - title: Applitools Acquires Preflight to Further Apply AI to App Testing - DevOps.com
+    url: https://devops.com/applitools-acquires-preflight-to-further-apply-ai-to-app-testing/
+    date: Jun 30, 2023
+  - title: 3 invaluable founder lessons I learned on my immigration journey – TechCrunch
+    url: https://techcrunch.com/2021/08/05/3-invaluable-founder-lessons-i-learned-on-my-immigration-journey/
+    date: Aug 05, 2021
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 11965
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/63665b13091906728d19943638c3f0e297a3784c.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

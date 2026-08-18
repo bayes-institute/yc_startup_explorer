@@ -1,0 +1,73 @@
+slug: sarus
+name: Sarus
+url: https://www.ycombinator.com/companies/sarus
+tagline: Use personal data for analytics and ML, safely and seamlessly
+description: "Sarus solves the problem of accessing or sharing personal data for analytics or machine learning. \r\nThe solution deploys natively in data infrastructures and lets practitioners work on data they cannot see. Every interaction with the sensitive data is protected with the highest privacy standard: differential privacy\r\nSarus makes traditional anonymization methods irrelevant, saving months in compliance and data engineering while preserving all of the value of data."
+batch: W22
+batch_name: Winter 2022
+status: Acquired
+year_founded: 2020
+team_size: 16
+location: Paris, France
+city: Paris
+country: FR
+industries:
+  - Analytics
+  - Compliance
+  - Data Engineering
+market_industries:
+  primary: AI
+  secondary: null
+  segment:
+    l1: Enabling AI
+    l2: Data & Context
+    l3: Data Pipelines & Transformation
+    confidence: 0.75
+    adjacent: Enabling AI > Deploy & Control > AI Security, Safety & Governance
+    rationale: Sarus solves privacy-preserving data access for analytics and ML, enabling organizations to use personal data without direct exposure — a data infrastructure product for AI teams needing compliant data pipelines.
+tags: null
+links:
+  website: https://www.sarus.tech
+  linkedin: https://www.linkedin.com/company/sarus-technologies
+  twitter: https://twitter.com/sarus_tech?lang=en
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/sarus-1f2d
+  github: null
+founders:
+  - name: Maxime Agostini
+    role: Founder
+    bio: |-
+      Maxime Agostini is Sarus cofounder and CEO. He previously cofounded AlephD a ML startup solving publishers monetization challenges. As CEO, he grew the business internationally and led the company up to a successful exit to Verizon Media in 2016. 
+      Maxime graduated from Ecole Polytechnique in computer science and physics. He interned at Google and Stanford physics lab.
+    twitter: https://twitter.com/maximeago?lang=en
+    linkedin: https://www.linkedin.com/in/maximeago/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7fa46756d809ae8d17163de13b53cfbecd89efb9.jpg
+  - name: Nicolas Grislain
+    role: Founder
+    bio: |-
+      Nicolas Grislain is Chief Science Officer at Sarus Technologies.
+      He graduated from École Normale Supérieure de Lyon in Mathematics and Computer Science.
+      Nicolas started his career in economics and finance modeling at the French Treasury and then at Société Générale.
+      He co-founded a first company: AlephD, in 2012, where he was also leading Research and Development.
+      AlephD got acquired by Yahoo in 2016.
+      In 2020 he co-founded Sarus Technologies with the same founding team as AlephD.
+    twitter: https://twitter.com/ngrislain
+    linkedin: https://www.linkedin.com/in/nicolas-grislain/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/db6f560e93e6e0fac031fb035d42806c32f5408b.jpg
+  - name: Vincent Lepage
+    role: Founder
+    bio: |-
+      repeat entrepreneur (Sarus is my third startup), former CTO & co-founder Alephd (ML & big data for online advertising, sell-side).
+      Former CPO Owkin (AI for medical research)
+      Love to make things work.
+    twitter: https://twitter.com/vincentLep
+    linkedin: https://www.linkedin.com/in/vincent-lepage-064ab41/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/13bc2f72f65e3df96cc91f1be8cebb51544255ea.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 25353
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/eeaf8f8226d85960b7834ae51a48adfa24515b3b.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

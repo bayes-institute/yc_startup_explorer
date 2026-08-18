@@ -1,0 +1,42 @@
+slug: preseen
+name: Preseen
+website: https://preseen.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 3
+pages_failed: 3
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://preseen.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://preseen.com/demo
+    route: /demo
+    file: demo.md
+    status: success
+    images_saved: 0
+  - url: https://preseen.com/questions
+    route: /questions
+    file: questions.md
+    status: success
+    images_saved: 0
+  - url: https://preseen.com/questions/a9ed426a-8425-460d-8e02-47e97aa812d0
+    status: failed
+    error: |-
+      page.evaluate: TypeError: Cannot read properties of undefined (reading 'trim')
+          at eval (eval at 
+  - url: https://preseen.com/questions/ec348b34-3f38-45bd-8aad-21e3d51eac7f
+    status: failed
+    error: |-
+      page.evaluate: TypeError: Cannot read properties of undefined (reading 'trim')
+          at eval (eval at 
+  - url: https://preseen.com/questions/d61397a1-edce-45d1-9433-b1351caf15bb
+    status: failed
+    error: |-
+      page.evaluate: TypeError: Cannot read properties of undefined (reading 'trim')
+          at eval (eval at 
+images: []

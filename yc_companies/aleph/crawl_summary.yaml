@@ -1,0 +1,63 @@
+slug: aleph
+name: Aleph
+website: https://getaleph.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://getaleph.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.getaleph.com/platform/overview
+    route: /platform/overview
+    file: platform/overview.md
+    status: success
+    images_saved: 0
+  - url: https://www.getaleph.com/platform/security
+    route: /platform/security
+    file: platform/security.md
+    status: success
+    images_saved: 0
+  - url: https://www.getaleph.com/platform/customer-success
+    route: /platform/customer-success
+    file: platform/customer-success.md
+    status: success
+    images_saved: 0
+  - url: https://www.getaleph.com/platform/data-consolidation
+    route: /platform/data-consolidation
+    file: platform/data-consolidation.md
+    status: success
+    images_saved: 0
+  - url: https://www.getaleph.com/platform/spreadsheets
+    route: /platform/spreadsheets
+    file: platform/spreadsheets.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/6778d1207e03199a243dafef/6793bb3f42d23c59e44f7e2a_Dot%20BG.svg
+    file: 01_6793bb3f42d23c59e44f7e2a_Dot_20BG.svg
+  - url: https://cdn.prod.website-files.com/6778d1207e03199a243dafef/6793bb3f42d23c59e44f7e2a_Dot%20BG.svg
+    file: 02_6793bb3f42d23c59e44f7e2a_Dot_20BG.svg
+  - url: https://cdn.prod.website-files.com/6778d1207e03199a243dafef/6793bb3f42d23c59e44f7e2a_Dot%20BG.svg
+    file: 03_6793bb3f42d23c59e44f7e2a_Dot_20BG.svg
+  - url: >-
+      https://cdn.prod.website-files.com/6778d1207e03199a243db033/695d4b6d0bc972cb83be3cb4_693ff4b695ba50c9078ac81a_rooled-logo.webp
+    file: 04_695d4b6d0bc972cb83be3cb4_693ff4b695b.webp
+  - url: >-
+      https://cdn.prod.website-files.com/6778d1207e03199a243db033/695d4b6d0bc972cb83be3cb4_693ff4b695ba50c9078ac81a_rooled-logo.webp
+    file: 05_695d4b6d0bc972cb83be3cb4_693ff4b695b.webp
+  - url: >-
+      https://cdn.prod.website-files.com/6778d1207e03199a243dafef/67ecc5481ce4bbd10bc20a10_9c8a4eb1ea3a6362912914e3d02c46df_hp_features_3_Tabs_2_IncomeStatement.webp
+    file: 06_67ecc5481ce4bbd10bc20a10_9c8a4eb1ea3.webp
+  - url: >-
+      https://cdn.prod.website-files.com/6778d1207e03199a243dafef/67ecc548fd496c91664a583d_707eb9ff53ba36072087a1e5c53b7da2_hp_features_3_Tabs_2_GlobalHeadcount.webp
+    file: 07_67ecc548fd496c91664a583d_707eb9ff53b.webp
+  - url: >-
+      https://cdn.prod.website-files.com/6778d1207e03199a243dafef/67ecc5487a0521e969a7a758_2d6ce4290623b2638eda8d85fa001783_hp_features_3_Tabs_4_AI%20SQL%20Editor.webp
+    file: 08_67ecc5487a0521e969a7a758_2d6ce429062.webp

@@ -1,0 +1,48 @@
+slug: jumpwire
+name: JumpWire
+url: https://www.ycombinator.com/companies/jumpwire
+tagline: Dynamic access controls for all data and databases
+description: "JumpWire is a data protection platform that adds advanced data security controls between APIs, applications and databases. JumpWire automatically identifies sensitive properties inside large data sets and gives developers full control over which people and applications can access or update records containing sensitive info.\r\n\r\nExamples uses include restricting who can read customer PII to members of the customer service team, giving on-call engineers elevated access to production, or splitting user records between regions for GDPR purposes.\r\n\r\nJumpWire’s approach to securing data in-place minimizes the risk of data leaks exposing sensitive information or mishandling by other applications and vendors. The exact security scheme applied to data is defined by policies that align with an organization’s existing InfoSec program.\r\n\r\nJumpWire helps companies who maintain information security with compliance programs such as SOC or HIPAA. They are processing sensitive data, often from their own customers, and exceed security best practices as a competitive advantage. JumpWire provides defense at depth to data and sits alongside access controls and Layer 4 encryption to provide a comprehensive data security solution.\r\n\r\nJumpWire is unique from solutions such as data vaults by installing inside our customers’ own infrastructure and clouds. It is interoperable with existing applications and databases, which eliminates the need for large data migrations or code refactoring. Lower-level approaches to data security, such as encryption at rest, are too blunt and lack the ability to differentiate between properties in the data itself. Its scope is limited to physical storage, and security is lost as soon as an application or query loads the data."
+batch: W22
+batch_name: Winter 2022
+status: Acquired
+year_founded: 2021
+team_size: 2
+location: New York City, NY
+city: New York City
+country: US
+industries:
+  - Security
+  - Data Labeling
+  - Databases
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: Security, Identity & Access Infrastructure
+    confidence: 0.85
+    rationale: JumpWire provides dynamic data access controls between APIs, applications, and databases, functioning as a data security and access management layer sold to engineering teams — a core Security, Identity & Access Infrastructure product.
+tags: null
+links:
+  website: https://jumpwire.io
+  linkedin: https://www.linkedin.com/company/jumpwire
+  twitter: https://twitter.com/jumpwire_ai
+  facebook: null
+  crunchbase: null
+  github: https://github.com/extragoodlabs
+founders:
+  - name: Ryan Cooke
+    role: Founder
+    bio: Ryan has spent his career working in startups, with a passion for creating innovative technology products. JumpWire is designed to solve the challenges of building connected systems that need to exchange sensitive data. Ryan has previously co-founded and led engineering teams at Docurated and Orum. He remains an avid coder, and particularly enjoys building teams aside software.
+    twitter: https://twitter.com/RyanPCooke
+    linkedin: https://www.linkedin.com/in/ryancooke/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/36cbdb63975aa38768f2c1241ebb5034d7c15861.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 25433
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/077148a8281f282d5a5d6825d93aedf0b71c08b4.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

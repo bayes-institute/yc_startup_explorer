@@ -1,0 +1,722 @@
+[
+  {
+    "slug": "data-marketplace",
+    "l1": "Multi-Sided Marketplace Platforms",
+    "l2": "Consumer Goods, Resale & Collectibles Marketplaces",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": "Commerce Enablement Infrastructure > Payments, Financing & Merchant Analytics",
+    "rationale": "Connects data buyers and sellers in a two-sided marketplace model; however, data is a digital asset rather than typical consumer goods, making it borderline."
+  },
+  {
+    "slug": "dealyze",
+    "l1": "Commerce Enablement Infrastructure",
+    "l2": "Marketing, Engagement & Customer Retention",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "In-store rewards and referral marketing platform designed to drive repeat customer relationships for small businesses, directly fitting marketing and retention tools."
+  },
+  {
+    "slug": "depict",
+    "l1": "Commerce Enablement Infrastructure",
+    "l2": "Storefront, Checkout & Commerce Experience Tools",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "AI-powered search and merchandising for fashion e-commerce storefronts; helps merchants optimize discovery and conversion on their stores."
+  },
+  {
+    "slug": "deskimo",
+    "l1": "Multi-Sided Marketplace Platforms",
+    "l2": "Real Estate, Space & Mobility Marketplaces",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Connects corporate workers with professional workspace providers in a managed marketplace model across multiple geographies."
+  },
+  {
+    "slug": "doordash",
+    "l1": "On-Demand Delivery Commerce",
+    "l2": "Food & Restaurant Delivery",
+    "l3": null,
+    "confidence": 1.00,
+    "adjacent": null,
+    "rationale": "Canonical example of end-to-end food delivery platform owning the brand, app, and delivery network."
+  },
+  {
+    "slug": "drapr",
+    "l1": "Commerce Enablement Infrastructure",
+    "l2": "Storefront, Checkout & Commerce Experience Tools",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Virtual try-on technology for apparel brands to enhance online shopping experience; infrastructure tool for merchant storefronts."
+  },
+  {
+    "slug": "dressd",
+    "l1": "Multi-Sided Marketplace Platforms",
+    "l2": "Consumer Goods, Resale & Collectibles Marketplaces",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "P2P clothing rental marketplace connecting consumers; marketplace discovery mechanism is the primary value, not inventory ownership."
+  },
+  {
+    "slug": "drivezy",
+    "l1": "Multi-Sided Marketplace Platforms",
+    "l2": "Real Estate, Space & Mobility Marketplaces",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "Vehicle sharing platform connecting owners with renters; geographic density and trust are the primary moats in India's market."
+  },
+  {
+    "slug": "easol",
+    "l1": "Commerce Enablement Infrastructure",
+    "l2": "Storefront, Checkout & Commerce Experience Tools",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "Shopify-equivalent platform for experience businesses (tours, events, classes); provides booking, payment, and marketing tools."
+  },
+  {
+    "slug": "ekho",
+    "l1": "Commerce Enablement Infrastructure",
+    "l2": "Storefront, Checkout & Commerce Experience Tools",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "End-to-end vehicle commerce platform handling checkout, financing, and compliance for dealers; infrastructure enabling merchant sales."
+  },
+  {
+    "slug": "encarte",
+    "l1": "Commerce Enablement Infrastructure",
+    "l2": "Storefront, Checkout & Commerce Experience Tools",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "One-click checkout solution for online stores; improves conversion at the point of transaction across merchant storefronts."
+  },
+  {
+    "slug": "estoca",
+    "l1": "Commerce Enablement Infrastructure",
+    "l2": "Fulfillment, Logistics & Store Operations",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Logistics and fulfillment platform using AI to optimize warehousing and last-mile delivery for D2C brands in LatAm."
+  },
+  {
+    "slug": "ever-loved",
+    "l1": "Multi-Sided Marketplace Platforms",
+    "l2": "Services, Experiences & Expert Marketplaces",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": "On-Demand Delivery Commerce > On-Demand Local Service Dispatch",
+    "rationale": "Connects families with funeral service providers; marketplace for high-trust services, though some elements of payment/financing infrastructure also present."
+  },
+  {
+    "slug": "exec",
+    "l1": "On-Demand Delivery Commerce",
+    "l2": "On-Demand Local Service Dispatch",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "On-demand house cleaning service dispatch platform; owns the consumer brand and manages the service quality across locations."
+  },
+  {
+    "slug": "experiment",
+    "l1": "Multi-Sided Marketplace Platforms",
+    "l2": "Services, Experiences & Expert Marketplaces",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": null,
+    "rationale": "Crowdfunding platform connecting citizen funders with scientific researchers; two-sided marketplace for research funding rather than typical commerce."
+  },
+  {
+    "slug": "explorex",
+    "l1": "On-Demand Delivery Commerce",
+    "l2": "Food & Restaurant Delivery",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Multi-Sided Marketplace Platforms > Services, Experiences & Expert Marketplaces",
+    "rationale": "Restaurant ecosystem platform in India offering table discovery, ordering, and self-checkout; owns consumer app and dining transaction."
+  },
+  {
+    "slug": "fabricly",
+    "l1": "Multi-Sided Marketplace Platforms",
+    "l2": "B2B Wholesale & Trade Marketplaces",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "B2B marketplace connecting brands and designers with apparel manufacturers and materials; enables procurement friction reduction."
+  },
+  {
+    "slug": "faire",
+    "l1": "Multi-Sided Marketplace Platforms",
+    "l2": "B2B Wholesale & Trade Marketplaces",
+    "l3": null,
+    "confidence": 1.00,
+    "adjacent": null,
+    "rationale": "Canonical B2B wholesale marketplace connecting brands to independent retailers using ML matching; primary moat is liquidity."
+  },
+  {
+    "slug": "farmtheory",
+    "l1": "Multi-Sided Marketplace Platforms",
+    "l2": "B2B Wholesale & Trade Marketplaces",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "B2B agricultural marketplace connecting farms and restaurants to reduce waste from cosmetically imperfect produce."
+  },
+  {
+    "slug": "fastfarma",
+    "l1": "On-Demand Delivery Commerce",
+    "l2": "Grocery, Q-Commerce & Daily Essentials",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "30-minute pharmacy delivery platform in LatAm; digital pharmacy with owned assortment and delivery network."
+  },
+  {
+    "slug": "fat-llama",
+    "l1": "Multi-Sided Marketplace Platforms",
+    "l2": "Consumer Goods, Resale & Collectibles Marketplaces",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "P2P rental marketplace for consumer goods with insurance; trust and curation mechanisms drive the platform."
+  },
+  {
+    "slug": "firsthand",
+    "l1": "Commerce Enablement Infrastructure",
+    "l2": "Fulfillment, Logistics & Store Operations",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": null,
+    "rationale": "Software-enabled self-serve retail kiosks; infrastructure for merchants to operate physical retail without staff."
+  },
+  {
+    "slug": "fit-to-form",
+    "l1": "Direct-to-Consumer Brands & Vertical Retail",
+    "l2": "Lifestyle, Fashion & Home Brands",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": null,
+    "rationale": "DTC fashion platform focused on dress shopping based on body type; vertically focused retail brand selling apparel directly."
+  },
+  {
+    "slug": "fithub-2",
+    "l1": "Direct-to-Consumer Brands & Vertical Retail",
+    "l2": "Specialty Vertical Retail",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Online supermarket specializing in healthy products in Colombia; curated destination store for wellness verticals."
+  },
+  {
+    "slug": "flaviar",
+    "l1": "Direct-to-Consumer Brands & Vertical Retail",
+    "l2": "Food, Beverage & Wellness Brands",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Spirits tasting subscription service; direct-to-consumer beverage brand using subscription model for repeat purchases."
+  },
+  {
+    "slug": "fleek",
+    "l1": "Multi-Sided Marketplace Platforms",
+    "l2": "B2B Wholesale & Trade Marketplaces",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "B2B wholesale marketplace for secondhand fashion connecting suppliers with vintage stores and resellers."
+  },
+  {
+    "slug": "flexengage",
+    "l1": "Commerce Enablement Infrastructure",
+    "l2": "Marketing, Engagement & Customer Retention",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "Transactional communications and personalization platform for retailers; post-purchase engagement tool."
+  },
+  {
+    "slug": "flexwash",
+    "l1": "Commerce Enablement Infrastructure",
+    "l2": "Fulfillment, Logistics & Store Operations",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "Operating system for car wash businesses; infrastructure tool helping operators manage and scale operations."
+  },
+  {
+    "slug": "flightcar",
+    "l1": "Multi-Sided Marketplace Platforms",
+    "l2": "Real Estate, Space & Mobility Marketplaces",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Airbnb-model car rental marketplace at airports connecting local car owners with travelers."
+  },
+  {
+    "slug": "flip",
+    "l1": "Multi-Sided Marketplace Platforms",
+    "l2": "Consumer Goods, Resale & Collectibles Marketplaces",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Community-driven authenticated sneaker marketplace; high-trust specialty resale platform with curation."
+  },
+  {
+    "slug": "float",
+    "l1": "Commerce Enablement Infrastructure",
+    "l2": "Payments, Financing & Merchant Analytics",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Supply chain finance for consumer brands; enables brands to unlock capital from inventory."
+  },
+  {
+    "slug": "flowbo-inc",
+    "l1": "Commerce Enablement Infrastructure",
+    "l2": "Payments, Financing & Merchant Analytics",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Financing platform for online businesses and creators; packages assets into investable products."
+  },
+  {
+    "slug": "flower-co",
+    "l1": "Direct-to-Consumer Brands & Vertical Retail",
+    "l2": "Specialty Vertical Retail",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Vertically integrated legal cannabis retailer with owned inventory and delivery fleet in California."
+  },
+  {
+    "slug": "fobo",
+    "l1": "Multi-Sided Marketplace Platforms",
+    "l2": "Consumer Goods, Resale & Collectibles Marketplaces",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "Local marketplace for selling consumer electronics; managed transaction with upfront pricing."
+  },
+  {
+    "slug": "foodoro",
+    "l1": "Multi-Sided Marketplace Platforms",
+    "l2": "Consumer Goods, Resale & Collectibles Marketplaces",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": "Direct-to-Consumer Brands & Vertical Retail > Food, Beverage & Wellness Brands",
+    "rationale": "Marketplace connecting artisanal food makers with consumers; borderline between marketplace discovery and curated food retail."
+  },
+  {
+    "slug": "foreword",
+    "l1": "Multi-Sided Marketplace Platforms",
+    "l2": "Services, Experiences & Expert Marketplaces",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Marketplace for live online professional workshops; connects instructors with learner audiences."
+  },
+  {
+    "slug": "gainful",
+    "l1": "Direct-to-Consumer Brands & Vertical Retail",
+    "l2": "Food, Beverage & Wellness Brands",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Personalized nutrition DTC brand selling own products directly; subscription model for repeat wellness purchases."
+  },
+  {
+    "slug": "garage-2",
+    "l1": "Multi-Sided Marketplace Platforms",
+    "l2": "Consumer Goods, Resale & Collectibles Marketplaces",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": "Commerce Enablement Infrastructure > Payments, Financing & Merchant Analytics",
+    "rationale": "AI-powered marketplace for municipal vehicles and equipment; automated matching of buyers and sellers."
+  },
+  {
+    "slug": "gemnote",
+    "l1": "Commerce Enablement Infrastructure",
+    "l2": "Fulfillment, Logistics & Store Operations",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Custom merchandise production and fulfillment service; outsourced operations for brands sourcing swag."
+  },
+  {
+    "slug": "giveaway",
+    "l1": "Multi-Sided Marketplace Platforms",
+    "l2": "Consumer Goods, Resale & Collectibles Marketplaces",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "Community-driven marketplace for used goods with virtual currency bidding system."
+  },
+  {
+    "slug": "glio",
+    "l1": "Multi-Sided Marketplace Platforms",
+    "l2": "Consumer Goods, Resale & Collectibles Marketplaces",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": null,
+    "rationale": "C2C marketplace attempting to replicate Amazon Marketplace model in LatAm; general goods resale platform."
+  },
+  {
+    "slug": "goat-group",
+    "l1": "Multi-Sided Marketplace Platforms",
+    "l2": "Consumer Goods, Resale & Collectibles Marketplaces",
+    "l3": null,
+    "confidence": 1.00,
+    "adjacent": null,
+    "rationale": "Leading authenticated specialty collectibles and sneaker marketplace; liquidity and trust are the core moats."
+  },
+  {
+    "slug": "gobble",
+    "l1": "Direct-to-Consumer Brands & Vertical Retail",
+    "l2": "Food, Beverage & Wellness Brands",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Meal kit delivery DTC brand; owns sourcing, meal curation, and delivery for consumers."
+  },
+  {
+    "slug": "gobillion",
+    "l1": "Multi-Sided Marketplace Platforms",
+    "l2": "Consumer Goods, Resale & Collectibles Marketplaces",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": null,
+    "rationale": "Group buying e-commerce platform for India; social commerce facilitating bulk purchases for discounts."
+  },
+  {
+    "slug": "goldbelly",
+    "l1": "Multi-Sided Marketplace Platforms",
+    "l2": "Consumer Goods, Resale & Collectibles Marketplaces",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "Curated marketplace for specialty food and artisanal products shipped nationwide; liquidity and curation moats."
+  },
+  {
+    "slug": "gonddo",
+    "l1": "Multi-Sided Marketplace Platforms",
+    "l2": "B2B Wholesale & Trade Marketplaces",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "B2B wholesale marketplace for independent retailers in Brazil; digitizes retail distribution with credit support."
+  },
+  {
+    "slug": "gosats",
+    "l1": "Commerce Enablement Infrastructure",
+    "l2": "Payments, Financing & Merchant Analytics",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": "Multi-Sided Marketplace Platforms > Consumer Goods, Resale & Collectibles Marketplaces",
+    "rationale": "Bitcoin rewards app for Indian shopping; primarily a payment/loyalty infrastructure layer with marketplace adjacency."
+  },
+  {
+    "slug": "greentoe",
+    "l1": "Multi-Sided Marketplace Platforms",
+    "l2": "Consumer Goods, Resale & Collectibles Marketplaces",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Negotiation-enabled marketplace connecting price-bidding consumers with retailers willing to discount."
+  },
+  {
+    "slug": "halolife",
+    "l1": "Multi-Sided Marketplace Platforms",
+    "l2": "Services, Experiences & Expert Marketplaces",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Marketplace for funeral and cremation services; connects families with vetted providers."
+  },
+  {
+    "slug": "haywheel",
+    "l1": "Multi-Sided Marketplace Platforms",
+    "l2": "Consumer Goods, Resale & Collectibles Marketplaces",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "Artisan food marketplace for restaurants and specialty stores; curated supply discovery."
+  },
+  {
+    "slug": "heyfood",
+    "l1": "On-Demand Delivery Commerce",
+    "l2": "Food & Restaurant Delivery",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Restaurant food delivery platform in Africa with profitable unit economics; owns brand and delivery network."
+  },
+  {
+    "slug": "hingeto",
+    "l1": "Commerce Enablement Infrastructure",
+    "l2": "Fulfillment, Logistics & Store Operations",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": "Multi-Sided Marketplace Platforms > B2B Wholesale & Trade Marketplaces",
+    "rationale": "B2B platform connecting fashion brands with inventory to online stores; enables zero-inventory retail model."
+  },
+  {
+    "slug": "hiptype",
+    "l1": "Commerce Enablement Infrastructure",
+    "l2": "Marketing, Engagement & Customer Retention",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": null,
+    "rationale": "Analytics and advertising platform for eBooks; helps authors market and track reader engagement."
+  },
+  {
+    "slug": "hokali",
+    "l1": "Multi-Sided Marketplace Platforms",
+    "l2": "Services, Experiences & Expert Marketplaces",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Marketplace connecting schools and parents with vetted after-school activity providers."
+  },
+  {
+    "slug": "homejoy",
+    "l1": "On-Demand Delivery Commerce",
+    "l2": "On-Demand Local Service Dispatch",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "On-demand home cleaning service with vetted professionals; owns consumer brand and service quality."
+  },
+  {
+    "slug": "houm",
+    "l1": "Multi-Sided Marketplace Platforms",
+    "l2": "Real Estate, Space & Mobility Marketplaces",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "All-in-one real estate marketplace for LatAm connecting landlords and tenants with property management."
+  },
+  {
+    "slug": "hush",
+    "l1": "Direct-to-Consumer Brands & Vertical Retail",
+    "l2": "Specialty Vertical Retail",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "Mobile-first makeup retailer; vertical retail brand focused on beauty products."
+  },
+  {
+    "slug": "hype-and-vice",
+    "l1": "Direct-to-Consumer Brands & Vertical Retail",
+    "l2": "Lifestyle, Fashion & Home Brands",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "College and sports apparel DTC brand; owns inventory and brand selling directly."
+  },
+  {
+    "slug": "in-stock",
+    "l1": "On-Demand Delivery Commerce",
+    "l2": "Grocery, Q-Commerce & Daily Essentials",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Same-day local delivery service connecting consumers with nearby store inventory."
+  },
+  {
+    "slug": "infiuss-health",
+    "l1": "Multi-Sided Marketplace Platforms",
+    "l2": "Services, Experiences & Expert Marketplaces",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "Marketplace connecting patients with life science companies for clinical research and data collection."
+  },
+  {
+    "slug": "inokyo",
+    "l1": "Commerce Enablement Infrastructure",
+    "l2": "Fulfillment, Logistics & Store Operations",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": null,
+    "rationale": "Cashierless checkout technology for physical stores; infrastructure enabling frictionless retail operations."
+  },
+  {
+    "slug": "inporia",
+    "l1": "Commerce Enablement Infrastructure",
+    "l2": "Marketing, Engagement & Customer Retention",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": "Multi-Sided Marketplace Platforms > Consumer Goods, Resale & Collectibles Marketplaces",
+    "rationale": "Inspiration-driven ecommerce app and widget; personalization and discovery tool with shopping intent."
+  },
+  {
+    "slug": "instacart",
+    "l1": "On-Demand Delivery Commerce",
+    "l2": "Grocery, Q-Commerce & Daily Essentials",
+    "l3": null,
+    "confidence": 1.00,
+    "adjacent": null,
+    "rationale": "Canonical grocery delivery platform owning customer experience, pricing, and logistics."
+  },
+  {
+    "slug": "instapainting",
+    "l1": "Multi-Sided Marketplace Platforms",
+    "l2": "Consumer Goods, Resale & Collectibles Marketplaces",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Multi-Sided Marketplace Platforms > Services, Experiences & Expert Marketplaces",
+    "rationale": "Custom artwork marketplace connecting customers with artists; service-based but product-oriented delivery."
+  },
+  {
+    "slug": "instawork",
+    "l1": "Multi-Sided Marketplace Platforms",
+    "l2": "Services, Experiences & Expert Marketplaces",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "On-demand staffing marketplace connecting hourly workers with businesses in hospitality."
+  },
+  {
+    "slug": "jamble",
+    "l1": "Multi-Sided Marketplace Platforms",
+    "l2": "Consumer Goods, Resale & Collectibles Marketplaces",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Secondhand fashion resale marketplace with livestream and video tools; streaming is discovery mechanism."
+  },
+  {
+    "slug": "joinsub",
+    "l1": "Commerce Enablement Infrastructure",
+    "l2": "Marketing, Engagement & Customer Retention",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": null,
+    "rationale": "Subscription management and enablement platform for Indian retail; helps retailers build subscription models."
+  },
+  {
+    "slug": "joy",
+    "l1": "Multi-Sided Marketplace Platforms",
+    "l2": "Services, Experiences & Expert Marketplaces",
+    "l3": null,
+    "confidence": 0.60,
+    "adjacent": null,
+    "rationale": "Life events planning and remembrance platform; connects families with vendors and memories."
+  },
+  {
+    "slug": "jupiter",
+    "l1": "Commerce Enablement Infrastructure",
+    "l2": "Marketing, Engagement & Customer Retention",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": null,
+    "rationale": "AppLovin-equivalent ad network for food/culinary community; marketing and user acquisition tool for food merchants."
+  },
+  {
+    "slug": "kaiten",
+    "l1": "Multi-Sided Marketplace Platforms",
+    "l2": "Consumer Goods, Resale & Collectibles Marketplaces",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": null,
+    "rationale": "Discovery marketplace for culinary products and experiences from global makers; curated specialty food platform."
+  },
+  {
+    "slug": "kopa",
+    "l1": "Multi-Sided Marketplace Platforms",
+    "l2": "Real Estate, Space & Mobility Marketplaces",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Marketplace for monthly furnished rentals and roommate matching; geographic liquidity in short-term housing."
+  },
+  {
+    "slug": "kovi",
+    "l1": "Multi-Sided Marketplace Platforms",
+    "l2": "Real Estate, Space & Mobility Marketplaces",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "Vehicle sharing and flexible car ownership platform in LatAm; mobility marketplace."
+  },
+  {
+    "slug": "labdoor",
+    "l1": "Direct-to-Consumer Brands & Vertical Retail",
+    "l2": "Specialty Vertical Retail",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Multi-Sided Marketplace Platforms > Consumer Goods, Resale & Collectibles Marketplaces",
+    "rationale": "Curated supplement marketplace with lab testing verification; vertical retail for vetted health products."
+  },
+  {
+    "slug": "ladder",
+    "l1": "Multi-Sided Marketplace Platforms",
+    "l2": "Services, Experiences & Expert Marketplaces",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Staffing marketplace connecting construction trades with businesses; labor matching platform."
+  },
+  {
+    "slug": "laika",
+    "l1": "Direct-to-Consumer Brands & Vertical Retail",
+    "l2": "Specialty Vertical Retail",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Pet supplies and services supermarket for LatAm; vertical retail destination for all pet needs."
+  },
+  {
+    "slug": "lalabox",
+    "l1": "Multi-Sided Marketplace Platforms",
+    "l2": "Consumer Goods, Resale & Collectibles Marketplaces",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": null,
+    "rationale": "Livestream shopping marketplace for beauty products; streaming-driven discovery and sales."
+  },
+  {
+    "slug": "lawn-love",
+    "l1": "On-Demand Delivery Commerce",
+    "l2": "On-Demand Local Service Dispatch",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "On-demand lawn care service with software-optimized booking and dispatch."
+  },
+  {
+    "slug": "layer-by-layer",
+    "l1": "Multi-Sided Marketplace Platforms",
+    "l2": "Consumer Goods, Resale & Collectibles Marketplaces",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "3D design marketplace for printable models; digital asset marketplace and sharing."
+  },
+  {
+    "slug": "le-tote",
+    "l1": "Direct-to-Consumer Brands & Vertical Retail",
+    "l2": "Lifestyle, Fashion & Home Brands",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": "Multi-Sided Marketplace Platforms > Consumer Goods, Resale & Collectibles Marketplaces",
+    "rationale": "Fashion subscription service with owned assortment; DTC model but subscription-based access rather than ownership."
+  },
+  {
+    "slug": "leon-and-george",
+    "l1": "Direct-to-Consumer Brands & Vertical Retail",
+    "l2": "Lifestyle, Fashion & Home Brands",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Premium plants and lifestyle goods DTC retailer; owns inventory and brand with local delivery focus."
+  }
+]

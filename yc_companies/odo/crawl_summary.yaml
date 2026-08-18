@@ -1,0 +1,23 @@
+slug: odo
+name: Odo
+website: https://useodo.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 0
+images_downloaded: 3
+skipped: null
+error: null
+pages:
+  - url: https://useodo.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 3
+images:
+  - url: https://useodo.com/img/backed-by-yc.svg
+    file: 01_backed-by-yc.svg
+  - url: https://useodo.com/img/logo-text.svg
+    file: 02_logo-text.svg
+  - url: https://useodo.com/img/glyph.svg
+    file: 03_glyph.svg

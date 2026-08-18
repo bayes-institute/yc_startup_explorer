@@ -1,0 +1,58 @@
+slug: sonia
+name: Sonia
+website: https://soniahealth.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://soniahealth.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://soniahealth.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://soniahealth.com/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://soniahealth.com/blog/how-sonia-fits-into-my-daily-routine
+    route: /blog/how-sonia-fits-into-my-daily-routine
+    file: blog/how-sonia-fits-into-my-daily-routine.md
+    status: success
+    images_saved: 0
+  - url: https://soniahealth.com/blog/how-talking-it-through-can-ease-everyday-stress
+    route: /blog/how-talking-it-through-can-ease-everyday-stress
+    file: blog/how-talking-it-through-can-ease-everyday-stress.md
+    status: success
+    images_saved: 0
+  - url: https://soniahealth.com/blog/finding-a-safe-place-to-think
+    route: /blog/finding-a-safe-place-to-think
+    file: blog/finding-a-safe-place-to-think.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://soniahealth.com/testimonials/posters/sonia-story-5107-600-v1.webp
+    file: 01_sonia-story-5107-600-v1.webp
+  - url: https://soniahealth.com/testimonials/posters/sonia-story-8353-600-v1.webp
+    file: 02_sonia-story-8353-600-v1.webp
+  - url: https://soniahealth.com/testimonials/posters/sonia-story-3483-600-v1.webp
+    file: 03_sonia-story-3483-600-v1.webp
+  - url: https://soniahealth.com/testimonials/posters/sonia-story-1771-600-v1.webp
+    file: 04_sonia-story-1771-600-v1.webp
+  - url: https://soniahealth.com/testimonials/posters/sonia-story-1893-600-v1.webp
+    file: 05_sonia-story-1893-600-v1.webp
+  - url: https://soniahealth.com/testimonials/posters/sonia-story-6918-600-v1.webp
+    file: 06_sonia-story-6918-600-v1.webp
+  - url: https://soniahealth.com/testimonials/posters/sonia-story-5062-600-v1.webp
+    file: 07_sonia-story-5062-600-v1.webp
+  - url: https://soniahealth.com/hero-phone-mockup-v2.webp
+    file: 08_hero-phone-mockup-v2.webp

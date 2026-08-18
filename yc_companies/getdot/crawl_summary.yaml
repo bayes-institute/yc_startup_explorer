@@ -1,0 +1,56 @@
+slug: getdot
+name: GetDot
+website: https://getdot.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://getdot.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 2
+  - url: https://www.getdot.ai/integrations
+    status: failed
+    error: "page.goto: Timeout 22000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.getdot.ai/integrat"
+  - url: https://www.getdot.ai/integrations/snowflake
+    route: /integrations/snowflake
+    file: integrations/snowflake.md
+    status: success
+    images_saved: 6
+  - url: https://www.getdot.ai/integrations/bigquery
+    route: /integrations/bigquery
+    file: integrations/bigquery.md
+    status: success
+    images_saved: 0
+  - url: https://www.getdot.ai/integrations/redshift
+    route: /integrations/redshift
+    file: integrations/redshift.md
+    status: success
+    images_saved: 0
+  - url: https://www.getdot.ai/integrations/postgres
+    route: /integrations/postgres
+    file: integrations/postgres.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.getdot.ai/logos/anthropic.svg
+    file: 01_anthropic.svg
+  - url: https://www.getdot.ai/logos/openai.svg
+    file: 02_openai.svg
+  - url: https://www.getdot.ai/images/fox-cta-bg.webp
+    file: 03_fox-cta-bg.webp
+  - url: https://www.getdot.ai/logos/duolingo.svg
+    file: 04_duolingo.svg
+  - url: https://www.getdot.ai/logos/airbyte.webp
+    file: 05_airbyte.webp
+  - url: https://www.getdot.ai/logos/blablacar.webp
+    file: 06_blablacar.webp
+  - url: https://www.getdot.ai/logos/babbel.webp
+    file: 07_babbel.webp
+  - url: https://www.getdot.ai/logos/choco.webp
+    file: 08_choco.webp

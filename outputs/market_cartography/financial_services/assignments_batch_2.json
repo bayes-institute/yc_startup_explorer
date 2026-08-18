@@ -1,0 +1,722 @@
+[
+  {
+    "slug": "encuadrado",
+    "l1": "Payments & Money Movement",
+    "l2": "Merchant Acceptance & Payment Processing",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Business Finance & Treasury > Accounts Payable & Receivable Automation",
+    "rationale": "Encuadrado automates booking, payments, and invoicing for solo practitioners in LATAM, making payment collection its core function. The scheduling component is secondary to enabling service professionals to accept and manage payments."
+  },
+  {
+    "slug": "entropy",
+    "l1": "Insurance",
+    "l2": "Insurtech Infrastructure & Claims",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Financial Infrastructure & Developer Tools > Identity, KYC/AML & Compliance",
+    "rationale": "Entropy automates patient intake and revenue cycle management (RCM) for specialty clinics, specifically handling interactions with insurance payers to get clinics paid on time. The core workflow is insurance claims processing and payor adjudication, fitting insurtech infrastructure."
+  },
+  {
+    "slug": "envelope",
+    "l1": "Personal Finance & Tax",
+    "l2": "Personal Finance Management & Budgeting",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": "Banking & Accounts > Consumer Neobanks & Digital Banking",
+    "rationale": "Envelope is a budgeting app that helps users pre-allocate real money into digital envelopes before spending — the budgeting workflow is the primary value proposition. The built-in checking and debit card are delivery mechanisms for the budgeting product, not a standalone banking product."
+  },
+  {
+    "slug": "erad",
+    "l1": "Lending & Credit",
+    "l2": "SMB & Trade Finance",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": "Business Finance & Treasury > Treasury & Cash Management",
+    "rationale": "Erad provides non-dilutive growth capital to startups in the Middle East using revenue-based financing, underwritten on sales, marketing, and banking data. This is SMB working capital lending with proprietary data-driven underwriting."
+  },
+  {
+    "slug": "erudifi",
+    "l1": "Lending & Credit",
+    "l2": "Consumer Lending & BNPL",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "ErudiFi (Danacita/Bukas) provides student loans to individuals in Indonesia and the Philippines, helping them pay for education and build credit history. Student financing is unsecured consumer lending distributed digitally."
+  },
+  {
+    "slug": "ethosx",
+    "l1": "Crypto & Digital Assets",
+    "l2": "DeFi & On-Chain Financial Protocols",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Investing & Wealth Management > Prediction Markets & Derivatives",
+    "rationale": "EthosX builds decentralized financial derivatives (options, hedging tokens) on blockchain rails with no centralized exchange or clearinghouse. The product is a smart-contract-based derivatives protocol, firmly in DeFi."
+  },
+  {
+    "slug": "facio",
+    "l1": "Lending & Credit",
+    "l2": "Earned Wage Access & Salary Finance",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Facio provides salary advances to employees in Brazil, allowing them to access earned wages before payday — a textbook earned wage access product."
+  },
+  {
+    "slug": "fampay",
+    "l1": "Banking & Accounts",
+    "l2": "Niche & Demographic-Specific Banking",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": "Banking & Accounts > Consumer Neobanks & Digital Banking",
+    "rationale": "FamPay is India's first neobank specifically designed for teenagers, offering UPI and card payments for minors under parental supervision. The demographic-specific account design — built for under-18s without a full bank account — places it clearly in niche banking."
+  },
+  {
+    "slug": "fazz",
+    "l1": "Banking & Accounts",
+    "l2": "Business & SMB Neobanks",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Payments & Money Movement > Merchant Acceptance & Payment Processing",
+    "rationale": "FAZZ is the leading all-in-one finance platform for businesses in Indonesia and Singapore, combining a business cash account, payment acceptance, corporate cards, and transfers. The business bank account is the core product even though payment acceptance is bundled."
+  },
+  {
+    "slug": "female-invest",
+    "l1": "Personal Finance & Tax",
+    "l2": "Financial Education & Comparison",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Investing & Wealth Management > Retail Brokerage & Self-Directed Trading",
+    "rationale": "Female Invest is a social e-learning app that educates women about finance and investing through community and content — the product is financial literacy, not execution. It does not hold money or execute trades."
+  },
+  {
+    "slug": "final",
+    "l1": "Lending & Credit",
+    "l2": "Consumer Lending & BNPL",
+    "l3": null,
+    "confidence": 0.68,
+    "adjacent": "Payments & Money Movement > Merchant Acceptance & Payment Processing",
+    "rationale": "Final is a credit card that generates multiple virtual card numbers to reduce payment fraud and give consumers control over merchant relationships. The underlying product is a credit card (a lending instrument), though the primary differentiation is payment security."
+  },
+  {
+    "slug": "finantier",
+    "l1": "Financial Infrastructure & Developer Tools",
+    "l2": "Open Banking & Financial Data APIs",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Finantier is the Plaid equivalent for Southeast Asia, providing open banking infrastructure and data products that connect to consumer/business bank accounts to enable the next generation of financial services — a direct fit for this L2."
+  },
+  {
+    "slug": "finary",
+    "l1": "Investing & Wealth Management",
+    "l2": "Retail Brokerage & Self-Directed Trading",
+    "l3": null,
+    "confidence": 0.60,
+    "adjacent": "Personal Finance & Tax > Financial Education & Comparison",
+    "rationale": "Finary positions itself as a social investing app where users share portfolios and collaborate on investment decisions. It straddles financial education and retail investing; since the explicit use case is investment discussion and collaboration, Investing is the best primary home."
+  },
+  {
+    "slug": "finary-com",
+    "l1": "Investing & Wealth Management",
+    "l2": "Robo-Advisory & Managed Portfolios",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": "Personal Finance & Tax > Personal Finance Management & Budgeting",
+    "rationale": "Finary.com empowers retail investors to track, manage, and invest their money across a single app, positioning itself as a new-generation wealth manager for Europe. The portfolio management and investing functionality puts it in robo-advisory, though the tracking layer overlaps with personal finance."
+  },
+  {
+    "slug": "finflx",
+    "l1": "Payroll, Benefits & Equity",
+    "l2": "Employee Benefits Administration",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": "Investing & Wealth Management > Robo-Advisory & Managed Portfolios",
+    "rationale": "FinFlx helps SMEs in MENA offer defined contribution pension plans (workplace savings) that comply with local labour laws, with digital employee record management and investment selection. This is fundamentally employee retirement benefit administration."
+  },
+  {
+    "slug": "fingo-africa",
+    "l1": "Banking & Accounts",
+    "l2": "Consumer Neobanks & Digital Banking",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Banking & Accounts > Niche & Demographic-Specific Banking",
+    "rationale": "Fingo is building a pan-African digital bank targeting young Africans with a full suite of financial services including personal and business accounts — a consumer neobank at its core. The youth angle creates overlap with niche banking but the pan-African / general consumer positioning is broader."
+  },
+  {
+    "slug": "finley",
+    "l1": "Business Finance & Treasury",
+    "l2": "Treasury & Cash Management",
+    "l3": null,
+    "confidence": 0.67,
+    "adjacent": "Financial Infrastructure & Developer Tools > Lending & Credit Infrastructure",
+    "rationale": "Finley simplifies debt capital raise and management for companies like Ramp and Arc, automating due diligence, compliance, and ongoing reporting with capital providers. The product helps the borrowing company manage its credit facilities — corporate treasury and capital management — though it also functions as lending infrastructure for the lenders."
+  },
+  {
+    "slug": "fintoc",
+    "l1": "Payments & Money Movement",
+    "l2": "Merchant Acceptance & Payment Processing",
+    "l3": null,
+    "confidence": 0.68,
+    "adjacent": "Financial Infrastructure & Developer Tools > Open Banking & Financial Data APIs",
+    "rationale": "Fintoc enables account-to-account payments in Mexico and Chile, letting businesses collect payments directly from bank accounts. The end product is payment acceptance via bank rails (similar to GoCardless), though it relies on open banking connectivity which creates an adjacent home."
+  },
+  {
+    "slug": "fintual",
+    "l1": "Investing & Wealth Management",
+    "l2": "Robo-Advisory & Managed Portfolios",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Fintual is a regulated wealth manager in Chile and Mexico that allows people to invest through a managed portfolio service, with over $2B AUM from 200,000+ customers. This is a classic robo-advisory / managed portfolio product."
+  },
+  {
+    "slug": "fira",
+    "l1": "Investing & Wealth Management",
+    "l2": "Retail Brokerage & Self-Directed Trading",
+    "l3": null,
+    "confidence": 0.55,
+    "adjacent": "Financial Infrastructure & Developer Tools > Open Banking & Financial Data APIs",
+    "rationale": "Fira is an AI-powered financial research platform for investment analysts, searching company filings and earnings reports to generate investment documents. None of the taxonomy L2s fit precisely; the closest is equity research tooling for investors, placing it in the investing segment, though it functions as B2B infrastructure for investment firms."
+  },
+  {
+    "slug": "fivestars",
+    "l1": "Payments & Money Movement",
+    "l2": "Merchant Acceptance & Payment Processing",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Business Finance & Treasury > Corporate Spend & Expense Management",
+    "rationale": "Fivestars is a payments and loyalty platform for local small businesses, enabling them to accept payments and retain customers through rewards. Payment acceptance is the core revenue driver; the loyalty layer is bundled to drive merchant adoption."
+  },
+  {
+    "slug": "flex",
+    "l1": "Payments & Money Movement",
+    "l2": "Merchant Acceptance & Payment Processing",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Payroll, Benefits & Equity > Employee Benefits Administration",
+    "rationale": "Flex is a payment platform that enables businesses to accept HSA and FSA payments (pre-tax health spending accounts), processing the transaction like a payment API. The product is primarily payment acceptance infrastructure, though the HSA/FSA angle creates adjacency to employee benefits."
+  },
+  {
+    "slug": "flinto",
+    "l1": "Banking & Accounts",
+    "l2": "Mobile Money & Agency Banking",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Banking & Accounts > Consumer Neobanks & Digital Banking",
+    "rationale": "Flinto is Mexico's digital wallet enabling cash-in/cash-out payments, merchant payments, and bill pay without requiring a traditional bank account — the hallmark of mobile money serving unbanked populations. The feature-phone/accessibility angle places it in mobile money over a full neobank."
+  },
+  {
+    "slug": "floatpays-inc",
+    "l1": "Lending & Credit",
+    "l2": "Earned Wage Access & Salary Finance",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Floatpays is an on-demand wage access platform for Africa (starting South Africa) that helps employees access, spend, save, and manage earned wages before payday — a direct-fit EWA product distributed through employers B2B2C."
+  },
+  {
+    "slug": "flutterflow",
+    "l1": "Financial Infrastructure & Developer Tools",
+    "l2": "Banking-as-a-Service & Embedded Finance",
+    "l3": null,
+    "confidence": 0.50,
+    "adjacent": null,
+    "rationale": "FlutterFlow is a general-purpose visual app development platform whose customers include large banks and financial institutions. It is not a dedicated financial services company, but is placed in Financial Infrastructure as the closest available segment given its role enabling financial app development."
+  },
+  {
+    "slug": "flutterwave",
+    "l1": "Payments & Money Movement",
+    "l2": "Merchant Acceptance & Payment Processing",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Flutterwave builds payment infrastructure connecting African businesses and banks to the global economy, providing APIs and tools for merchants to accept and process payments — the archetypal Stripe-model payment infrastructure company for Africa."
+  },
+  {
+    "slug": "flux",
+    "l1": "Payments & Money Movement",
+    "l2": "Merchant Acceptance & Payment Processing",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": "Lending & Credit > Consumer Lending & BNPL",
+    "rationale": "Flux builds a payment network for BNPL acceptance at point-of-sale in Mexico, enabling merchants to accept alternative credit options at their terminals. The company is on the payments side of the BNPL stack (acceptance/processing), not booking the loan."
+  },
+  {
+    "slug": "flux-2",
+    "l1": "Payments & Money Movement",
+    "l2": "Stablecoin & Alternative Payment Rails",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Payments & Money Movement > Cross-Border Payments & Remittances",
+    "rationale": "Flux-2 (Nigeria) is a cross-border payments app for merchants, freelancers, and P2P users enabling crypto or fiat payments without expensive fees. The crypto/stablecoin rails are central to the value proposition for cross-border settlement."
+  },
+  {
+    "slug": "fondeadora",
+    "l1": "Banking & Accounts",
+    "l2": "Consumer Neobanks & Digital Banking",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Fondeadora is the digital alternative to traditional Mexican banking, offering a mobile banking app and international Mastercard debit card to serve the 54M Mexicans unhappy with incumbents and 65M unbanked — a pure consumer neobank play."
+  },
+  {
+    "slug": "forage-2",
+    "l1": "Payments & Money Movement",
+    "l2": "Merchant Acceptance & Payment Processing",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Financial Infrastructure & Developer Tools > Banking-as-a-Service & Embedded Finance",
+    "rationale": "Forage provides a unified API enabling businesses to accept EBT SNAP and other government benefit payments online — payments infrastructure that unlocks a specific payment type for merchants. The government-benefits angle is a niche within payment acceptance."
+  },
+  {
+    "slug": "formance",
+    "l1": "Financial Infrastructure & Developer Tools",
+    "l2": "Banking-as-a-Service & Embedded Finance",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": "Payments & Money Movement > Merchant Acceptance & Payment Processing",
+    "rationale": "Formance is open-source infrastructure that enables fintech engineers to build complex flows of funds by weaving multiple payment rails together with internal ledger accounts — core financial plumbing for fintech builders. This is capability infrastructure rather than a consumer-facing financial product."
+  },
+  {
+    "slug": "fractal-labs",
+    "l1": "Investing & Wealth Management",
+    "l2": "Retail Brokerage & Self-Directed Trading",
+    "l3": null,
+    "confidence": 0.50,
+    "adjacent": "Crypto & Digital Assets > Crypto Exchanges & Trading Platforms",
+    "rationale": "Fractal Labs has no public description, but its founders include a former Virtu HFT quantitative trader and engineers from Google, suggesting a trading technology or fintech product. Classified under retail brokerage/trading with low confidence pending further information."
+  },
+  {
+    "slug": "fractional",
+    "l1": "Investing & Wealth Management",
+    "l2": "Alternative & Private Market Investing",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": null,
+    "rationale": "Fractional is a platform for co-ownership investing where motivated investors and entrepreneurs invest together, targeting access to private and early-stage company equity — an alternative investment marketplace."
+  },
+  {
+    "slug": "fragment",
+    "l1": "Financial Infrastructure & Developer Tools",
+    "l2": "Identity, KYC/AML & Compliance",
+    "l3": null,
+    "confidence": 0.60,
+    "adjacent": "Business Finance & Treasury > Financial Planning & Analysis (FP&A)",
+    "rationale": "Fragment builds task management software for fintech operations teams, handling human-in-the-loop workflows for onboarding and compliance — process automation that supports regulated financial services. The compliance and fintech operations focus makes Financial Infrastructure the best fit, though no L2 is a perfect match."
+  },
+  {
+    "slug": "frontpage",
+    "l1": "Personal Finance & Tax",
+    "l2": "Financial Education & Comparison",
+    "l3": null,
+    "confidence": 0.68,
+    "adjacent": "Investing & Wealth Management > Retail Brokerage & Self-Directed Trading",
+    "rationale": "FrontPage is a community platform for Indian traders and investors to connect, share ideas, and learn from each other — financial education and social content rather than trade execution. The investing discussion creates adjacency to retail brokerage."
+  },
+  {
+    "slug": "frubana-inc",
+    "l1": "Lending & Credit",
+    "l2": "SMB & Trade Finance",
+    "l3": null,
+    "confidence": 0.52,
+    "adjacent": "Business Finance & Treasury > Accounts Payable & Receivable Automation",
+    "rationale": "Frubana is a restaurant supply marketplace for LATAM — primarily a B2B commerce platform rather than a financial services company. It is classified here under SMB trade finance as the closest fit, given that supply chain marketplaces often embed trade credit, but confidence is low due to the mismatch."
+  },
+  {
+    "slug": "fuell",
+    "l1": "Business Finance & Treasury",
+    "l2": "Corporate Spend & Expense Management",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Fuell is a corporate expense management solution for SMEs that combines software and intelligent corporate cards into a unified platform for controlling employee spending — a direct fit for the corporate spend management segment."
+  },
+  {
+    "slug": "fundersclub",
+    "l1": "Investing & Wealth Management",
+    "l2": "Alternative & Private Market Investing",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "FundersClub is the first online venture capital platform, giving accredited investors access to early-stage tech startups (Coinbase, Instacart, etc.) — a clear alternative/private market investment platform."
+  },
+  {
+    "slug": "futureadvisor",
+    "l1": "Investing & Wealth Management",
+    "l2": "Robo-Advisory & Managed Portfolios",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "FutureAdvisor is a digital wealth management firm using software to deliver portfolio management at a fraction of traditional advisory fees to mass-affluent investors — the original robo-advisory model."
+  },
+  {
+    "slug": "gerald-technologies-inc",
+    "l1": "Lending & Credit",
+    "l2": "Consumer Lending & BNPL",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Lending & Credit > Earned Wage Access & Salary Finance",
+    "rationale": "Gerald provides BNPL and cash advances for household essentials with zero fees, targeting consumers needing financial flexibility between paychecks. The product is consumer credit (BNPL + cash advance), with the no-fee cash advance component creating minor overlap with EWA."
+  },
+  {
+    "slug": "gimbooks",
+    "l1": "Business Finance & Treasury",
+    "l2": "Financial Planning & Analysis (FP&A)",
+    "l3": null,
+    "confidence": 0.67,
+    "adjacent": "Business Finance & Treasury > Accounts Payable & Receivable Automation",
+    "rationale": "GimBooks offers cloud-based bookkeeping and business management for small businesses in India, including financial statements and business analysis with integrated banking. The financial reporting and analysis capability fits FP&A, though the bookkeeping/transaction workflow also overlaps with AP/AR automation."
+  },
+  {
+    "slug": "gimo",
+    "l1": "Lending & Credit",
+    "l2": "Earned Wage Access & Salary Finance",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "GIMO helps underbanked workers in Vietnam get paid as they earn it through employer-partnered early wage access, providing a mobile financial app as an employee benefit — a textbook B2B2C EWA product."
+  },
+  {
+    "slug": "glassjar",
+    "l1": "Personal Finance & Tax",
+    "l2": "Personal Finance Management & Budgeting",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": null,
+    "rationale": "Glassjar helps flatmates manage shared household expenses, tracking who owes whom and summarizing spending — shared expense management and budgeting for co-living arrangements within personal finance."
+  },
+  {
+    "slug": "glassmap",
+    "l1": "Personal Finance & Tax",
+    "l2": "Financial Education & Comparison",
+    "l3": null,
+    "confidence": 0.50,
+    "adjacent": null,
+    "rationale": "GlassMap was a location-sharing app acquired by Groupon in 2013 — it is not a financial services company and appears to be miscategorized in this corpus. The lowest-confidence general bucket in the taxonomy is assigned; no segment fits this company's actual business."
+  },
+  {
+    "slug": "globe",
+    "l1": "Crypto & Digital Assets",
+    "l2": "Crypto Exchanges & Trading Platforms",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Investing & Wealth Management > Prediction Markets & Derivatives",
+    "rationale": "Globe is a global cryptocurrency derivatives exchange (inventors of Bitcoin VIX and perpetual futures), operating as a trading venue for crypto financial instruments. The derivatives focus creates adjacency with prediction markets/derivatives."
+  },
+  {
+    "slug": "gocardless",
+    "l1": "Payments & Money Movement",
+    "l2": "Merchant Acceptance & Payment Processing",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "GoCardless is building the world's bank payment network, enabling businesses to collect recurring and one-off payments directly from bank accounts across 30+ countries — a global ACH/direct debit payment processing platform for merchants."
+  },
+  {
+    "slug": "godutch",
+    "l1": "Payments & Money Movement",
+    "l2": "Merchant Acceptance & Payment Processing",
+    "l3": null,
+    "confidence": 0.62,
+    "adjacent": "Personal Finance & Tax > Personal Finance Management & Budgeting",
+    "rationale": "goDutch is a group payments app for millennials enabling bill splitting and collective payment coordination at restaurants and social outings. The primary function is enabling group payment collection, making it payments-adjacent; the shared expense tracking also overlaps with personal finance management."
+  },
+  {
+    "slug": "goodcover",
+    "l1": "Insurance",
+    "l2": "Consumer & Personal Lines Insurance",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Goodcover is a digital renters insurance cooperative (MGA) that pools member premiums to pay claims and returns surplus as annual dividends — a direct-to-consumer personal lines insurance product."
+  },
+  {
+    "slug": "goodly",
+    "l1": "Payroll, Benefits & Equity",
+    "l2": "Employee Benefits Administration",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Lending & Credit > Consumer Lending & BNPL",
+    "rationale": "Goodly provides student loan repayment as an employer-sponsored employee benefit, helping companies attract and retain talent by contributing to workers' student debt. This is a tax-advantaged employee benefit product administered through employers."
+  },
+  {
+    "slug": "gotrade",
+    "l1": "Investing & Wealth Management",
+    "l2": "Retail Brokerage & Self-Directed Trading",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Gotrade is a Robinhood-equivalent for Southeast Asia, enabling retail investors to buy and trade US stocks, options, and ETFs from Singapore and surrounding markets — a classic retail brokerage for an underserved geography."
+  },
+  {
+    "slug": "grain",
+    "l1": "Lending & Credit",
+    "l2": "Consumer Lending & BNPL",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Banking & Accounts > Consumer Neobanks & Digital Banking",
+    "rationale": "Grain links a line of credit to a user's existing debit card based on cash flow, effectively transforming it into a credit card — a credit-building consumer lending product targeting millennials and immigrants without traditional credit history."
+  },
+  {
+    "slug": "grey",
+    "l1": "Banking & Accounts",
+    "l2": "Niche & Demographic-Specific Banking",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Payments & Money Movement > Cross-Border Payments & Remittances",
+    "rationale": "Grey provides US, EU, and UK bank accounts specifically for remote workers in emerging markets, enabling them to receive international salaries in foreign currency and convert locally. The demographic focus on digital nomads/remote workers in emerging markets is the defining niche."
+  },
+  {
+    "slug": "grin",
+    "l1": "Payments & Money Movement",
+    "l2": "Merchant Acceptance & Payment Processing",
+    "l3": null,
+    "confidence": 0.55,
+    "adjacent": "Banking & Accounts > Consumer Neobanks & Digital Banking",
+    "rationale": "Grin is a micromobility company for LatAm that also operates payments infrastructure — the financial component is embedded payments for mobility services rather than a standalone fintech product. Classified in payments with low confidence given the primary business is scooter/bike mobility."
+  },
+  {
+    "slug": "gromo",
+    "l1": "Personal Finance & Tax",
+    "l2": "Financial Education & Comparison",
+    "l3": null,
+    "confidence": 0.62,
+    "adjacent": "Insurance > Consumer & Personal Lines Insurance",
+    "rationale": "GroMo builds India's largest financial products distribution network through 1.2M independent agents, helping consumers discover and compare 100+ products across insurance, investments, and credit cards. The platform is fundamentally a financial product comparison and distribution channel, though insurance distribution is the largest vertical."
+  },
+  {
+    "slug": "groww",
+    "l1": "Investing & Wealth Management",
+    "l2": "Retail Brokerage & Self-Directed Trading",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Groww is India's largest stock broker by active NSE clients and the largest distributor of mutual fund SIPs — a comprehensive retail investment platform targeting Indian retail investors with stocks, ETFs, and mutual funds."
+  },
+  {
+    "slug": "gullak-money",
+    "l1": "Investing & Wealth Management",
+    "l2": "Robo-Advisory & Managed Portfolios",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Banking & Accounts > Consumer Neobanks & Digital Banking",
+    "rationale": "Gullak automates savings and invests them in gold on behalf of users, building an automated savings-to-investment product for Indian consumers who save in non-yield-generating bank deposits. The automated investment management places it in robo-advisory."
+  },
+  {
+    "slug": "handle",
+    "l1": "Business Finance & Treasury",
+    "l2": "Accounts Payable & Receivable Automation",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Payments & Money Movement > Merchant Acceptance & Payment Processing",
+    "rationale": "Handle automates manual and repetitive tasks throughout the construction payment lifecycle, helping suppliers manage compliance, invoicing, and payment collection. This is vertical AP/AR automation for the construction sector."
+  },
+  {
+    "slug": "hapi",
+    "l1": "Investing & Wealth Management",
+    "l2": "Retail Brokerage & Self-Directed Trading",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Hapi democratizes investing for LatAm consumers with commission-free access to US stocks, ETFs, and crypto — a Robinhood-model retail brokerage for Latin American retail investors."
+  },
+  {
+    "slug": "happl",
+    "l1": "Payroll, Benefits & Equity",
+    "l2": "Employee Benefits Administration",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Happl is a personalized employee benefits and engagement platform for global teams, giving employees choice in their perks while handling compliance and administration for employers — a direct-fit employee benefits administration product."
+  },
+  {
+    "slug": "haven",
+    "l1": "Lending & Credit",
+    "l2": "Real Estate & Mortgage Finance",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Haven is reimagining the US mortgage industry with a focus on the 53M homeowners with a mortgage, modernizing the digital experience and financial products for lenders and servicers throughout the home journey."
+  },
+  {
+    "slug": "healia",
+    "l1": "Insurance",
+    "l2": "Consumer & Personal Lines Insurance",
+    "l3": null,
+    "confidence": 0.67,
+    "adjacent": "Payroll, Benefits & Equity > Employee Benefits Administration",
+    "rationale": "Healia reinvents health insurance for dual income families by enabling employers to pay for out-of-pocket costs when employees enroll in a spouse's plan. The product is health insurance coordination, which sits at the intersection of personal lines insurance and employee benefits administration."
+  },
+  {
+    "slug": "hedgehog",
+    "l1": "Investing & Wealth Management",
+    "l2": "Robo-Advisory & Managed Portfolios",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Crypto & Digital Assets > DeFi & On-Chain Financial Protocols",
+    "rationale": "Hedgehog is a crypto robo-adviser that automatically manages users' digital asset portfolios across broad baskets covering 85% of crypto market cap. The automated portfolio management model places it in robo-advisory even though the underlying assets are cryptocurrencies."
+  },
+  {
+    "slug": "helicarrier-prev-buycoins",
+    "l1": "Crypto & Digital Assets",
+    "l2": "Crypto Exchanges & Trading Platforms",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Payments & Money Movement > Cross-Border Payments & Remittances",
+    "rationale": "Helicarrier (Buycoins) is a cryptocurrency exchange for Africa where users buy, sell, and manage crypto portfolios, with a secondary remittance product (Sendcash). The exchange/trading platform is the primary business."
+  },
+  {
+    "slug": "hello-chair",
+    "l1": "Financial Infrastructure & Developer Tools",
+    "l2": "Identity, KYC/AML & Compliance",
+    "l3": null,
+    "confidence": 0.50,
+    "adjacent": null,
+    "rationale": "Hello Chair is an applied machine learning and advertising technology company — it is not a financial services company and appears miscategorized in this corpus. No taxonomy segment fits accurately; Financial Infrastructure is assigned as the least-wrong category given ML/data technology, but confidence is minimal."
+  },
+  {
+    "slug": "hellobill",
+    "l1": "Business Finance & Treasury",
+    "l2": "Accounts Payable & Receivable Automation",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Financial Infrastructure & Developer Tools > Open Banking & Financial Data APIs",
+    "rationale": "Hellobill automatically downloads and aggregates all business PDF invoices/bills for accountants from platforms like AWS, Uber, and utilities — AP automation that digitizes inbound invoice collection and reduces manual accounting work."
+  },
+  {
+    "slug": "hent",
+    "l1": "Lending & Credit",
+    "l2": "Real Estate & Mortgage Finance",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Business Finance & Treasury > Accounts Payable & Receivable Automation",
+    "rationale": "Hent helps land lot developers manage sales receivables and access capital by connecting all stakeholders in real estate transactions — a real estate financing and receivables management product for property developers."
+  },
+  {
+    "slug": "heru",
+    "l1": "Personal Finance & Tax",
+    "l2": "Tax Filing & Compliance",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Heru provides tech-based tax automation for digital workers and SMEs in Mexico, automatically filing taxes, deducting expenses, issuing invoices, and collecting payments from a single app — a comprehensive tax compliance platform."
+  },
+  {
+    "slug": "hevn-inc",
+    "l1": "Payments & Money Movement",
+    "l2": "Stablecoin & Alternative Payment Rails",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": "Banking & Accounts > Business & SMB Neobanks",
+    "rationale": "HEVN enables companies to open business accounts across multiple countries and move money between them using stablecoin rails as a faster, cheaper alternative to SWIFT for international businesses. The stablecoin-as-settlement-rail is the core technical differentiation, creating adjacency with business banking."
+  },
+  {
+    "slug": "hexel",
+    "l1": "Crypto & Digital Assets",
+    "l2": "Web3 Financial Infrastructure & Security",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": null,
+    "rationale": "Hexel lets communities create their own cryptocurrencies — crypto token creation infrastructure for communities. This is Web3 developer/creator tooling in the crypto infrastructure segment."
+  },
+  {
+    "slug": "hitpay",
+    "l1": "Payments & Money Movement",
+    "l2": "Merchant Acceptance & Payment Processing",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "HitPay is a full-stack payments infrastructure platform for APAC businesses unifying e-commerce, POS, and B2B payments across cards, QR, digital wallets, and local rails — a comprehensive merchant payment processing solution for growing Asian businesses."
+  },
+  {
+    "slug": "honeydue",
+    "l1": "Personal Finance & Tax",
+    "l2": "Personal Finance Management & Budgeting",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Honeydue is the leading personal finance app for couples, enabling them to track bills, bank balances, and spending together — shared expense visibility and budgeting as a personal finance management product."
+  },
+  {
+    "slug": "hubuc",
+    "l1": "Financial Infrastructure & Developer Tools",
+    "l2": "Banking-as-a-Service & Embedded Finance",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "HUBUC is a global card issuing and payment processing engine providing APIs for fintechs and businesses to issue Visa/Mastercard cards and process payments — classic card-issuing BaaS infrastructure."
+  },
+  {
+    "slug": "human-interest",
+    "l1": "Payroll, Benefits & Equity",
+    "l2": "Employee Benefits Administration",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Human Interest makes 401(k) retirement plans affordable and accessible for small and medium businesses, administering employee retirement savings on behalf of employers — the paradigmatic employee benefits administration product for retirement."
+  },
+  {
+    "slug": "hypcloud",
+    "l1": "Lending & Credit",
+    "l2": "Real Estate & Mortgage Finance",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "hypcloud is a tech-enabled commercial mortgage broker that helps property owners access financing — real estate mortgage origination and brokerage in the commercial segment."
+  },
+  {
+    "slug": "hype",
+    "l1": "Crypto & Digital Assets",
+    "l2": "Crypto Exchanges & Trading Platforms",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Hype is a trading and social payments app for memecoins and crypto, enabling users to trade digital assets and send crypto to friends — a consumer-facing crypto trading and transfer platform."
+  },
+  {
+    "slug": "hyper",
+    "l1": "Payments & Money Movement",
+    "l2": "Merchant Acceptance & Payment Processing",
+    "l3": null,
+    "confidence": 0.60,
+    "adjacent": null,
+    "rationale": "Hyper enables creators to sell memberships to their Discord community — a subscription payment and monetization tool. The core function is enabling recurring payment collection for digital creators."
+  },
+  {
+    "slug": "hypercore",
+    "l1": "Financial Infrastructure & Developer Tools",
+    "l2": "Lending & Credit Infrastructure",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Hypercore is loan management software for small private lenders, automating workflows and providing real-time portfolio analytics — lending infrastructure for institutions that take credit risk, without Hypercore touching the loans itself."
+  },
+  {
+    "slug": "hyperseed",
+    "l1": "Business Finance & Treasury",
+    "l2": "Accounts Payable & Receivable Automation",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Hyperseed automates custom billing workflows using spreadsheet formulas, replacing manual billing work and homegrown systems — billing automation that directly supports the invoice-to-cash cycle."
+  },
+  {
+    "slug": "hypertrader",
+    "l1": "Crypto & Digital Assets",
+    "l2": "Crypto Exchanges & Trading Platforms",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "HyperTrader is a crypto trading terminal designed for professional traders, enabling fast execution, real-time position updates, and streamlined trading workflows across cryptocurrency exchanges."
+  },
+  {
+    "slug": "imt-care",
+    "l1": "Insurance",
+    "l2": "Consumer & Personal Lines Insurance",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Insurance > Insurtech Infrastructure & Claims",
+    "rationale": "IMT Care disrupts Indian insurance by creating innovative personal lines products (illness-specific, primary care, surgical coverage) and distributing them through empowered agents who collect 85% of Indian insurance premium. The product innovation and direct consumer insurance delivery places it in personal lines, with the agent empowerment technology overlapping with insurtech infrastructure."
+  }
+]

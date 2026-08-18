@@ -1,0 +1,30 @@
+slug: neuron-industries
+name: Neuron Industries
+website: https://neuronindustries.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 2
+pages_failed: 0
+images_downloaded: 4
+skipped: null
+error: null
+pages:
+  - url: https://neuronindustries.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 4
+  - url: https://neuronindustries.com/learn-more
+    route: /learn-more
+    file: learn-more.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://neuronindustries.com/features/synapse-workspace.jpg
+    file: 01_synapse-workspace.jpg
+  - url: https://neuronindustries.com/features/synapse-io-config.jpg
+    file: 02_synapse-io-config.jpg
+  - url: https://neuronindustries.com/features/synapse-versions.jpg
+    file: 03_synapse-versions.jpg
+  - url: https://neuronindustries.com/features/synapse-history.jpg
+    file: 04_synapse-history.jpg

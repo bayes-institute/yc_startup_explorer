@@ -1,0 +1,55 @@
+slug: peer5
+name: Peer5
+url: https://www.ycombinator.com/companies/peer5
+tagline: P2P delivery network that enables high quality video streaming
+description: "Peer5's P2P CDN improves content delivery for live and on demand video streams. As video streaming continues to become more mainstream and the streams themselves become HD and 4K, traditional CDNs struggle to deliver high quality viewing experiences. Many publishers try to keep up with peak demand by paying for more servers, many of which are almost never used and struggle with video playback. Not only is this expensive, but it's also inefficient, which is why at Peer5, we've created a P2P CDN to boost your video streaming capabilities. \r\n\r\nOur CDN works with your servers to ensure that as your viewership increases, your network gets stronger by offloading bandwidth to our peer network. On average, this has been shown to increase server capacity by 20x, offload 70% of bandwidth, increase viewing time by 30% and decrease instances of rebuffering by 40%.\r\n\r\nOur video streaming CDN uses emerging technologies, including HTML5 and WebRTC. They require no installation by end users and offer easy integration for content providers. We support many different streaming protocols, players and media servers."
+batch: W17
+batch_name: Winter 2017
+status: Acquired
+year_founded: 2012
+team_size: 11
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Video
+market_industries:
+  primary: Media & Entertainment
+  secondary: null
+  segment:
+    l1: Video & Film Technology
+    l2: Video Infrastructure & Delivery
+    confidence: 0.87
+    rationale: P2P CDN for efficient video streaming delivery.
+tags: null
+links:
+  website: https://www.peer5.com
+  linkedin: https://www.linkedin.com/company/peer5/
+  twitter: https://twitter.com/peer5
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/peer5
+  github: null
+founders:
+  - name: Hadar Weiss
+    role: Founder/CEO
+    bio: Co-Founder and CEO of Peer5, Acquired by Microsoft
+    twitter: https://twitter.com/whadar
+    linkedin: https://www.linkedin.com/in/whadar
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ffc9cc0f9b11af8c0dc1c11a5aa10564a6b3ac7d.jpg
+  - name: Shachar Zohar
+    role: Founder/CTO
+    bio: fix for "founder_bio Your Founder Bio needs to be filled out.'
+    twitter: null
+    linkedin: https://il.linkedin.com/in/shachar-zohar-2356a72
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/0a882026e2f3793a1182a9172415ec7d6cc37919.jpg
+news:
+  - title: Microsoft Acquires Peer5 to Enhance Live Video Streaming in Microsoft Teams
+    url: https://techcommunity.microsoft.com/t5/microsoft-teams-blog/microsoft-acquires-peer5-to-enhance-live-video-streaming-in/ba-p/2628950
+    date: Aug 10, 2021
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 1559
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/8e0d56341c205ff1b0f1dda68334bc8576895953.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

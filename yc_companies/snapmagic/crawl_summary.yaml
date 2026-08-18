@@ -1,0 +1,58 @@
+slug: snapmagic
+name: SnapMagic
+website: https://www.snapmagic.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.snapmagic.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.snapmagic.com/products
+    route: /products
+    file: products.md
+    status: success
+    images_saved: 0
+  - url: https://www.snapmagic.com/about-us
+    route: /about-us
+    file: about-us.md
+    status: success
+    images_saved: 0
+  - url: https://www.snapmagic.com/for-component-suppliers
+    route: /for-component-suppliers
+    file: for-component-suppliers.md
+    status: success
+    images_saved: 0
+  - url: https://insights.snapmagic.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://insights.snapmagic.com/syndication
+    route: /syndication
+    file: syndication.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/648e7465292fcaf911b3f151/651fa44af679fee7c464a9bb_chip3.png
+    file: 01_651fa44af679fee7c464a9bb_chip3.png
+  - url: https://cdn.prod.website-files.com/648e7465292fcaf911b3f151/653f15665f6a5c22a90e8754_arrow-4.svg
+    file: 02_653f15665f6a5c22a90e8754_arrow-4.svg
+  - url: https://cdn.prod.website-files.com/648e7465292fcaf911b3f151/648f8ecb1719cb17513f87ee_mouser%201.png
+    file: 03_648f8ecb1719cb17513f87ee_mouser_201.png
+  - url: https://cdn.prod.website-files.com/648e7465292fcaf911b3f151/64905d9ea28739736fbfe175_a.svg
+    file: 04_64905d9ea28739736fbfe175_a.svg
+  - url: https://cdn.prod.website-files.com/648e7465292fcaf911b3f151/64906ab664fa6e880b9a7bb0_e.png
+    file: 05_64906ab664fa6e880b9a7bb0_e.png
+  - url: https://cdn.prod.website-files.com/648e7465292fcaf911b3f151/64906ab7cedfd0da13f0508e_cs.png
+    file: 06_64906ab7cedfd0da13f0508e_cs.png
+  - url: https://cdn.prod.website-files.com/648e7465292fcaf911b3f151/64905da941ecae83932d67c8_z.svg
+    file: 07_64905da941ecae83932d67c8_z.svg
+  - url: https://cdn.prod.website-files.com/648e7465292fcaf911b3f151/653f14daf87406bdcd864965_arrow-2.svg
+    file: 08_653f14daf87406bdcd864965_arrow-2.svg

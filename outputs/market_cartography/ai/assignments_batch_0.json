@@ -1,0 +1,722 @@
+[
+  {
+    "slug": "10-by-10",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "HR, Recruiting & Workforce",
+    "confidence": 0.82,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Logistics, Supply Chain & Fleet",
+    "rationale": "10by10 is a marketplace that pools candidates across recruitment agencies to match them with companies, a talent-acquisition workflow tool sold to recruiting professionals. The core value is improving hiring velocity through candidate pooling rather than any industry-specific knowledge."
+  },
+  {
+    "slug": "100x",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.57,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "The tagline 'Create, Share, and Monetize AI Agents' with no additional description points to a platform for building and distributing AI agents, consistent with an AI app builder or agent marketplace. Confidence is limited by the absence of a description."
+  },
+  {
+    "slug": "10x",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Revenue > Sales & Prospecting",
+    "rationale": "10x connects to dental practice patient databases to identify overdue recalls and unscheduled treatment plans, then uses AI calling and texting to re-engage patients — a patient access and revenue-cycle function specific to dental practices. The dental-specific integration and patient scheduling workflow place it squarely in Healthcare Delivery administration rather than generic sales."
+  },
+  {
+    "slug": "10x-science",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Drug Discovery & Biological R&D",
+    "confidence": 0.88,
+    "adjacent": "Vertical Intelligence > Life Sciences > Labs, Trials & Biomanufacturing",
+    "rationale": "10x Science builds frontier AI models for protein characterization to support drug development, helping scientists understand whether therapeutic candidates will advance to the clinic. This is deep biological R&D tooling whose value is inseparable from the drug discovery pipeline."
+  },
+  {
+    "slug": "1910",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Drug Discovery & Biological R&D",
+    "confidence": 0.90,
+    "adjacent": "Vertical Intelligence > Life Sciences > Labs, Trials & Biomanufacturing",
+    "rationale": "1910 is an AI-native biotech integrating multimodal data, frontier AI models, and high-throughput lab automation for small and large molecule drug discovery — a canonical drug-discovery platform whose entire value proposition is therapeutic R&D."
+  },
+  {
+    "slug": "1stcollab",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Revenue > Sales & Prospecting",
+    "rationale": "1stCollab automates influencer marketing programs end-to-end — search, outreach, contracts, and optimization — a marketing-function tool sold to brands and agencies across industries. Its value does not depend on any single industry's regulatory or domain knowledge."
+  },
+  {
+    "slug": "20n",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Drug Discovery & Biological R&D",
+    "confidence": 0.80,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Materials & Scientific Engineering",
+    "rationale": "20n provides computational systems that predict DNA design for industrial biotech and health applications, treating biological data as a big-data problem to drive novel DNA sequences. The life-sciences focus on sequencing, synthesis, and computation for therapeutics and industrial biotech anchors it in biological R&D."
+  },
+  {
+    "slug": "21st",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.82,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "21st.dev is a React component registry and SDK layer used by 2M developers to build AI-powered and agent-powered applications — a classic developer tooling play at the AI app-builder layer. The primary customer is a developer, not a business-function buyer."
+  },
+  {
+    "slug": "222",
+    "l1": "Personal AI",
+    "l2": "Relate & Belong",
+    "l3": "Social, Companionship & Communication",
+    "confidence": 0.65,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Restaurants, Hospitality & Travel",
+    "rationale": "222 uses AI recommendations to facilitate in-person social interactions at local venues and events, with an IRL marketplace for social experiences — a consumer social-discovery product. The venue-booking angle creates some overlap with hospitality but the social-facilitation mission is primary."
+  },
+  {
+    "slug": "64x-bio",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Labs, Trials & Biomanufacturing",
+    "confidence": 0.82,
+    "adjacent": "Vertical Intelligence > Life Sciences > Drug Discovery & Biological R&D",
+    "rationale": "64x Bio's VectorSelect platform uses massively parallelized screens and computational insights to engineer high-yield cell lines and production technologies for gene therapies — biomanufacturing infrastructure for next-generation medicines. The focus on scaling production rather than discovering new targets places it in biomanufacturing over discovery."
+  },
+  {
+    "slug": "6thsense",
+    "l1": "Embodied AI",
+    "l2": "Robotics Platforms",
+    "l3": "General Robotics & Enabling Hardware",
+    "confidence": 0.58,
+    "adjacent": "Enabling AI > Compute & Silicon > Edge & Specialized Compute",
+    "rationale": "The tagline 'A nervous system for physical AI' with no further description strongly implies sensing or actuation hardware for physical AI systems rather than a software application. Confidence is limited by the absence of a description."
+  },
+  {
+    "slug": "83-sciences",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Materials & Scientific Engineering",
+    "confidence": 0.87,
+    "adjacent": "Enabling AI > Data & Context > Data Acquisition & Labeling",
+    "rationale": "83 Sciences mines discarded experimental data with AI to drive materials discovery for the new Industrial Revolution — a focused materials-science R&D platform whose value is inseparable from experimental data in physical science. The 'next Industrial Revolution' framing and materials focus place it in Materials & Scientific Engineering."
+  },
+  {
+    "slug": "a0-dev",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "a0.dev is a platform that generates custom React Native mobile app projects for developers, dramatically accelerating mobile app development — an AI coding and build-acceleration tool sold to mobile developers. The customer is a developer, but the product delivers a business outcome (faster app delivery) rather than enabling-layer infrastructure."
+  },
+  {
+    "slug": "a1zap-by-a1base",
+    "l1": "Personal AI",
+    "l2": "Create & Produce",
+    "l3": "Personal Creation & Productivity",
+    "confidence": 0.55,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "A1Zap is described as a social network where individuals build tools, games, chatbots, and interactive experiences to share with friends and campus communities — more consumer creation platform than developer infrastructure. The social sharing and campus positioning tip it toward Personal AI despite the building angle."
+  },
+  {
+    "slug": "abacum",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.90,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Search, Research & Analytics",
+    "rationale": "Abacum is an AI-native FP&A platform that helps finance teams with reporting, revenue forecasting, headcount planning, and scenario modeling — a direct fit for corporate finance and business operations. The buyer is a finance leader or CFO, not an industry specialist."
+  },
+  {
+    "slug": "abalone-bio",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Drug Discovery & Biological R&D",
+    "confidence": 0.87,
+    "adjacent": "Vertical Intelligence > Life Sciences > Labs, Trials & Biomanufacturing",
+    "rationale": "Abalone Bio creates activating antibody drugs for obesity and metabolic disease using high-throughput ML to measure antibodies for pharmacological activity at 100M-antibody scale — a drug discovery platform whose value is entirely in therapeutic R&D."
+  },
+  {
+    "slug": "abel",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Legal, Compliance & Risk",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Search, Research & Analytics",
+    "rationale": "Abel transforms law firm document review for litigation, enabling attorneys to answer nuanced questions across thousands of documents — a legal-workflow AI tool sold to litigation teams. The litigation document-review use case is a core legal function that sits within Legal, Compliance & Risk."
+  },
+  {
+    "slug": "abstra",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.80,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Abstra lets finance teams build, run, and automate workflows using Python and AI for reporting, reconciliations, approvals, and ERP integrations — a finance-operations automation platform. The SAP/ERP integration and finance-team buyer profile anchor it in finance operations."
+  },
+  {
+    "slug": "absurd",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Content, Design & Media Production",
+    "rationale": "Absurd makes AI brand and performance ads at scale, specializing in high-view-count video ads for brands — a marketing creative tool whose primary purpose is advertising effectiveness. The ad-performance framing (Kalshi, 1M+ views) places it in Marketing over pure content production."
+  },
+  {
+    "slug": "abundant",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Synthetic & Multimodal Data",
+    "confidence": 0.80,
+    "adjacent": "Enabling AI > Models & Training > Training, Fine-tuning & Optimization",
+    "rationale": "Abundant creates environments and datasets for reinforcement learning by leveraging simulation and model training, generating billions of training tokens monthly for top AI labs and Fortune 500 enterprises — synthetic/simulated data generation for AI model development."
+  },
+  {
+    "slug": "accend",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.90,
+    "adjacent": "Horizontal Work > Business Operations > Finance, Accounting & Procurement",
+    "rationale": "Accend automates commercial underwriting workflows for banks and fintechs — document intake, financial statement spreading, cash flow modeling, credit memos — with audit-ready AI. The regulated credit-underwriting workflow and bank/fintech buyer make this clearly Financial Services."
+  },
+  {
+    "slug": "acely",
+    "l1": "Personal AI",
+    "l2": "Learn & Advance",
+    "l3": "Learning, Tutoring & Career",
+    "confidence": 0.82,
+    "adjacent": "Vertical Intelligence > Education & Training > Institutional Learning & Teaching",
+    "rationale": "Acely is an AI tutor for the digital SAT and ACT helping students get into their dream college — a consumer-facing personalized tutoring product sold directly to high school students and families. The individual learner as primary beneficiary places this in Personal AI rather than institutional education."
+  },
+  {
+    "slug": "acolite",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Insurance Distribution & Operations",
+    "confidence": 0.80,
+    "adjacent": "Vertical Intelligence > Built World > Construction & Field Operations",
+    "rationale": "Acolite is an AI-powered insurance brokerage purpose-built for the construction industry, combining technology with licensed brokers to help contractors get coverage faster. While construction-specific, the primary product is insurance brokerage — placing it in Insurance Distribution rather than the Built World vertical."
+  },
+  {
+    "slug": "acrely",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Voice & Speech Infrastructure",
+    "confidence": 0.80,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Acrely enables enterprises to build and deploy enterprise-grade voice agents with both cloud and on-prem offerings — a voice-agent platform infrastructure layer sold to developers and enterprises building voice AI experiences. This is infrastructure for voice AI rather than an end-user application."
+  },
+  {
+    "slug": "activeloop",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Retrieval, Memory & Knowledge",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Data & Context > Data Pipelines & Transformation",
+    "rationale": "Activeloop's Deep Lake is a vector database with multi-modal dataset storage, versioning, and streaming for AI training — serving as both a dataset management layer and vector retrieval store for LLM fine-tuning. The dual dataset+vector-store positioning fits Retrieval, Memory & Knowledge."
+  },
+  {
+    "slug": "activepieces",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "General Workflow & Back Office",
+    "confidence": 0.80,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Activepieces is an open-source AI-first no-code business automation tool for building workflows like CRM notifications and Slack alerts — a workflow automation platform sold to business teams. The business-automation positioning (Zapier-like) fits General Workflow & Back Office more than enabling-layer infrastructure."
+  },
+  {
+    "slug": "adam",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Content, Design & Media Production",
+    "confidence": 0.65,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Manufacturing, Quality & Maintenance",
+    "rationale": "Adam is AI-powered CAD that transforms text into parametric designs for engineering teams. While CAD spans many industries, the product is a horizontal design-creation tool sold to engineers across sectors rather than a manufacturing-operations system — placing it in Content, Design & Media Production."
+  },
+  {
+    "slug": "adapted",
+    "l1": "Personal AI",
+    "l2": "Health & Wellbeing",
+    "l3": "Personal Health, Fitness & Wellness",
+    "confidence": 0.82,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "Adapted is an AI physical therapist app for athletes — available on iOS, sold directly to individuals for personalized injury rehab, prehab, and mobility programs. The consumer app store distribution and individual-athlete buyer place it firmly in Personal AI Health & Wellbeing."
+  },
+  {
+    "slug": "adaptional",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Insurance Distribution & Operations",
+    "confidence": 0.88,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Administration, RCM & Patient Access",
+    "rationale": "Adaptional builds agentic AI for insurance claims review, already deployed at major P&C carriers to manage adjuster workflows — a deep operational product for the insurance claims lifecycle. The P&C carrier deployment and claims-specific automation anchor it firmly in Insurance Distribution & Operations."
+  },
+  {
+    "slug": "aden",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Aden is an open-source agent generation framework (hive) — a canonical enabling-layer product whose sole purpose is helping developers build AI agents. The open-source GitHub-linked nature confirms it is infrastructure for AI builders, not an end-user application."
+  },
+  {
+    "slug": "adentris",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.82,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "Adentris is an AI compliance copilot for hospitals and clinics that finds and fixes documentation mistakes leading to denied insurance claims — a revenue cycle and medical documentation compliance product. The denied-claims prevention focus places it in Administration & RCM rather than purely clinical care."
+  },
+  {
+    "slug": "adni",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.70,
+    "adjacent": "Horizontal Work > Business Operations > HR, Recruiting & Workforce",
+    "rationale": "Adni is a career and recruiting platform exclusively for healthcare workers and employers, with AI recruiting agents for clinical hiring at Penn Medicine and similar institutions. The healthcare-specific credentialing, peer network, and clinical staffing focus make this a healthcare operations tool rather than generic HR."
+  },
+  {
+    "slug": "adravision",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Clinical Care, Diagnostics & Documentation",
+    "confidence": 0.83,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Administration, RCM & Patient Access",
+    "rationale": "Adravision automates dental clinic diagnostics, documentation, and patient education, plus processes dental insurance claims by analyzing X-rays and unstructured data — primarily a clinical and diagnostic imaging AI. The diagnostic X-ray analysis is the core product, though it also touches claims processing."
+  },
+  {
+    "slug": "adri-ai",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.82,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Adri AI builds agents covering the complete SAP development workflow from requirement analysis to production-ready code — an AI coding assistant specialized for SAP engineers. The developer-facing coding-acceleration purpose fits Coding, Build & Documentation."
+  },
+  {
+    "slug": "adyn",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Clinical Care, Diagnostics & Documentation",
+    "confidence": 0.68,
+    "adjacent": "Personal AI > Health & Wellbeing > Personal Health, Fitness & Wellness",
+    "rationale": "Adyn offers the first diagnostic test designed to prevent birth control side effects — a clinical diagnostic product for individuals. While marketed to patients, it is a medical diagnostic test that sits closer to clinical diagnostics than consumer wellness given the clinical testing nature."
+  },
+  {
+    "slug": "aedilic",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "AI Security, Safety & Governance",
+    "confidence": 0.80,
+    "adjacent": "Horizontal Work > Business Operations > Legal, Compliance & Risk",
+    "rationale": "Aedilic is open-source software for detecting AI-generated images, deepfakes, and GAN outputs — a safety and content-integrity tool whose primary use is protecting against AI-generated misinformation. This fits AI Security, Safety & Governance as it guards against harmful AI outputs."
+  },
+  {
+    "slug": "aegis",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Aegis automates insurance denial appeals for healthcare providers from intake to resolution, helping billing teams recover lost revenue — a purpose-built healthcare revenue cycle management tool. The denial-appeal workflow is a defining RCM function with no cross-industry analog."
+  },
+  {
+    "slug": "aemon",
+    "l1": "Enabling AI",
+    "l2": "Models & Training",
+    "l3": "AI Research & Reasoning Systems",
+    "confidence": 0.67,
+    "adjacent": "Horizontal Work > Software Engineering & IT > Coding, Build & Documentation",
+    "rationale": "Aemon is an autonomous research engineer that generates, tests, and evolves thousands of solution approaches at machine speed to solve NP-hard optimization problems — an AI reasoning and autonomous research system. Setting world records on optimization benchmarks positions it closer to research systems than a standard coding tool."
+  },
+  {
+    "slug": "aesthetic",
+    "l1": "Personal AI",
+    "l2": "Create & Produce",
+    "l3": "Personal Creation & Productivity",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Content, Design & Media Production",
+    "rationale": "Aesthetic generates high-quality visuals trained on a user's unique style — a personalized image-generation tool positioned as a creative assistant. The 'trained on your unique style' framing and creative-apprentice branding suggest consumer/prosumer use rather than professional brand marketing."
+  },
+  {
+    "slug": "affil-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Fraud, Identity & Financial Compliance",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Business Operations > Legal, Compliance & Risk",
+    "rationale": "Affil.ai builds AI compliance for external marketing at financial companies, ensuring creator content meets credit card marketing guidelines — a financial-services compliance product specific to regulated marketing in banking. The financial regulatory context (credit card guidelines) justifies placing it in Financial Compliance rather than generic marketing."
+  },
+  {
+    "slug": "affogato-ai",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Content, Design & Media Production",
+    "rationale": "Affogato AI is an AI video agent for creating TikTok ads, Instagram Reels, and branded campaign videos for businesses, eCommerce sellers, and agencies — a performance advertising creative tool. The ad/campaign framing and business buyer place it in Marketing & Advertising."
+  },
+  {
+    "slug": "aftercare",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Search, Research & Analytics",
+    "confidence": 0.75,
+    "adjacent": "Horizontal Work > Revenue > Marketing, Advertising & Growth",
+    "rationale": "Aftercare runs AI-powered surveys with intelligent follow-up questions, providing skilled-interviewer-grade qualitative insights at scale — a research and insight tool for any knowledge worker needing deeper respondent data. The research-and-insight value proposition fits Search, Research & Analytics."
+  },
+  {
+    "slug": "afterquery",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Acquisition & Labeling",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Data & Context > Synthetic & Multimodal Data",
+    "rationale": "AfterQuery is an applied research lab that curates data solutions for frontier foundation model development, serving every frontier AI lab — a data curation and preparation service for model developers. The foundation-model-training customer and data-curation product fit Data Acquisition & Labeling."
+  },
+  {
+    "slug": "agave",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Construction & Field Operations",
+    "confidence": 0.80,
+    "adjacent": "Horizontal Work > Business Operations > Finance, Accounting & Procurement",
+    "rationale": "Agave spent three years building API integrations across legacy construction software to deploy AI for construction invoicing, expenses, compliance, and billing. The deep integration with construction-specific ERP systems (Procore investors) and the $12T construction industry positioning make this a Built World play despite the financial-operations feature set."
+  },
+  {
+    "slug": "agency",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Legal, Compliance & Risk",
+    "confidence": 0.78,
+    "adjacent": "Enabling AI > Deploy & Control > AI Security, Safety & Governance",
+    "rationale": "Agency replaces security and compliance headcount with AI, providing virtual CISO coverage and managing SOC 2, ISO 27001, CMMC, HIPAA, and GDPR compliance programs for companies. The compliance-management and risk-program focus on cross-industry regulatory standards places it in Legal, Compliance & Risk."
+  },
+  {
+    "slug": "agent-fm",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.78,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Agent FM is a desktop app giving engineers a unified group chat to monitor and steer multiple coding agents (Claude Code, Codex) with live updates — a developer productivity tool for managing AI coding workflows. It serves the engineer rather than the AI builder, placing it in Software Engineering rather than Enabling AI."
+  },
+  {
+    "slug": "agentcard",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.78,
+    "adjacent": "Enabling AI > Deploy & Control > AI Security, Safety & Governance",
+    "rationale": "Agentcard provides debit cards and payment APIs for AI agents to issue cards and pay for things autonomously — infrastructure that enables agents to act in the real world financially. This is agent-execution infrastructure, closely related to agent frameworks, with some security/authorization overlap."
+  },
+  {
+    "slug": "agentcollect",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Revenue > Customer Support & Success",
+    "rationale": "AgentCollect uses AI agents for B2B debt collection — calling, emailing, texting to recover aged receivables for companies like Dell, Microsoft, and FedEx. Debt collection is a core banking/lending workflow; the B2B AR focus and financial recovery mission fit Banking, Lending, Payments & Investing."
+  },
+  {
+    "slug": "agentic-fabriq",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "AI Security, Safety & Governance",
+    "confidence": 0.88,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Agentic Fabriq is a control plane for AI agents providing identity, scoped permissions, approval flows, and audit logs — purpose-built AI governance infrastructure for managing agent access and authorization. This is a textbook AI Security, Safety & Governance product as agents proliferate."
+  },
+  {
+    "slug": "agentic-labs-2",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.80,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Agentic Labs (Glide) is an AI-first editor for writing technical design docs that connects to codebases, saving engineering teams time on triage, planning, and implementation — a software documentation and design tool for developer teams. The engineering planning-to-code workflow sits in Coding, Build & Documentation."
+  },
+  {
+    "slug": "agentin-ai",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "General Workflow & Back Office",
+    "confidence": 0.75,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Agentin AI builds agents that move data and take actions across enterprise systems like Salesforce, NetSuite, and SAP, using RL to adapt to each company's customized environment. The cross-enterprise-system automation without a single-function focus fits General Workflow & Back Office."
+  },
+  {
+    "slug": "agentmail",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "AgentMail provides email inbox APIs for AI agents, giving agents their own inboxes like Gmail does for humans — infrastructure primitives that enable agents to send, receive, and process email. This is agent-execution infrastructure at the plumbing layer."
+  },
+  {
+    "slug": "agentphone",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Build & Orchestrate > Voice & Speech Infrastructure",
+    "rationale": "AgentPhone gives AI agents their own phone numbers to reach people through messages and calls, arguing that agents without phone identity can't act in the real world. This is agent-enabling telecommunications infrastructure, similar to AgentMail in concept."
+  },
+  {
+    "slug": "agilemd",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Clinical Care, Diagnostics & Documentation",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "AgileMD builds real-time predictive analytics and clinical algorithms for hospitals, helping thousands of doctors and nurses make evidence-based medical decisions — a clinical decision support system with deep EHR and hospital-workflow integration."
+  },
+  {
+    "slug": "agnost-ai",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Agnost AI reads production AI conversations, clusters intent patterns, identifies failure points, and opens PRs to improve chat and voice agents — an observability and evaluation platform for conversational AI systems. The production-monitoring and automated-improvement loop fits Evaluation & Observability."
+  },
+  {
+    "slug": "ai-2",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Legal, Compliance & Risk",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "&AI is a collaborative workspace for patent litigators delivering trial-ready work product — a specialized legal AI tool for IP litigation teams. Patent litigation is a core legal function, making this a clear Legal, Compliance & Risk placement."
+  },
+  {
+    "slug": "ai-coach",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "COACH is an AI sales coach for in-person sales teams that analyzes recorded meetings to identify what top closers do differently and coaches all reps with personalized feedback — a sales performance and coaching tool across industries."
+  },
+  {
+    "slug": "ai-fashion",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Retail & E-commerce Operations",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Content, Design & Media Production",
+    "rationale": "AI.Fashion is an AI creative suite specifically for fashion brands — digital garment creation before production and photorealistic imagery for eCommerce — deeply tied to fashion retail workflows and merchandising. The fashion-industry specificity and eCommerce integration make this a retail vertical play rather than generic content production."
+  },
+  {
+    "slug": "ai-insurance",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Insurance Distribution & Operations",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "AI Insurance is an all-in-one platform that runs small-to-midsize insurance companies, replacing spreadsheets and filing cabinets for the complete insurance business operation. The insurance-company-as-primary-buyer and full-business-operations scope is a textbook Insurance Distribution & Operations placement."
+  },
+  {
+    "slug": "ai-tech-packs",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Retail & E-commerce Operations",
+    "confidence": 0.75,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Manufacturing, Quality & Maintenance",
+    "rationale": "AI Tech Packs generates factory-ready tech packs for apparel design teams at brands, licensing companies, and manufacturers — a workflow automation tool specific to the fashion/apparel industry's design-to-production process. The apparel retail and manufacturing buyer makes this a Movement & Commerce retail vertical product."
+  },
+  {
+    "slug": "aios",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.68,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "AIOS describes building the AI operating system for consumer healthcare with end-to-end care and near-zero marginal human time — replacing legacy healthcare workflows with software-driven care. The healthcare-delivery mission with administrative and operational automation leans toward Administration & Patient Access, though the clinical scope is ambiguous."
+  },
+  {
+    "slug": "aiprise",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Fraud, Identity & Financial Compliance",
+    "confidence": 0.83,
+    "adjacent": "Horizontal Work > Business Operations > Legal, Compliance & Risk",
+    "rationale": "AiPrise is a global compliance platform for verifying customers with 800+ business data points and 100+ individual data points — a KYB/KYC identity verification and onboarding compliance product aimed at regulated entities. The customer-verification and onboarding-compliance scope squarely fits Fraud, Identity & Financial Compliance."
+  },
+  {
+    "slug": "airbyte",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Retrieval, Memory & Knowledge",
+    "confidence": 0.80,
+    "adjacent": "Enabling AI > Data & Context > Data Pipelines & Transformation",
+    "rationale": "Airbyte Agents provides a Context Store that unifies entities from Salesforce, Stripe, Zendesk for AI agents via MCP and SDK, while Airbyte's core is a leading open data movement platform — the new AI-agent context layer is the strategic direction, making Retrieval, Memory & Knowledge the best fit, with Data Pipelines as a close second."
+  },
+  {
+    "slug": "aircaps",
+    "l1": "Personal AI",
+    "l2": "Assist & Discover",
+    "l3": "Personal Assistants & Search",
+    "confidence": 0.62,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Meetings, Documents & Collaboration",
+    "rationale": "AirCaps is an AR-glasses AI copilot for in-person conversations with live captions, translations, and AI meeting notes — a wearable personal AI assistant for real-world interactions. The AR glasses consumer device and personal-use framing edge it toward Personal AI, though business meeting use cases give it a plausible Horizontal Work placement."
+  },
+  {
+    "slug": "airo-health",
+    "l1": "Personal AI",
+    "l2": "Health & Wellbeing",
+    "l3": "Personal Health, Fitness & Wellness",
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Airo Health is a wearable armband that passively tracks and manages mental health for individuals — a consumer health monitoring device with AI. The personal mental-health tracking and individual user focus make this a clear Personal AI Health & Wellbeing product."
+  },
+  {
+    "slug": "airtrain-ai",
+    "l1": "Enabling AI",
+    "l2": "Models & Training",
+    "l3": "Training, Fine-tuning & Optimization",
+    "confidence": 0.88,
+    "adjacent": "Enabling AI > Data & Context > Data Acquisition & Labeling",
+    "rationale": "Airtrain AI is a no-code data curation platform for LLM fine-tuning and evaluation, helping businesses replace expensive large models with fine-tuned smaller models on high-quality datasets. The fine-tuning-and-data-curation product for LLM optimization is a textbook Training, Fine-tuning & Optimization placement."
+  },
+  {
+    "slug": "airweave",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Retrieval, Memory & Knowledge",
+    "confidence": 0.88,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Airweave is an open-source context retrieval layer for AI agents that connects to productivity tools, email, and document stores and transforms them into searchable knowledge bases — a RAG/memory infrastructure product for agent builders."
+  },
+  {
+    "slug": "airwork",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "HR, Recruiting & Workforce",
+    "confidence": 0.60,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Logistics, Supply Chain & Fleet",
+    "rationale": "Airwork is an on-demand labor marketplace for premium blue-collar workers, filling shifts in hours for industries like manufacturing and logistics (Tesla, Toronto Airport). The labor-marketplace and shift-filling workflow fits HR & Workforce, though the lack of explicit AI features lowers confidence."
+  },
+  {
+    "slug": "aisdr",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "AiSDR automates sales prospecting with AI-written and AI-sent sales emails, automatically corresponding and booking meetings when prospects engage — a direct SDR-replacement tool aimed at the outbound sales workflow across industries."
+  },
+  {
+    "slug": "akido-labs",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.65,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "Akido Labs has focused since 2015 on building AI-powered healthcare systems that anticipate patient needs with precision and accessibility — a healthcare-delivery AI platform. The limited description makes it hard to distinguish clinical from administrative focus, but the operational healthcare-system framing suggests administration and patient access."
+  },
+  {
+    "slug": "akiflow",
+    "l1": "Personal AI",
+    "l2": "Assist & Discover",
+    "l3": "Personal Assistants & Search",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Meetings, Documents & Collaboration",
+    "rationale": "Akiflow is an AI-powered productivity app integrating tasks and calendars with an AI executive assistant — an individual productivity tool. While it can be used professionally, the personal-assistant framing and calendar/task management for individuals places it in Personal AI Assist & Discover."
+  },
+  {
+    "slug": "alai",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Meetings, Documents & Collaboration",
+    "confidence": 0.80,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Content, Design & Media Production",
+    "rationale": "Alai is an AI presentation tool that creates high-quality first-draft presentations with responsive canvas and collaborative iteration between humans and AI — a business document creation tool sold to knowledge workers across functions."
+  },
+  {
+    "slug": "alara",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Business Operations > Finance, Accounting & Procurement",
+    "rationale": "Alara is a procurement platform for dental offices, aggregating product listings from suppliers with real-time price comparisons and unified ordering — dental-office supply chain management. The dental-specific buyer and clinical supply procurement make this a healthcare administration tool."
+  },
+  {
+    "slug": "alemhealth",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Clinical Care, Diagnostics & Documentation",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "AlemHealth connects hospitals in emerging markets to global radiology diagnostic services with plug-and-play hardware and software for medical imaging — a clinical diagnostic infrastructure play deeply embedded in healthcare delivery for underserved markets."
+  },
+  {
+    "slug": "aleph-lab",
+    "l1": "Personal AI",
+    "l2": "Learn & Advance",
+    "l3": "Learning, Tutoring & Career",
+    "confidence": 0.80,
+    "adjacent": "Personal AI > Play & Experience > Games & Entertainment",
+    "rationale": "Aleph Lab is an AI language-learning companion inside children's games like Minecraft, turning game time into language learning for individual children — a consumer educational product delivered through gaming. The child-as-learner and parent-as-buyer consumer model fit Personal AI Learning."
+  },
+  {
+    "slug": "alex-com",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "HR, Recruiting & Workforce",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Alex is an agentic AI recruiter that conducts live video-call interviews with candidates, asks personalized follow-up questions, and provides hiring signal to companies — a talent-acquisition automation tool for employers across industries."
+  },
+  {
+    "slug": "algen-biotechnologies",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Drug Discovery & Biological R&D",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Algen Biotechnologies uses CRISPR and machine learning to modulate RNA messages at single-cell resolution, finding first-in-class drugs for cancer and inflammation — a drug-discovery platform from Jennifer Doudna Lab founders with deep biological R&D focus."
+  },
+  {
+    "slug": "algoriz",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Algoriz is an AI algorithmic trading platform that lets users build trading algorithms by typing strategies in English — a financial markets tool specifically for algorithmic trading and investment strategy, with the investor as the primary buyer."
+  },
+  {
+    "slug": "algosurg-inc",
+    "l1": "Embodied AI",
+    "l2": "Medical & Care Robotics",
+    "l3": "Medical, Surgical & Care Robots",
+    "confidence": 0.82,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "AlgoSurg makes AI software for robotic surgeries, AR-based navigation/training, cloud-based 3D surgery planning, and patient-specific implant design — a surgical robotics and navigation AI product. The robotic surgery and AR navigation require physical integration with surgical systems, placing it in Medical & Care Robotics."
+  },
+  {
+    "slug": "alguna",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.75,
+    "adjacent": "Horizontal Work > Business Operations > Finance, Accounting & Procurement",
+    "rationale": "Alguna is an AI-native CPQ (Configure-Price-Quote) and billing platform for B2B SaaS companies — connecting the deal-pricing, quoting, billing, and payment collection flow. CPQ is primarily a sales-enablement workflow, though its billing and payments scope gives Finance & Procurement a plausible claim."
+  }
+]

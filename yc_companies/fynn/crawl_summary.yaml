@@ -1,0 +1,26 @@
+slug: fynn
+name: Fynn
+website: https://www.fynncredit.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 0
+images_downloaded: 3
+skipped: null
+error: null
+pages:
+  - url: https://www.fynncredit.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 3
+images:
+  - url: >-
+      https://assets.teepublic.com/assets/vendors/bbb-f6c79431393cee623e1d7db1c8d5623312fe5c7de4f48a47d04fb4b0c435c5c0.png
+    file: 01_bbb-f6c79431393cee623e1d7db1c8d56233.png
+  - url: >-
+      https://assets.teepublic.com/assets/vendors/payment-methods-domestic-e3efe0cf0b9636c5ed76d563d87735104df12cf15afda7d20911d95bdbf6e360.png
+    file: 02_payment-methods-domestic-e3efe0cf0b9.png
+  - url: >-
+      https://assets.teepublic.com/assets/teepublicons/star_warning400-140c727473c9c31e0f5d9ffc791a31dc3ba8dfccc44380702fd86fd805ef817d.svg
+    file: 03_star_warning400-140c727473c9c31e0f5d.svg

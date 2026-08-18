@@ -1,0 +1,69 @@
+slug: prana-health
+name: Prana
+url: https://www.ycombinator.com/companies/prana-health
+tagline: An AI primary care doctor in your pocket
+description: "Prana replaces the reactive, 15-minute annual physical with continuous, proactive care. We connect to your medical records and wearables to watch for \"clinical drift,\" catching subtle declines in health that human doctors miss between visits.\r\n\r\nMost AI health apps are just chatbots. Prana is a full-stack medical provider. Our AI acts as a always-on physician that watches your data, explains your labs, and manages your prescriptions.\r\n\r\nSafety & Scale: We automate 90% of the \"grunt work\" (history taking, logistics, triage) so our human doctors can focus purely on high-leverage decisions. This allows us to offer 24/7 physician care for a fraction of the cost of traditional care.\r\n\r\nThe Team:\r\n - Meer Patel (CEO): JHU BME. Deferred Brown Medical School to build Prana because code scales better than appointments.\r\n- Vishvam Rawal (CTO): Ex-Quant. Building high-frequency data infrastructure for health signals.\r\n- Sanjit Menon (CHO): Graduating MD Candidate. Deep clinical expertise to ensure our models practice good medicine.\r\n\r\nTraction: Live in beta with early users."
+batch: W26
+batch_name: Winter 2026
+status: Active
+year_founded: 2025
+team_size: 4
+location: San Francisco
+city: San Francisco
+country: US
+industries: null
+market_industries:
+  primary: AI
+  secondary: Healthcare
+  segment:
+    l1: Vertical Intelligence
+    l2: Healthcare Delivery
+    l3: Clinical Care, Diagnostics & Documentation
+    confidence: 0.78
+    adjacent: Personal AI > Health & Wellbeing > Personal Health, Fitness & Wellness
+    rationale: Prana positions itself as a full-stack medical provider offering continuous AI primary care — watching medical records and wearables, explaining labs, and managing prescriptions. The clinical-provider framing places it in healthcare delivery rather than a pure consumer wellness app.
+tags: null
+links:
+  website: https://pranadoc.com
+  linkedin: https://www.linkedin.com/company/pranahealthai
+  twitter: null
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Meer Patel
+    role: Founder
+    bio: |-
+      Co-founder & CEO of Prana (YC W26). I hold a B.S. and M.S.E. in BME from Johns Hopkins. I deferred Brown Medical School to build Prana, realizing software scales better than appointments.
+
+      Previously, I was an AI Engineer at Onix, scaling GenAI solutions to hundreds of thousands of users for Fortune 500 clients. I co-developed ICPredict, a deep learning model for non-invasive brain pressure monitoring, and engineered rapid saliva diagnostics that secured strategic R&D backing from Danaher.
+    twitter: https://x.com/_meerpatel
+    linkedin: https://www.linkedin.com/in/meerpatel
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d6caa519ffde208cb81330f1e6cb3b3bef9a0870.jpg
+  - name: Sanjit Menon
+    role: Founder
+    bio: 'Co-founder and CHO of Prana (YC W26). MD with expertise in clinical workflows. Previously co-founded an AI medical education platform and scaled it to 400+ paying customers. Authored multiple clinical research publications in high-impact academic journals. '
+    twitter: https://x.com/smenon21
+    linkedin: https://linkedin.com/in/sanjit-menon-6674281a6
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ab7c7f351beb41a2758fd9869a2d04a4540f79f3.jpg
+  - name: Vishvam Rawal
+    role: Founder
+    bio: Co-founder & CTO of Prana (YC W26); UC Berkeley Applied Math. Prior to Prana, I worked in quantitative research and equities algorithmic development, building high-reliability production systems. I now apply that engineering discipline to healthcare, with experience deploying applied AI in medical settings, having previously engineered voice agents for medical billing and custom chatbots for physical therapy clinics.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/vishvam-rawal-985b04238/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4da4051a46726dd69a461f3d84fea507beab10f1.jpg
+news: []
+launches:
+  - title: Prana - An AI Doctor that Monitors You 24/7
+    url: https://www.ycombinator.com/launches/PPg-prana-an-ai-doctor-that-monitors-you-24-7
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 31177
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/c6fd6b3bc7fb91c70acd850ce7a537f0e519187f.png
+  primary_group_partner:
+    id: 8363
+    full_name: Tyler Bosmeny
+    avatar_thumb_url: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/674adb0d570fff873fb48cfa8ccfcd7890555579.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAQC4NIECAPGTSIRXZ%2F20260809%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20260809T071128Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjELf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJHMEUCICVz6un0Toqf3PXsLf3ycxGLUW3tzbofJbUQYQ%2BRcoRVAiEA0oUE1SsVjP04e69LY1FhkPayuTzq1zpmeK6GQPefp%2Bcq7gMIgP%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgwwMDYyMDE4MTEwNzIiDHor81MrfYOLbr1U0irCA3kehlRFqVuKAU0RmR8tDV0cj6%2FHfvByUjQq0r%2Brt33qvEWWH0GU1ZBphOUoNVWGF6h8xzJ0KnOadOfgzJNi27eAWD0uw9eUm9jVKxUhfMHde%2FA83llNmidcDiow2%2B8QgYFG50umgoRqUEvmSPKwz8bsqRx3f3ywThxYVY6TuyRZJgk0VFNAfOZSiodbxayKYF%2F7ydSfs7z8XWJtNfrvTD2O%2BIENIkIJ1FKm9Mz5g9nig92ke2P%2B%2Fn%2FXVOlgxegkoxFEdfq%2BUIHM49ZkIRTROyHQPAVFWFJY6%2Fvc%2Fk8frw2%2B8NHhXDmudgMe6zmuE2euiC9yaaM8i37U8fHQS8lbxdhbbYFqI8HRRhcBEa%2B5s7PUM%2F2%2F64ZL8Hcb6i6FnKWVDIO%2F4l07FzvGNS9NlTFnIR7Z0bUa5sq62PGLNjRWoo5LVhquHlJdzs838z5k8Cm%2FvfSgqK%2F7eb8xj3FmzDNQyBswp6RF3s2jRdqkAPgQd6suLilxUYCw8sxuZD5z4qi%2F8hyI2uqsJQGIPAn5bQ9KpjY%2FP10c0QRhAoCKRWctRgGaY%2BVZ7tvA3GR2NO2hTDeXIOjnlSePXC0lyQAaARc5dtwplzCEzeDTBjqlAXQpZBOEjmniR1H7HmmDXakTWsdlywgrZbQJ%2BzLArkH7BZviy6BIXNNL9%2BM6lYN4xFHfgWLhbK3ctYrtfEx%2FBpuUb9zJhBbmOOC1R7YyqwUv0xa4LRlmOjcvy1cG2gEab%2BEaNuTbe25uLm6DjTyHlQ0s4RS83658uey0OdpNtjk2dWWOydUveiYKHMcVNLMlXcWTnfghKO1RY5%2FMG0PW9BTLmWgv%2Bg%3D%3D&X-Amz-SignedHeaders=host&X-Amz-Signature=4f33088515817dd5c112eea31e3efcd21a532839d0cb10304323ac49cffb777a
+    url: https://www.ycombinator.com/people/tyler-bosmeny
+  scraped_at: '2026-08-09'

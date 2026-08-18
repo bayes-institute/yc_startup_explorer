@@ -1,0 +1,64 @@
+slug: elementary
+name: Elementary
+website: http://elementary-data.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://elementary-data.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.elementary-data.com/triage-and-resolution
+    route: /triage-and-resolution
+    file: triage-and-resolution.md
+    status: success
+    images_saved: 0
+  - url: https://www.elementary-data.com/integrations
+    route: /integrations
+    file: integrations.md
+    status: success
+    images_saved: 0
+  - url: https://www.elementary-data.com/customer-stories
+    route: /customer-stories
+    file: customer-stories.md
+    status: success
+    images_saved: 0
+  - url: https://www.elementary-data.com/customer-stories/how-elastic-is-building-the-foundations-for-ai-ready-data
+    route: /customer-stories/how-elastic-is-building-the-foundations-for-ai-ready-data
+    file: customer-stories/how-elastic-is-building-the-foundations-for-ai-ready-data.md
+    status: success
+    images_saved: 0
+  - url: >-
+      https://www.elementary-data.com/customer-stories/building-a-future-proof-data-platform-insights-from-fiverrs-journey-with-elementary
+    route: /customer-stories/building-a-future-proof-data-platform-insights-from-fiverrs-journey-with-elementary
+    file: customer-stories/building-a-future-proof-data-platform-insights-from-fiverrs-journey-with-elementary.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/65ec9eebc532cfda4df5fcd7/69271e395964fdffcc8332a8_dot-grid.svg
+    file: 01_69271e395964fdffcc8332a8_dot-grid.svg
+  - url: https://cdn.prod.website-files.com/65ec9eebc532cfda4df5fcd7/695e270cd6652dc29c10edee_Frame%202095586794.svg
+    file: 02_695e270cd6652dc29c10edee_Frame_20209.svg
+  - url: >-
+      https://cdn.prod.website-files.com/65ec9eebc532cfda4df5fcd7/69286947d6c58ad474d66a77_67f6d98e50659197d3a732c7_current-black.svg
+    file: 03_69286947d6c58ad474d66a77_67f6d98e506.svg
+  - url: >-
+      https://cdn.prod.website-files.com/65ec9eebc532cfda4df5fcd7/69286948b351c1954f239375_67f6d9b49993216c53440bfb_fiverr-black.svg
+    file: 04_69286948b351c1954f239375_67f6d9b4999.svg
+  - url: >-
+      https://cdn.prod.website-files.com/65ec9eebc532cfda4df5fcd7/69286948cde31576c8d958fa_67f6d9a2f1be3a4b41efe9bd_elastic-black.svg
+    file: 05_69286948cde31576c8d958fa_67f6d9a2f1b.svg
+  - url: >-
+      https://cdn.prod.website-files.com/65ec9eebc532cfda4df5fcd7/6928694882d5378fa60d1a85_67f6da0b0e18b21b106c3b3d_ikea-black.svg
+    file: 06_6928694882d5378fa60d1a85_67f6da0b0e1.svg
+  - url: https://cdn.prod.website-files.com/65ec9eebc532cfda4df5fcd7/6a26960e2546e297c78c2b09_Flock_Logo_Black.svg
+    file: 07_6a26960e2546e297c78c2b09_Flock_Logo_.svg
+  - url: >-
+      https://cdn.prod.website-files.com/65ec9eebc532cfda4df5fcd7/692869479db365ef3103544e_67f6daad541c8bfde7cd3319_zoom-black.svg
+    file: 08_692869479db365ef3103544e_67f6daad541.svg

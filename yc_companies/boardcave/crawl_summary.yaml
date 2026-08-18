@@ -1,0 +1,42 @@
+slug: boardcave
+name: Boardcave
+website: http://www.boardcave.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: http://www.boardcave.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.boardcave.com/best-price-guarantee
+    route: /best-price-guarantee
+    file: best-price-guarantee.md
+    status: success
+    images_saved: 0
+  - url: https://www.boardcave.com/how-it-works
+    route: /how-it-works
+    file: how-it-works.md
+    status: success
+    images_saved: 0
+  - url: https://www.boardcave.com/the-surfers-corner/surfboard-bottom-contours
+    route: /the-surfers-corner/surfboard-bottom-contours
+    file: the-surfers-corner/surfboard-bottom-contours.md
+    status: success
+    images_saved: 0
+  - url: https://www.boardcave.com/customer-service
+    route: /customer-service
+    file: customer-service.md
+    status: success
+    images_saved: 0
+  - url: https://www.boardcave.com/customer-service/testimonials
+    route: /customer-service/testimonials
+    file: customer-service/testimonials.md
+    status: success
+    images_saved: 0
+images: []

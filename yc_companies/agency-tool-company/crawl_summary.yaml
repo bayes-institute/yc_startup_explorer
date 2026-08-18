@@ -1,0 +1,48 @@
+slug: agency-tool-company
+name: Agency Tool Company
+website: https://agencytool.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 4
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://agencytool.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://agencytool.com/blog/
+    route: /blog/
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://agencytool.com/company/
+    route: /company/
+    file: company.md
+    status: success
+    images_saved: 0
+  - url: https://agencytool.com/blog/2026-07-24-agency-tool-co-launch/
+    route: /blog/2026-07-24-agency-tool-co-launch/
+    file: blog/2026-07-24-agency-tool-co-launch.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://agencytool.com/assets/tempo-bot.2767884fca0a.webp
+    file: 01_tempo-bot_2767884fca0a.webp
+  - url: https://agencytool.com/assets/ota-push-term.c2599af065b6.webp
+    file: 02_ota-push-term_c2599af065b6.webp
+  - url: https://agencytool.com/assets/robot-lineup.a14fdfec52fd.webp
+    file: 03_robot-lineup_a14fdfec52fd.webp
+  - url: https://agencytool.com/assets/burro-mower.136873bdab71.webp
+    file: 04_burro-mower_136873bdab71.webp
+  - url: https://agencytool.com/assets/gather-drone.2fdc804f0f3f.webp
+    file: 05_gather-drone_2fdc804f0f3f.webp
+  - url: https://agencytool.com/assets/eng-desk.369be0481797.webp
+    file: 06_eng-desk_369be0481797.webp
+  - url: https://agencytool.com/assets/burro-bw-crop.63a7dd370369.webp
+    file: 07_burro-bw-crop_63a7dd370369.webp
+  - url: https://agencytool.com/assets/deploy-calibration.a37787442695.webp
+    file: 08_deploy-calibration_a37787442695.webp

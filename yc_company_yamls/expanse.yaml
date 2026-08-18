@@ -1,0 +1,79 @@
+slug: expanse
+name: Expanse
+url: https://www.ycombinator.com/companies/expanse
+tagline: Unlock wasted GPU capacity.
+description: "Expanse unlocks wasted GPU capacity. We recover idle compute through three capabilities: resource prediction (right-sizing job submissions before they reach the scheduler), optimisation suggestions (code and config changes researchers can apply themselves), and failure prediction (catching jobs that will fail before they consume hours of GPU time).\r\n\r\nWe’re four engineers. We ran HPC and GPU training workloads at the largest quant funds and national supercomputing centres. We faced this problem first hand and the only fix was to over-provision and burn millions. Ismaeel built the first multimodal HPC resource predictor as research at EPCC (Edinburgh’s Parallel Computing Centre), which beat every published baseline. This is the tool we wish we had."
+batch: P26
+batch_name: Spring 2026
+status: Active
+year_founded: 2025
+team_size: 4
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Deep Learning
+  - B2B
+  - Infrastructure
+  - ML
+market_industries:
+  primary: AI
+  secondary: null
+  segment:
+    l1: Enabling AI
+    l2: Compute & Silicon
+    l3: Cloud, GPU & Distributed Compute
+    confidence: 0.85
+    adjacent: Enabling AI > Deploy & Control > Inference, Serving & MLOps
+    rationale: Expanse recovers idle GPU capacity through resource prediction, optimization suggestions, and failure prediction for HPC and GPU training workloads — compute efficiency infrastructure for AI training environments.
+tags: null
+links:
+  website: https://expanse.sh
+  linkedin: https://www.linkedin.com/company/expanse-compute
+  twitter: https://x.com/ExpanseCompute
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/expanse
+  github: null
+founders:
+  - name: Ismaeel Bashir
+    role: Founder
+    bio: 'Ismaeel is co-founder and CEO of Expanse. Built the first multimodal HPC resource predictor at EPCC (Edinburgh’s Parallel Computing Centre), beating every published baseline. Previously: ran large scale ML models at one of the world’s largest quantitative funds (QRT). Studied Computer Science at the University of Edinburgh.'
+    twitter: https://x.com/ismaeel_bashir_
+    linkedin: https://www.linkedin.com/in/ismaeel-bashir/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/3c4fa6230901fda37ce33a006271ece271e5e9e8.jpg
+  - name: Nikodem Bieniek
+    role: Founder
+    bio: 'Nikodem is co-founder and CTO of Expanse. Trained and optimised speech recognition models on GPU clusters. Previously: managed the platforms researchers and engineers depended on at one of the world’s largest hedge funds (Millennium). Studied Computer Science at the University of Edinburgh.'
+    twitter: https://x.com/nkdem_b
+    linkedin: https://linkedin.com/in/nikodemb/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c2d55059ebf4b59335ad292b3cc38a1e9d667650.jpg
+  - name: Yafet Melake
+    role: Founder
+    bio: 'Yafet is co-founder and COO of Expanse. Built the first GNN-based cluster graph network for predicting SLURM queue wait times at EPCC (Edinburgh’s Parallel Computing Centre). Previously: tooling and infrastructure for researchers at one of the world’s largest quantitative funds (G-Research). Studied Computer Science at the University of Edinburgh.'
+    twitter: https://x.com/yafet_melake
+    linkedin: https://www.linkedin.com/in/yafet-melake
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/db8ab1acbb09fe838ce4d380889c7d1c27bf0975.jpg
+  - name: Eren Mendi
+    role: Founder
+    bio: 'Eren is co-founder and CPO of Expanse. Built state-of-the-art decentralised foundation model training systems and performance models. Previously: prototyped emerging technologies in quantitative finance (G-Research). Studied Computer Science at the University of Edinburgh and Imperial College London.'
+    twitter: https://x.com/erenzmendi03
+    linkedin: https://www.linkedin.com/in/eren-mendi-929b55138
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/af898412d2d555432b879560ffcdfde4fbb3e53a.jpg
+news:
+  - title: What Y Combinator's Latest Batch Reveals About The Future
+    url: https://www.forbes.com/sites/dariashunina/2026/06/04/what-y-combinators-latest-batch-reveals-about-the-future/
+    date: Jun 08, 2026
+launches:
+  - title: Expanse - Unlock wasted GPU capacity
+    url: https://www.ycombinator.com/launches/QCF-expanse-unlock-wasted-gpu-capacity
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 31516
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/26ca5cac6157441dd12d0352f7d3fd4a77c4c39a.png
+  primary_group_partner:
+    id: 11216
+    full_name: David Lieb
+    avatar_thumb_url: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6e415a060218fc99589322800cec5173b48ce926.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAQC4NIECAEOBVLX4F%2F20260809%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20260809T071155Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjELf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJHMEUCIQDRB4ZG9WFqCaSDXZzal9%2FDB59rM52tXyR2pxZJ%2BHz9zQIgUyOcKzIFib2GF4MQjf%2FlIWWctsRPNWul81NsbuzqfzUq7gMIgP%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgwwMDYyMDE4MTEwNzIiDNvp7Iy6P%2BXJgpwz0CrCA53tUYickR58f24rxVqLbPqknJUWQQzHvWNw5RTEbbpoZqUCEue0a2QkyXOb6v5wYTK1R1Y4bjUcbf19eyHt669%2FJD%2BFlbEk%2FCFmTavF%2FxqzizlgZX413j4dt5HjwU7kQQ0nDoc%2B%2BRfSwFteh6WiWBxkVP74PlWqXHY8TaAoQiL0aozsLeLY8bRMg8XFWjlSAjF5bJFhT99U4qJk1otwhT%2FP%2B4OllAk%2BfWTFLcHABOj4KnJ3Ox83KHJxlet86A3jGvCQdrzQGLD3eYoomsc13LJBhbDQ12zdwGhbRZqZWd33VRP5V1czqNb1TyJIsR5wNuEB7TXXLI%2Bx0h2VDZLXZOZa7hjUOwAkYaI4BemYtmoZRPAvTZzOxeFjcbZ7Oh7%2BWgIim4In%2Bzkc6pxiSs4Kqwogo4dHH%2FGmoyMjPvTvTAkBfslsJbmJVyRer5le8IjKgW%2B0VxbimAx6LLynTri%2Bb4XK11j%2B0BzfOOn0B278k4mT0E155IfH08v8KB609qqbsA9nfrmbg3%2F4blukdG8p36wINFLcXXMxuOAkAqTepPd3ZOiLXga9g8J%2FodszfBEli35G5aAu9JqgAhkGpQ1cT57NejC7zuDTBjqlAVHA5ZGNNariEyjS%2B8KwbuckeKMgqkzDQSWen6X1maB6yql7pmEnnuesArZ0aEd7ibbztTOSO85FfmlNn0xSiqiJ4wkzOUmESfOctpr6mqxcM3n8kxDhTB3du6pL3lpa5Sm2IA8O8P5fQe2615H9PUH7kh05t4UeJFGI9IskJek%2FQ8ZqnC6Exyy%2FLONTFHexMB06161Er%2F8UN%2FR7EsvtygbRGi12pA%3D%3D&X-Amz-SignedHeaders=host&X-Amz-Signature=945ef86d2625479789a3c023207242eba97e5ddee0c2f6dfa956f05888b14f14
+    url: https://www.ycombinator.com/people/david-lieb
+  scraped_at: '2026-08-09'

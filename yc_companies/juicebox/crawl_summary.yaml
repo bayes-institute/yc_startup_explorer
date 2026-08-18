@@ -1,0 +1,40 @@
+slug: juicebox
+name: Juicebox
+website: https://juicebox.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://juicebox.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://juicebox.ai/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://juicebox.ai/integrations/lever
+    route: /integrations/lever
+    file: integrations/lever.md
+    status: success
+    images_saved: 0
+  - url: https://juicebox.ai/integrations/greenhouse
+    route: /integrations/greenhouse
+    file: integrations/greenhouse.md
+    status: success
+    images_saved: 0
+  - url: https://juicebox.ai/integrations/ashby
+    route: /integrations/ashby
+    file: integrations/ashby.md
+    status: success
+    images_saved: 0
+  - url: https://juicebox.ai/integrations/recruiterflow
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://juicebox.ai/integratio"
+images: []

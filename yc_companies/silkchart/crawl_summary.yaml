@@ -1,0 +1,59 @@
+slug: silkchart
+name: SilkChart
+website: https://www.silkchart.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.silkchart.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.silkchart.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.silkchart.com/sales-leader
+    route: /sales-leader
+    file: sales-leader.md
+    status: success
+    images_saved: 0
+  - url: https://www.silkchart.com/individual-sellers
+    route: /individual-sellers
+    file: individual-sellers.md
+    status: success
+    images_saved: 0
+  - url: https://www.silkchart.com/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://www.silkchart.com/blog/top-gong-competitors-in-2025-feature-pricing-and-use-case-comparison
+    route: /blog/top-gong-competitors-in-2025-feature-pricing-and-use-case-comparison
+    file: blog/top-gong-competitors-in-2025-feature-pricing-and-use-case-comparison.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://cdn.prod.website-files.com/67293b586776a82aedd75083/672b36c08a5c3c9d66cc07e8_middle-background-with-circle.svg
+    file: 01_672b36c08a5c3c9d66cc07e8_middle-back.svg
+  - url: https://cdn.prod.website-files.com/67293b586776a82aedd75083/672a1723ca462d4e8a36aef9_Hero%20Section%20-%20bg.svg
+    file: 02_672a1723ca462d4e8a36aef9_Hero_20Sect.svg
+  - url: https://cdn.prod.website-files.com/67293b586776a82aedd75083/6737a27ecae08f12a732a346_App%20Screenshot%202.png
+    file: 03_6737a27ecae08f12a732a346_App_20Scree.png
+  - url: https://cdn.prod.website-files.com/67293b586776a82aedd75083/672a267e1671f7eaa84318ee_hero_video-overlay.svg
+    file: 04_672a267e1671f7eaa84318ee_hero_video-.svg
+  - url: https://cdn.prod.website-files.com/67293b586776a82aedd75083/672cd686fdec0094819284d4_green-feature-image.png
+    file: 05_672cd686fdec0094819284d4_green-featu.png
+  - url: https://cdn.prod.website-files.com/67293b586776a82aedd75083/672cd6f34d7bb1c14431e65d_ai-coach-image.png
+    file: 06_672cd6f34d7bb1c14431e65d_ai-coach-im.png
+  - url: https://cdn.prod.website-files.com/67293b586776a82aedd75083/6737a12a9cbe27ef96935faa_Image2.png
+    file: 07_6737a12a9cbe27ef96935faa_Image2.png
+  - url: https://cdn.prod.website-files.com/67293b586776a82aedd75083/672a2b4cf7eb8d2c5627c18d_Image-feature-2.png
+    file: 08_672a2b4cf7eb8d2c5627c18d_Image-featu.png

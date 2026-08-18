@@ -1,0 +1,60 @@
+slug: denormalized
+name: Denormalized
+url: https://www.ycombinator.com/companies/denormalized
+tagline: serverless platform for real-time data
+description: Denormalized is a serverless real-time data platform that allows users to query data quickly while eliminating the need to manage complex infrastructure. It enhances developer productivity by automating schema inference from sample data and simplifying data stream creation allowing engineers to go from idea to production fast. Denormalized supports SQL for data transformations without needing complex stream processing systems like Flink.
+batch: S22
+batch_name: Summer 2022
+status: Inactive
+year_founded: 2022
+team_size: 2
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Analytics
+  - Infrastructure
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: Databases, Storage & Data Engineering Infrastructure
+    confidence: 0.88
+    adjacent: Data Analytics & Intelligence Software > Data Quality, Governance & Pipeline Operations
+    rationale: Denormalized is a serverless real-time data platform that enables SQL-based stream processing without managing complex infrastructure like Flink, bought by engineers needing fast real-time data query capabilities.
+tags: null
+links:
+  website: https://www.denormalized.io/
+  linkedin: https://www.linkedin.com/company/probably-nothing-labs
+  twitter: null
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Amey Chaugule
+    role: Founder
+    bio: |-
+      Spent 10+ years working at the intersection of ML & Data Infra.
+
+      Working on Uber's Marketplace Dynamics 2016-2020 was an honour of a lifetime. I can nerd out about pricing algorithms and marketplace optimizations till kingdom come.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/ameychaugule/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/54b9fb4c7224819d06fcba138730d3e1a8c7da88.jpg
+  - name: Matt Green
+    role: Founder
+    bio: Data things.
+    twitter: https://twitter.com/IAmMattGreen
+    linkedin: https://www.linkedin.com/in/mgreen9
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/fa894df0a424af40b0b1ffd5873da1acccb76b08.jpg
+news: []
+launches:
+  - title: Probably Nothing Labs - Databricks for Web3
+    url: https://www.ycombinator.com/launches/Gtx-probably-nothing-labs-databricks-for-web3
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 26663
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/b63e1460304048d366b7e3939ef213373a7766f2.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

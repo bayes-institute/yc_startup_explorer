@@ -1,0 +1,70 @@
+slug: karate-labs
+name: Karate Labs
+website: https://karatelabs.io
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 7
+pages_failed: 0
+images_downloaded: 8
+error: null
+pages:
+  - url: https://karatelabs.io
+    route: /
+    file: index.md
+    status: success
+    images: 4
+  - url: https://karatelabs.io/features
+    route: /features
+    file: features.md
+    status: success
+    images: 2
+  - url: https://karatelabs.io/customers
+    route: /customers
+    file: customers.md
+    status: success
+    images: 1
+  - url: https://karatelabs.io/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images: 1
+  - url: https://karatelabs.io/product
+    route: /product
+    file: product.md
+    status: success
+    images: 0
+  - url: https://karatelabs.io/karate-enterprise
+    route: /karate-enterprise
+    file: karate-enterprise.md
+    status: success
+    images: 0
+  - url: https://karatelabs.io/enterprise-ai-testing
+    route: /enterprise-ai-testing
+    file: enterprise-ai-testing.md
+    status: success
+    images: 0
+images:
+  - url: https://karatelabs.io/images/karate-labs-docs-logo.svg
+    file: 01_karate-labs-docs-logo.svg
+    alt: ''
+  - url: https://brand-assets.capterra.com/badge/a616241b-3239-48e1-aad3-5728940c949b.svg
+    file: 02_a616241b-3239-48e1-aad3-5728940c949b.svg
+    alt: Karate Labs on Capterra
+  - url: https://brand-assets.capterra.com/badge/a616241b-3239-48e1-aad3-5728940c949b.svg
+    file: 03_a616241b-3239-48e1-aad3-5728940c949b.svg
+    alt: Karate Labs reviews on Capterra
+  - url: https://karatelabs.io/images/karate-labs-docs-logo.svg
+    file: 04_karate-labs-docs-logo.svg
+    alt: ''
+  - url: https://karatelabs.io/images/karate-labs-docs-logo.svg
+    file: 05_karate-labs-docs-logo.svg
+    alt: ''
+  - url: https://karatelabs.io/images/karate-labs-docs-logo.svg
+    file: 06_karate-labs-docs-logo.svg
+    alt: ''
+  - url: https://img.youtube.com/vi/RoBOvQSeBjA/hqdefault.jpg
+    file: 07_hqdefault.jpg
+    alt: Alberto Ceballos presenting Streamlining Core Banking with Karate Test Framework
+  - url: https://karatelabs.io/images/karate-labs-docs-logo.svg
+    file: 08_karate-labs-docs-logo.svg
+    alt: ''

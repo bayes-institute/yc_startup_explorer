@@ -1,0 +1,19 @@
+slug: storia-ai
+name: Storia AI
+website: https://storia.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 0
+images_downloaded: 1
+skipped: null
+error: null
+pages:
+  - url: https://storia.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+images:
+  - url: https://juliaturc.com/assets/images/image01.jpg?v=04ba07a1
+    file: 01_image01.jpg

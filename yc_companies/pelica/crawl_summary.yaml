@@ -1,0 +1,58 @@
+slug: pelica
+name: Pelica
+website: https://www.pelica.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.pelica.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.pelica.com/customers/healthcare-partners
+    route: /customers/healthcare-partners
+    file: customers/healthcare-partners.md
+    status: success
+    images_saved: 4
+  - url: https://www.pelica.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 2
+  - url: https://www.pelica.com/quality-pharmacy
+    route: /quality-pharmacy
+    file: quality-pharmacy.md
+    status: success
+    images_saved: 1
+  - url: https://www.pelica.com/risk-adjustment
+    route: /risk-adjustment
+    file: risk-adjustment.md
+    status: success
+    images_saved: 1
+  - url: https://www.pelica.com/provider-network
+    route: /provider-network
+    file: provider-network.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.pelica.com/assets/headshot-charlotte-buckley.jpg?v=20260618
+    file: 01_headshot-charlotte-buckley.jpg
+  - url: https://www.pelica.com/assets/headshot-charlotte-buckley.jpg?v=20260618
+    file: 02_headshot-charlotte-buckley.jpg
+  - url: https://www.pelica.com/assets/healthcare-partners-logo.png?v=20260622
+    file: 03_healthcare-partners-logo.png
+  - url: https://www.pelica.com/assets/healthcare-partners-logo.png?v=20260622
+    file: 04_healthcare-partners-logo.png
+  - url: https://www.pelica.com/assets/catherine-zhao.jpg
+    file: 05_catherine-zhao.jpg
+  - url: https://www.pelica.com/assets/lalit.jpg
+    file: 06_lalit.jpg
+  - url: https://www.pelica.com/assets/healthcare-partners-logo.png
+    file: 07_healthcare-partners-logo.png
+  - url: https://www.pelica.com/assets/healthcare-partners-logo.png
+    file: 08_healthcare-partners-logo.png

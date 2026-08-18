@@ -1,0 +1,42 @@
+slug: onlook
+name: Onlook
+website: https://onlook.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://onlook.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.onlook.com/features/storybook
+    route: /features/storybook
+    file: features/storybook.md
+    status: success
+    images_saved: 0
+  - url: https://www.onlook.com/features
+    route: /features
+    file: features.md
+    status: success
+    images_saved: 0
+  - url: https://www.onlook.com/features/ai
+    route: /features/ai
+    file: features/ai.md
+    status: success
+    images_saved: 0
+  - url: https://www.onlook.com/features/prototype
+    route: /features/prototype
+    file: features/prototype.md
+    status: success
+    images_saved: 0
+  - url: https://www.onlook.com/features/builder
+    route: /features/builder
+    file: features/builder.md
+    status: success
+    images_saved: 0
+images: []

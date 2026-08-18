@@ -1,0 +1,58 @@
+slug: freebuff
+name: Freebuff
+url: https://www.ycombinator.com/companies/freebuff
+tagline: The 100% free coding agent
+description: "We're making consumer agent products completely free, using the best open source models, and funded by ads.\r\n\r\nOur first product is a coding agent CLI called Freebuff. Install it with \"npm i -g freebuff\". We're also working on a free Lovable competitor."
+batch: F24
+batch_name: Fall 2024
+status: Active
+year_founded: 2024
+team_size: 2
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Artificial Intelligence
+  - Developer Tools
+market_industries:
+  primary: AI
+  secondary: null
+  segment:
+    l1: Horizontal Work
+    l2: Software Engineering & IT
+    l3: Coding, Build & Documentation
+    confidence: 0.88
+    adjacent: Enabling AI > Build & Orchestrate > AI App Builders & APIs
+    rationale: Freebuff is a free coding agent powered by open-source models, targeting developers who need AI code-generation assistance. Free-tier coding agents are a direct horizontal developer tool for software engineering.
+tags: null
+links:
+  website: https://freebuff.com
+  linkedin: https://www.linkedin.com/company/codebuff
+  twitter: https://x.com/codebuffai
+  facebook: null
+  crunchbase: null
+  github: https://github.com/CodebuffAI/codebuff
+founders:
+  - name: James Grugett
+    role: Founder
+    bio: |-
+      I'm building Codebuff — the CLI tool that writes code for you.
+
+      Previously, I founded Manifold Markets, a site with 150,000 user-created prediction markets that gets millions of views per month.
+      I'll be applying lessons learned from growing a consumer app for nerds (Manifold) to growing Codebuff, a dev tool for software nerds.
+
+      I bring passion and intensity to my work. With Codebuff, I've jumped into a new field, AI code generation, and built something state of the art within a couple months.
+    twitter: https://x.com/jahooma
+    linkedin: https://www.linkedin.com/in/james-grugett
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7dac54c3185ab490524d02c59b638d8039c7d95b.jpg
+news: []
+launches:
+  - title: 'Codebuff: Make your terminal write code for you'
+    url: https://www.ycombinator.com/launches/M2Q-codebuff-make-your-terminal-write-code-for-you
+    date: null
+job_postings_count: 1
+meta:
+  company_id: 30063
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/7e79d88ee27d8bcba8981ffbb6cfd8dfaee476e3.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

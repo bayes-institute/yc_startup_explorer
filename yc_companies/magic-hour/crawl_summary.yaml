@@ -1,0 +1,42 @@
+slug: magic-hour
+name: Magic Hour
+website: https://magichour.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://magichour.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://magichour.ai/products/ai-storyboard-generator
+    route: /products/ai-storyboard-generator
+    file: products/ai-storyboard-generator.md
+    status: success
+    images_saved: 0
+  - url: https://magichour.ai/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://magichour.ai/products/face-swap/video
+    route: /products/face-swap/video
+    file: products/face-swap/video.md
+    status: success
+    images_saved: 0
+  - url: https://magichour.ai/products/lip-sync
+    route: /products/lip-sync
+    file: products/lip-sync.md
+    status: success
+    images_saved: 0
+  - url: https://magichour.ai/products/image-to-video
+    route: /products/image-to-video
+    file: products/image-to-video.md
+    status: success
+    images_saved: 0
+images: []

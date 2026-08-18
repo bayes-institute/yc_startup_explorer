@@ -1,0 +1,58 @@
+slug: ubicloud
+name: Ubicloud
+website: https://www.ubicloud.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.ubicloud.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.ubicloud.com/use-cases/eurogpt-enterprise
+    route: /use-cases/eurogpt-enterprise
+    file: use-cases/eurogpt-enterprise.md
+    status: success
+    images_saved: 0
+  - url: https://www.ubicloud.com/use-cases/github-actions
+    route: /use-cases/github-actions
+    file: use-cases/github-actions.md
+    status: success
+    images_saved: 0
+  - url: https://www.ubicloud.com/use-cases/ubicloud-compute
+    route: /use-cases/ubicloud-compute
+    file: use-cases/ubicloud-compute.md
+    status: success
+    images_saved: 0
+  - url: https://www.ubicloud.com/use-cases/postgresql
+    route: /use-cases/postgresql
+    file: use-cases/postgresql.md
+    status: success
+    images_saved: 0
+  - url: https://www.ubicloud.com/use-cases/ubicloud-postgres-on-aws
+    route: /use-cases/ubicloud-postgres-on-aws
+    file: use-cases/ubicloud-postgres-on-aws.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/64f9d9b4e737e7b37d4e39a4/64fe47713ba4d520dd418c4c_hero%20image.png
+    file: 01_64fe47713ba4d520dd418c4c_hero_20imag.png
+  - url: https://cdn.prod.website-files.com/64f9d9b4e737e7b37d4e39a4/686257d49871f7cf31f3e1f0_sam-ingrassia.jpg
+    file: 02_686257d49871f7cf31f3e1f0_sam-ingrass.jpg
+  - url: https://cdn.prod.website-files.com/64f9d9b4e737e7b37d4e39a4/66fc24ba5ddcebc44c9571d2_paradedb-logo.png
+    file: 03_66fc24ba5ddcebc44c9571d2_paradedb-lo.png
+  - url: https://cdn.prod.website-files.com/64f9d9b4e737e7b37d4e39a4/670fdcbb86008302c93d9a1c_ubi-logo-alt.svg
+    file: 04_670fdcbb86008302c93d9a1c_ubi-logo-al.svg
+  - url: https://cdn.prod.website-files.com/64f9d9b4e737e7b37d4e39a4/67ebc772a0f91dd8f957a0bd_can-duruk.jpeg
+    file: 05_67ebc772a0f91dd8f957a0bd_can-duruk.jpeg
+  - url: https://cdn.prod.website-files.com/64f9d9b4e737e7b37d4e39a4/68d3b5f6e09e94dd86087540_belanger%20hatchet.jpeg
+    file: 06_68d3b5f6e09e94dd86087540_belanger_20.jpeg
+  - url: https://cdn.prod.website-files.com/64f9d9b4e737e7b37d4e39a4/67ebc772a0f91dd8f957a0bd_can-duruk.jpeg
+    file: 07_67ebc772a0f91dd8f957a0bd_can-duruk.jpeg
+  - url: https://cdn.prod.website-files.com/64f9d9b4e737e7b37d4e39a4/65c8fe36dcaae63bd5a6209d_drymerge.png
+    file: 08_65c8fe36dcaae63bd5a6209d_drymerge.png

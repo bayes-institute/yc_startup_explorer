@@ -1,0 +1,38 @@
+slug: raycaster
+name: Raycaster
+website: https://raycaster.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 2
+pages_failed: 4
+images_downloaded: 2
+skipped: null
+error: null
+pages:
+  - url: https://raycaster.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://doc.raycaster.ai/product
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://doc.raycaster.ai/produ"
+  - url: https://www.raycaster.ai/security
+    route: /security
+    file: security.md
+    status: success
+    images_saved: 2
+  - url: https://www.raycaster.ai/
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.raycaster.ai/\", wa"
+  - url: https://www.raycaster.ai/evaluation
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.raycaster.ai/evalu"
+  - url: https://www.raycaster.ai/blog
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.raycaster.ai/blog\""
+images:
+  - url: https://www.raycaster.ai/images/raycaster-logo-dark.svg?dpl=dpl_BxizMtp1uRKobcER1Us8BkuyiS8Q
+    file: 02_raycaster-logo-dark.svg
+  - url: https://www.raycaster.ai/images/raycaster-logo-dark.svg?dpl=dpl_BxizMtp1uRKobcER1Us8BkuyiS8Q
+    file: 03_raycaster-logo-dark.svg

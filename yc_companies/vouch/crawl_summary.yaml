@@ -1,0 +1,64 @@
+slug: vouch
+name: Vouch
+website: http://vouch.us
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://vouch.us
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.vouch.us/technology/cybersecurity
+    route: /technology/cybersecurity
+    file: technology/cybersecurity.md
+    status: success
+    images_saved: 0
+  - url: https://www.vouch.us/case-studies
+    route: /case-studies
+    file: case-studies.md
+    status: success
+    images_saved: 0
+  - url: https://www.vouch.us/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.vouch.us/case-study/cardless
+    route: /case-study/cardless
+    file: case-study/cardless.md
+    status: success
+    images_saved: 0
+  - url: https://www.vouch.us/blog/what-is-startup-business-insurance-and-why-do-i-need-it
+    route: /blog/what-is-startup-business-insurance-and-why-do-i-need-it
+    file: blog/what-is-startup-business-insurance-and-why-do-i-need-it.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://cdn.prod.website-files.com/68fbaafcc7b685afc7a2fbcb/698f4be00e0026ddfa320b26_Mochary%20Method%20Logo%20Black%20Sized.png
+    file: 01_698f4be00e0026ddfa320b26_Mochary_20M.png
+  - url: >-
+      https://cdn.prod.website-files.com/68fbaafcc7b685afc7a2fbcb/698f4c50d4b35a6e1862f95c_One%20Screen%20Logo%20Black%20Sized.png
+    file: 02_698f4c50d4b35a6e1862f95c_One_20Scree.png
+  - url: >-
+      https://cdn.prod.website-files.com/68fbaafcc7b685afc7a2fbcb/6a01e276763b187b50166896_Airworks%20Logo%20Black%20Sized.png
+    file: 03_6a01e276763b187b50166896_Airworks_20.png
+  - url: https://cdn.prod.website-files.com/68fbaafcc7b685afc7a2fbcb/69bbcb94625778916e252fbe_Seek-Logo-White.png
+    file: 04_69bbcb94625778916e252fbe_Seek-Logo-W.png
+  - url: >-
+      https://cdn.prod.website-files.com/68fbaafcc7b685afc7a2fbcb/6a197c4fa7f7cb2ed794f6e4_Wunderkind%20Logo%20Black%20Sized.png
+    file: 05_6a197c4fa7f7cb2ed794f6e4_Wunderkind_.png
+  - url: >-
+      https://cdn.prod.website-files.com/68fbaafcc7b685afc7a2fbcb/6a197cf6c6e4b05b34a161b7_Tandem%20Logo%20Black%20Sized.png
+    file: 06_6a197cf6c6e4b05b34a161b7_Tandem_20Lo.png
+  - url: https://cdn.prod.website-files.com/68fbaafcc7b685afc7a2fbcb/69bbcb20f0bd3f076cea592b_Langar-Holdings-White.png
+    file: 07_69bbcb20f0bd3f076cea592b_Langar-Hold.png
+  - url: >-
+      https://cdn.prod.website-files.com/68fbaafcc7b685afc7a2fbcb/6a213271bb9fcd46c49eb223_Secureframe%20Logo%20Black%20Sized.png
+    file: 08_6a213271bb9fcd46c49eb223_Secureframe.png

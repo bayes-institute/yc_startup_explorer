@@ -1,0 +1,59 @@
+slug: magic
+name: Magic
+website: https://getmagic.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://getmagic.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://getmagic.com/features/training/
+    route: /features/training/
+    file: features/training.md
+    status: success
+    images_saved: 0
+  - url: https://getmagic.com/feature/training/#cmplz-show-banner
+    route: /feature/training/
+    file: feature/training.md
+    status: success
+    images_saved: 0
+  - url: https://getmagic.com/feature/
+    route: /feature/
+    file: feature.md
+    status: success
+    images_saved: 0
+  - url: https://getmagic.com/customerstories/
+    route: /customerstories/
+    file: customerstories.md
+    status: success
+    images_saved: 0
+  - url: >-
+      https://getmagic.com/customerstories/why-hacksmith-industries-15m-youtube-subscribers-chose-magic-as-their-assistant/
+    route: /customerstories/why-hacksmith-industries-15m-youtube-subscribers-chose-magic-as-their-assistant/
+    file: customerstories/why-hacksmith-industries-15m-youtube-subscribers-chose-magic-as-their-assistant.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://getmagic.com/wp-content/uploads/hero-image-2-1400x781.webp
+    file: 01_hero-image-2-1400x781.webp
+  - url: https://getmagic.com/wp-content/uploads/hero-image-2-sm.webp
+    file: 02_hero-image-2-sm.webp
+  - url: https://getmagic.com/wp-content/uploads/magic-logo-dark.webp
+    file: 03_magic-logo-dark.webp
+  - url: https://getmagic.com/wp-content/uploads/magic-logo-dark.webp
+    file: 04_magic-logo-dark.webp
+  - url: https://getmagic.com/wp-content/uploads/OpenAI_Logo.svg
+    file: 05_OpenAI_Logo.svg
+  - url: https://getmagic.com/wp-content/uploads/gitlab-logo.svg
+    file: 06_gitlab-logo.svg
+  - url: https://getmagic.com/wp-content/uploads/video-controls-2.svg
+    file: 07_video-controls-2.svg
+  - url: https://getmagic.com/wp-content/uploads/video-controls-2.svg
+    file: 08_video-controls-2.svg

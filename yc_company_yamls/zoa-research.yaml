@@ -1,0 +1,67 @@
+slug: zoa-research
+name: Zoa Research
+url: https://www.ycombinator.com/companies/zoa-research
+tagline: Powerful quantitative forecasting models
+description: "Historically, quantitative models are domain specific. Brilliant people spend their best years testing features, tuning hyperparameters, and iterating architectures within a narrow domain. But scale is the panacea: large models will find patterns people, and specialized models, could not. \r\n\r\nForecasting generalizes. Zoa trains cross-domain event forecasting engines. \r\n\r\n*Automating Iteration*\r\n\r\nLLMs—embedded in multi-agent optimization loops and evaluated against fixed policies—can automate the build-test-improve modeling cycle. Think AlphaEvolve for forecasting problems.\r\n\r\n*Sample-Efficient General Models*\r\n\r\nToday’s forecasting models are narrowly crafted with deep human priors. But larger models will outperform state-of-the-art specialized models.\r\n\r\nUnlike existing event models, our models leverage data from across contexts and rely less on human intuition. And compared to LLMs, our models are built with more inductive priors and rely more heavily on inference-time compute—improving sample efficiency.\r\n\r\n*Why It Matters*\r\n\r\nIn the real economy, our models could be useful for forecasting supply chain volatility, energy supply and demand, even earthquake risk.\r\n\r\nScience is, Ian Hacking writes, the taming of chance. It is the process of iteratively updating priors (something like: identify uncertainty, conceive experiment to reduce uncertainty, execute, update). If science is uncertainty-reduction, forecasting is a critical measure of progress. \r\n\r\nBetter forecasting improves our ability to select interesting experiments (roughly those with greatest expected uncertainty reduction) and update priors. Our models will be used by labs and academics in data-heavy domains. \r\n\r\nSam's ex-girlfriend introduced him to Greg back at Carnegie Mellon in 2017, and while that relationship didn't last, their friendship has. After college, Greg went to Harvard Law School, while Sam worked for three years at Jane Street on their Options desk, building & leading a satellite dev team."
+batch: S24
+batch_name: Summer 2024
+status: Active
+year_founded: 2024
+team_size: 5
+location: New York City, NY
+city: New York City
+country: US
+industries:
+  - Data Science
+  - AI
+market_industries:
+  primary: AI
+  secondary: null
+  segment:
+    l1: Vertical Intelligence
+    l2: Financial Services & Insurance
+    l3: Banking, Lending, Payments & Investing
+    confidence: 0.65
+    adjacent: Horizontal Work > Knowledge & Creation > Search, Research & Analytics
+    rationale: Powerful quantitative forecasting models are predominantly used by financial analysts and asset managers; the quantitative methodology strongly implies financial markets, though the product could serve other analytics buyers.
+tags: null
+links:
+  website: https://zoaresearch.com
+  linkedin: null
+  twitter: null
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Greg Volynsky
+    role: Founder
+    bio: |-
+      Co-founder and CEO of Zoa
+
+      interested in 20th century political history, neural / artificial intelligence, Soviet bard music & climbing
+    twitter: null
+    linkedin: https://www.linkedin.com/in/greg-volynsky-3b863177/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/e6f5299121363cbd031545fda460653af8f78526.jpg
+  - name: Sam Damashek
+    role: Founder
+    bio: |
+      Sam is the co-founder and CTO of Paradome.
+
+      He worked for three years at Jane Street on the options trading desk writing algorithmic strategies using applied ML, for two years in NYC and then one year in Hong Kong, where he built out a satellite dev team for the Asia options markets.
+
+      He graduated with a BS in Computer Science from CMU, where for some reason he led a fledging constitutional law debate team, never to victory though frequently to Ohio.
+    twitter: null
+    linkedin: https://linkedin.com/in/sdamashek
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/91779aa03f9275534277ca4d79aa92d2f6f8fc0f.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 29731
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/0a603d093e3e3a39d0f3743b7f24486743b3bd06.png
+  primary_group_partner:
+    id: 36180
+    full_name: Harj Taggar
+    avatar_thumb_url: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/961d8c4637cf3d7d343edaf1aeab035cb12ec157.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAQC4NIECAEPJHQMGB%2F20260809%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20260809T070808Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjELf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJHMEUCIA2yrIGhJhiF3v7fIVelAt6WJ0ID26embfgC9s%2BZLDYRAiEA6XfQ7sptBshMI5SQkcVqVCOz5oVDnMmJXEtPChNpk08q7gMIgP%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgwwMDYyMDE4MTEwNzIiDLCOZAKO%2B1ngDEnwaCrCA20pi2K1YljuAdq3K400bQ1gKFKman8pifDFpKpnlg6YjHgbbnC7WW7cWbyYQsbeLCcfE7WVHI3tjaIGdHMqpP7XVXDgJ0JKNsQdi0fazmk4l6o7rHKkmFXdX%2BxdN7PgU7TVI2S2VrIIwqp3qDUN9z2azjObiHOACd1fd42DvJ5005ZtswxVRYjEeUlbn7BlDdjuzmiVBqKPOAUioDjSeHWGqVa0YXnq7C4%2F687Adte8U7o3WDCcMmoAma4SJ3v7jP33oYV8d2U7R755yT7Q3XB8%2FJoVUu%2Bu9ERwU5nsj893THBOnvZLrlRaBSrY%2BsmPrLMOFEcm2hDxoT06fL1UdhnlGJqv1oZ7k5NKbKYwcKzxGiWIBcXHTLfQad%2FsMC19E0HWs6Di7w5kqoy0Wfk8qvwRi588UD5d849xh65%2FozkjKBH07WzYU5b0be%2BA%2BSPc%2BJUAjINH5jBSksFdAze%2BrWQgT6HAn80CTrUXPdiXMEQ6Zpjv25NGJFtqhrDoAce1NrJvvmBKjouTdaJnpC44MD0nueDQ7ztIYfqsa6k4bJK8kedKXw7gOaB3c%2BAFsTnCFId17tKXcYUiB19bKpC1lDm9yDDBzeDTBjqlAUoGxIap7XDWaOXmahf3g9PfFNXGofrw5KzKtm1%2Flcx8DjBeigNLDZMogLkBdrPHgGHTF8SrTe6R9sKku%2BIi95RMnJwRLkVpS4fh7YrQniYbJhbtKQZ0Hd3ZXvIoEa3tOL99woq%2FXHRyPg7CK0j7lukGolHQ%2Flm2%2FEaakpRp835J6XHyx8hfTK%2BLtoLkbyneFyZ5GiC9jul21Jfh6M0iSSDqsM1bug%3D%3D&X-Amz-SignedHeaders=host&X-Amz-Signature=250b3201f1ea08fc6deb9f14d9db192ba2e7b742fbcd08c30c586d8ead3c8287
+    url: https://www.ycombinator.com/people/harj-taggar
+  scraped_at: '2026-08-09'

@@ -1,0 +1,33 @@
+slug: impact-drones
+name: IMPACT Drones
+website: https://www.impact-drones.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.impact-drones.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+images:
+  - url: https://www.impact-drones.com/seq/v16/f0001.webp
+    file: 01_f0001.webp
+  - url: https://www.impact-drones.com/fleet-sable.webp
+    file: 02_fleet-sable.webp
+  - url: https://www.impact-drones.com/fleet-rook.webp
+    file: 03_fleet-rook.webp
+  - url: https://www.impact-drones.com/dep-datacenter.webp
+    file: 04_dep-datacenter.webp
+  - url: https://www.impact-drones.com/dep-grid.jpg
+    file: 05_dep-grid.jpg
+  - url: https://www.impact-drones.com/dep-airport.jpg
+    file: 06_dep-airport.jpg
+  - url: https://www.impact-drones.com/yc-logo.svg
+    file: 07_yc-logo.svg
+  - url: https://www.impact-drones.com/impact.svg
+    file: 08_impact.svg

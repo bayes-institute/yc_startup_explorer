@@ -1,0 +1,64 @@
+slug: floot
+name: Floot
+url: https://www.ycombinator.com/companies/floot
+tagline: The easiest way for non-coders to build apps with AI.
+description: "Floot lets non-coders & entrepreneurs build real web apps that actually work. We’re taking a new approach by building everything from the ground up for AI.\r\n\r\n✨ Try building an app at floot.com\r\n\r\nExisting AI app builders fall short of enabling non-coders to build real, serious apps. They often:\r\n- Break down when building anything more than a prototype or toy app\r\n- Have non-coders stuck with errors they don’t understand\r\n- Require non-coders to handle multiple services designed for developers (e.g. for backend, database, hosting, etc)\r\n\r\nThe fundamental problem: these AI app builders just cobble together existing developer tools and slap AI on top, but these tools were designed for humans and not for AI.\r\n\r\nThe result? Non-coders get excited, start building, hit a wall, and then abandon their projects.\r\n\r\nFloot is purpose-built for AI. Our secret sauce:\r\n\r\n1) Instead of reusing a coding framework designed for humans, we created a specialized framework that dictates how AI should write code and how the code runs on our infrastructure. This allows us to enforce best practices, detect errors earlier, and give the best feedback to the AI. As a result, Floot can write better code and fix issues more effectively.\r\n\r\n2) Floot has the entire tech stack built-in (backend, database, hosting, etc) so building and managing an app feels seamless, especially for non-coders. And because we control every layer of the stack, we can optimize each layer for AI-first coding.\r\n\r\nBecause of this, non-coders can get more done with less time and prompting. They can finally build serious apps that work, instead of getting stuck in frustrating error loops and then abandoning their projects.\r\n\r\nWe also built a highly scalable hosting system directly on AWS so Floot apps can handle real traffic and business demands. This means non-coders can build, deploy, and scale their apps on a single platform seamlessly.\r\n\r\nPlus, Floot is really fun to use! Try building an app at floot.com"
+batch: S25
+batch_name: Summer 2025
+status: Active
+year_founded: 2025
+team_size: 4
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - SaaS
+  - No-code
+  - Web Development
+  - AI
+market_industries:
+  primary: AI
+  secondary: null
+  segment:
+    l1: Enabling AI
+    l2: Build & Orchestrate
+    l3: AI App Builders & APIs
+    confidence: 0.82
+    adjacent: Horizontal Work > Software Engineering & IT > Coding, Build & Documentation
+    rationale: Floot is a no-code environment for non-coders to build real web apps using AI, targeting the low-code/no-code developer segment. This positions it as an AI App Builder in the enabling layer rather than a professional coding tool.
+tags: null
+links:
+  website: https://floot.com
+  linkedin: https://www.linkedin.com/company/floothq/
+  twitter: https://x.com/floothq
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Yujian Yao
+    role: Founder
+    bio: Yujian was a staff engineer at Retool where he rebuilt the entire Retool runtime powering every Retool app. Before that, he was an early engineer at Asana. He’s also a gold medalist in National Olympiad Informatics, Singapore.
+    twitter: https://x.com/yyjhao
+    linkedin: https://www.linkedin.com/in/yjyao/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/8e0d4160a3651f09be412d301746a264197e4261.jpg
+  - name: Edward Look
+    role: Founder
+    bio: Edward bootstrapped his last SaaS company to 10k+ customers. For his company, he built a highly scalable and reliable distributed system to handle low-latency applications on bare metal servers. Before that, Edward built infrastructure at AWS and studied CS at Berkeley.
+    twitter: https://x.com/edlooky
+    linkedin: https://www.linkedin.com/in/edwlk/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/98d463815d246c2b0279990a3b848fbcfc1e0dea.jpg
+news: []
+launches:
+  - title: Floot - The easiest and most powerful AI app builder
+    url: https://www.ycombinator.com/launches/O4C-floot-the-easiest-and-most-powerful-ai-app-builder
+    date: null
+job_postings_count: 1
+meta:
+  company_id: 30729
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/1f34cf0cf02c3e2059e48082daf0ddc693722515.png
+  primary_group_partner:
+    id: 23162
+    full_name: Brad Flora
+    avatar_thumb_url: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5e93bd414de377c1587bd7e52962c7ac08b98052.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAQC4NIECAHPQS6WIA%2F20260809%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20260809T071421Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjELf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJHMEUCIQDckyYWGxEgoTzYR1nSK0wTDX%2B%2F02RwblySFfnU4EsjtQIgUbbRfoCM%2FX%2FSnLmJie%2FPnPzG94n6w%2FVh7c9e1uIi2Scq7gMIgP%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgwwMDYyMDE4MTEwNzIiDGRhhkDUo%2F9fPmtkDyrCA0KKhsNwA%2BjqiC%2FhV%2B%2B%2F9h1yk1GOXYxp%2FS%2FrVFLatuFPlCl3JsqBffFpZVh3sA3Dda4rkSb6VTYmyb6Y72fxt1Xq5aI72lLtNRVIsYGTE%2BOUbFvXKXRKpJ2d8L0h2njOKZEEeUONZEDhPQwVozmwbyPLxCXPisnQ%2BpFUcJINuN1FZWhbGGe90Qa%2F8RsFlFsTIrXRKDFMzK4pBYOElNZ%2BEygU0pd5ose4twgdgyvWswjKsyMjmmuLh50cNKCY8%2Bq%2Fdzzk6jJVJgr%2BcnxIiUFMU6kCpIYIghg136DKIjJxQUrgiq0i1OqwRY4nGHlqgYUWRUFsS2dyXESLCuZSJf9VvJSU%2FZux9jxpilgmOeRbgaSDWv0VRnPOlVNZblKLYppXNcLHCqKz0DtEOuZE%2BzGveUU%2FF1jL%2BSyRUp0Vxu2rFfpGt2ed3MpScSw%2BjrkBXFdZ5sml%2FVdo%2Fvn%2BlCPVvrBoeJQghY7I0rDmNQlUtjOLZ0GF8MBXIBYqNHVM0RcjnC3oA%2BDs9%2F9QTwaFL0mhu9%2BduJDk%2BBqdTW5Lx%2FAoFs12HBAJ71Fe0cGzKiP1ibNpvB%2BJQAesUqyEGM1aslqr1l%2BsnHbU2DC9zuDTBjqlAT9k3ds9WQrjNXgEEGWGk2oh6Aa8EmElAnnRCglfV9axWqma5g%2FgdBDl6dhIEhutX0KfxrgWsGgdbFNZv4xQleK6rATDJ44AYb7GGKIRp6Lcx%2BMddcnxlFUDUaZ1DHAvvgTmVqIZ3bx04CZtGHTko15uaUm2fflVIHzNWY7hwDkh4LGLqkV2aGYw4464kiHjHP8q5j2pJ9YTiV%2BML%2FgFAlSv%2BCVErA%3D%3D&X-Amz-SignedHeaders=host&X-Amz-Signature=ab34e0c0a97e98e0e6d250695d9ba1e11d7d48d10a161b46ea800cd71673885f
+    url: https://www.ycombinator.com/people/brad-flora
+  scraped_at: '2026-08-09'

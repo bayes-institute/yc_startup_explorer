@@ -1,0 +1,56 @@
+slug: design-arena
+name: Design Arena
+website: https://www.designarena.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.designarena.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.designarena.ai/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.designarena.ai/security
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.designarena.ai/sec"
+  - url: https://designarena.ai/leaderboard
+    route: /leaderboard
+    file: leaderboard.md
+    status: success
+    images_saved: 0
+  - url: https://www.designarena.ai/leaderboard
+    route: /leaderboard
+    file: leaderboard.md
+    status: success
+    images_saved: 0
+  - url: https://www.designarena.ai/models
+    route: /models
+    file: models.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.designarena.ai/model-logos/claudelogo.png
+    file: 01_claudelogo.png
+  - url: https://www.designarena.ai/model-logos/chatgptlogo.png
+    file: 02_chatgptlogo.png
+  - url: https://www.designarena.ai/mainpage/section.svg
+    file: 03_section.svg
+  - url: https://www.designarena.ai/mainpage/about.svg
+    file: 04_about.svg
+  - url: https://www.designarena.ai/model-logos/zai-org.svg
+    file: 05_zai-org.svg
+  - url: https://www.designarena.ai/icons/dataviz-icon.svg
+    file: 06_dataviz-icon.svg
+  - url: https://www.designarena.ai/icons/slides-icon.svg
+    file: 07_slides-icon.svg
+  - url: https://www.designarena.ai/intelligence-byline.svg
+    file: 08_intelligence-byline.svg

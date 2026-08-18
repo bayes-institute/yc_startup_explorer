@@ -1,0 +1,58 @@
+slug: hype-and-vice
+name: Hype and Vice
+website: http://hypeandvice.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://hypeandvice.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.hypeandvice.com/collections/howard-university
+    route: /collections/howard-university
+    file: collections/howard-university.md
+    status: success
+    images_saved: 0
+  - url: https://www.hypeandvice.com/products/mto-howard-university-contouring-bodysuit
+    route: /products/mto-howard-university-contouring-bodysuit
+    file: products/mto-howard-university-contouring-bodysuit.md
+    status: success
+    images_saved: 0
+  - url: https://www.hypeandvice.com/products/howard-oversized-crewneck
+    route: /products/howard-oversized-crewneck
+    file: products/howard-oversized-crewneck.md
+    status: success
+    images_saved: 0
+  - url: https://www.hypeandvice.com/products/mto-howard-cut-off-tank
+    route: /products/mto-howard-cut-off-tank
+    file: products/mto-howard-cut-off-tank.md
+    status: success
+    images_saved: 0
+  - url: https://www.hypeandvice.com/products/mto-howard-rib-bra-top
+    route: /products/mto-howard-rib-bra-top
+    file: products/mto-howard-rib-bra-top.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.hypeandvice.com/cdn/shop/files/HVWS63WRS001_1200x.jpg?v=1778792815
+    file: 01_HVWS63WRS001_1200x.jpg
+  - url: https://www.hypeandvice.com/cdn/shop/files/HVWS63WRS001_1200x.jpg?v=1778792815
+    file: 02_HVWS63WRS001_1200x.jpg
+  - url: https://www.hypeandvice.com/cdn/shop/files/HVWS63WRS001_1200x.jpg?v=1778792815
+    file: 03_HVWS63WRS001_1200x.jpg
+  - url: https://www.hypeandvice.com/cdn/shop/files/HVWS63WRS001_1200x.jpg?v=1778792815
+    file: 04_HVWS63WRS001_1200x.jpg
+  - url: https://www.hypeandvice.com/cdn/shop/files/HVWS63WRS001_1200x.jpg?v=1778792815
+    file: 05_HVWS63WRS001_1200x.jpg
+  - url: https://www.hypeandvice.com/cdn/shop/files/HVWS63WRS001_1200x.jpg?v=1778792815
+    file: 06_HVWS63WRS001_1200x.jpg
+  - url: https://www.hypeandvice.com/cdn/shop/files/HVWS63TEX001-1_1200x.jpg?v=1778792772
+    file: 07_HVWS63TEX001-1_1200x.jpg
+  - url: https://www.hypeandvice.com/cdn/shop/files/HVWS63TEX001-1_1200x.jpg?v=1778792772
+    file: 08_HVWS63TEX001-1_1200x.jpg

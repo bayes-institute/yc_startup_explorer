@@ -1,0 +1,61 @@
+slug: warrant
+name: Warrant
+url: https://www.ycombinator.com/companies/warrant
+tagline: Authorization and access control as a service.
+description: Warrant is an open source authorization service that helps developers implement and enforce access control in their applications. Warrant serves as a dedicated, centralized platform for handling user authorization and access control so engineering teams can focus on building their core products.
+batch: S21
+batch_name: Summer 2021
+status: Acquired
+year_founded: 2021
+team_size: 3
+location: Los Angeles, CA
+city: Los Angeles
+country: US
+industries:
+  - Developer Tools
+  - B2B
+  - Open Source
+  - API
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: Security, Identity & Access Infrastructure
+    confidence: 0.95
+    rationale: Warrant provides authorization and access control as a service via API, a textbook security infrastructure primitive for engineering teams implementing fine-grained permissions.
+tags: null
+links:
+  website: https://warrant.dev/
+  linkedin: https://www.linkedin.com/company/warrant-dev
+  twitter: https://twitter.com/warrant_dev
+  facebook: null
+  crunchbase: null
+  github: https://github.com/warrant-dev
+founders:
+  - name: Aditya Kajla
+    role: Founder
+    bio: |-
+      Co-Founder at Radial (https://radialhq.ai/)
+
+      Previously co-founded Warrant (S21, acquired by WorkOS). Before that, built products & software infrastructure at Lyft, Medallia and Yahoo.
+    twitter: https://twitter.com/akajla09
+    linkedin: https://www.linkedin.com/in/akajla
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/396bf0a1a91e38b66348cf09cd25cb8cd77425d3.jpg
+  - name: Karan Kajla
+    role: Founder
+    bio: Co-founder at Radial. Previously co-founder at Warrant (S21), acq. by WorkOS. Prior to that built product and analytics platforms at AppLovin & AppFolio. Tennis player, music producer, and guitar enthusiast.
+    twitter: https://twitter.com/KaranKajla
+    linkedin: https://linkedin.com/in/kkajla/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/cf3960f98780b1748c5eb672c9eba95b9aeccf1e.jpg
+news: []
+launches:
+  - title: Warrant - Open source application authorization and access control
+    url: https://www.ycombinator.com/launches/IKF-warrant-open-source-application-authorization-and-access-control
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 24507
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/0463ea40224ab10e82c931c492806150172da7a0.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

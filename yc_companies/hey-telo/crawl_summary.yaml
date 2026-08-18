@@ -1,0 +1,42 @@
+slug: hey-telo
+name: Hey Telo
+website: https://www.heytelo.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.heytelo.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.heytelo.com/integration-pds
+    route: /integration-pds
+    file: integration-pds.md
+    status: success
+    images_saved: 0
+  - url: https://www.heytelo.com/integration-kwp
+    route: /integration-kwp
+    file: integration-kwp.md
+    status: success
+    images_saved: 0
+  - url: https://www.heytelo.com/integration-mfr
+    route: /integration-mfr
+    file: integration-mfr.md
+    status: success
+    images_saved: 0
+  - url: https://www.heytelo.com/anwendungsf%C3%A4lle/kundendienst
+    route: /anwendungsf%C3%A4lle/kundendienst
+    file: anwendungsf%C3%A4lle/kundendienst.md
+    status: success
+    images_saved: 0
+  - url: https://www.heytelo.com/anwendungsf%C3%A4lle/ki-zentrale
+    route: /anwendungsf%C3%A4lle/ki-zentrale
+    file: anwendungsf%C3%A4lle/ki-zentrale.md
+    status: success
+    images_saved: 0
+images: []

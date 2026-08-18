@@ -1,0 +1,27 @@
+slug: fernstone
+name: Fernstone
+website: https://www.fernstone.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 3
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.fernstone.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://fernstone.com/#product
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://fernstone.com/quote
+    route: /quote
+    file: quote.md
+    status: success
+    images_saved: 0
+images: []

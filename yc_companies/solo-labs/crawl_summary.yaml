@@ -1,0 +1,58 @@
+slug: solo-labs
+name: Solo Labs
+website: https://jcode.sh/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://jcode.sh/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://jcode.sh/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://jcode.sh/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://jcode.sh/docs
+    route: /docs
+    file: docs.md
+    status: success
+    images_saved: 0
+  - url: https://jcode.sh/models
+    route: /models
+    file: models.md
+    status: success
+    images_saved: 0
+  - url: https://jcode.sh/bench
+    route: /bench
+    file: bench.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://jcode.sh/screenshots/native-image-generation.webp
+    file: 01_native-image-generation.webp
+  - url: https://jcode.sh/screenshots/background-task-progress.webp
+    file: 02_background-task-progress.webp
+  - url: https://jcode.sh/screenshots/edit-blocks.webp
+    file: 03_edit-blocks.webp
+  - url: https://jcode.sh/screenshots/empty-session.webp
+    file: 04_empty-session.webp
+  - url: https://jcode.sh/screenshots/latex-rendering.webp
+    file: 05_latex-rendering.webp
+  - url: https://jcode.sh/screenshots/completed-todos.webp
+    file: 06_completed-todos.webp
+  - url: https://jcode.sh/screenshots/latex-image-rendering.webp
+    file: 07_latex-image-rendering.webp
+  - url: https://jcode.sh/screenshots/idle-animation.webp
+    file: 08_idle-animation.webp

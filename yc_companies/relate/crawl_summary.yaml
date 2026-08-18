@@ -1,0 +1,42 @@
+slug: relate
+name: Relate
+website: https://www.relate.so/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.relate.so/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.relate.so/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.relate.so/customers
+    route: /customers
+    file: customers.md
+    status: success
+    images_saved: 0
+  - url: https://www.relate.so/pricing/marketing
+    route: /pricing/marketing
+    file: pricing/marketing.md
+    status: success
+    images_saved: 0
+  - url: https://www.relate.so/customers/craze
+    route: /customers/craze
+    file: customers/craze.md
+    status: success
+    images_saved: 0
+  - url: https://www.relate.so/customers/bbros
+    route: /customers/bbros
+    file: customers/bbros.md
+    status: success
+    images_saved: 0
+images: []

@@ -1,0 +1,722 @@
+[
+  {
+    "slug": "piggy",
+    "l1": "Investing & Wealth Management",
+    "l2": "Robo-Advisory & Managed Portfolios",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Personal Finance & Tax > Personal Finance Management & Budgeting",
+    "rationale": "Piggy is a mutual fund investment app for Indians, helping users invest in mutual funds with automated guidance — a managed-portfolio product. The personal finance aggregation angle is secondary."
+  },
+  {
+    "slug": "ping",
+    "l1": "Banking & Accounts",
+    "l2": "Niche & Demographic-Specific Banking",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Banking & Accounts > Business & SMB Neobanks",
+    "rationale": "Ping is a global neo-bank explicitly built for international contractors and freelancers — a clearly differentiated demographic-specific banking product. Freelancers are the segment, not generic SMBs."
+  },
+  {
+    "slug": "pivo-technology-inc",
+    "l1": "Banking & Accounts",
+    "l2": "Business & SMB Neobanks",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Lending & Credit > SMB & Trade Finance",
+    "rationale": "Pivo is a digital bank for freight carriers in Africa, offering business accounts to a specific industry vertical. The core product is a business banking account, making it SMB Neobank with an adjacent lending component."
+  },
+  {
+    "slug": "plate-iq",
+    "l1": "Business Finance & Treasury",
+    "l2": "Accounts Payable & Receivable Automation",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Plate IQ is an automated accounts payable software for businesses — textbook AP automation with invoice digitization and reconciliation."
+  },
+  {
+    "slug": "plerk",
+    "l1": "Payroll, Benefits & Equity",
+    "l2": "Employee Benefits Administration",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Business Finance & Treasury > Corporate Spend & Expense Management",
+    "rationale": "Plerk (acquired by Minu.mx) provides flexible benefits and perks for local and remote employees — a core employee benefits administration product distributed through employers."
+  },
+  {
+    "slug": "pluggy",
+    "l1": "Financial Infrastructure & Developer Tools",
+    "l2": "Open Banking & Financial Data APIs",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Pluggy is explicitly positioned as Plaid for Brazil, connecting developers to users' financial data from Brazilian banks — a pure open-banking data infrastructure play."
+  },
+  {
+    "slug": "plumter",
+    "l1": "Payments & Money Movement",
+    "l2": "Cross-Border Payments & Remittances",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Lending & Credit > SMB & Trade Finance",
+    "rationale": "Plumter provides financial tools for cross-border trade between importers and exporters, centering on moving money across jurisdictions. The cross-border settlement function is primary, with trade financing as an adjacent service."
+  },
+  {
+    "slug": "pluto-markets",
+    "l1": "Investing & Wealth Management",
+    "l2": "Retail Brokerage & Self-Directed Trading",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Investing & Wealth Management > Robo-Advisory & Managed Portfolios",
+    "rationale": "Pluto.markets is a modern investment product for underserved European retail investors, enabling self-directed stock market participation — fitting the emerging-market retail brokerage playbook applied to Europe."
+  },
+  {
+    "slug": "plutto",
+    "l1": "Financial Infrastructure & Developer Tools",
+    "l2": "Identity, KYC/AML & Compliance",
+    "l3": null,
+    "confidence": 0.60,
+    "adjacent": "Lending & Credit > SMB & Trade Finance",
+    "rationale": "Plutto is a supply-chain risk management and compliance platform for LatAm, automating regulatory and risk checks on counterparties in trade — closest to KYC/compliance infrastructure. The trade-finance angle gives it a plausible second home."
+  },
+  {
+    "slug": "pocketsuite",
+    "l1": "Payments & Money Movement",
+    "l2": "Merchant Acceptance & Payment Processing",
+    "l3": null,
+    "confidence": 0.55,
+    "adjacent": "Business Finance & Treasury > Corporate Spend & Expense Management",
+    "rationale": "PocketSuite is a business operating system for service businesses that includes payment acceptance as a core feature, making Merchant Acceptance the nearest financial-services anchor. The broader product is general business ops software."
+  },
+  {
+    "slug": "poko",
+    "l1": "Payments & Money Movement",
+    "l2": "Stablecoin & Alternative Payment Rails",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Crypto & Digital Assets > Web3 Financial Infrastructure & Security",
+    "rationale": "Poko enables seamless transfers from local payment rails to Web3 infrastructure — a stablecoin/alternative rail payment bridge where the product is payment movement using Web3 rails, not crypto asset trading."
+  },
+  {
+    "slug": "polar",
+    "l1": "Banking & Accounts",
+    "l2": "Niche & Demographic-Specific Banking",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Payments & Money Movement > Cross-Border Payments & Remittances",
+    "rationale": "Polar helps remote workers, freelancers, and ship crew manage USD earnings globally — a demographic-specific financial account product. The cross-border money management feature creates a secondary pull toward Payments."
+  },
+  {
+    "slug": "polyops",
+    "l1": "Business Finance & Treasury",
+    "l2": "Financial Planning & Analysis (FP&A)",
+    "l3": null,
+    "confidence": 0.50,
+    "adjacent": null,
+    "rationale": "Tydo (formerly Polyops) is a customer intelligence and data warehouse platform primarily for e-commerce analytics. Its closest financial-services application is FP&A-adjacent analytics, though it is a borderline classification as the product is general analytics."
+  },
+  {
+    "slug": "portao-3",
+    "l1": "Business Finance & Treasury",
+    "l2": "Corporate Spend & Expense Management",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Portao 3 is explicitly positioned as Ramp for LATAM — a corporate card and spend management platform for companies in Latin America, a textbook entry for Corporate Spend & Expense Management."
+  },
+  {
+    "slug": "preclusio",
+    "l1": "Financial Infrastructure & Developer Tools",
+    "l2": "Identity, KYC/AML & Compliance",
+    "l3": null,
+    "confidence": 0.55,
+    "adjacent": null,
+    "rationale": "Preclusio helps companies comply with privacy laws like GDPR. While not purely financial, regulatory compliance automation is most adjacent to the KYC/AML & Compliance segment of Financial Infrastructure. Confidence is moderate given the general-purpose compliance scope."
+  },
+  {
+    "slug": "prelim",
+    "l1": "Financial Infrastructure & Developer Tools",
+    "l2": "Banking-as-a-Service & Embedded Finance",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Financial Infrastructure & Developer Tools > Lending & Credit Infrastructure",
+    "rationale": "Prelim provides software for banks to open accounts and originate loans digitally — infrastructure that powers financial institutions' account-opening workflows, fitting BaaS and embedded finance enablement."
+  },
+  {
+    "slug": "primevault",
+    "l1": "Crypto & Digital Assets",
+    "l2": "Web3 Financial Infrastructure & Security",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Payments & Money Movement > Stablecoin & Alternative Payment Rails",
+    "rationale": "PrimeVault is an all-in-one digital asset and stablecoin platform for enterprises, providing custody and settlement infrastructure for digital finance. The enterprise custody and digital asset infrastructure angle tips it into Web3 Infrastructure over stablecoin payments."
+  },
+  {
+    "slug": "procoto",
+    "l1": "Business Finance & Treasury",
+    "l2": "Accounts Payable & Receivable Automation",
+    "l3": null,
+    "confidence": 0.52,
+    "adjacent": null,
+    "rationale": "Procoto is an RFP and vendor contract management tool. It is tangentially financial as it manages supplier procurement spend, placing it nearest to AP/AR automation. The classification is weak — Procoto is primarily a procurement tool, not a financial product."
+  },
+  {
+    "slug": "proof-trading",
+    "l1": "Investing & Wealth Management",
+    "l2": "Prediction Markets & Derivatives",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": "Investing & Wealth Management > Retail Brokerage & Self-Directed Trading",
+    "rationale": "Proof Trading is an institutional equities broker-dealer. The taxonomy explicitly lists it under Prediction Markets & Derivatives as a quantitative trading infrastructure example, and the institutional execution focus aligns with that segment."
+  },
+  {
+    "slug": "prospa",
+    "l1": "Banking & Accounts",
+    "l2": "Business & SMB Neobanks",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Prospa offers banking for businesses — a business neobank product targeting SMBs, fitting squarely in the Business & SMB Neobanks segment."
+  },
+  {
+    "slug": "protocol-labs",
+    "l1": "Crypto & Digital Assets",
+    "l2": "Web3 Financial Infrastructure & Security",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "Protocol Labs builds open internet protocols including IPFS and Filecoin, foundational blockchain and decentralized storage infrastructure. As a developer tools and infrastructure organization for the decentralized web, it fits Web3 Financial Infrastructure."
+  },
+  {
+    "slug": "pry-financials",
+    "l1": "Business Finance & Treasury",
+    "l2": "Financial Planning & Analysis (FP&A)",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Pry Financials is a financial planning and analysis tool for founders — budgeting, forecasting, and financial modeling to replace spreadsheets. A textbook FP&A product."
+  },
+  {
+    "slug": "purpose-finance",
+    "l1": "Personal Finance & Tax",
+    "l2": "Financial Education & Comparison",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": "Investing & Wealth Management > Robo-Advisory & Managed Portfolios",
+    "rationale": "Purpose Finance helps users align money with their values by providing actionable environmental impact data — ESG-informed financial guidance and comparison. The educational and advisory nature fits Financial Education & Comparison, with a secondary ESG-investing angle."
+  },
+  {
+    "slug": "qfex",
+    "l1": "Investing & Wealth Management",
+    "l2": "Prediction Markets & Derivatives",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": "Crypto & Digital Assets > Crypto Exchanges & Trading Platforms",
+    "rationale": "QFEX is a 24/7 global stock exchange allowing trading of traditional financial markets. The taxonomy examples list it under both Prediction Markets and Crypto Exchanges; the traditional markets exchange focus tips it toward Prediction Markets & Derivatives."
+  },
+  {
+    "slug": "quantstamp",
+    "l1": "Crypto & Digital Assets",
+    "l2": "Web3 Financial Infrastructure & Security",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Quantstamp is a security auditing firm for Web3, protecting digital assets from hackers. A textbook example of Web3 Financial Infrastructure & Security — explicitly listed in the taxonomy examples."
+  },
+  {
+    "slug": "quotabook",
+    "l1": "Payroll, Benefits & Equity",
+    "l2": "Equity & Compensation Management",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "QuotaBook is an equity management platform for startups and investors, handling cap tables and equity grants — a core Equity & Compensation Management product explicitly listed in taxonomy examples."
+  },
+  {
+    "slug": "r2",
+    "l1": "Financial Infrastructure & Developer Tools",
+    "l2": "Lending & Credit Infrastructure",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": "Lending & Credit > SMB & Trade Finance",
+    "rationale": "R2 is embedded lending infrastructure enabling platforms to offer capital to their SMB customers — providing origination and underwriting software without taking credit risk itself, fitting Lending & Credit Infrastructure."
+  },
+  {
+    "slug": "railbird",
+    "l1": "Investing & Wealth Management",
+    "l2": "Prediction Markets & Derivatives",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Railbird is a futures market exchange for event outcomes, building a prediction market for hedging and price discovery — precisely the Prediction Markets & Derivatives segment."
+  },
+  {
+    "slug": "rainbow",
+    "l1": "Crypto & Digital Assets",
+    "l2": "Wallets & Self-Custody",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Rainbow is an open-source, design-centric software wallet for interacting with blockchain — a self-custody crypto wallet, the defining example of Wallets & Self-Custody."
+  },
+  {
+    "slug": "rainmaker",
+    "l1": "Crypto & Digital Assets",
+    "l2": "DeFi & On-Chain Financial Protocols",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Crypto & Digital Assets > Wallets & Self-Custody",
+    "rationale": "Rainmaker is an account-abstraction-based crypto wallet that makes DeFi investing accessible — the primary value proposition is DeFi access, not merely custody, placing it in DeFi & On-Chain Financial Protocols."
+  },
+  {
+    "slug": "rank",
+    "l1": "Lending & Credit",
+    "l2": "SMB & Trade Finance",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Rank (formerly Moni) provides group financing for small businesses across Africa using collective responsibility models — a micro-lending and SMB finance product for underserved African entrepreneurs."
+  },
+  {
+    "slug": "rappi",
+    "l1": "Payments & Money Movement",
+    "l2": "Merchant Acceptance & Payment Processing",
+    "l3": null,
+    "confidence": 0.55,
+    "adjacent": "Banking & Accounts > Consumer Neobanks & Digital Banking",
+    "rationale": "Rappi is primarily an on-demand delivery super-app for LatAm, but has a significant embedded fintech product (RappiPay/RappiCard). The financial services anchor is payment processing within its marketplace, though the company's core is delivery, not finance."
+  },
+  {
+    "slug": "razorpay",
+    "l1": "Payments & Money Movement",
+    "l2": "Merchant Acceptance & Payment Processing",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Razorpay is India's leading payment gateway and full-stack financial solutions company for businesses, enabling merchant payment acceptance across methods. A flagship example of Merchant Acceptance & Payment Processing."
+  },
+  {
+    "slug": "ready-for-zero",
+    "l1": "Personal Finance & Tax",
+    "l2": "Personal Finance Management & Budgeting",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "ReadyForZero creates online financial tools for managing and eliminating personal debt — a personal debt management and budgeting product listed explicitly in taxonomy examples."
+  },
+  {
+    "slug": "rebill",
+    "l1": "Payments & Money Movement",
+    "l2": "Merchant Acceptance & Payment Processing",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Payments & Money Movement > Payout & Disbursement Infrastructure",
+    "rationale": "Rebill is a global payments infrastructure company for LATAM and US, helping companies process payments, payouts, and financial operations. The core product is payment processing for merchants and marketplaces."
+  },
+  {
+    "slug": "redcarpetup",
+    "l1": "Lending & Credit",
+    "l2": "Consumer Lending & BNPL",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "RedCarpetUp issues credit cards to Indians who are credit-invisible to traditional banks — consumer credit product for the thin-file population, fitting Consumer Lending & BNPL."
+  },
+  {
+    "slug": "request-network",
+    "l1": "Payments & Money Movement",
+    "l2": "Stablecoin & Alternative Payment Rails",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Crypto & Digital Assets > DeFi & On-Chain Financial Protocols",
+    "rationale": "Request Network is a payment request technology allowing companies and individuals to pay and get paid in cryptocurrencies — using on-chain rails as the core settlement infrastructure. The payment use case is primary over DeFi protocol classification."
+  },
+  {
+    "slug": "result",
+    "l1": "Business Finance & Treasury",
+    "l2": "Financial Planning & Analysis (FP&A)",
+    "l3": null,
+    "confidence": 0.50,
+    "adjacent": null,
+    "rationale": "Result is a platform for internet entrepreneurs to build and run companies, which includes financial management tooling for founders. The classification is very loose — the company appears general-purpose rather than fintech-specific."
+  },
+  {
+    "slug": "rio",
+    "l1": "Payments & Money Movement",
+    "l2": "Stablecoin & Alternative Payment Rails",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Rio is LATAM's largest stablecoin FX and liquidity provider, enabling real-time settlement using stablecoin rails — a textbook Stablecoin & Alternative Payment Rails company."
+  },
+  {
+    "slug": "river-markets",
+    "l1": "Investing & Wealth Management",
+    "l2": "Prediction Markets & Derivatives",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "River Markets is the prime brokerage for prediction markets, aggregating liquidity across prediction market exchanges — directly in the Prediction Markets & Derivatives segment."
+  },
+  {
+    "slug": "routable",
+    "l1": "Payments & Money Movement",
+    "l2": "Payout & Disbursement Infrastructure",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Business Finance & Treasury > Accounts Payable & Receivable Automation",
+    "rationale": "Routable is a secure B2B payments platform that automates and simplifies payouts at scale for finance teams — a payout orchestration platform for outgoing disbursements matching the Payout & Disbursement Infrastructure definition."
+  },
+  {
+    "slug": "ruleset",
+    "l1": "Financial Infrastructure & Developer Tools",
+    "l2": "Lending & Credit Infrastructure",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Ruleset is a SaaS decision engine for lenders, providing rules-based underwriting and decisioning infrastructure that lenders use without taking credit risk — fitting Lending & Credit Infrastructure."
+  },
+  {
+    "slug": "ruvo",
+    "l1": "Banking & Accounts",
+    "l2": "Niche & Demographic-Specific Banking",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Payments & Money Movement > Cross-Border Payments & Remittances",
+    "rationale": "Ruvo is a global dollar account for Brazilians to receive, hold, and move money between USD and BRL — a diaspora/cross-border account for a specific national community, fitting Niche & Demographic-Specific Banking."
+  },
+  {
+    "slug": "sable",
+    "l1": "Banking & Accounts",
+    "l2": "Niche & Demographic-Specific Banking",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Sable is a mobile bank built specifically for credit-worthy, new-to-America internationals — a flagship demographic-specific banking product for immigrants and expats."
+  },
+  {
+    "slug": "safebutler",
+    "l1": "Personal Finance & Tax",
+    "l2": "Financial Education & Comparison",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Insurance > Consumer & Personal Lines Insurance",
+    "rationale": "SafeButler is a free insurance comparison tool that searches hundreds of providers — a consumer comparison product helping people find the best insurance rates. The comparison/discovery function places it in Financial Education & Comparison rather than Insurance itself."
+  },
+  {
+    "slug": "safepay",
+    "l1": "Payments & Money Movement",
+    "l2": "Merchant Acceptance & Payment Processing",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Safepay provides a single integrated payments solution for businesses in Pakistan, enabling merchants to accept digital payments — a clear Merchant Acceptance & Payment Processing product."
+  },
+  {
+    "slug": "safetywing",
+    "l1": "Insurance",
+    "l2": "Consumer & Personal Lines Insurance",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Payroll, Benefits & Equity > Employee Benefits Administration",
+    "rationale": "SafetyWing builds health insurance for remote teams and workers — a consumer/group personal lines insurance product targeting the global remote workforce demographic."
+  },
+  {
+    "slug": "saida",
+    "l1": "Banking & Accounts",
+    "l2": "Consumer Neobanks & Digital Banking",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Personal Finance & Tax > Personal Finance Management & Budgeting",
+    "rationale": "Saida is a bank account that lets users separate, spend, and track money — a consumer digital banking product with strong budgeting/envelope features. The account product is primary, with personal finance management as secondary."
+  },
+  {
+    "slug": "salarybook",
+    "l1": "Payroll, Benefits & Equity",
+    "l2": "Payroll Processing & Compliance",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Business Finance & Treasury > Corporate Spend & Expense Management",
+    "rationale": "SalaryBook is a mobile-first payroll, employee attendance, and expense management app for SMEs — the payroll processing and compliance function is the primary product sold to micro-businesses."
+  },
+  {
+    "slug": "salt",
+    "l1": "Payments & Money Movement",
+    "l2": "Cross-Border Payments & Remittances",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Financial Infrastructure & Developer Tools > Identity, KYC/AML & Compliance",
+    "rationale": "Salt is a B2B cross-border payment and compliance platform that eases payments and documentation for cross-border trade — primarily a cross-border payment product with compliance as an enabler."
+  },
+  {
+    "slug": "sandbox-banking",
+    "l1": "Financial Infrastructure & Developer Tools",
+    "l2": "Banking-as-a-Service & Embedded Finance",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Sandbox Banking is a low-code integration platform for banking, enabling financial institutions to quickly build and run banking integrations — a BaaS and embedded finance infrastructure provider."
+  },
+  {
+    "slug": "sante",
+    "l1": "Payments & Money Movement",
+    "l2": "Merchant Acceptance & Payment Processing",
+    "l3": null,
+    "confidence": 0.55,
+    "adjacent": null,
+    "rationale": "Sante is an all-in-one POS system for liquor stores. The primary financial-services feature is payment acceptance at the point of sale, making Merchant Acceptance the closest fit. The product is primarily vertical SaaS/POS rather than pure fintech."
+  },
+  {
+    "slug": "savahq",
+    "l1": "Personal Finance & Tax",
+    "l2": "Personal Finance Management & Budgeting",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": "Investing & Wealth Management > Alternative & Private Market Investing",
+    "rationale": "Sava is building the future of trusts for trusts & estates attorneys, RIAs, and family offices. Estate and trust planning is closest to Personal Finance Management, though it also has elements of alternative investment administration for wealthy clients."
+  },
+  {
+    "slug": "savvy-2",
+    "l1": "Payroll, Benefits & Equity",
+    "l2": "Employee Benefits Administration",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Savvy offers flexible health insurance stipends for employees — a direct employee benefits administration product that gives employees payment cards for health benefits, fitting squarely in Employee Benefits Administration."
+  },
+  {
+    "slug": "seawise-capital",
+    "l1": "Lending & Credit",
+    "l2": "SMB & Trade Finance",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Seawise Capital is a trade finance company providing SME export financing to Indian exporters — a textbook SMB & Trade Finance product for cross-border trade capital."
+  },
+  {
+    "slug": "second-measure",
+    "l1": "Financial Infrastructure & Developer Tools",
+    "l2": "Open Banking & Financial Data APIs",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Business Finance & Treasury > Financial Planning & Analysis (FP&A)",
+    "rationale": "Second Measure unlocks the power of transaction data, providing financial data analytics sourced from consumer transaction data — fitting Open Banking & Financial Data APIs as a financial data provider."
+  },
+  {
+    "slug": "seed",
+    "l1": "Banking & Accounts",
+    "l2": "Business & SMB Neobanks",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Seed is a mobile-first banking service designed specifically for small businesses — a digital business bank account product for SMBs."
+  },
+  {
+    "slug": "seis",
+    "l1": "Banking & Accounts",
+    "l2": "Niche & Demographic-Specific Banking",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Seis is a banking product designed 100% in Spanish for the 44 million US Spanish-speaking population — an explicitly demographic-targeted neobank product listed in the taxonomy examples."
+  },
+  {
+    "slug": "sendwave",
+    "l1": "Payments & Money Movement",
+    "l2": "Cross-Border Payments & Remittances",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Sendwave provides instant, no-fee international remittances — a consumer remittance product making money transfers to diaspora home countries affordable. A textbook Cross-Border Payments & Remittances company."
+  },
+  {
+    "slug": "sequence-markets",
+    "l1": "Crypto & Digital Assets",
+    "l2": "Crypto Exchanges & Trading Platforms",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": "Investing & Wealth Management > Prediction Markets & Derivatives",
+    "rationale": "Sequence Markets provides low-latency execution across crypto exchanges, prediction markets, and tokenized assets. The crypto exchange aggregation is the most prominent feature, with prediction markets as a close second."
+  },
+  {
+    "slug": "serica",
+    "l1": "Banking & Accounts",
+    "l2": "Business & SMB Neobanks",
+    "l3": null,
+    "confidence": 0.60,
+    "adjacent": "Lending & Credit > SMB & Trade Finance",
+    "rationale": "Serica provides payment and loan services for the medical cannabis industry — a vertically-focused financial services company for businesses that banks typically refuse to serve. The banking and payment services for a specific regulated industry place it in Business & SMB Neobanks."
+  },
+  {
+    "slug": "sfox",
+    "l1": "Crypto & Digital Assets",
+    "l2": "Crypto Exchanges & Trading Platforms",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "SFOX is a cryptocurrency trading platform for enterprises, enabling institutional and enterprise clients to trade Bitcoin and other digital assets — a clear Crypto Exchanges & Trading Platforms product explicitly listed in the taxonomy."
+  },
+  {
+    "slug": "shekel-mobility",
+    "l1": "Lending & Credit",
+    "l2": "SMB & Trade Finance",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Banking & Accounts > Business & SMB Neobanks",
+    "rationale": "Shekel Mobility is a B2B marketplace for auto dealers in Africa that helps them find, finance, and sell cars. The financing component for auto dealers (SMBs) is the key financial services element, fitting SMB & Trade Finance."
+  },
+  {
+    "slug": "shepherd",
+    "l1": "Insurance",
+    "l2": "Commercial & Specialty Insurance",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Shepherd is modernizing commercial insurance — a commercial lines insurtech product fitting squarely in Commercial & Specialty Insurance."
+  },
+  {
+    "slug": "shiboleth",
+    "l1": "Financial Infrastructure & Developer Tools",
+    "l2": "Lending & Credit Infrastructure",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Financial Infrastructure & Developer Tools > Identity, KYC/AML & Compliance",
+    "rationale": "Shiboleth automates consumer lending compliance for financial institutions using AI — lending compliance software sold to lenders as B2B infrastructure. Lending compliance is most directly Lending & Credit Infrastructure, with KYC/AML as a plausible second."
+  },
+  {
+    "slug": "shift-health",
+    "l1": "Insurance",
+    "l2": "Insurtech Infrastructure & Claims",
+    "l3": null,
+    "confidence": 0.52,
+    "adjacent": null,
+    "rationale": "Shift Health automates manual healthcare processes into automated workflows for large provider groups and hospitals. The closest financial-services classification is Insurtech Infrastructure & Claims, as healthcare process automation often intersects with insurance claims workflows."
+  },
+  {
+    "slug": "siglo",
+    "l1": "Payments & Money Movement",
+    "l2": "Merchant Acceptance & Payment Processing",
+    "l3": null,
+    "confidence": 0.40,
+    "adjacent": null,
+    "rationale": "Siglo is a wireless ISP for communities in urban Latin America — not a financial services company. The inclusion in this corpus appears erroneous. The weakest possible financial-services anchor is enabling digital payment connectivity via internet access."
+  },
+  {
+    "slug": "slash",
+    "l1": "Banking & Accounts",
+    "l2": "Business & SMB Neobanks",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Payments & Money Movement > Stablecoin & Alternative Payment Rails",
+    "rationale": "Slash is America's leading business banking platform offering banking, corporate cards, and stablecoin payments for businesses globally. The core product is a business bank account; stablecoin payments are an additional rail making it a strong SMB Neobank with a crypto-payments adjacency."
+  },
+  {
+    "slug": "slashauth",
+    "l1": "Crypto & Digital Assets",
+    "l2": "Web3 Financial Infrastructure & Security",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "SlashAuth builds a developer platform for fine-grained access control in Web3-enabled apps — security and identity infrastructure specifically designed for blockchain applications, fitting Web3 Financial Infrastructure & Security."
+  },
+  {
+    "slug": "sliced-investing",
+    "l1": "Investing & Wealth Management",
+    "l2": "Alternative & Private Market Investing",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Sliced Investing is an online platform providing access to top private investment funds (hedge funds) via a crowdfunding model — a textbook Alternative & Private Market Investing product democratizing access to private funds."
+  },
+  {
+    "slug": "slidepay",
+    "l1": "Payments & Money Movement",
+    "l2": "Merchant Acceptance & Payment Processing",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Financial Infrastructure & Developer Tools > Banking-as-a-Service & Embedded Finance",
+    "rationale": "SlidePay (formerly Cube) is a payment platform API making it easy for apps to accept credit cards — a merchant payment acceptance API. The developer API angle creates a secondary pull toward Financial Infrastructure."
+  },
+  {
+    "slug": "smartasset",
+    "l1": "Personal Finance & Tax",
+    "l2": "Financial Education & Comparison",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "SmartAsset is a marketplace connecting consumers to financial advisors and providing consumer-focused financial information — a financial comparison and education platform explicitly listed in the taxonomy examples."
+  },
+  {
+    "slug": "smartpath",
+    "l1": "Personal Finance & Tax",
+    "l2": "Personal Finance Management & Budgeting",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "SmartPath is a financial wellness company for the middle class, offering financial planning tools and coaching — a personal finance management and wellness product targeting mass-market consumers."
+  },
+  {
+    "slug": "smyte",
+    "l1": "Financial Infrastructure & Developer Tools",
+    "l2": "Identity, KYC/AML & Compliance",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": null,
+    "rationale": "Smyte stops spam, scams, harassment, and credit card fraud for marketplaces and social networks — fraud prevention and anti-abuse infrastructure that overlaps significantly with KYC/AML and compliance tooling for financial platforms."
+  },
+  {
+    "slug": "snab",
+    "l1": "Business Finance & Treasury",
+    "l2": "Treasury & Cash Management",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Business Finance & Treasury > Accounts Payable & Receivable Automation",
+    "rationale": "SNAB is a global finance automation platform for complex multi-entity organizations, centralizing access and management of global banking for cash management. The treasury and banking consolidation function fits Treasury & Cash Management."
+  },
+  {
+    "slug": "socialpicks",
+    "l1": "Investing & Wealth Management",
+    "l2": "Retail Brokerage & Self-Directed Trading",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": "Personal Finance & Tax > Financial Education & Comparison",
+    "rationale": "SocialPicks was a platform where stock investors could exchange investment picks — a social investing and stock research community. The trading-insight sharing is adjacent to retail self-directed investing, with financial education as a secondary classification."
+  },
+  {
+    "slug": "solva",
+    "l1": "Insurance",
+    "l2": "Insurtech Infrastructure & Claims",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Solva automates insurance claims and stops incorrect payouts for insurers — a domain-specific AI for claims adjudication, a textbook Insurtech Infrastructure & Claims product."
+  },
+  {
+    "slug": "sonar",
+    "l1": "Crypto & Digital Assets",
+    "l2": "Web3 Financial Infrastructure & Security",
+    "l3": null,
+    "confidence": 0.40,
+    "adjacent": null,
+    "rationale": "Sonar is described as Minecraft meets Discord — a gaming/social platform with no apparent financial services function. The inclusion in this corpus appears erroneous; the weakest possible fit is Web3 Infrastructure given any possible blockchain gaming angle."
+  },
+  {
+    "slug": "soon",
+    "l1": "Investing & Wealth Management",
+    "l2": "Robo-Advisory & Managed Portfolios",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Banking & Accounts > Consumer Neobanks & Digital Banking",
+    "rationale": "Soon is an automated sweep account product that invests without speculation using fully automated portfolio management. The robo-advisory and automated investing function fits Robo-Advisory & Managed Portfolios."
+  },
+  {
+    "slug": "soundfocus",
+    "l1": "Personal Finance & Tax",
+    "l2": "Financial Education & Comparison",
+    "l3": null,
+    "confidence": 0.35,
+    "adjacent": null,
+    "rationale": "SoundFocus is a hearing enhancement app for consumer devices — not a financial services company. Its inclusion in this corpus appears to be an error. No meaningful financial-services fit exists; the classification is forced."
+  }
+]

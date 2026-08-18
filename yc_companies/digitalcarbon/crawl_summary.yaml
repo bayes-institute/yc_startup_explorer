@@ -1,0 +1,42 @@
+slug: digitalcarbon
+name: DigitalCarbon
+website: https://www.digitalcarbon.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.digitalcarbon.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.digitalcarbon.ai/demo/abnb-tour
+    route: /demo/abnb-tour
+    file: demo/abnb-tour.md
+    status: success
+    images_saved: 0
+  - url: https://www.digitalcarbon.ai/demo/backyard-tour
+    route: /demo/backyard-tour
+    file: demo/backyard-tour.md
+    status: success
+    images_saved: 0
+  - url: https://www.digitalcarbon.ai/demo/garden
+    route: /demo/garden
+    file: demo/garden.md
+    status: success
+    images_saved: 0
+  - url: https://www.digitalcarbon.ai/demo/trail
+    route: /demo/trail
+    file: demo/trail.md
+    status: success
+    images_saved: 0
+  - url: https://www.digitalcarbon.ai/demo/shoe-rack
+    route: /demo/shoe-rack
+    file: demo/shoe-rack.md
+    status: success
+    images_saved: 0
+images: []

@@ -1,0 +1,58 @@
+slug: demandsphere
+name: DemandSphere
+website: https://www.demandsphere.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.demandsphere.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.demandsphere.com/platform/demandmetrics/serp-features/
+    route: /platform/demandmetrics/serp-features/
+    file: platform/demandmetrics/serp-features.md
+    status: success
+    images_saved: 0
+  - url: https://www.demandsphere.com/platform/demandmetrics/enterprise-rank-tracking/
+    route: /platform/demandmetrics/enterprise-rank-tracking/
+    file: platform/demandmetrics/enterprise-rank-tracking.md
+    status: success
+    images_saved: 0
+  - url: https://www.demandsphere.com/platform/demandmetrics/serp-analytics/#ai-overview
+    route: /platform/demandmetrics/serp-analytics/
+    file: platform/demandmetrics/serp-analytics.md
+    status: success
+    images_saved: 0
+  - url: https://www.demandsphere.com/solutions/product-teams/
+    route: /solutions/product-teams/
+    file: solutions/product-teams.md
+    status: success
+    images_saved: 0
+  - url: https://www.demandsphere.com/platform/demandmetrics/
+    route: /platform/demandmetrics/
+    file: platform/demandmetrics.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.demandsphere.com/assets/images/logos/puma.svg
+    file: 01_puma.svg
+  - url: https://www.demandsphere.com/assets/images/blog/2026/06/sof-release-cadence.png
+    file: 02_sof-release-cadence.png
+  - url: https://www.demandsphere.com/assets/images/logos/wpp-media.png
+    file: 03_wpp-media.png
+  - url: https://www.demandsphere.com/assets/images/logos/loreal.svg
+    file: 04_loreal.svg
+  - url: https://www.demandsphere.com/assets/images/found-logo-dark-bg.svg
+    file: 05_found-logo-dark-bg.svg
+  - url: https://www.demandsphere.com/assets/images/logos/fast-retailing.svg
+    file: 06_fast-retailing.svg
+  - url: https://www.demandsphere.com/assets/images/logos/iprospect.svg
+    file: 07_iprospect.svg
+  - url: https://www.demandsphere.com/assets/images/logos/wavemaker.svg
+    file: 08_wavemaker.svg

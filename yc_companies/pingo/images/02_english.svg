@@ -1,0 +1,29 @@
+<svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="English (US) flag">
+  <defs>
+    <clipPath id="flag-clip"><circle cx="24" cy="24" r="24"/></clipPath>
+    <linearGradient id="flag-gloss" x1="24" y1="0" x2="24" y2="48" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <path id="us-star" d="M0 -1.4 L0.315 -0.433 L1.331 -0.433 L0.508 0.165 L0.823 1.132 L0 0.535 L-0.823 1.132 L-0.508 0.165 L-1.331 -0.433 L-0.315 -0.433 Z" fill="#F5F2EC"/>
+  </defs>
+  <g clip-path="url(#flag-clip)">
+    <rect width="48" height="48" fill="#F5F2EC"/>
+    <g fill="#D80027">
+      <rect y="6" width="48" height="6"/>
+      <rect y="18" width="48" height="6"/>
+      <rect y="30" width="48" height="6"/>
+      <rect y="42" width="48" height="6"/>
+    </g>
+    <rect width="19.2" height="24" fill="#006AFF"/>
+    <use href="#us-star" x="3.2" y="5.6"/>
+    <use href="#us-star" x="9.6" y="5.6"/>
+    <use href="#us-star" x="16.0" y="5.6"/>
+    <use href="#us-star" x="6.4" y="12"/>
+    <use href="#us-star" x="12.8" y="12"/>
+    <use href="#us-star" x="3.2" y="18.4"/>
+    <use href="#us-star" x="9.6" y="18.4"/>
+    <use href="#us-star" x="16.0" y="18.4"/>
+  </g>
+  <circle cx="24" cy="24" r="24" fill="url(#flag-gloss)" style="mix-blend-mode:plus-lighter"/>
+</svg>

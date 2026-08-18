@@ -1,0 +1,30 @@
+slug: agentic-labs-2
+name: Agentic Labs
+website: https://agenticlabs.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 2
+pages_failed: 0
+images_downloaded: 4
+skipped: null
+error: null
+pages:
+  - url: https://agenticlabs.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 2
+  - url: https://www.agenticlabs.com/#product
+    route: /
+    file: index.md
+    status: success
+    images_saved: 2
+images:
+  - url: https://cdn.prod.website-files.com/665ef68f29cd1484896afeb8/6666e91584880a3eb5d938ac_general%20catalyst%201.png
+    file: 01_6666e91584880a3eb5d938ac_general_20c.png
+  - url: https://cdn.prod.website-files.com/665ef68f29cd1484896afeb8/6666e915cb4b5e0acf6672a5_Rebel%20Fund.png
+    file: 02_6666e915cb4b5e0acf6672a5_Rebel_20Fun.png
+  - url: https://cdn.prod.website-files.com/665ef68f29cd1484896afeb8/6666e91584880a3eb5d938ac_general%20catalyst%201.png
+    file: 03_6666e91584880a3eb5d938ac_general_20c.png
+  - url: https://cdn.prod.website-files.com/665ef68f29cd1484896afeb8/6666e915cb4b5e0acf6672a5_Rebel%20Fund.png
+    file: 04_6666e915cb4b5e0acf6672a5_Rebel_20Fun.png

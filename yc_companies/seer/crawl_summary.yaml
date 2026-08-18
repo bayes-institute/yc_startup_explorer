@@ -1,0 +1,36 @@
+slug: seer
+name: Seer
+website: https://www.helloseer.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 2
+pages_failed: 0
+images_downloaded: 7
+skipped: null
+error: null
+pages:
+  - url: https://www.helloseer.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 4
+  - url: https://www.helloseer.com/fulfillment-policy
+    route: /fulfillment-policy
+    file: fulfillment-policy.md
+    status: success
+    images_saved: 3
+images:
+  - url: https://cdn.prod.website-files.com/5f7bacd0f6ad6f4ba1a2f67d/5f7cb872e340a5790e9a01e2_logo-white-seer.svg
+    file: 01_5f7cb872e340a5790e9a01e2_logo-white-.svg
+  - url: https://cdn.prod.website-files.com/5f7bacd0f6ad6f4ba1a2f67d/5f7cb872e340a5790e9a01e2_logo-white-seer.svg
+    file: 02_5f7cb872e340a5790e9a01e2_logo-white-.svg
+  - url: https://cdn.prod.website-files.com/5f7bacd0f6ad6f4ba1a2f67d/603425908d7607460abf914f_instagram.svg
+    file: 03_603425908d7607460abf914f_instagram.svg
+  - url: https://cdn.prod.website-files.com/5f7bacd0f6ad6f4ba1a2f67d/60342590156a0e6901cf6418_twitter.svg
+    file: 04_60342590156a0e6901cf6418_twitter.svg
+  - url: https://cdn.prod.website-files.com/5f7bacd0f6ad6f4ba1a2f67d/5f7cb872e340a5790e9a01e2_logo-white-seer.svg
+    file: 05_5f7cb872e340a5790e9a01e2_logo-white-.svg
+  - url: https://cdn.prod.website-files.com/5f7bacd0f6ad6f4ba1a2f67d/5f7cb872e340a5790e9a01e2_logo-white-seer.svg
+    file: 06_5f7cb872e340a5790e9a01e2_logo-white-.svg
+  - url: https://cdn.prod.website-files.com/5f7bacd0f6ad6f4ba1a2f67d/6838c73db8fd8783c06eb846_stripe.jpeg
+    file: 07_6838c73db8fd8783c06eb846_stripe.jpeg

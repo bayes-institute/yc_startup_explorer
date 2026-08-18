@@ -1,0 +1,55 @@
+slug: aios
+name: AIOS
+url: https://www.ycombinator.com/companies/aios
+tagline: Building AI-native infrastructure for the next era of care.
+description: "Our overarching mission is to build the AI operating system for consumer healthcare - delivering end-to-end care with near-zero marginal human time.\r\n\r\nWe believe the future of healthcare is automated, intelligent, radically lower cost, and built around the consumer. We believe biology is entering a golden age. We believe profitable, focused companies beat bloated ones.\r\n\r\nWe're determined to get the humans out of healthcare - replacing slow, expensive, legacy workflows with software-driven care delivered at scale.\r\n\r\nWe’ve started by building this infrastructure to power our own brands - including Bolt Pharmacy and Fella Health, among others. Today, that infrastructure is helping patients access life-changing treatment for excess bodyweight. Over time, we’ll extend it across many of the categories that will define the next era of healthcare.\r\n\r\nOur infrastructure will have served 100 million patients worldwide by 2035. We’ll then use that infrastructure to deliver next-generation healthcare products at massive scale.\r\n\r\nIn doing so, we aim to build the world’s first trillion-dollar healthcare company."
+batch: W20
+batch_name: Winter 2020
+status: Active
+year_founded: 2021
+team_size: 100
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Consumer Health Services
+  - Health Tech
+  - Healthcare
+  - Telemedicine
+market_industries:
+  primary: AI
+  secondary: Healthcare
+  segment:
+    l1: Vertical Intelligence
+    l2: Healthcare Delivery
+    l3: Administration, RCM & Patient Access
+    confidence: 0.68
+    adjacent: Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation
+    rationale: AIOS describes building the AI operating system for consumer healthcare with end-to-end care and near-zero marginal human time — replacing legacy healthcare workflows with software-driven care. The healthcare-delivery mission with administrative and operational automation leans toward Administration & Patient Access, though the clinical scope is ambiguous.
+tags: null
+links:
+  website: https://www.aiosmedical.com/
+  linkedin: https://www.linkedin.com/company/aios-tech/
+  twitter: null
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Richie Cartwright
+    role: Founder
+    bio: |-
+      Co-founder of Fella Health, the telemedicine clinic for men with obesity. Serving 1 million fellas by 2026.
+      Inspired by my own 6-year secret battle with binge eating disorder.
+
+      Before Fella, I founded an AI company (FlowX) working with the UK government. FlowX applied a layer of computer vision to existing CCTV cameras to extract transport data, to help ease congestion. FlowX was acquired after we won a $650k contract with the UK Department for Transport.
+    twitter: https://twitter.com/rich_cartwright
+    linkedin: https://www.linkedin.com/in/richard-cartwright
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/98fdd17665fa0e2432bd3b2735c812a46e0e3bc5.jpg
+news: []
+launches: []
+job_postings_count: 8
+meta:
+  company_id: 13316
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/cfb824386407fa381280f092e5c71273c90efe4e.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

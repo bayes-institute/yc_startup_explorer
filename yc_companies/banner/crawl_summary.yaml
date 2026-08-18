@@ -1,0 +1,58 @@
+slug: banner
+name: Banner
+website: https://withbanner.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://withbanner.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://withbanner.com/home/features/financial-management
+    route: /home/features/financial-management
+    file: home/features/financial-management.md
+    status: success
+    images_saved: 0
+  - url: https://withbanner.com/home/features/project-management
+    route: /home/features/project-management
+    file: home/features/project-management.md
+    status: success
+    images_saved: 0
+  - url: https://withbanner.com/home/#features
+    route: /home/
+    file: home.md
+    status: success
+    images_saved: 0
+  - url: https://withbanner.com/home/about
+    route: /home/about
+    file: home/about.md
+    status: success
+    images_saved: 0
+  - url: https://withbanner.com/home/solutions/multifamily
+    route: /home/solutions/multifamily
+    file: home/solutions/multifamily.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://withbanner.com/home/images/fcp-case-study.jpg
+    file: 01_fcp-case-study.jpg
+  - url: https://withbanner.com/home/images/Imagery.png
+    file: 02_Imagery.png
+  - url: https://withbanner.com/home/images/portrait-casestudy-banner.webp
+    file: 03_portrait-casestudy-banner.webp
+  - url: https://withbanner.com/home/images/Drew_Gravina_-_3_u9yqfa.webp
+    file: 04_Drew_Gravina_-_3_u9yqfa.webp
+  - url: https://withbanner.com/home/images/Frame.png
+    file: 05_Frame.png
+  - url: https://withbanner.com/home/images/Group-35933.png
+    file: 06_Group-35933.png
+  - url: https://withbanner.com/home/images/Group-35934.png
+    file: 07_Group-35934.png
+  - url: https://withbanner.com/home/images/Group-35935.png
+    file: 08_Group-35935.png

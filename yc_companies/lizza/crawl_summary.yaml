@@ -1,0 +1,40 @@
+slug: lizza
+name: Lizza
+website: https://lizza.link
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 0
+images_downloaded: 8
+error: null
+pages:
+  - url: https://lizza.link
+    route: /
+    file: index.md
+    status: success
+    images: 8
+images:
+  - url: https://lizza.ai/assets/sarelly-Ds4in7L-.svg
+    file: 01_sarelly-Ds4in7L-.svg
+    alt: Sarelly Creativo Lab
+  - url: https://lizza.ai/assets/temu-Dy4LhpWd.svg
+    file: 02_temu-Dy4LhpWd.svg
+    alt: TEMU
+  - url: https://lizza.ai/assets/mubson-0ntqvwKX.svg
+    file: 03_mubson-0ntqvwKX.svg
+    alt: MUBSON
+  - url: https://lizza.ai/assets/maja-BLB0pULb.svg
+    file: 04_maja-BLB0pULb.svg
+    alt: MAJA
+  - url: https://lizza.ai/assets/farmacias-similares-BacD3yKY.svg
+    file: 05_farmacias-similares-BacD3yKY.svg
+    alt: Farmacias Similares
+  - url: https://lizza.ai/assets/nuna-BA5Klg2i.svg
+    file: 06_nuna-BA5Klg2i.svg
+    alt: Nuna
+  - url: https://lizza.ai/assets/joie-D2tN1flp.svg
+    file: 07_joie-D2tN1flp.svg
+    alt: Joie
+  - url: https://lizza.ai/assets/birdman-CsuNCiRX.svg
+    file: 08_birdman-CsuNCiRX.svg
+    alt: Birdman

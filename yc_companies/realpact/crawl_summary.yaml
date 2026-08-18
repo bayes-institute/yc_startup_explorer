@@ -1,0 +1,58 @@
+slug: realpact
+name: RealPact
+website: https://realpact.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://realpact.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://realpact.ai/announcement
+    route: /announcement
+    file: announcement.md
+    status: success
+    images_saved: 0
+  - url: https://realpact.ai/talk-to-us
+    route: /talk-to-us
+    file: talk-to-us.md
+    status: success
+    images_saved: 0
+  - url: https://app.realpact.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://realpact.ai/compliance
+    route: /compliance
+    file: compliance.md
+    status: success
+    images_saved: 0
+  - url: https://realpact.ai/vision
+    route: /vision
+    file: vision.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://realpact.ai/artwork/demo-screenshot-2.webp
+    file: 01_demo-screenshot-2.webp
+  - url: https://realpact.ai/artwork/deed-demo-records.webp
+    file: 02_deed-demo-records.webp
+  - url: https://realpact.ai/artwork/cta-bg.webp
+    file: 03_cta-bg.webp
+  - url: https://realpact.ai/artwork/section-3-bg.webp
+    file: 04_section-3-bg.webp
+  - url: https://realpact.ai/artwork/artwork-1-new.webp
+    file: 05_artwork-1-new.webp
+  - url: https://realpact.ai/artwork/artwork-4-new.gen.webp
+    file: 06_artwork-4-new_gen.webp
+  - url: https://realpact.ai/artwork/artwork-3-new.gen.webp
+    file: 07_artwork-3-new_gen.webp
+  - url: https://realpact.ai/artwork/hero-bg.webp
+    file: 08_hero-bg.webp

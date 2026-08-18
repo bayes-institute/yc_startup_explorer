@@ -1,0 +1,46 @@
+slug: fluke
+name: fluke
+website: https://flu.ke/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 2
+skipped: null
+error: null
+pages:
+  - url: https://flu.ke/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://flu.ke/faq
+    route: /faq
+    file: faq.md
+    status: success
+    images_saved: 1
+  - url: https://flu.ke/cobertura
+    route: /cobertura
+    file: cobertura.md
+    status: success
+    images_saved: 0
+  - url: https://flu.ke/contrato
+    route: /contrato
+    file: contrato.md
+    status: success
+    images_saved: 0
+  - url: https://flu.ke/regulamento-promocao-fluke-controle
+    route: /regulamento-promocao-fluke-controle
+    file: regulamento-promocao-fluke-controle.md
+    status: success
+    images_saved: 0
+  - url: https://flu.ke/regulamento-promocao
+    route: /regulamento-promocao
+    file: regulamento-promocao.md
+    status: success
+    images_saved: 1
+images:
+  - url: https://s3.amazonaws.com/raichu-beta/ra-verified/assets/images/ra-logo-gray.svg
+    file: 02_ra-logo-gray.svg
+  - url: https://s3.amazonaws.com/raichu-beta/ra-verified/assets/images/ra-logo-gray.svg
+    file: 03_ra-logo-gray.svg

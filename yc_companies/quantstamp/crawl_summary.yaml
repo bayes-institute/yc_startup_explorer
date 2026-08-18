@@ -1,0 +1,54 @@
+slug: quantstamp
+name: Quantstamp
+website: https://quantstamp.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 6
+skipped: null
+error: null
+pages:
+  - url: https://quantstamp.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://quantstamp.com/blog/june-security-beat
+    route: /blog/june-security-beat
+    file: blog/june-security-beat.md
+    status: success
+    images_saved: 1
+  - url: https://quantstamp.com/blog/may-2026-security-beat
+    route: /blog/may-2026-security-beat
+    file: blog/may-2026-security-beat.md
+    status: success
+    images_saved: 1
+  - url: https://quantstamp.com/blog/april-2026-security-beat-same-actors-new-targets
+    route: /blog/april-2026-security-beat-same-actors-new-targets
+    file: blog/april-2026-security-beat-same-actors-new-targets.md
+    status: success
+    images_saved: 1
+  - url: https://quantstamp.com/audits
+    route: /audits
+    file: audits.md
+    status: success
+    images_saved: 1
+  - url: https://quantstamp.com/audit-readiness-guide
+    route: /audit-readiness-guide
+    file: audit-readiness-guide.md
+    status: success
+    images_saved: 1
+images:
+  - url: https://cdn.prod.website-files.com/5bb269510fd6bf857fcd50c7/656e801e702ef280c4d73b6f_go-icon.svg
+    file: 01_656e801e702ef280c4d73b6f_go-icon.svg
+  - url: https://cdn.prod.website-files.com/5bb269510fd6bf857fcd50c7/656e801e702ef280c4d73b6f_go-icon.svg
+    file: 02_656e801e702ef280c4d73b6f_go-icon.svg
+  - url: https://cdn.prod.website-files.com/5bb269510fd6bf857fcd50c7/656e801e702ef280c4d73b6f_go-icon.svg
+    file: 03_656e801e702ef280c4d73b6f_go-icon.svg
+  - url: https://cdn.prod.website-files.com/5bb269510fd6bf857fcd50c7/656e801e702ef280c4d73b6f_go-icon.svg
+    file: 04_656e801e702ef280c4d73b6f_go-icon.svg
+  - url: https://cdn.prod.website-files.com/5bb269510fd6bf857fcd50c7/656e801e702ef280c4d73b6f_go-icon.svg
+    file: 05_656e801e702ef280c4d73b6f_go-icon.svg
+  - url: https://cdn.prod.website-files.com/5bb269510fd6bf857fcd50c7/656e801e702ef280c4d73b6f_go-icon.svg
+    file: 06_656e801e702ef280c4d73b6f_go-icon.svg

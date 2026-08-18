@@ -1,0 +1,58 @@
+slug: trainy
+name: Trainy
+website: https://trainy.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://trainy.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.trainy.ai/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://docs.trainy.ai/overview
+    route: /overview
+    file: overview.md
+    status: success
+    images_saved: 0
+  - url: https://www.trainy.ai/book-a-demo
+    route: /book-a-demo
+    file: book-a-demo.md
+    status: success
+    images_saved: 0
+  - url: https://demo.pluto.trainy.ai/o/dev-org/projects/my-ml-project
+    route: /o/dev-org/projects/my-ml-project
+    file: o/dev-org/projects/my-ml-project.md
+    status: success
+    images_saved: 0
+  - url: https://www.trainy.ai/pluto#pricing
+    route: /pluto
+    file: pluto.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.trainy.ai/.lunagraph-assets/theforecastingcompany.svg
+    file: 01_theforecastingcompany.svg
+  - url: https://www.trainy.ai/howitworks2.svg
+    file: 02_howitworks2.svg
+  - url: https://www.trainy.ai/howitworks2.svg
+    file: 03_howitworks2.svg
+  - url: https://www.trainy.ai/howitworks3.svg
+    file: 04_howitworks3.svg
+  - url: https://www.trainy.ai/howitworks3.svg
+    file: 05_howitworks3.svg
+  - url: https://www.trainy.ai/howitworks1.svg
+    file: 06_howitworks1.svg
+  - url: https://www.trainy.ai/howitworks1.svg
+    file: 07_howitworks1.svg
+  - url: https://www.trainy.ai/hero-bottom.svg
+    file: 08_hero-bottom.svg

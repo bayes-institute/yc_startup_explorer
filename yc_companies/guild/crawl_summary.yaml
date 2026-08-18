@@ -1,0 +1,58 @@
+slug: guild
+name: GUILD
+website: https://www.guildai.co
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.guildai.co
+    route: /
+    file: index.md
+    status: success
+    images_saved: 4
+  - url: https://www.guildai.co/platform
+    route: /platform
+    file: platform.md
+    status: success
+    images_saved: 2
+  - url: https://www.guildai.co/solutions
+    route: /solutions
+    file: solutions.md
+    status: success
+    images_saved: 2
+  - url: https://www.guildai.co/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://app.guildai.co/auth
+    route: /auth
+    file: auth.md
+    status: success
+    images_saved: 0
+  - url: https://apply.guildai.co/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.guildai.co/manufacturing/structural-precision-parts.webp
+    file: 01_structural-precision-parts.webp
+  - url: https://www.guildai.co/hero-jet.jpg
+    file: 02_hero-jet.jpg
+  - url: https://www.guildai.co/guild-logo-dark-transparent.svg
+    file: 03_guild-logo-dark-transparent.svg
+  - url: https://www.guildai.co/yc-backed.svg
+    file: 04_yc-backed.svg
+  - url: https://www.guildai.co/hero-bg.jpg
+    file: 05_hero-bg.jpg
+  - url: https://www.guildai.co/guild-logo-dark-transparent.svg
+    file: 06_guild-logo-dark-transparent.svg
+  - url: https://www.guildai.co/hero-jet.jpg
+    file: 07_hero-jet.jpg
+  - url: https://www.guildai.co/guild-logo-dark-transparent.svg
+    file: 08_guild-logo-dark-transparent.svg

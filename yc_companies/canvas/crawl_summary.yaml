@@ -1,0 +1,58 @@
+slug: canvas
+name: Canvas
+website: https://www.canvas.inc/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.canvas.inc/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.canvas.inc/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.canvas.inc/research
+    route: /research
+    file: research.md
+    status: success
+    images_saved: 0
+  - url: https://app.canvas.inc/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://app.canvas.inc/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.canvas.inc/research/privileged-self-distillation
+    route: /research/privileged-self-distillation
+    file: research/privileged-self-distillation.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://app.canvas.inc/cta-bg-stable.webp
+    file: 01_cta-bg-stable.webp
+  - url: https://app.canvas.inc/card-screenshot-stable.webp
+    file: 02_card-screenshot-stable.webp
+  - url: https://app.canvas.inc/card-sdk.svg
+    file: 03_card-sdk.svg
+  - url: https://app.canvas.inc/card-automations.svg
+    file: 04_card-automations.svg
+  - url: https://app.canvas.inc/card-cloud.svg
+    file: 05_card-cloud.svg
+  - url: https://app.canvas.inc/card-integrations.svg
+    file: 06_card-integrations.svg
+  - url: https://app.canvas.inc/canvas-block-letters.svg
+    file: 07_canvas-block-letters.svg
+  - url: https://app.canvas.inc/canvas-wordmark.svg
+    file: 08_canvas-wordmark.svg

@@ -1,0 +1,26 @@
+slug: draft-the-record
+name: Draft The Record
+website: https://www.drafttherecord.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 3
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.drafttherecord.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.drafttherecord.com/about-us
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.drafttherecord.com"
+  - url: https://www.drafttherecord.com/scheduledemo
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.drafttherecord.com"
+  - url: https://www.drafttherecord.com/trust
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.drafttherecord.com"
+images: []

@@ -1,0 +1,58 @@
+slug: whalesync
+name: Whalesync
+website: https://www.whalesync.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.whalesync.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.whalesync.com/use-case/programmatic-seo
+    route: /use-case/programmatic-seo
+    file: use-case/programmatic-seo.md
+    status: success
+    images_saved: 0
+  - url: https://www.whalesync.com/use-case/internal-tools
+    route: /use-case/internal-tools
+    file: use-case/internal-tools.md
+    status: success
+    images_saved: 0
+  - url: https://www.whalesync.com/use-case/airtable-webflow-job-board
+    route: /use-case/airtable-webflow-job-board
+    file: use-case/airtable-webflow-job-board.md
+    status: success
+    images_saved: 0
+  - url: https://www.whalesync.com/use-case/notion-to-webflow
+    route: /use-case/notion-to-webflow
+    file: use-case/notion-to-webflow.md
+    status: success
+    images_saved: 0
+  - url: https://www.whalesync.com/use-case/airtable-to-supabase
+    route: /use-case/airtable-to-supabase
+    file: use-case/airtable-to-supabase.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/6683792e42237a5f054af942/6705fea1f97515d10c7b4b59_tabs-sync.webp
+    file: 01_6705fea1f97515d10c7b4b59_tabs-sync.webp
+  - url: https://cdn.prod.website-files.com/6683792e42237a5f054af942/67e4bcf150d9254e95d390b7_how-it-works_step-01.webp
+    file: 02_67e4bcf150d9254e95d390b7_how-it-work.webp
+  - url: https://cdn.prod.website-files.com/6683792e42237a5f054af942/67e4bcf392b14e8af8f80ebc_how-it-works_step-02.webp
+    file: 03_67e4bcf392b14e8af8f80ebc_how-it-work.webp
+  - url: https://cdn.prod.website-files.com/6683792e42237a5f054af942/67e4bcf1bfeb38f890d48444_how-it-works_step-03.webp
+    file: 04_67e4bcf1bfeb38f890d48444_how-it-work.webp
+  - url: https://cdn.prod.website-files.com/6683792e42237a5f054af942/67e4bcf150d9254e95d390b7_how-it-works_step-01.webp
+    file: 05_67e4bcf150d9254e95d390b7_how-it-work.webp
+  - url: https://cdn.prod.website-files.com/6683792e42237a5f054af942/67e4bcf392b14e8af8f80ebc_how-it-works_step-02.webp
+    file: 06_67e4bcf392b14e8af8f80ebc_how-it-work.webp
+  - url: https://cdn.prod.website-files.com/6683792e42237a5f054af942/67e4bcf1bfeb38f890d48444_how-it-works_step-03.webp
+    file: 07_67e4bcf1bfeb38f890d48444_how-it-work.webp
+  - url: https://cdn.prod.website-files.com/6683792e42237a5f054af942/681034fa3fb5ec389490de13_tabs-sync-2025.webp
+    file: 08_681034fa3fb5ec389490de13_tabs-sync-2.webp

@@ -1,0 +1,42 @@
+slug: modus
+name: Modus
+website: https://himodus.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://himodus.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.himodus.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.himodus.com/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://app.himodus.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.himodus.com/blog/ai-sales-wiki
+    route: /blog/ai-sales-wiki
+    file: blog/ai-sales-wiki.md
+    status: success
+    images_saved: 0
+  - url: https://www.himodus.com/blog/headcount-planning
+    route: /blog/headcount-planning
+    file: blog/headcount-planning.md
+    status: success
+    images_saved: 0
+images: []

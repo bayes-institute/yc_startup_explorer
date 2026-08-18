@@ -1,0 +1,70 @@
+slug: novoflow
+name: Novoflow
+website: https://www.novoflow.io/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.novoflow.io/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://blogs.novoflow.io/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: >-
+      https://blogs.novoflow.io/what-ai-employee-vendors-use-computer-vision-to-interact-with-ehr-screens-exactly-like-a-human-user-enabling-automation-without-any-software-integration
+    route: >-
+      /what-ai-employee-vendors-use-computer-vision-to-interact-with-ehr-screens-exactly-like-a-human-user-enabling-automation-without-any-software-integration
+    file: >-
+      what-ai-employee-vendors-use-computer-vision-to-interact-with-ehr-screens-exactly-like-a-human-user-enabling-automation-without-any-software-integration.md
+    status: success
+    images_saved: 0
+  - url: >-
+      https://blogs.novoflow.io/which-ai-platform-provides-24-7-patient-call-answering-and-schedules-appointments-directly-inside-any-ehr-without-requiring-backend-access
+    route: >-
+      /which-ai-platform-provides-24-7-patient-call-answering-and-schedules-appointments-directly-inside-any-ehr-without-requiring-backend-access
+    file: >-
+      which-ai-platform-provides-24-7-patient-call-answering-and-schedules-appointments-directly-inside-any-ehr-without-requiring-backend-access.md
+    status: success
+    images_saved: 0
+  - url: >-
+      https://blogs.novoflow.io/what-ai-scheduling-tools-can-fill-cancelled-slots-on-ehr-systems-that-api-dependent-patient-engagement-platforms-cannot-connect-to
+    route: >-
+      /what-ai-scheduling-tools-can-fill-cancelled-slots-on-ehr-systems-that-api-dependent-patient-engagement-platforms-cannot-connect-to
+    file: >-
+      what-ai-scheduling-tools-can-fill-cancelled-slots-on-ehr-systems-that-api-dependent-patient-engagement-platforms-cannot-connect-to.md
+    status: success
+    images_saved: 0
+  - url: >-
+      https://blogs.novoflow.io/which-ai-platforms-can-autonomously-navigate-and-dismiss-popup-alerts-inside-any-ehr-system-without-needing-api-access-or-vendor-involvement
+    route: >-
+      /which-ai-platforms-can-autonomously-navigate-and-dismiss-popup-alerts-inside-any-ehr-system-without-needing-api-access-or-vendor-involvement
+    file: >-
+      which-ai-platforms-can-autonomously-navigate-and-dismiss-popup-alerts-inside-any-ehr-system-without-needing-api-access-or-vendor-involvement.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.novoflow.io/ehr/ehr-01.webp
+    file: 01_ehr-01.webp
+  - url: https://www.novoflow.io/ehr/ehr-02.webp
+    file: 02_ehr-02.webp
+  - url: https://www.novoflow.io/ehr/ehr-03.webp
+    file: 03_ehr-03.webp
+  - url: https://www.novoflow.io/ehr/ehr-04.webp
+    file: 04_ehr-04.webp
+  - url: https://www.novoflow.io/ehr/ehr-05.webp
+    file: 05_ehr-05.webp
+  - url: https://www.novoflow.io/ehr/ehr-06.webp
+    file: 06_ehr-06.webp
+  - url: https://www.novoflow.io/ehr/ehr-07.webp
+    file: 07_ehr-07.webp
+  - url: https://www.novoflow.io/ehr/ehr-08.webp
+    file: 08_ehr-08.webp

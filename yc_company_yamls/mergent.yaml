@@ -1,0 +1,47 @@
+slug: mergent
+name: Mergent
+url: https://www.ycombinator.com/companies/mergent
+tagline: Incredibly reliable background task queues and cron jobs
+description: "Mergent is a task scheduling API that makes it super easy for developers to schedule and manage background tasks like notifications, data processing, and third-party integrations.\r\n\r\nWe provide a simple well-documented API that any developer can instantly start using straight from our website."
+batch: S21
+batch_name: Summer 2021
+status: Active
+year_founded: 2021
+team_size: 1
+location: Austin, TX
+city: Austin
+country: US
+industries:
+  - Developer Tools
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: APIs, Integration & Communication Infrastructure
+    confidence: 0.9
+    adjacent: Developer Platform & Infrastructure > Cloud, Hosting & Deployment Infrastructure
+    rationale: Mergent is a task scheduling API and background job queue for developers — a classic developer infrastructure primitive. It enables reliable async task execution via API, closely related to messaging/webhook infrastructure.
+tags: null
+links:
+  website: https://mergent.co
+  linkedin: https://www.linkedin.com/company/mergentlabs
+  twitter: https://twitter.com/mergentlabs
+  facebook: null
+  crunchbase: null
+  github: https://github.com/mergentlabs
+founders:
+  - name: James Martinez
+    role: Founder
+    bio: Founder of Mergent (https://mergent.co)
+    twitter: https://twitter.com/jamescmartinez
+    linkedin: https://www.linkedin.com/in/jamescmartinez
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/182044815d139ac502d2db80cebf99a23e2e6f52.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 24378
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/87e0116079f984e89d1f50a502cb2e629038b55b.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

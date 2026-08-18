@@ -1,0 +1,40 @@
+slug: shape
+name: Shape
+website: https://shape.xyz
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://shape.xyz
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://shape.xyz/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://shape.xyz/updates
+    route: /updates
+    file: updates.md
+    status: success
+    images_saved: 0
+  - url: https://shape.xyz/blog/shape-demo-v1-1
+    route: /blog/shape-demo-v1-1
+    file: blog/shape-demo-v1-1.md
+    status: success
+    images_saved: 0
+  - url: https://app.shape.xyz/
+    status: failed
+    error: "page.goto: net::ERR_CONNECTION_TIMED_OUT at https://app.shape.xyz/\nCall log:\n\e[2m  - navigating to \""
+  - url: https://shape.xyz/blog/shape-s-third-major-revision
+    route: /blog/shape-s-third-major-revision
+    file: blog/shape-s-third-major-revision.md
+    status: success
+    images_saved: 0
+images: []

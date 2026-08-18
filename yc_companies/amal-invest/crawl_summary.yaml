@@ -1,0 +1,56 @@
+slug: amal-invest
+name: Amal Invest
+website: https://amalinvest.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://amalinvest.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://app.amalinvest.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://amalinvest.com/boycott
+    route: /boycott
+    file: boycott.md
+    status: success
+    images_saved: 0
+  - url: https://amalinvest.com/Shariah%20Certificate%20-%20Amal%20Invest.pdf
+    status: failed
+    error: "page.goto: Download is starting\nCall log:\n\e[2m  - navigating to \"https://amalinvest.com/Shariah%20Ce"
+  - url: https://amalinvest.com/halal-investing/halal-etfs-compared
+    route: /halal-investing/halal-etfs-compared
+    file: halal-investing/halal-etfs-compared.md
+    status: success
+    images_saved: 0
+  - url: https://amalinvest.com/halal-investing/why-invest-in-funds
+    route: /halal-investing/why-invest-in-funds
+    file: halal-investing/why-invest-in-funds.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://amalinvest.com/images/stock-logos/GOOGL.svg
+    file: 01_GOOGL.svg
+  - url: https://amalinvest.com/images/stock-logos/GOOGL.svg
+    file: 02_GOOGL.svg
+  - url: https://amalinvest.com/images/stock-logos/GOOGL.svg
+    file: 03_GOOGL.svg
+  - url: https://amalinvest.com/images/stock-logos/GOOGL.svg
+    file: 04_GOOGL.svg
+  - url: https://amalinvest.com/images/stock-logos/GOOGL.svg
+    file: 05_GOOGL.svg
+  - url: https://amalinvest.com/star.svg
+    file: 06_star.svg
+  - url: https://amalinvest.com/star.svg
+    file: 07_star.svg
+  - url: https://amalinvest.com/star.svg
+    file: 08_star.svg

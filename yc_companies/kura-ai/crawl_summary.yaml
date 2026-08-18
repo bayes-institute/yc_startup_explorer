@@ -1,0 +1,48 @@
+slug: kura-ai
+name: Kura AI
+website: https://trykura.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 3
+skipped: null
+error: null
+pages:
+  - url: https://trykura.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.trykura.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.trykura.com/benchmarks
+    route: /benchmarks
+    file: benchmarks.md
+    status: success
+    images_saved: 1
+  - url: https://www.trykura.com/technical-deep-dive
+    route: /technical-deep-dive
+    file: technical-deep-dive.md
+    status: success
+    images_saved: 2
+  - url: https://docs.trykura.com/getting-started
+    route: /getting-started
+    file: getting-started.md
+    status: success
+    images_saved: 0
+  - url: https://docs.trykura.com/productionizing/deployment
+    route: /productionizing/deployment
+    file: productionizing/deployment.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.trykura.com/logo_512.png
+    file: 01_logo_512.png
+  - url: https://www.trykura.com/Agent-Kura-Architecture.png
+    file: 02_Agent-Kura-Architecture.png
+  - url: https://www.trykura.com/logo_512.png
+    file: 03_logo_512.png

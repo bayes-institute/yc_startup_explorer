@@ -1,0 +1,41 @@
+slug: boton
+name: Boton
+website: https://www.botonapp.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 2
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.botonapp.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://try.botonapp.com/#howitworks
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://try.botonapp.com/blog
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://try.botonapp.com/blog\""
+images:
+  - url: https://try.botonapp.com/Images/landingpage.png
+    file: 01_landingpage.png
+  - url: https://try.botonapp.com/boton_logo/boton%20white-200h.png
+    file: 02_boton_20white-200h.png
+  - url: https://try.botonapp.com/external/yc_logo-200h-200h.png
+    file: 03_yc_logo-200h-200h.png
+  - url: https://try.botonapp.com/external/pioneer-200h-200h.jpeg
+    file: 04_pioneer-200h-200h.jpeg
+  - url: https://try.botonapp.com/boton_logo/boton-200h.png
+    file: 05_boton-200h.png
+  - url: https://try.botonapp.com/pastedimage-yxbd.svg
+    file: 06_pastedimage-yxbd.svg
+  - url: https://try.botonapp.com/Images/contabilidad%20correcta-1200w.png
+    file: 07_contabilidad_20correcta-1200w.png
+  - url: https://try.botonapp.com/Images/bot_whatsapp.png
+    file: 08_bot_whatsapp.png

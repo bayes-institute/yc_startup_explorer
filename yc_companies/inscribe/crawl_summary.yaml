@@ -1,0 +1,61 @@
+slug: inscribe
+name: Inscribe
+website: https://www.inscribe.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.inscribe.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.inscribe.ai/product/overview
+    route: /product/overview
+    file: product/overview.md
+    status: success
+    images_saved: 0
+  - url: https://www.inscribe.ai/blog/the-2026-inscribe-product-updates-risk-teams-should-know-about
+    route: /blog/the-2026-inscribe-product-updates-risk-teams-should-know-about
+    file: blog/the-2026-inscribe-product-updates-risk-teams-should-know-about.md
+    status: success
+    images_saved: 0
+  - url: https://www.inscribe.ai/use-cases/underwriting
+    route: /use-cases/underwriting
+    file: use-cases/underwriting.md
+    status: success
+    images_saved: 0
+  - url: https://www.inscribe.ai/resources/demo-center/how-inscribe-detects-document-fraud
+    route: /resources/demo-center/how-inscribe-detects-document-fraud
+    file: resources/demo-center/how-inscribe-detects-document-fraud.md
+    status: success
+    images_saved: 0
+  - url: https://www.inscribe.ai/blog/how-to-reduce-customer-drop-off-with-automated-document-collection
+    route: /blog/how-to-reduce-customer-drop-off-with-automated-document-collection
+    file: blog/how-to-reduce-customer-drop-off-with-automated-document-collection.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/6238f829b2fff96d51f59113/6a31b99a7e06daac9d11d023_Dot%20Pattern.svg
+    file: 01_6a31b99a7e06daac9d11d023_Dot_20Patte.svg
+  - url: https://cdn.prod.website-files.com/6238f829b2fff96d51f59113/6a31b99a7e06daac9d11d023_Dot%20Pattern.svg
+    file: 02_6a31b99a7e06daac9d11d023_Dot_20Patte.svg
+  - url: https://cdn.prod.website-files.com/6238f829b2fff96d51f59113/6a31b99a7e06daac9d11d023_Dot%20Pattern.svg
+    file: 03_6a31b99a7e06daac9d11d023_Dot_20Patte.svg
+  - url: https://cdn.prod.website-files.com/6238f829b2fff96d51f59113/6a31bf6fdbbfe0f82f73d952_1-in-16-documents.svg
+    file: 04_6a31bf6fdbbfe0f82f73d952_1-in-16-doc.svg
+  - url: https://cdn.prod.website-files.com/6238f829b2fff96d51f59113/6a31bfafdb09b08e38615439_24-25-ai-gen-fraud-growth.svg
+    file: 05_6a31bfafdb09b08e38615439_24-25-ai-ge.svg
+  - url: >-
+      https://cdn.prod.website-files.com/6238f829b2fff96d51f59113/68a37098c0a3d6b647269b21_Inscribe_Wordmark_Colour_Light.svg
+    file: 06_68a37098c0a3d6b647269b21_Inscribe_Wo.svg
+  - url: >-
+      https://cdn.prod.website-files.com/6238f829b2fff96d51f59113/68a37098c0a3d6b647269b21_Inscribe_Wordmark_Colour_Light.svg
+    file: 07_68a37098c0a3d6b647269b21_Inscribe_Wo.svg
+  - url: >-
+      https://cdn.prod.website-files.com/6238f829b2fff96d51f59113/69bc6e8744cbe7800782dfba_e638eec4ef61b2ef67478cdd1909225c_bcu-logo.png
+    file: 08_69bc6e8744cbe7800782dfba_e638eec4ef6.png

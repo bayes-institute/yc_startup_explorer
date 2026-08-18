@@ -1,0 +1,62 @@
+slug: nullstone
+name: Nullstone
+url: https://www.ycombinator.com/companies/nullstone
+tagline: An easier way to deploy and manage cloud apps
+description: "Nullstone is a suite of tools delivered as a single product that enables developer self-service while accommodating flexibility and control that platform engineers need to maintain secure, compliant, performant, and reliable infrastructure.\r\n\r\n\r\nNullstone provides a simple developer experience that guides developers through the architecture and release of cloud apps. By default, infrastructure launched through Nullstone is compliance-certified and vetted for security best practices. The software delivery process can be customized per app through external CI/CD tools or IaC tools like Terraform to meet the specific needs of customers or to optimize developer workflow.\r\n\r\n\r\nNullstone comes with many quality-of-life features that are hard to build with an in-house DevOps/Platform team: Auto-Build/Deploy, Preview Environments, GitOps, and Automatic Secrets Management.\r\n"
+batch: W22
+batch_name: Winter 2022
+status: Active
+year_founded: 2020
+team_size: 2
+location: Atlanta, GA
+city: Atlanta
+country: US
+industries:
+  - Developer Tools
+  - SaaS
+  - B2B
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: Cloud, Hosting & Deployment Infrastructure
+    confidence: 0.92
+    adjacent: Developer Platform & Infrastructure > Build, Test & Developer Experience
+    rationale: Nullstone is a cloud application deployment and management platform enabling developer self-service — a PaaS/internal developer platform product for DevOps teams. It directly enables developer self-service cloud deployments.
+tags: null
+links:
+  website: https://nullstone.io
+  linkedin: https://www.linkedin.com/company/nullstone
+  twitter: https://twitter.com/nullstone_io
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/nullstone
+  github: https://github.com/nullstone-io
+founders:
+  - name: Brad Sickles
+    role: Founder
+    bio: |-
+      Brad is currently Founder and CEO of Nullstone. 
+      Brad spent the first part of his career as a software engineer at various-stage startups and as an independent consultant.
+      In 2013, he joined McKinsey where he launched startups inside large enterprises. He also built and led an internal developer platform serving 1000 engineers hosting ~300 services.
+      In 2018, he joined Bishop Fox where he incubated and founded an offensive security platform.
+    twitter: https://twitter.com/b_sickles
+    linkedin: https://www.linkedin.com/in/bradsickles/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/55b47179bf35e2cd0e6fdf52ff8504a925cba616.jpg
+  - name: Scott Sickles
+    role: Founder
+    bio: Scott is the co-founder and CTO of Nullstone. Early in his career as a developer, he fell in love with the ability of software to empower people. As CTO of IdentityStream, he helped banks across Asia and Africa serve people without forms of ID through the use of biometrics. As CTO of Listen360, he led successful cloud migrations, digital transformations, and help lead the company to 5x growth and a successful exit. He earned a degree in Computer Science from Georgia Tech.
+    twitter: https://twitter.com/scottsick
+    linkedin: https://www.linkedin.com/in/scottsickles
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c338d950209c4c1bd71ce5944ef2878760a6a153.jpg
+news: []
+launches:
+  - title: 'Nullstone: ☁️ Better dev experience for cloud providers'
+    url: https://www.ycombinator.com/launches/JAC-nullstone-better-dev-experience-for-cloud-providers
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 25779
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/1d42112820474d491191b7d3a4c49363cc52ac4c.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

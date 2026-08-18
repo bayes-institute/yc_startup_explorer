@@ -1,0 +1,36 @@
+slug: acely
+name: Acely
+website: https://acely.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 3
+pages_failed: 3
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://acely.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://acely.com/how-it-works
+    route: /how-it-works
+    file: how-it-works.md
+    status: success
+    images_saved: 0
+  - url: https://acely.com/pricing
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://acely.com/pricing\", wa"
+  - url: https://acely.com/ap-prep/ap-world-history
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://acely.com/ap-prep/ap-w"
+  - url: https://acely.com/ap-prep/ap-us-history
+    route: /ap-prep/ap-us-history
+    file: ap-prep/ap-us-history.md
+    status: success
+    images_saved: 0
+  - url: https://acely.com/blog/ap-us-history-crash-course-on-the-seven-years-war/
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://acely.com/blog/ap-us-h"
+images: []

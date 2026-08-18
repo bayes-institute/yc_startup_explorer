@@ -1,0 +1,33 @@
+slug: cobbery
+name: Cobbery
+website: https://cobbery.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://cobbery.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+images:
+  - url: https://cobbery.com/emailExamples/dominate_depositions_lg.webp
+    file: 01_dominate_depositions_lg.webp
+  - url: https://cobbery.com/lady-justice/justice-lady-lg-xl.webp
+    file: 02_justice-lady-lg-xl.webp
+  - url: https://cobbery.com/emailExamples/explore_every_hypothesis_lg.webp
+    file: 03_explore_every_hypothesis_lg.webp
+  - url: https://cobbery.com/emailExamples/catch_contradictions_early_lg.webp
+    file: 04_catch_contradictions_early_lg.webp
+  - url: https://cobbery.com/lady-justice/justice-lady-md.webp
+    file: 05_justice-lady-md.webp
+  - url: https://cobbery.com/lady-justice/justice-lady-sm.webp
+    file: 06_justice-lady-sm.webp
+  - url: https://cobbery.com/emailExamples/onboard_counsel_fast_lg.webp
+    file: 07_onboard_counsel_fast_lg.webp
+  - url: https://cobbery.com/kim-moore.webp
+    file: 08_kim-moore.webp

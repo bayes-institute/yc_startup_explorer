@@ -1,0 +1,58 @@
+slug: yhangry
+name: yhangry
+website: http://www.yhangry.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://www.yhangry.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://yhangry.com/booking/customer/auth/google
+    route: /booking/customer/auth/google
+    file: booking/customer/auth/google.md
+    status: success
+    images_saved: 0
+  - url: https://yhangry.com/booking/customer/auth/facebook
+    route: /booking/customer/auth/facebook
+    file: booking/customer/auth/facebook.md
+    status: success
+    images_saved: 0
+  - url: https://yhangry.com/booking/pricing-calculator
+    route: /booking/pricing-calculator
+    file: booking/pricing-calculator.md
+    status: success
+    images_saved: 0
+  - url: https://yhangry.com/about-us/
+    route: /about-us/
+    file: about-us.md
+    status: success
+    images_saved: 0
+  - url: https://yhangry.com/how-it-works/
+    route: /how-it-works/
+    file: how-it-works.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.yhangry.com/images/landing/hero-2026.webp
+    file: 01_hero-2026.webp
+  - url: https://cdn.yhangry.com/setmenus/thumbnails/d2d80107b67ee544c5ff5be2f551c179.webp
+    file: 02_d2d80107b67ee544c5ff5be2f551c179.webp
+  - url: https://cdn.yhangry.com/setmenus/thumbnails/34e040192194b5599eb8ffe25e9df7de.webp
+    file: 03_34e040192194b5599eb8ffe25e9df7de.webp
+  - url: https://cdn.yhangry.com/setmenus/thumbnails/36ff39e31aa3d762c52dfbbd2bb76b45.webp
+    file: 04_36ff39e31aa3d762c52dfbbd2bb76b45.webp
+  - url: https://cdn.yhangry.com/setmenus/thumbnails/3155c1b532b91d31d9d15f8499c72f32.webp
+    file: 05_3155c1b532b91d31d9d15f8499c72f32.webp
+  - url: https://cdn.yhangry.com/setmenus/thumbnails/96fcb7a4ebb52790bfdd10cfb95500b6.webp
+    file: 06_96fcb7a4ebb52790bfdd10cfb95500b6.webp
+  - url: https://cdn.yhangry.com/setmenus/thumbnails/dd84aa51b231673a8ac95736d325e0b3.webp
+    file: 07_dd84aa51b231673a8ac95736d325e0b3.webp
+  - url: https://cdn.yhangry.com/setmenus/thumbnails/1d3725e2e56ed827393d48a1af5b1245.webp
+    file: 08_1d3725e2e56ed827393d48a1af5b1245.webp

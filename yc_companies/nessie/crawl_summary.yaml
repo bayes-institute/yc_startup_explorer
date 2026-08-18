@@ -1,0 +1,58 @@
+slug: nessie
+name: Nessie
+website: https://nessielabs.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://nessielabs.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://nessielabs.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://nessielabs.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://nessielabs.com/vision
+    route: /vision
+    file: vision.md
+    status: success
+    images_saved: 0
+  - url: https://nessielabs.com/docs
+    route: /docs
+    file: docs.md
+    status: success
+    images_saved: 0
+  - url: https://nessielabs.com/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://nessielabs.com/integrations/obsidian.png
+    file: 01_obsidian.png
+  - url: https://nessielabs.com/integrations/obsidian.png
+    file: 02_obsidian.png
+  - url: https://nessielabs.com/integrations/obsidian.png
+    file: 03_obsidian.png
+  - url: https://nessielabs.com/logos/superbuilders.png
+    file: 04_superbuilders.png
+  - url: https://nessielabs.com/hero-archivist.jpg
+    file: 05_hero-archivist.jpg
+  - url: https://nessielabs.com/integrations/cursor.png
+    file: 06_cursor.png
+  - url: https://nessielabs.com/integrations/pi.png
+    file: 07_pi.png
+  - url: https://nessielabs.com/integrations/cursor.png
+    file: 08_cursor.png

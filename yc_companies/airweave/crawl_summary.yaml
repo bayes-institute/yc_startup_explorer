@@ -1,0 +1,38 @@
+slug: airweave
+name: Airweave
+website: https://airweave.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 4
+pages_failed: 2
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://airweave.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://airweave.ai/blog/how-we-use-airweave-to-improve-airweave
+    route: /blog/how-we-use-airweave-to-improve-airweave
+    file: blog/how-we-use-airweave-to-improve-airweave.md
+    status: success
+    images_saved: 0
+  - url: https://docs.airweave.ai/welcome
+    route: /welcome
+    file: welcome.md
+    status: success
+    images_saved: 0
+  - url: https://docs.airweave.ai/webhooks/overview
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://docs.airweave.ai/webho"
+  - url: https://docs.airweave.ai/framework-integrations/llamaindex
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://docs.airweave.ai/frame"
+  - url: https://docs.airweave.ai/framework-integrations/vercel-ai-sdk
+    route: /framework-integrations/vercel-ai-sdk
+    file: framework-integrations/vercel-ai-sdk.md
+    status: success
+    images_saved: 0
+images: []

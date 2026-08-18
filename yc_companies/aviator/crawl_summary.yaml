@@ -1,0 +1,59 @@
+slug: aviator
+name: Aviator
+website: https://aviator.co
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://aviator.co
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.aviator.co/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.aviator.co/request-a-demo
+    route: /request-a-demo
+    file: request-a-demo.md
+    status: success
+    images_saved: 0
+  - url: https://www.aviator.co/blog/rebuilding-googles-engineering-productivity-engprod/
+    route: /blog/rebuilding-googles-engineering-productivity-engprod/
+    file: blog/rebuilding-googles-engineering-productivity-engprod.md
+    status: success
+    images_saved: 0
+  - url: >-
+      https://www.aviator.co/blog/how-verify-checks-code-semantic-analysis-runtime-previews-and-why-its-not-just-another-ai-review-tool/
+    route: /blog/how-verify-checks-code-semantic-analysis-runtime-previews-and-why-its-not-just-another-ai-review-tool/
+    file: blog/how-verify-checks-code-semantic-analysis-runtime-previews-and-why-its-not-just-another-ai-review-tool.md
+    status: success
+    images_saved: 0
+  - url: https://www.aviator.co/about-us
+    route: /about-us
+    file: about-us.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.aviator.co/logos/customers/prodigy-icon.svg
+    file: 01_prodigy-icon.svg
+  - url: https://www.aviator.co/logos/customers/verkada-white.png
+    file: 02_verkada-white.png
+  - url: https://www.aviator.co/logos/customers/verkada.png
+    file: 03_verkada.png
+  - url: https://www.aviator.co/logos/customers/anrok.svg
+    file: 04_anrok.svg
+  - url: https://www.aviator.co/logos/customers/notion-wordmark.svg
+    file: 05_notion-wordmark.svg
+  - url: https://www.aviator.co/hangar-logos/notion.svg
+    file: 06_notion.svg
+  - url: https://www.aviator.co/hangar-logos/doordash.svg
+    file: 07_doordash.svg
+  - url: https://www.aviator.co/logos/customers/butternut-box.svg
+    file: 08_butternut-box.svg

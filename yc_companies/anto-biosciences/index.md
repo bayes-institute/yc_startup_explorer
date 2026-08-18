@@ -1,0 +1,47 @@
+# Anto | A Frontier Biology AI Lab
+
+**URL:** https://anto.bio/
+**Description:** We are a scientists and second-time founders developing foundation models to make the gut microbiome computable for drug development.
+
+---
+
+## ANTO
+
+### FRONTIER RESEARCH
+
+### MAKING THE MICROBIOME COMPUTABLE
+
+#### CAUSAL MODELING OF MICROBIAL ECOSYSTEMS
+
+#### CROSSING THE SCALING WALL
+
+#### OBSERVATION TO INTERVENTION
+
+#### FROM ARCHIVE TO CAUSALITY
+
+### THE MISSING LAYER IN DRUG DEVELOPMENT
+
+#### THE GUT MICROBIOME CONTROLS DRUG RESPONSE
+
+#### A BILLION-DOLLAR BLIND SPOT
+
+#### WHY TRADITIONAL APPROACHES FAIL
+
+### OUR PUBLICATIONS
+
+#### AI-CONTROLLED METAGENOMICS
+
+#### METATRINITY
+
+#### STEERING THE EVOLUTIONARY GAME
+
+### RESEARCHERS BRIDGING COMPUTATION, BIOLOGY, AND MEDICINE
+
+### MAKING SENSE OF THE MICROBIAL WORLD
+
+---
+## Images
+
+![image](images/04_69405d8ca2225beb651ab056_31145063652.svg)
+![image](images/05_698041a3aabb687dcbaeec90_White.png)
+![image](images/06_6940705d86df7a28e2d7c921_72182b5c9f5.svg)

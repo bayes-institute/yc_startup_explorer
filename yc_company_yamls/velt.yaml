@@ -1,0 +1,91 @@
+slug: velt
+name: Velt
+url: https://www.ycombinator.com/companies/velt
+tagline: SDK for adding an agent and human governance layer to your product
+description: "For most of software's history the hard part was making things. Writing the code, drafting the document, putting the report together. That is the part that is getting cheap. An agent can now produce in an afternoon what used to take a team a month.\r\n\r\nWhat doesn't get cheaper is verifying it. Someone still has to look at what the machine did, decide whether it's right, and answer for that decision later. Output goes up, review capacity doesn't, and that is where the work now piles up.\r\n\r\nVelt is the infrastructure for that step, and it treats agents and people as the same kind of reviewer. A review agent takes the first pass and catches what a machine can catch. A person makes the call on what actually matters. Both work on the same object, in the same thread, under the same rules. Only after approval is the change applied, through your own webhook, and every decision is recorded, so you can always show who allowed what and when.\r\n\r\nTeams build this themselves and it takes about two quarters. Comments, approvals, review agents, notifications, audit trails: the boring parts nobody thinks about until they're three months in. With Velt it's a few components you drop into a React, Next, Vue, or Angular app."
+batch: W22
+batch_name: Winter 2022
+status: Active
+year_founded: 2020
+team_size: 15
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Developer Tools
+  - SaaS
+  - Collaboration
+  - Compliance
+  - AI
+market_industries:
+  primary: AI
+  secondary: null
+  segment:
+    l1: Enabling AI
+    l2: Build & Orchestrate
+    l3: AI App Builders & APIs
+    confidence: 0.72
+    adjacent: Enabling AI > Deploy & Control > AI Security, Safety & Governance
+    rationale: Velt is an SDK for adding an agent and human governance layer to software products, enabling developers to embed review and approval workflows. It is developer infrastructure, with governance aspects placing it near AI Security & Governance.
+tags: null
+links:
+  website: https://velt.dev
+  linkedin: https://www.linkedin.com/company/veltjs/
+  twitter: https://twitter.com/veltjs
+  facebook: null
+  crunchbase: null
+  github: https://github.com/velt-js
+founders:
+  - name: Rakesh Goyal
+    role: Founder
+    bio: |-
+      I am the co-founder & CEO of Velt. Previously, I was a Product Manager at Google for 9 yrs. I've launched strategic products like AR in Google Maps & Search.
+
+      Nothing great was ever built alone. Technology has made the world a small place. It enables people to work together no matter where they are. This was never possible before. Velt will make the world more collaborative & build more great things. 
+
+      I grew up in India & now live in San Francisco. I love camping 🏕 & star gazing 🌌
+    twitter: https://twitter.com/rakesh_goyal
+    linkedin: https://www.linkedin.com/in/rmgoyal/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/130b61c6f2fe2f7eb4bec4c6108ba11a13e07db4.jpg
+news:
+  - title: A Y Combinator-backed startup called Velt wants to make more apps collaborative
+    url: https://techcrunch.com/2023/12/04/a-y-combinator-backed-startup-called-velt-wants-to-make-more-apps-collaborative/
+    date: Dec 04, 2023
+launches:
+  - title: 'Velt Cursor plugin: Add Real-Time Collaboration to your App in 10 mins'
+    url: https://www.ycombinator.com/launches/PtU-velt-cursor-plugin-add-real-time-collaboration-to-your-app-in-10-mins
+    date: null
+  - title: 'Velt Activity Logs: Audit trail for humans and AI agents'
+    url: https://www.ycombinator.com/launches/Pqu-velt-activity-logs-audit-trail-for-humans-and-ai-agents
+    date: null
+  - title: 'Velt Claude plugin: Add Real-Time Collaboration to your App in 10 mins'
+    url: https://www.ycombinator.com/launches/Pcg-velt-claude-plugin-add-real-time-collaboration-to-your-app-in-10-mins
+    date: null
+  - title: 'Velt: Multiplayer Editing Toolkit for React Flow (Build Multiplayer Agent Workflows)'
+    url: https://www.ycombinator.com/launches/OX6-velt-multiplayer-editing-toolkit-for-react-flow-build-multiplayer-agent-workflows
+    date: null
+  - title: 'Velt: Tiptap Comments'
+    url: https://www.ycombinator.com/launches/M4b-velt-tiptap-comments
+    date: null
+  - title: Embedded Recording SDK by Velt
+    url: https://www.ycombinator.com/launches/Lqq-embedded-recording-sdk-by-velt
+    date: null
+  - title: 'Velt: Full-stack Comments SDK'
+    url: https://www.ycombinator.com/launches/KjI-velt-full-stack-comments-sdk
+    date: null
+  - title: 'Superflow: Frame by frame review on Lottie files'
+    url: https://www.ycombinator.com/launches/KbQ-superflow-frame-by-frame-review-on-lottie-files
+    date: null
+  - title: 'Superflow: Comment and collaborate directly on your product!'
+    url: https://www.ycombinator.com/launches/HP1-superflow-comment-and-collaborate-directly-on-your-product
+    date: null
+job_postings_count: 1
+meta:
+  company_id: 25663
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/36bc77538c7b2b901965b5e1ff49fe05b84cc1f1.png
+  primary_group_partner:
+    id: 28441
+    full_name: Jared Friedman
+    avatar_thumb_url: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/72ea194512fa6b6cbd5979e7e4e1e209513aa311.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAQC4NIECAOX6GUJ3K%2F20260809%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20260809T070349Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjELf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJHMEUCIAxi8A3RCXXUyPnzQq%2FuFMN0Gdto0Bem4tnS04GYFOS2AiEAnmWTseXRLkuwUMK7dM7fWvGyPg17RRVx%2BjUHCjQIK6wq7gMIgP%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgwwMDYyMDE4MTEwNzIiDMQax5mpsDSmZ8G0LCrCA6x%2FnG4y%2B4IgRTnUXxEfnUH8dOPuz4biKMXX%2FJAYWGDgMtN0lWX8GSUwsVj1QZEKcFydYKH%2F2YXInSR%2BDi04u1NKLRjw%2BEByAIj8X2FOjSeyySGKetJAoGqfMm6kaxLxfPUueKy8X672SuICh%2FZtx5J%2Bv1QoN5Szuq8D%2BiKjClSZ17839V6G2R9FunL%2BKfUkrHdKgPPnRvcKWIfyS%2FDa8h1A8ZgBar3s0yKF%2B29J7c8q%2B%2ByXpUT%2FEwdBt5nbDGIey9QNCtoVPfNBFAHcfclyUzKahtLdyp4RIsA%2Ba%2BknKVEEThylwLMTPjCpQAsbPp9Y%2BjP98Om2kZRCtM%2FqNO4RN9W%2BzWZ5eatc8R8DJFdOGx6vKpGezJ2WLOLR90ddEYoKdrvz64gtxtndRWEReDLLEH8OkF6lY84RLpe6srS3XCZviiFVaEvwe1IL75cy4xkzmiHBqvgEu3guFn1%2FNoNqhHLhh8oGk%2BeX%2B7L3cAfeoPYi%2FtHWpUFYvyQZPI6YwNB8Cu7MZ5sCwUijAe5YItCzUGCPGxYFTZClXB9R%2BbCxvrFvVbUomi2ZyeZ60glhIU%2B8%2B7Dcb3SdczX0T3lABezOc5CpujC4xuDTBjqlAYH1ZW400PSe1LGCChR%2Fi%2BNHsTzGuSsAnsvJ0xw9qHkE%2FcttgfkZKBjf9tk09VL%2FXcQiC62n%2B%2F8TND%2BgtjDTOiQicgHWZ1vHA52pP6aTxmk41w8JWsT4CzGoB6Ns%2BpPrVroCcA8KNyE1nPki%2FGIfc1Bh2NIQ4ACwtblSP4VsQYjRbhs%2FRSLcCKYa4ZZqowzRecUWLOxnbU%2FslB972k1CTfBpjCLddg%3D%3D&X-Amz-SignedHeaders=host&X-Amz-Signature=c9cafed1aff84fc093499a283f9b30c2220473a5d49dc99a32b5c7dab1a69324
+    url: https://www.ycombinator.com/people/jared-friedman
+  scraped_at: '2026-08-09'

@@ -1,0 +1,32 @@
+slug: ultra
+name: Ultra
+website: https://ultra.tech
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 2
+pages_failed: 0
+images_downloaded: 4
+skipped: null
+error: null
+pages:
+  - url: https://ultra.tech
+    route: /
+    file: index.md
+    status: success
+    images_saved: 2
+  - url: https://www.ultra.tech/#use-cases
+    route: /
+    file: index.md
+    status: success
+    images_saved: 2
+images:
+  - url: >-
+      https://cdn.sanity.io/images/cyk6luo4/production/853ead33e099b31b7e37be30d5c6a45ead3ec3dd-4672x7008.webp?w=1600&q=90
+    file: 01_853ead33e099b31b7e37be30d5c6a45ead3e.webp
+  - url: https://cdn.sanity.io/images/cyk6luo4/production/b6db6c6880ecdeb9bb86e0324714c150719df777-1156x349.svg?w=2560&q=90
+    file: 02_b6db6c6880ecdeb9bb86e0324714c150719d.svg
+  - url: >-
+      https://cdn.sanity.io/images/cyk6luo4/production/853ead33e099b31b7e37be30d5c6a45ead3ec3dd-4672x7008.webp?w=1600&q=90
+    file: 03_853ead33e099b31b7e37be30d5c6a45ead3e.webp
+  - url: https://cdn.sanity.io/images/cyk6luo4/production/b6db6c6880ecdeb9bb86e0324714c150719df777-1156x349.svg?w=2560&q=90
+    file: 04_b6db6c6880ecdeb9bb86e0324714c150719d.svg

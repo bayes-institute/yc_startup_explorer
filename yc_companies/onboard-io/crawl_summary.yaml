@@ -1,0 +1,46 @@
+slug: onboard-io
+name: Onboard.io
+website: https://onboard.io
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 7
+pages_failed: 0
+images_downloaded: 0
+error: null
+pages:
+  - url: https://onboard.io
+    route: /
+    file: index.md
+    status: success
+    images: 0
+  - url: https://onboard.io/product
+    route: /product
+    file: product.md
+    status: success
+    images: 0
+  - url: https://onboard.io/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images: 0
+  - url: https://onboard.io/demo
+    route: /demo
+    file: demo.md
+    status: success
+    images: 0
+  - url: https://onboard.io/solutions
+    route: /solutions
+    file: solutions.md
+    status: success
+    images: 0
+  - url: https://onboard.io/about-us
+    route: /about-us
+    file: about-us.md
+    status: success
+    images: 0
+  - url: https://onboard.io/integrations
+    route: /integrations
+    file: integrations.md
+    status: success
+    images: 0
+images: []

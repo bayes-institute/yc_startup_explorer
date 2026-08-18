@@ -1,0 +1,58 @@
+slug: autumn-labs
+name: Autumn Labs
+website: https://www.autumnlabs.io/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.autumnlabs.io/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 7
+  - url: https://autumnlabs.io/#platform
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://autumnlabs.io/docs
+    route: /docs
+    file: docs.md
+    status: success
+    images_saved: 0
+  - url: https://autumnlabs.io/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://autumnlabs.io/blog/product-quality-at-scale
+    route: /blog/product-quality-at-scale
+    file: blog/product-quality-at-scale.md
+    status: success
+    images_saved: 0
+  - url: https://autumnlabs.io/blog/station-integration
+    route: /blog/station-integration
+    file: blog/station-integration.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://autumnlabs.io/images/logos/pegatron.svg?dpl=dpl_EWiiEs91hmsUyHiqBBJEaJCngtoM
+    file: 01_pegatron.svg
+  - url: https://autumnlabs.io/images/logos/pegatron.svg?dpl=dpl_EWiiEs91hmsUyHiqBBJEaJCngtoM
+    file: 02_pegatron.svg
+  - url: https://autumnlabs.io/images/logos/google.svg?dpl=dpl_EWiiEs91hmsUyHiqBBJEaJCngtoM
+    file: 03_google.svg
+  - url: https://autumnlabs.io/images/logos/google.svg?dpl=dpl_EWiiEs91hmsUyHiqBBJEaJCngtoM
+    file: 04_google.svg
+  - url: https://autumnlabs.io/images/tech/apple.svg?dpl=dpl_EWiiEs91hmsUyHiqBBJEaJCngtoM
+    file: 05_apple.svg
+  - url: https://autumnlabs.io/images/tech/google.svg?dpl=dpl_EWiiEs91hmsUyHiqBBJEaJCngtoM
+    file: 06_google.svg
+  - url: https://autumnlabs.io/images/tech/meta.svg?dpl=dpl_EWiiEs91hmsUyHiqBBJEaJCngtoM
+    file: 07_meta.svg
+  - url: https://autumnlabs.io/images/logos/pegatron.svg?dpl=dpl_EWiiEs91hmsUyHiqBBJEaJCngtoM
+    file: 08_pegatron.svg

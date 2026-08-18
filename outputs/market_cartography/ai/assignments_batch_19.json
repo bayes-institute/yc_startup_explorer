@@ -1,0 +1,722 @@
+[
+  {
+    "slug": "oneleet",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Legal, Compliance & Risk",
+    "confidence": 0.80,
+    "adjacent": "Enabling AI > Deploy & Control > AI Security, Safety & Governance",
+    "rationale": "Oneleet is an all-in-one security compliance platform helping companies achieve SOC 2 and ISO 27001 certification. This is general enterprise compliance automation sold to security and compliance leaders, fitting squarely in the Legal, Compliance & Risk bucket."
+  },
+  {
+    "slug": "oneschema",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Pipelines & Transformation",
+    "confidence": 0.80,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "OneSchema provides AI agents for data operations that automate data prep and transformation. Its core product is an ETL/data-preparation layer for AI workloads, placing it in the Enabling AI data pipeline segment."
+  },
+  {
+    "slug": "onestopkitchen",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Restaurants, Hospitality & Travel",
+    "confidence": 0.82,
+    "adjacent": "Vertical Intelligence > Built World > Real Estate, Architecture & Property",
+    "rationale": "OneStopKitchen offers AI-driven tech and space optimization specifically to scale restaurants. This is a vertical solution for restaurant operators, not a generic facility tool."
+  },
+  {
+    "slug": "onlook",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.80,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Content, Design & Media Production",
+    "rationale": "Onlook is billed as 'Cursor for Designers' — an AI-powered IDE for building, deploying, and iterating on websites and web apps. It accelerates web development workflows for designers and developers alike."
+  },
+  {
+    "slug": "onshore",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Business Operations > Legal, Compliance & Risk",
+    "rationale": "Onshore uses AI to prepare corporate R&D tax credits, which is a specific corporate finance and tax workflow. R&D tax credit preparation is a finance/accounting function, placing it firmly in Finance, Accounting & Procurement."
+  },
+  {
+    "slug": "ontora",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Retrieval, Memory & Knowledge",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Ontora's tagline explicitly states it 'interviews every employee to hand context to AI tools.' The product maps organizational knowledge so AI tools can act on it, making it a knowledge-retrieval and context layer for AI systems."
+  },
+  {
+    "slug": "ontra-mobility",
+    "l1": "Vertical Intelligence",
+    "l2": "Public Sector",
+    "l3": "Government & Public Administration",
+    "confidence": 0.78,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Logistics, Supply Chain & Fleet",
+    "rationale": "Ontra Mobility is a platform for cities to optimize transit — a government-facing civic service AI for public transportation. The buyer is a municipal government, placing it in Public Sector."
+  },
+  {
+    "slug": "onyx",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Search, Research & Analytics",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Meetings, Documents & Collaboration",
+    "rationale": "Onyx is an open-source AI chat connected to a company's docs, apps, and people — essentially an enterprise search and knowledge assistant. It ingests and synthesizes internal company knowledge, fitting Search, Research & Analytics."
+  },
+  {
+    "slug": "ooak-data",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Acquisition & Labeling",
+    "confidence": 0.70,
+    "adjacent": "Enabling AI > Data & Context > Synthetic & Multimodal Data",
+    "rationale": "OOAK Data builds the world's largest library of real-world business workflows to serve as training and grounding data for AI agents. This is a data acquisition/sourcing product for AI builders, targeting the gap between agent capability and real-world task complexity."
+  },
+  {
+    "slug": "opearlo",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Voice & Speech Infrastructure",
+    "confidence": 0.52,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Content, Design & Media Production",
+    "rationale": "Opearlo builds voice applications for Amazon Alexa and Google Assistant. As an early-stage voice app developer (S17), it sits closest to Voice & Speech Infrastructure, though the line between voice app builder and voice infrastructure is blurry for this vintage."
+  },
+  {
+    "slug": "open",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Customer Support & Success",
+    "confidence": 0.88,
+    "adjacent": "Horizontal Work > Revenue > Sales & Prospecting",
+    "rationale": "Open is an AI-powered, all-in-one customer support and communication platform used in production by enterprises. The core product is customer support automation, a clear fit for Customer Support & Success."
+  },
+  {
+    "slug": "openbenchmarks",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.78,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Openbenchmarks helps AI agents evaluate and select vendors via benchmarking — a quality-evaluation and testing product for AI systems in production. This sits in the Evaluation, Observability & FinOps segment aimed at AI builders."
+  },
+  {
+    "slug": "opencall",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Build & Orchestrate > Voice & Speech Infrastructure",
+    "rationale": "OpenCall runs AI-powered practice administration for medical practices, making them more profitable through automated scheduling and patient operations. This is a healthcare-specific administrative AI product."
+  },
+  {
+    "slug": "opencode",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.90,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "OpenCode is explicitly 'the open source AI coding agent.' It directly accelerates software development workflows, which is the core definition of Coding, Build & Documentation."
+  },
+  {
+    "slug": "opencurriculum",
+    "l1": "Vertical Intelligence",
+    "l2": "Education & Training",
+    "l3": "Institutional Learning & Teaching",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "OpenCurriculum is a library of community-curated teaching and learning materials for K-12 teachers and school administrators. It is a tool purpose-built for educational institutions and classroom instruction."
+  },
+  {
+    "slug": "openfoundry",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.82,
+    "adjacent": "Enabling AI > Deploy & Control > Inference, Serving & MLOps",
+    "rationale": "OpenFoundry is an open-source platform that helps engineers build, deploy, and scale their open-source AI apps. It provides the developer experience layer for building on open-source AI, fitting AI App Builders & APIs."
+  },
+  {
+    "slug": "openint",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.75,
+    "adjacent": "Enabling AI > Data & Context > Data Pipelines & Transformation",
+    "rationale": "OpenInt helps teams ship product integrations in hours using no/low code — an embedded integration platform for developers building AI-powered products. It is infrastructure for AI application builders."
+  },
+  {
+    "slug": "openintake",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Customer Support & Success",
+    "confidence": 0.62,
+    "adjacent": "Horizontal Work > Business Operations > Legal, Compliance & Risk",
+    "rationale": "OpenIntake converts inbound callers into clients 24/7 for law firms. While its target market is law firms, the core function is customer intake and acquisition automation, which maps to Customer Support & Success; there is no dedicated legal-services vertical in the taxonomy."
+  },
+  {
+    "slug": "openlayer",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "AI Security, Safety & Governance",
+    "confidence": 0.72,
+    "adjacent": "Enabling AI > Deploy & Control > Evaluation, Observability & FinOps",
+    "rationale": "Openlayer is explicitly a 'governance platform for AI applications,' focused on ensuring AI outputs are safe and reliable before and after deployment. The governance and policy framing places it in AI Security, Safety & Governance over pure observability."
+  },
+  {
+    "slug": "openmart",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Search, Research & Analytics",
+    "rationale": "Openmart's launch copy frames it as 'Get highly targeted local business leads using AI' — a local business data intelligence platform for sales prospecting. Its primary buyer is an enterprise sales team targeting local businesses."
+  },
+  {
+    "slug": "openmeter",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.75,
+    "adjacent": "Enabling AI > Deploy & Control > Inference, Serving & MLOps",
+    "rationale": "OpenMeter standardizes usage metering and API monetization for AI/API businesses — a FinOps and billing-infrastructure product for AI teams managing usage-based cost and revenue. This fits the FinOps component of Evaluation, Observability & FinOps."
+  },
+  {
+    "slug": "opennote",
+    "l1": "Personal AI",
+    "l2": "Create & Produce",
+    "l3": "Personal Creation & Productivity",
+    "confidence": 0.62,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Meetings, Documents & Collaboration",
+    "rationale": "Opennote is a notebook with an AI 'thinking partner' built in, framed around individual creative and intellectual work. The personal framing and absence of team/enterprise positioning suggests this is a consumer productivity/creation tool."
+  },
+  {
+    "slug": "openpipe",
+    "l1": "Enabling AI",
+    "l2": "Models & Training",
+    "l3": "Training, Fine-tuning & Optimization",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "OpenPipe is an SDK that captures existing LLM API calls and uses them to fine-tune cheaper custom models — a clear fine-tuning and model-optimization product for AI developers."
+  },
+  {
+    "slug": "openprose",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "OpenProse describes itself as 'an open-source operating system for reliable long-running agents,' providing a declarative language and infrastructure for long-running AI agent workloads. This is agent framework and orchestration infrastructure."
+  },
+  {
+    "slug": "openrelay",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Inference, Serving & MLOps",
+    "confidence": 0.90,
+    "adjacent": "Enabling AI > Compute & Silicon > Cloud, GPU & Distributed Compute",
+    "rationale": "OpenRelay provides distributed, hardware-agnostic AI inference — a serving infrastructure product for deploying and running AI models at scale, a textbook fit for Inference, Serving & MLOps."
+  },
+  {
+    "slug": "openroll",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "General Workflow & Back Office",
+    "confidence": 0.68,
+    "adjacent": "Horizontal Work > Business Operations > HR, Recruiting & Workforce",
+    "rationale": "Openroll is an AI-powered workspace for both People and Finance teams, spanning two distinct functions. Because it deliberately covers multiple back-office functions (HR and finance) in one platform, General Workflow & Back Office is the best fit."
+  },
+  {
+    "slug": "opensight",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Customer Support & Success",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "OpenSight is explicitly positioned as 'AI-powered customer support automation for fast-growing companies.' Its product resolves customer questions at scale, a clear Customer Support & Success offering."
+  },
+  {
+    "slug": "opensteer",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.78,
+    "adjacent": "Enabling AI > Build & Orchestrate > Browser & Computer-Use Infrastructure",
+    "rationale": "Opensteer creates specialized AI agents that run in cloud computers and integrate with anything. It is selling agent infrastructure to developers and businesses building AI-powered workflows, placing it in Agent Frameworks & Orchestration."
+  },
+  {
+    "slug": "opentools",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.82,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "OpenTools positions itself as 'the API for LLM tool use' — infrastructure that gives LLMs access to external tools. This is a developer-facing API/SDK product that sits at the Build & Orchestrate layer."
+  },
+  {
+    "slug": "openvector",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Manufacturing, Quality & Maintenance",
+    "confidence": 0.72,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "OpenVector transforms existing cameras into autonomous 24/7 AI workers for real-time operational monitoring. While it has an infrastructure component, its primary deployment is in factory/industrial settings for production monitoring and quality control."
+  },
+  {
+    "slug": "operatorio",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Browser & Computer-Use Infrastructure",
+    "confidence": 0.78,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Operator.io makes it easy to set up an OpenClaw (computer-use) agent and connect it to 1,000+ applications. It is an execution environment for AI agents to operate software across the web and desktop, fitting Browser & Computer-Use Infrastructure."
+  },
+  {
+    "slug": "operon",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Manufacturing, Quality & Maintenance",
+    "confidence": 0.82,
+    "adjacent": "Enabling AI > Data & Context > Data Pipelines & Transformation",
+    "rationale": "Operon is an agentic data intelligence layer for heavy manufacturing and process industries, ingesting messy plant documents and operational data. It is purpose-built for industrial operations, losing most value outside that domain."
+  },
+  {
+    "slug": "opkit",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Build & Orchestrate > Voice & Speech Infrastructure",
+    "rationale": "Opkit uses AI to automate routine phone calls for medical practices, telehealth companies, and other healthcare organizations. Phone-call automation for healthcare administrative workflows is a clear Administration, RCM & Patient Access product."
+  },
+  {
+    "slug": "opslane",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Testing, Quality & App Security",
+    "confidence": 0.82,
+    "adjacent": "Enabling AI > Deploy & Control > Evaluation, Observability & FinOps",
+    "rationale": "Opslane verifies that AI-generated code actually works by opening the app in a real browser and running automated tests. This is QA and testing specifically for AI-written code, placing it firmly in Testing, Quality & App Security."
+  },
+  {
+    "slug": "optifye-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Manufacturing, Quality & Maintenance",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Optifye.ai places cameras in factories and uses AI to monitor and measure factory worker performance. This is an industrial AI product for production floor monitoring — a core manufacturing operations use case."
+  },
+  {
+    "slug": "opusense-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Construction & Field Operations",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Opusense AI automates field inspection report writing for construction field inspectors, directly addressing a construction jobsite documentation workflow. This is a clear Construction & Field Operations product."
+  },
+  {
+    "slug": "ora-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Education & Training",
+    "l3": "Institutional Learning & Teaching",
+    "confidence": 0.75,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "Ora is an AI-native healthcare education platform for students and faculty. Although the content domain is medical, the product is an educational platform serving learners and instructors, placing it in Institutional Learning & Teaching."
+  },
+  {
+    "slug": "orange-slice",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.78,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Orange Slice is framed as an 'agentic sales enrichment spreadsheet' where AI populates data columns for sales workflows. Its primary use case is sales data enrichment and prospecting intelligence."
+  },
+  {
+    "slug": "orangewood-labs",
+    "l1": "Embodied AI",
+    "l2": "Industrial Autonomy",
+    "l3": "Industrial, Warehouse & Field Robots",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Orangewood Labs makes affordable AI-powered industrial robotic arms for small businesses. The product is physical robotic hardware for industrial automation, a direct fit for Industrial, Warehouse & Field Robots."
+  },
+  {
+    "slug": "orbio-earth",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Energy, Climate & Utilities",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Orbio uses satellite imagery to track methane emissions from the oil & gas industry and sells the data as climate intelligence. This is a climate and energy sector AI product for emissions monitoring."
+  },
+  {
+    "slug": "orbiter",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Search, Research & Analytics",
+    "confidence": 0.72,
+    "adjacent": "Enabling AI > Deploy & Control > Evaluation, Observability & FinOps",
+    "rationale": "Orbiter's ML models automatically monitor business performance metrics and send alerts on anomalies. This is a business intelligence and analytics tool for general business operations — not specific to AI systems."
+  },
+  {
+    "slug": "orca-client",
+    "l1": "Personal AI",
+    "l2": "Play & Experience",
+    "l3": "Games & Entertainment",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Orca is a game launcher for Minecraft that lets players browse and join games with friends. It is a consumer gaming product designed for individual player enjoyment."
+  },
+  {
+    "slug": "orchid",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Clinical Care, Diagnostics & Documentation",
+    "confidence": 0.75,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Administration, RCM & Patient Access",
+    "rationale": "Orchid is an AI-powered EHR for independent mental health professionals. While EHRs have administrative elements, the primary value is clinical documentation and workflow support for practitioners delivering patient care."
+  },
+  {
+    "slug": "orchid-ai",
+    "l1": "Personal AI",
+    "l2": "Assist & Discover",
+    "l3": "Personal Assistants & Search",
+    "confidence": 0.80,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Orchid is a personal executive assistant that lives in iMessage, texting the user their day and drafting on their behalf. Its interface and personal framing position it as a consumer personal assistant product."
+  },
+  {
+    "slug": "origin-bio",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Drug Discovery & Biological R&D",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Data & Context > Data Acquisition & Labeling",
+    "rationale": "Origin Bio creates the largest patient-derived cancer single-cell dataset for licensing to pharmaceutical companies developing cancer therapeutics. The product is biological data and AI for drug discovery."
+  },
+  {
+    "slug": "orthogonal",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.72,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Orthogonal enables agentic payments so AI agents can transact via APIs autonomously. This is enabling infrastructure specifically for the agent ecosystem, providing a critical missing primitive for agent-to-agent and agent-to-service transactions."
+  },
+  {
+    "slug": "orvixo",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Manufacturing, Quality & Maintenance",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Orvixo uses AI to build reactive end-to-end planning and optimization models specifically for manufacturers. This is a manufacturing operations intelligence product with no value outside the industrial production context."
+  },
+  {
+    "slug": "os3",
+    "l1": "Embodied AI",
+    "l2": "Industrial Autonomy",
+    "l3": "Industrial, Warehouse & Field Robots",
+    "confidence": 0.88,
+    "adjacent": "Embodied AI > Robotics Platforms > General Robotics & Enabling Hardware",
+    "rationale": "OS3 builds semi-humanoid robots for real physical labor, building both hardware and training models for physical tasks. This is industrial physical-autonomy hardware."
+  },
+  {
+    "slug": "osium-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Materials & Scientific Engineering",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Osium AI enables materials R&D engineers to design new materials faster using AI — a clear materials-discovery and scientific-engineering product for industrial R&D teams."
+  },
+  {
+    "slug": "osmaura",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Business Operations > Legal, Compliance & Risk",
+    "rationale": "Osmaura's AI agents scan the web to deliver new client and cross-selling opportunities to law firm partners — a sales prospecting and lead-generation product. Although the target buyer is in legal services, the function is prospecting and growth."
+  },
+  {
+    "slug": "osmosis",
+    "l1": "Enabling AI",
+    "l2": "Models & Training",
+    "l3": "Training, Fine-tuning & Optimization",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Osmosis is a post-training platform for fine-tuning language models using reinforcement learning. It is a clear model training and optimization infrastructure product sold to AI developers."
+  },
+  {
+    "slug": "osseus",
+    "l1": "Embodied AI",
+    "l2": "Robotics Platforms",
+    "l3": "General Robotics & Enabling Hardware",
+    "confidence": 0.78,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Osseus is an intelligent development platform (IDE) specifically for robotics teams, plugging into existing robotics tools and workflows. It serves as enabling software infrastructure for the robotics industry."
+  },
+  {
+    "slug": "ossus",
+    "l1": "Vertical Intelligence",
+    "l2": "Media & Entertainment",
+    "l3": "Media, Creator & Entertainment Operations",
+    "confidence": 0.55,
+    "adjacent": "Vertical Intelligence > Public Sector > Government & Public Administration",
+    "rationale": "Ossus builds intelligence for cultural institutions with an initial product for literary organizations. Cultural institutions (libraries, archives, literary foundations) most closely align with the media and cultural production vertical, though the fit is imperfect given the absence of a dedicated cultural sector category."
+  },
+  {
+    "slug": "outerbase",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.75,
+    "adjacent": "Enabling AI > Data & Context > Data Pipelines & Transformation",
+    "rationale": "Outerbase is an AI-powered database interface that lets developers and data teams view, edit, and query databases. It is a developer-facing database tool that accelerates data-layer work in software development."
+  },
+  {
+    "slug": "outerport",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Manufacturing, Quality & Maintenance",
+    "confidence": 0.75,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Energy, Climate & Utilities",
+    "rationale": "Outerport builds AI agents that design machines and factory systems (LNG plants, HVAC, semiconductor processes). This is AI for industrial engineering design and process development, a manufacturing/industrial domain product."
+  },
+  {
+    "slug": "outlit",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Retrieval, Memory & Knowledge",
+    "confidence": 0.80,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Outlit turns customer-facing tools (Stripe, PostHog, Slack, Gmail) into structured context for AI agents — a customer data retrieval and memory layer that grounds agents in real customer history. This is retrieval and knowledge infrastructure for AI systems."
+  },
+  {
+    "slug": "outloud-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Restaurants, Hospitality & Travel",
+    "confidence": 0.82,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Retail & E-commerce Operations",
+    "rationale": "Outloud AI records and analyzes conversations from drive-thru restaurants — building Gong.io-style conversation intelligence specifically for offline restaurant and QSR settings. The target vertical is restaurants and food service."
+  },
+  {
+    "slug": "outpaintcom",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Content, Design & Media Production",
+    "confidence": 0.72,
+    "adjacent": "Vertical Intelligence > Media & Entertainment > Media, Creator & Entertainment Operations",
+    "rationale": "Outpaint builds AI models that convert any video to fit any screen format without reshoots — a video content transformation tool. While it has a media production vertical application, it is broadly applicable to any content team needing multi-format video."
+  },
+  {
+    "slug": "output",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Drug Discovery & Biological R&D",
+    "confidence": 0.75,
+    "adjacent": "Enabling AI > Models & Training > Foundation & Domain Models",
+    "rationale": "Output is building a fully integrated AI lab targeting Artificial General Biological Intelligence from first principles, aimed at the life sciences. The primary mission is advancing biological AI for drug and therapeutic development."
+  },
+  {
+    "slug": "outrival-inc",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Revenue > Customer Support & Success",
+    "rationale": "OutRival's AI agents make outbound calls, texts, and emails for enterprises across education, insurance, and travel. The cross-vertical nature of the product and outbound-sales-motion positioning make it a horizontal sales prospecting and outreach tool."
+  },
+  {
+    "slug": "outrove",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Synthetic & Multimodal Data",
+    "confidence": 0.80,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Search, Research & Analytics",
+    "rationale": "Outrove generates synthetic populations — AI-simulated human audiences — to inform business decisions in place of surveys or focus groups. This is synthetic data about human behavior, used as a research and decision-support data product."
+  },
+  {
+    "slug": "outset",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Search, Research & Analytics",
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Outset provides AI-powered user interviews for qualitative research, replacing or supplementing traditional surveys. It is a research intelligence product used by product, marketing, and UX teams across industries."
+  },
+  {
+    "slug": "outship",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "HR, Recruiting & Workforce",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Software Engineering & IT > Coding, Build & Documentation",
+    "rationale": "Outship helps companies hire great engineers by assessing how candidates use AI in their workflows. The core product is an AI-era engineering hiring and assessment tool, placing it in HR, Recruiting & Workforce."
+  },
+  {
+    "slug": "overdrive-health",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Overdrive Health offers AI-powered medical billing services, helping providers get paid more through automated revenue cycle management. Medical billing and RCM is a defining use case for Administration, RCM & Patient Access."
+  },
+  {
+    "slug": "overeasy",
+    "l1": "Enabling AI",
+    "l2": "Models & Training",
+    "l3": "Training, Fine-tuning & Optimization",
+    "confidence": 0.82,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Overeasy's launch says 'Go from idea to CV model 100x faster' — a computer vision model development platform that dramatically accelerates the path from concept to trained CV model. This is model development and training tooling for AI builders."
+  },
+  {
+    "slug": "overfit",
+    "l1": "Personal AI",
+    "l2": "Health & Wellbeing",
+    "l3": "Personal Health, Fitness & Wellness",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Overfit combines a human coach for accountability with AI for personalized workouts — a direct-to-consumer personal fitness and wellness product. The end-user is an individual consumer managing their fitness."
+  },
+  {
+    "slug": "overlap",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Content, Design & Media Production",
+    "confidence": 0.68,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Overlap builds multimodal AI agents for video tasks — editing, analysis, and production workflows for video content. The primary use case is video content production and processing for business teams, placing it in Content, Design & Media Production."
+  },
+  {
+    "slug": "overlord",
+    "l1": "Personal AI",
+    "l2": "Assist & Discover",
+    "l3": "Personal Assistants & Search",
+    "confidence": 0.72,
+    "adjacent": "Personal AI > Health & Wellbeing > Personal Health, Fitness & Wellness",
+    "rationale": "Overlord is an AI accountability partner that ingests personal data (location, Mac data, health metrics) and takes action on behalf of the individual user. This is a general-purpose personal AI assistant with broad life-management scope."
+  },
+  {
+    "slug": "overshoot",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.82,
+    "adjacent": "Enabling AI > Deploy & Control > Inference, Serving & MLOps",
+    "rationale": "Overshoot makes it easy for developers to build and run real-time vision applications — developer infrastructure for vision AI applications. Its customer is an AI builder, not an end-user of a business application."
+  },
+  {
+    "slug": "overstand-labs",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Search, Research & Analytics",
+    "confidence": 0.75,
+    "adjacent": "Enabling AI > Data & Context > Retrieval, Memory & Knowledge",
+    "rationale": "Overstand is a data lab that lets customers navigate any large dataset in minutes — an analytics and data-exploration tool for knowledge workers who need to find signal in large data corpora."
+  },
+  {
+    "slug": "overview",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Manufacturing, Quality & Maintenance",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Overview reshapes industrial quality inspection with AI, hardware, and software deployed in manufacturing environments. The description highlights that even large manufacturers struggle with quality control — the product directly addresses factory quality and inspection workflows."
+  },
+  {
+    "slug": "overwatch",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Legal, Compliance & Risk",
+    "confidence": 0.70,
+    "adjacent": "Vertical Intelligence > Financial Services & Insurance > Fraud, Identity & Financial Compliance",
+    "rationale": "Overwatch Data provides real-time AI agents for enterprise fraud, cyber, and security risk intelligence. While it overlaps with financial fraud detection, the product targets general enterprise risk and security teams across industries, placing it in horizontal Legal, Compliance & Risk."
+  },
+  {
+    "slug": "ovlo",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "HR, Recruiting & Workforce",
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Ovlo provides AI-assisted, founder-led hiring for London startups — a recruiting product targeting early-stage companies. The function is talent acquisition and hiring, a core HR and recruiting workflow."
+  },
+  {
+    "slug": "oway",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Logistics, Supply Chain & Fleet",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Oway is building a shared intelligence layer for America's physical supply chain, targeting the millions of daily trucking transactions that lack data connectivity. This is a logistics and supply-chain intelligence platform."
+  },
+  {
+    "slug": "owny",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.75,
+    "adjacent": "Vertical Intelligence > Financial Services & Insurance > Banking, Lending, Payments & Investing",
+    "rationale": "Owny provides businesses a portal to issue Funds, SAFEs, and Notes while managing capital and banking in one place. This is a business finance and capital management tool for companies, fitting Finance, Accounting & Procurement."
+  },
+  {
+    "slug": "oximy",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.80,
+    "adjacent": "Enabling AI > Deploy & Control > AI Security, Safety & Governance",
+    "rationale": "Oximy gives enterprises visibility into every AI tool and dollar across their organization — an AI FinOps and management platform for monitoring spend and usage of AI systems in production. This is AI observability and cost management for operators."
+  },
+  {
+    "slug": "oxus",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Legal, Compliance & Risk",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Oxus automates internal audit workflows for pre-IPO and public companies using AI. Internal audit automation is a compliance and risk function, a direct fit for Legal, Compliance & Risk."
+  },
+  {
+    "slug": "paces",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Energy, Climate & Utilities",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Paces provides agentic AI for power project development and energy infrastructure, targeting the renewable energy buildout. This is an energy sector AI product for project planning and development workflows in the power industry."
+  },
+  {
+    "slug": "pachama",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Energy, Climate & Utilities",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Pachama is a climate-tech company using computer vision and satellite imagery to verify nature restoration and carbon credits. It operates squarely in the climate intelligence and environmental monitoring space."
+  },
+  {
+    "slug": "pachyderm",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Pipelines & Transformation",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Pachyderm is a tool for production data pipelines with data versioning, lineage tracking, and pipeline orchestration. This is foundational data pipeline and transformation infrastructure for AI/ML workloads."
+  }
+]

@@ -1,0 +1,54 @@
+slug: ohm
+name: Ohm
+url: https://www.ycombinator.com/companies/ohm
+tagline: Never jump start your car again.
+description: Ohm is smart enough to keep you from accidentally draining your battery if you forget to turn your lights off. It will automatically turn itself off when it gets critically low, and then switch itself back on when you go to start your car. No more getting strande
+batch: S15
+batch_name: Summer 2015
+status: Inactive
+year_founded: null
+team_size: null
+location: San Francisco
+city: San Francisco
+country: US
+industries: null
+market_industries:
+  primary: Healthcare
+  secondary: null
+  segment:
+    l1: Diagnostics & Medical Devices
+    l2: Wearables, Sensors & Remote Monitoring Hardware
+    l3: Continuous Physiological Monitoring
+    confidence: 0.2
+    rationale: Smart automotive battery management device. Does not belong in healthcare taxonomy; this is automotive hardware, not medical or physiological sensing.
+tags: null
+links:
+  website: http://getohm.com
+  linkedin: null
+  twitter: null
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/ohm
+  github: null
+founders:
+  - name: Hunter Scott
+    role: Founder
+    bio: |+
+      Hardware guy with >10 years of experience in designing electronics, building hardware teams, and creating new things.
+
+    twitter: https://twitter.com/hunterscott
+    linkedin: https://www.linkedin.com/profile/view?id=38400550
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4e575fd07ee73a41a7caaee1d7bcc93d58bae4c8.jpg
+  - name: Alex Trimm
+    role: Founder
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/pub/alexander-trimm/40/186/b52
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f7f6d3b39c848bb846c53620cc5b3f5941e3fec2.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 924
+  small_logo_url: null
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

@@ -1,0 +1,59 @@
+slug: eloquent-ai
+name: Eloquent AI
+website: https://www.eloquentai.co/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.eloquentai.co/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.eloquentai.co/request-a-demo
+    route: /request-a-demo
+    file: request-a-demo.md
+    status: success
+    images_saved: 0
+  - url: https://www.eloquentai.co/resources/ai-operators-for-insurance-transforming-customer-experience
+    route: /resources/ai-operators-for-insurance-transforming-customer-experience
+    file: resources/ai-operators-for-insurance-transforming-customer-experience.md
+    status: success
+    images_saved: 0
+  - url: https://www.eloquentai.co/resources/self-healing-ai-agents-the-future-of-enterprise-automation
+    route: /resources/self-healing-ai-agents-the-future-of-enterprise-automation
+    file: resources/self-healing-ai-agents-the-future-of-enterprise-automation.md
+    status: success
+    images_saved: 0
+  - url: https://www.eloquentai.co/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: >-
+      https://www.eloquentai.co/resources/why-security-teams-dont-trust-most-ai-automation-and-how-eloquent-ai-was-built-differently
+    route: /resources/why-security-teams-dont-trust-most-ai-automation-and-how-eloquent-ai-was-built-differently
+    file: resources/why-security-teams-dont-trust-most-ai-automation-and-how-eloquent-ai-was-built-differently.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.eloquentai.co/images/integrations/shopify.svg
+    file: 01_shopify.svg
+  - url: https://www.eloquentai.co/images/integrations/shopify.svg
+    file: 02_shopify.svg
+  - url: https://www.eloquentai.co/images/integrations/shopify.svg
+    file: 03_shopify.svg
+  - url: https://www.eloquentai.co/images/integrations/shopify.svg
+    file: 04_shopify.svg
+  - url: https://www.eloquentai.co/images/integrations/shopify.svg
+    file: 05_shopify.svg
+  - url: https://www.eloquentai.co/images/integrations/shopify.svg
+    file: 06_shopify.svg
+  - url: https://www.eloquentai.co/images/integrations/shopify.svg
+    file: 07_shopify.svg
+  - url: https://www.eloquentai.co/images/integrations/shopify.svg
+    file: 08_shopify.svg

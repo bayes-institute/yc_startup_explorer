@@ -1,0 +1,18 @@
+slug: rct-studio
+name: rct AI
+website: http://rct.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 1
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: http://rct.ai/
+    route: /
+    file: index.md
+    status: success
+    source: stealth
+    snapshotUrl: null
+images: []

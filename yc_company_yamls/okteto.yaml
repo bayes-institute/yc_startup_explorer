@@ -1,0 +1,81 @@
+slug: okteto
+name: Okteto
+url: https://www.ycombinator.com/companies/okteto
+tagline: Cloud Development Environments with one click
+description: At Okteto, we are working hard at creating the next-generation development experience for teams of all sizes. Have you ever seen how long it takes a developer to set up everything they need before working on a feature? We are fixing that.  We want developers to focus on building value for their teams instead of wasting time setting up local environments or trying to debug "production only" issues.
+batch: W19
+batch_name: Winter 2019
+status: Active
+year_founded: 2018
+team_size: 30
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Developer Tools
+  - SaaS
+  - B2B
+  - Open Source
+  - Kubernetes
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: Build, Test & Developer Experience
+    confidence: 0.88
+    adjacent: Developer Platform & Infrastructure > Cloud, Hosting & Deployment Infrastructure
+    rationale: Okteto provides one-click cloud development environments for engineering teams — a developer experience product that accelerates the inner development loop. While it runs in the cloud, the primary value is the development experience rather than production deployment.
+tags: null
+links:
+  website: https://okteto.com
+  linkedin: https://www.linkedin.com/company/okteto
+  twitter: https://twitter.com/oktetohq
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/okteto
+  github: https://github.com/okteto
+founders:
+  - name: Ramiro Berrelleza
+    role: Founder
+    bio: Ramiro Berrelleza is one of the founders of Okteto. He has spent most of his career (and his free time) building cloud services and developer tools. Before starting Okteto, Ramiro was an Architect at Atlassian, a Software Engineer in ElasticBox and a Software Engineer in Microsoft Azure. Originally from Mexico, he currently lives in San Francisco.
+    twitter: https://twitter.com/rberrelleza
+    linkedin: https://www.linkedin.com/in/ramiroberrelleza/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/531e31a0da40171a090d9890eeb99307dc505b15.jpg
+  - name: Pablo Chico de Guzman
+    role: Founder/CTO
+    bio: |-
+      Founder @Okteto (www.okteto.com) helping companies to adopt Kubernetes and accelerate their development workflows.
+      Previously, I worked @Docker in the Docker Cloud project (formerly Tutum), a container platform to take full advantage of the amazing technology that Docker containers are.
+      As a Docker Community Leader, I organize the Docker Madrid and Cloud-Native Madrid Meetups, a group of 4000 enthusiastic DevOps, that find Docker and Kubernetes useful on their day-to-day work.
+    twitter: https://twitter.com/pchico83
+    linkedin: https://www.linkedin.com/in/pchico/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d4ef396f07e48225b71448689a2301a7a04007ed.jpg
+  - name: Ramon Lamana
+    role: Founder
+    bio: User-focused to the core, Ramon worked at Google in consumer products like Inbox by Gmail and YouTube. For many years he dedicated his efforts to improving the developer experience for tools at Elasticbox or EyeOS, a pioneer in the virtualization of workspaces in the browser.
+    twitter: https://twitter.com/monchocromo
+    linkedin: https://www.linkedin.com/in/rlamana/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2b4d797230817a0930c2ee5e623c7120ba2f2c99.jpg
+news:
+  - title: Why We’re Investing in Okteto | Two Sigma Ventures
+    url: https://twosigmaventures.com/blog/article/why-were-investing-in-okteto/
+    date: Jan 06, 2023
+  - title: 'Software Will Supercharge Developer Productivity: Why We Are Excited About DX — Menlo Ventures'
+    url: https://www.menlovc.com/blog/software-will-supercharge-developer-productivity-why-we-are-excited-about-dx
+    date: Dec 15, 2022
+  - title: 'Docker Extensions: Discover, Build & Integrate New Tools into Docker Desktop - Docker'
+    url: https://www.docker.com/blog/docker-extensions-discover-build-integrate-new-tools-into-docker-desktop/
+    date: May 10, 2022
+  - title: Read the Pitch Deck Okteto Used to Land a $15 Million Series A
+    url: https://www.businessinsider.com/pitch-deck-developer-tools-startup-okteto-15-million-series-a-2022-3
+    date: Mar 14, 2022
+  - title: Kubernetes development platform Okteto raises $15M Series A – TechCrunch
+    url: https://techcrunch.com/2022/02/24/kubernetes-development-platform-okteto-raises-15m-series-a/
+    date: Feb 24, 2022
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 12032
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/65528c51b9eccc4012b7ad09d502f4452f49c03f.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

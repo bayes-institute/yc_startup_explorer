@@ -1,0 +1,50 @@
+slug: prosights
+name: ProSights
+website: https://prosights.co/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 2
+pages_failed: 4
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://prosights.co/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://security.prosights.co/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.prosights.co/product
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.prosights.co/produ"
+  - url: https://www.prosights.co/
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.prosights.co/\", wa"
+  - url: https://www.prosights.co/insights
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.prosights.co/insig"
+  - url: https://www.prosights.co/calendar
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.prosights.co/calen"
+images:
+  - url: https://www.prosights.co/accent-blocks.svg
+    file: 01_accent-blocks.svg
+  - url: https://www.prosights.co/frames/data-extraction/1.svg
+    file: 02_1.svg
+  - url: https://www.prosights.co/frames/data-extraction/2.svg
+    file: 03_2.svg
+  - url: https://www.prosights.co/frames/data-extraction/3.svg
+    file: 04_3.svg
+  - url: https://www.prosights.co/frames/data-extraction/4.svg
+    file: 05_4.svg
+  - url: https://www.prosights.co/frames/data-extraction/5.svg
+    file: 06_5.svg
+  - url: https://www.prosights.co/frames/data-extraction/6.svg
+    file: 07_6.svg
+  - url: https://www.prosights.co/imageBlocks/Image2.svg
+    file: 08_Image2.svg

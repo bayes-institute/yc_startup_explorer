@@ -1,0 +1,58 @@
+slug: ploy
+name: Ploy
+website: https://ploy.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://ploy.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://ploy.ai/features/ai-website-builder
+    route: /features/ai-website-builder
+    file: features/ai-website-builder.md
+    status: success
+    images_saved: 0
+  - url: https://ploy.ai/features/visitor-identification
+    route: /features/visitor-identification
+    file: features/visitor-identification.md
+    status: success
+    images_saved: 0
+  - url: https://ploy.ai/features/analytics
+    route: /features/analytics
+    file: features/analytics.md
+    status: success
+    images_saved: 0
+  - url: https://ploy.ai/features/answer-engine-optimization
+    route: /features/answer-engine-optimization
+    file: features/answer-engine-optimization.md
+    status: success
+    images_saved: 0
+  - url: https://ploy.ai/features/hosting
+    route: /features/hosting
+    file: features/hosting.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.ploy.ai/d21bf4ad-2458-43ee-9561-54c28ab0e85f/user/0014a7de-footer-balloon-poster.webp
+    file: 01_0014a7de-footer-balloon-poster.webp
+  - url: https://cdn.ploy.ai/d21bf4ad-2458-43ee-9561-54c28ab0e85f/user/7193d190-pasted-image-1775832091224.webp
+    file: 02_7193d190-pasted-image-1775832091224.webp
+  - url: https://cdn.ploy.ai/d21bf4ad-2458-43ee-9561-54c28ab0e85f/user/322531be-raspire-logo.png
+    file: 03_322531be-raspire-logo.png
+  - url: https://cdn.ploy.ai/d21bf4ad-2458-43ee-9561-54c28ab0e85f/user/322531be-raspire-logo.png
+    file: 04_322531be-raspire-logo.png
+  - url: https://cdn.ploy.ai/d21bf4ad-2458-43ee-9561-54c28ab0e85f/user/c75d78b8-taiga-logo.svg
+    file: 05_c75d78b8-taiga-logo.svg
+  - url: https://cdn.ploy.ai/d21bf4ad-2458-43ee-9561-54c28ab0e85f/user/c75d78b8-taiga-logo.svg
+    file: 06_c75d78b8-taiga-logo.svg
+  - url: https://cdn.ploy.ai/d21bf4ad-2458-43ee-9561-54c28ab0e85f/user/032d0ef5-indie-health-logo.png
+    file: 07_032d0ef5-indie-health-logo.png
+  - url: https://cdn.ploy.ai/d21bf4ad-2458-43ee-9561-54c28ab0e85f/user/032d0ef5-indie-health-logo.png
+    file: 08_032d0ef5-indie-health-logo.png

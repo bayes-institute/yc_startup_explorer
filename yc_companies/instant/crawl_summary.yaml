@@ -1,0 +1,58 @@
+slug: instant
+name: Instant
+website: https://instantdb.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://instantdb.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.instantdb.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.instantdb.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.instantdb.com/product/database
+    route: /product/database
+    file: product/database.md
+    status: success
+    images_saved: 0
+  - url: https://www.instantdb.com/product/auth
+    route: /product/auth
+    file: product/auth.md
+    status: success
+    images_saved: 0
+  - url: https://www.instantdb.com/product/sync
+    route: /product/sync
+    file: product/sync.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.instantdb.com/video-previews/preview-4m41s.jpg
+    file: 01_preview-4m41s.jpg
+  - url: https://www.instantdb.com/img/icon/logo-512.svg
+    file: 02_logo-512.svg
+  - url: https://www.instantdb.com/img/landing/stopa.jpg
+    file: 03_stopa.jpg
+  - url: https://www.instantdb.com/img/landing/stopa.jpg
+    file: 04_stopa.jpg
+  - url: https://www.instantdb.com/img/landing/drew.jpg
+    file: 05_drew.jpg
+  - url: https://www.instantdb.com/img/landing/joe.jpg
+    file: 06_joe.jpg
+  - url: https://www.instantdb.com/img/landing/joe.jpg
+    file: 07_joe.jpg
+  - url: https://www.instantdb.com/img/landing/drew.jpg
+    file: 08_drew.jpg

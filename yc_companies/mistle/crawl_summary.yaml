@@ -1,0 +1,58 @@
+slug: mistle
+name: Mistle
+website: https://mistle.dev
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://mistle.dev
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://mistle.dev/integrations/
+    route: /integrations/
+    file: integrations.md
+    status: success
+    images_saved: 0
+  - url: https://mistle.dev/integrations/github-enterprise-server/
+    route: /integrations/github-enterprise-server/
+    file: integrations/github-enterprise-server.md
+    status: success
+    images_saved: 0
+  - url: https://mistle.dev/integrations/agentmail/
+    route: /integrations/agentmail/
+    file: integrations/agentmail.md
+    status: success
+    images_saved: 0
+  - url: https://mistle.dev/integrations/anthropic/
+    route: /integrations/anthropic/
+    file: integrations/anthropic.md
+    status: success
+    images_saved: 0
+  - url: https://mistle.dev/integrations/aws/
+    route: /integrations/aws/
+    file: integrations/aws.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://mistle.dev/social-logos/github.svg
+    file: 01_github.svg
+  - url: https://mistle.dev/integration-logos/github.svg
+    file: 02_github.svg
+  - url: https://mistle.dev/integration-logos/github.svg
+    file: 03_github.svg
+  - url: https://mistle.dev/integration-logos/github.svg
+    file: 04_github.svg
+  - url: https://mistle.dev/social-logos/github.svg
+    file: 05_github.svg
+  - url: https://mistle.dev/social-logos/github.svg
+    file: 06_github.svg
+  - url: https://mistle.dev/social-logos/github.svg
+    file: 07_github.svg
+  - url: https://mistle.dev/social-logos/github.svg
+    file: 08_github.svg

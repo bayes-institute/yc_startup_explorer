@@ -1,0 +1,44 @@
+slug: paasa
+name: Paasa
+website: https://paasa.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 1
+skipped: null
+error: null
+pages:
+  - url: https://paasa.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://paasa.com/pricing
+    status: failed
+    error: |-
+      page.evaluate: TypeError: Cannot read properties of undefined (reading 'trim')
+          at eval (eval at 
+  - url: https://paasa.com/blog/how-to-invest-in-gold-etfs-from-india
+    route: /blog/how-to-invest-in-gold-etfs-from-india
+    file: blog/how-to-invest-in-gold-etfs-from-india.md
+    status: success
+    images_saved: 0
+  - url: https://paasa.com/blog/how-to-invest-in-silver-etfs-from-india
+    route: /blog/how-to-invest-in-silver-etfs-from-india
+    file: blog/how-to-invest-in-silver-etfs-from-india.md
+    status: success
+    images_saved: 0
+  - url: https://paasa.com/blog/how-to-invest-in-platinum-etfs-from-india
+    route: /blog/how-to-invest-in-platinum-etfs-from-india
+    file: blog/how-to-invest-in-platinum-etfs-from-india.md
+    status: success
+    images_saved: 0
+  - url: https://paasa.com/blog/how-to-invest-in-palladium-etfs-from-india
+    route: /blog/how-to-invest-in-palladium-etfs-from-india
+    file: blog/how-to-invest-in-palladium-etfs-from-india.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://paasa.com/customers/anomitra.jpeg
+    file: 01_anomitra.jpeg

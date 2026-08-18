@@ -1,0 +1,281 @@
+[
+  {
+    "slug": "abel-police",
+    "l1": "Public Safety & Criminal Justice",
+    "l2": "Law Enforcement AI & Situational Awareness",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Abel automates police body camera footage into completed reports, directly reducing officer paperwork burden. Clearly fits law enforcement workflow automation and situational awareness."
+  },
+  {
+    "slug": "aice",
+    "l1": "Defense & National Security",
+    "l2": "Autonomous Weapons & Uncrewed Platforms",
+    "l3": null,
+    "confidence": 0.98,
+    "adjacent": null,
+    "rationale": "Submarine swarms for naval defense operations. Explicitly autonomous underwater defense platforms designed for DoD procurement under ITAR/defense acquisition."
+  },
+  {
+    "slug": "albacore-inc",
+    "l1": "Defense & National Security",
+    "l2": "Autonomous Weapons & Uncrewed Platforms",
+    "l3": null,
+    "confidence": 0.98,
+    "adjacent": null,
+    "rationale": "Mass-producible long-range drone submarines for military operations in autonomous warfare context. Perfect fit for uncrewed platforms segment."
+  },
+  {
+    "slug": "anniecannons",
+    "l1": "Access, Rights & Civil Society",
+    "l2": "Civil Society & Social Empowerment",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "501(c)3 nonprofit training trafficking survivors in programming for economic empowerment. Core mission is individual recovery from systemic harm, not government operations."
+  },
+  {
+    "slug": "apolloshield",
+    "l1": "Defense & National Security",
+    "l2": "Threat Detection & Counter-UAS",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Israeli-developed drone detection and blocking system serving 25+ countries including DoD. Classic counter-UAS platform sold through defense channels."
+  },
+  {
+    "slug": "bonfire",
+    "l1": "Civilian Government Administration & Operations",
+    "l2": "Procurement & Government Market Access",
+    "l3": null,
+    "confidence": 0.96,
+    "adjacent": null,
+    "rationale": "RFP and competitive bidding platform for government procurement teams. Directly streamlines municipal and federal procurement workflows—textbook government administration tool."
+  },
+  {
+    "slug": "democracyos",
+    "l1": "Democratic Participation & Civic Engagement",
+    "l2": "Democratic Infrastructure",
+    "l3": null,
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "Open-source platform for legislative deliberation and participatory policy-making. Core democratic process infrastructure, not government operations."
+  },
+  {
+    "slug": "elucd",
+    "l1": "Democratic Participation & Civic Engagement",
+    "l2": "Citizen Sentiment & Feedback",
+    "l3": null,
+    "confidence": 0.94,
+    "adjacent": null,
+    "rationale": "Real-time polling and feedback systems measuring citizen perception of government services. Purpose-built for continuous civic sentiment measurement."
+  },
+  {
+    "slug": "govguard",
+    "l1": "Civilian Government Administration & Operations",
+    "l2": "Workflow Automation & Records Compliance",
+    "l3": null,
+    "confidence": 0.96,
+    "adjacent": null,
+    "rationale": "AI agents automating FOIA request processing and government records management. Directly automates government compliance workflows and administrative processes."
+  },
+  {
+    "slug": "govly",
+    "l1": "Civilian Government Administration & Operations",
+    "l2": "Procurement & Government Market Access",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": "Civilian Government Administration & Operations > Workflow Automation & Records Compliance",
+    "rationale": "Centralized marketplace for government contracting opportunities helping contractors discover and pursue deals. Hybrid of procurement access and contractor-side workflow; best fit is procurement access."
+  },
+  {
+    "slug": "govpredict",
+    "l1": "Civilian Government Administration & Operations",
+    "l2": "Government Intelligence & Decision Support",
+    "l3": null,
+    "confidence": 0.89,
+    "adjacent": null,
+    "rationale": "System of record tracking legislation, regulations, and organizational signals for government affairs decision-making. Fits intelligence and decision support for internal government operations."
+  },
+  {
+    "slug": "guardian-rf",
+    "l1": "Defense & National Security",
+    "l2": "Threat Detection & Counter-UAS",
+    "l3": null,
+    "confidence": 0.98,
+    "adjacent": null,
+    "rationale": "RF-based drone detection for DoD and DHS. Explicitly designed for defense acquisition; classic counter-UAS problem solved through RF sensing."
+  },
+  {
+    "slug": "heo-robotics",
+    "l1": "Defense & National Security",
+    "l2": "Domain Awareness & Reconnaissance",
+    "l3": null,
+    "confidence": 0.94,
+    "adjacent": null,
+    "rationale": "Space-based satellite monitoring for governments and defense agencies. Extends human perception for domain awareness—fits reconnaissance and space monitoring mandate."
+  },
+  {
+    "slug": "impactive",
+    "l1": "Democratic Participation & Civic Engagement",
+    "l2": "Campaign Technology & Organizing",
+    "l3": null,
+    "confidence": 0.94,
+    "adjacent": null,
+    "rationale": "Distributed organizing platform for political campaigns and voter mobilization. Pure campaign technology operating in electoral and advocacy space."
+  },
+  {
+    "slug": "inkling",
+    "l1": "Civilian Government Administration & Operations",
+    "l2": "Government Intelligence & Decision Support",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": "Civilian Government Administration & Operations > Workflow Automation & Records Compliance",
+    "rationale": "Collective intelligence platform for improved forecasting and decision-making. While serving government agencies, product is generic; confidence lower due to broad applicability."
+  },
+  {
+    "slug": "just-appraised",
+    "l1": "Civilian Government Administration & Operations",
+    "l2": "Domain-Specific Local Government Software",
+    "l3": null,
+    "confidence": 0.97,
+    "adjacent": null,
+    "rationale": "Vertical SaaS purpose-built for local government tax assessors. Directly automates municipal tax workflows—archetypal local government vertical software."
+  },
+  {
+    "slug": "kodex",
+    "l1": "Civilian Government Administration & Operations",
+    "l2": "Workflow Automation & Records Compliance",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "Subpoena response management for private companies receiving government legal demands. Serves private sector responding to government workflows; confidence moderate due to client-side focus."
+  },
+  {
+    "slug": "milliray",
+    "l1": "Defense & National Security",
+    "l2": "Threat Detection & Counter-UAS",
+    "l3": null,
+    "confidence": 0.97,
+    "adjacent": null,
+    "rationale": "High-frequency radar for small drone detection at critical infrastructure and defense positions. Solves counter-UAS problem through hardware-software radar systems."
+  },
+  {
+    "slug": "onebrief",
+    "l1": "Defense & National Security",
+    "l2": "Military Operations Software",
+    "l3": null,
+    "confidence": 0.96,
+    "adjacent": null,
+    "rationale": "Collaborative military planning and headquarters workflow software. Explicitly designed for multi-stakeholder military operations planning and synchronization."
+  },
+  {
+    "slug": "perseus-defense",
+    "l1": "Defense & National Security",
+    "l2": "Threat Detection & Counter-UAS",
+    "l3": null,
+    "confidence": 0.97,
+    "adjacent": null,
+    "rationale": "Mass-manufactured kinetic counter-UAS platform for DoD and DHS. Self-guided missile system addressing asymmetric drone threats—core counter-UAS hardware-software solution."
+  },
+  {
+    "slug": "pigeonly",
+    "l1": "Access, Rights & Civil Society",
+    "l2": "Individual Access to Government Systems",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Platform helping families communicate with incarcerated loved ones at reduced cost. Primary beneficiary is the individual; enables access to government-operated correction systems."
+  },
+  {
+    "slug": "protent",
+    "l1": "Public Safety & Criminal Justice",
+    "l2": "Law Enforcement AI & Situational Awareness",
+    "l3": null,
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "Real-time video intelligence detecting escalation patterns for law enforcement and security teams. AI tool for reducing incident escalation and giving security teams tactical awareness."
+  },
+  {
+    "slug": "raspire",
+    "l1": "Civilian Government Administration & Operations",
+    "l2": "Government Digital Infrastructure & Security",
+    "l3": null,
+    "confidence": 0.68,
+    "adjacent": null,
+    "rationale": "Runtime security monitoring for applications against fraud and API abuse. Foundational security infrastructure; confidence moderate as product is horizontal security tool."
+  },
+  {
+    "slug": "ravn",
+    "l1": "Defense & National Security",
+    "l2": "Domain Awareness & Reconnaissance",
+    "l3": null,
+    "confidence": 0.91,
+    "adjacent": null,
+    "rationale": "Heads-up display for soldiers providing visual feeds from external sensors and drones. Extends soldier perception and situational awareness in tactical operations."
+  },
+  {
+    "slug": "recidiviz",
+    "l1": "Public Safety & Criminal Justice",
+    "l2": "Criminal Justice Reform & Data",
+    "l3": null,
+    "confidence": 0.96,
+    "adjacent": null,
+    "rationale": "Nonprofit open-source data platform improving criminal justice outcomes. Core mission is systemic fairness and transparency; primary beneficiary is justice-impacted individuals."
+  },
+  {
+    "slug": "seneca-systems",
+    "l1": "Civilian Government Administration & Operations",
+    "l2": "Domain-Specific Local Government Software",
+    "l3": null,
+    "confidence": 0.96,
+    "adjacent": null,
+    "rationale": "Constituent management and service request software for local government. Vertical SaaS automating municipal constituent relationship and service workflows."
+  },
+  {
+    "slug": "simplecitizen",
+    "l1": "Access, Rights & Civil Society",
+    "l2": "Individual Access to Government Systems",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Self-help tool reducing cost and friction for citizenship application process. Primary beneficiary is individual applicant; enables affordable access to bureaucratic government process."
+  },
+  {
+    "slug": "spruceid",
+    "l1": "Civilian Government Administration & Operations",
+    "l2": "Government Digital Infrastructure & Security",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Access, Rights & Civil Society > Individual Access to Government Systems",
+    "rationale": "Digital credential wallets for governments and enterprises. Foundational infrastructure enabling verifiable identity; can serve government issuance or citizen-side access."
+  },
+  {
+    "slug": "tenet-industries",
+    "l1": "Defense & National Security",
+    "l2": "Autonomous Weapons & Uncrewed Platforms",
+    "l3": null,
+    "confidence": 0.97,
+    "adjacent": null,
+    "rationale": "Low-cost mass-producible attack drones and defense systems. Explicit focus on scalable autonomous weapons for defense categories—archetypal uncrewed platforms company."
+  },
+  {
+    "slug": "tolemi",
+    "l1": "Civilian Government Administration & Operations",
+    "l2": "Domain-Specific Local Government Software",
+    "l3": null,
+    "confidence": 0.89,
+    "adjacent": null,
+    "rationale": "Housing data integration and insights platform for state/local governments. Vertical SaaS for municipal housing policy; fits local government software segment."
+  },
+  {
+    "slug": "votingworks",
+    "l1": "Democratic Participation & Civic Engagement",
+    "l2": "Democratic Infrastructure",
+    "l3": null,
+    "confidence": 0.97,
+    "adjacent": null,
+    "rationale": "Nonprofit building open-source voting machines for US elections. Core democratic process infrastructure and election administration—foundational democratic infrastructure."
+  }
+]

@@ -1,0 +1,59 @@
+slug: camber-2
+name: Camber
+website: https://www.camber.health/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.camber.health/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.camber.health/platform
+    route: /platform
+    file: platform.md
+    status: success
+    images_saved: 0
+  - url: https://www.camber.health/solutions
+    route: /solutions
+    file: solutions.md
+    status: success
+    images_saved: 0
+  - url: https://www.camber.health/customers
+    status: failed
+    error: "page.goto: Timeout 22000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.camber.health/cust"
+  - url: https://www.camber.health/solutions/by-stage/large-group-practices
+    route: /solutions/by-stage/large-group-practices
+    file: solutions/by-stage/large-group-practices.md
+    status: success
+    images_saved: 0
+  - url: https://www.camber.health/customers/stories/intercare
+    route: /customers/stories/intercare
+    file: customers/stories/intercare.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.camber.health/images/7bcb69600be616a5917f6e109768c7fd01632cac.png
+    file: 01_7bcb69600be616a5917f6e109768c7fd0163.png
+  - url: https://www.camber.health/images/7bcb69600be616a5917f6e109768c7fd01632cac.png
+    file: 02_7bcb69600be616a5917f6e109768c7fd0163.png
+  - url: https://www.camber.health/images/2c567649f5f538fbd34d21e4f19971e71f2b7f15.png
+    file: 03_2c567649f5f538fbd34d21e4f19971e71f2b.png
+  - url: https://www.camber.health/images/7e427b54127c3ef1605cb24e14c2deef7cbb6286.png
+    file: 04_7e427b54127c3ef1605cb24e14c2deef7cbb.png
+  - url: >-
+      https://rwqqrnsxhishecvdnalx.supabase.co/storage/v1/render/image/public/assets/8c14c2ae-b41e-4c31-8afb-9c947abb4801/68743fe7-a7b0-4bec-8484-e999bd2df816.png?resize=contain
+    file: 05_68743fe7-a7b0-4bec-8484-e999bd2df816.png
+  - url: >-
+      https://rwqqrnsxhishecvdnalx.supabase.co/storage/v1/render/image/public/assets/8c14c2ae-b41e-4c31-8afb-9c947abb4801/e0b1a1ec-7f04-4f29-9598-da3351d5334b.png?resize=contain
+    file: 06_e0b1a1ec-7f04-4f29-9598-da3351d5334b.png
+  - url: https://www.camber.health/images/e245813292f11c7ca426d92b9e86c6f85dba3053.png
+    file: 07_e245813292f11c7ca426d92b9e86c6f85dba.png
+  - url: >-
+      https://rwqqrnsxhishecvdnalx.supabase.co/storage/v1/object/public/assets/8c14c2ae-b41e-4c31-8afb-9c947abb4801/98de86cf-fd52-4d66-8042-7dbb9a27db40.svg
+    file: 08_98de86cf-fd52-4d66-8042-7dbb9a27db40.svg

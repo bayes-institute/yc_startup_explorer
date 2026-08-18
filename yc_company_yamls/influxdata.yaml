@@ -1,0 +1,61 @@
+slug: influxdata
+name: InfluxData
+url: https://www.ycombinator.com/companies/influxdata
+tagline: The platform for building and operating time series applications.
+description: InfluxData, the creators of InfluxDB, delivers a modern Open Source Platform built from the ground up for analyzing metrics and events (time series data) for DevOps and IoT applications. Whether the data comes from humans, sensors, or machines, InfluxData empowers developers to build next-generation monitoring, analytics, and IoT applications faster, easier, and to scale delivering real business value quickly. Based in San Francisco, InfluxData customers include Autodesk, Cisco, eBay, and Coupa. Visit https://www.influxdata.com.
+batch: W13
+batch_name: Winter 2013
+status: Active
+year_founded: 2012
+team_size: 210
+location: New York City, NY
+city: New York City
+country: US
+industries:
+  - Analytics
+  - Open Source
+  - Time Series
+  - Databases
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: Databases, Storage & Data Engineering Infrastructure
+    confidence: 0.92
+    rationale: InfluxData created InfluxDB, a purpose-built time-series database for metrics and events used by DevOps and IoT developers. Time-series databases are a canonical example of data infrastructure bought by backend engineers.
+tags: null
+links:
+  website: https://influxdata.com
+  linkedin: https://www.linkedin.com/company/influxdb
+  twitter: https://twitter.com/InfluxDB?ref_src=twsrc%5Egoogle%7Ctwcamp%5Eserp%7Ctwgr%5Eauthor
+  facebook: https://www.facebook.com/influxdb/
+  crunchbase: https://www.crunchbase.com/organization/influxdb
+  github: https://github.com/influxdata
+founders:
+  - name: Paul Dix
+    role: Founder/CTO
+    bio: Co-founder and CTO of InfluxData, the company behind InfluxDB, an open source time series database. Creator of NYC Machine Learning Meetup, author of Service Oriented Design with Ruby, and series editor of Addison Wesley's Data & Analytics book and video series.
+    twitter: https://twitter.com/pauldix
+    linkedin: https://www.linkedin.com/in/pauldix/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/08f7956ada5049ce69ab9169b75f8e3c0efe4f24.jpg
+news:
+  - title: InfluxData lands $51M to grow its time series database offerings • TechCrunch
+    url: https://techcrunch.com/2023/02/13/influxdata-lands-51m-to-grow-its-time-series-database-offerings
+    date: Feb 13, 2023
+  - title: InfluxDB IOx update adds SQL capabilities, real-time data functions - SiliconANGLE
+    url: https://siliconangle.com/2023/01/13/influxdb-iox-update-adds-sql-capabilities-real-time-data-functions-reinvent/
+    date: Jan 13, 2023
+  - title: Built-for-purpose databases tackle new-era enterprise challenges | VentureBeat
+    url: https://venturebeat.com/data-infrastructure/built-for-purpose-databases-tackle-new-era-enterprise-challenges/
+    date: Nov 28, 2022
+  - title: InfluxData raises $60 million for time-series database software | VentureBeat
+    url: https://venturebeat.com/business/influxdata-raises-60-million-for-time-series-database-software/
+    date: Feb 13, 2019
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 490
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/52f8bfabfa73534a4e180ab67b04914310f2a95e.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

@@ -1,0 +1,58 @@
+slug: evoly
+name: Evoly
+website: https://www.evolyenergy.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.evolyenergy.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 2
+  - url: https://www.evolyenergy.com/en/energy#features
+    route: /en/energy
+    file: en/energy.md
+    status: success
+    images_saved: 3
+  - url: https://www.evolyenergy.com/en/waste#features
+    route: /en/waste
+    file: en/waste.md
+    status: success
+    images_saved: 3
+  - url: https://www.evolyenergy.com/en/blog
+    route: /en/blog
+    file: en/blog.md
+    status: success
+    images_saved: 0
+  - url: https://metering.evolyenergy.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://app.evolyenergy.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.evolyenergy.com/_next/static/media/evoly.d4a0b820.png
+    file: 01_evoly_d4a0b820.png
+  - url: https://www.evolyenergy.com/_next/static/media/evoly.d4a0b820.png
+    file: 02_evoly_d4a0b820.png
+  - url: https://www.evolyenergy.com/_next/static/media/background-faqs.55d2e36a.jpg
+    file: 03_background-faqs_55d2e36a.jpg
+  - url: https://www.evolyenergy.com/_next/static/media/background-features.3993b32a.webp
+    file: 04_background-features_3993b32a.webp
+  - url: https://www.evolyenergy.com/_next/static/media/background-features.3993b32a.webp
+    file: 05_background-features_3993b32a.webp
+  - url: https://www.evolyenergy.com/_next/static/media/background-features.3993b32a.webp
+    file: 06_background-features_3993b32a.webp
+  - url: https://www.evolyenergy.com/_next/static/media/background-features.3993b32a.webp
+    file: 07_background-features_3993b32a.webp
+  - url: https://www.evolyenergy.com/_next/static/media/background-faqs.55d2e36a.jpg
+    file: 08_background-faqs_55d2e36a.jpg

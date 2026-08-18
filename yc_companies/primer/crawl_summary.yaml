@@ -1,0 +1,27 @@
+slug: primer
+name: Primer
+website: https://www.startprimer.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 0
+images_downloaded: 5
+skipped: null
+error: null
+pages:
+  - url: https://www.startprimer.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 5
+images:
+  - url: https://www.startprimer.com/companies/figma.png
+    file: 01_figma.png
+  - url: https://www.startprimer.com/companies/relaw.png
+    file: 02_relaw.png
+  - url: https://www.startprimer.com/companies/lovable.png
+    file: 03_lovable.png
+  - url: https://www.startprimer.com/companies/polymarket.png
+    file: 04_polymarket.png
+  - url: https://www.startprimer.com/companies/gamma.png
+    file: 05_gamma.png

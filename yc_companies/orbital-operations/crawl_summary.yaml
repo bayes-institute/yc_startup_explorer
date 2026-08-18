@@ -1,0 +1,58 @@
+slug: orbital-operations
+name: Orbital Operations
+website: https://www.orbitalops.tech/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.orbitalops.tech/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.orbitalops.tech/why-liquid-hydrogen/
+    route: /why-liquid-hydrogen/
+    file: why-liquid-hydrogen.md
+    status: success
+    images_saved: 0
+  - url: https://www.orbitalops.tech/technology/
+    route: /technology/
+    file: technology.md
+    status: success
+    images_saved: 0
+  - url: https://www.orbitalops.tech/company/
+    route: /company/
+    file: company.md
+    status: success
+    images_saved: 0
+  - url: https://www.orbitalops.tech/newsroom/
+    route: /newsroom/
+    file: newsroom.md
+    status: success
+    images_saved: 0
+  - url: https://www.orbitalops.tech/why-space-needs-defending/
+    route: /why-space-needs-defending/
+    file: why-space-needs-defending.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.orbitalops.tech/wp-content/uploads/2025/08/Untitled-design-13.png
+    file: 01_Untitled-design-13.png
+  - url: https://www.orbitalops.tech/wp-content/uploads/2025/07/hydrogen.jpg
+    file: 02_hydrogen.jpg
+  - url: https://www.orbitalops.tech/wp-content/uploads/2025/07/orbital-blog3-thumbnail.jpg
+    file: 03_orbital-blog3-thumbnail.jpg
+  - url: https://www.orbitalops.tech/wp-content/uploads/2025/07/Harpoon-Logo.svg
+    file: 04_Harpoon-Logo.svg
+  - url: https://www.orbitalops.tech/wp-content/uploads/2025/07/Harpoon-Logo.svg
+    file: 05_Harpoon-Logo.svg
+  - url: https://www.orbitalops.tech/wp-content/uploads/2025/07/orbital-footer.svg
+    file: 06_orbital-footer.svg
+  - url: https://www.orbitalops.tech/wp-content/uploads/2025/07/nasa-logo.svg
+    file: 07_nasa-logo.svg
+  - url: https://www.orbitalops.tech/wp-content/uploads/2025/07/nasa-logo.svg
+    file: 08_nasa-logo.svg

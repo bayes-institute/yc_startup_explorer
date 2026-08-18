@@ -1,0 +1,172 @@
+{
+  "industry": "Real Estate & Construction",
+  "slug": "real_estate_and_construction",
+  "company_count": 84,
+  "depth": "L1/L2",
+  "primary_axis": "Value chain stage within the built environment — separating companies that create physical assets (Construction Technology) from those that transfer ownership or tenancy (Transaction & Marketplace), manage operating assets (Property Operations & Management), or finance and derive intelligence from real estate (Finance, Investment & Data).",
+  "candidate_axes": [
+    {
+      "axis": "Value chain stage (chosen)",
+      "structure": "Construction Technology → Real Estate Transaction & Marketplace → Property Operations & Management → Real Estate Finance, Investment & Data",
+      "why_works": "Maps directly to buyer identity, regulatory environment, and data moat: contractors and developers buy construction tools; buyers, tenants, and agents use transaction platforms; landlords and operators use management software; investors and analysts use finance and data products. These four buyer groups do not cross-shop, making the axis a genuine competitive boundary.",
+      "why_fails": "Some companies (Culdesac, Kanda, ZeroDown) operate across two stages simultaneously, requiring a best-home rule and explicit acknowledgment of adjacency."
+    },
+    {
+      "axis": "B2B vs. B2C buyer",
+      "structure": "B2B (contractors, developers, investors) vs. B2C (homebuyers, renters, homeowners)",
+      "why_works": "Captures distribution channel differences; B2C companies face higher CAC and lower LTV while B2B companies rely on enterprise or SMB sales cycles with longer retention.",
+      "why_fails": "The vast majority of companies in this corpus are B2B, making the axis too coarse to be useful — a B2B construction project management tool (Vobi) and a B2B investment platform (Cash Flow Portal) share the B2B label but compete in entirely different markets with different regulatory regimes, buyers, and unit economics."
+    },
+    {
+      "axis": "Property type (residential vs. commercial vs. mixed)",
+      "structure": "Residential → Commercial → Mixed-use / Industrial",
+      "why_works": "Captures regulatory differences (residential landlord-tenant law vs. commercial lease law) and buyer sophistication differences (institutional vs. individual).",
+      "why_fails": "Most construction software, finance, and operations tools serve both property types. The axis only meaningfully differentiates within the transaction sub-market, making it a secondary rather than primary axis."
+    },
+    {
+      "axis": "Technology approach (marketplace vs. SaaS vs. hardware vs. fintech vs. direct operator)",
+      "structure": "Marketplace → SaaS → Hardware/IoT → Fintech → Direct developer/operator",
+      "why_works": "Explains business model and unit economics — marketplaces require liquidity, SaaS requires retention, hardware requires distribution, fintech requires credit-risk infrastructure, and operators require execution capability.",
+      "why_fails": "Products using the same technology approach (SaaS) compete in entirely different markets: Vobi (construction PM) and Cash Flow Portal (real estate investment management) are both SaaS but do not compete. Technology approach is a product attribute, not a market boundary."
+    },
+    {
+      "axis": "Geography (North America vs. LATAM vs. SEA/India vs. Europe)",
+      "structure": "US/Canada → Latin America → South/Southeast Asia → Europe",
+      "why_works": "Emerging market companies (Materee Indonesia, Oico Brazil, HippoBuild Colombia, Homebase Vietnam, Express Building Philippines/Indonesia) face different infrastructure, digitization baselines, and regulatory landscapes than US counterparts.",
+      "why_fails": "Geography is a go-to-market dimension, not a structural one. A construction project management tool in Brazil (Vobi) competes with the same category as one in the US — the market mechanics are identical even if the distribution is local."
+    }
+  ],
+  "taxonomy": [
+    {
+      "l1": "Construction Technology",
+      "definition": "Software, hardware, marketplaces, and services that serve the process of designing, building, and physically delivering real estate assets. Primary buyers are general contractors, subcontractors, architects, structural engineers, and real estate developers.",
+      "boundary_in": "Tools used before or during physical construction: design and engineering automation, project planning software, field operations platforms, materials and equipment procurement, construction-stage finance, and companies that directly build structures using technology-enabled processes.",
+      "boundary_out": "Tools for transacting, managing, or financing already-built assets; property management, rental platforms, and investment management for completed properties. Home-improvement services to end consumers (post-delivery) belong in Property Operations.",
+      "children": [
+        {
+          "l2": "Design & Engineering Tools",
+          "definition": "Software that automates or augments the work of architects, structural engineers, and construction planners — from AI-powered design validation and structural analysis to underground utility mapping and construction digital twins. Primary buyers are architecture firms, engineering consultants, and construction owners commissioning complex builds. Fuzzy boundary: construction productivity platforms like PlanGrid span design documentation and field operations; placed here because the primary data artifact is the blueprint/plan rather than the field workflow."
+        },
+        {
+          "l2": "Project Management & Workforce Operations",
+          "definition": "Platforms managing on-site coordination, production scheduling, payroll, compliance, and back-office workflows for active construction projects. Primary buyers are general contractors, specialty contractors, and construction project owners running multi-trade projects. Includes construction payroll platforms with embedded compliance (Trayd) because the buyer and workflow are identical to project management."
+        },
+        {
+          "l2": "Materials, Equipment & Supply Chain",
+          "definition": "B2B marketplaces and digital procurement platforms for sourcing construction materials, renting heavy equipment, matching subcontractors, and automating supplier accounts receivable. Primary buyers are contractors, developers, and material distributors. Differentiated from home-improvement materials retail (Material Depot) by B2B buyer and construction-project context."
+        },
+        {
+          "l2": "Construction Finance & Payments",
+          "definition": "Financial infrastructure specific to the construction cycle: construction loan document management, contractor working capital and cash-flow solutions, contractor-offered point-of-sale financing to homeowners, and development-stage housing finance. Differentiated from Real Estate Finance by stage — these products serve active construction execution rather than portfolio investment."
+        },
+        {
+          "l2": "Physical Construction & Delivery",
+          "definition": "Companies that directly design, manufacture, or build physical structures using technology-enabled or automated processes — robotic construction, factory-built modular homes, tech-enabled contractor services (painting, heat-pump installation), and mission-driven housing developers. These are operators and developers who use technology as a competitive weapon, not software vendors. Includes one extreme edge case (GRU Space — lunar construction) placed here by default."
+        }
+      ]
+    },
+    {
+      "l1": "Real Estate Transaction & Marketplace",
+      "definition": "Platforms and services that facilitate the discovery, search, listing, and transacting of real estate — buying, selling, and renting. Primary buyers are homebuyers, sellers, renters, landlords, real estate agents, brokers, and developers seeking to sell or lease units.",
+      "boundary_in": "Products whose core workflow is matching property supply with buyer/tenant demand and facilitating the transaction or lease: search portals, listing syndication platforms, iBuyers, agent CRMs, and leasing automation tools.",
+      "boundary_out": "Post-transaction operations (property management, co-living, maintenance); financing products where the primary product is capital rather than discovery; data platforms that provide inputs to decisions rather than the transaction mechanism itself.",
+      "children": [
+        {
+          "l2": "Residential Purchase & Sales",
+          "definition": "Platforms supporting the end-to-end home purchase process: search, property valuation, home inspection, instant-offer (iBuyer) models, and agent-mediated buying facilitation. Primary buyers are individual homebuyers, sellers, and their agents in single-family and owner-occupied residential markets."
+        },
+        {
+          "l2": "Rental Discovery & Leasing",
+          "definition": "Platforms connecting landlords and property managers with prospective tenants, automating multi-channel listing syndication, pre-qualifying applicants, and executing digital leases. Covers student housing, urban apartments, and corporate rentals where the primary product is filling vacancy efficiently."
+        },
+        {
+          "l2": "Commercial Real Estate",
+          "definition": "Platforms for searching, transacting, and accessing ownership and availability data for commercial properties — office space, hotel assets, retail, and commercial buildings. Primary buyers are corporate occupiers, commercial brokers, hotel operators, and commercial property owners."
+        },
+        {
+          "l2": "Agent & Developer Enablement",
+          "definition": "Software giving real estate agents, brokerages, and developers CRM, digital listing management, automated valuation, and sales-pipeline tools — the operating-system layer for real estate sales professionals. Differentiated from listing platforms by being primarily sold to agents rather than accessed by buyers."
+        }
+      ]
+    },
+    {
+      "l1": "Property Operations & Management",
+      "definition": "Tools and services for operating, maintaining, and managing real estate assets after acquisition or delivery. Primary buyers are landlords, property managers, HOA administrators, hospitality operators, and residents seeking managed or improved living environments.",
+      "boundary_in": "Anything addressing ongoing operations of a built and occupied asset: tenant management, rent collection, HOA administration, property-tax compliance, insurance management for portfolios, home-maintenance and improvement services, managed housing concepts, and smart-building hardware.",
+      "boundary_out": "The initial transaction (buying or renting) and the initial construction; investment portfolio analysis and capital allocation; construction-phase tools even if used in renovation contexts.",
+      "children": [
+        {
+          "l2": "Property Management & Compliance",
+          "definition": "Software platforms helping landlords, property managers, HOA operators, and hospitality managers with tenant relations, rent collection, tax compliance, insurance portfolio management, and financial operations across a property portfolio. Buyers manage portfolios of units and need systematic, recurring workflows."
+        },
+        {
+          "l2": "Managed Housing & Co-living",
+          "definition": "Operators and platforms that provide furnished, managed, or community-oriented residential living directly to tenants — bundling accommodation with services and eliminating traditional landlord-tenant friction. These companies own the resident relationship and curate the product, competing with traditional landlords rather than software incumbents."
+        },
+        {
+          "l2": "Home Services & Improvement",
+          "definition": "Platforms and tech-enabled service companies connecting homeowners with skilled trades for maintenance, renovation, and home upgrades — or delivering such services directly. Covers roofing, painting, HVAC, cleaning, and consumer-facing materials retail for the residential repair-and-improve market. Differentiated from construction by serving individual homeowners (not project owners) on discrete, post-occupancy jobs."
+        },
+        {
+          "l2": "Smart Building & Access Technology",
+          "definition": "Hardware and embedded software enabling connected access control, smart lighting, video security, and IoT management for residential and multifamily buildings. The physical-digital infrastructure layer operating continuously inside the built environment after delivery."
+        }
+      ]
+    },
+    {
+      "l1": "Real Estate Finance, Investment & Data",
+      "definition": "Financial products, investment platforms, and data infrastructure that capitalize real estate transactions, manage investor portfolios, provide alternative pathways to homeownership, and supply property intelligence to professional market participants as a standalone product.",
+      "boundary_in": "Platforms managing investor capital in real estate, providing non-traditional financing for buyers or developers (where the primary product is the capital structure, not the home search), and aggregating property data sold as a standalone intelligence product to investors, brokers, or operators.",
+      "boundary_out": "Construction-stage finance (Rabbet, GoBuild, Express Building, Kanda — sits inside Construction Technology); transaction platforms that embed financing as a secondary feature; operating software where finance is incidental to workflow.",
+      "children": [
+        {
+          "l2": "Investment Management & Syndication",
+          "definition": "Platforms for real estate syndicators and investment managers to raise capital, manage investor relations, generate distributions and reports, and source and underwrite investment opportunities using proprietary data and algorithms. Primary buyers are GPs, real estate syndicators, and private equity firms."
+        },
+        {
+          "l2": "Alternative Buyer Financing",
+          "definition": "Non-traditional financing products giving buyers pathways to homeownership — rent-to-own structures, deferred down payments, and alternative mortgage solutions — especially in markets where conventional mortgages are inaccessible or prohibitively expensive. The primary product differentiation is the capital structure, not the property-search experience."
+        },
+        {
+          "l2": "Property Data & Market Intelligence",
+          "definition": "Data aggregators and intelligence platforms that collect, structure, and sell property records, ownership data, rental comps, zoning, and market analytics to professional real estate decision-makers. Data is the product rather than a feature powering a transaction or management workflow."
+        }
+      ]
+    }
+  ],
+  "company_assignments": {
+    "Construction Technology > Design & Engineering Tools": ["avoice", "tangobuilder", "subvysion", "terminal-use", "plangrid"],
+    "Construction Technology > Project Management & Workforce Operations": ["bulldozair", "vernox", "vobi", "hippobuild", "trayd", "start-closing"],
+    "Construction Technology > Materials, Equipment & Supply Chain": ["cocrafter", "oico", "materee", "bolster", "dill", "equipmentshare", "rendalomaq"],
+    "Construction Technology > Construction Finance & Payments": ["rabbet", "gobuild-fka-brick", "express-building", "kanda"],
+    "Construction Technology > Physical Construction & Delivery": ["botbuilt", "green-canopy-node", "pippin-rent-the-backyard", "new-story", "galactic-resource-utilization-space-inc-gru-space", "x3-builders", "craftwork", "electric-air-2", "atmos", "boxouse", "culdesac"],
+    "Real Estate Transaction & Marketplace > Residential Purchase & Sales": ["hutsy", "ivy-homes", "homestead", "trusty", "inspectify"],
+    "Real Estate Transaction & Marketplace > Rental Discovery & Leasing": ["rentobo", "tenant-turner", "rezi", "cribspot", "you-got-listings-inc", "viya", "spaces-life"],
+    "Real Estate Transaction & Marketplace > Commercial Real Estate": ["42floors", "propreturns"],
+    "Real Estate Transaction & Marketplace > Agent & Developer Enablement": ["pulppo", "smart-alto", "sakneen"],
+    "Property Operations & Management > Property Management & Compliance": ["castle", "aldara", "taxproper", "homeflow", "topkey"],
+    "Property Operations & Management > Managed Housing & Co-living": ["starcity", "zeus", "ziffyhomes", "union-apartment"],
+    "Property Operations & Management > Home Services & Improvement": ["hogaru", "techmate", "homebreeze", "remi", "roofr", "buildzoom", "onsite-pro", "outfit", "aalo", "material-depot"],
+    "Property Operations & Management > Smart Building & Access Technology": ["deako", "doorport", "munily", "kuna-systems"],
+    "Real Estate Finance, Investment & Data > Investment Management & Syndication": ["cash-flow-portal", "quantierra"],
+    "Real Estate Finance, Investment & Data > Alternative Buyer Financing": ["homebase", "zerodown"],
+    "Real Estate Finance, Investment & Data > Property Data & Market Intelligence": ["travo", "movity", "bystreet"],
+    "Corpus Anomalies (misclassified in industry)": ["driver", "repacket", "stealth-worker", "claimspotting"]
+  },
+  "crowded_areas": [
+    "Construction Technology > Project Management & Workforce Operations — multiple SMB-focused platforms (Vobi, HippoBuild, Bulldozair, Vernox, Trayd) solving the same fragmented job-site coordination and back-office problem, largely differentiated by geography",
+    "Construction Technology > Materials, Equipment & Supply Chain — B2B procurement marketplaces (CoCrafter, Oico, Materee, Bolster) competing on the same thesis of digitizing contractor sourcing with minimal differentiation beyond country",
+    "Construction Technology > Physical Construction & Delivery — multiple robotic and modular housing approaches (BotBuilt, Green Canopy NODE, Pippin, Atmos, Boxouse) competing on the same factory-built thesis with no clear winner yet",
+    "Real Estate Transaction > Rental Discovery & Leasing — high fragmentation (REZI, Rentobo, Tenant Turner, You Got Listings, Cribspot, Viya) in a market already served by dominant incumbents (Zillow, Apartments.com, CoStar)",
+    "Property Operations > Home Services & Improvement — multiple contractor-homeowner matching platforms (Remi, Roofr, BuildZoom, HomeBreeze, Craftwork) with thin product differentiation and strong incumbent competition"
+  ],
+  "white_spaces": [
+    "Commercial property operations and facilities management software (tenant experience, building maintenance, ESG/sustainability compliance) — underrepresented relative to market size",
+    "Construction quality control, inspection, and defect tracking integrated into the build workflow rather than bolted on post-completion",
+    "Real estate legal, title, and closing automation — few YC companies address the paperwork-intensive closing process despite it being a major friction point",
+    "Carbon and sustainability accounting for real estate portfolios — growing regulatory pressure but near-absent in this corpus",
+    "Real estate data for non-residential asset classes (industrial, logistics, multifamily at institutional scale) — Bystreet and Travo hint at the opportunity; largely uncaptured",
+    "Affordable and workforce housing technology beyond nonprofit models — New Story addresses this philanthropically; market-rate solutions for the missing middle are absent"
+  ],
+  "market_synthesis": "The YC real estate and construction corpus divides sharply into two meta-domains: roughly one-third of companies attacking the fragmented, manual construction industry (project management, materials procurement, equipment, and physical delivery) versus two-thirds digitizing property transactions, operations, and finance. Construction technology is the more technically ambitious cluster — robotic builders, AI-native architectural software, underground utility mapping, and digital twins — while transaction and operations are denser with marketplace and SaaS plays, many addressing digitization gaps in emerging markets across LATAM, India, and Southeast Asia. Financing and property intelligence remain strikingly thin relative to real estate's capital intensity, with fewer than ten companies in dedicated investment management or property-data roles, representing the clearest underserved segment in the corpus. The cohort trajectory reveals a maturing category: early-wave transaction marketplaces (42Floors, PlanGrid, Movity) were acquired by category leaders, mid-wave platforms built operational software for landlords and contractors, and the latest cohorts are pushing into AI-native construction automation and alternative financing — signaling that the next competitive frontier is full-stack physical delivery and data-driven capital allocation."
+}

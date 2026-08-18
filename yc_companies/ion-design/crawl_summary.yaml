@@ -1,0 +1,58 @@
+slug: ion-design
+name: ion design
+website: https://www.ion.design/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.ion.design/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 7
+  - url: https://www.ion.design/features/simulations
+    route: /features/simulations
+    file: features/simulations.md
+    status: success
+    images_saved: 0
+  - url: https://www.ion.design/features/experimentation
+    status: failed
+    error: |-
+      page.evaluate: TypeError: Cannot read properties of undefined (reading 'trim')
+          at eval (eval at 
+  - url: https://www.ion.design/features/version-control
+    route: /features/version-control
+    file: features/version-control.md
+    status: success
+    images_saved: 0
+  - url: https://www.ion.design/case-studies/polynomic
+    route: /case-studies/polynomic
+    file: case-studies/polynomic.md
+    status: success
+    images_saved: 1
+  - url: https://platform.ion.design/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.ion.design/brain.svg
+    file: 01_brain.svg
+  - url: https://www.ion.design/icon.svg
+    file: 02_icon.svg
+  - url: https://www.ion.design/icon.svg
+    file: 03_icon.svg
+  - url: https://www.ion.design/icon.svg
+    file: 04_icon.svg
+  - url: https://www.ion.design/control/marketing.jpg
+    file: 05_marketing.jpg
+  - url: https://www.ion.design/control/design.jpg
+    file: 06_design.jpg
+  - url: https://www.ion.design/control/founders.jpg
+    file: 07_founders.jpg
+  - url: https://www.ion.design/icon.svg
+    file: 08_icon.svg

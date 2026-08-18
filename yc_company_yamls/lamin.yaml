@@ -1,0 +1,61 @@
+slug: lamin
+name: Lamin
+url: https://www.ycombinator.com/companies/lamin
+tagline: Open data lakehouse for biology
+description: "Query, trace, and validate datasets and models at scale. Automate context for agents and humans.\r\n\r\nOne API: lakehouse, lineage, feature store, ontologies, bio-registries & formats."
+batch: S22
+batch_name: Summer 2022
+status: Active
+year_founded: 2022
+team_size: 10
+location: null
+city: null
+country: null
+industries:
+  - Developer Tools
+  - Machine Learning
+  - Biotech
+  - Open Source
+  - Data Engineering
+market_industries:
+  primary: AI
+  secondary: Healthcare
+  segment:
+    l1: Vertical Intelligence
+    l2: Life Sciences
+    l3: Labs, Trials & Biomanufacturing
+    confidence: 0.65
+    adjacent: Enabling AI > Data & Context > Data Pipelines & Transformation
+    rationale: Lamin is an open data lakehouse specifically for biology — combining lakehouse, lineage, feature store, and bio-registries into one API for biology datasets and models. Despite being developer infrastructure, the deep biology domain specificity (bio-registries, ontologies, biotech industry) places it in Life Sciences lab data rather than general AI data tooling.
+tags: null
+links:
+  website: https://lamin.ai
+  linkedin: https://www.linkedin.com/company/lamin-labs
+  twitter: https://twitter.com/laminlabs
+  facebook: null
+  crunchbase: null
+  github: https://github.com/laminlabs
+founders:
+  - name: Alex Wolf
+    role: Co-Founder & CEO
+    bio: |-
+      Building open-source data infra for biology at Lamin.
+
+      Previously, created Scanpy and led the build-up of Cellarity’s compute platform.
+    twitter: https://twitter.com/falexwolf
+    linkedin: https://www.linkedin.com/in/falexwolf/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/534fd23c014da309d8eb5c4831d5e1693d48ddc3.jpg
+  - name: Sunny Sun
+    role: Founder
+    bio: null
+    twitter: https://twitter.com/sunnyosun
+    linkedin: http://linkedin.com/in/sunnyosun
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f46137e52adf8e8d65c130efd41cc0e1224d0c92.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 27092
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/65bf3f581eea5d1a5b7640c508e3fc0e7c8930f9.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

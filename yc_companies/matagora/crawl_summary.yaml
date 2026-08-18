@@ -1,0 +1,63 @@
+slug: matagora
+name: matagora
+website: https://www.matagora.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.matagora.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 7
+  - url: >-
+      https://matagora.com/blogs/case-studies/how-7b-boardshop-broke-free-from-lightspeed-and-tripled-sales-with-a-seamless-shopify-migration
+    route: >-
+      /blogs/case-studies/how-7b-boardshop-broke-free-from-lightspeed-and-tripled-sales-with-a-seamless-shopify-migration
+    file: >-
+      blogs/case-studies/how-7b-boardshop-broke-free-from-lightspeed-and-tripled-sales-with-a-seamless-shopify-migration.md
+    status: success
+    images_saved: 1
+  - url: >-
+      https://matagora.com/blogs/case-studies/how-the-refill-shoppe-r-grew-sales-on-shopify-after-a-full-lightspeed-migration
+    route: /blogs/case-studies/how-the-refill-shoppe-r-grew-sales-on-shopify-after-a-full-lightspeed-migration
+    file: blogs/case-studies/how-the-refill-shoppe-r-grew-sales-on-shopify-after-a-full-lightspeed-migration.md
+    status: success
+    images_saved: 0
+  - url: >-
+      https://matagora.com/blogs/case-studies/how-ex-voto-tripled-online-sales-with-a-seamless-migration-from-lightspeed-to-shopify
+    route: /blogs/case-studies/how-ex-voto-tripled-online-sales-with-a-seamless-migration-from-lightspeed-to-shopify
+    file: blogs/case-studies/how-ex-voto-tripled-online-sales-with-a-seamless-migration-from-lightspeed-to-shopify.md
+    status: success
+    images_saved: 0
+  - url: https://matagora.com/pages/about
+    route: /pages/about
+    file: pages/about.md
+    status: success
+    images_saved: 0
+  - url: https://matagora.com/blogs/case-studies
+    route: /blogs/case-studies
+    file: blogs/case-studies.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://matagora.com/cdn/shop/files/refill_photo.jpg?v=1769033854&width=600
+    file: 01_refill_photo.jpg
+  - url: https://matagora.com/cdn/shop/files/7b_with_rory.jpg?v=1769033618&width=600
+    file: 03_7b_with_rory.jpg
+  - url: https://matagora.com/cdn/shop/files/sure_2_knits_logo.webp?v=1769032149&width=400
+    file: 04_sure_2_knits_logo.webp
+  - url: https://matagora.com/cdn/shop/files/sure_2_knits_logo.webp?v=1769032149&width=400
+    file: 05_sure_2_knits_logo.webp
+  - url: https://matagora.com/cdn/shop/files/VJ_taylor.png?v=1769032270&width=400
+    file: 06_VJ_taylor.png
+  - url: https://matagora.com/cdn/shop/files/VJ_taylor.png?v=1769032270&width=400
+    file: 07_VJ_taylor.png
+  - url: https://matagora.com/cdn/shop/files/lunasol_logo.jpg?v=1769032552&width=400
+    file: 08_lunasol_logo.jpg
+  - url: https://matagora.com/cdn/shop/articles/7b_with_rory.jpg?v=1769704135&width=3840
+    file: 08_7b_with_rory.jpg

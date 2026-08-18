@@ -1,0 +1,50 @@
+slug: durate
+name: Durate
+website: https://www.durate.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 4
+skipped: null
+error: null
+pages:
+  - url: https://www.durate.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.durate.com/about/security
+    route: /about/security
+    file: about/security.md
+    status: success
+    images_saved: 0
+  - url: https://www.durate.com/products/specialties/other
+    route: /products/specialties/other
+    file: products/specialties/other.md
+    status: success
+    images_saved: 0
+  - url: https://www.durate.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 4
+  - url: https://www.durate.com/customers/brown-health
+    route: /customers/brown-health
+    file: customers/brown-health.md
+    status: success
+    images_saved: 0
+  - url: https://www.durate.com/home/integrations
+    route: /home/integrations
+    file: home/integrations.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/663550220df1d9e06a6c5bbf/66a33e710e81d4f24173bb0f_logotype%20big.svg
+    file: 01_66a33e710e81d4f24173bb0f_logotype_20.svg
+  - url: https://cdn.prod.website-files.com/663550220df1d9e06a6c5bbf/66a33e710e81d4f24173bb0f_logotype%20big.svg
+    file: 02_66a33e710e81d4f24173bb0f_logotype_20.svg
+  - url: https://cdn.prod.website-files.com/6659bc596954a42bf0d09183/665d84170392d5a5d753d84e_footer-logo.svg
+    file: 03_665d84170392d5a5d753d84e_footer-logo.svg
+  - url: https://cdn.prod.website-files.com/6659bc596954a42bf0d09183/665d84170392d5a5d753d84e_footer-logo.svg
+    file: 04_665d84170392d5a5d753d84e_footer-logo.svg

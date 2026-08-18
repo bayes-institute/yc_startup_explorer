@@ -1,0 +1,68 @@
+slug: fastjvm
+name: FastJVM
+url: https://www.ycombinator.com/companies/fastjvm
+tagline: Making the JVM faster
+description: "FastJVM analyzes JVM bytecode and applies provably safe optimizations such as automatic parallelization.\r\n\r\nOn some workloads it already delivers up to 10× speedups; the goal is to generalize these gains across the JVM."
+batch: W17
+batch_name: Winter 2017
+status: Active
+year_founded: 2016
+team_size: 3
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - DevOps
+  - Cloud Computing
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: Build, Test & Developer Experience
+    confidence: 0.85
+    rationale: FastJVM analyzes JVM bytecode and applies automatic optimization (parallelization) to deliver runtime speedups, a developer infrastructure tool that improves application performance at the language runtime layer.
+tags: null
+links:
+  website: https://fastjvm.com
+  linkedin: null
+  twitter: null
+  facebook: null
+  crunchbase: null
+  github: https://github.com/fastjvm
+founders:
+  - name: Marcus Engene
+    role: Founder
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/ehsmeng/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4a29f1cb1e4b56f5bd282ebb25a51254c2810346.jpg
+  - name: Nicolas Toper
+    role: Founder
+    bio: |-
+      I  like to build new things.
+
+      My blog : https://deviantabstraction.com
+    twitter: null
+    linkedin: https://www.linkedin.com/in/nicolas
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/18068284f67dbf5187f5c9bf072d2a66bcf73a0a.jpg
+news:
+  - title: How Inboxbooster Plans To Keep Your Emails Out Of The Spam Folder
+    url: https://www.forbes.com/sites/davidprosser/2023/04/18/how-inboxbooster-plans-to-keep-your-emails-out-of-the-spam-folder/
+    date: Apr 18, 2023
+launches:
+  - title: 'AUTODOC: Open-source AI writing your Javadoc'
+    url: https://www.ycombinator.com/launches/OKI-autodoc-open-source-ai-writing-your-javadoc
+    date: null
+  - title: 'Inboxbooster: Get back to the inbox'
+    url: https://www.ycombinator.com/launches/IDg-inboxbooster-get-back-to-the-inbox
+    date: null
+  - title: 'Inboxbooster: Free Inbox Monitoring'
+    url: https://www.ycombinator.com/launches/H9Y-inboxbooster-free-inbox-monitoring
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 1510
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/d20c1dd1d05527f51041212802e5e737587823ff.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

@@ -1,0 +1,58 @@
+slug: anana
+name: Anana
+website: https://getanana.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://getanana.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 6
+  - url: https://getanana.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 1
+  - url: https://getanana.com/blog/how-hotels-measure-lost-demand
+    route: /blog/how-hotels-measure-lost-demand
+    file: blog/how-hotels-measure-lost-demand.md
+    status: success
+    images_saved: 0
+  - url: https://getanana.com/blog/measure-hotel-visibility-chatgpt-google-ai-overviews-perplexity
+    route: /blog/measure-hotel-visibility-chatgpt-google-ai-overviews-perplexity
+    file: blog/measure-hotel-visibility-chatgpt-google-ai-overviews-perplexity.md
+    status: success
+    images_saved: 1
+  - url: https://getanana.com/blog/why-one-ai-search-cannot-measure-hotel-visibility
+    route: /blog/why-one-ai-search-cannot-measure-hotel-visibility
+    file: blog/why-one-ai-search-cannot-measure-hotel-visibility.md
+    status: success
+    images_saved: 0
+  - url: https://getanana.com/blog/what-is-a-hospitality-commercial-intelligence-platform
+    route: /blog/what-is-a-hospitality-commercial-intelligence-platform
+    file: blog/what-is-a-hospitality-commercial-intelligence-platform.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://getanana.com/assets/blog-17-image-Cq2a50EL.png
+    file: 01_blog-17-image-Cq2a50EL.png
+  - url: https://getanana.com/assets/blog-15-image-g_p8Igb5.jpg
+    file: 02_blog-15-image-g_p8Igb5.jpg
+  - url: https://getanana.com/assets/blog-14-image-BcHAlwJ4.png
+    file: 03_blog-14-image-BcHAlwJ4.png
+  - url: https://getanana.com/assets/blog-16-image-B_Uz9Pc6.png
+    file: 04_blog-16-image-B_Uz9Pc6.png
+  - url: https://getanana.com/assets/blog-13-image-KFUUeCSX.jpg
+    file: 05_blog-13-image-KFUUeCSX.jpg
+  - url: https://getanana.com/assets/blog-12-image-D-B26AeT.png
+    file: 06_blog-12-image-D-B26AeT.png
+  - url: https://getanana.com/assets/blog-2-macarons-CVzlLUcR.jpg
+    file: 07_blog-2-macarons-CVzlLUcR.jpg
+  - url: https://getanana.com/assets/blog-15-image-g_p8Igb5.jpg
+    file: 08_blog-15-image-g_p8Igb5.jpg

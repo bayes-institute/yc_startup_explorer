@@ -1,0 +1,58 @@
+slug: glasskube
+name: Glasskube
+website: https://distr.sh/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://distr.sh/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://distr.sh/pricing/
+    route: /pricing/
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://distr.sh/case-studies/
+    route: /case-studies/
+    file: case-studies.md
+    status: success
+    images_saved: 0
+  - url: https://distr.sh/case-studies/lerian/
+    route: /case-studies/lerian/
+    file: case-studies/lerian.md
+    status: success
+    images_saved: 0
+  - url: https://distr.sh/case-studies/sophris/
+    route: /case-studies/sophris/
+    file: case-studies/sophris.md
+    status: success
+    images_saved: 0
+  - url: https://distr.sh/case-studies/basedash/
+    route: /case-studies/basedash/
+    file: case-studies/basedash.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://distr.sh/_astro/distr-deployments-light.H5z6GIkw_1n4TC5.webp
+    file: 01_distr-deployments-light_H5z6GIkw_1n4.webp
+  - url: https://distr.sh/_astro/distr-deployments-dark.OY_Ian9L_Z2dKQld.webp
+    file: 02_distr-deployments-dark_OY_Ian9L_Z2dK.webp
+  - url: https://distr.sh/_astro/distr-artifacts-light.3v2LP2AQ_Z1ROnW4.webp
+    file: 03_distr-artifacts-light_3v2LP2AQ_Z1ROn.webp
+  - url: https://distr.sh/_astro/distr-artifacts-dark.C6Mf03pn_AVJKx.webp
+    file: 04_distr-artifacts-dark_C6Mf03pn_AVJKx.webp
+  - url: https://distr.sh/_astro/distr-artifact-licenses-light.B8w9hds6_rdifa.webp
+    file: 05_distr-artifact-licenses-light_B8w9hd.webp
+  - url: https://distr.sh/_astro/distr-artifact-licenses-dark.CJ5TGJj1_ZbDQAu.webp
+    file: 06_distr-artifact-licenses-dark_CJ5TGJj.webp
+  - url: https://distr.sh/_astro/distr-customer-portal-artifacts.BPEvXJT2_Z1PsM4S.webp
+    file: 07_distr-customer-portal-artifacts_BPEv.webp
+  - url: https://distr.sh/_astro/distr-customer-portal-artifacts-dark.BOkNvAyU_1OG24e.webp
+    file: 08_distr-customer-portal-artifacts-dark.webp

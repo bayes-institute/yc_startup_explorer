@@ -1,0 +1,60 @@
+slug: joindex
+name: Dex
+url: https://www.ycombinator.com/companies/joindex
+tagline: The AI Coworker in Chrome
+description: "ThirdLayer is an applied research and product lab building the next interface for human–AI collaboration.\r\n\r\nOur first product is Dex, an AI copilot for the browser. Think Cursor for knowledge work, optimized for speed and embedded directly where you work.\r\n\r\nMost web agents are built for set-and-forget tasks. But real work is fluid and messy—spread across tabs, tools, and evolving decisions. Dex transforms your browser into an intelligent, multimodal workspace that understands your intent through voice, text, and action. It enhances familiar interfaces, automates tedious steps, and removes the friction of handoffs.\r\n\r\nBeneath the surface, Dex is more than a browser agent — it’s a foundation for:\r\n\r\n● Long-term, cross-modal memory grounded in real workflows\r\n● A new interaction layer to replace static UI with a collaborative canvas \r\n● Personalization: understanding how individuals approach tasks and navigate software\r\n\r\nWe're building the infrastructure for adaptive, intent-aware systems that work the way you do."
+batch: W25
+batch_name: Winter 2025
+status: Active
+year_founded: 2025
+team_size: 2
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Artificial Intelligence
+  - Productivity
+  - Consumer Products
+  - AI
+market_industries:
+  primary: AI
+  secondary: Manufacturing
+  segment:
+    l1: Horizontal Work
+    l2: Knowledge & Creation
+    l3: Meetings, Documents & Collaboration
+    confidence: 0.7
+    adjacent: Horizontal Work > Knowledge & Creation > Search, Research & Analytics
+    rationale: Joindex/ThirdLayer builds Dex, an AI copilot embedded in the browser for knowledge work — 'Cursor for knowledge work' that transforms the browser into an intelligent workspace across tabs, tools, and evolving decisions. The research analytics adjacent reflects its information synthesis capability.
+tags: null
+links:
+  website: https://joindex.com
+  linkedin: https://www.linkedin.com/company/thirdlayerinc/
+  twitter: https://x.com/dexbythirdlayer
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Regina Lin
+    role: Founder
+    bio: Regina is the co-founder & CEO of Dex. She studied Mathematics with a concurrent master's in Computational Science at Harvard (dropped out). She previously co-founded Contour AI, a devOps tool for LLM evaluation, helped build the MVP an ecommerce marketplace with 40K+ customers and worked in various tech investment roles.
+    twitter: null
+    linkedin: https://linkedin.com/in/reginaclin
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f1649147745eef3d962393e89474eb2bf7674f49.jpg
+  - name: Kevin Gu
+    role: Founder
+    bio: Co-founder of Dex. Prev Math & Stat at Harvard, quant/ML researcher at Jump Trading, IBM Research, QuantCo, Meta.
+    twitter: null
+    linkedin: https://linkedin.com/in/kevinrgu
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6d133d7e84172b6d4f5f29ea2ad4e7f6663374e4.jpg
+news: []
+launches:
+  - title: Dex – Your AI Coworker for the Browser
+    url: https://www.ycombinator.com/launches/Mrm-dex-your-ai-coworker-for-the-browser
+    date: null
+job_postings_count: 5
+meta:
+  company_id: 30351
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/aac79d12169377e5c2a4f0dfc5863cb25ef3beb7.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

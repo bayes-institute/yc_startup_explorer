@@ -1,0 +1,32 @@
+slug: duranium
+name: Duranium
+website: https://www.duranium.co/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 0
+images_downloaded: 7
+skipped: null
+error: null
+pages:
+  - url: https://www.duranium.co/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 7
+images:
+  - url: https://cdn.prod.website-files.com/68f03dc2b70589894954966c/68f2d41bb01a368ddcf91754_No%20direct%20emissions.png
+    file: 01_68f2d41bb01a368ddcf91754_No_20direct.png
+  - url: https://cdn.prod.website-files.com/68f03dc2b70589894954966c/68f2d6b143dffe4c115a633b_duranium-vector.png
+    file: 02_68f2d6b143dffe4c115a633b_duranium-ve.png
+  - url: https://cdn.prod.website-files.com/68f03dc2b70589894954966c/68f25320e4f15f9afe8d93ba_tab-1-image.png
+    file: 03_68f25320e4f15f9afe8d93ba_tab-1-image.png
+  - url: https://cdn.prod.website-files.com/68f03dc2b70589894954966c/68f251dcdde0744c7f54a4a6_y-combinator-logo.svg
+    file: 04_68f251dcdde0744c7f54a4a6_y-combinato.svg
+  - url: https://cdn.prod.website-files.com/68f03dc2b70589894954966c/68f253208f3a7d7344350242_tab-2-image.png
+    file: 05_68f253208f3a7d7344350242_tab-2-image.png
+  - url: https://cdn.prod.website-files.com/68f03dc2b70589894954966c/68f25320e6d8cae1f9ef29ac_tab-3-image.png
+    file: 06_68f25320e6d8cae1f9ef29ac_tab-3-image.png
+  - url: >-
+      https://cdn.prod.website-files.com/68f03dc2b70589894954966c/68f2d41b31cbae016125a6bd_Broad%20Applicability_%20Titanium%2C%20Magnesium%2C%20Zirconium%2C%20Hafnium.png
+    file: 08_68f2d41b31cbae016125a6bd_Broad_20App.png

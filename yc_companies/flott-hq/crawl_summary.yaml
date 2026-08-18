@@ -1,0 +1,22 @@
+slug: flott-hq
+name: Flott HQ
+website: https://www.flotthq.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 2
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.flotthq.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.flotthq.com/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+images: []

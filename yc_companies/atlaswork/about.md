@@ -1,0 +1,41 @@
+# About · Atlas
+
+**URL:** https://atlaswork.ai/about
+**Description:** Atlas is the AI contract agent. Meet the team building contract work for Claude, ChatGPT, and your API.
+
+---
+
+## We built Atlas because in the AI era there needs to be a signature step that connects to agents.
+
+Agents do such great work drafting and editing agreements already.
+
+With Atlas, they can help get it executed as well for humans to sign without you leaving your AI chat or agent workflow.
+
+### Founders
+
+Shaan Franchi
+
+Co-Founder & CEO
+
+Shaan worked in fintech at Goldman Sachs and Clarity Money.
+
+He co-founded Accountable, an AI-based accounting automation and expense management platform for enterprise property managers.
+
+Cornell.
+
+Avi Singh
+
+Co-Founder & CTO
+
+Avi co-founded a business messaging startup.
+
+He worked at Amazon and other early-stage healthtech startups.
+
+He co-founded Accountable, an AI-based accounting automation and expense management platform for enterprise property managers.
+
+UC Berkeley.
+
+---
+## Images
+
+![Y Combinator](images/08_yc-logo.png)

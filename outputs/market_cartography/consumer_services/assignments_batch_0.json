@@ -1,0 +1,722 @@
+[
+  {
+    "slug": "1000memories",
+    "l1": "Visual Content & Media Sharing",
+    "l2": "Photo Sharing, Archival & Printing",
+    "l3": null,
+    "confidence": 0.9,
+    "adjacent": null,
+    "rationale": "Memorial photo organization and family tree creation aligns with photo archival services."
+  },
+  {
+    "slug": "9gag",
+    "l1": "Social Networks & Community Platforms",
+    "l2": "Open & Public Communities",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": "Entertainment, Gaming & Creator Economy > Creator Monetization & Social Commerce",
+    "rationale": "Global cross-platform entertainment community with public content feeds and voting."
+  },
+  {
+    "slug": "afterfive",
+    "l1": "Dating, Relationships & Social Discovery",
+    "l2": "Friendship & In-Person Social Connection",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Offline events facilitating platonic friendships among younger demographics."
+  },
+  {
+    "slug": "agape",
+    "l1": "Dating, Relationships & Social Discovery",
+    "l2": "Relationship Coaching & Couple Tools",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Daily conversation prompts for maintaining relationships between partners or friends."
+  },
+  {
+    "slug": "allo",
+    "l1": "Social Networks & Community Platforms",
+    "l2": "Private & Small-Group Networks",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Dating, Relationships & Social Discovery > Friendship & In-Person Social Connection",
+    "rationale": "Family-focused neighborhood networks for local support and connection."
+  },
+  {
+    "slug": "anywhere-fm",
+    "l1": "Visual Content & Media Sharing",
+    "l2": "Music & Audio Platforms",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Cloud music player with social discovery features enabling friend-based music sharing."
+  },
+  {
+    "slug": "argo",
+    "l1": "Entertainment, Gaming & Creator Economy",
+    "l2": "Creator Monetization & Social Commerce",
+    "l3": null,
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "Platform enabling creators and brands to monetize video content and engage communities."
+  },
+  {
+    "slug": "ark",
+    "l1": "Social Networks & Community Platforms",
+    "l2": "Social Discovery & Aggregation",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "People search engine indexing social network profiles for discovery and connection."
+  },
+  {
+    "slug": "arketa",
+    "l1": "Health, Fitness & Wellness",
+    "l2": "Fitness & Wellness Professional Platforms",
+    "l3": null,
+    "confidence": 0.9,
+    "adjacent": null,
+    "rationale": "B2B2C platform for fitness businesses to manage classes, video, and monetize services."
+  },
+  {
+    "slug": "assorted-bits",
+    "l1": "Professional Networks, Commerce & Lifestyle",
+    "l2": "Personal Productivity & Organization Tools",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": "Social Networks & Community Platforms > Private & Small-Group Networks",
+    "rationale": "Mobile calendar for social events; borderline between social and productivity."
+  },
+  {
+    "slug": "audobox",
+    "l1": "Messaging & Real-Time Communication",
+    "l2": "Consumer Messaging Apps",
+    "l3": null,
+    "confidence": 0.5,
+    "adjacent": null,
+    "rationale": "In-app feedback tool; weak fit for consumer services, likely B2B misclassified."
+  },
+  {
+    "slug": "basement",
+    "l1": "Social Networks & Community Platforms",
+    "l2": "Private & Small-Group Networks",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Private social network explicitly designed for close friends only."
+  },
+  {
+    "slug": "beeper",
+    "l1": "Messaging & Real-Time Communication",
+    "l2": "Consumer Messaging Apps",
+    "l3": null,
+    "confidence": 0.9,
+    "adjacent": null,
+    "rationale": "Unified messaging platform aggregating 15+ chat networks for consumer use."
+  },
+  {
+    "slug": "bellabeat",
+    "l1": "Health, Fitness & Wellness",
+    "l2": "Fitness Tracking & Performance Coaching",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Tech-powered wellness wearables and subscription tracking fitness for women."
+  },
+  {
+    "slug": "betterhalf",
+    "l1": "Dating, Relationships & Social Discovery",
+    "l2": "Niche & Identity-Based Dating",
+    "l3": null,
+    "confidence": 0.9,
+    "adjacent": null,
+    "rationale": "Marriage matchmaking app targeting urban Indians; identity-specific dating."
+  },
+  {
+    "slug": "bird",
+    "l1": "Messaging & Real-Time Communication",
+    "l2": "Business Messaging & Engagement Platforms",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "B2B omnichannel communications for business-customer messaging across channels."
+  },
+  {
+    "slug": "blok",
+    "l1": "Health, Fitness & Wellness",
+    "l2": "Fitness & Wellness Professional Platforms",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Platform enabling fitness professionals to teach live classes and monetize content."
+  },
+  {
+    "slug": "boostly",
+    "l1": "Professional Networks, Commerce & Lifestyle",
+    "l2": "Local Commerce, Hospitality Tech & Lifestyle Services",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Growth platform for restaurants combining SEO, ads, SMS, and reputation management."
+  },
+  {
+    "slug": "bump",
+    "l1": "Visual Content & Media Sharing",
+    "l2": "Photo Sharing, Archival & Printing",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Mobile photo sharing via phone-bumping; evolved into Google Photos."
+  },
+  {
+    "slug": "cabal",
+    "l1": "Professional Networks, Commerce & Lifestyle",
+    "l2": "Professional Networking, Career Development & Events",
+    "l3": null,
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "Private workspace for founders to collaborate with investors and advisors."
+  },
+  {
+    "slug": "cafe",
+    "l1": "Professional Networks, Commerce & Lifestyle",
+    "l2": "Professional Networking, Career Development & Events",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Social Networks & Community Platforms > Private & Small-Group Networks",
+    "rationale": "Workplace engagement hub for discovering people and organizing events."
+  },
+  {
+    "slug": "cajal-technologies",
+    "l1": "Professional Networks, Commerce & Lifestyle",
+    "l2": "Personal Productivity & Organization Tools",
+    "l3": null,
+    "confidence": 0.5,
+    "adjacent": null,
+    "rationale": "AI verification system for science; weak fit for consumer services."
+  },
+  {
+    "slug": "chatfuel",
+    "l1": "Messaging & Real-Time Communication",
+    "l2": "Business Messaging & Engagement Platforms",
+    "l3": null,
+    "confidence": 0.9,
+    "adjacent": null,
+    "rationale": "Platform for building chatbots on Facebook Messenger for marketing and support."
+  },
+  {
+    "slug": "chillabit",
+    "l1": "Social Networks & Community Platforms",
+    "l2": "Open & Public Communities",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Feed-based platform for students sharing thoughts, stories, and funny content."
+  },
+  {
+    "slug": "choppy",
+    "l1": "Professional Networks, Commerce & Lifestyle",
+    "l2": "Food, Beverage & Consumer Lifestyle Products",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": "Health, Fitness & Wellness > Nutrition, Diet & Habit Management",
+    "rationale": "Keto-friendly plant-protein food with health positioning."
+  },
+  {
+    "slug": "chutney-inc",
+    "l1": "Social Networks & Community Platforms",
+    "l2": "Open & Public Communities",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": null,
+    "rationale": "Anonymous avatar-based social network aligns with anonymous community platforms."
+  },
+  {
+    "slug": "clover",
+    "l1": "Professional Networks, Commerce & Lifestyle",
+    "l2": "Personal Productivity & Organization Tools",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Creative notebook for brainstorming and task management targeting creatives."
+  },
+  {
+    "slug": "comradery",
+    "l1": "Social Networks & Community Platforms",
+    "l2": "Private & Small-Group Networks",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Customizable community platform for companies and communities."
+  },
+  {
+    "slug": "convore",
+    "l1": "Messaging & Real-Time Communication",
+    "l2": "Consumer Messaging Apps",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": "Social Networks & Community Platforms > Open & Public Communities",
+    "rationale": "Group communication with real-time chat and public/private groups."
+  },
+  {
+    "slug": "couple",
+    "l1": "Dating, Relationships & Social Discovery",
+    "l2": "Relationship Coaching & Couple Tools",
+    "l3": null,
+    "confidence": 0.9,
+    "adjacent": null,
+    "rationale": "App creating private timeline for couples to share messages and maintain connection."
+  },
+  {
+    "slug": "dailybooth",
+    "l1": "Visual Content & Media Sharing",
+    "l2": "Photo Sharing, Archival & Printing",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": "Social Networks & Community Platforms > Open & Public Communities",
+    "rationale": "Photo and status sharing platform enabling users to follow friends in real time."
+  },
+  {
+    "slug": "datarank",
+    "l1": "Professional Networks, Commerce & Lifestyle",
+    "l2": "Social Analytics & Brand Intelligence",
+    "l3": null,
+    "confidence": 0.9,
+    "adjacent": null,
+    "rationale": "B2B social analytics platform for brands to gather insights and monitor conversation."
+  },
+  {
+    "slug": "dating-ring",
+    "l1": "Dating, Relationships & Social Discovery",
+    "l2": "Mainstream & Group Dating",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Matchmaker-curated group dates; direct dating facilitation service."
+  },
+  {
+    "slug": "deluux",
+    "l1": "Social Networks & Community Platforms",
+    "l2": "Open & Public Communities",
+    "l3": null,
+    "confidence": 0.6,
+    "adjacent": null,
+    "rationale": "Distributed social network; pre-launch with limited information."
+  },
+  {
+    "slug": "disqus",
+    "l1": "Social Networks & Community Platforms",
+    "l2": "Open & Public Communities",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Comment network enabling discussions across millions of websites."
+  },
+  {
+    "slug": "dittofeed",
+    "l1": "Messaging & Real-Time Communication",
+    "l2": "Business Messaging & Engagement Platforms",
+    "l3": null,
+    "confidence": 0.9,
+    "adjacent": null,
+    "rationale": "Open-source customer engagement automating messages across email, SMS, WhatsApp."
+  },
+  {
+    "slug": "divvyshot",
+    "l1": "Visual Content & Media Sharing",
+    "l2": "Photo Sharing, Archival & Printing",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Full-resolution photo sharing platform for sharing with friends."
+  },
+  {
+    "slug": "ebrandvalue",
+    "l1": "Professional Networks, Commerce & Lifestyle",
+    "l2": "Social Analytics & Brand Intelligence",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "BI platform using social data to forecast sales and competitive intelligence."
+  },
+  {
+    "slug": "elpha",
+    "l1": "Social Networks & Community Platforms",
+    "l2": "Identity & Interest Communities",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": "Professional Networks, Commerce & Lifestyle > Professional Networking, Career Development & Events",
+    "rationale": "Professional network for women combining career development and friendship."
+  },
+  {
+    "slug": "emailio",
+    "l1": "Health, Fitness & Wellness",
+    "l2": "Focus, Flow & Productivity Wellness",
+    "l3": null,
+    "confidence": 0.55,
+    "adjacent": "Messaging & Real-Time Communication > Consumer Messaging Apps",
+    "rationale": "Email built for wellness; positioning unclear but wellness-focused."
+  },
+  {
+    "slug": "etacts",
+    "l1": "Professional Networks, Commerce & Lifestyle",
+    "l2": "Personal Productivity & Organization Tools",
+    "l3": null,
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "Relationship management tool helping maintain connections with context reminders."
+  },
+  {
+    "slug": "everyme",
+    "l1": "Social Networks & Community Platforms",
+    "l2": "Private & Small-Group Networks",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Private social network with intimate Circles for secure sharing among trusted groups."
+  },
+  {
+    "slug": "fabric",
+    "l1": "Professional Networks, Commerce & Lifestyle",
+    "l2": "Personal Productivity & Organization Tools",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Social Networks & Community Platforms > Private & Small-Group Networks",
+    "rationale": "Location-based journal cataloging experiences; hybrid personal and social."
+  },
+  {
+    "slug": "fam",
+    "l1": "Messaging & Real-Time Communication",
+    "l2": "Consumer Messaging Apps",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Social Networks & Community Platforms > Private & Small-Group Networks",
+    "rationale": "Group video calling social network for connecting with friends."
+  },
+  {
+    "slug": "familyleaf",
+    "l1": "Social Networks & Community Platforms",
+    "l2": "Private & Small-Group Networks",
+    "l3": null,
+    "confidence": 0.9,
+    "adjacent": null,
+    "rationale": "Private family network for sharing photos, updates, and staying connected."
+  },
+  {
+    "slug": "fanchatter",
+    "l1": "Entertainment, Gaming & Creator Economy",
+    "l2": "Creator Monetization & Social Commerce",
+    "l3": null,
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "Platform aggregating and amplifying fan-generated content for brands."
+  },
+  {
+    "slug": "fibo",
+    "l1": "Messaging & Real-Time Communication",
+    "l2": "Business Messaging & Engagement Platforms",
+    "l3": null,
+    "confidence": 0.7,
+    "adjacent": null,
+    "rationale": "SaaS calendar and messaging for SMBs; weak consumer fit."
+  },
+  {
+    "slug": "fitfu",
+    "l1": "Health, Fitness & Wellness",
+    "l2": "Fitness Tracking & Performance Coaching",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Gamified fitness app tracking motion and enabling social competition."
+  },
+  {
+    "slug": "fithub",
+    "l1": "Health, Fitness & Wellness",
+    "l2": "Fitness Tracking & Performance Coaching",
+    "l3": null,
+    "confidence": 0.7,
+    "adjacent": null,
+    "rationale": "Fitness tracking service; minimal information."
+  },
+  {
+    "slug": "fitia",
+    "l1": "Health, Fitness & Wellness",
+    "l2": "Nutrition, Diet & Habit Management",
+    "l3": null,
+    "confidence": 0.9,
+    "adjacent": null,
+    "rationale": "AI meal planning and calorie counter with personalized recommendations."
+  },
+  {
+    "slug": "flow-club",
+    "l1": "Health, Fitness & Wellness",
+    "l2": "Focus, Flow & Productivity Wellness",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Virtual co-working community with high-intensity productivity sprints."
+  },
+  {
+    "slug": "fogbender",
+    "l1": "Messaging & Real-Time Communication",
+    "l2": "Business Messaging & Engagement Platforms",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "B2B customer support tool combining messaging with Slack."
+  },
+  {
+    "slug": "fridge",
+    "l1": "Social Networks & Community Platforms",
+    "l2": "Private & Small-Group Networks",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Lightweight platform for creating disposable social networks for groups."
+  },
+  {
+    "slug": "function-of-beauty",
+    "l1": "Beauty & Personal Grooming",
+    "l2": "DTC Beauty, Haircare & Personal Care Products",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Customized DTC beauty brand offering personalized hair care and products."
+  },
+  {
+    "slug": "glimpse",
+    "l1": "Messaging & Real-Time Communication",
+    "l2": "Consumer Messaging Apps",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Social Networks & Community Platforms > Open & Public Communities",
+    "rationale": "Social video chat platform enabling group conversations with games."
+  },
+  {
+    "slug": "glitzi",
+    "l1": "Beauty & Personal Grooming",
+    "l2": "On-Demand Grooming & Beauty Services",
+    "l3": null,
+    "confidence": 0.9,
+    "adjacent": null,
+    "rationale": "At-home spa and beauty services marketplace for Latin America."
+  },
+  {
+    "slug": "global-belly",
+    "l1": "Entertainment, Gaming & Creator Economy",
+    "l2": "Creator Monetization & Social Commerce",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Social commerce platform enabling creators to add shoppable products to content."
+  },
+  {
+    "slug": "glowing-io",
+    "l1": "Messaging & Real-Time Communication",
+    "l2": "Business Messaging & Engagement Platforms",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Unified enterprise messaging for brands to communicate with customers."
+  },
+  {
+    "slug": "groupahead",
+    "l1": "Social Networks & Community Platforms",
+    "l2": "Private & Small-Group Networks",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Mobile app enabling groups to create dedicated communications."
+  },
+  {
+    "slug": "grouper",
+    "l1": "Dating, Relationships & Social Discovery",
+    "l2": "Mainstream & Group Dating",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Social club organizing group drinks between friend groups for dating."
+  },
+  {
+    "slug": "guilded",
+    "l1": "Entertainment, Gaming & Creator Economy",
+    "l2": "Live Streaming & Gaming Communities",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": "Messaging & Real-Time Communication > Consumer Messaging Apps",
+    "rationale": "Gaming community chat with calendars and forums for gamers."
+  },
+  {
+    "slug": "habit-labs",
+    "l1": "Health, Fitness & Wellness",
+    "l2": "Nutrition, Diet & Habit Management",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Behavioral change platform enabling social accountability for health goals."
+  },
+  {
+    "slug": "her",
+    "l1": "Dating, Relationships & Social Discovery",
+    "l2": "Niche & Identity-Based Dating",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": "Social Networks & Community Platforms > Identity & Interest Communities",
+    "rationale": "LGBTQ+ dating app with integrated community and events."
+  },
+  {
+    "slug": "hera",
+    "l1": "Professional Networks, Commerce & Lifestyle",
+    "l2": "Personal Productivity & Organization Tools",
+    "l3": null,
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "Calendar app optimized for virtual meeting lifecycle management."
+  },
+  {
+    "slug": "here",
+    "l1": "Social Networks & Community Platforms",
+    "l2": "Private & Small-Group Networks",
+    "l3": null,
+    "confidence": 0.8,
+    "adjacent": "Messaging & Real-Time Communication > Consumer Messaging Apps",
+    "rationale": "Interactive digital spaces for friend groups to watch and play together."
+  },
+  {
+    "slug": "heysan",
+    "l1": "Messaging & Real-Time Communication",
+    "l2": "Consumer Messaging Apps",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Free mobile messaging and community platform for real-time communication."
+  },
+  {
+    "slug": "hoverchat",
+    "l1": "Messaging & Real-Time Communication",
+    "l2": "Consumer Messaging Apps",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Non-intrusive messaging app for multitasking without workflow interruption."
+  },
+  {
+    "slug": "hum",
+    "l1": "Messaging & Real-Time Communication",
+    "l2": "Consumer Messaging Apps",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "Chat program integrating email with thread organization and presence."
+  },
+  {
+    "slug": "icracked",
+    "l1": "Professional Networks, Commerce & Lifestyle",
+    "l2": "Local Commerce, Hospitality Tech & Lifestyle Services",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": null,
+    "rationale": "On-demand smartphone repair marketplace connecting consumers to technicians."
+  },
+  {
+    "slug": "imgfave",
+    "l1": "Visual Content & Media Sharing",
+    "l2": "Photo Sharing, Archival & Printing",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Social Networks & Community Platforms > Open & Public Communities",
+    "rationale": "Community for discovering and sharing images organized into thematic collections."
+  },
+  {
+    "slug": "insoshi",
+    "l1": "Social Networks & Community Platforms",
+    "l2": "Open & Public Communities",
+    "l3": null,
+    "confidence": 0.5,
+    "adjacent": null,
+    "rationale": "Minimal information available; inferred as social network platform from historical context."
+  },
+  {
+    "slug": "jumpchat",
+    "l1": "Messaging & Real-Time Communication",
+    "l2": "Consumer Messaging Apps",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Messaging & Real-Time Communication > Business Messaging & Engagement Platforms",
+    "rationale": "Platform bridging SMS, email, and IM for mass messaging without download requirement."
+  },
+  {
+    "slug": "kamcord",
+    "l1": "Visual Content & Media Sharing",
+    "l2": "Video Discovery, Clipping & Streaming",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Entertainment, Gaming & Creator Economy > Live Streaming & Gaming Communities",
+    "rationale": "Mobile gameplay recording SDK and live streaming community for gamers."
+  },
+  {
+    "slug": "kiko",
+    "l1": "Professional Networks, Commerce & Lifestyle",
+    "l2": "Personal Productivity & Organization Tools",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": null,
+    "rationale": "Web-based calendar for organizing, sharing, and accessing events across devices."
+  },
+  {
+    "slug": "kippt",
+    "l1": "Professional Networks, Commerce & Lifestyle",
+    "l2": "Personal Productivity & Organization Tools",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Social Networks & Community Platforms > Social Discovery & Aggregation",
+    "rationale": "Collaborative bookmarking system for content curation and sharing."
+  },
+  {
+    "slug": "l",
+    "l1": "Beauty & Personal Grooming",
+    "l2": "DTC Beauty, Haircare & Personal Care Products",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Award-winning DTC personal care products with B Corp certification and social impact."
+  },
+  {
+    "slug": "lanyrd",
+    "l1": "Professional Networks, Commerce & Lifestyle",
+    "l2": "Professional Networking, Career Development & Events",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Social conference directory for discovering conferences, speakers, and professional networking."
+  },
+  {
+    "slug": "leaders-in-tech",
+    "l1": "Professional Networks, Commerce & Lifestyle",
+    "l2": "Professional Networking, Career Development & Events",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Leadership accelerator for startup founders providing coaching and peer network."
+  },
+  {
+    "slug": "lifeat",
+    "l1": "Health, Fitness & Wellness",
+    "l2": "Focus, Flow & Productivity Wellness",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Video content and task management tool helping knowledge workers achieve flow state."
+  },
+  {
+    "slug": "lineleap",
+    "l1": "Professional Networks, Commerce & Lifestyle",
+    "l2": "Local Commerce, Hospitality Tech & Lifestyle Services",
+    "l3": null,
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "Mobile app for purchasing skip passes, drinks, and tickets at nightlife venues."
+  }
+]

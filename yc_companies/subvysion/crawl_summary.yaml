@@ -1,0 +1,61 @@
+slug: subvysion
+name: SubVysion
+website: https://subvysion.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://subvysion.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://substack.subvysion.com/p/how-does-underground-intelligence
+    route: /p/how-does-underground-intelligence
+    file: p/how-does-underground-intelligence.md
+    status: success
+    images_saved: 0
+  - url: https://map.subvysion.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://substack.subvysion.com/p/fiber-optic-small-cables-massive
+    route: /p/fiber-optic-small-cables-massive
+    file: p/fiber-optic-small-cables-massive.md
+    status: success
+    images_saved: 0
+  - url: https://substack.subvysion.com/p/residential-green-stormwater-construction
+    route: /p/residential-green-stormwater-construction
+    file: p/residential-green-stormwater-construction.md
+    status: success
+    images_saved: 0
+  - url: https://substack.subvysion.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://subvysion.com/ar-app.webp
+    file: 01_ar-app.webp
+  - url: https://subvysion.com/demo-thumb.webp
+    file: 02_demo-thumb.webp
+  - url: https://subvysion.com/SubVysionLogoFullWhite.webp
+    file: 03_SubVysionLogoFullWhite.webp
+  - url: >-
+      https://substackcdn.com/image/fetch/$s_!SQ6Y!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8c747326-278f-4e5b-9968-b218bb65ff7e_900x550.jpeg
+    file: 04_https_3A_2F_2Fsubstack-post-media_s3.jpeg
+  - url: >-
+      https://substackcdn.com/image/fetch/$s_!UyY6!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2a3bd441-0db2-4bba-917a-f068fc9a9c6b_1285x768.png
+    file: 05_https_3A_2F_2Fsubstack-post-media_s3.png
+  - url: >-
+      https://substackcdn.com/image/fetch/$s_!EAWa!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faa776fe4-5bab-403a-a4a9-f385499d1df8_3646x2082.png
+    file: 06_https_3A_2F_2Fsubstack-post-media_s3.png
+  - url: https://subvysion.com/logos/VLabLogo.webp
+    file: 07_VLabLogo.webp
+  - url: https://subvysion.com/logos/Pio_logo.webp
+    file: 08_Pio_logo.webp

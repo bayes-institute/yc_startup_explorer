@@ -1,0 +1,52 @@
+slug: echo-locker
+name: Echo Locker
+url: https://www.ycombinator.com/companies/echo-locker
+tagline: Android lock screen
+description: Echo is a lockscreen platform designed to help its users view notifications. Echo automatically filters notifications into categories and delivers the most important alerts straight to lock screen.
+batch: S13
+batch_name: Summer 2013
+status: Acquired
+year_founded: null
+team_size: 2
+location: null
+city: null
+country: null
+industries: null
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Business Operations & Productivity Software
+    l2: Collaboration, Productivity & Knowledge Management
+    confidence: 0.52
+    adjacent: Developer Platform & Infrastructure > APIs, Integration & Communication Infrastructure
+    rationale: Echo Locker is an Android lock screen platform that filters and delivers notifications to reduce interruption, closest to a productivity tool for knowledge workers though it is primarily a consumer app. Low confidence due to poor taxonomy fit.
+tags: null
+links:
+  website: http://echolocker.com
+  linkedin: null
+  twitter: null
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Yin Wu
+    role: Founder
+    bio: Yin Wu is a serial entrepreneur who sold her last previous company to Microsoft in 2015. She was one of the youngest principal engineers at Microsoft and built products that applied machine learning to mobile products. Prior to Microsoft, Yin studied computer science at Stanford. She dropped out in 2011 to join Y Combinator for her first startup and is a three time Y Combinator alumnus (S11, S13, W20).
+    twitter: https://twitter.com/yinyinwu
+    linkedin: https://www.linkedin.com/in/ywu01/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/e79686360d585987e58ad51fedd9c4a2c089699f.jpg
+  - name: Xuwen Cao
+    role: Founder
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/xuwen-cao-a4471416/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1384887dfdf22e2c94fd646b91ead55d26cc6e4d.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 570
+  small_logo_url: null
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

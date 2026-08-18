@@ -1,0 +1,60 @@
+slug: voygr
+name: VOYGR
+url: https://www.ycombinator.com/companies/voygr
+tagline: Real-world place intelligence for AI apps and agents
+description: "VOYGR is a better maps API every agent and AI app will need. Google says '4.2 stars, open till 10 – VOYGR knows the chef left, wait times doubled, and locals moved on. Our intelligent local search combines accurate place data with fresh web context – news, articles, and events. We expand beyond 10-15 map attributes into infinite, queryable place profiles, enabling agents to reason and act in the real world.\r\n\r\nMaps are no longer browsed – LLMs/agents use them to reason and act. 20M+ apps/websites, up to 40% of search queries, and 20% of LLM prompts need local context. \r\n10-15 attributes per place are not enough for AI. Places change constantly - restaurants close, hours change, businesses move. LLMs struggle with semantic queries “Specialty coffee shops in SF with Wi-Fi, popular with YC founders”. Agents cannot reliably “parse half the internet” - they need real-world ontology\r\n\r\nWe’re experienced builders in maps, search, and ML to solve this. Vlad knows this space inside and out – he worked on the Google Maps APIs GTM, plus firsthand customer experience from building in ridesharing and travel. Yarik has spent over a decade leading ML/search teams at Apple, Google, and Meta. \r\n\r\nGoogle Places alone is a $XXB/Yr monopoly. Agents turn it into a transactional layer opportunity for local commerce and ads."
+batch: W26
+batch_name: Winter 2026
+status: Active
+year_founded: null
+team_size: null
+location: San Francisco
+city: San Francisco
+country: US
+industries: null
+market_industries:
+  primary: AI
+  secondary: null
+  segment:
+    l1: Enabling AI
+    l2: Data & Context
+    l3: Retrieval, Memory & Knowledge
+    confidence: 0.72
+    adjacent: Enabling AI > Build & Orchestrate > AI App Builders & APIs
+    rationale: Voygr provides real-world place intelligence as contextual data for AI apps and agents, functioning as a geospatial knowledge layer that grounds AI responses in location context — fitting Retrieval, Memory & Knowledge.
+tags: null
+links:
+  website: https://voygr.tech
+  linkedin: https://linkedin.com/company/voygr-tech
+  twitter: https://x.com/VoygrTech
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Vlad Baskakov
+    role: Founder
+    bio: Vlad is the co-founder and CEO of VOYGR. He brings firsthand experience from Google Maps, where he led Product Strategy and GTM, bootstrapping new API products, shaping Maps–Gemini data sharing, and driving key improvements in merchant experience and offline ads. He has 15+ years of Growth and GM experience across mapping and its core markets – ridesharing and travel. He previously worked at McKinsey and holds an MBA from Harvard.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/vladbaskakov
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/074af8ce088d5d3d385ada7afa7306f07c460cc3.jpg
+  - name: Yarik Markov
+    role: Founder
+    bio: CTO, 20 years in tech, 10+ years of leading Infra/ML/Search at Google/Meta/Apple
+    twitter: https://x.com/yamarkov
+    linkedin: https://www.linkedin.com/in/yarik-markov-b40b8341/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4a72cab3850810f845ce9d08776ce18f56434e35.jpg
+news: []
+launches:
+  - title: 'VOYGR: Validate & enrich your place data at scale'
+    url: https://www.ycombinator.com/launches/PKn-voygr-validate-enrich-your-place-data-at-scale
+    date: null
+job_postings_count: 2
+meta:
+  company_id: 31271
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/f0f0bf8a667e6a150380872419b6209ced7f1423.png
+  primary_group_partner:
+    id: 8363
+    full_name: Tyler Bosmeny
+    avatar_thumb_url: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/674adb0d570fff873fb48cfa8ccfcd7890555579.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAQC4NIECAJGOPYSBJ%2F20260809%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20260809T071117Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjELf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJGMEQCIHj0sE8CBKaX7pFnJy4bFAQrn0B%2FXB9T2JR6EGkH7dUnAiArECnnARUFwwxGL5HKYwxYRZI2DYyDgIalZ0VXjyHneiruAwiA%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F8BEAAaDDAwNjIwMTgxMTA3MiIMRiKRC7eoG2BcCkemKsIDMshW1dwn3I4UqRcwYYyxsh9n0hY1MnhvYo8aWzunlqczf%2Bvy3yX5OO9IDDlAVNNkAo3XruIBMtS7JFDzasBocQhNeVM3VH97DyhgHM8mhOAUSRZOETg77BNDDWkkpkwz26nTI6mws5ssohiarlQHrTFMdHV4c0l%2FwvlJVNn9HOItCDoZ4fHadyBvUNOKkfoaCZqEaABpQbOTa7CyKd4uPIbmf6HhhqqSSHeKdqzXuZW5H7u%2FYeOp6hH2rTj%2FnVayiTzXuwF6HQJHS44mPoaw63LPVyz1O0jd3aRhtXa4%2F4F%2B7btsAJeTZ8tV8sFXMticEQq%2F1nUMjz9DGzjckQv16HJwiXsYHSMWzoNpdZQT1I1oh751%2B3SZ5aMaRmAlInadoQLtGFRwI0QPOQ9zmVLxPgiqDsxXYq1xPODlczUHIrY2tPtEnwpo46QuAJsSdX%2BFdjAgyvjDGQGaJPhw8v1ociHeXMigJHgVjo4k2KgGQ%2B3YIFWPDIQqagtzNxCHlzQQtwAmg%2Bdjh2s6Q1EefUI5pgbgEsWwgmWMs2a1B12ocmABs0R3zBwBma4tXEtuZyC0TECRgp9NBh4yWTIIYnlCrHv%2FMLfG4NMGOqYBxw36U20vwSzW%2B2UOGjwJ32d5sBbbbNW10VUD%2BFRW1PEWLv65Dz%2F7dXf7CtmhNh6cBsKvIr1%2FBQBI54QrX3ITKHaRAa7MiG1kUA0%2Brx%2FQSm4Vfy8jmjY8q8uBveC8AsLozq%2BSRJv2TTAxoO%2BHruyN56qR1BPcJLB9zTbxZyTidMgWOoteTgWNmUZe1nN%2FdQMZ%2BA9L4s442WU%2F3RkDShsagsLOQSB8CA%3D%3D&X-Amz-SignedHeaders=host&X-Amz-Signature=e6698b93641d238d3783e0c7ed9280ffb2755bf7c58c74deffe4170afed833b1
+    url: https://www.ycombinator.com/people/tyler-bosmeny
+  scraped_at: '2026-08-09'

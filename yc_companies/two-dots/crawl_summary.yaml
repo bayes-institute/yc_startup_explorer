@@ -1,0 +1,58 @@
+slug: two-dots
+name: Two Dots
+website: https://www.twodots.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.twodots.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 4
+  - url: https://www.twodots.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 4
+  - url: https://www.twodots.com/book-a-demo
+    route: /book-a-demo
+    file: book-a-demo.md
+    status: success
+    images_saved: 0
+  - url: https://www.twodots.com/multifamily-tenant-screening
+    route: /multifamily-tenant-screening
+    file: multifamily-tenant-screening.md
+    status: success
+    images_saved: 0
+  - url: https://www.twodots.com/lending
+    route: /lending
+    file: lending.md
+    status: success
+    images_saved: 0
+  - url: https://www.twodots.com/api
+    route: /api
+    file: api.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.twodots.com/img/founder-henson.jpg
+    file: 01_founder-henson.jpg
+  - url: https://www.twodots.com/img/avatar-eve.jpg
+    file: 02_avatar-eve.jpg
+  - url: https://www.twodots.com/img/avatar-eve.jpg
+    file: 03_avatar-eve.jpg
+  - url: https://www.twodots.com/img/avatar-eve.jpg
+    file: 04_avatar-eve.jpg
+  - url: https://www.twodots.com/img/founder-max.jpg
+    file: 05_founder-max.jpg
+  - url: https://www.twodots.com/img/founder-henson.jpg
+    file: 06_founder-henson.jpg
+  - url: https://www.twodots.com/img/about-team2.jpg
+    file: 07_about-team2.jpg
+  - url: https://www.twodots.com/img/about-team.jpg
+    file: 08_about-team.jpg

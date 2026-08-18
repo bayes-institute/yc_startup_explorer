@@ -1,0 +1,226 @@
+{
+  "industry": "Consumer Services",
+  "slug": "consumer_services",
+  "company_count": 165,
+  "depth": "L1/L2",
+  "primary_axis": "Core human life domain or activity served, which determines competitive boundaries, retention dynamics, regulatory regime, and go-to-market channels more precisely than any delivery-mode or product-type axis.",
+  "candidate_axes": [
+    {
+      "axis": "Life Domain / Human Need (chosen)",
+      "structure": "Social connection → messaging → media → entertainment → romance → health → beauty → professional/commerce",
+      "why_works": "Defines true competitive arenas: dating apps do not compete with fitness apps; beauty brands do not compete with social networks. Each domain has distinct CAC/LTV profiles, regulatory constraints (GDPR social data vs. FTC beauty claims), distribution channels (app store virality vs. DTC e-commerce), and user retention drivers (daily social habits vs. quarterly product repurchase cycles).",
+      "why_fails": "Multi-purpose super-apps and several pivot-heavy companies straddle two domains simultaneously; a small tail of B2B infrastructure companies (Bird, Chatfuel, Dittofeed) appear in this corpus despite serving businesses rather than end-consumers."
+    },
+    {
+      "axis": "Delivery Mode",
+      "structure": "Digital platform/app → physical consumer product → on-demand local service → developer/API infrastructure",
+      "why_works": "Maps directly to unit economics, supply-chain requirements, and regulatory regimes (FDA for physical products; CFPB for payments).",
+      "why_fails": "Within the dominant digital tier (~75% of the corpus) the axis is too coarse; a social app and a dating app are both 'digital platforms' but face completely different competitive dynamics, content policies, and retention challenges."
+    },
+    {
+      "axis": "Consumer vs. Business Orientation",
+      "structure": "Direct-to-consumer (end-user pays or is the product) → B2B serving consumer businesses (brand, venue, restaurant pays) → infrastructure for app developers",
+      "why_works": "Separates revenue model cleanly—ad-supported consumer, subscription consumer, SaaS B2B—and aligns with sales motion and pricing power.",
+      "why_fails": "Many companies in this corpus occupy both ends simultaneously (e.g., Squire serves barbershops and their customers; Arketa serves fitness studios and their clients); classifying by buyer collapses important product differentiation between the consumer and business layers."
+    },
+    {
+      "axis": "Network Effect Type",
+      "structure": "Single-sided personal utility → same-side social network → two-sided marketplace → broadcast/creator-fan",
+      "why_works": "Predicts defensibility and growth mechanics; two-sided marketplaces have different moat dynamics than single-sided social graphs.",
+      "why_fails": "Most early-stage companies in the corpus had not yet established their network structure; the axis is a product attribute rather than a stable market boundary, and many companies pivoted between modes."
+    },
+    {
+      "axis": "Temporal / Interaction Frequency",
+      "structure": "Always-on daily engagement (messaging, social feeds) → weekly-ritual (fitness tracking, meal planning) → episodic high-intent (dating, event booking, travel) → one-time purchase (beauty products, consumer hardware)",
+      "why_works": "Maps to retention strategy, notification cadence, and monetization timing.",
+      "why_fails": "Frequency is a product design choice rather than an immutable market boundary; the axis cannot cleanly separate competitors because companies in the same domain (e.g., dating apps vs. relationship coaching) have very different engagement frequencies."
+    }
+  ],
+  "taxonomy": [
+    {
+      "l1": "Social Networks & Community Platforms",
+      "definition": "Digital platforms whose primary purpose is enabling groups of people—from small circles to global audiences—to connect, share content, and participate in ongoing conversation, with identity and social graph as the core asset.",
+      "boundary_in": "Any product where the social graph, community membership, or public content feed is the core value proposition. Includes anonymous forums, private family networks, interest-based communities, and social discovery tools.",
+      "boundary_out": "Messaging apps where the default is 1:1 or small-group real-time chat (those belong in Messaging); dating apps where the goal is partner-finding rather than community; professional networks where career advancement is the explicit purpose.",
+      "children": [
+        {
+          "l2": "Open & Public Communities",
+          "definition": "Large-scale platforms where content is publicly posted, voted on, or commented on by pseudonymous or identified users; scale and content breadth are the moat. Examples: Reddit, 9GAG, Disqus, NewsBlur, Socialmoth, Chillabit, Pribbit, Rhythmm."
+        },
+        {
+          "l2": "Private & Small-Group Networks",
+          "definition": "Platforms designed for closed circles—families, friend groups, teams—where privacy and intimacy trump scale; trust and invitation are the entry mechanism. Examples: Everyme, FamilyLeaf, Basement, Comradery, Fridge, GroupAhead, Here, Rume, Allo."
+        },
+        {
+          "l2": "Identity & Interest Communities",
+          "definition": "Communities organized around a shared demographic identity, cultural affinity, or niche interest where belonging is the core hook. Examples: Elpha (professional women), The Juggernaut (South Asia diaspora), Lokal (small-town India), Plura (queer community events), Tress (Black women hairstyles), Women Who Code."
+        },
+        {
+          "l2": "Social Discovery & Aggregation",
+          "definition": "Tools that help users find, curate, and organize content or people from across the web; the social layer is secondary to discovery. Examples: Ark (people search), Kippt (collaborative bookmarking), Imgfave (image curation), Odin (cross-app content saving), Lanyrd (conference discovery)."
+        }
+      ]
+    },
+    {
+      "l1": "Messaging & Real-Time Communication",
+      "definition": "Platforms and infrastructure whose core function is the transmission of messages—text, voice, or video—between individuals, groups, or organizations; the communication channel itself is the product.",
+      "boundary_in": "Products where the primary value is sending or receiving messages in real time. Includes consumer chat apps, push-to-talk tools, SMS/email automation platforms, and chatbot builders.",
+      "boundary_out": "Social networks where messaging is secondary to feed-based content sharing; video-conferencing tools used primarily for scheduled meetings; media platforms where broadcast rather than dialogue is the norm.",
+      "children": [
+        {
+          "l2": "Consumer Messaging Apps",
+          "definition": "Mobile or web apps enabling person-to-person or group messaging for social, romantic, or family use. Examples: Beeper (unified inbox), Heysan, Agape (relationship Q&A), Couple (couples app), Wakie (social voice calls), Talkray/TiKL (push-to-talk), HoverChat, Jumpchat, Convore, Fam (group video chat), Voxli (group voice), Zip Phone, Tsumobi, MessageParty."
+        },
+        {
+          "l2": "Business Messaging & Engagement Platforms",
+          "definition": "API-driven or SaaS platforms enabling businesses to message, automate, and engage with their customers or employees across SMS, email, WhatsApp, and other channels. Examples: Bird, Mio (cross-platform chat bridge), SendHub, Chatfuel (bot builder), Dittofeed (open-source Klaviyo), Outbound, Glowing.io, Fogbender, TalkBin, Riley, Locent, Fibo."
+        }
+      ]
+    },
+    {
+      "l1": "Visual Content & Media Sharing",
+      "definition": "Platforms centered on creating, storing, editing, and distributing photo, video, or audio content to an audience; the media artifact—not the social graph—is the primary object.",
+      "boundary_in": "Products where the upload, organization, or broadcast of visual or audio media is the primary user action. Includes photo printing services, video recording tools, screen-capture sharing, and music platforms.",
+      "boundary_out": "Live streaming platforms where real-time interactivity and community are dominant (those go to Entertainment & Gaming); messaging apps that happen to support photo sending; social networks where photos are secondary to text posts.",
+      "children": [
+        {
+          "l2": "Photo Sharing, Archival & Printing",
+          "definition": "Services for uploading, organizing, and sharing photos privately or publicly, including physical printing services. Examples: 1000Memories (memorial photos), DailyBooth, Divvyshot, Snapjoy, Picplum, Picwing, Imgfave, Bump, Socialcam (mobile video sharing), Midnox/Luma."
+        },
+        {
+          "l2": "Video Discovery, Clipping & Streaming",
+          "definition": "Platforms focused on video capture, editing, clipping, or recommendation distinct from live gaming streaming. Examples: Kamcord (mobile gameplay recording), Nowmov (video stream), ReelSurfer (video clipping), Socialcam."
+        },
+        {
+          "l2": "Music & Audio Platforms",
+          "definition": "Social or aggregated music listening and discovery services. Examples: Anywhere.FM (cloud music player), Whyd (cross-platform music collection)."
+        }
+      ]
+    },
+    {
+      "l1": "Entertainment, Gaming & Creator Economy",
+      "definition": "Platforms delivering live or on-demand interactive entertainment—particularly gaming and streaming—and tools enabling creators to build audiences, monetize content, and convert fans into buyers.",
+      "boundary_in": "Live streaming communities, gaming chat platforms, creator monetization tools, social commerce tied to content creation, and fan engagement platforms.",
+      "boundary_out": "General video hosting without a creator/fan dynamic; social analytics tools used by brands rather than individual creators (those go to Commerce & Analytics); pure photo/video archival.",
+      "children": [
+        {
+          "l2": "Live Streaming & Gaming Communities",
+          "definition": "Platforms where real-time entertainment performance (gaming, sports, talk) and participatory community are the core experience. Examples: Twitch, Guilded (gaming community chat), Argo (brand/creator video monetization)."
+        },
+        {
+          "l2": "Creator Monetization & Social Commerce",
+          "definition": "Tools enabling creators, IP owners, or brands to generate revenue from their audience through digital goods, stickers, affiliate commerce, or fan marketing. Examples: Stipop (character creator monetization), Global Belly (shoppable creator content), Zyper (brand fan advocacy), Fanchatter (fan content amplification), Storyboard (Instagram/Snapchat cross-posting), Polly (teen social polls)."
+        }
+      ]
+    },
+    {
+      "l1": "Dating, Relationships & Social Discovery",
+      "definition": "Apps and services whose explicit purpose is helping people form new romantic or platonic relationships, maintain existing intimate relationships, or receive coaching on relationship challenges.",
+      "boundary_in": "Dating apps, matchmaking services, couples utilities, relationship coaching, friend-finding apps, and offline social event organizers targeting connection as the primary outcome.",
+      "boundary_out": "General social networks where meeting people is incidental; professional networking; community platforms where shared interest—not relationship-building—is the draw.",
+      "children": [
+        {
+          "l2": "Niche & Identity-Based Dating",
+          "definition": "Dating apps targeting specific demographic, cultural, or orientation groups where the niche itself is the differentiation. Examples: HER (LGBTQ+ women), Muzz (single Muslims), Betterhalf (urban Indian matrimony), Nambii (proximity-based flirting)."
+        },
+        {
+          "l2": "Mainstream & Group Dating",
+          "definition": "Dating or social-romantic services targeting broad demographics, often with novel group or curated formats. Examples: Dating Ring (matchmaker-curated group dates), Grouper (3-on-3 social club drinks)."
+        },
+        {
+          "l2": "Friendship & In-Person Social Connection",
+          "definition": "Apps and events specifically facilitating new platonic friendships or local offline meet-ups. Examples: RealRoots (IRL hangs for women), afterfive (offline events for young adults), Allo (neighborhood family networks), Plura (queer social/dating via events)."
+        },
+        {
+          "l2": "Relationship Coaching & Couple Tools",
+          "definition": "Apps maintaining and improving existing romantic relationships through conversation prompts, coaching sessions, or shared utilities. Examples: Relationship Hero (certified relationship coaching), Couple (shared couples timeline), Agape (daily relationship Q&A)."
+        }
+      ]
+    },
+    {
+      "l1": "Health, Fitness & Wellness",
+      "definition": "Products and platforms supporting physical exercise, nutrition tracking, habit formation, and personal wellbeing, delivered either to end-consumers or to fitness professionals who serve consumers.",
+      "boundary_in": "Wearables, fitness tracking apps, AI coaches, nutrition planners, habit-change platforms, cycling/sport apps, weight-loss communities, and SaaS tools for gyms or fitness instructors.",
+      "boundary_out": "Clinical health or telehealth (separate regulated category); beauty and grooming products that do not make fitness/health claims; general productivity tools without a wellness angle.",
+      "children": [
+        {
+          "l2": "Fitness Tracking & Performance Coaching",
+          "definition": "Consumer-facing apps, wearables, and coaching platforms that monitor and improve physical performance. Examples: FitFu (gamified fitness), Bellabeat (women's wellness wearables), The Breakaway (AI cycling coach), Tilt (bike-sharing for fitness), Fithub."
+        },
+        {
+          "l2": "Nutrition, Diet & Habit Management",
+          "definition": "Platforms for meal planning, calorie tracking, weight loss community, and behavior-change around diet. Examples: Fitia (AI meal planner), Weilos (fitness photo community for weight loss), Habit Labs/Budge (social habit accountability)."
+        },
+        {
+          "l2": "Fitness & Wellness Professional Platforms",
+          "definition": "B2B2C platforms enabling fitness instructors, studios, or wellness entrepreneurs to manage classes, sell content, and build their business. Examples: Arketa (all-in-one fitness business platform), Blok (tools for fitness entrepreneur monetization)."
+        },
+        {
+          "l2": "Focus, Flow & Productivity Wellness",
+          "definition": "Platforms promoting mental wellbeing through focus sessions, virtual co-working, or ambient environments for knowledge workers. Examples: Flow Club (virtual co-working sprints), LifeAt (focus environment for productivity)."
+        }
+      ]
+    },
+    {
+      "l1": "Beauty & Personal Grooming",
+      "definition": "Consumer-facing businesses delivering beauty products (hair, skin, personal care) or on-demand professional grooming services (haircuts, massage, blowouts, spa) with physical delivery as the core experience.",
+      "boundary_in": "DTC beauty and haircare brands, customized personal care products, marketplace or concierge services for salon/spa/barber visits at home or in-venue.",
+      "boundary_out": "Fitness wearables that monitor health (not personal appearance); nutrition products making health rather than beauty claims; general on-demand service marketplaces (Uber, TaskRabbit equivalents).",
+      "children": [
+        {
+          "l2": "DTC Beauty, Haircare & Personal Care Products",
+          "definition": "Brands selling formulated beauty and personal care products directly to consumers, often with customization or identity-forward positioning. Examples: Function of Beauty (custom hair care), LUS Brands (curly hair), NaturAll Club (frozen hair masks), MBX/Memebox (multi-brand K-beauty), L. (organic personal care with social mission), Lion Pose (clinical diverse-skin skincare)."
+        },
+        {
+          "l2": "On-Demand Grooming & Beauty Services",
+          "definition": "Marketplaces and platforms connecting consumers with licensed grooming professionals for at-home or in-venue appointments. Examples: Squire Technologies (barbershop booking + management), Glitzi (at-home spa/beauty for LatAm), Vive (salon blowout concierge), Unwind Me (on-demand massage)."
+        }
+      ]
+    },
+    {
+      "l1": "Professional Networks, Commerce & Lifestyle",
+      "definition": "A residual but coherent cluster of consumer-oriented businesses addressing career development, personal productivity, consumer commerce, local hospitality, social analytics, and lifestyle services that do not fit the larger life-domain clusters above.",
+      "boundary_in": "Professional networking platforms, productivity note-taking tools, peer payments, restaurant/nightlife tech, social analytics for brands, travel planning, food consumer products, luxury lifestyle concierge.",
+      "boundary_out": "General enterprise SaaS (no direct consumer touchpoint); pure fitness products (see Health & Fitness); general messaging infrastructure (see Messaging).",
+      "children": [
+        {
+          "l2": "Professional Networking, Career Development & Events",
+          "definition": "Platforms for career-focused networking, leadership coaching, and professional event discovery, where career advancement—not general socialization—is the explicit job-to-be-done. Examples: Elpha, Souffle Club, Cabal (founder-investor collaboration), Women Who Code, Leaders In Tech, Lanyrd (conference directory), Cafe (workplace events), MeetAnyway (online conference networking)."
+        },
+        {
+          "l2": "Personal Productivity & Organization Tools",
+          "definition": "Consumer note-taking, list management, calendar, and knowledge organization tools. Examples: WorkFlowy (hierarchical lists), Clover (visual brainstorm editor), Hera (virtual meeting lifecycle manager), Kiko (web calendar), Odin (cross-app content saver)."
+        },
+        {
+          "l2": "Social Analytics & Brand Intelligence",
+          "definition": "B2B tools that help brands and marketers understand, measure, and engage their social audiences; placed here because end-value accrues to consumer-facing brand decisions. Examples: Datarank, eBrandvalue, Pagelever (Facebook analytics), YesGraph (invite optimization), Voicepanel (product research with real users)."
+        },
+        {
+          "l2": "Local Commerce, Hospitality Tech & Lifestyle Services",
+          "definition": "Consumer-oriented services for nightlife, restaurants, on-demand local services, and peer commerce. Examples: LineLeap (nightlife fast-pass), Boostly (restaurant guest engagement), Opez (service professional discovery), Spoil (social gifting), Charm (universal P2P payments), Union54/ChitChat (messaging + African cross-border payments), Wanderlog (travel planner), Myria (ultra-luxury concierge)."
+        },
+        {
+          "l2": "Food, Beverage & Consumer Lifestyle Products",
+          "definition": "Consumer packaged goods and appliances in food and beverage, often with a health or sustainability angle. Examples: Choppy! (keto protein entrees), The Buttermilk Company (ethnic meal kits), Replenish (self-cleaning smoothie blender), Seva Coffee (personalized coffee machine)."
+        }
+      ]
+    }
+  ],
+  "crowded_areas": [
+    "Social Networks / Open Public Communities — multiple ephemeral public forums competed directly with Reddit and Facebook Groups; nearly all are defunct",
+    "Consumer Messaging Apps — over a dozen consumer chat apps funded across 2007-2017, almost all acquired or shut down as iMessage, WhatsApp, and Snapchat consolidated the market",
+    "Photo Sharing & Archival — at least nine photo-centric startups funded pre-2014, all subsequently acquired or shut as Google Photos and iCloud absorbed demand",
+    "Niche Dating Apps — at least six niche dating apps in the corpus, with meaningful ongoing competition for underserved demographics (Muslim, LGBTQ+, Indian matrimony)",
+    "Fitness Tracking & Performance Coaching — multiple apps and wearables competing for the daily active user in fitness, now crowded by Apple Health, Strava, and Whoop",
+    "Business Messaging & Engagement Platforms — dense cluster of email/SMS/push automation tools competing with Klaviyo, Braze, and Twilio SendGrid"
+  ],
+  "white_spaces": [
+    "Mental health and emotional wellness apps: only indirect coverage (Habit Labs, Relationship Hero) despite massive post-pandemic demand for consumer mental wellness",
+    "Older adult social connection and community: no company explicitly targets the 55+ demographic despite growing digital adoption and documented loneliness epidemic",
+    "Male-focused beauty and grooming products: Squire covers barber services but no DTC men's skincare or grooming product brand appears in the corpus",
+    "Social commerce for physical goods at scale: Global Belly, Zyper, and Spoil are early entries but no dominant live-shopping or influencer commerce platform emerged",
+    "AI-native relationship and dating tools: the dating segment predates the AI wave; no company in this corpus is an AI-first matchmaker or relationship advisor at consumer scale",
+    "Group travel planning and shared experience coordination: only Wanderlog covers travel; no group-activity planning or shared experience coordination platform appears"
+  ],
+  "market_synthesis": "The YC Consumer Services portfolio is overwhelmingly a graveyard and launchpad for social, messaging, and media companies built during the 2005–2018 mobile-social wave, with the vast majority acquired by or shut down in the face of Facebook, Google, and Apple's platform consolidation. The surviving and emerging cohort reveals a structural shift: defensible consumer businesses today cluster around identity-specific communities (Muzz, HER, The Juggernaut), professional fitness infrastructure (Arketa), beauty brands with formulation moats (Function of Beauty), and on-demand service marketplaces in underdigitized geographies (Squire, Glitzi). The corpus also exposes a persistent YC category miscategorization problem—B2B messaging infrastructure (Bird, Chatfuel, Dittofeed), developer tools (Parse), and AI verification systems (Cajal) appear alongside direct consumer apps, inflating the true consumer count and suggesting that the 'Consumer Services' label functions as a catch-all for any startup without an obvious enterprise buyer."
+}

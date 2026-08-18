@@ -1,0 +1,64 @@
+slug: juno-college-of-technology
+name: Juno College of Technology
+website: http://junocollege.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 4
+pages_failed: 2
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://junocollege.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://junocollege.com/faq/
+    route: /faq/
+    file: faq.md
+    status: success
+    images_saved: 0
+  - url: https://junocollege.com/why-choose-juno-college-bootcamp/
+    status: failed
+    error: |-
+      page.evaluate: TypeError: Cannot read properties of undefined (reading 'trim')
+          at eval (eval at 
+  - url: https://go.junocollege.com/how-to-pay-for-tech-education
+    status: failed
+    error: 'page.goto: net::ERR_SSL_VERSION_OR_CIPHER_MISMATCH at https://go.junocollege.com/how-to-pay-for-tech'
+  - url: https://junocollege.com/blog/how-to-pay-for-your-education
+    route: /blog/how-to-pay-for-your-education
+    file: blog/how-to-pay-for-your-education.md
+    status: success
+    images_saved: 0
+  - url: https://junocollege.com/blog/how-much-does-it-cost-to-go-to-hackeryou
+    route: /blog/how-much-does-it-cost-to-go-to-hackeryou
+    file: blog/how-much-does-it-cost-to-go-to-hackeryou.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://images.ctfassets.net/tfvkuuj8nae0/6s6y7SrlRikS1aABYXDFpT/b2d10377196cceccbac37d8c230ebe97/hy-photo-marketing-cohort-20-16_2x.png?w=670&h=729&q=100&fm=png
+    file: 01_hy-photo-marketing-cohort-20-16_2x.png
+  - url: >-
+      https://images.ctfassets.net/tfvkuuj8nae0/4VbnYkuECXDH6WnM1qbz6a/1c106fe13c6e24edcfa3e91443931972/juno-college-student-2.png?w=540&h=714&q=100&fm=png
+    file: 02_juno-college-student-2.png
+  - url: >-
+      https://images.ctfassets.net/tfvkuuj8nae0/2W58s8szMihRv1eJkziF1D/2ed31595d19bf7fe093ddc73ddbef76d/juno-college-student-1.png?w=700&h=468&q=100&fm=png
+    file: 03_juno-college-student-1.png
+  - url: >-
+      https://images.ctfassets.net/tfvkuuj8nae0/55nhsGCYffO9OyjCbX66LC/53959973f27eee12bd3038ef94490390/juno-photo-marketing-108.jpg?w=700&h=332&fl=progressive&q=100&fm=jpg
+    file: 04_juno-photo-marketing-108.jpg
+  - url: >-
+      https://images.ctfassets.net/tfvkuuj8nae0/5M3BUhjccjVp9yTnY9cfH3/16a9a83b2e90b64863f1cc27cf552369/juno-college-laptop-excitement.jpg?w=600&h=301&fl=progressive&q=90&fm=jpg
+    file: 05_juno-college-laptop-excitement.jpg
+  - url: >-
+      https://images.ctfassets.net/tfvkuuj8nae0/3rMrA7lkTntiI5pC1qeE22/f810acd2c672bd783fe43597651a445c/jasmine-patterson_-_Jasmine.jpg?w=300&h=308&fl=progressive&q=90&fm=jpg
+    file: 06_jasmine-patterson_-_Jasmine.jpg
+  - url: >-
+      https://images.ctfassets.net/tfvkuuj8nae0/2hwcPejDOCIzOkDCxS5BN/bcbf87d3942d33c50ffaae88386e86d5/juno-headshot-cropped-daniel-pascale.png?w=300&h=300&q=90&fm=png
+    file: 07_juno-headshot-cropped-daniel-pascale.png
+  - url: >-
+      https://images.ctfassets.net/tfvkuuj8nae0/8U66jm8qV3ISE9GYCFc6M/92f88498bc1045f4d6e52acd4f7577f0/juno-headshot-cropped-melissa.png?w=300&h=300&q=90&fm=png
+    file: 08_juno-headshot-cropped-melissa.png

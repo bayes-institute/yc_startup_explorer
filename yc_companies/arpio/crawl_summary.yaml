@@ -1,0 +1,58 @@
+slug: arpio
+name: Arpio
+website: https://arpio.io
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://arpio.io
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://arpio.io/product-tour/
+    route: /product-tour/
+    file: product-tour.md
+    status: success
+    images_saved: 5
+  - url: https://arpio.io/why-arpio/
+    route: /why-arpio/
+    file: why-arpio.md
+    status: success
+    images_saved: 3
+  - url: https://arpio.io/how-it-works/
+    route: /how-it-works/
+    file: how-it-works.md
+    status: success
+    images_saved: 0
+  - url: https://arpio.io/security-center/
+    route: /security-center/
+    file: security-center.md
+    status: success
+    images_saved: 0
+  - url: https://arpio.io/pricing/
+    route: /pricing/
+    file: pricing.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://arpio.io/wp-content/uploads/2025/12/resilience-dark.png
+    file: 01_resilience-dark.png
+  - url: https://arpio.io/wp-content/uploads/2022/09/arpio-logo.svg
+    file: 02_arpio-logo.svg
+  - url: https://arpio.io/wp-content/uploads/2022/09/arpio-logo.svg
+    file: 03_arpio-logo.svg
+  - url: https://arpio.io/wp-content/uploads/2022/09/arpio-logo-w.svg
+    file: 04_arpio-logo-w.svg
+  - url: https://cdn-cookieyes.com/assets/images/revisit.svg
+    file: 05_revisit.svg
+  - url: https://arpio.io/wp-content/uploads/2023/11/why-icon-recovery.svg
+    file: 06_why-icon-recovery.svg
+  - url: https://arpio.io/wp-content/uploads/2023/11/why-icon-aws-coverage.svg
+    file: 07_why-icon-aws-coverage.svg
+  - url: https://arpio.io/wp-content/uploads/2023/11/why-iocn-best-practice.svg
+    file: 08_why-iocn-best-practice.svg

@@ -1,0 +1,40 @@
+slug: bby
+name: BBy
+website: http://www.bbymilk.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 0
+images_downloaded: 8
+error: null
+pages:
+  - url: http://www.bbymilk.com
+    route: /
+    file: index.md
+    status: success
+    images: 8
+images:
+  - url: https://bbyworld.com/wp-content/themes/bby_new/assets/images/bby/logo.svg
+    file: 01_logo.svg
+    alt: ''
+  - url: https://bbyworld.com/wp-content/themes/bby_new/assets/images/bby/logo-default.svg
+    file: 02_logo-default.svg
+    alt: ''
+  - url: https://bbyworld.com/wp-content/themes/bby_new/assets/images/bby/icons/like.svg
+    file: 03_like.svg
+    alt: ''
+  - url: https://bbyworld.com/wp-content/themes/bby_new/assets/images/bby/icons/heart.svg
+    file: 04_heart.svg
+    alt: ''
+  - url: https://bbyworld.com/wp-content/themes/bby_new/assets/images/bby/icons/check.svg
+    file: 05_check.svg
+    alt: ''
+  - url: https://bbyworld.com/wp-content/themes/bby_new/assets/images/bby/icons/smile.svg
+    file: 06_smile.svg
+    alt: ''
+  - url: https://bbyworld.com/wp-content/themes/bby_new/assets/images/google-play.png
+    file: 07_google-play.png
+    alt: ''
+  - url: https://bbyworld.com/wp-content/themes/bby_new/assets/images/apple-store.png
+    file: 08_apple-store.png
+    alt: ''

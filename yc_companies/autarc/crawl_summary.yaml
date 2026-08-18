@@ -1,0 +1,59 @@
+slug: autarc
+name: autarc
+website: https://www.autarc.energy/global
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.autarc.energy/global
+    route: /global
+    file: global.md
+    status: success
+    images_saved: 8
+  - url: https://www.autarc.energy/global/products/pro-app
+    route: /global/products/pro-app
+    file: global/products/pro-app.md
+    status: success
+    images_saved: 0
+  - url: https://www.autarc.energy/global/products/voice-agent
+    route: /global/products/voice-agent
+    file: global/products/voice-agent.md
+    status: success
+    images_saved: 0
+  - url: https://www.autarc.energy/global/products/offer-tool
+    route: /global/products/offer-tool
+    file: global/products/offer-tool.md
+    status: success
+    images_saved: 0
+  - url: https://www.autarc.energy/global/products/financing
+    route: /global/products/financing
+    file: global/products/financing.md
+    status: success
+    images_saved: 0
+  - url: https://www.autarc.energy/global/products/office
+    route: /global/products/office
+    file: global/products/office.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/682978d18146f4911e1eb622/6a3cec0029531c78fc2f7050_initial-login-BG.webp
+    file: 01_6a3cec0029531c78fc2f7050_initial-log.webp
+  - url: https://cdn.prod.website-files.com/682978d18146f4911e1eb622/6a450c1b8bfcfdeadfd3cc60_Zeit.webp
+    file: 02_6a450c1b8bfcfdeadfd3cc60_Zeit.webp
+  - url: >-
+      https://cdn.prod.website-files.com/682978d18146f4911e1eb622/6a271e1e37db38343e6a069f_00e81f88b753c2214c9814b67906fdf4_Hero_planning-ipad_DE.webp
+    file: 03_6a271e1e37db38343e6a069f_00e81f88b75.webp
+  - url: https://cdn.prod.website-files.com/682978d18146f4911e1eb622/6a60f0e3210e33b7b2957023_UK_KI-Kollege.webp
+    file: 04_6a60f0e3210e33b7b2957023_UK_KI-Kolle.webp
+  - url: https://cdn.prod.website-files.com/682978d18146f4911e1eb622/6a60ed4bf4f55b6a0a328e57_UK_Automatisierung.webp
+    file: 05_6a60ed4bf4f55b6a0a328e57_UK_Automati.webp
+  - url: https://cdn.prod.website-files.com/682978d18146f4911e1eb622/6a60ed497a3c6a3e7c77f451_UK_Planung.webp
+    file: 06_6a60ed497a3c6a3e7c77f451_UK_Planung.webp
+  - url: https://cdn.prod.website-files.com/682978d18146f4911e1eb622/6a60f1fa3af849d35a1fa154_UK_Vertrieb.webp
+    file: 07_6a60f1fa3af849d35a1fa154_UK_Vertrieb.webp
+  - url: https://cdn.prod.website-files.com/682978d18146f4911e1eb622/6a2ac000474e9dae7f5f4de6_Blog.webp
+    file: 08_6a2ac000474e9dae7f5f4de6_Blog.webp

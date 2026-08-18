@@ -1,0 +1,58 @@
+slug: complif
+name: Complif
+website: https://complif.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://complif.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.complif.com/solutions
+    route: /solutions
+    file: solutions.md
+    status: success
+    images_saved: 0
+  - url: https://www.complif.com/solutions/customer-risk-rating
+    route: /solutions/customer-risk-rating
+    file: solutions/customer-risk-rating.md
+    status: success
+    images_saved: 0
+  - url: https://www.complif.com/br/solutions/customer-risk-rating
+    route: /br/solutions/customer-risk-rating
+    file: br/solutions/customer-risk-rating.md
+    status: success
+    images_saved: 0
+  - url: https://www.complif.com/ar/solutions/customer-risk-rating
+    route: /ar/solutions/customer-risk-rating
+    file: ar/solutions/customer-risk-rating.md
+    status: success
+    images_saved: 0
+  - url: https://www.complif.com/mx/solutions/customer-risk-rating
+    route: /mx/solutions/customer-risk-rating
+    file: mx/solutions/customer-risk-rating.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/69b011a7362122dcaec520ab/6a10ace84ad2d57dbb56d09a_zoom_camera_blanco.svg
+    file: 01_6a10ace84ad2d57dbb56d09a_zoom_camera.svg
+  - url: https://cdn.prod.website-files.com/69b011a7362122dcaec520ab/6a07783288f62d5f6e0cff68_GP2.jpg
+    file: 02_6a07783288f62d5f6e0cff68_GP2.jpg
+  - url: https://cdn.prod.website-files.com/69b011a7362122dcaec520ab/6a149c74474bc67ac1efba25_Schroders.jpg
+    file: 03_6a149c74474bc67ac1efba25_Schroders.jpg
+  - url: https://cdn.prod.website-files.com/69b011a7362122dcaec520ab/69b837d065397979bf1b1f80_Logo.svg
+    file: 04_69b837d065397979bf1b1f80_Logo.svg
+  - url: https://cdn.prod.website-files.com/69b011a7362122dcaec520ab/6a15983fd5b682036f219fce_Netx.png
+    file: 05_6a15983fd5b682036f219fce_Netx.png
+  - url: https://cdn.prod.website-files.com/69b011a7362122dcaec520ab/6a0f83581a16506ac387545b_BBVA.svg
+    file: 06_6a0f83581a16506ac387545b_BBVA.svg
+  - url: https://cdn.prod.website-files.com/69b011a7362122dcaec520ab/6a10b4e1a8a0c7d96afc0a7d_Sonte%20X%202.svg
+    file: 07_6a10b4e1a8a0c7d96afc0a7d_Sonte_20X_2.svg
+  - url: https://cdn.prod.website-files.com/69b011a7362122dcaec520ab/6a10b4ca39c240c6450c7700_Banorte%202.svg
+    file: 08_6a10b4ca39c240c6450c7700_Banorte_202.svg

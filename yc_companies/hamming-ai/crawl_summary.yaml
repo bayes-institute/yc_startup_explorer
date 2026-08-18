@@ -1,0 +1,58 @@
+slug: hamming-ai
+name: Hamming AI
+website: https://hamming.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://hamming.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://hamming.ai/why-hamming
+    route: /why-hamming
+    file: why-hamming.md
+    status: success
+    images_saved: 0
+  - url: https://hamming.ai/customers
+    route: /customers
+    file: customers.md
+    status: success
+    images_saved: 0
+  - url: https://hamming.ai/case-studies/grove-ai
+    route: /case-studies/grove-ai
+    file: case-studies/grove-ai.md
+    status: success
+    images_saved: 0
+  - url: https://hamming.ai/case-studies/bland-labs
+    route: /case-studies/bland-labs
+    file: case-studies/bland-labs.md
+    status: success
+    images_saved: 0
+  - url: https://hamming.ai/case-studies/synthpop
+    route: /case-studies/synthpop
+    file: case-studies/synthpop.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://hamming.ai/images/call-ecosystem.svg?dpl=dpl_5cedrMYSkXF7QP3Fu1vWzvnbjBLC
+    file: 01_call-ecosystem.svg
+  - url: https://hamming.ai/images/generate-test-suites.svg?dpl=dpl_5cedrMYSkXF7QP3Fu1vWzvnbjBLC
+    file: 02_generate-test-suites.svg
+  - url: https://hamming.ai/images/call-ecosystem.svg?dpl=dpl_5cedrMYSkXF7QP3Fu1vWzvnbjBLC
+    file: 03_call-ecosystem.svg
+  - url: https://hamming.ai/images/ellipsis-health.png?dpl=dpl_5cedrMYSkXF7QP3Fu1vWzvnbjBLC
+    file: 04_ellipsis-health.png
+  - url: https://hamming.ai/images/netomi.svg?dpl=dpl_5cedrMYSkXF7QP3Fu1vWzvnbjBLC
+    file: 05_netomi.svg
+  - url: https://hamming.ai/images/mavenagi.svg?dpl=dpl_5cedrMYSkXF7QP3Fu1vWzvnbjBLC
+    file: 06_mavenagi.svg
+  - url: https://hamming.ai/images/yc-logo.svg?dpl=dpl_5cedrMYSkXF7QP3Fu1vWzvnbjBLC
+    file: 07_yc-logo.svg
+  - url: https://hamming.ai/images/yc-logo.svg?dpl=dpl_5cedrMYSkXF7QP3Fu1vWzvnbjBLC
+    file: 08_yc-logo.svg

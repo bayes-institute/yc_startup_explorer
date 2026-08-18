@@ -1,0 +1,42 @@
+slug: million-marker
+name: Million Marker
+website: https://www.millionmarker.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 5
+images_downloaded: 5
+skipped: null
+error: null
+pages:
+  - url: https://www.millionmarker.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 5
+  - url: https://millionmarker.com/about/faq
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://millionmarker.com/abou"
+  - url: https://millionmarker.com/about/team
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://millionmarker.com/abou"
+  - url: https://millionmarker.com/pure/product-guide
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://millionmarker.com/pure"
+  - url: https://millionmarker.com/
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://millionmarker.com/\", w"
+  - url: https://millionmarker.com/shop
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://millionmarker.com/shop"
+images:
+  - url: https://cdn.shopify.com/s/files/1/0558/6957/1159/files/2_Detect_Detox_Test_Kits_w_woman_in_mirror.png?v=1773358622
+    file: 02_2_Detect_Detox_Test_Kits_w_woman_in_.png
+  - url: https://cdn.shopify.com/s/files/1/0558/6957/1159/files/FirstpicPS.png?v=1764095641
+    file: 03_FirstpicPS.png
+  - url: https://millionmarker.com/images/home/Woman's%20Hand%20with%20Million%20Marker%20Sample%20Cup.png
+    file: 04_Woman_s_20Hand_20with_20Million_20Ma.png
+  - url: https://millionmarker.com/images/home/quiz.png
+    file: 05_quiz.png
+  - url: https://millionmarker.com/images/home/step3.png
+    file: 07_step3.png

@@ -1,0 +1,58 @@
+slug: antigen
+name: Antigen
+website: https://antigen.sh/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://antigen.sh/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://antigen.sh/enterprise
+    route: /enterprise
+    file: enterprise.md
+    status: success
+    images_saved: 7
+  - url: https://docs.antigen.sh/getting-started
+    route: /getting-started
+    file: getting-started.md
+    status: success
+    images_saved: 0
+  - url: https://status.antigen.sh/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://antigen.sh/machine
+    route: /machine
+    file: machine.md
+    status: success
+    images_saved: 0
+  - url: https://antigen.sh/trust
+    route: /trust
+    file: trust.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://antigen.sh/_next/static/media/antigen-mark-outline.05wuyi079hkbo.svg
+    file: 01_antigen-mark-outline_05wuyi079hkbo.svg
+  - url: https://antigen.sh/_next/static/media/power-bi.14zcfgr_8qzfx.svg
+    file: 02_power-bi_14zcfgr_8qzfx.svg
+  - url: https://antigen.sh/_next/static/media/gdpr.2g879_fq5n427.svg
+    file: 03_gdpr_2g879_fq5n427.svg
+  - url: https://antigen.sh/_next/static/media/hipaa.3oz1j30n33_qy.svg
+    file: 04_hipaa_3oz1j30n33_qy.svg
+  - url: https://antigen.sh/_next/static/media/nist.174xaigvxm2qy.svg
+    file: 05_nist_174xaigvxm2qy.svg
+  - url: https://antigen.sh/_next/static/media/production-policy-lattice.21x-uhc3qzoq8.svg
+    file: 06_production-policy-lattice_21x-uhc3qz.svg
+  - url: https://antigen.sh/_next/static/media/candlestick-iso-grid.1ybzan0ja87s3.svg
+    file: 07_candlestick-iso-grid_1ybzan0ja87s3.svg
+  - url: https://antigen.sh/_next/static/media/governance-audit-evidence.1d5szfcxesv0f.svg
+    file: 08_governance-audit-evidence_1d5szfcxes.svg

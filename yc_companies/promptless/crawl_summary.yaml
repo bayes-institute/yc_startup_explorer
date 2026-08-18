@@ -1,0 +1,58 @@
+slug: promptless
+name: Promptless
+website: https://promptless.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://promptless.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://promptless.ai/blog/product-updates/introducing-promptless-for-agent-instructions
+    route: /blog/product-updates/introducing-promptless-for-agent-instructions
+    file: blog/product-updates/introducing-promptless-for-agent-instructions.md
+    status: success
+    images_saved: 0
+  - url: https://promptless.ai/blog/product-updates/integration-health-alerts
+    route: /blog/product-updates/integration-health-alerts
+    file: blog/product-updates/integration-health-alerts.md
+    status: success
+    images_saved: 0
+  - url: https://promptless.ai/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://promptless.ai/demo
+    route: /demo
+    file: demo.md
+    status: success
+    images_saved: 0
+  - url: https://promptless.ai/blog/product-updates/teams-private-channel-file-access
+    route: /blog/product-updates/teams-private-channel-file-access
+    file: blog/product-updates/teams-private-channel-file-access.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://promptless.ai/_astro/promptless-demo-poster.C8bIgVq__Z1hrsiN.webp?dpl=dpl_2LV5QUKr4Z1BxqCJNtMAWVGH9MMs
+    file: 01_promptless-demo-poster_C8bIgVq__Z1hr.webp
+  - url: https://promptless.ai/site/logos/agents/agent-claude.png
+    file: 02_agent-claude.png
+  - url: https://promptless.ai/site/logos/agents/agent-codex.png
+    file: 03_agent-codex.png
+  - url: https://promptless.ai/site/logos/toolchain/github.svg
+    file: 04_github.svg
+  - url: https://promptless.ai/site/logos/agents/agent-gemini.png
+    file: 05_agent-gemini.png
+  - url: https://promptless.ai/site/virtuous-cycle-flywheel.svg
+    file: 06_virtuous-cycle-flywheel.svg
+  - url: https://promptless.ai/site/logos/agents/agent-cursor.png
+    file: 07_agent-cursor.png
+  - url: https://promptless.ai/site/logos/agents/agent-gemini-cli.png
+    file: 08_agent-gemini-cli.png

@@ -1,0 +1,58 @@
+slug: dimely
+name: Dimely
+website: https://dimely.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://dimely.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 7
+  - url: https://dimely.com/features
+    route: /features
+    file: features.md
+    status: success
+    images_saved: 1
+  - url: https://dimely.com/case-studies/forward-networks
+    route: /case-studies/forward-networks
+    file: case-studies/forward-networks.md
+    status: success
+    images_saved: 0
+  - url: https://dimely.com/integrations/netsuite
+    route: /integrations/netsuite
+    file: integrations/netsuite.md
+    status: success
+    images_saved: 0
+  - url: https://dimely.com/integrations/rillet
+    route: /integrations/rillet
+    file: integrations/rillet.md
+    status: success
+    images_saved: 0
+  - url: https://dimely.com/integrations/salesforce
+    route: /integrations/salesforce
+    file: integrations/salesforce.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://dimely.com/assets/office-common-AUvUrf1T.webp
+    file: 01_office-common-AUvUrf1T.webp
+  - url: https://dimely.com/assets/dimely-logo-CS8NJa9M.png
+    file: 02_dimely-logo-CS8NJa9M.png
+  - url: https://dimely.com/assets/office-loft-DzWNf3uA.webp
+    file: 03_office-loft-DzWNf3uA.webp
+  - url: https://dimely.com/assets/forward-networks-logo-CRHWoYJ0.jpg
+    file: 04_forward-networks-logo-CRHWoYJ0.jpg
+  - url: https://dimely.com/assets/onesignal-logo-CufyNODl.png
+    file: 05_onesignal-logo-CufyNODl.png
+  - url: https://dimely.com/assets/airbyte-logo-DEkg-ZJl.svg
+    file: 06_airbyte-logo-DEkg-ZJl.svg
+  - url: https://dimely.com/assets/checkr-logo-zz_QM5K2.png
+    file: 07_checkr-logo-zz_QM5K2.png
+  - url: https://dimely.com/assets/office-corridor-BaSdL8JZ.webp
+    file: 08_office-corridor-BaSdL8JZ.webp

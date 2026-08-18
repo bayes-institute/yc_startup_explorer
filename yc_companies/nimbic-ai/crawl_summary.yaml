@@ -1,0 +1,26 @@
+slug: nimbic-ai
+name: Nimbic AI
+website: https://nimbic-ai.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 2
+pages_failed: 0
+images_downloaded: 2
+skipped: null
+error: null
+pages:
+  - url: https://nimbic-ai.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 2
+  - url: https://nimbic-ai.com/book-demo
+    route: /book-demo
+    file: book-demo.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://nimbic-ai.com/yc-logo.svg
+    file: 01_yc-logo.svg
+  - url: https://nimbic-ai.com/logo.svg
+    file: 02_logo.svg

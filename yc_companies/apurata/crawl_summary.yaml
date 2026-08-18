@@ -1,0 +1,58 @@
+slug: apurata
+name: Apurata
+website: https://apurata.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://apurata.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://apurata.com/blog/productos-financieros/
+    route: /blog/productos-financieros/
+    file: blog/productos-financieros.md
+    status: success
+    images_saved: 2
+  - url: https://apurata.com/blog/faq/
+    route: /blog/faq/
+    file: blog/faq.md
+    status: success
+    images_saved: 1
+  - url: https://apurata.com/blog/productos-financieros/page/2/
+    route: /blog/productos-financieros/page/2/
+    file: blog/productos-financieros/page/2.md
+    status: success
+    images_saved: 3
+  - url: https://apurata.com/blog/productos-financieros/page/18/
+    route: /blog/productos-financieros/page/18/
+    file: blog/productos-financieros/page/18.md
+    status: success
+    images_saved: 1
+  - url: https://apurata.com/blog/productos-financieros/page/3/
+    route: /blog/productos-financieros/page/3/
+    file: blog/productos-financieros/page/3.md
+    status: success
+    images_saved: 1
+images:
+  - url: https://apurata.com/wp-content/uploads/2023/01/cajas-prestamos-por-convenio.jpg
+    file: 01_cajas-prestamos-por-convenio.jpg
+  - url: https://apurata.com/wp-content/uploads/2019/11/solicitar-precc81stamo.png
+    file: 02_solicitar-precc81stamo.png
+  - url: https://apurata.com/wp-content/uploads/2019/11/solicitar-precc81stamo.png
+    file: 03_solicitar-precc81stamo.png
+  - url: https://apurata.com/wp-content/uploads/2020/09/caja-huancayo-prestamos-personales-1024x576.jpg
+    file: 04_caja-huancayo-prestamos-personales-1.jpg
+  - url: https://apurata.com/wp-content/uploads/2022/10/prestamos-de-1000-soles.jpg
+    file: 05_prestamos-de-1000-soles.jpg
+  - url: https://apurata.com/wp-content/uploads/2019/11/solicitar-precc81stamo.png
+    file: 06_solicitar-precc81stamo.png
+  - url: https://apurata.com/wp-content/uploads/2019/11/solicitar-precc81stamo.png
+    file: 07_solicitar-precc81stamo.png
+  - url: https://apurata.com/wp-content/uploads/2023/01/interbank-prestamo-compra-de-deuda.jpg
+    file: 08_interbank-prestamo-compra-de-deuda.jpg

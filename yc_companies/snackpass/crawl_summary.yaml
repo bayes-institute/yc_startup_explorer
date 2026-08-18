@@ -1,0 +1,48 @@
+slug: snackpass
+name: Snackpass
+website: https://snackpass.co
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 5
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://snackpass.co
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.snackpass.co/customer-stories
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.snackpass.co/custo"
+  - url: https://www.snackpass.co/book-a-demo
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.snackpass.co/book-"
+  - url: https://www.snackpass.co/faq
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.snackpass.co/faq\","
+  - url: https://www.snackpass.co/
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.snackpass.co/\", wa"
+  - url: https://creators.snackpass.co/
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://creators.snackpass.co/"
+images:
+  - url: https://www.snackpass.co/marketing/assets/owner-amin.jpg
+    file: 01_owner-amin.jpg
+  - url: https://www.snackpass.co/marketing/assets/prod-hero-counter.png
+    file: 02_prod-hero-counter.png
+  - url: https://www.snackpass.co/marketing/assets/owner-marcelo.jpg
+    file: 03_owner-marcelo.jpg
+  - url: https://www.snackpass.co/marketing/assets/owner-andrew.jpg
+    file: 04_owner-andrew.jpg
+  - url: https://www.snackpass.co/marketing/assets/prod-dual-screen.png
+    file: 05_prod-dual-screen.png
+  - url: https://www.snackpass.co/marketing/assets/prod-handheld.png
+    file: 06_prod-handheld.png
+  - url: https://www.snackpass.co/marketing/assets/prod-standing-kiosk.png
+    file: 07_prod-standing-kiosk.png
+  - url: https://www.snackpass.co/marketing/assets/prod-app.png
+    file: 08_prod-app.png

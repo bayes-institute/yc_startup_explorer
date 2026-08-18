@@ -1,0 +1,58 @@
+slug: adentris
+name: Adentris
+website: https://www.adentris.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.adentris.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.adentris.com/solutions/documentation-compliance
+    route: /solutions/documentation-compliance
+    file: solutions/documentation-compliance.md
+    status: success
+    images_saved: 0
+  - url: https://www.adentris.com/solutions/documentation-co-pilot
+    route: /solutions/documentation-co-pilot
+    file: solutions/documentation-co-pilot.md
+    status: success
+    images_saved: 0
+  - url: https://www.adentris.com/solutions/autonomous-coding
+    route: /solutions/autonomous-coding
+    file: solutions/autonomous-coding.md
+    status: success
+    images_saved: 0
+  - url: https://www.adentris.com/solutions/prior-auth-autopilot
+    route: /solutions/prior-auth-autopilot
+    file: solutions/prior-auth-autopilot.md
+    status: success
+    images_saved: 0
+  - url: https://www.adentris.com/solutions/discharge-summaries
+    route: /solutions/discharge-summaries
+    file: solutions/discharge-summaries.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.adentris.com/assets/logos/users/aao-recovery.jpg
+    file: 01_aao-recovery.jpg
+  - url: https://www.adentris.com/assets/logos/users/ops.png
+    file: 02_ops.png
+  - url: https://www.adentris.com/assets/logos/sobrius.svg
+    file: 03_sobrius.svg
+  - url: https://www.adentris.com/assets/logos/sobrius.svg
+    file: 04_sobrius.svg
+  - url: https://www.adentris.com/assets/logos/institutional/ache.svg
+    file: 05_ache.svg
+  - url: https://www.adentris.com/assets/logos/cdl.svg
+    file: 06_cdl.svg
+  - url: https://www.adentris.com/assets/logos/users/berkeley-research-group.svg
+    file: 07_berkeley-research-group.svg
+  - url: https://www.adentris.com/assets/logos/simplifyance.svg
+    file: 08_simplifyance.svg

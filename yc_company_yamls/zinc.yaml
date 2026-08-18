@@ -1,0 +1,53 @@
+slug: zinc
+name: Zinc
+url: https://www.ycombinator.com/companies/zinc
+tagline: 'The secret backbone of e-commerce. '
+description: "Zinc is building the programmable commerce layer for the internet. Our API already enables tens of thousands of transactions each month, and our goal is much bigger: a world where any purchase online can be automated and integrated through a simple API. \r\n\r\nAs commerce shifts to automation, AI, and agents — the purchasing layer of the internet will become essential infrastructure — which is what we're building at Zinc."
+batch: W14
+batch_name: Winter 2014
+status: Active
+year_founded: 2014
+team_size: 10
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - E-commerce
+market_industries:
+  primary: Commerce & Marketplaces
+  secondary: null
+  segment:
+    l1: Commerce Enablement Infrastructure
+    l2: Payments, Financing & Merchant Analytics
+    confidence: 0.75
+    adjacent: Commerce Enablement Infrastructure > Fulfillment, Logistics & Store Operations
+    rationale: Programmable commerce API automating purchases across online retailers. Infrastructure enabling commerce automation and integration; positioned as payments/API infrastructure layer.
+tags: null
+links:
+  website: http://zinc.com
+  linkedin: null
+  twitter: null
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Doug Feigelson
+    role: Founder
+    bio: CEO @ Mystro (mystrodriver.com)
+    twitter: null
+    linkedin: https://www.linkedin.com/in/doug-feigelson-95371825
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/3602e2f7ae1f5fad4ab2f81988f5a56ece3205f0.jpg
+  - name: John Wang
+    role: Founder/Chief Engineer
+    bio: CTO / Co-founder at Assembled (www.assembled.com)
+    twitter: null
+    linkedin: https://www.linkedin.com/in/johnjianwang
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/577b6fa06a39961ba2ab4eefedf2f26826d9bf9e.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 634
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/9e768d3f8a03bbe8bb43ac408c234667e84c0db6.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

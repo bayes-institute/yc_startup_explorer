@@ -1,0 +1,60 @@
+slug: zencoder
+name: Zencoder
+url: https://www.ycombinator.com/companies/zencoder
+tagline: "Video Encoding API,\r\nOpen source video player (video.js)"
+description: 'Zencoder is a cloud-based video and audio encoding product suite from Brightcove (NASDAQ: BCOV), a leading global provider of cloud content services. The Zencoder service provides customers with high quality, reliable encoding of live and on-demand video and access to unlimited video encoding power without having to pay for, manage and scale expensive hardware and software.'
+batch: W10
+batch_name: Winter 2010
+status: Acquired
+year_founded: null
+team_size: 11
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Video
+  - API
+market_industries:
+  primary: Software
+  secondary: Media & Entertainment
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: APIs, Integration & Communication Infrastructure
+    confidence: 0.8
+    adjacent: Vertical & Industry-Specific Software > Scientific, Media & Specialized Domain Software
+    rationale: Zencoder provides a Video Encoding API and open-source video player (video.js), serving developers who need media processing infrastructure — a developer-facing API product in the media/streaming infrastructure space.
+tags: null
+links:
+  website: http://zencoder.com
+  linkedin: null
+  twitter: null
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/zencoder
+  github: null
+founders:
+  - name: Jon Dahl
+    role: Founder/CEO
+    bio: Jon is a former engineer and current startup founder at Mux (video for developers). He built software early in the life of Mux, but accidentally dropped the production database and was made CEO. Before Mux, Jon was co-founder at Zencoder until the company was acquired. He’s proud to say he never dropped the production database at Zencoder.
+    twitter: https://twitter.com/jondahl
+    linkedin: https://www.linkedin.com/in/zencoder
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6cc2cc3e41c94dc6a9b65ddd47a451fd92bd4fec.jpg
+  - name: Steve Heffernan
+    role: Founder/Head of Product Design & Marketing
+    bio: Founder of Zencoder (YC W'10, acquired) and Mux (YC W'16). Creator of the popular web video player Video.js. Father of 2 kids, 3 months apart in age, same biological mother (figure that one out).
+    twitter: https://twitter.com/heff
+    linkedin: https://www.linkedin.com/in/heffernan
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ef5ac504bc024c23a3c6b82b6e8eccf0d64b2a38.jpg
+  - name: Brandon Arbini
+    role: Founder/Vice President of Product Development and Engineering
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/brandonarbini
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/52e6d2c6bcdb05286ba47e7bcb95d6822a1b39cc.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 223
+  small_logo_url: null
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

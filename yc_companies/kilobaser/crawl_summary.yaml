@@ -1,0 +1,40 @@
+slug: kilobaser
+name: Kilobaser
+website: https://www.kilobaser.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.kilobaser.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://kilobaser.com/post/customer-story-dr-amitabha-sarkar
+    route: /post/customer-story-dr-amitabha-sarkar
+    file: post/customer-story-dr-amitabha-sarkar.md
+    status: success
+    images_saved: 0
+  - url: https://kilobaser.com/demo
+    route: /demo
+    file: demo.md
+    status: success
+    images_saved: 0
+  - url: https://kilobaser.com/customer-stories
+    route: /customer-stories
+    file: customer-stories.md
+    status: success
+    images_saved: 0
+  - url: https://kilobaser.com/post/customer-story-malaysia-dr-tam-yew-joon
+    route: /post/customer-story-malaysia-dr-tam-yew-joon
+    file: post/customer-story-malaysia-dr-tam-yew-joon.md
+    status: success
+    images_saved: 0
+  - url: https://kilobaser.com/post/customer-story-brazil-dr-sergio-nozawa
+    status: failed
+    error: "page.goto: Timeout 22000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://kilobaser.com/post/cus"
+images: []

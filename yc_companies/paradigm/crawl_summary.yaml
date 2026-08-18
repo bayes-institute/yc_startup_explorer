@@ -1,0 +1,58 @@
+slug: paradigm
+name: Paradigm
+website: https://www.paradigmai.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.paradigmai.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.paradigmai.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.paradigmai.com/book-demo
+    route: /book-demo
+    file: book-demo.md
+    status: success
+    images_saved: 0
+  - url: https://www.paradigmai.com/guides
+    route: /guides
+    file: guides.md
+    status: success
+    images_saved: 0
+  - url: https://www.paradigmai.com/guides/platform
+    route: /guides/platform
+    file: guides/platform.md
+    status: success
+    images_saved: 0
+  - url: https://docs.paradigmai.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.paradigmai.com/assets/logos/data-sources/outlook.svg
+    file: 01_outlook.svg
+  - url: https://www.paradigmai.com/assets/logos/data-sources/gmail.svg
+    file: 02_gmail.svg
+  - url: https://www.paradigmai.com/assets/logos/data-sources/outlook.svg
+    file: 03_outlook.svg
+  - url: https://www.paradigmai.com/assets/logos/data-sources/salesforce.webp
+    file: 04_salesforce.webp
+  - url: https://www.paradigmai.com/assets/logos/data-sources/dealcloud.webp
+    file: 05_dealcloud.webp
+  - url: https://www.paradigmai.com/assets/logos/data-sources/affinity.webp
+    file: 06_affinity.webp
+  - url: https://www.paradigmai.com/assets/logos/data-sources/hubspot.webp
+    file: 07_hubspot.webp
+  - url: https://www.paradigmai.com/assets/logos/data-sources/attio.webp
+    file: 08_attio.webp

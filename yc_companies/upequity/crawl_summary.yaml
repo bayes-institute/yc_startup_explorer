@@ -1,0 +1,58 @@
+slug: upequity
+name: UpEquity
+website: http://www.upequity.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://www.upequity.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.upequity.com/buy-before-you-sell#faqs
+    route: /buy-before-you-sell
+    file: buy-before-you-sell.md
+    status: success
+    images_saved: 1
+  - url: https://www.upequity.com/#main-content
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://upequity.com/?hsLang=en
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.upequity.com/agents-and-lenders
+    route: /agents-and-lenders
+    file: agents-and-lenders.md
+    status: success
+    images_saved: 1
+  - url: https://www.upequity.com/trade-up-resources
+    route: /trade-up-resources
+    file: trade-up-resources.md
+    status: success
+    images_saved: 6
+images:
+  - url: https://www.upequity.com/hubfs/Keys-1.png
+    file: 01_Keys-1.png
+  - url: https://www.upequity.com/hubfs/Keys-1.png
+    file: 02_Keys-1.png
+  - url: https://www.upequity.com/hubfs/4-1.svg
+    file: 03_4-1.svg
+  - url: https://www.upequity.com/hubfs/3-1.svg
+    file: 04_3-1.svg
+  - url: https://www.upequity.com/hubfs/2-1.svg
+    file: 05_2-1.svg
+  - url: https://www.upequity.com/hubfs/How%20it%20Works%20-%20For%20Agents.svg
+    file: 06_How_20it_20Works_20-_20For_20Agents.svg
+  - url: https://www.upequity.com/hubfs/Step%20by%20Step%20(2).svg
+    file: 07_Step_20by_20Step_20_2_.svg
+  - url: https://www.upequity.com/hubfs/Explainer%20video.svg
+    file: 08_Explainer_20video.svg

@@ -1,0 +1,56 @@
+slug: keydb
+name: KeyDB
+url: https://www.ycombinator.com/companies/keydb
+tagline: The only database you'll ever need
+description: KeyDB is a fast key value database that combines in memory caching and FLASH persistence in a single package.
+batch: S20
+batch_name: Summer 2020
+status: Acquired
+year_founded: 2019
+team_size: 2
+location: Toronto, Canada
+city: Toronto
+country: CA
+industries:
+  - Open Source
+  - Databases
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: Databases, Storage & Data Engineering Infrastructure
+    confidence: 0.95
+    rationale: KeyDB is a high-performance key-value database combining in-memory caching with flash persistence, a canonical database infrastructure product bought by backend engineers.
+tags: null
+links:
+  website: https://keydb.dev
+  linkedin: https://www.linkedin.com/company/eqalphatechnology/?viewAsMember=true
+  twitter: https://twitter.com/realkeydb
+  facebook: https://www.facebook.com/EQ-Alpha-Technology-285755075380958/
+  crunchbase: null
+  github: null
+founders:
+  - name: John Sully
+    role: Founder
+    bio: |-
+      John wrote his first program at the age of 8, and since then has a history of pushing the limits of technology.
+
+      At Microsoft John was responsible for ensuring Excel’s performance was orders of magnitude faster than the competition.  John also lead a team effort to port Excel’s grid rendering stack to Android and iOS ensuring Excel would be a dominate player in a mobile first world.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/jdsully/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d95e075a27ca26aae6b42abbab2dd227c7dcd71e.jpg
+  - name: Ben Schermel
+    role: Founder
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/ben-schermel-b68105179/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/90bce9a104dcc3787d67b577b75ea9d3613657d4.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 21957
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/b0ddabf66cf6f4f3a36b5e768350a5f89ef3693a.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

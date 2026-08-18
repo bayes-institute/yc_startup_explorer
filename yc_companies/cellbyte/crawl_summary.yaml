@@ -1,0 +1,70 @@
+slug: cellbyte
+name: Cellbyte
+website: https://www.cellbyte.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 7
+pages_failed: 0
+images_downloaded: 8
+error: null
+pages:
+  - url: https://www.cellbyte.com/
+    route: /
+    file: index.md
+    status: success
+    images: 8
+  - url: https://www.cellbyte.com/book-a-demo
+    route: /book-a-demo
+    file: book-a-demo.md
+    status: success
+    images: 0
+  - url: https://www.cellbyte.com/platform#1-drug-explorer
+    route: /platform
+    file: platform.md
+    status: success
+    images: 0
+  - url: https://www.cellbyte.com/security
+    route: /security
+    file: security.md
+    status: success
+    images: 0
+  - url: https://www.cellbyte.com/about#newsroom
+    route: /about
+    file: about.md
+    status: success
+    images: 0
+  - url: https://www.cellbyte.com/blog/seed-round
+    route: /blog/seed-round
+    file: blog/seed-round.md
+    status: success
+    images: 0
+  - url: https://trust.cellbyte.com/
+    route: /
+    file: index.md
+    status: success
+    images: 0
+images:
+  - url: https://framerusercontent.com/images/hOZzLzazrbznCwa0lQbNzIQvrw.jpg?width=3380&height=2535
+    file: 01_hOZzLzazrbznCwa0lQbNzIQvrw.jpg
+    alt: ''
+  - url: https://framerusercontent.com/images/Metyhfg6DGP12TTHoLThnSt7BjI.jpg?width=3380&height=2535
+    file: 02_Metyhfg6DGP12TTHoLThnSt7BjI.jpg
+    alt: ''
+  - url: https://framerusercontent.com/images/PG2pFswnbeadGhguZ7JJjT4ks.jpg?width=3380&height=2535
+    file: 03_PG2pFswnbeadGhguZ7JJjT4ks.jpg
+    alt: ''
+  - url: https://framerusercontent.com/images/w7ApmOcpip1pfoSrzdc3HsNbTTo.jpg?width=3380&height=2535
+    file: 04_w7ApmOcpip1pfoSrzdc3HsNbTTo.jpg
+    alt: ''
+  - url: https://framerusercontent.com/images/c08ODj5qxKhdzM1XR2VBfPi4uRA.png?width=86&height=96
+    file: 05_c08ODj5qxKhdzM1XR2VBfPi4uRA.png
+    alt: ''
+  - url: https://framerusercontent.com/images/ovOBPf1sFCrhHnY8Kgh6KXH2pG0.png?width=96&height=96
+    file: 06_ovOBPf1sFCrhHnY8Kgh6KXH2pG0.png
+    alt: ''
+  - url: https://framerusercontent.com/images/99gyOy6ThbWA28HGa4p91GpbgS8.png?width=88&height=96
+    file: 07_99gyOy6ThbWA28HGa4p91GpbgS8.png
+    alt: ''
+  - url: https://framerusercontent.com/images/1zCVPRf7dRyxBa3MA4501OVssw.png?width=288&height=288
+    file: 08_1zCVPRf7dRyxBa3MA4501OVssw.png
+    alt: ''

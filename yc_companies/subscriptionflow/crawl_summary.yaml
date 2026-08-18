@@ -1,0 +1,58 @@
+slug: subscriptionflow
+name: SubscriptionFlow
+website: http://www.subscriptionflow.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://www.subscriptionflow.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 4
+  - url: https://www.subscriptionflow.com/case-study/kamp-solutions/
+    route: /case-study/kamp-solutions/
+    file: case-study/kamp-solutions.md
+    status: success
+    images_saved: 1
+  - url: https://www.subscriptionflow.com/pricing-engine/
+    route: /pricing-engine/
+    file: pricing-engine.md
+    status: success
+    images_saved: 0
+  - url: https://www.subscriptionflow.com/customer-retention-management/
+    route: /customer-retention-management/
+    file: customer-retention-management.md
+    status: success
+    images_saved: 3
+  - url: https://www.subscriptionflow.com/integrations/
+    route: /integrations/
+    file: integrations.md
+    status: success
+    images_saved: 0
+  - url: https://www.subscriptionflow.com/subscription-management-software-for-enterprises/
+    route: /subscription-management-software-for-enterprises/
+    file: subscription-management-software-for-enterprises.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.subscriptionflow.com/wp-content/uploads/2026/05/blink-payment-logo.svg
+    file: 01_blink-payment-logo.svg
+  - url: https://www.subscriptionflow.com/wp-content/uploads/2026/05/openservelogo.svg
+    file: 02_openservelogo.svg
+  - url: https://www.subscriptionflow.com/wp-content/uploads/2026/05/gymlaunch-logo.svg
+    file: 03_gymlaunch-logo.svg
+  - url: https://www.subscriptionflow.com/wp-content/uploads/2026/05/KGLlogo.svg
+    file: 04_KGLlogo.svg
+  - url: https://www.subscriptionflow.com/wp-content/uploads/2022/06/kamp-solutions-logo.svg
+    file: 05_kamp-solutions-logo.svg
+  - url: https://www.subscriptionflow.com/wp-content/uploads/2022/06/image1.svg
+    file: 06_image1.svg
+  - url: https://www.subscriptionflow.com/wp-content/uploads/2022/05/Customer-Retention-Management.svg
+    file: 07_Customer-Retention-Management.svg
+  - url: https://www.subscriptionflow.com/wp-content/uploads/2022/05/icon-2.svg
+    file: 08_icon-2.svg

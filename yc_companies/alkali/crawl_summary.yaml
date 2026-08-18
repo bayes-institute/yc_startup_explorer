@@ -1,0 +1,61 @@
+slug: alkali
+name: Alkali
+website: https://alkali.engineering
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://alkali.engineering
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: >-
+      https://auth.takeoff.alkali.engineering/storage/v1/object/public/takeoff-demo-artifacts/Steel%20Takeoff%20Speedrun%20with%20AI%20Estimation%20-%20cropped%20top%2010.mp4
+    route: >-
+      /storage/v1/object/public/takeoff-demo-artifacts/Steel%20Takeoff%20Speedrun%20with%20AI%20Estimation%20-%20cropped%20top%2010.mp4
+    file: >-
+      storage/v1/object/public/takeoff-demo-artifacts/Steel%20Takeoff%20Speedrun%20with%20AI%20Estimation%20-%20cropped%20top%2010.mp4.md
+    status: success
+    images_saved: 0
+  - url: https://www.alkali.engineering/home
+    route: /home
+    file: home.md
+    status: success
+    images_saved: 0
+  - url: https://www.alkali.engineering/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://www.alkali.engineering/blog/how-alkali-is-different-than-chatgpt
+    route: /blog/how-alkali-is-different-than-chatgpt
+    file: blog/how-alkali-is-different-than-chatgpt.md
+    status: success
+    images_saved: 0
+  - url: https://www.alkali.engineering/blog/how-to-do-a-steel-takeoff
+    route: /blog/how-to-do-a-steel-takeoff
+    file: blog/how-to-do-a-steel-takeoff.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.alkali.engineering/logos/asw-logo-blue-normalized.png
+    file: 01_asw-logo-blue-normalized.png
+  - url: https://www.alkali.engineering/logos/asw-logo-blue-normalized.png
+    file: 02_asw-logo-blue-normalized.png
+  - url: https://www.alkali.engineering/logos/d5-ironworks-logo-blue-normalized.png
+    file: 03_d5-ironworks-logo-blue-normalized.png
+  - url: https://www.alkali.engineering/logos/d5-ironworks-logo-blue-normalized.png
+    file: 04_d5-ironworks-logo-blue-normalized.png
+  - url: https://www.alkali.engineering/logos/arcline-logo-blue-normalized.png
+    file: 05_arcline-logo-blue-normalized.png
+  - url: https://www.alkali.engineering/logos/arcline-logo-blue-normalized.png
+    file: 06_arcline-logo-blue-normalized.png
+  - url: https://www.alkali.engineering/logos/iwp-logo-blue-normalized.png
+    file: 07_iwp-logo-blue-normalized.png
+  - url: https://www.alkali.engineering/logos/iwp-logo-blue-normalized.png
+    file: 08_iwp-logo-blue-normalized.png

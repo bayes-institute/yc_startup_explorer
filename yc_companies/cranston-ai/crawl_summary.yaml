@@ -1,0 +1,58 @@
+slug: cranston-ai
+name: Cranston AI
+website: https://www.cranston.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.cranston.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://cranston.ai/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://cranston.ai/security
+    route: /security
+    file: security.md
+    status: success
+    images_saved: 0
+  - url: https://cranston.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://cranston.ai/company
+    route: /company
+    file: company.md
+    status: success
+    images_saved: 0
+  - url: https://app.cranston.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cranston.ai/static/bg/sierra-poster-1920.webp
+    file: 01_sierra-poster-1920.webp
+  - url: https://cranston.ai/static/bg/mammoth-1200.webp
+    file: 02_mammoth-1200.webp
+  - url: https://cranston.ai/static/logo.svg
+    file: 03_logo.svg
+  - url: https://cranston.ai/static/logo.svg
+    file: 04_logo.svg
+  - url: https://cranston.ai/static/logo.svg
+    file: 05_logo.svg
+  - url: https://cranston.ai/static/logo.svg
+    file: 06_logo.svg
+  - url: https://cranston.ai/static/logo.svg
+    file: 07_logo.svg
+  - url: https://cranston.ai/static/bg/sf-1200.webp
+    file: 08_sf-1200.webp

@@ -1,0 +1,48 @@
+slug: maritime-fusion
+name: Maritime Fusion
+website: https://maritimefusion.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 3
+skipped: null
+error: null
+pages:
+  - url: https://maritimefusion.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://www.maritimefusion.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 1
+  - url: https://www.maritimefusion.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://www.maritimefusion.com/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://www.maritimefusion.com/blog/hts-power-for-ai-datacenters
+    route: /blog/hts-power-for-ai-datacenters
+    file: blog/hts-power-for-ai-datacenters.md
+    status: success
+    images_saved: 0
+  - url: https://www.maritimefusion.com/blog/fusion-first-big-market-ocean-not-grid
+    route: /blog/fusion-first-big-market-ocean-not-grid
+    file: blog/fusion-first-big-market-ocean-not-grid.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/68c1131fd681d647a4af848a/68c1131fd681d647a4af8537_Combinator.svg
+    file: 01_68c1131fd681d647a4af8537_Combinator.svg
+  - url: https://cdn.prod.website-files.com/68c1131fd681d647a4af848a/68c1131fd681d647a4af8514_SpaceX.png
+    file: 02_68c1131fd681d647a4af8514_SpaceX.png
+  - url: https://cdn.prod.website-files.com/68c1131fd681d647a4af848a/68c1131fd681d647a4af8537_Combinator.svg
+    file: 03_68c1131fd681d647a4af8537_Combinator.svg

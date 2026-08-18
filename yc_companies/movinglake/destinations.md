@@ -1,0 +1,64 @@
+# Destinations
+
+**URL:** https://movinglake.com/destinations
+**Description:** A list of all destinations supported by MovingLake
+
+---
+
+## Destinations for any API plus for a wide variety of data repositories
+
+Click on any of the following destinations to learn more
+
+#### AMAZON S3 DESTINATION
+
+#### APACHE PINOT DESTINATION
+
+#### AZURE SYNAPSE ANALYTICS DESTINATION
+
+#### BIGQUERY DESTINATION
+
+#### CASSANDRA DESTINATION
+
+#### CLICKHOUSE DESTINATION
+
+#### DATABRICKS DESTINATION
+
+#### FIREBASE DESTINATION
+
+#### FIREBOLT DESTINATION
+
+#### GOOGLE CLOUD STORAGE DESTINATION
+
+#### GOOGLE PUB/SUB DESTINATION
+
+#### GOOGLE SHEETS DESTINATION
+
+#### HTTP DESTINATION
+
+#### IMPLY DESTINATION
+
+#### KAFKA DESTINATION
+
+#### MATERIALIZE DESTINATION
+
+#### MONGODB DESTINATION
+
+#### MYSQL DESTINATION
+
+#### POSTGRES DESTINATION
+
+#### REDPANDA DESTINATION
+
+#### REDSHIFT DESTINATION
+
+#### ROCKETSET DESTINATION
+
+#### SINGLESTORE DESTINATION
+
+#### SNOWFLAKE DESTINATION
+
+#### SQL SERVER DESTINATION
+
+#### TIMEPLUS DESTINATION
+
+## Request a new Destination

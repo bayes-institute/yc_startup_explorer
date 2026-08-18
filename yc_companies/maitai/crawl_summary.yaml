@@ -1,0 +1,42 @@
+slug: maitai
+name: Maitai
+website: https://trymaitai.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://trymaitai.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://trymaitai.com/product/platform
+    route: /product/platform
+    file: product/platform.md
+    status: success
+    images_saved: 0
+  - url: https://trymaitai.com/use-cases/voice-agents
+    route: /use-cases/voice-agents
+    file: use-cases/voice-agents.md
+    status: success
+    images_saved: 0
+  - url: https://trymaitai.com/use-cases/complex-classification
+    route: /use-cases/complex-classification
+    file: use-cases/complex-classification.md
+    status: success
+    images_saved: 0
+  - url: https://trymaitai.com/product/models
+    route: /product/models
+    file: product/models.md
+    status: success
+    images_saved: 0
+  - url: https://trymaitai.com/product/workflows
+    route: /product/workflows
+    file: product/workflows.md
+    status: success
+    images_saved: 0
+images: []

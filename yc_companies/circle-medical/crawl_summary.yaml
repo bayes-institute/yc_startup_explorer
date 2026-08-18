@@ -1,0 +1,58 @@
+slug: circle-medical
+name: Circle Medical
+website: https://circlemedical.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://circlemedical.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://my.circlemedical.com/payment/?product_id=de491cb3-9d55-450f-a875-cb7afb21b285
+    route: /payment/
+    file: payment.md
+    status: success
+    images_saved: 0
+  - url: https://my.circlemedical.com/payment/?product_id=aa061a25-546a-45e8-b432-014a46edfc22
+    route: /payment/
+    file: payment.md
+    status: success
+    images_saved: 0
+  - url: https://my.circlemedical.com/payment/?product_id=5c2673a1-3b2f-4ee9-95b6-d876a1a8ed7e
+    route: /payment/
+    file: payment.md
+    status: success
+    images_saved: 0
+  - url: https://my.circlemedical.com/payment/?product_id=bcf7cd13-f627-4d0a-8310-277a89bc96f8
+    route: /payment/
+    file: payment.md
+    status: success
+    images_saved: 0
+  - url: https://my.circlemedical.com/payment/?product_id=c75ddf4c-fa3f-4799-9e5b-83b5d6814702
+    route: /payment/
+    file: payment.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.circlemedical.com/_astro/adhd-pill.BGH_Vohn.webp
+    file: 01_adhd-pill_BGH_Vohn.webp
+  - url: https://www.circlemedical.com/_astro/annual-checkup-pill.D22In1Pi.webp
+    file: 02_annual-checkup-pill_D22In1Pi.webp
+  - url: https://www.circlemedical.com/_astro/skin-care-pill.DBPyuP6i.webp
+    file: 03_skin-care-pill_DBPyuP6i.webp
+  - url: https://www.circlemedical.com/_astro/adhd-pill.BGH_Vohn.webp
+    file: 04_adhd-pill_BGH_Vohn.webp
+  - url: https://www.circlemedical.com/_astro/annual-checkup-pill.D22In1Pi.webp
+    file: 05_annual-checkup-pill_D22In1Pi.webp
+  - url: https://www.circlemedical.com/_astro/skin-care-pill.DBPyuP6i.webp
+    file: 06_skin-care-pill_DBPyuP6i.webp
+  - url: https://www.circlemedical.com/_astro/mental-health-pill.8nYAMryI.webp
+    file: 07_mental-health-pill_8nYAMryI.webp
+  - url: https://www.circlemedical.com/_astro/mental-health-pill.8nYAMryI.webp
+    file: 08_mental-health-pill_8nYAMryI.webp

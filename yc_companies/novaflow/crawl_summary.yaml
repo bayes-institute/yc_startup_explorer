@@ -1,0 +1,27 @@
+slug: novaflow
+name: Novaflow
+website: https://www.novaflowapp.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 3
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.novaflowapp.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.novaflowapp.com/coming-soon
+    route: /coming-soon
+    file: coming-soon.md
+    status: success
+    images_saved: 0
+  - url: https://www.novaflowapp.com/404
+    route: /404
+    file: 404.md
+    status: success
+    images_saved: 0
+images: []

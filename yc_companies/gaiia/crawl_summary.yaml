@@ -1,0 +1,58 @@
+slug: gaiia
+name: gaiia
+website: http://gaiia.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://gaiia.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://gaiia.com/products/customer-management
+    route: /products/customer-management
+    file: products/customer-management.md
+    status: success
+    images_saved: 0
+  - url: https://gaiia.com/products/customer-management-1
+    route: /products/customer-management-1
+    file: products/customer-management-1.md
+    status: success
+    images_saved: 0
+  - url: https://gaiia.com/case-studies/how-data-stream-increased-their-csr-efficiency
+    route: /case-studies/how-data-stream-increased-their-csr-efficiency
+    file: case-studies/how-data-stream-increased-their-csr-efficiency.md
+    status: success
+    images_saved: 0
+  - url: https://gaiia.com/case-studies/how-oxio-increased-their-conversion-rate-for-new-customers-by-6x
+    route: /case-studies/how-oxio-increased-their-conversion-rate-for-new-customers-by-6x
+    file: case-studies/how-oxio-increased-their-conversion-rate-for-new-customers-by-6x.md
+    status: success
+    images_saved: 0
+  - url: https://gaiia.com/case-studies/how-oxio-reduced-customer-churn-by-25
+    route: /case-studies/how-oxio-reduced-customer-churn-by-25
+    file: case-studies/how-oxio-reduced-customer-churn-by-25.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/685d8548ff18f67e0ca8eebe/68c468042785d44aa330eb80_logo-freedom.png
+    file: 01_68c468042785d44aa330eb80_logo-freedo.png
+  - url: https://cdn.prod.website-files.com/685d8548ff18f67e0ca8eebe/68b0b0378a778aadb94ed0a4_logo-cogeco.png
+    file: 02_68b0b0378a778aadb94ed0a4_logo-cogeco.png
+  - url: https://cdn.prod.website-files.com/685d8548ff18f67e0ca8eebe/68b0b0375cec8d892d9b3fef_logo-breezline.png
+    file: 03_68b0b0375cec8d892d9b3fef_logo-breezl.png
+  - url: https://cdn.prod.website-files.com/685d8548ff18f67e0ca8eebe/68b0b0378a778aadb94ed0a4_logo-cogeco.png
+    file: 04_68b0b0378a778aadb94ed0a4_logo-cogeco.png
+  - url: https://cdn.prod.website-files.com/685d8548ff18f67e0ca8eebe/68b0c9abbccf0a51770761bc_logo-iqfiber.png
+    file: 05_68b0c9abbccf0a51770761bc_logo-iqfibe.png
+  - url: https://cdn.prod.website-files.com/685d8548ff18f67e0ca8eebe/68b0c9abbccf0a51770761bc_logo-iqfiber.png
+    file: 06_68b0c9abbccf0a51770761bc_logo-iqfibe.png
+  - url: https://cdn.prod.website-files.com/685d8548ff18f67e0ca8eebe/68b0b03858560196ce1215ac_logo-directcomm.png
+    file: 07_68b0b03858560196ce1215ac_logo-direct.png
+  - url: https://cdn.prod.website-files.com/685d8548ff18f67e0ca8eebe/68b0b03c208ed0c86abd760f_logo-wecom.png
+    file: 08_68b0b03c208ed0c86abd760f_logo-wecom.png

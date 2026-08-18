@@ -1,0 +1,58 @@
+slug: rulebase
+name: Rulebase
+website: https://rulebase.co
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://rulebase.co
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://rulebase.co/product
+    route: /product
+    file: product.md
+    status: success
+    images_saved: 0
+  - url: https://rulebase.co/product/clear-onboarding-stalls
+    route: /product/clear-onboarding-stalls
+    file: product/clear-onboarding-stalls.md
+    status: success
+    images_saved: 0
+  - url: https://rulebase.co/product/reactivate-dormant-revenue
+    route: /product/reactivate-dormant-revenue
+    file: product/reactivate-dormant-revenue.md
+    status: success
+    images_saved: 0
+  - url: https://rulebase.co/product/catch-churn-before-it-leaves
+    route: /product/catch-churn-before-it-leaves
+    file: product/catch-churn-before-it-leaves.md
+    status: success
+    images_saved: 0
+  - url: https://rulebase.co/product/read-every-interaction
+    route: /product/read-every-interaction
+    file: product/read-every-interaction.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://rulebase.co/assets/30c8947ce5d227a9ee9ae333e9ed8782aca3b152.webp
+    file: 01_30c8947ce5d227a9ee9ae333e9ed8782aca3.webp
+  - url: https://rulebase.co/assets/int-center-overlay.webp
+    file: 02_int-center-overlay.webp
+  - url: https://rulebase.co/assets/wf-qa-topo.webp
+    file: 03_wf-qa-topo.webp
+  - url: https://rulebase.co/assets/qa-marble-waves.webp
+    file: 04_qa-marble-waves.webp
+  - url: https://rulebase.co/assets/qa-stone-relief.webp
+    file: 05_qa-stone-relief.webp
+  - url: https://rulebase.co/assets/804cd45f5dd12385ab2cbd1dd2ed4c853dfb979c.webp
+    file: 06_804cd45f5dd12385ab2cbd1dd2ed4c853dfb.webp
+  - url: https://rulebase.co/assets/1cb75b161f895f9c5eec1b8dda84fa9395f31d46.webp
+    file: 07_1cb75b161f895f9c5eec1b8dda84fa9395f3.webp
+  - url: https://rulebase.co/assets/lesaka-logo.svg
+    file: 08_lesaka-logo.svg

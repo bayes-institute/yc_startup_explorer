@@ -1,0 +1,43 @@
+slug: flycode
+name: FlyCode
+website: https://www.flycode.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.flycode.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.flycode.com/products/customer-outreach
+    route: /products/customer-outreach
+    file: products/customer-outreach.md
+    status: success
+    images_saved: 0
+  - url: >-
+      https://www.flycode.com/case-studies/framer-the-web-builder-for-stunning-sites-enhancing-failed-payment-recovery-by-10
+    route: /case-studies/framer-the-web-builder-for-stunning-sites-enhancing-failed-payment-recovery-by-10
+    file: case-studies/framer-the-web-builder-for-stunning-sites-enhancing-failed-payment-recovery-by-10.md
+    status: success
+    images_saved: 0
+  - url: https://www.flycode.com/case-studies/simply
+    route: /case-studies/simply
+    file: case-studies/simply.md
+    status: success
+    images_saved: 0
+  - url: https://www.flycode.com/case-studies/cymbiotika-cuts-churn-by-25-by-enhancing-failed-payment-recovery-by-22
+    route: /case-studies/cymbiotika-cuts-churn-by-25-by-enhancing-failed-payment-recovery-by-22
+    file: case-studies/cymbiotika-cuts-churn-by-25-by-enhancing-failed-payment-recovery-by-22.md
+    status: success
+    images_saved: 0
+  - url: https://www.flycode.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+images: []

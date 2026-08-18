@@ -1,0 +1,66 @@
+slug: sunlight
+name: Sunlight
+url: https://www.ycombinator.com/companies/sunlight
+tagline: The intelligence and execution layer for agentic B2B card payments.
+description: "Sunlight moves B2B payment volume onto card without asking a single supplier to onboard. Our AI agents determine where a bill can be paid by card without a surcharge, then execute that payment through the vendor's own billing or AR portal, returning a confirmed status, receipt, and structured remittance data through a single API.\r\n\r\nFor decades, moving invoice spend onto card meant building a rail or signing suppliers up one at a time. Both are slow, and both leave most of the volume behind. Sunlight takes a different path. Because our agents pay through the portals suppliers already use, the network reaches every supplier without any of them having to join it.\r\n\r\nAP platforms and bank card programs issue their own cards, send them to us, and capture the interchange on volume that would otherwise have defaulted to ACH or check. We are the AI infrastructure layer that makes that volume reachable."
+batch: S22
+batch_name: Summer 2022
+status: Active
+year_founded: 2021
+team_size: 6
+location: New York City, NY
+city: New York City
+country: US
+industries:
+  - Fintech
+  - Payments
+  - B2B
+  - API
+market_industries:
+  primary: AI
+  secondary: Financial Services
+  segment:
+    l1: Vertical Intelligence
+    l2: Financial Services & Insurance
+    l3: Banking, Lending, Payments & Investing
+    confidence: 0.85
+    adjacent: Horizontal Work > Business Operations > Finance, Accounting & Procurement
+    rationale: Sunlight is the intelligence and execution layer for agentic B2B card payments — automating the process of moving B2B payment volume onto card with AI agents that determine routing and supplier adoption. This is a payments infrastructure play in financial services.
+tags: null
+links:
+  website: https://www.sunlightapi.com/
+  linkedin: null
+  twitter: null
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Guy Ziv
+    role: Founder
+    bio: Guy Ziv is the Co-Founder and CEO of Sunlight, a seasoned business executive, and entrepreneur with a wealth of experience in introducing disruptive technologies to medium and large financial institutions worldwide. With a robust background in product delivery, sales strategy, and execution, Guy has a track record of successfully forming dozens of strategic partnerships and delivering innovative solutions in the ever-evolving realm of financial technology.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/gyziv/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c49dd8bc0702a87f80cbb6331634982b6af24730.jpg
+  - name: Leo Chanea
+    role: Founder
+    bio: Product executive, entrepreneur & community expert with a versatile experience in building sticky products. Ex-Moovit (acquired by Intel)
+    twitter: null
+    linkedin: https://www.linkedin.com/in/leo-chanea-12545a40/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/28249bc497dcd3feb417fef1d8ca76af8717c82b.jpg
+  - name: Gil Peretz
+    role: Founder
+    bio: Gil Peretz is an experienced and passionate entrepreneur in the tech space. With a background in R&D, he has held positions such as Group Manager at Moovit, and has a wealth of experience in building high performance systems serving 1B+ users. His expertise spans from integrating systems, data scraping, and modeling on a large scale.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/gil-peretz-25404031/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/32ba083e8ed95a9680b22f5087e897c963f4ab84.jpg
+news: []
+launches:
+  - title: Sunlight🔆- The Universal Card-on-File API
+    url: https://www.ycombinator.com/launches/GiT-sunlight-the-universal-card-on-file-api
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 26755
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/31758f22583088dc4bc585ae2c372fbd95e94ea0.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

@@ -1,0 +1,65 @@
+slug: vapi
+name: Vapi
+website: https://vapi.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://vapi.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 7
+  - url: https://vapi.ai/customers
+    route: /customers
+    file: customers.md
+    status: success
+    images_saved: 1
+  - url: https://vapi.ai/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://vapi.ai/platform
+    route: /platform
+    file: platform.md
+    status: success
+    images_saved: 0
+  - url: https://security.vapi.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://vapi.ai/customers/amazon-ring
+    route: /customers/amazon-ring
+    file: customers/amazon-ring.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://vapimarketingsite.cdn.prismic.io/vapimarketingsite/ah56JAeQX7-eWhtK_product-content-0-icon-waveform.svg?auto=compress,format
+    file: 01_ah56JAeQX7-eWhtK_product-content-0-i.svg
+  - url: >-
+      https://vapimarketingsite.cdn.prismic.io/vapimarketingsite/ah56KgeQX7-eWhtN_product-content-1-icon-thermometer.svg?auto=compress,format
+    file: 02_ah56KgeQX7-eWhtN_product-content-1-i.svg
+  - url: >-
+      https://vapimarketingsite.cdn.prismic.io/vapimarketingsite/ah6AsAeQX7-eWhvI_case-study-card-1-logo.svg?auto=compress%2Cformat&fit=max&w=3840
+    file: 03_ah6AsAeQX7-eWhvI_case-study-card-1-l.svg
+  - url: >-
+      https://vapimarketingsite.cdn.prismic.io/vapimarketingsite/ah581AeQX7-eWht-_quote-company-logo.svg?auto=compress%2Cformat&fit=max&w=256
+    file: 04_ah581AeQX7-eWht-_quote-company-logo.svg
+  - url: >-
+      https://vapimarketingsite.cdn.prismic.io/vapimarketingsite/ah581geQX7-eWht__quote-logo-0-AmazonRing.svg?auto=compress%2Cformat&fit=max&w=256
+    file: 05_ah581geQX7-eWht__quote-logo-0-Amazon.svg
+  - url: >-
+      https://vapimarketingsite.cdn.prismic.io/vapimarketingsite/ah582geQX7-eWhuB_quote-logo-2-ServiceTitan.svg?auto=compress%2Cformat&fit=max&w=384
+    file: 06_ah582geQX7-eWhuB_quote-logo-2-Servic.svg
+  - url: >-
+      https://vapimarketingsite.cdn.prismic.io/vapimarketingsite/ah582AeQX7-eWhuA_quote-logo-1-Intuit.svg?auto=compress%2Cformat&fit=max&w=256
+    file: 07_ah582AeQX7-eWhuA_quote-logo-1-Intuit.svg
+  - url: https://vapimarketingsite.cdn.prismic.io/vapimarketingsite/s6ipNqsFhLulroOc_fleetworks.svg?fit=max&w=3840
+    file: 08_s6ipNqsFhLulroOc_fleetworks.svg

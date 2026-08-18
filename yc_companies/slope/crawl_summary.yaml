@@ -1,0 +1,59 @@
+slug: slope
+name: Slope
+website: http://www.slopepay.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://www.slopepay.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://slopepay.com/case-studies/customer-neato
+    route: /case-studies/customer-neato
+    file: case-studies/customer-neato.md
+    status: success
+    images_saved: 0
+  - url: https://slopepay.com/products/embedded-capital
+    route: /products/embedded-capital
+    file: products/embedded-capital.md
+    status: success
+    images_saved: 0
+  - url: https://slopepay.com/products/slopescore
+    route: /products/slopescore
+    file: products/slopescore.md
+    status: success
+    images_saved: 0
+  - url: https://slopepay.com/faqs
+    route: /faqs
+    file: faqs.md
+    status: success
+    images_saved: 0
+  - url: https://slopepay.com/products/embedded-capital-old
+    route: /products/embedded-capital-old
+    file: products/embedded-capital-old.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://cdn.prod.website-files.com/6780226682ba9b8945db2751/6920d9e2f861fcabc8849b0d_slope-transformer-graphic-2.png
+    file: 01_6920d9e2f861fcabc8849b0d_slope-trans.png
+  - url: https://cdn.prod.website-files.com/6780226682ba9b8945db2751/6920c110ec12f0a0d67188c2_slope-score-demo-dash.png
+    file: 02_6920c110ec12f0a0d67188c2_slope-score.png
+  - url: https://cdn.prod.website-files.com/6780226682ba9b8945db2751/67f52b24810576643c02dadf_logoslope.svg
+    file: 03_67f52b24810576643c02dadf_logoslope.svg
+  - url: https://cdn.prod.website-files.com/6780226682ba9b8945db2751/691fa9a8b261834eae0cf10a_firstcitizens-logo-114.svg
+    file: 04_691fa9a8b261834eae0cf10a_firstcitize.svg
+  - url: https://cdn.prod.website-files.com/6780226682ba9b8945db2751/691fa9a8b261834eae0cf10a_firstcitizens-logo-114.svg
+    file: 05_691fa9a8b261834eae0cf10a_firstcitize.svg
+  - url: https://cdn.prod.website-files.com/6780226682ba9b8945db2751/691fa9a8b261834eae0cf10a_firstcitizens-logo-114.svg
+    file: 06_691fa9a8b261834eae0cf10a_firstcitize.svg
+  - url: https://cdn.prod.website-files.com/6780226682ba9b8945db2751/691fa9a8b261834eae0cf10a_firstcitizens-logo-114.svg
+    file: 07_691fa9a8b261834eae0cf10a_firstcitize.svg
+  - url: https://cdn.prod.website-files.com/6780226682ba9b8945db2751/691fa9a8b261834eae0cf10a_firstcitizens-logo-114.svg
+    file: 08_691fa9a8b261834eae0cf10a_firstcitize.svg

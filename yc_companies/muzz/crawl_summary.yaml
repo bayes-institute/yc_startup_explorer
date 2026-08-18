@@ -1,0 +1,58 @@
+slug: muzz
+name: Muzz
+website: https://muzz.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://muzz.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://muzz.com/us/en/
+    route: /us/en/
+    file: us/en.md
+    status: success
+    images_saved: 0
+  - url: https://muzz.com/us/en/gold/
+    route: /us/en/gold/
+    file: us/en/gold.md
+    status: success
+    images_saved: 0
+  - url: https://muzz.com/us/en/events/
+    route: /us/en/events/
+    file: us/en/events.md
+    status: success
+    images_saved: 0
+  - url: https://muzz.com/us/en/blog/
+    route: /us/en/blog/
+    file: us/en/blog.md
+    status: success
+    images_saved: 0
+  - url: https://muzz.com/us/en/blog/relationships/how-my-loved-ones-changed-my-mind-about-the-apps/
+    route: /us/en/blog/relationships/how-my-loved-ones-changed-my-mind-about-the-apps/
+    file: us/en/blog/relationships/how-my-loved-ones-changed-my-mind-about-the-apps.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.muzz.com/website-v4/img/ramadan/charity-fallback.webp
+    file: 01_charity-fallback.webp
+  - url: https://cdn.muzz.com/website-v4/img/index/man.svg
+    file: 02_man.svg
+  - url: https://cdn.muzz.com/website-v4/img/index/lady.svg
+    file: 03_lady.svg
+  - url: https://cdn.muzz.com/website-v4/img/shared/logo-large.svg
+    file: 04_logo-large.svg
+  - url: https://cdn.muzz.com/website-v4/img/featured-in/ft.svg
+    file: 05_ft.svg
+  - url: https://cdn.muzz.com/website-v4/img/featured-in/gq.svg
+    file: 06_gq.svg
+  - url: https://cdn.muzz.com/website-v4/img/featured-in/bbc.svg
+    file: 07_bbc.svg
+  - url: https://cdn.muzz.com/website-v4/img/featured-in/tc.svg
+    file: 08_tc.svg

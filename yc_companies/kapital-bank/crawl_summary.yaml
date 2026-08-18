@@ -1,0 +1,20 @@
+slug: kapital-bank
+name: Kapital Bank
+website: https://www.kapital.mx
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 0
+images_downloaded: 1
+skipped: null
+error: null
+pages:
+  - url: https://www.kapital.mx
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+images:
+  - url: >-
+      https://images.ctfassets.net/vr3zuj968faf/2HrvadR9kF6Ld1kkgfgEHl/2397ee6b97c65c9a1d937e75473b75fb/Gemini_Generated_Image_s8x8zws8x8zws8x8.webp?fm=webp&q=72&w=1280
+    file: 01_Gemini_Generated_Image_s8x8zws8x8zws.webp

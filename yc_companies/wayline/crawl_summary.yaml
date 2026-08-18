@@ -1,0 +1,48 @@
+slug: wayline
+name: Wayline
+website: https://wayline.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 4
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://wayline.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.wayline.com/#integrations
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.wayline.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://app.wayline.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/681998b59112ca5f6e62c7de/68395c2dd3018e78d8b5a19d_entrata_red_wordmark.webp
+    file: 01_68395c2dd3018e78d8b5a19d_entrata_red.webp
+  - url: https://cdn.prod.website-files.com/681998b59112ca5f6e62c7de/68395c2dd3018e78d8b5a19d_entrata_red_wordmark.webp
+    file: 02_68395c2dd3018e78d8b5a19d_entrata_red.webp
+  - url: https://cdn.prod.website-files.com/681998b59112ca5f6e62c7de/681998b69112ca5f6e62c94b_Dash%20Border.svg
+    file: 03_681998b69112ca5f6e62c94b_Dash_20Bord.svg
+  - url: https://cdn.prod.website-files.com/681998b59112ca5f6e62c7de/681998b69112ca5f6e62c94a_Integration%20Circle.webp
+    file: 04_681998b69112ca5f6e62c94a_Integration.webp
+  - url: https://cdn.prod.website-files.com/681998b59112ca5f6e62c7de/681998b69112ca5f6e62c94a_Integration%20Circle.webp
+    file: 05_681998b69112ca5f6e62c94a_Integration.webp
+  - url: https://cdn.prod.website-files.com/681998b59112ca5f6e62c7de/6842967b2d62423168f14398_icon.svg
+    file: 06_6842967b2d62423168f14398_icon.svg
+  - url: https://cdn.prod.website-files.com/681998b59112ca5f6e62c7de/6842967b2d62423168f14398_icon.svg
+    file: 07_6842967b2d62423168f14398_icon.svg
+  - url: https://cdn.prod.website-files.com/681998b59112ca5f6e62c7de/6842967b2d62423168f14398_icon.svg
+    file: 08_6842967b2d62423168f14398_icon.svg

@@ -1,0 +1,55 @@
+slug: rethinkdb
+name: RethinkDB
+url: https://www.ycombinator.com/companies/rethinkdb
+tagline: The open source database for the realtime web.
+description: |-
+  RethinkDB is the first open-source scalable database for the realtime web. It exposes an exciting new access model -- instead of polling for changes, the developer can tell the database to continuously push updated query results to applications in realtime. RethinkDB allows developer to build scalable realtime apps in a fraction of the time with fewer engineering resources.
+
+  RethinkDB features a pleasant and powerful query language that has useful queries like table joins and groupBy, a highly parallelized architecture, and web tools for managing clusters.
+batch: S09
+batch_name: Summer 2009
+status: Acquired
+year_founded: null
+team_size: 11
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Open Source
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: Databases, Storage & Data Engineering Infrastructure
+    confidence: 0.95
+    rationale: RethinkDB is an open-source scalable database with a real-time push model, bought by backend engineers to power applications requiring live data streaming. This is a canonical database infrastructure product.
+tags: null
+links:
+  website: http://rethinkdb.com
+  linkedin: null
+  twitter: null
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/rethinkdb
+  github: null
+founders:
+  - name: Michael Glukhovsky
+    role: Founder
+    bio: Ex-founder of RethinkDB (S09), currently product lead for Stripe's API platform and developer product teams.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/mglukhovsky
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2d8f73b886efd05332430f61eac894cda2347ebf.jpg
+  - name: Slava Akhmechet
+    role: Founder
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/coffeemug/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ef3bfe4bf661c98fadbfca2aa4cdcc56d7102203.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 246
+  small_logo_url: null
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

@@ -1,0 +1,46 @@
+slug: loombotic
+name: Loombotic
+website: https://www.loombotic.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 3
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.loombotic.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.loombotic.com/resources
+    route: /resources
+    file: resources.md
+    status: success
+    images_saved: 0
+  - url: https://www.loombotic.com/app
+    route: /app
+    file: app.md
+    status: success
+    images_saved: 0
+  - url: https://editor.loombotic.com/
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://editor.loombotic.com/\""
+images:
+  - url: https://www.loombotic.com/assets/temp/quote_processed.png
+    file: 01_quote_processed.png
+  - url: https://www.loombotic.com/assets/images/manufacturing/ai_wire_harness.png
+    file: 02_ai_wire_harness.png
+  - url: https://www.loombotic.com/assets/logos/y-combinator-logo.png
+    file: 03_y-combinator-logo.png
+  - url: https://www.loombotic.com/assets/logos/y-combinator-logo.png
+    file: 04_y-combinator-logo.png
+  - url: https://www.loombotic.com/assets/temp/crimp.png
+    file: 05_crimp.png
+  - url: https://www.loombotic.com/assets/images/testamonial/Collin%20Barnwell%20Roundabout%20Technologies.jpg
+    file: 06_Collin_20Barnwell_20Roundabout_20Tec.jpg
+  - url: https://www.loombotic.com/assets/logos/Loombotic%20Logo%20Orange%20Text.svg
+    file: 07_Loombotic_20Logo_20Orange_20Text.svg
+  - url: https://www.loombotic.com/assets/logos/Loombotic%20Logo%20Orange%20Text.svg
+    file: 08_Loombotic_20Logo_20Orange_20Text.svg

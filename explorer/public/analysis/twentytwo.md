@@ -1,0 +1,156 @@
+# TwentyTwo — Investment Memo
+
+**Batch:** S25 | **Stage:** Pre-seed | **Team:** 3 | **Location:** New York City, NY
+**Tagline:** AI infrastructure for biosecurity
+**Website:** https://twentytwo.bio/
+
+---
+
+## 1. Industry Reality and Underlying Pain
+
+The same AI capabilities that are accelerating drug discovery and synthetic biology are simultaneously lowering the barrier for malicious actors to engineer dangerous pathogens. Until recently, creating a novel biological threat required years of specialist training, expensive equipment, and access to controlled materials. Large language models and protein design tools like AlphaFold and RFdiffusion have compressed that expertise barrier dramatically — a technically literate graduate student can today access guidance that would have taken a doctoral-level virologist a decade to accumulate.
+
+The biosecurity infrastructure has not kept pace. Dual-use research oversight remains fragmented across NIH, CDC, and voluntary laboratory frameworks. Gene synthesis screening — the last meaningful checkpoint before a bad actor obtains physical material — is done inconsistently across providers, relies on sequence databases that are perpetually out of date, and generates a high rate of false positives that slow legitimate research. There is no standard defensive stack analogous to what exists in cybersecurity: no real-time threat intelligence feed, no AI-native pathogen risk scoring, no continuous monitoring layer that can ingest the accelerating volume of novel biological sequences being designed daily by AI tools.
+
+The market opportunity sits at the intersection of two powerful tailwinds: government biosecurity spending (the US alone spends billions annually on pandemic preparedness, largely directed at post-outbreak response rather than prevention) and a private sector increasingly worried about biological risk from the AI-in-bio revolution. The 2024-2025 period saw a marked shift in policy attention — executive orders on AI biosecurity, new OSTP guidance, and renewed NIH interest in dual-use research — creating a buying moment that did not exist two years ago.
+
+---
+
+## 2. Why This Problem Deserves a Company Now
+
+Three forces converged in 2024-2025 that make this the right time:
+
+First, AI-driven biology crossed a capability threshold. Models can now suggest synthesis routes for select agents, design novel proteins with properties optimized for immune evasion, and walk a non-expert through laboratory protocols. This is not theoretical — published red-teaming studies and policy papers from Johns Hopkins, the Nuclear Threat Initiative, and the Gryphon Scientific group have documented the uplift risk.
+
+Second, regulatory attention is at an all-time high but institutional response is slow. The White House Executive Order on Safe, Secure, and Trustworthy AI explicitly called out biorisks. Gene synthesis providers are under increasing pressure to improve screening. But incumbents (Battelle, Leidos, specialty bio-defense contractors) are not building AI-native solutions — they are government contractors oriented toward cost-plus contracts and slow procurement cycles.
+
+Third, the commercial biology ecosystem is growing rapidly. CROs, CDMOs, gene synthesis companies, and AI-bio startups collectively represent a new customer category that needs biosecurity compliance infrastructure. As AI biology tools proliferate, every company using them faces regulatory and reputational risk if they cannot demonstrate responsible use.
+
+---
+
+## 3. What Customers Did Before
+
+Prior to a solution like TwentyTwo, the landscape included:
+
+- **Gene synthesis screening** via incumbents like GenScript Biosafety, Twist Bioscience internal screening, or the IBBIS Harmonized Screening Protocol — all sequence-database-dependent, slow, and covering only physical synthesis orders rather than AI-generated designs
+- **Government-contracted biosecurity audits** through BARDA/DARPA programs that are expensive, slow, and not designed for commercial research workflows
+- **Manual review by biosafety officers (BSOs)** at universities and commercial labs — highly variable, not scalable, and entirely reactive to what researchers voluntarily disclose
+- **No coverage at all** for AI-generated biology — the current framework was built for the era of recombinant DNA and cannot ingest a world where novel sequences are generated algorithmically at scale
+
+The net result: legitimate researchers face friction while the threat surface the frameworks are supposed to cover expands faster than the frameworks can adapt.
+
+---
+
+## 4. Product Mechanics
+
+TwentyTwo's stated mission is building the defensive stack for the AI-biology era. Based on available public information and the broader problem space they are addressing, the product likely operates across several layers:
+
+- **AI-native sequence risk scoring:** Real-time evaluation of novel biological sequences (as generated by AI design tools or ordered through synthesis pipelines) against threat models that go beyond static databases — incorporating protein function prediction, host range inference, and transmissibility signals
+- **Monitoring infrastructure for AI biology tools:** API-layer or SDK integrations that allow AI-bio platforms (design tools, CROs, CDMOs) to embed biosecurity screening natively into their workflows
+- **Compliance and audit trail:** Documentation layer that satisfies dual-use research reporting obligations and provides a defensible paper trail for companies operating in regulated environments
+- **Threat intelligence:** Aggregated signal across the ecosystem to identify emerging risk patterns
+
+A meaningful signal in the public record: TwentyTwo's YC launch entry is titled "Mohi: Debugging assistant for AI agents," which bears no relationship to the biosecurity description now attached to the company. This strongly suggests a pivot — the founders started in AI developer tooling and repositioned toward biosecurity during the S25 batch. The LinkedIn URL for the company also points to mohi-inc. This pivot history raises questions about customer discovery depth and whether the pivot was insight-driven or opportunity-driven.
+
+---
+
+## 5. Key Wedge and Differentiation
+
+The wedge is regulatory urgency meeting capability gap. TwentyTwo is positioning as the infrastructure layer rather than a point solution — the platform that AI-biology tools, gene synthesis companies, and commercial research organizations plug into to satisfy biosecurity obligations.
+
+Differentiation claims rest on:
+
+- **AI-native architecture:** Unlike legacy screening providers whose databases and heuristics were built for the recombinant DNA era, TwentyTwo builds models trained on the specific threat surface created by AI-driven protein and pathogen design
+- **Programmatic integration:** Developer-friendly APIs that fit into modern research workflows rather than requiring batch submission processes
+- **Speed:** Real-time risk scoring rather than days-long review cycles
+
+The defensibility of these advantages will depend heavily on proprietary threat data and the depth of government/institutional relationships, both of which take years to build. The window of being first-to-market with AI-native biosecurity infrastructure is real but probably short — large defense contractors and well-funded startups will enter this space as policy pressure intensifies.
+
+---
+
+## 6. Customer Profile
+
+The customer base spans two distinct segments:
+
+**Regulated commercial buyers (near-term revenue):**
+- Gene synthesis companies (Twist, GenScript, Integrated DNA Technologies) seeking to upgrade their screening to AI-native standards ahead of anticipated regulation
+- AI-biology startups (Recursion, Insilico, Isomorphic Labs, smaller CROs) needing compliance infrastructure as they scale
+- CDMOs and contract research organizations handling dual-use research
+
+**Government and institutional buyers (larger ACV, longer cycle):**
+- BARDA, DARPA, and DHS programs funding defensive biosecurity infrastructure
+- University research offices and Institutional Biosafety Committees (IBCs) seeking scalable compliance tools
+- Intelligence community biosecurity initiatives
+
+The commercial segment is faster to close but lower ACV; the government segment is high ACV but requires long procurement cycles. Given the team size of 3, the question is which segment they are prioritizing first.
+
+---
+
+## 7. Business Model and Pricing
+
+No pricing is publicly disclosed. The most natural model for a biosecurity infrastructure company in this position would be:
+
+- **API/usage-based pricing** for sequence screening and risk scoring
+- **SaaS platform fees** for compliance dashboard, audit trail, and reporting infrastructure
+- **Government contracts** on milestone or cost-plus basis for R&D partnerships and threat intelligence programs
+
+Given the dual commercial/government nature of the customer base, TwentyTwo likely needs to run two separate go-to-market motions. At 3 people, the company is almost certainly pre-revenue.
+
+---
+
+## 8. Competitive Landscape
+
+- **Biosafety incumbents:** Battelle, DHS-funded labs, university biosafety offices — slow, government-oriented, not AI-native
+- **Gene synthesis screening:** IBBIS protocol participants, GenScript internal screening, Twist compliance team — database-dependent, not designed for AI-generated sequences
+- **Emerging AI-bio risk companies:** SecureBio, Gryphon Scientific (consulting), and various DARPA-funded research programs — most are research-oriented rather than product companies
+- **Cybersecurity analogs attempting bio:** No major cybersecurity firm has yet made a serious move into biosecurity infrastructure, but this risk is real within 18-24 months
+
+TwentyTwo's advantage is the time to build proprietary models and customer relationships before better-capitalized players arrive.
+
+---
+
+## 9. Expansion Path
+
+Natural expansion follows the threat surface:
+
+1. **Horizontal within biology:** From pathogen risk scoring to broader dual-use research monitoring (toxins, chemical-biological overlap, select agents beyond the current list)
+2. **Vertical integration into AI-biology platforms:** Becoming the embedded compliance layer inside AI drug discovery and protein design tools
+3. **International expansion:** EU, UK, and APAC regulatory frameworks are developing and will need compliant infrastructure
+4. **Data network effects:** Every sequence evaluated builds a proprietary threat model that becomes more valuable and harder to replicate
+
+The long-term vision looks like a biosecurity layer analogous to what FICO is to consumer credit.
+
+---
+
+## 10. What Is Missing from Public Data
+
+- No evidence of revenue or active customers — the company website was paused at scraping
+- The pivot from Mohi (AI agent debugging) to biosecurity is unexplained and raises questions about how deep the founders' biosecurity domain expertise is
+- No named advisors, scientific advisory board members, or government relationships disclosed
+- No clarity on whether the team has biology expertise or is approaching this as pure software
+- The single founder named (Evan Seeyave) has a bio of "kurzgesagt and mango enjoyer" — uninformative about relevant credentials for a biosecurity play
+- No evidence of grant funding, government partnerships, or SBIR applications
+
+---
+
+## 11. Founder Interview Questions
+
+1. Walk me through the pivot from Mohi (AI agent debugging) to biosecurity — what specific insight or event triggered that repositioning, and what customer conversations validated the new direction?
+
+2. What is your personal background in biology or biosecurity, and who on your team or advisory bench has domain expertise in pathogen risk assessment, dual-use research oversight, or government biosecurity programs?
+
+3. Who is your first paying customer or design partner, and what specific problem are they asking you to solve — what does defensive stack mean to them concretely?
+
+4. How are you building the threat models that underpin your risk scoring? What data are you training on, and how do you prevent your own infrastructure from becoming a resource for adversaries?
+
+5. The biosecurity market has a heavy government component with 18-24 month procurement cycles. What is your plan for generating revenue before a Series A is needed?
+
+6. SecureBio, IBBIS, and several DARPA-funded programs are working on AI biosecurity. How do you think about coexistence versus competition with these players?
+
+7. Biosecurity screening has a false positive problem — overly aggressive screening slows legitimate research and creates pressure to work around the system. How does your approach handle the precision-recall tradeoff?
+
+8. What specific regulatory frameworks or executive orders are your customers citing as the driver for buying your product today?
+
+9. You are a 3-person team in a space where government relationships and scientific credibility are prerequisites for trust. How are you building those relationships?
+
+10. If a well-capitalized biosecurity-focused firm (e.g., a Leidos or Palantir) decided to build an AI-native screening product tomorrow, what would take them the longest to replicate?

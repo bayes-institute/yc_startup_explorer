@@ -1,0 +1,59 @@
+slug: chatwoot
+name: Chatwoot
+website: https://www.chatwoot.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.chatwoot.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.chatwoot.com/features/integrations
+    route: /features/integrations
+    file: features/integrations.md
+    status: success
+    images_saved: 0
+  - url: https://www.chatwoot.com/features/voice-channel
+    route: /features/voice-channel
+    file: features/voice-channel.md
+    status: success
+    images_saved: 0
+  - url: https://www.chatwoot.com/features
+    route: /features
+    file: features.md
+    status: success
+    images_saved: 0
+  - url: >-
+      https://www.chatwoot.com/hc/user-guide/articles/1739949089-how-to-track-issues-and-features-with-linear-integration
+    route: /hc/user-guide/articles/1739949089-how-to-track-issues-and-features-with-linear-integration
+    file: hc/user-guide/articles/1739949089-how-to-track-issues-and-features-with-linear-integration.md
+    status: success
+    images_saved: 0
+  - url: https://www.chatwoot.com/features/email-integration
+    route: /features/email-integration
+    file: features/email-integration.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.chatwoot.com/images/dashboard/en-light.webp
+    file: 01_en-light.webp
+  - url: https://www.chatwoot.com/images/dashboard/en-dark.webp
+    file: 02_en-dark.webp
+  - url: https://www.chatwoot.com/images/hero/omni-line.svg
+    file: 03_omni-line.svg
+  - url: https://www.chatwoot.com/images/hero/knowledge-line.svg
+    file: 04_knowledge-line.svg
+  - url: https://www.chatwoot.com/images/hero/captain-line.svg
+    file: 05_captain-line.svg
+  - url: https://www.chatwoot.com/images/home/clients.webp
+    file: 06_clients.webp
+  - url: https://www.chatwoot.com/images/home/clients.webp
+    file: 07_clients.webp
+  - url: https://www.chatwoot.com/images/hero/whatsapp-img.png
+    file: 08_whatsapp-img.png

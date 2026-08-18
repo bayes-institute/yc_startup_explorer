@@ -1,0 +1,58 @@
+slug: symphony
+name: Symphony
+website: https://getsymphony.co
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://getsymphony.co
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://www.getsymphony.co/solutions
+    route: /solutions
+    file: solutions.md
+    status: success
+    images_saved: 3
+  - url: https://www.getsymphony.co/why-symphony
+    route: /why-symphony
+    file: why-symphony.md
+    status: success
+    images_saved: 0
+  - url: https://www.getsymphony.co/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://www.getsymphony.co/functions
+    route: /functions
+    file: functions.md
+    status: success
+    images_saved: 0
+  - url: https://www.getsymphony.co/company
+    route: /company
+    file: company.md
+    status: success
+    images_saved: 3
+images:
+  - url: https://www.getsymphony.co/yc-logo.webp
+    file: 01_yc-logo.webp
+  - url: https://www.getsymphony.co/images/augmentation.png
+    file: 02_augmentation.png
+  - url: https://www.getsymphony.co/images/training.png
+    file: 03_training.png
+  - url: https://www.getsymphony.co/images/automation.png
+    file: 04_automation.png
+  - url: https://www.getsymphony.co/yc-logo.webp
+    file: 05_yc-logo.webp
+  - url: https://www.getsymphony.co/yc-logo.webp
+    file: 06_yc-logo.webp
+  - url: https://cdn.prod.website-files.com/65b0162cfc8647f666f5627b/660d7131466af3f82a1e295c_image%20(3).png
+    file: 07_660d7131466af3f82a1e295c_image_20_3_.png
+  - url: https://npr.brightspotcdn.com/legacy/sites/wxxi/files/201902/amazon_logo.png
+    file: 08_amazon_logo.png

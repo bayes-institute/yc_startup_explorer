@@ -1,0 +1,33 @@
+slug: lus-brands
+name: LUS Brands
+website: http://lusbrands.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://lusbrands.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+images:
+  - url: https://loveurcurls.com/cdn/shop/files/1200_x1600_5527d9bd-6a0b-4484-92ed-8377c84b938b.jpg?v=1786109432&width=1000
+    file: 01_1200_x1600_5527d9bd-6a0b-4484-92ed-8.jpg
+  - url: https://loveurcurls.com/cdn/shop/files/10_62e5d610-cd95-4296-8043-6355f2b1ddff.png?v=1779036224&width=533
+    file: 02_10_62e5d610-cd95-4296-8043-6355f2b1d.png
+  - url: https://loveurcurls.com/cdn/shop/files/2_6d397c5f-254e-4002-a45a-8ee050f33564.jpg?v=1779337106&width=533
+    file: 03_2_6d397c5f-254e-4002-a45a-8ee050f335.jpg
+  - url: https://loveurcurls.com/cdn/shop/files/3_eb441eb5-4381-4b32-a2f3-a7f9d3df9b5f.jpg?v=1779337106&width=533
+    file: 04_3_eb441eb5-4381-4b32-a2f3-a7f9d3df9b.jpg
+  - url: https://loveurcurls.com/cdn/shop/files/4_6a013be6-5824-464f-80cf-760df0573eb8.jpg?v=1779337106&width=533
+    file: 05_4_6a013be6-5824-464f-80cf-760df0573e.jpg
+  - url: https://loveurcurls.com/cdn/shop/files/5_9fac997e-b23e-4807-a345-a84f235e05ca.jpg?v=1779337106&width=533
+    file: 06_5_9fac997e-b23e-4807-a345-a84f235e05.jpg
+  - url: https://loveurcurls.com/cdn/shop/files/6_47f1c9de-20f9-4691-b784-b9bd5b400fa8.jpg?v=1779337106&width=533
+    file: 07_6_47f1c9de-20f9-4691-b784-b9bd5b400f.jpg
+  - url: https://loveurcurls.com/cdn/shop/files/7_f56d1aca-4eac-4c36-9ea2-2a9fdded19f0.jpg?v=1779337106&width=533
+    file: 08_7_f56d1aca-4eac-4c36-9ea2-2a9fdded19.jpg

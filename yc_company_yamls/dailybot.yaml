@@ -1,0 +1,76 @@
+slug: dailybot
+name: Dailybot
+url: https://www.ycombinator.com/companies/dailybot
+tagline: Make all team work visible — people and AI agents
+description: "Dailybot is the coordination platform for software teams where people and AI agents work side by side.\r\n\r\nAs engineering teams increasingly operate alongside multiple AI agents — coding agents, incident responders, research assistants — the gap between what's being worked on and what the team can actually see has become a critical problem. Dailybot closes that gap.\r\n\r\nTeams use Dailybot to run async standups, check-ins, retros, and custom workflows directly inside Slack, Microsoft Teams, Google Chat, and Discord. In Dailybot 3, those capabilities now extend to AI agents: every agent can report progress, surface blockers, and be monitored in a dedicated observability layer — all attributed to the humans who delegated the work.\r\n\r\nThe platform combines four capabilities: structured check-ins and forms in chat, AI-powered summaries and blocker detection, no-code workflow automation, and agent infrastructure (API, CLI, open-source skill pack, fleet monitoring). Leaders get a proactive view of what people and agents accomplished together — without adding meetings or dashboards to check.\r\n\r\nDailybot is SOC 2 and GDPR compliant, backed by Y Combinator (S21), and trusted by teams at IBM, Samsung, Pixar, and 8,000+ teams worldwide."
+batch: S21
+batch_name: Summer 2021
+status: Active
+year_founded: 2021
+team_size: 11
+location: Remote, OR
+city: Remote
+country: US
+industries:
+  - Artificial Intelligence
+  - Developer Tools
+  - SaaS
+  - Collaboration
+  - AI Assistant
+market_industries:
+  primary: AI
+  secondary: null
+  segment:
+    l1: Horizontal Work
+    l2: Knowledge & Creation
+    l3: Meetings, Documents & Collaboration
+    confidence: 0.7
+    adjacent: Horizontal Work > Business Operations > General Workflow & Back Office
+    rationale: Dailybot is a team coordination platform where people and AI agents work side-by-side on standups and work visibility, fitting best as a team communication and collaboration tool. The workflow automation dimension gives General Workflow plausibility.
+tags: null
+links:
+  website: https://www.dailybot.com/
+  linkedin: https://www.linkedin.com/company/dailybot/
+  twitter: https://twitter.com/dailybot
+  facebook: https://www.facebook.com/HeyDailybot
+  crunchbase: https://www.crunchbase.com/organization/dailybot
+  github: null
+founders:
+  - name: Mauricio Morales
+    role: Founder
+    bio: |-
+      CEO at DailyBot
+
+      Mauricio has been building internet products for over 15y. MsC and MBA. He has been involved in product management at different startups and helped build tech companies that have scaled rapidly and were acquired. He's lived in 3 countries.
+    twitter: https://twitter.com/maomorales
+    linkedin: https://www.linkedin.com/in/maomorales/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/0c8c909c734290d1b7b36a9c93d2c2aa7f12e5c3.jpg
+  - name: Sergio Florez
+    role: Founder
+    bio: |-
+      CTO at DailyBot — leading and building unique conversational experiences for asynchronous work. 
+
+      Sergio is a computer science engineer, MSc in data science and passionate entrepreneur, with talent and more than 10y of experience building digital businesses. He's in the search of the ideation of disruptive business models as agents of change and success.
+    twitter: https://twitter.com/XergioAleX
+    linkedin: https://www.linkedin.com/in/xergioalex/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c5d98fc547869ed7e082728e254f86af1044bb15.jpg
+news:
+  - title: ' DailyBot 2.0 - Make your chat 10x better | Product Hunt'
+    url: https://www.producthunt.com/posts/dailybot-2-0
+    date: Jul 07, 2021
+launches:
+  - title: 'Dailybot CLI: Your AI agents now report to the team'
+    url: https://www.ycombinator.com/launches/SSh-dailybot-cli-your-ai-agents-now-report-to-the-team
+    date: null
+  - title: Dailybot+ AI 🧠 The assistant and toolkit for modern teams
+    url: https://www.ycombinator.com/launches/IL0-dailybot-ai-the-assistant-and-toolkit-for-modern-teams
+    date: null
+  - title: DailyBot 🤖 daily stand-ups, automation and chat assistant for work
+    url: https://www.ycombinator.com/launches/GjG-dailybot-daily-stand-ups-automation-and-chat-assistant-for-work
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 24153
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/f727e5abc1675504008ed497195c21034c360412.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

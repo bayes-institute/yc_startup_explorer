@@ -1,0 +1,42 @@
+slug: goodcover
+name: Goodcover
+website: http://www.goodcover.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: http://www.goodcover.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.goodcover.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.goodcover.com/blog/everything-you-need-to-know-about-renters-insurance-for-roommates
+    route: /blog/everything-you-need-to-know-about-renters-insurance-for-roommates
+    file: blog/everything-you-need-to-know-about-renters-insurance-for-roommates.md
+    status: success
+    images_saved: 0
+  - url: https://www.goodcover.com/blog/tag/featured
+    route: /blog/tag/featured
+    file: blog/tag/featured.md
+    status: success
+    images_saved: 0
+  - url: https://www.goodcover.com/blog/tag/features
+    route: /blog/tag/features
+    file: blog/tag/features.md
+    status: success
+    images_saved: 0
+  - url: https://www.goodcover.com/blog/how-were-adapting-to-the-changing-insurance-market
+    route: /blog/how-were-adapting-to-the-changing-insurance-market
+    file: blog/how-were-adapting-to-the-changing-insurance-market.md
+    status: success
+    images_saved: 0
+images: []

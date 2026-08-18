@@ -1,0 +1,68 @@
+slug: surebright
+name: SureBright
+website: https://surebright.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://surebright.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: >-
+      https://www.surebright.com/case-study/transforming-kitchen-confidence-how-a-premium-home-appliance-retailer-got-21-higher-customer-return-rates
+    route: >-
+      /case-study/transforming-kitchen-confidence-how-a-premium-home-appliance-retailer-got-21-higher-customer-return-rates
+    file: >-
+      case-study/transforming-kitchen-confidence-how-a-premium-home-appliance-retailer-got-21-higher-customer-return-rates.md
+    status: success
+    images_saved: 0
+  - url: https://www.surebright.com/customer-warranty-faqs
+    route: /customer-warranty-faqs
+    file: customer-warranty-faqs.md
+    status: success
+    images_saved: 0
+  - url: https://www.surebright.com/case-studies/how-e-bike-retailers-boost-profits-by-14-4-with-extended-warranties
+    route: /case-studies/how-e-bike-retailers-boost-profits-by-14-4-with-extended-warranties
+    file: case-studies/how-e-bike-retailers-boost-profits-by-14-4-with-extended-warranties.md
+    status: success
+    images_saved: 0
+  - url: >-
+      https://www.surebright.com/case-studies/want-to-know-best-buys-best-kept-secret-big-profits-dont-come-from-just-product-sales
+    route: /case-studies/want-to-know-best-buys-best-kept-secret-big-profits-dont-come-from-just-product-sales
+    file: case-studies/want-to-know-best-buys-best-kept-secret-big-profits-dont-come-from-just-product-sales.md
+    status: success
+    images_saved: 0
+  - url: >-
+      https://www.surebright.com/case-study/enhancing-business-and-customer-wellness-with-comprehensive-equipment-protection
+    route: /case-study/enhancing-business-and-customer-wellness-with-comprehensive-equipment-protection
+    file: case-study/enhancing-business-and-customer-wellness-with-comprehensive-equipment-protection.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://cdn.prod.website-files.com/67ee88950221bb0ea9ce4824/6805deeff26560ec27eebe5a_b8a48df2b404730d5d8a4596665bc2ec_gridBackground.png
+    file: 01_6805deeff26560ec27eebe5a_b8a48df2b40.png
+  - url: https://cdn.prod.website-files.com/67ee88950221bb0ea9ce4824/685bf6ccc8da94becbe00a8b_section-1.webp
+    file: 02_685bf6ccc8da94becbe00a8b_section-1.webp
+  - url: >-
+      https://cdn.prod.website-files.com/6840f16cd2559f730b796894/68fb8e8f7c7fbd313cb096aa_Having%20fun%20in%20kitchen.jpg
+    file: 03_68fb8e8f7c7fbd313cb096aa_Having_20fu.jpg
+  - url: https://cdn.prod.website-files.com/6840f16cd2559f730b796894/6866a14a6def33044cd1ae99_2150280654%20(1).jpg
+    file: 04_6866a14a6def33044cd1ae99_2150280654_.jpg
+  - url: >-
+      https://cdn.prod.website-files.com/6840f16cd2559f730b796894/6a75fd0f53d5b72448e9540c_pexels-tima-miroshnichenko-6694568.jpg
+    file: 05_6a75fd0f53d5b72448e9540c_pexels-tima.jpg
+  - url: >-
+      https://cdn.prod.website-files.com/6840f16cd2559f730b796894/6a75feb18eaec6cd9875f5d7_pexels-ketut-subiyanto-4559613.jpg
+    file: 06_6a75feb18eaec6cd9875f5d7_pexels-ketu.jpg
+  - url: >-
+      https://cdn.prod.website-files.com/67ee88950221bb0ea9ce4824/683ee576646d959ffa10d19b_6621dda3e3b97ac82ae0beea61f9eab5_accidental-warranty.svg
+    file: 07_683ee576646d959ffa10d19b_6621dda3e3b.svg
+  - url: https://cdn.prod.website-files.com/67ee88950221bb0ea9ce4824/68cbabfcf141147e85642262_Group%201000009903%20(2).png
+    file: 08_68cbabfcf141147e85642262_Group_20100.png

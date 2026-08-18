@@ -1,0 +1,60 @@
+slug: instant-labs
+name: Instant Labs
+url: https://www.ycombinator.com/companies/instant-labs
+tagline: Instant Labs builds modern tools to help you find and buy domain…
+description: 'Instant Labs started in 2005 by building the fastest domain search engine on the internet: https://instantdomainsearch.com. People have performed over 2.5M searches and purchased 250K domains with our free tool.'
+batch: W22
+batch_name: Winter 2022
+status: Active
+year_founded: 2005
+team_size: 1
+location: Victoria, Canada
+city: Victoria
+country: CA
+industries:
+  - SaaS
+  - B2B
+  - Marketing
+market_industries:
+  primary: Professional Services
+  secondary: Software
+  segment:
+    l1: Sales, Marketing & Revenue Operations
+    l2: Sales Enablement, Demo & Proposal Tools
+    confidence: 0.65
+    rationale: Domain search and portfolio tools for creative professionals
+tags: null
+links:
+  website: https://instant.ca
+  linkedin: https://www.linkedin.com/company/instant-labs/
+  twitter: https://twitter.com/instant_ca
+  facebook: null
+  crunchbase: null
+  github: https://github.com/instant-labs
+founders:
+  - name: Beau Hartshorne
+    role: Founder
+    bio: |-
+      Beau, a software developer, started Instant in 2005 to help businesses quickly get online. In 2006, he created Snipshot, an early online image editor. Beau then joined Facebook as an early employee, where he played key roles on the growth, photos, and mobile teams.
+
+      He's released multiple patents including dynamically cropped images and techniques for handshake-free encrypted communication. Beau also wrote for Smashing Magazine.
+    twitter: https://twitter.com/hartshorne
+    linkedin: https://www.linkedin.com/in/beauhartshorne
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/b2ba03d8dc14b50d001eefdd25199601791fa1ba.jpg
+  - name: Dirkjan Ochtman
+    role: Founder
+    bio: Professional Rust open source maintainer. See https://xavamedia.nl/ and/or https://github.com/djc for more context.
+    twitter: https://twitter.com/djco
+    linkedin: https://www.linkedin.com/in/dochtman/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4386897c116d85c993676bf61d259523342f5571.jpg
+news: []
+launches:
+  - title: 'Strobe: Creator marketing for software companies'
+    url: https://www.ycombinator.com/launches/Kwu-strobe-creator-marketing-for-software-companies
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 25451
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/fce95230603b3c8d8102ec0f35d5ff87968d9335.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

@@ -1,0 +1,54 @@
+slug: joon-health
+name: Joon Health
+website: https://joonhealth.co
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 4
+pages_failed: 2
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://joonhealth.co
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://joonhealth.co/for-providers
+    route: /for-providers
+    file: for-providers.md
+    status: success
+    images_saved: 0
+  - url: https://joonhealth.co/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://joonhealth.co/research
+    status: failed
+    error: "page.goto: Timeout 22000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://joonhealth.co/research"
+  - url: https://joonhealth.co/get-started
+    status: failed
+    error: "page.goto: Timeout 22000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://joonhealth.co/get-star"
+  - url: https://joonhealth.co/hipaa-compliance
+    route: /hipaa-compliance
+    file: hipaa-compliance.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/64432c80733e8376217b48b9/681930a83213291e2e7242d2_therapist-shot%20(1).png
+    file: 01_681930a83213291e2e7242d2_therapist-s.png
+  - url: https://cdn.prod.website-files.com/64432c80733e8376217b48b9/680279691516f9ad712395a4_Joon%20App.png
+    file: 02_680279691516f9ad712395a4_Joon_20App.png
+  - url: https://cdn.prod.website-files.com/64432c80733e8376217b48b9/680164d7fb3c561b0442a685_iPhone.png
+    file: 03_680164d7fb3c561b0442a685_iPhone.png
+  - url: https://cdn.prod.website-files.com/64432c80733e8376217b48b9/680164d7fb3c561b0442a685_iPhone.png
+    file: 04_680164d7fb3c561b0442a685_iPhone.png
+  - url: https://cdn.prod.website-files.com/64432c80733e8376217b48b9/680160a4f6a61bbedc752079_Modal-1.svg
+    file: 05_680160a4f6a61bbedc752079_Modal-1.svg
+  - url: https://cdn.prod.website-files.com/64432c80733e8376217b48b9/680160a4f6a61bbedc752079_Modal-1.svg
+    file: 06_680160a4f6a61bbedc752079_Modal-1.svg
+  - url: https://cdn.prod.website-files.com/64432c80733e8376217b48b9/68027ac5011867f09c174d2e_Group%201707479783.png
+    file: 07_68027ac5011867f09c174d2e_Group_20170.png
+  - url: https://cdn.prod.website-files.com/64432c80733e8376217b48b9/65f0f0894f9ff607587cf303_Joon%20Health%20Purple.png
+    file: 08_65f0f0894f9ff607587cf303_Joon_20Heal.png

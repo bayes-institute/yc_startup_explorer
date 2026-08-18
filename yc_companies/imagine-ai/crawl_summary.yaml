@@ -1,0 +1,58 @@
+slug: imagine-ai
+name: Imagine AI
+website: https://imagineai.me
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://imagineai.me
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.imagineai.me/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.imagineai.me/#how-it-works
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.imagineai.me/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://www.imagineai.me/blog/why-b2b-content-strategies-fail
+    route: /blog/why-b2b-content-strategies-fail
+    file: blog/why-b2b-content-strategies-fail.md
+    status: success
+    images_saved: 0
+  - url: https://www.imagineai.me/user-agreement
+    route: /user-agreement
+    file: user-agreement.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.imagineai.me/Company%20Logos/Eragon_logo.svg
+    file: 01_Eragon_logo.svg
+  - url: https://www.imagineai.me/Company%20Logos/Eragon_logo.svg
+    file: 02_Eragon_logo.svg
+  - url: https://www.imagineai.me/_astro/sf-skyline.CcEidBFU_Z2db3tQ.png
+    file: 03_sf-skyline_CcEidBFU_Z2db3tQ.png
+  - url: https://www.imagineai.me/Company%20Logos/Bilanc_logo.svg
+    file: 04_Bilanc_logo.svg
+  - url: https://www.imagineai.me/Company%20Logos/Bilanc_logo.svg
+    file: 05_Bilanc_logo.svg
+  - url: https://www.imagineai.me/Company%20Logos/Rippling%20logo.svg
+    file: 06_Rippling_20logo.svg
+  - url: https://www.imagineai.me/Company%20Logos/Rippling%20logo.svg
+    file: 07_Rippling_20logo.svg
+  - url: https://www.imagineai.me/Company%20Logos/corgi%20logo.png
+    file: 08_corgi_20logo.png

@@ -1,0 +1,41 @@
+slug: denki
+name: Denki
+website: https://denki.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 2
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://denki.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 7
+  - url: https://audit.denki.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://trust.denki.ai/
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://trust.denki.ai/\", wait"
+images:
+  - url: https://denki.ai/thumbnail.png
+    file: 01_thumbnail.png
+  - url: https://denki.ai/mit.svg
+    file: 02_mit.svg
+  - url: https://denki.ai/yc.svg
+    file: 03_yc.svg
+  - url: https://denki.ai/pwc.svg
+    file: 04_pwc.svg
+  - url: https://denki.ai/soc2badge.webp
+    file: 05_soc2badge.webp
+  - url: https://denki.ai/mckinsey.svg
+    file: 06_mckinsey.svg
+  - url: https://denki.ai/denki-full-logo.png
+    file: 07_denki-full-logo.png
+  - url: https://audit.denki.ai/logos/hospital_managemnt_logo.png?b=pona
+    file: 08_hospital_managemnt_logo.png

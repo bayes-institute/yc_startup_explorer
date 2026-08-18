@@ -1,0 +1,46 @@
+slug: mergent
+name: Mergent
+website: https://mergent.co
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 2
+skipped: null
+error: null
+pages:
+  - url: https://mergent.co
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://blog.mergent.co/why-our-new-pricing-model-is-great-for-growing-startups
+    route: /why-our-new-pricing-model-is-great-for-growing-startups
+    file: why-our-new-pricing-model-is-great-for-growing-startups.md
+    status: success
+    images_saved: 0
+  - url: https://blog.mergent.co/why-our-new-pricing-model-is-great-for-growing-startups.md
+    route: /why-our-new-pricing-model-is-great-for-growing-startups.md
+    file: why-our-new-pricing-model-is-great-for-growing-startups.md.md
+    status: success
+    images_saved: 0
+  - url: https://blog.mergent.co/mergent-acquired-by-resend#heading-what-does-this-mean-for-mergent-users-and-customers
+    route: /mergent-acquired-by-resend
+    file: mergent-acquired-by-resend.md
+    status: success
+    images_saved: 0
+  - url: https://blog.mergent.co/enhanced-pricing-transparency-and-automatic-discounts
+    route: /enhanced-pricing-transparency-and-automatic-discounts
+    file: enhanced-pricing-transparency-and-automatic-discounts.md
+    status: success
+    images_saved: 2
+  - url: https://docs.mergent.co/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.hashnode.com/res/hashnode/image/upload/v1705614850672/7WDZ-0PwS.png?auto=compress,format&format=webp
+    file: 01_7WDZ-0PwS.png
+  - url: https://cdn.hashnode.com/res/hashnode/image/upload/v1666113548604/nKcWWFvTD.jpg?auto=compress,format&format=webp
+    file: 02_nKcWWFvTD.jpg

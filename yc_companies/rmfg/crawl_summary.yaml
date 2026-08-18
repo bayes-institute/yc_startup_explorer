@@ -1,0 +1,58 @@
+slug: rmfg
+name: RMFG
+website: https://www.rmfg.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.rmfg.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.rmfg.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.rmfg.com/resources
+    status: failed
+    error: |-
+      page.evaluate: TypeError: Cannot read properties of undefined (reading 'trim')
+          at eval (eval at 
+  - url: https://www.rmfg.com/docs
+    route: /docs
+    file: docs.md
+    status: success
+    images_saved: 0
+  - url: https://www.rmfg.com/quote/sheet
+    route: /quote/sheet
+    file: quote/sheet.md
+    status: success
+    images_saved: 0
+  - url: https://www.rmfg.com/table-configurator
+    route: /table-configurator
+    file: table-configurator.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.rmfg.com/RMFG-V2-Wordmark-Green-On-Black.svg
+    file: 01_RMFG-V2-Wordmark-Green-On-Black.svg
+  - url: https://www.rmfg.com/RMFG-V2-Wordmark-Green-On-Black.svg
+    file: 02_RMFG-V2-Wordmark-Green-On-Black.svg
+  - url: https://www.rmfg.com/RMFG-V2-Wordmark-Green-On-Black.svg
+    file: 03_RMFG-V2-Wordmark-Green-On-Black.svg
+  - url: https://www.rmfg.com/nimble_logo.svg
+    file: 04_nimble_logo.svg
+  - url: https://www.rmfg.com/nimble_logo.svg
+    file: 05_nimble_logo.svg
+  - url: https://www.rmfg.com/rainmaker.svg
+    file: 06_rainmaker.svg
+  - url: https://www.rmfg.com/rainmaker.svg
+    file: 07_rainmaker.svg
+  - url: https://www.rmfg.com/seneca_logo.svg
+    file: 08_seneca_logo.svg

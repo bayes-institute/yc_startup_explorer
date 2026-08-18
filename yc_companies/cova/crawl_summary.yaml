@@ -1,0 +1,33 @@
+slug: cova
+name: Cova
+website: https://cova.care/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 2
+pages_failed: 3
+images_downloaded: 1
+skipped: null
+error: null
+pages:
+  - url: https://cova.care/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://cova.care/resources
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://cova.care/resources\", "
+  - url: https://cova.care/giver
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://cova.care/giver\", wait"
+  - url: https://cova.care/seeker
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://cova.care/seeker\", wai"
+  - url: https://cova.care/family
+    route: /family
+    file: family.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cova.care/hero-care.png
+    file: 01_hero-care.png

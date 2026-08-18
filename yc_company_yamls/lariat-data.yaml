@@ -1,0 +1,53 @@
+slug: lariat-data
+name: Lariat Data
+url: https://www.ycombinator.com/companies/lariat-data
+tagline: Observability for Data Engineering Teams
+description: "Lariat is a Continuous Data Quality monitoring platform to discover data bugs before your consumers do. Ensure data products don’t break even as business logic, input data and infrastructure change.\r\n\r\nUse Lariat to define and then automatically extract, store and visualize data quality metrics on raw event-level data through to delivered data products.\r\n"
+batch: S21
+batch_name: Summer 2021
+status: Inactive
+year_founded: 2021
+team_size: 3
+location: New York City, NY
+city: New York City
+country: US
+industries:
+  - Machine Learning
+  - Big Data
+  - Data Engineering
+market_industries:
+  primary: AI
+  secondary: null
+  segment:
+    l1: Enabling AI
+    l2: Data & Context
+    l3: Data Pipelines & Transformation
+    confidence: 0.68
+    adjacent: Enabling AI > Deploy & Control > Evaluation, Observability & FinOps
+    rationale: Lariat Data is a continuous data quality monitoring platform for data engineering teams that catches data bugs before downstream consumers see them. Data quality and monitoring for data pipelines fits Data Pipelines & Transformation, though the observability angle gives it some overlap with AI observability tools.
+tags: null
+links:
+  website: https://www.lariatdata.com
+  linkedin: null
+  twitter: null
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Aaditya Talwai
+    role: Founder
+    bio: |-
+      Co-founder & Chief Technology Officer, Lariat Data. 
+
+      Aaditya has spent 10 years of his career building DevOps and developer infrastructure products. He was previously a software architect at Datadog, helping launch and scale the APM product across 100+ software runtimes and integrations. He has also built developer-facing products at Confluent and Bloomberg. He leads the technical team at Lariat Data, guiding product and architecture direction.
+    twitter: https://twitter.com/AadityaTalwai
+    linkedin: https://www.linkedin.com/in/talwai
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/53586e1009253153eb206d40d628e8e4aab543d1.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 24156
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/48e2e81fa04d812d60bdd7e093944b8090c8742d.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

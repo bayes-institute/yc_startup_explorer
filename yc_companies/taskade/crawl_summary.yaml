@@ -1,0 +1,58 @@
+slug: taskade
+name: Taskade
+website: https://www.taskade.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.taskade.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.taskade.com/features
+    status: failed
+    error: |-
+      page.evaluate: TypeError: Cannot read properties of undefined (reading 'trim')
+          at eval (eval at 
+  - url: https://www.taskade.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.taskade.com/integrations
+    route: /integrations
+    file: integrations.md
+    status: success
+    images_saved: 0
+  - url: https://www.taskade.com/faq
+    route: /faq
+    file: faq.md
+    status: success
+    images_saved: 0
+  - url: https://www.taskade.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.taskade.com/static_images/companies/logo_costco.svg
+    file: 01_logo_costco.svg
+  - url: https://www.taskade.com/static_images/companies/logo_costco.svg
+    file: 02_logo_costco.svg
+  - url: https://www.taskade.com/static_images/companies/logo_costco.svg
+    file: 03_logo_costco.svg
+  - url: https://www.taskade.com/static_images/community-apps/ujtqojrsimcct6io-simple-store-manager.webp
+    file: 04_ujtqojrsimcct6io-simple-store-manage.webp
+  - url: https://www.taskade.com/static_images/community-apps/j1n0746e1z0olf6r-sales-pipeline-dashboard.webp
+    file: 05_j1n0746e1z0olf6r-sales-pipeline-dash.webp
+  - url: https://www.taskade.com/static_images/community-apps/tmnju1vsp3ggajo7-finance-tracker-dashboard.webp
+    file: 06_tmnju1vsp3ggajo7-finance-tracker-das.webp
+  - url: https://www.taskade.com/static_images/community-apps/ackjtx9mtk3ysatj-analytics-dashboard.webp
+    file: 07_ackjtx9mtk3ysatj-analytics-dashboard.webp
+  - url: https://www.taskade.com/static_images/community-apps/5q9h9ufuofnx1agv-investor-dashboard.webp
+    file: 08_5q9h9ufuofnx1agv-investor-dashboard.webp

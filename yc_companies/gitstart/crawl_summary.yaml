@@ -1,0 +1,58 @@
+slug: gitstart
+name: GitStart
+website: https://www.gitstart.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.gitstart.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 7
+  - url: https://gitstart.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://gitstart.com/studio
+    route: /studio
+    file: studio.md
+    status: success
+    images_saved: 0
+  - url: https://gitstart.com/accelerate
+    route: /accelerate
+    file: accelerate.md
+    status: success
+    images_saved: 0
+  - url: https://gitstart.com/docs
+    route: /docs
+    file: docs.md
+    status: success
+    images_saved: 0
+  - url: https://gitstart.com/getting-started/3-ticket-system-integration/
+    route: /getting-started/3-ticket-system-integration/
+    file: getting-started/3-ticket-system-integration.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://gitstart.com/_astro/gitslice.DKqIojGp_2cBQzU.webp
+    file: 01_gitslice_DKqIojGp_2cBQzU.webp
+  - url: https://gitstart.com/_astro/accelerate-background.lcypCWtr_ZQI39P.webp
+    file: 02_accelerate-background_lcypCWtr_ZQI39.webp
+  - url: https://gitstart.com/client-logos/cal_com.svg
+    file: 03_cal_com.svg
+  - url: https://gitstart.com/client-logos/drata.svg
+    file: 04_drata.svg
+  - url: https://gitstart.com/client-logos/unionbank-bright-logo.svg
+    file: 05_unionbank-bright-logo.svg
+  - url: https://gitstart.com/client-logos/sourcegraph-bright-logo.svg
+    file: 06_sourcegraph-bright-logo.svg
+  - url: https://gitstart.com/client-logos/firefox-bright-logo.svg
+    file: 07_firefox-bright-logo.svg
+  - url: https://gitstart.com/_astro/accelerate-background.lcypCWtr_ZQI39P.webp
+    file: 08_accelerate-background_lcypCWtr_ZQI39.webp

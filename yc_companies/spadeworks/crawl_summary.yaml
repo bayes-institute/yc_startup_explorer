@@ -1,0 +1,26 @@
+slug: spadeworks
+name: SpadeWorks
+website: https://www.spadeworks.co
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 2
+pages_failed: 0
+images_downloaded: 2
+skipped: null
+error: null
+pages:
+  - url: https://www.spadeworks.co
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://spadeworks.co/#features
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+images:
+  - url: https://spadeworks.co/assets/ai-hero-illustration-BAYUyAtv.jpg
+    file: 01_ai-hero-illustration-BAYUyAtv.jpg
+  - url: https://spadeworks.co/assets/ai-hero-illustration-BAYUyAtv.jpg
+    file: 02_ai-hero-illustration-BAYUyAtv.jpg

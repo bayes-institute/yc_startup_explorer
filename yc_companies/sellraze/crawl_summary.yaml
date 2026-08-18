@@ -1,0 +1,58 @@
+slug: sellraze
+name: SellRaze
+website: https://sellraze.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://sellraze.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://www.sellraze.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.sellraze.com/#faq-section
+    route: /
+    file: index.md
+    status: success
+    images_saved: 7
+  - url: https://www.sellraze.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.sellraze.com/mobile
+    route: /mobile
+    file: mobile.md
+    status: success
+    images_saved: 0
+  - url: https://www.sellraze.com/marketplace
+    route: /marketplace
+    file: marketplace.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.sellraze.com/app_store.svg
+    file: 01_app_store.svg
+  - url: https://www.sellraze.com/app_store.svg
+    file: 02_app_store.svg
+  - url: https://www.sellraze.com/integrations/poshmark.svg
+    file: 03_poshmark.svg
+  - url: https://www.sellraze.com/integrations/poshmark.svg
+    file: 04_poshmark.svg
+  - url: https://www.sellraze.com/integrations/mercari.svg
+    file: 05_mercari.svg
+  - url: https://www.sellraze.com/integrations/mercari.svg
+    file: 06_mercari.svg
+  - url: https://www.sellraze.com/integrations/facebook.svg
+    file: 07_facebook.svg
+  - url: https://www.sellraze.com/integrations/facebook.svg
+    file: 08_facebook.svg

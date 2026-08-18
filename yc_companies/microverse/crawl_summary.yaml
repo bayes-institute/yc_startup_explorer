@@ -1,0 +1,50 @@
+slug: microverse
+name: Microverse
+website: https://www.microverse.org
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 2
+pages_failed: 4
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.microverse.org
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.microverse.org/about-us
+    route: /about-us
+    file: about-us.md
+    status: success
+    images_saved: 0
+  - url: https://www.microverse.org/full-stack-program
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.microverse.org/ful"
+  - url: https://www.microverse.org/blog
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.microverse.org/blo"
+  - url: https://www.microverse.org/student-stories-microverse
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.microverse.org/stu"
+  - url: https://www.microverse.org/employers
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.microverse.org/emp"
+images:
+  - url: https://cdn.prod.website-files.com/5dbb30f00775d4c32191a4df/610152c58e2bf391c5c50e18_Deloitte_Deutschland_logo.svg
+    file: 01_610152c58e2bf391c5c50e18_Deloitte_De.svg
+  - url: https://cdn.prod.website-files.com/5dbb30f00775d4c32191a4df/61012285c0a4d6596deb2e3f_ustwo-games.svg
+    file: 02_61012285c0a4d6596deb2e3f_ustwo-games.svg
+  - url: https://cdn.prod.website-files.com/5dbb30f00775d4c32191a4df/662bc462600cefebdf7ba4fd_woman-microverse.webp
+    file: 03_662bc462600cefebdf7ba4fd_woman-micro.webp
+  - url: https://cdn.prod.website-files.com/5dbb30f00775d4c32191a4df/662bc88ec95594831cb074a5_man-developer.webp
+    file: 04_662bc88ec95594831cb074a5_man-develop.webp
+  - url: https://cdn.prod.website-files.com/5dbb30f00775d4c32191a4df/607b1a7eb26414dd55342fb2_kevin-200x200.webp
+    file: 05_607b1a7eb26414dd55342fb2_kevin-200x2.webp
+  - url: https://cdn.prod.website-files.com/5dbb30f00775d4c32191a4df/607b1aa05c2f050e563256b5_gabriela-200x200.webp
+    file: 06_607b1aa05c2f050e563256b5_gabriela-20.webp
+  - url: https://cdn.prod.website-files.com/5dbb30f00775d4c32191a4df/662a6186e01dc4ff6831aea9_microverse-logo-192.png
+    file: 07_662a6186e01dc4ff6831aea9_microverse-.png
+  - url: https://cdn.prod.website-files.com/5dbb30f00775d4c32191a4df/662bc3af41b54d3110f467ae_microverse-logo-white.png
+    file: 08_662bc3af41b54d3110f467ae_microverse-.png

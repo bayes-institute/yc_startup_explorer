@@ -1,0 +1,58 @@
+slug: hubble-ai
+name: Hubble
+website: https://hubble.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://hubble.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://hubble.ai/case-studies
+    route: /case-studies
+    file: case-studies.md
+    status: success
+    images_saved: 0
+  - url: https://hubble.ai/solutions/data-infrastructure
+    route: /solutions/data-infrastructure
+    file: solutions/data-infrastructure.md
+    status: success
+    images_saved: 0
+  - url: https://hubble.ai/solutions/workflows
+    route: /solutions/workflows
+    file: solutions/workflows.md
+    status: success
+    images_saved: 0
+  - url: https://hubble.ai/case-studies/dental-denial-recovery
+    route: /case-studies/dental-denial-recovery
+    file: case-studies/dental-denial-recovery.md
+    status: success
+    images_saved: 0
+  - url: https://hubble.ai/case-studies/payer-cost-estimates
+    route: /case-studies/payer-cost-estimates
+    file: case-studies/payer-cost-estimates.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://hubble.ai/White.webp
+    file: 01_White.webp
+  - url: https://hubble.ai/uhc-white.png
+    file: 02_uhc-white.png
+  - url: https://hubble.ai/headshot.webp
+    file: 03_headshot.webp
+  - url: https://hubble.ai/aaron_profile.webp
+    file: 04_aaron_profile.webp
+  - url: https://hubble.ai/athenahealth-logo.webp
+    file: 05_athenahealth-logo.webp
+  - url: https://hubble.ai/Cerner-logo-white-horizontal.webp
+    file: 06_Cerner-logo-white-horizontal.webp
+  - url: https://hubble.ai/aetna_logo_white.webp
+    file: 07_aetna_logo_white.webp
+  - url: https://hubble.ai/epic-logo-wall.webp
+    file: 08_epic-logo-wall.webp

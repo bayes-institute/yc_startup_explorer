@@ -1,0 +1,56 @@
+slug: stempad
+name: Stempad
+website: https://www.stempad.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.stempad.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.stempad.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.stempad.com/learn
+    route: /learn
+    file: learn.md
+    status: success
+    images_saved: 0
+  - url: https://www.stempad.com/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://www.stempad.com/blog/history-of-notetaking
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.stempad.com/blog/h"
+  - url: https://www.stempad.com/blog/boost-your-productivity
+    route: /blog/boost-your-productivity
+    file: blog/boost-your-productivity.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.stempad.com/misc/external-logos/overleaf.svg
+    file: 01_overleaf.svg
+  - url: https://www.stempad.com/landing/hero/top-left.svg
+    file: 02_top-left.svg
+  - url: https://www.stempad.com/landing/hero/top-left-dark.svg
+    file: 03_top-left-dark.svg
+  - url: https://www.stempad.com/landing/hero/bottom-right.svg
+    file: 04_bottom-right.svg
+  - url: https://www.stempad.com/landing/hero/bottom-right-dark.svg
+    file: 05_bottom-right-dark.svg
+  - url: https://www.stempad.com/landing/schools/berkeley.svg
+    file: 06_berkeley.svg
+  - url: https://www.stempad.com/landing/schools/berkeley.svg
+    file: 07_berkeley.svg
+  - url: https://www.stempad.com/misc/external-logos/google-drive.svg
+    file: 08_google-drive.svg

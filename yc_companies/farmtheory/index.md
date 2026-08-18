@@ -1,0 +1,106 @@
+# Farmtheory — freeform produce for restaurants and commercial kitchens
+
+**URL:** http://farmtheory.in/
+**Description:** Farmtheory supplies restaurants, cloud kitchens and food processors in Bangalore with freeform fruit and vegetables — cosmetically imperfect, entirely fit to eat, and 25–30% cheaper on procurement. Backed by Y Combinator.
+
+---
+
+## Great produce doesn’t have to look perfect.
+
+We supply restaurants, cloud kitchens and food processors across Bangalore with freeform fruit and vegetables — cosmetically imperfect, entirely fit to eat, and 25–30% cheaper on procurement.
+
+Talk to our sourcing team
+What is freeform?
+
+### This is what freeform looks like.
+
+Around 30% of a farmer’s harvest goes unsold on appearance alone — too small, misshapen, rain-marked, scarred. The food is unaffected. Only the grading standard says otherwise, and once it is chopped, puréed or fried, nobody can tell the difference.
+
+### Lower food cost, without lowering the food.
+
+We buy freeform produce direct from farms and take it straight to your kitchen. Fewer hands in the chain means a lower price to you and a better one to the farmer.
+
+#### Saved on procurement
+
+Typical savings for our food business partners against their previous sourcing cost.
+
+#### Order to doorstep
+
+Ordered today, delivered tomorrow — picked, packed and routed on our own fleet.
+
+#### Perfect to freeform
+
+Take freeform where it makes no difference, premium where it shows on the plate.
+
+#### Every outlet, one account
+
+Every outlet on one account, with pricing, invoices and approvals split by role.
+
+### Four steps, one supply chain.
+
+Conventional produce passes through agents, the mandi and a wholesaler before it reaches a kitchen. Every stop adds a markup and a day of shelf life. We removed them.
+
+#### Bought at the farm
+
+Collection centres at farm level buy the whole harvest — including the freeform grades no one else will take.
+
+#### Sorted and packed
+
+Graded, weighed and packed at our distribution centre, with the final weight recorded at the moment of packing.
+
+#### Priced to your kitchen
+
+Pack sizes and pricing matched to what your kitchen actually consumes, rather than one catalogue for everyone.
+
+#### Delivered to the door
+
+On our own fleet, in under 20 hours from order, anywhere we operate in Bangalore.
+
+### The whole account, in one app.
+
+Order the day’s list, see what is cheap today, settle invoices and manage every outlet from one place — or just send us a WhatsApp, and we will put it in for you.
+
+Role-based access
+Procurement sees orders and pricing, finance sees invoices across outlets, chefs see what is cheap today.
+Order on WhatsApp
+Keep ordering the way your team already does. We enter it into the system on your behalf.
+Wallet and credit
+Balances, dues and payment status in one view, across every outlet on the account.
+Freeform recipes
+Ideas from our kitchen team for putting off-spec produce to work without waste.
+
+### Every crate is food that was going to be thrown away.
+
+Buying the whole harvest changes the economics on both ends — the farmer sells what would have been left in the field, and the kitchen pays less for it.
+
+#### Saved every month
+
+Food that would otherwise have been written off, redirected to kitchens instead.
+
+#### Earned by farmers
+
+On produce they had no route to sell, from a buyer who takes the whole field.
+
+#### Of water, per partner
+
+Saved each year by a typical food business partner, alongside 1,152 kg of CO₂.
+
+#### Of produce, per partner
+
+Rescued every year — enough to feed 10,000 school children through a mid-day meal.
+
+### Find out what your kitchen would save.
+
+Send us your current produce list and we will come back with a comparison, usually within a day.
+
+---
+## Images
+
+![A farmer holding a freshly pulled bunch of carrots in the field](images/01_hero-field.webp)
+![A cauliflower head with brown scarring across the florets](images/02_freeform-cauliflower.webp)
+![Red onions with split and flaking outer skins](images/03_freeform-onions.webp)
+![A cucumber with a pale blemish along one side, held above a crate](images/04_freeform-cucumber.webp)
+![A handful of carrots of uneven size and shape](images/05_freeform-carrots.webp)
+![image](images/06_p-chilli.webp)
+![image](images/07_p-carrot.webp)
+![Farmtheory app browsing produce categories](images/08_app-categories.webp)

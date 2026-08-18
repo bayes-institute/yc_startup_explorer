@@ -1,0 +1,57 @@
+slug: superorder
+name: Superorder
+website: https://superorder.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://superorder.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.superorder.com/customers/case-studies
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.superorder.com/cus"
+  - url: https://www.superorder.com/products/surveys-and-feedback-agent
+    route: /products/surveys-and-feedback-agent
+    file: products/surveys-and-feedback-agent.md
+    status: success
+    images_saved: 0
+  - url: https://www.superorder.com/products/review-management-agent
+    route: /products/review-management-agent
+    file: products/review-management-agent.md
+    status: success
+    images_saved: 0
+  - url: https://www.superorder.com/products/delivery-profitability-agents
+    route: /products/delivery-profitability-agents
+    file: products/delivery-profitability-agents.md
+    status: success
+    images_saved: 0
+  - url: https://www.superorder.com/products/ai-scorecards-insights-and-alerts
+    route: /products/ai-scorecards-insights-and-alerts
+    file: products/ai-scorecards-insights-and-alerts.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/648819dfa21eef68428950fc/68c468159fd1c57bba1f35d7_Elisia.png
+    file: 01_68c468159fd1c57bba1f35d7_Elisia.png
+  - url: https://cdn.prod.website-files.com/648819dfa21eef68428950f8/68c449e24e609ec1320290c6_Frame%201321318433.png
+    file: 02_68c449e24e609ec1320290c6_Frame_20132.png
+  - url: https://cdn.prod.website-files.com/648819dfa21eef68428950fc/68361908c9a2396ee73d82ec_1643216492832.jpeg
+    file: 03_68361908c9a2396ee73d82ec_16432164928.jpeg
+  - url: >-
+      https://cdn.prod.website-files.com/648819dfa21eef68428950f8/68c44a42bdbbea4e4ee09cdd_Surveys%20%26%20Feedback%20Agent.png
+    file: 04_68c44a42bdbbea4e4ee09cdd_Surveys_20_.png
+  - url: https://cdn.prod.website-files.com/648819dfa21eef68428950f8/68c47d40ff9ead2775a6fc1b_Updated.png
+    file: 05_68c47d40ff9ead2775a6fc1b_Updated.png
+  - url: https://cdn.prod.website-files.com/648819dfa21eef68428950f8/6720e7222a7d7abefa1c2e87_Third-Party%20Tools.webp
+    file: 06_6720e7222a7d7abefa1c2e87_Third-Party.webp
+  - url: https://cdn.prod.website-files.com/648819dfa21eef68428950f8/66d49f219f76100addea4640_bg-element.svg
+    file: 07_66d49f219f76100addea4640_bg-element.svg
+  - url: https://cdn.prod.website-files.com/648819dfa21eef68428950f8/68c45c14edf278ac7eeaa30a_3.png
+    file: 08_68c45c14edf278ac7eeaa30a_3.png

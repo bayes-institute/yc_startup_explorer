@@ -1,0 +1,54 @@
+slug: datree
+name: Datree
+url: https://www.ycombinator.com/companies/datree
+tagline: Datree prevents Kubernetes misconfigurations from reaching production
+description: "Prevent Kubernetes misconfigurations from reaching production with Datree’s automated policy checks for your pipeline. \r\n\r\nThe open-source CLI tool empowers engineers to write more stable and secure configurations, and further supports them in their roles so they can actually sleep at night. \r\n\r\nBy revealing misconfigurations in seconds and combating the issues in early stages of the pipeline, your organization can enforce its standards and secure its infrastructure from development to production. "
+batch: W20
+batch_name: Winter 2020
+status: Inactive
+year_founded: null
+team_size: 16
+location: Tel Aviv-Yafo, Israel
+city: Tel Aviv-Yafo
+country: IL
+industries:
+  - Developer Tools
+  - B2B
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: Security, Identity & Access Infrastructure
+    confidence: 0.8
+    adjacent: Developer Platform & Infrastructure > Build, Test & Developer Experience
+    rationale: Datree prevents Kubernetes misconfigurations from reaching production by automating policy checks in CI/CD pipelines, enforcing infrastructure security standards. The product is security posture management for Kubernetes configurations.
+tags: null
+links:
+  website: https://datree.io
+  linkedin: https://www.linkedin.com/company/datreeio
+  twitter: https://twitter.com/datreeio
+  facebook: https://www.facebook.com/datreeio/
+  crunchbase: https://www.crunchbase.com/organization/datree-io
+  github: https://github.com/datreeio
+founders:
+  - name: Shimon Tolts
+    role: Founder
+    bio: CNCF Ambassador, AWS Hero, Co-Founder of Datree. ex-ironSource GM of Platform Engineering
+    twitter: https://twitter.com/shimontolts
+    linkedin: https://linkedin.com/in/tolts
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5d9a16ca799df60fb86e1e4115f00191dd69d89e.jpg
+  - name: Eyar (Epic) Zilberman
+    role: Founder
+    bio: In law school, I researched open-source licensing, fell in love with the technology and became active in the development community. Through open-source, I have grown into the professional I am today, leading my startup. The purpose of Datree is to equip developers with the tools they need to succeed. I intend to remain developer-focused, and to continue giving back to the community that gave me so much back when I began my journey.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/eyar-zilberman/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/70880acc6f9c1299e96434359af6c4ebf5524eed.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 13053
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/6fc4eed9550a66ab0a862b8bee8e561d3be5134a.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

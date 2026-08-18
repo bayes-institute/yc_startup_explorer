@@ -1,0 +1,58 @@
+slug: plutto
+name: Plutto
+website: https://getplutto.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://getplutto.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://getplutto.com/producto/que-es-plutto
+    route: /producto/que-es-plutto
+    file: producto/que-es-plutto.md
+    status: success
+    images_saved: 0
+  - url: https://getplutto.com/demo
+    status: failed
+    error: |-
+      page.evaluate: TypeError: Cannot read properties of undefined (reading 'trim')
+          at eval (eval at 
+  - url: https://getplutto.com/faq
+    route: /faq
+    file: faq.md
+    status: success
+    images_saved: 0
+  - url: https://getplutto.com/soluciones/requerimientos-de-compra
+    route: /soluciones/requerimientos-de-compra
+    file: soluciones/requerimientos-de-compra.md
+    status: success
+    images_saved: 0
+  - url: https://getplutto.com/soluciones/evaluacion-de-terceros
+    route: /soluciones/evaluacion-de-terceros
+    file: soluciones/evaluacion-de-terceros.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://getplutto.com/assets/img/fotos-producto/hero-producto.webp
+    file: 01_hero-producto.webp
+  - url: https://getplutto.com/assets/img/fotos-producto/fotos-producto-fondos/modulo-1.webp
+    file: 02_modulo-1.webp
+  - url: https://getplutto.com/assets/img/fondos/Fondo2.2.webp
+    file: 03_Fondo2_2.webp
+  - url: https://getplutto.com/assets/img/fondos/Fondo2.2.webp
+    file: 04_Fondo2_2.webp
+  - url: https://getplutto.com/assets/img/fondos/Fondo1.webp
+    file: 05_Fondo1.webp
+  - url: https://getplutto.com/assets/img/fondos/Fondo8.webp
+    file: 06_Fondo8.webp
+  - url: https://getplutto.com/assets/img/fondos/Fondo8.webp
+    file: 07_Fondo8.webp
+  - url: https://getplutto.com/assets/img/fondos/Fondo6.webp
+    file: 08_Fondo6.webp

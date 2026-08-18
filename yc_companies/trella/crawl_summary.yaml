@@ -1,0 +1,50 @@
+slug: trella
+name: Trella
+website: https://www.trella.app/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 2
+pages_failed: 4
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.trella.app/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.trella.app/index.html
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.trella.app/index.h"
+  - url: https://www.trella.app/shippers.html
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.trella.app/shipper"
+  - url: https://www.trella.app/carriers.html
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.trella.app/carrier"
+  - url: https://www.trella.app/esg.html
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.trella.app/esg.htm"
+  - url: https://www.trella.app/index-ar.html
+    route: /index-ar.html
+    file: index-ar.html.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.trella.app/images/shipper-brands/shipper-brand-11.png
+    file: 01_shipper-brand-11.png
+  - url: https://www.trella.app/images/shipper-brands/shipper-brand-11.png
+    file: 02_shipper-brand-11.png
+  - url: https://www.trella.app/images/shipper-brands/shipper-brand-13.png
+    file: 03_shipper-brand-13.png
+  - url: https://www.trella.app/images/shipper-brands/shipper-brand-13.png
+    file: 04_shipper-brand-13.png
+  - url: https://www.trella.app/images/shipper-brands/shipper-brand-0.png
+    file: 05_shipper-brand-0.png
+  - url: https://www.trella.app/images/shipper-brands/shipper-brand-0.png
+    file: 06_shipper-brand-0.png
+  - url: https://www.trella.app/images/shipper-brands/shipper-brand-19.png
+    file: 07_shipper-brand-19.png
+  - url: https://www.trella.app/images/shipper-brands/shipper-brand-19.png
+    file: 08_shipper-brand-19.png

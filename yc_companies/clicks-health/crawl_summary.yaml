@@ -1,0 +1,58 @@
+slug: clicks-health
+name: Clicks Health
+website: https://clickshealth.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://clickshealth.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 7
+  - url: https://clickshealth.com/customers
+    route: /customers
+    file: customers.md
+    status: success
+    images_saved: 0
+  - url: https://clickshealth.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 1
+  - url: https://clickshealth.com/security
+    route: /security
+    file: security.md
+    status: success
+    images_saved: 0
+  - url: https://clickshealth.com/customers/rcm-offshore-labor-replacement
+    route: /customers/rcm-offshore-labor-replacement
+    file: customers/rcm-offshore-labor-replacement.md
+    status: success
+    images_saved: 0
+  - url: https://clickshealth.com/customers/orthopedics-regulatory-form-automation
+    route: /customers/orthopedics-regulatory-form-automation
+    file: customers/orthopedics-regulatory-form-automation.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://clickshealth.com/C%20_Web_Illustration_Hand%20(1).svg
+    file: 01_C_20_Web_Illustration_Hand_20_1_.svg
+  - url: https://clickshealth.com/C%20_Web_Illustration_Hand%20(1).svg
+    file: 02_C_20_Web_Illustration_Hand_20_1_.svg
+  - url: https://clickshealth.com/brands/Stanford.svg
+    file: 03_Stanford.svg
+  - url: https://clickshealth.com/brands/Stanford.svg
+    file: 04_Stanford.svg
+  - url: https://clickshealth.com/brands/Y%20Combinator.svg
+    file: 05_Y_20Combinator.svg
+  - url: https://clickshealth.com/brands/Y%20Combinator.svg
+    file: 06_Y_20Combinator.svg
+  - url: https://clickshealth.com/brands/ETH%20Zurich.svg
+    file: 07_ETH_20Zurich.svg
+  - url: https://clickshealth.com/C%20_Web_Illustration_Hand%20(1).svg
+    file: 08_C_20_Web_Illustration_Hand_20_1_.svg

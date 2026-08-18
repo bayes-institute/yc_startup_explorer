@@ -1,0 +1,58 @@
+slug: exa
+name: Exa
+website: https://exa.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://exa.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://exa.ai/use-cases/gtm
+    route: /use-cases/gtm
+    file: use-cases/gtm.md
+    status: success
+    images_saved: 0
+  - url: https://exa.ai/products/search
+    route: /products/search
+    file: products/search.md
+    status: success
+    images_saved: 0
+  - url: https://exa.ai/products/agent
+    route: /products/agent
+    file: products/agent.md
+    status: success
+    images_saved: 0
+  - url: https://exa.ai/enterprise
+    route: /enterprise
+    file: enterprise.md
+    status: success
+    images_saved: 0
+  - url: https://exa.ai/customers
+    route: /customers
+    file: customers.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://exa.ai/images/testimonial/cursor_monochrome.svg
+    file: 01_cursor_monochrome.svg
+  - url: https://exa.ai/images/testimonial/cursor_monochrome.svg
+    file: 02_cursor_monochrome.svg
+  - url: https://exa.ai/images/testimonial/cursor_monochrome.svg
+    file: 03_cursor_monochrome.svg
+  - url: https://exa.ai/images/testimonial/cursor_monochrome.svg
+    file: 04_cursor_monochrome.svg
+  - url: https://exa.ai/images/testimonial/cursor_monochrome.svg
+    file: 05_cursor_monochrome.svg
+  - url: https://exa.ai/images/testimonial/databricks_monochrome.svg
+    file: 06_databricks_monochrome.svg
+  - url: https://exa.ai/images/testimonial/databricks_monochrome.svg
+    file: 07_databricks_monochrome.svg
+  - url: https://exa.ai/images/testimonial/databricks_monochrome.svg
+    file: 08_databricks_monochrome.svg

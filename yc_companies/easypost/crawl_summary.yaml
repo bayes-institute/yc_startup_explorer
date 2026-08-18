@@ -1,0 +1,59 @@
+slug: easypost
+name: EasyPost
+website: http://easypost.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://easypost.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.easypost.com/use-cases/enterprise
+    route: /use-cases/enterprise
+    file: use-cases/enterprise.md
+    status: success
+    images_saved: 0
+  - url: https://www.easypost.com/use-cases/platforms
+    route: /use-cases/platforms
+    file: use-cases/platforms.md
+    status: success
+    images_saved: 0
+  - url: https://www.easypost.com/use-cases/small-business-shipping
+    route: /use-cases/small-business-shipping
+    file: use-cases/small-business-shipping.md
+    status: success
+    images_saved: 0
+  - url: https://www.easypost.com/use-cases/ecommerce-shipping
+    route: /use-cases/ecommerce-shipping
+    file: use-cases/ecommerce-shipping.md
+    status: success
+    images_saved: 0
+  - url: https://www.easypost.com/use-cases/white-label
+    route: /use-cases/white-label
+    file: use-cases/white-label.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.easypost.com/wp-content/uploads/2026/03/Shipping-Optimization.svg
+    file: 01_Shipping-Optimization.svg
+  - url: https://www.easypost.com/wp-content/uploads/2026/03/carriers-hero-500x487.png
+    file: 02_carriers-hero-500x487.png
+  - url: https://www.easypost.com/wp-content/uploads/2025/07/Radio-Flyer-Featured.jpg
+    file: 03_Radio-Flyer-Featured.jpg
+  - url: https://www.easypost.com/wp-content/uploads/2025/07/Zenni-Featured.jpg
+    file: 04_Zenni-Featured.jpg
+  - url: >-
+      https://www.easypost.com/wp-content/uploads/2025/06/hero-0482e09617fb9fdf664a6dfc57e9fe7a8fe46ca6057e523fc6b01f9ae6037afd.png
+    file: 05_hero-0482e09617fb9fdf664a6dfc57e9fe7.png
+  - url: https://www.easypost.com/wp-content/uploads/2025/07/Yamibuy-Featured.jpg
+    file: 06_Yamibuy-Featured.jpg
+  - url: https://www.easypost.com/wp-content/uploads/2025/07/StickerMule-Featured-2.jpg
+    file: 07_StickerMule-Featured-2.jpg
+  - url: https://www.easypost.com/wp-content/uploads/2025/07/XPS-Featured-1.jpg
+    file: 08_XPS-Featured-1.jpg

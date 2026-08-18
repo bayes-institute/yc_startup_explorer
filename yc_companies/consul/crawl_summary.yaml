@@ -1,0 +1,58 @@
+slug: consul
+name: Consul
+website: https://onconsul.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://onconsul.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 7
+  - url: https://onconsul.com/platform
+    route: /platform
+    file: platform.md
+    status: success
+    images_saved: 1
+  - url: https://onconsul.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://docs.onconsul.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://onconsul.com/personal
+    route: /personal
+    file: personal.md
+    status: success
+    images_saved: 0
+  - url: https://onconsul.com/business
+    route: /business
+    file: business.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://onconsul.com/logos/logo-text.png
+    file: 01_logo-text.png
+  - url: https://onconsul.com/logos/logo-text.png
+    file: 02_logo-text.png
+  - url: https://onconsul.com/logos/logo-text.png
+    file: 03_logo-text.png
+  - url: https://onconsul.com/logos/logo-text.png
+    file: 04_logo-text.png
+  - url: https://onconsul.com/3p/circle-text.svg?dpl=dpl_FPcjdAcUMNkfjgAVmGxA4X3z2WuB
+    file: 06_circle-text.svg
+  - url: https://onconsul.com/3p/coinbase-text.svg?dpl=dpl_FPcjdAcUMNkfjgAVmGxA4X3z2WuB
+    file: 07_coinbase-text.svg
+  - url: https://onconsul.com/3p/circle-text.svg?dpl=dpl_FPcjdAcUMNkfjgAVmGxA4X3z2WuB
+    file: 08_circle-text.svg
+  - url: https://onconsul.com/logos/logo-text.png
+    file: 08_logo-text.png

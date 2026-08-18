@@ -1,0 +1,61 @@
+slug: voker
+name: Voker
+url: https://www.ycombinator.com/companies/voker
+tagline: The Agent Analytics Platform
+description: "Voker is the Agent Analytics Platform for monitoring and improving your AI agents. Companies like Dutch.com use our SDK to build better agents.\r\n\r\nAlex and Tyler met at a high-growth E-Commerce startup where Tyler was running Technology & Data. Together, they built AI products that bootstrapped the company profitably to $100MM in Revenue."
+batch: S24
+batch_name: Summer 2024
+status: Active
+year_founded: 2024
+team_size: 6
+location: Los Angeles, CA
+city: Los Angeles
+country: US
+industries:
+  - Developer Tools
+  - Generative AI
+  - Analytics
+  - Big Data
+  - AI
+market_industries:
+  primary: AI
+  secondary: null
+  segment:
+    l1: Enabling AI
+    l2: Deploy & Control
+    l3: Evaluation, Observability & FinOps
+    confidence: 0.82
+    adjacent: Enabling AI > Deploy & Control > AI Security, Safety & Governance
+    rationale: Voker is the Agent Analytics Platform, providing observability and performance analytics for AI agents in production; agent monitoring and analytics is a core evaluation and observability function.
+tags: null
+links:
+  website: https://voker.ai
+  linkedin: https://www.linkedin.com/company/voker-ai/
+  twitter: https://x.com/Voker_ai
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Tyler Postle
+    role: Co-Founder
+    bio: Co-Founder of Voker - the Agent Analytics Platform. In previous roles, I've built data products that drive growth. I was an operator of a $100MM DTC ecomm company and ran revenue growth data science for a $10B public SaaS company. I'm passionate about building high performing teams and continuously learning.
+    twitter: https://x.com/PostleTyler
+    linkedin: https://www.linkedin.com/in/tyler-postle/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/e217d3e9d0a405db211b65884adc5de96bf129ef.jpg
+  - name: Alex Rudolph
+    role: Founder
+    bio: Co-Founder of Voker, providing Analytics for AI Agents
+    twitter: https://www.x.com/alexrudolphdev
+    linkedin: https://www.linkedin.com/in/alex-r-87470a198/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/72e49962a242e6da60a883f92f26b871c96bf339.jpg
+news: []
+launches:
+  - title: ⭐ Voker - The Agent Analytics Platform
+    url: https://www.ycombinator.com/launches/LjV-voker-the-agent-analytics-platform
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 29835
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/efc5cb21ff2d8c0c7bf12fe360a1eb51bd8d4d0d.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

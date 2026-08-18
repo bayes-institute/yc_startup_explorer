@@ -1,0 +1,42 @@
+slug: eligible
+name: Eligible
+website: https://eligible.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://eligible.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://eligible.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://eligible.com/ds_reports_v2/predict_reports/production_accuracy
+    route: /ds_reports_v2/predict_reports/production_accuracy
+    file: ds_reports_v2/predict_reports/production_accuracy.md
+    status: success
+    images_saved: 0
+  - url: https://eligible.com/blog/eligible-achieves-hitrust-r2-certification
+    route: /blog/eligible-achieves-hitrust-r2-certification
+    file: blog/eligible-achieves-hitrust-r2-certification.md
+    status: success
+    images_saved: 0
+  - url: https://eligible.com/compliance
+    route: /compliance
+    file: compliance.md
+    status: success
+    images_saved: 0
+  - url: https://eligible.com/patients
+    route: /patients
+    file: patients.md
+    status: success
+    images_saved: 0
+images: []

@@ -1,0 +1,59 @@
+slug: docket
+name: Docket
+website: https://docketqa.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://docketqa.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.docketqa.com/#overview
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.docketqa.com/case-studies
+    route: /case-studies
+    file: case-studies.md
+    status: success
+    images_saved: 0
+  - url: https://www.docketqa.com/case-studies/exp-realty
+    route: /case-studies/exp-realty
+    file: case-studies/exp-realty.md
+    status: success
+    images_saved: 0
+  - url: https://www.docketqa.com/case-studies/centerpoint-connect
+    route: /case-studies/centerpoint-connect
+    file: case-studies/centerpoint-connect.md
+    status: success
+    images_saved: 0
+  - url: https://docs.docketqa.com/essentials/ci-integration
+    route: /essentials/ci-integration
+    file: essentials/ci-integration.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/690690ec15299fb73a66c2e4/69128ffa4b23e991cdf33e1f_docket_logo_no_bg.png
+    file: 01_69128ffa4b23e991cdf33e1f_docket_logo.png
+  - url: https://cdn.prod.website-files.com/690690ec15299fb73a66c2e4/691573b09a5a23b9ec4b4bb1_ucla_zoomed_2x.png
+    file: 02_691573b09a5a23b9ec4b4bb1_ucla_zoomed.png
+  - url: https://cdn.prod.website-files.com/690690ec15299fb73a66c2e4/690690ed15299fb73a66c37c_Mask%20group%20(2).png
+    file: 03_690690ed15299fb73a66c37c_Mask_20grou.png
+  - url: https://cdn.prod.website-files.com/690690ec15299fb73a66c2e4/69155898304b4a9e75ae0913_logo_airea.png
+    file: 04_69155898304b4a9e75ae0913_logo_airea.png
+  - url: >-
+      https://cdn.prod.website-files.com/690690ec15299fb73a66c2e4/690690ed15299fb73a66c373_Rectangle%2034626351%20(1).png
+    file: 05_690690ed15299fb73a66c373_Rectangle_2.png
+  - url: https://cdn.prod.website-files.com/690690ec15299fb73a66c2e4/6915633a0f9a5ad55e076e25_logo_clinician.webp
+    file: 06_6915633a0f9a5ad55e076e25_logo_clinic.webp
+  - url: https://cdn.prod.website-files.com/690690ec15299fb73a66c2e4/691562d71286eb4a3b5fb435_logo_brainHi.png
+    file: 07_691562d71286eb4a3b5fb435_logo_brainH.png
+  - url: https://cdn.prod.website-files.com/690690ec15299fb73a66c2e4/691553c1bbc6cf506ac2623f_logo_exp.png
+    file: 08_691553c1bbc6cf506ac2623f_logo_exp.png

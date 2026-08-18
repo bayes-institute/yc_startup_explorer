@@ -1,0 +1,26 @@
+slug: sigmanticai
+name: SigmanticAI
+website: https://www.sigmanticai.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 3
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.sigmanticai.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.sigmanticai.com/pricing.html
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.sigmanticai.com/pr"
+  - url: https://www.sigmanticai.com/index.html
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.sigmanticai.com/in"
+  - url: https://www.sigmanticai.com/docs-coming-soon.html
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.sigmanticai.com/do"
+images: []

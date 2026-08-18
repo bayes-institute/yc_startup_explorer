@@ -1,0 +1,40 @@
+slug: inferedge
+name: InferEdge
+website: https://www.inferedge.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.inferedge.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.inferedge.com/products
+    route: /products
+    file: products.md
+    status: success
+    images_saved: 0
+  - url: https://www.inferedge.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.inferedge.com/security
+    route: /security
+    file: security.md
+    status: success
+    images_saved: 0
+  - url: https://www.inferedge.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.inferedge.com/blog
+    status: failed
+    error: "page.goto: Timeout 22000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.inferedge.com/blog"
+images: []

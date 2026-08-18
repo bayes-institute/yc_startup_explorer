@@ -1,0 +1,56 @@
+slug: dataform
+name: Dataform
+url: https://www.ycombinator.com/companies/dataform
+tagline: Manage data in Snowflake, BigQuery, and Redshift
+description: "Dataform helps data teams build, version control, and deploy SQL pipelines in their data warehouse.\r\n\r\nAcquired by Google Cloud in December 2020. "
+batch: W18
+batch_name: Winter 2018
+status: Acquired
+year_founded: 2017
+team_size: 10
+location: London, United Kingdom
+city: London
+country: GB
+industries:
+  - Analytics
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: Databases, Storage & Data Engineering Infrastructure
+    confidence: 0.88
+    adjacent: Data Analytics & Intelligence Software > Data Quality, Governance & Pipeline Operations
+    rationale: Dataform helps data teams build, version-control, and deploy SQL pipelines inside data warehouses (Snowflake, BigQuery, Redshift), functioning as data engineering infrastructure for the transformation layer of the modern data stack.
+tags: null
+links:
+  website: https://dataform.co
+  linkedin: null
+  twitter: https://twitter.com/dataform
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/dataform
+  github: null
+founders:
+  - name: Lewis Hemens
+    role: Founder
+    bio: |-
+      Ex CTO @ Dataform (Acquired)
+      Google Engineering Manager in Data Analytics until 2024
+      Interested in data, AI, ML, can write small checks
+    twitter: null
+    linkedin: https://www.linkedin.com/in/lewishemens/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/34ffbaf46b9ed26156fd12af1212dd8e8ffd1543.jpg
+  - name: Guillaume-Henri Huon
+    role: Founder
+    bio: null
+    twitter: null
+    linkedin: null
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9a1adf54c3d0eed5ee29b87e7c9deaa9fe78f930.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 1830
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/46c81a7dc1e9ec184f2bab776059e6e905b81100.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

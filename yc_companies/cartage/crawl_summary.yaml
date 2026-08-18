@@ -1,0 +1,42 @@
+slug: cartage
+name: Cartage
+website: https://cartage.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://cartage.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.cartage.ai/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.cartage.ai/cases
+    route: /cases
+    file: cases.md
+    status: success
+    images_saved: 0
+  - url: https://www.cartage.ai/operator
+    route: /operator
+    file: operator.md
+    status: success
+    images_saved: 0
+  - url: https://www.cartage.ai/concierge
+    route: /concierge
+    file: concierge.md
+    status: success
+    images_saved: 0
+  - url: https://www.cartage.ai/architect
+    route: /architect
+    file: architect.md
+    status: success
+    images_saved: 0
+images: []

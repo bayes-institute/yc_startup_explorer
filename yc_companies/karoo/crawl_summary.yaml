@@ -1,0 +1,39 @@
+slug: karoo
+name: Karoo
+website: https://www.karoo.ca
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 3
+pages_failed: 0
+images_downloaded: 6
+skipped: null
+error: null
+pages:
+  - url: https://www.karoo.ca
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.karoo.ca/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 6
+  - url: https://www.karoo.ca/enquire
+    route: /enquire
+    file: enquire.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.karoo.ca/static/ext/firedrop.510ab5d0.png
+    file: 01_firedrop_510ab5d0.png
+  - url: https://cdn.karoo.ca/static/ext/yc.1ca4e37a.png
+    file: 02_yc_1ca4e37a.png
+  - url: https://cdn.karoo.ca/static/ext/exit-north.d2aa7887.png
+    file: 03_exit-north_d2aa7887.png
+  - url: https://cdn.karoo.ca/static/ext/onfido.d68cc0e7.svg
+    file: 04_onfido_d68cc0e7.svg
+  - url: https://cdn.karoo.ca/static/ext/flinks.06545ba9.svg
+    file: 05_flinks_06545ba9.svg
+  - url: https://cdn.karoo.ca/static/ext/clearscore.21029640.svg
+    file: 06_clearscore_21029640.svg

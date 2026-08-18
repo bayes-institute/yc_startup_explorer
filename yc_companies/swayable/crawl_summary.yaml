@@ -1,0 +1,58 @@
+slug: swayable
+name: Swayable
+website: http://swayable.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://swayable.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.swayable.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.swayable.com/case-studies/new-balance/
+    route: /case-studies/new-balance/
+    file: case-studies/new-balance.md
+    status: success
+    images_saved: 0
+  - url: https://www.swayable.com/case-studies/influential/
+    route: /case-studies/influential/
+    file: case-studies/influential.md
+    status: success
+    images_saved: 0
+  - url: https://www.swayable.com/case-studies/thomas-english-muffins/
+    route: /case-studies/thomas-english-muffins/
+    file: case-studies/thomas-english-muffins.md
+    status: success
+    images_saved: 0
+  - url: https://www.swayable.com/case-studies/doordash/
+    route: /case-studies/doordash/
+    file: case-studies/doordash.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.swayable.com/wp-content/uploads/2026/04/product_shot.png
+    file: 01_product_shot.png
+  - url: https://www.swayable.com/wp-content/uploads/2026/05/mozilla-logo-png-transparent-1.svg
+    file: 02_mozilla-logo-png-transparent-1.svg
+  - url: https://www.swayable.com/wp-content/uploads/2026/05/mozilla-logo-png-transparent-1.svg
+    file: 03_mozilla-logo-png-transparent-1.svg
+  - url: https://www.swayable.com/wp-content/uploads/2026/03/Amazon-White-Logo.svg
+    file: 04_Amazon-White-Logo.svg
+  - url: https://www.swayable.com/wp-content/uploads/2026/03/DoorDash-White-Logo.svg
+    file: 05_DoorDash-White-Logo.svg
+  - url: https://www.swayable.com/wp-content/uploads/2026/03/Airbnb-White-Logo.svg
+    file: 06_Airbnb-White-Logo.svg
+  - url: https://www.swayable.com/wp-content/uploads/2026/03/Square-White-Logo-1.svg
+    file: 07_Square-White-Logo-1.svg
+  - url: https://www.swayable.com/wp-content/uploads/2026/04/Lucid-Motors-White-Logo.svg
+    file: 08_Lucid-Motors-White-Logo.svg

@@ -1,0 +1,18 @@
+slug: biobot-analytics
+name: Biobot Analytics
+website: http://biobot.io
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 1
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: http://biobot.io/
+    route: /
+    file: index.md
+    status: success
+    source: wayback
+    snapshotUrl: http://web.archive.org/web/20260711210412/https://biobot.io/
+images: []

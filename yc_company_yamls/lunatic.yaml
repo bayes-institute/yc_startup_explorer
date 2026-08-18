@@ -1,0 +1,57 @@
+slug: lunatic
+name: Lunatic
+url: https://www.ycombinator.com/companies/lunatic
+tagline: Operating System for server-side apps
+description: At the core of the company there is Lunatic, a runtime for developing low latency, robust and distributed networking applications. It can be used for web applications, game servers, video and voice chat, or other apps requiring low latency runtimes. Lunatic borrows many proven ideas from Go and Erlang, but also uses WebAssembly to make it easier targetable from existing languages, allowing teams to leverage already existing code and libraries.
+batch: W21
+batch_name: Winter 2021
+status: Inactive
+year_founded: 2020
+team_size: 2
+location: Vienna, Austria
+city: Vienna
+country: AT
+industries:
+  - Developer Tools
+  - SaaS
+  - Open Source
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: Cloud, Hosting & Deployment Infrastructure
+    confidence: 0.82
+    rationale: Lunatic is a runtime for developing low-latency, distributed networking server-side applications, functioning as a cloud-native execution environment and runtime infrastructure for developers.
+tags: null
+links:
+  website: https://lunatic.solutions/
+  linkedin: https://www.linkedin.com/company/75862784/
+  twitter: https://twitter.com/lunatic_runtime
+  facebook: null
+  crunchbase: null
+  github: https://github.com/lunatic-solutions
+founders:
+  - name: Bernard Kolobara
+    role: Founder
+    bio: |-
+      Bernard is the co-founder and CEO of Lunatic. 
+
+      Prior to Lunatic, Bernard worked at CERN where he developed monitoring tools for a cluster of 1,000+ servers. He also manages 2 online communities around an open source distributed ledger technology with more than 8,000 registered users.
+    twitter: https://twitter.com/bkolobara
+    linkedin: https://www.linkedin.com/in/bkolobara/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7edd48b4fe52b6c870c3615037f87a85a31f8a17.jpg
+  - name: Hrvoje Bandov
+    role: Founder
+    bio: Hrvoje previously co-founded an innovative insurance-tech company Amodo where he served as a system architect. For the last few years, he has been working as a contractor on various back-end projects including a platform for running real-time web-based multiplayer games.
+    twitter: null
+    linkedin: https://hr.linkedin.com/in/hrvoje-bandov-2b699773
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ad18530a16e5270c7cf8305e9bc06feab818f2e5.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 23269
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/ccbb6c762083b33171aef62dcf59e9b3e7d3113b.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

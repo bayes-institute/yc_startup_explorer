@@ -1,0 +1,42 @@
+slug: font-awesome
+name: Font Awesome
+website: http://fontawesome.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: http://fontawesome.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://fontawesome.com/icons/classic/light/suitcase
+    route: /icons/classic/light/suitcase
+    file: icons/classic/light/suitcase.md
+    status: success
+    images_saved: 0
+  - url: https://fontawesome.com/icons/gallery/contest
+    route: /icons/gallery/contest
+    file: icons/gallery/contest.md
+    status: success
+    images_saved: 0
+  - url: https://fontawesome.com/icons/wizard
+    route: /icons/wizard
+    file: icons/wizard.md
+    status: success
+    images_saved: 0
+  - url: https://fontawesome.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://fontawesome.com/start
+    route: /start
+    file: start.md
+    status: success
+    images_saved: 0
+images: []

@@ -1,0 +1,44 @@
+slug: logosguard
+name: LogosGuard
+website: https://logosguard.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 1
+skipped: null
+error: null
+pages:
+  - url: https://logosguard.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://logosguard.com/product/browser-extension
+    route: /product/browser-extension
+    file: product/browser-extension.md
+    status: success
+    images_saved: 0
+  - url: https://logosguard.com/product/enterprise-browser-extension
+    route: /product/enterprise-browser-extension
+    file: product/enterprise-browser-extension.md
+    status: success
+    images_saved: 0
+  - url: https://logosguard.com/use-cases
+    route: /use-cases
+    file: use-cases.md
+    status: success
+    images_saved: 0
+  - url: https://logosguard.com/use-cases/audit-employee-ai-usage
+    route: /use-cases/audit-employee-ai-usage
+    file: use-cases/audit-employee-ai-usage.md
+    status: success
+    images_saved: 0
+  - url: https://logosguard.com/product/enterprise-desktop-app
+    route: /product/enterprise-desktop-app
+    file: product/enterprise-desktop-app.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://logosguard.com/cropped-1776052266815-1776052267327.png
+    file: 01_cropped-1776052266815-1776052267327.png

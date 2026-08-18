@@ -1,0 +1,58 @@
+slug: artisan
+name: Artisan
+website: https://artisan.co/?utm_source=ycombinator
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://artisan.co/?utm_source=ycombinator
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.artisan.co/solutions/enterprise
+    route: /solutions/enterprise
+    file: solutions/enterprise.md
+    status: success
+    images_saved: 0
+  - url: https://www.artisan.co/customers/sumup-case-study
+    route: /customers/sumup-case-study
+    file: customers/sumup-case-study.md
+    status: success
+    images_saved: 0
+  - url: https://www.artisan.co/customers/cookunity-case-study
+    route: /customers/cookunity-case-study
+    file: customers/cookunity-case-study.md
+    status: success
+    images_saved: 0
+  - url: https://www.artisan.co/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.artisan.co/request-demo
+    route: /request-demo
+    file: request-demo.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.artisan.co/assets/home-v2/hero-bg-lines.svg?dpl=dpl_Gja2ShWwojH7mHL2WzX4R9g59DRN
+    file: 01_hero-bg-lines.svg
+  - url: https://www.artisan.co/assets/home-v2/outbound-stack/deco.svg?dpl=dpl_Gja2ShWwojH7mHL2WzX4R9g59DRN
+    file: 02_deco.svg
+  - url: https://www.artisan.co/assets/home-v2/outbound-stack/deco.svg?dpl=dpl_Gja2ShWwojH7mHL2WzX4R9g59DRN
+    file: 03_deco.svg
+  - url: https://www.artisan.co/assets/home/press/new-york-times.svg?dpl=dpl_Gja2ShWwojH7mHL2WzX4R9g59DRN
+    file: 04_new-york-times.svg
+  - url: https://www.artisan.co/assets/icons/companies/cookunity.svg?dpl=dpl_Gja2ShWwojH7mHL2WzX4R9g59DRN
+    file: 05_cookunity.svg
+  - url: https://www.artisan.co/assets/icons/companies/cookunity.svg?dpl=dpl_Gja2ShWwojH7mHL2WzX4R9g59DRN
+    file: 06_cookunity.svg
+  - url: https://www.artisan.co/assets/home/press/techcrunch.svg?dpl=dpl_Gja2ShWwojH7mHL2WzX4R9g59DRN
+    file: 07_techcrunch.svg
+  - url: https://www.artisan.co/assets/icons/companies/raise.svg?dpl=dpl_Gja2ShWwojH7mHL2WzX4R9g59DRN
+    file: 08_raise.svg

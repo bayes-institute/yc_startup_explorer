@@ -1,0 +1,48 @@
+slug: octavewealth
+name: OctaveWealth
+website: https://octavewealth.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 3
+skipped: null
+error: null
+pages:
+  - url: https://octavewealth.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 3
+  - url: https://octavewealth.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://octavewealth.com/learn#strength-and-security
+    route: /learn
+    file: learn.md
+    status: success
+    images_saved: 0
+  - url: https://octavewealth.com/invite
+    route: /invite
+    file: invite.md
+    status: success
+    images_saved: 0
+  - url: https://octavewealth.com/methodology
+    route: /methodology
+    file: methodology.md
+    status: success
+    images_saved: 0
+  - url: https://octavewealth.com/forms
+    route: /forms
+    file: forms.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://octavewealth.com/_next/static/media/backerkit.887551dd.svg
+    file: 01_backerkit_887551dd.svg
+  - url: https://octavewealth.com/boat.jpeg
+    file: 02_boat.jpeg
+  - url: https://octavewealth.com/_next/static/media/turion.c06d46a7.png
+    file: 03_turion_c06d46a7.png

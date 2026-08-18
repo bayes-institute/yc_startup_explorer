@@ -1,0 +1,48 @@
+slug: method-financial
+name: Method Financial
+website: https://methodfi.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 3
+skipped: null
+error: null
+pages:
+  - url: https://methodfi.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://methodfi.com/book-a-demo
+    route: /book-a-demo
+    file: book-a-demo.md
+    status: success
+    images_saved: 3
+  - url: https://methodfi.com/solutions/consumer-lenders
+    route: /solutions/consumer-lenders
+    file: solutions/consumer-lenders.md
+    status: success
+    images_saved: 0
+  - url: https://methodfi.com/solutions/personal-finance
+    route: /solutions/personal-finance
+    file: solutions/personal-finance.md
+    status: success
+    images_saved: 0
+  - url: https://methodfi.com/solutions/user-engagement
+    route: /solutions/user-engagement
+    file: solutions/user-engagement.md
+    status: success
+    images_saved: 0
+  - url: https://methodfi.com/solutions/banks
+    route: /solutions/banks
+    file: solutions/banks.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://framerusercontent.com/assets/TboN4zNWyVNUDofxwmLOyo16ho.svg
+    file: 01_TboN4zNWyVNUDofxwmLOyo16ho.svg
+  - url: https://framerusercontent.com/assets/rG7NN7rqNRrctdXtUN0lAK642ug.svg
+    file: 02_rG7NN7rqNRrctdXtUN0lAK642ug.svg
+  - url: https://framerusercontent.com/assets/WBMJbEoDbJY4Fztb0oe6juKtg6k.svg
+    file: 03_WBMJbEoDbJY4Fztb0oe6juKtg6k.svg

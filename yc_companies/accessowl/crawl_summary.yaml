@@ -1,0 +1,37 @@
+slug: accessowl
+name: AccessOwl
+website: https://www.accessowl.io/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.accessowl.io/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://app.accessowl.io/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://app.accessowl.io/oauth/slack
+    route: /oauth/slack
+    file: oauth/slack.md
+    status: success
+    images_saved: 0
+  - url: https://app.accessowl.io/oauth/google
+    route: /oauth/google
+    file: oauth/google.md
+    status: success
+    images_saved: 0
+  - url: https://app.accessowl.io/auth/slack_install
+    route: /auth/slack_install
+    file: auth/slack_install.md
+    status: success
+    images_saved: 0
+images: []

@@ -1,0 +1,58 @@
+slug: beacons
+name: Beacons
+website: https://beacons.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://beacons.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://beacons.ai/i/pricing
+    route: /i/pricing
+    file: i/pricing.md
+    status: success
+    images_saved: 0
+  - url: https://beacons.ai/i/about-us
+    route: /i/about-us
+    file: i/about-us.md
+    status: success
+    images_saved: 0
+  - url: https://beacons.ai/i/managers
+    route: /i/managers
+    file: i/managers.md
+    status: success
+    images_saved: 0
+  - url: https://beacons.ai/i/brands-old
+    route: /i/brands-old
+    file: i/brands-old.md
+    status: success
+    images_saved: 0
+  - url: https://beacons.ai/i/blog
+    route: /i/blog
+    file: i/blog.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://beacons.ai/_framerusercontent/images/bglUof6u7mo7cvsZUwjLJITMcf8.png?width=496&height=658
+    file: 01_bglUof6u7mo7cvsZUwjLJITMcf8.png
+  - url: https://beacons.ai/_framerusercontent/images/qWjgWL1E5iGex4LDIubzZP4wVD8.png?width=962&height=963
+    file: 02_qWjgWL1E5iGex4LDIubzZP4wVD8.png
+  - url: https://beacons.ai/_framerusercontent/images/JO2BJ1jDk9mr4GgLAAzsZr2QQ.png?width=963&height=963
+    file: 03_JO2BJ1jDk9mr4GgLAAzsZr2QQ.png
+  - url: https://beacons.ai/_framerusercontent/images/DbxXbutYFSeYSAbvlQhX853eXyM.png?width=1024&height=1024
+    file: 04_DbxXbutYFSeYSAbvlQhX853eXyM.png
+  - url: https://beacons.ai/_framerusercontent/images/JO2BJ1jDk9mr4GgLAAzsZr2QQ.png?width=963&height=963
+    file: 05_JO2BJ1jDk9mr4GgLAAzsZr2QQ.png
+  - url: https://beacons.ai/_framerusercontent/images/JO2BJ1jDk9mr4GgLAAzsZr2QQ.png?width=963&height=963
+    file: 06_JO2BJ1jDk9mr4GgLAAzsZr2QQ.png
+  - url: https://beacons.ai/_framerusercontent/images/qV8OsiaKMQV6q7FHJbybpXNBCos.png?width=1024&height=1024
+    file: 07_qV8OsiaKMQV6q7FHJbybpXNBCos.png
+  - url: https://beacons.ai/_framerusercontent/images/JO2BJ1jDk9mr4GgLAAzsZr2QQ.png?width=963&height=963
+    file: 08_JO2BJ1jDk9mr4GgLAAzsZr2QQ.png

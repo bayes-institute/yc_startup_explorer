@@ -1,0 +1,42 @@
+slug: maingen
+name: Maingen
+website: https://www.maingen.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.maingen.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://solarbench.maingen.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.maingen.ai/book
+    route: /book
+    file: book.md
+    status: success
+    images_saved: 0
+  - url: https://maingen.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://solarbench.maingen.ai/paper
+    route: /paper
+    file: paper.md
+    status: success
+    images_saved: 0
+  - url: https://solarbench.maingen.ai/play
+    route: /play
+    file: play.md
+    status: success
+    images_saved: 0
+images: []

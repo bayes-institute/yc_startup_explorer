@@ -1,0 +1,58 @@
+slug: matidor-com
+name: Matidor.com
+website: https://matidor.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://matidor.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://matidor.com/solutions
+    route: /solutions
+    file: solutions.md
+    status: success
+    images_saved: 0
+  - url: https://matidor.com/solutions/oil-and-gas
+    route: /solutions/oil-and-gas
+    file: solutions/oil-and-gas.md
+    status: success
+    images_saved: 0
+  - url: https://matidor.com/solutions/environmental-services
+    route: /solutions/environmental-services
+    file: solutions/environmental-services.md
+    status: success
+    images_saved: 0
+  - url: https://matidor.com/solutions/vegetation-management
+    route: /solutions/vegetation-management
+    file: solutions/vegetation-management.md
+    status: success
+    images_saved: 0
+  - url: https://matidor.com/solutions/other-industries
+    route: /solutions/other-industries
+    file: solutions/other-industries.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/69635fbb2692f98399ce8944/6a18991d661b18783806b64b_gfl%20real.svg
+    file: 01_6a18991d661b18783806b64b_gfl_20real.svg
+  - url: https://cdn.prod.website-files.com/69635fbb2692f98399ce8944/6a18991d661b18783806b64b_gfl%20real.svg
+    file: 02_6a18991d661b18783806b64b_gfl_20real.svg
+  - url: https://cdn.prod.website-files.com/69635fbb2692f98399ce8944/6a18991d661b18783806b64b_gfl%20real.svg
+    file: 03_6a18991d661b18783806b64b_gfl_20real.svg
+  - url: https://cdn.prod.website-files.com/69635fbb2692f98399ce8944/6a18991d661b18783806b64b_gfl%20real.svg
+    file: 04_6a18991d661b18783806b64b_gfl_20real.svg
+  - url: https://cdn.prod.website-files.com/69635fbb2692f98399ce8944/6a18991d661b18783806b64b_gfl%20real.svg
+    file: 05_6a18991d661b18783806b64b_gfl_20real.svg
+  - url: https://cdn.prod.website-files.com/695eb43c9e46e974eca7101b/6a58f08090e39ac05f03c1d4_matidor-image-3-450x350.jpg
+    file: 06_6a58f08090e39ac05f03c1d4_matidor-ima.jpg
+  - url: https://cdn.prod.website-files.com/695eb43c9e46e974eca7101b/6a58f08003d10b58d6e3f007_matidor-image-2-450x350.jpg
+    file: 07_6a58f08003d10b58d6e3f007_matidor-ima.jpg
+  - url: https://cdn.prod.website-files.com/69635fbb2692f98399ce8944/69d6c15f7a4f02bf62b2049f_Ambipar%20(1).png
+    file: 08_69d6c15f7a4f02bf62b2049f_Ambipar_20_.png

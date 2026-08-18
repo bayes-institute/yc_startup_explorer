@@ -1,0 +1,58 @@
+slug: zaz-os
+name: Zaz OS
+website: https://www.zazos.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.zazos.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.zazos.com/demo
+    route: /demo
+    file: demo.md
+    status: success
+    images_saved: 0
+  - url: https://www.zazos.com/apps
+    route: /apps
+    file: apps.md
+    status: success
+    images_saved: 0
+  - url: https://www.zazos.com/precos
+    route: /precos
+    file: precos.md
+    status: success
+    images_saved: 0
+  - url: https://www.zazos.com/economize
+    route: /economize
+    file: economize.md
+    status: success
+    images_saved: 0
+  - url: https://www.zazos.com/app/despesas
+    route: /app/despesas
+    file: app/despesas.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.zazos.com/media/anim/r02-1.jpg
+    file: 01_r02-1.jpg
+  - url: https://www.zazos.com/media/anim/r03-1.jpg
+    file: 02_r03-1.jpg
+  - url: https://www.zazos.com/media/anim/r04-1.jpg
+    file: 03_r04-1.jpg
+  - url: https://www.zazos.com/media/anim/r07-1.jpg
+    file: 04_r07-1.jpg
+  - url: https://www.zazos.com/media/anim/mesa-1.jpg
+    file: 05_mesa-1.jpg
+  - url: https://www.zazos.com/media/anim/chv-1.jpg
+    file: 06_chv-1.jpg
+  - url: https://www.zazos.com/media/anim/porta-1.jpg
+    file: 07_porta-1.jpg
+  - url: https://www.zazos.com/media/anim/band-1.jpg
+    file: 08_band-1.jpg

@@ -1,0 +1,33 @@
+slug: contextfort
+name: ContextFort
+website: https://contextfort.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 3
+pages_failed: 0
+images_downloaded: 3
+skipped: null
+error: null
+pages:
+  - url: https://contextfort.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://contextfort.ai/protect-autonomous-agents
+    route: /protect-autonomous-agents
+    file: protect-autonomous-agents.md
+    status: success
+    images_saved: 0
+  - url: https://contextfort.ai/protect-browser-agents
+    route: /protect-browser-agents
+    file: protect-browser-agents.md
+    status: success
+    images_saved: 3
+images:
+  - url: https://contextfort.ai/visibility-demo.gif
+    file: 01_visibility-demo.gif
+  - url: https://contextfort.ai/first.gif
+    file: 02_first.gif
+  - url: https://contextfort.ai/second.gif
+    file: 03_second.gif

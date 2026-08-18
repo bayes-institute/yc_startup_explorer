@@ -1,0 +1,63 @@
+slug: rosebud-ai
+name: Rosebud AI
+website: http://rosebud.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://rosebud.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://lab.rosebud.ai/create-interactive-story-ai
+    route: /create-interactive-story-ai
+    file: create-interactive-story-ai.md
+    status: success
+    images_saved: 8
+  - url: https://lab.rosebud.ai/ai-game-creator
+    route: /ai-game-creator
+    file: ai-game-creator.md
+    status: success
+    images_saved: 0
+  - url: https://rosebud.ai/blog/how-to-make-a-horror-game
+    route: /blog/how-to-make-a-horror-game
+    file: blog/how-to-make-a-horror-game.md
+    status: success
+    images_saved: 0
+  - url: https://lab.rosebud.ai/blog/how-to-create-an-anime-character-with-ai
+    route: /blog/how-to-create-an-anime-character-with-ai
+    file: blog/how-to-create-an-anime-character-with-ai.md
+    status: success
+    images_saved: 0
+  - url: https://lab.rosebud.ai/blog/how-to-make-a-puzzle-gam
+    route: /blog/how-to-make-a-puzzle-gam
+    file: blog/how-to-make-a-puzzle-gam.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://cdn.prod.website-files.com/65c9e4c6cfce6029a3d58e3e/675b56386e40531894e03f71_make-interactive-horror-story-game.webp
+    file: 01_675b56386e40531894e03f71_make-intera.webp
+  - url: https://cdn.prod.website-files.com/65c9e4c6cfce6029a3d58e3e/675b577d528547d160abffe6_make-twilight-story-ai.webp
+    file: 02_675b577d528547d160abffe6_make-twilig.webp
+  - url: https://cdn.prod.website-files.com/65c9e4c6cfce6029a3d58e3e/6632f49346e059976cb393a8_ai-visual-novel-snake.jpg
+    file: 03_6632f49346e059976cb393a8_ai-visual-n.jpg
+  - url: >-
+      https://cdn.prod.website-files.com/65c9e4c6cfce6029a3d58e3e/6632e3c8153e5bd646497385_ai-visual-novel-dreamscape.webp
+    file: 04_6632e3c8153e5bd646497385_ai-visual-n.webp
+  - url: https://cdn.prod.website-files.com/65c9e4c6cfce6029a3d58e3e/675b580dedcc55915c766a25_lovecraft-ai-story.webp
+    file: 05_675b580dedcc55915c766a25_lovecraft-a.webp
+  - url: >-
+      https://cdn.prod.website-files.com/65c9e4c6cfce6029a3d58e3e/6633aabff915865b6f03d36e_AI-INTERACTIVE-STORY-GAME.webp
+    file: 06_6633aabff915865b6f03d36e_AI-INTERACT.webp
+  - url: >-
+      https://cdn.prod.website-files.com/65c9e4c6cfce6029a3d58e3e/663331b2ebb24ccb871faa0c_interactive-storytelling-ai.webp
+    file: 07_663331b2ebb24ccb871faa0c_interactive.webp
+  - url: >-
+      https://cdn.prod.website-files.com/65c9e4c6cfce6029a3d58e3e/663333850d538274b0f64def_protagonist-life-story-episodes.webp
+    file: 08_663333850d538274b0f64def_protagonist.webp

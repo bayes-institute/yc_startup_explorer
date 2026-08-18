@@ -1,0 +1,82 @@
+slug: firecrawl
+name: Firecrawl
+url: https://www.ycombinator.com/companies/firecrawl
+tagline: The API to search, scrape, and interact with the web at scale. 🔥
+description: "Firecrawl is the easiest way to turn the web into data AI agents can use. One API call converts any URL into clean, LLM-ready markdown or structured data - the boring-hard problem everyone building with LLMs eventually hits, solved.\r\n\r\nWe hit 8 figures in ARR in year one and more than doubled it in year two. We have 150k+ GitHub stars, and developers, agents, and category-defining AI companies build on us every day. Growth like this is rare, and we're just getting started.\r\n\r\nWe're a small team punching far above our weight. Everyone here owns a real piece of the product and company, end to end, and runs it themselves - no hiding behind process or headcount.\r\n\r\nThis is a place for people who want to work at the frontier: an AI company building the infrastructure other AI companies run on, not one bolting AI onto an existing product. We move fast, go deep, and are building the tools superintelligence will rely on to gather data from the web."
+batch: S22
+batch_name: Summer 2022
+status: Active
+year_founded: 2024
+team_size: 35
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Developer Tools
+  - Open Source
+  - AI
+market_industries:
+  primary: AI
+  secondary: null
+  segment:
+    l1: Enabling AI
+    l2: Build & Orchestrate
+    l3: Browser & Computer-Use Infrastructure
+    confidence: 0.87
+    adjacent: Enabling AI > Data & Context > Data Pipelines & Transformation
+    rationale: Firecrawl is a web crawling and scraping API that converts any URL into clean LLM-ready markdown or structured data, handling bot protection and browser infrastructure at scale — web-interaction infrastructure for AI developers and agents.
+tags: null
+links:
+  website: https://www.firecrawl.dev
+  linkedin: https://www.linkedin.com/company/104100957
+  twitter: https://x.com/firecrawl_dev
+  facebook: null
+  crunchbase: null
+  github: https://github.com/firecrawl
+founders:
+  - name: Caleb Peffer
+    role: Co-founder and CEO
+    bio: |
+      CEO at Firecrawl
+    twitter: null
+    linkedin: https://www.linkedin.com/in/caleb-peffer/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4bd11b2d2dd97e5ffde9b3e1d634cbe19aa4b084.jpg
+  - name: Eric Ciarla
+    role: Founder
+    bio: 'Cofounder @ Firecrawl '
+    twitter: https://x.com/ericciarla
+    linkedin: https://www.linkedin.com/in/eric-ciarla/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/e0e50562c252826cb2da44158c3a0076ac466135.jpg
+  - name: Nicolas Silberstein Camara
+    role: Founder
+    bio: Founder and CTO @ Firecrawl
+    twitter: https://twitter.com/nickscamara_
+    linkedin: https://www.linkedin.com/in/nicolas-silberstein-camara/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/769b03e97e95021c79418631f73778a216a254d6.jpg
+news:
+  - title: AI crawler Firecrawl raises $14.5M, is still looking to hire agents as employees | TechCrunch
+    url: https://techcrunch.com/2025/08/19/ai-crawler-firecrawl-raises-14-5m-is-still-looking-to-hire-agents-as-employees/?utm_campaign=social&utm_source=X&utm_medium=organic
+    date: Aug 19, 2025
+launches:
+  - title: /extract by Firecrawl - Get structured website data with just a prompt
+    url: https://www.ycombinator.com/launches/Mcn-extract-by-firecrawl-get-structured-website-data-with-just-a-prompt
+    date: null
+  - title: 'Firecrawl 🔥: Open source crawling and scraping for AI-ready web data'
+    url: https://www.ycombinator.com/launches/LTf-firecrawl-open-source-crawling-and-scraping-for-ai-ready-web-data
+    date: null
+  - title: 🔍 Mendable - Embeddable chat powered search for your developer products
+    url: https://www.ycombinator.com/launches/I8g-mendable-embeddable-chat-powered-search-for-your-developer-products
+    date: null
+  - title: 🚀 SideGuide - Let developers test-drive your API with an online editor
+    url: https://www.ycombinator.com/launches/H4g-sideguide-let-developers-test-drive-your-api-with-an-online-editor
+    date: null
+job_postings_count: 17
+meta:
+  company_id: 27152
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/fe35a47d1e4dd7a3c1a7dcbea86c08b5ef2d67e6.png
+  primary_group_partner:
+    id: 5628
+    full_name: Nicolas Dessaigne
+    avatar_thumb_url: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2827f95ab4f63f6fc0195211105d03de01ff1381.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAQC4NIECAJGOPYSBJ%2F20260809%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20260809T070909Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjELf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJGMEQCIHj0sE8CBKaX7pFnJy4bFAQrn0B%2FXB9T2JR6EGkH7dUnAiArECnnARUFwwxGL5HKYwxYRZI2DYyDgIalZ0VXjyHneiruAwiA%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F8BEAAaDDAwNjIwMTgxMTA3MiIMRiKRC7eoG2BcCkemKsIDMshW1dwn3I4UqRcwYYyxsh9n0hY1MnhvYo8aWzunlqczf%2Bvy3yX5OO9IDDlAVNNkAo3XruIBMtS7JFDzasBocQhNeVM3VH97DyhgHM8mhOAUSRZOETg77BNDDWkkpkwz26nTI6mws5ssohiarlQHrTFMdHV4c0l%2FwvlJVNn9HOItCDoZ4fHadyBvUNOKkfoaCZqEaABpQbOTa7CyKd4uPIbmf6HhhqqSSHeKdqzXuZW5H7u%2FYeOp6hH2rTj%2FnVayiTzXuwF6HQJHS44mPoaw63LPVyz1O0jd3aRhtXa4%2F4F%2B7btsAJeTZ8tV8sFXMticEQq%2F1nUMjz9DGzjckQv16HJwiXsYHSMWzoNpdZQT1I1oh751%2B3SZ5aMaRmAlInadoQLtGFRwI0QPOQ9zmVLxPgiqDsxXYq1xPODlczUHIrY2tPtEnwpo46QuAJsSdX%2BFdjAgyvjDGQGaJPhw8v1ociHeXMigJHgVjo4k2KgGQ%2B3YIFWPDIQqagtzNxCHlzQQtwAmg%2Bdjh2s6Q1EefUI5pgbgEsWwgmWMs2a1B12ocmABs0R3zBwBma4tXEtuZyC0TECRgp9NBh4yWTIIYnlCrHv%2FMLfG4NMGOqYBxw36U20vwSzW%2B2UOGjwJ32d5sBbbbNW10VUD%2BFRW1PEWLv65Dz%2F7dXf7CtmhNh6cBsKvIr1%2FBQBI54QrX3ITKHaRAa7MiG1kUA0%2Brx%2FQSm4Vfy8jmjY8q8uBveC8AsLozq%2BSRJv2TTAxoO%2BHruyN56qR1BPcJLB9zTbxZyTidMgWOoteTgWNmUZe1nN%2FdQMZ%2BA9L4s442WU%2F3RkDShsagsLOQSB8CA%3D%3D&X-Amz-SignedHeaders=host&X-Amz-Signature=fe5bde2265e1864df389b4f6bdb741b33e71d34a7612d114c1f0d234779bd557
+    url: https://www.ycombinator.com/people/nicolas-dessaigne
+  scraped_at: '2026-08-09'

@@ -1,0 +1,56 @@
+slug: tarsal
+name: Tarsal
+url: https://www.ycombinator.com/companies/tarsal
+tagline: Data pipeline for your security data lake.
+description: "Tarsal is a data pipeline custom built for security teams. As security data grows 25% year over year, security teams desperately need access to best-in-class data infrastructure. Tarsal bridges the gap between the modern data stack and security teams, pioneering the modern security data stack. \r\n"
+batch: S21
+batch_name: Summer 2021
+status: Acquired
+year_founded: 2021
+team_size: 10
+location: New York City, NY
+city: New York City
+country: US
+industries:
+  - B2B
+  - Cybersecurity
+  - Big Data
+  - Data Engineering
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Data Analytics & Intelligence Software
+    l2: Data Quality, Governance & Pipeline Operations
+    confidence: 0.72
+    adjacent: Developer Platform & Infrastructure > Databases, Storage & Data Engineering Infrastructure
+    rationale: Tarsal is a data pipeline purpose-built for security teams to move data into security data lakes, bridging the modern data stack and security operations with pipeline infrastructure specific to security data.
+tags: null
+links:
+  website: https://www.tarsal.co/
+  linkedin: https://www.linkedin.com/company/tarsal/
+  twitter: https://twitter.com/tarsalhq
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Sunny Rekhi
+    role: Founder
+    bio: cofounder/CEO of Tarsal (acq)
+    twitter: https://twitter.com/sunnyrekhi
+    linkedin: https://www.linkedin.com/in/sunny-rekhi/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7871e148fe5e8bc56d0a7ff53112f6ed73439faa.jpg
+news:
+  - title: Tarsal Raises $6 Million for Security Data Movement Platform - SecurityWeek
+    url: https://www.securityweek.com/tarsal-raises-6-million-for-security-data-movement-platform/
+    date: Mar 21, 2024
+launches:
+  - title: 'Tarsal: Data pipeline built for modern security teams'
+    url: https://www.ycombinator.com/launches/IU6-tarsal-data-pipeline-built-for-modern-security-teams
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 24195
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/75747b61e59eadbd8831c406fbe1beed2fd4957b.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

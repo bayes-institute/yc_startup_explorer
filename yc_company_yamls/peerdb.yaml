@@ -1,0 +1,75 @@
+slug: peerdb
+name: PeerDB
+url: https://www.ycombinator.com/companies/peerdb
+tagline: Fast, native ETL for Postgres 🐘 🚀
+description: "At PeerDB, we are building a fast, simple and the most cost effective way to stream data from Postgres to Data Warehouses, Queues and Storage engines. If you are running Postgres at the heart of your data-stack and move data at scale from Postgres to any of the above targets, PeerDB can provide value.\r\n\r\n\r\nWe support different modes of streaming - log based (CDC), cursor based (timestamp or integer) and XMIN based. Performance wise, we are 10x faster than existing tools. Features wise, we support native Postgres features such as comprehensive set of data-types incl. jsonb/arrays/postgis, efficiently streaming toast columns, schema changes and so on."
+batch: S23
+batch_name: Summer 2023
+status: Acquired
+year_founded: 2023
+team_size: 2
+location: null
+city: null
+country: null
+industries:
+  - Developer Tools
+  - Open Source
+  - Data Engineering
+  - Enterprise Software
+  - Databases
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: Databases, Storage & Data Engineering Infrastructure
+    confidence: 0.93
+    rationale: PeerDB is a fast, cost-effective data streaming and ETL platform specifically for Postgres — database and data engineering infrastructure bought by data engineers to move data at scale.
+tags: null
+links:
+  website: https://peerdb.io/
+  linkedin: https://www.linkedin.com/company/peerdb
+  twitter: https://twitter.com/PeerDBInc
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Sai Srirampur
+    role: Founder
+    bio: Building world’s best data-movement experience for Postgres. Ex-Microsoft - Headed Solutions Engineering all up for PostgreSQL on Azure, Ex-Citus Data (YCS11 acq. Microsoft) - Early Engineer, IIIT-H Alumnus, He/His
+    twitter: https://twitter.com/saisrirampur
+    linkedin: https://linkedin.com/in/sai-krishna-s-1741b019
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/3b5faa67a88cc0f276aeb999922dbb9c96ce2114.jpg
+  - name: Kaushik Iska
+    role: Founder
+    bio: Working on PeerDB to make the Postgres ETL story stellar. Previous work experience includes leading teams at Google, Palantir, Safegraph.
+    twitter: null
+    linkedin: https://linkedin.com/in/kaushikiska
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/cd7eaf287a144feb541e7737067323cf99cfe845.jpg
+news:
+  - title: Real-time database startup ClickHouse acquires PeerDB to expand its Postgres support | TechCrunch
+    url: https://techcrunch.com/2024/07/30/real-time-database-startup-clickhouse-acquires-peerdb-to-expand-its-postgres-support/
+    date: Jul 30, 2024
+  - title: PeerDB raises $3.6 million seed funding to revolutionize data movement for PostgreSQL
+    url: https://blog.peerdb.io/peerdb-raises-3-6-million-seed-funding-to-revolutionize-data-movement-for-postgresql
+    date: Apr 11, 2024
+  - title: PeerDB raises $3.6M to accelerate PostgreSQL data movement - SiliconANGLE
+    url: https://siliconangle.com/2024/04/11/peerdb-raises-3-6m-accelerate-postgresql-data-movement/
+    date: Apr 11, 2024
+  - title: "Launch HN: PeerDB (YC S23) â\x80\x93 Fast, Native ETL/ELT for Postgres | Hacker News"
+    url: https://news.ycombinator.com/item?id=36895220
+    date: Jul 26, 2023
+launches:
+  - title: PeerDB - Modern ETL in minutes, with SQL
+    url: https://www.ycombinator.com/launches/IyP-peerdb-modern-etl-in-minutes-with-sql
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 28659
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/4a83477f0ae90481f26400baea36bd4c2fed890a.png
+  primary_group_partner:
+    id: 184915
+    full_name: Diana Hu
+    avatar_thumb_url: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f7251ed6e9c7de72125ed28fc969afb4c7bc34cc.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAQC4NIECAI4HOD357%2F20260809%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20260809T071043Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjELf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJHMEUCIQCSrTZHRUTuOJAFpSKZETQm7Ut%2BlFHjZUjNtlQSre6HrwIgazQhcMExRBuWk%2FBcgfUyLS6aiiDp4KqzgMjCEjS%2FM4Uq7gMIgP%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgwwMDYyMDE4MTEwNzIiDKrOWmDJF8VAvk3EGCrCAzr2suDp86ntqD14oklqBM7v6Ph8QQlN17RARlEETwLw6KgfRGOKJpYfG7F7Qr%2Fp2tCcGAFxicvzk6sFJT2OvRDhIyV4MqT3ZlVlcusYVhymNeVuz8PPwJ6LVpHe8JDF1v2uzocVWPnt%2FQ8KXv8w5mUunatmIUbSiPVJ%2BJgev4r7Mn%2FfJvk1Z7NyfWkWQ1TO%2FShQQ6lFVBm867fuqBPhIkif66gU4P3GS1k%2FxqnVIlC%2BYptkSJMt2AkZOUVZSjgehgpOCNNA7nTalPP7iYXfl8lpWZ26ONpnDMbtya1g1%2FNsFMoP%2Fthrd7ZkfGoKFOgWFUPN1qVrJr9Axy%2F36SIqR3gZBIdA2mxfXQ27SxPnsiHvBdCr4Uht9doRsU61rUjiFzLWRTAMFDpNCXfhdAXZf6JA7AroUyiSzcxnXXIL9PfNgstXYBrdV1%2FXtdyFUe%2FdhBrmbctTBrW2BV9odi4f8G9pV%2B4pTWzsg2Rrq7XAElU%2BKKOIpYiUkNis76Pzn4ymr165o1TNX33dq60LacRPQKp5UnSibwyPL%2BYWvkXSfbgOqA3j5Pgzg9v3m%2F6Gxe%2BckMVEOOKB1t15JeeaFEyu2cFgMDC3xuDTBjqlAa4Gmub%2BVm3gqjbrb5FbuvCzrLVkgmdWUeT3%2BO0csVC%2Bk6wycjPSPObaTetK7%2FwtGtNSxsJgMxcXxJ9wfckQ1zWlPDRO1BhBAtYKmtMMX76ZoQVL50OlUKiRgqS4x2Jev8yO%2B20VdbGwSgZACH%2Fnu%2BBsdd3oawGKiPNMhmuhnUcP8QYn4iSlhMOJDQ0MmvC6rezex63ESPbqshv%2FvJLxByp%2F1Ks2Ig%3D%3D&X-Amz-SignedHeaders=host&X-Amz-Signature=17dae6a2dadaa725b9247feb9f53e505bc05fa027880498848a39be1a240f331
+    url: https://www.ycombinator.com/people/diana-hu
+  scraped_at: '2026-08-09'

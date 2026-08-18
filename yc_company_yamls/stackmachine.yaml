@@ -1,0 +1,55 @@
+slug: stackmachine
+name: StackMachine
+url: https://www.ycombinator.com/companies/stackmachine
+tagline: Instant sandboxed server environments
+description: Stack Machine is a developer tools company based in San Francisco, CA since May 2013. We enable a full-stack understanding of an organizations's codebases and developer environments. Our founders have years of experience running large-scale web services.
+batch: S13
+batch_name: Summer 2013
+status: Inactive
+year_founded: null
+team_size: 2
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Developer Tools
+  - DevOps
+  - Cloud Computing
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: Cloud, Hosting & Deployment Infrastructure
+    confidence: 0.82
+    adjacent: Developer Platform & Infrastructure > Build, Test & Developer Experience
+    rationale: StackMachine provides instant sandboxed server environments and full-stack developer environment understanding, targeting developers and DevOps teams who need on-demand isolated compute environments.
+tags: null
+links:
+  website: http://stackmachine.com
+  linkedin: null
+  twitter: null
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/stackmachine
+  github: null
+founders:
+  - name: Kyle Gray
+    role: Founder
+    bio: Created sqlc, a command line tool that generates source code from SQL (https://sqlc.dev)
+    twitter: https://twitter.com/kyle_conroy/
+    linkedin: https://www.linkedin.com/in/kyle-conroy-19a07273/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/8dbbe9748b58f0569febcfad45e26a37c0c4a454.jpg
+  - name: Brandon Liu
+    role: Founder
+    bio: Working on Protomaps https://protomaps.com
+    twitter: https://twitter.com/bdon
+    linkedin: https://www.linkedin.com/in/bdonl/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/98119b3684a2c96c544a38cc0dba45ef3f9b9233.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 525
+  small_logo_url: null
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

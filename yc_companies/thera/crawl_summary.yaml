@@ -1,0 +1,58 @@
+slug: thera
+name: Thera
+website: https://www.getthera.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.getthera.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.getthera.com/case-studies/why-chris-bakke-chose-thera-to-manage-global-payments
+    route: /case-studies/why-chris-bakke-chose-thera-to-manage-global-payments
+    file: case-studies/why-chris-bakke-chose-thera-to-manage-global-payments.md
+    status: success
+    images_saved: 0
+  - url: https://www.getthera.com/case-studies/why-andrew-yeung-picked-thera-to-scale-andrews-mixers
+    route: /case-studies/why-andrew-yeung-picked-thera-to-scale-andrews-mixers
+    file: case-studies/why-andrew-yeung-picked-thera-to-scale-andrews-mixers.md
+    status: success
+    images_saved: 0
+  - url: https://www.getthera.com/case-studies/why-1840-moved-330-contractors-to-thera-from-deel
+    route: /case-studies/why-1840-moved-330-contractors-to-thera-from-deel
+    file: case-studies/why-1840-moved-330-contractors-to-thera-from-deel.md
+    status: success
+    images_saved: 0
+  - url: https://www.getthera.com/case-studies/why-yc-startup-codingal-switched-to-thera-from-deel
+    route: /case-studies/why-yc-startup-codingal-switched-to-thera-from-deel
+    file: case-studies/why-yc-startup-codingal-switched-to-thera-from-deel.md
+    status: success
+    images_saved: 0
+  - url: https://www.getthera.com/case-studies/why-zendrop-moved-100-contractors-to-thera-from-gusto
+    route: /case-studies/why-zendrop-moved-100-contractors-to-thera-from-gusto
+    file: case-studies/why-zendrop-moved-100-contractors-to-thera-from-gusto.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/698e05173733cd5756e27527/69a96fb26fd997e244519c5f_Footer%20BG.svg
+    file: 01_69a96fb26fd997e244519c5f_Footer_20BG.svg
+  - url: https://cdn.prod.website-files.com/698e05173733cd5756e27527/699e9f055945beda00ba63df_image%201159.png
+    file: 02_699e9f055945beda00ba63df_image_20115.png
+  - url: https://cdn.prod.website-files.com/698e05173733cd5756e27527/69a06254150ee99cc14ba7a4_image%201%20(1).png
+    file: 03_69a06254150ee99cc14ba7a4_image_201_2.png
+  - url: https://cdn.prod.website-files.com/698e05173733cd5756e27527/69a062926b80876c4817c34f_Workweek%20(2).png
+    file: 04_69a062926b80876c4817c34f_Workweek_20.png
+  - url: https://cdn.prod.website-files.com/698e05173733cd5756e27527/699b43ae6a76fb206642aad1_Withdrawal.svg
+    file: 05_699b43ae6a76fb206642aad1_Withdrawal.svg
+  - url: https://cdn.prod.website-files.com/698e05173733cd5756e27527/699b4374908fcf0d9a30cccb_Exchange.svg
+    file: 06_699b4374908fcf0d9a30cccb_Exchange.svg
+  - url: https://cdn.prod.website-files.com/698e05173733cd5756e27527/698e05173733cd5756e27593_Thera%20Dark.svg
+    file: 07_698e05173733cd5756e27593_Thera_20Dar.svg
+  - url: https://cdn.prod.website-files.com/698e05173733cd5756e27527/699ea00db15521de46d13b58_1840.png
+    file: 08_699ea00db15521de46d13b58_1840.png

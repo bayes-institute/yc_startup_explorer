@@ -1,0 +1,58 @@
+slug: magnitude
+name: Magnitude
+website: https://magnitude.dev
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://magnitude.dev
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://docs.magnitude.dev/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://docs.magnitude.dev/why-magnitude#content-area
+    route: /why-magnitude
+    file: why-magnitude.md
+    status: success
+    images_saved: 0
+  - url: https://docs.magnitude.dev/skills
+    route: /skills
+    file: skills.md
+    status: success
+    images_saved: 0
+  - url: https://docs.magnitude.dev/llms.txt
+    route: /llms.txt
+    file: llms.txt.md
+    status: success
+    images_saved: 0
+  - url: https://docs.magnitude.dev/get-started
+    route: /get-started
+    file: get-started.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://magnitude.dev/_astro/model-recommendations-cli.DWIog1jB.png
+    file: 01_model-recommendations-cli_DWIog1jB.png
+  - url: https://magnitude.dev/_astro/kimi-icon-rounded.Cu3JRREK.png
+    file: 02_kimi-icon-rounded_Cu3JRREK.png
+  - url: https://magnitude.dev/_astro/gemma.BoEUNUX4.png
+    file: 03_gemma_BoEUNUX4.png
+  - url: https://magnitude.dev/_astro/nvidia.7g54VYF7.svg
+    file: 04_nvidia_7g54VYF7.svg
+  - url: https://magnitude.dev/_astro/wordmark-white.CVDw3QLh.svg
+    file: 05_wordmark-white_CVDw3QLh.svg
+  - url: https://magnitude.dev/_astro/deepseek.BbXj8I2r.svg
+    file: 06_deepseek_BbXj8I2r.svg
+  - url: https://magnitude.dev/_astro/qwen.Dk2q1u5i.svg
+    file: 07_qwen_Dk2q1u5i.svg
+  - url: https://magnitude.dev/_astro/zai.ClA1Z1EK.svg
+    file: 08_zai_ClA1Z1EK.svg

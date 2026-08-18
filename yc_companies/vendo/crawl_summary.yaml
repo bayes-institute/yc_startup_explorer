@@ -1,0 +1,58 @@
+slug: vendo
+name: Vendo
+website: https://vendo.run/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://vendo.run/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://vendo.run/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://vendo.run/customer-customization
+    route: /customer-customization
+    file: customer-customization.md
+    status: success
+    images_saved: 0
+  - url: https://docs.vendo.run/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://vendo.run/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://docs.vendo.run/full-stack-agents
+    route: /full-stack-agents
+    file: full-stack-agents.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://vendo.run/brands/ycombinator.svg
+    file: 01_ycombinator.svg
+  - url: https://vendo.run/brands/ycombinator.svg
+    file: 02_ycombinator.svg
+  - url: https://vendo.run/brand/vendo-mark-violet.svg
+    file: 03_vendo-mark-violet.svg
+  - url: https://vendo.run/brand/vendo-mark-violet.svg
+    file: 04_vendo-mark-violet.svg
+  - url: https://vendo.run/brand/vendo-mark-violet.svg
+    file: 05_vendo-mark-violet.svg
+  - url: https://vendo.run/brand/vendo-mark-violet.svg
+    file: 06_vendo-mark-violet.svg
+  - url: https://vendo.run/brand/vendo-mark-violet.svg
+    file: 07_vendo-mark-violet.svg
+  - url: https://vendo.run/logos/claude.svg
+    file: 08_claude.svg

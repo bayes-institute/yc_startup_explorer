@@ -1,0 +1,58 @@
+slug: plivo
+name: Plivo
+website: https://plivo.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://plivo.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 6
+  - url: https://www.plivo.com/pricing/
+    route: /pricing/
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.plivo.com/voice/overview/
+    route: /voice/overview/
+    file: voice/overview.md
+    status: success
+    images_saved: 2
+  - url: https://www.plivo.com/sms/overview/
+    route: /sms/overview/
+    file: sms/overview.md
+    status: success
+    images_saved: 0
+  - url: https://www.plivo.com/whatsapp/overview/
+    route: /whatsapp/overview/
+    file: whatsapp/overview.md
+    status: success
+    images_saved: 0
+  - url: https://www.plivo.com/security/
+    route: /security/
+    file: security.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.plivo.com/images/client-logos/razorpay.svg
+    file: 01_razorpay.svg
+  - url: https://www.plivo.com/images/world-map-dots.svg
+    file: 02_world-map-dots.svg
+  - url: https://www.plivo.com/images/client-logos/equifax.svg
+    file: 03_equifax.svg
+  - url: https://www.plivo.com/images/client-logos/docusign.svg
+    file: 04_docusign.svg
+  - url: https://www.plivo.com/images/compliance/HIPAA%20black.svg
+    file: 05_HIPAA_20black.svg
+  - url: https://www.plivo.com/images/compliance/AICPA%20black.svg
+    file: 06_AICPA_20black.svg
+  - url: https://www.plivo.com/images/client-logos/razorpay.svg
+    file: 07_razorpay.svg
+  - url: https://www.plivo.com/images/client-logos/razorpay.svg
+    file: 08_razorpay.svg

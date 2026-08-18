@@ -1,0 +1,55 @@
+slug: redspread
+name: Redspread
+url: https://www.ycombinator.com/companies/redspread
+tagline: Version control for software environments
+description: "Redspread is a collaborative deployment tool for managing environments from development to production. It enables the deployment of Docker projects to a Kubernetes cluster using a single command.\r\n\r\nRedspread was launched in 2015 and is based in San Francisco, California."
+batch: W16
+batch_name: Winter 2016
+status: Acquired
+year_founded: 2015
+team_size: null
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Developer Tools
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: Cloud, Hosting & Deployment Infrastructure
+    confidence: 0.85
+    rationale: Redspread is a collaborative Docker/Kubernetes deployment tool for managing environments from development to production, fitting squarely into cloud hosting and deployment infrastructure for DevOps teams.
+tags: null
+links:
+  website: http://redspread.com
+  linkedin: null
+  twitter: null
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/redspread
+  github: null
+founders:
+  - name: Mackenzie Burnett
+    role: Founder/CEO
+    bio: |-
+      Currently thinking about agtech and water. Background in open source software infra, climate security, and international policy
+
+      YC Badge: 0x1ad37a71e445562ce1a8d57a90facf5a4bb4d0c4
+    twitter: https://twitter.com/ciaomack
+    linkedin: http://linkedin.com/in/mackenzieburnett
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6491b52d8ea766cb46cf9965bf11e6f03d124644.jpg
+  - name: Dan Gillespie
+    role: Founder/CTO
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/ethernetdan
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7537a5fb41804909a8fd46c511069af5ce4bcbda.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 1057
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/a01298571ca94f7c910104cd6712c0623fa1a283.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

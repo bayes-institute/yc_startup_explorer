@@ -1,0 +1,58 @@
+slug: stardrift
+name: Stardrift
+website: https://stardrift.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://stardrift.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://stardrift.ai/features/saved
+    route: /features/saved
+    file: features/saved.md
+    status: success
+    images_saved: 0
+  - url: https://stardrift.ai/features/agent-mode
+    route: /features/agent-mode
+    file: features/agent-mode.md
+    status: success
+    images_saved: 0
+  - url: https://stardrift.ai/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://stardrift.ai/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://stardrift.ai/blog/why-is-starlink-so-good
+    route: /blog/why-is-starlink-so-good
+    file: blog/why-is-starlink-so-good.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://stardrift.ai/landing-page/itinerary-content.webp
+    file: 01_itinerary-content.webp
+  - url: https://stardrift.ai/landing-page/bookings.webp
+    file: 02_bookings.webp
+  - url: https://stardrift.ai/landing-page/chat-base.webp
+    file: 03_chat-base.webp
+  - url: https://stardrift.ai/landing-page/itinerary-base.webp
+    file: 04_itinerary-base.webp
+  - url: https://stardrift.ai/landing-page/personalized-card.webp
+    file: 05_personalized-card.webp
+  - url: https://stardrift.ai/hero_dots.svg
+    file: 06_hero_dots.svg
+  - url: https://stardrift.ai/landing-page/card-nikko.webp
+    file: 07_card-nikko.webp
+  - url: https://stardrift.ai/landing-page/card-atami.webp
+    file: 08_card-atami.webp

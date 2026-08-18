@@ -1,0 +1,56 @@
+slug: anto-biosciences
+name: Anto Biosciences
+website: https://www.anto.bio/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 6
+skipped: null
+error: null
+pages:
+  - url: https://www.anto.bio/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 3
+  - url: https://anto.bio/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 3
+  - url: https://anto.bio/research
+    route: /research
+    file: research.md
+    status: success
+    images_saved: 0
+  - url: https://anto.bio/publications
+    route: /publications
+    file: publications.md
+    status: success
+    images_saved: 0
+  - url: https://anto.bio/team
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://anto.bio/team\", waitin"
+  - url: https://anto.bio/work-with-us
+    route: /work-with-us
+    file: work-with-us.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://cdn.prod.website-files.com/6938719a4d2bb972ec5e2c79/69405d8ca2225beb651ab056_31145063652916565c9f24fc7b180243_hero-image-background-layer.svg
+    file: 01_69405d8ca2225beb651ab056_31145063652.svg
+  - url: https://cdn.prod.website-files.com/6938719a4d2bb972ec5e2c79/698041a3aabb687dcbaeec90_White.png
+    file: 02_698041a3aabb687dcbaeec90_White.png
+  - url: >-
+      https://cdn.prod.website-files.com/6938719a4d2bb972ec5e2c79/6940705d86df7a28e2d7c921_72182b5c9f5b2954604642f775a49999_hero-image-background-layer-mobile.svg
+    file: 03_6940705d86df7a28e2d7c921_72182b5c9f5.svg
+  - url: >-
+      https://cdn.prod.website-files.com/6938719a4d2bb972ec5e2c79/69405d8ca2225beb651ab056_31145063652916565c9f24fc7b180243_hero-image-background-layer.svg
+    file: 04_69405d8ca2225beb651ab056_31145063652.svg
+  - url: https://cdn.prod.website-files.com/6938719a4d2bb972ec5e2c79/698041a3aabb687dcbaeec90_White.png
+    file: 05_698041a3aabb687dcbaeec90_White.png
+  - url: >-
+      https://cdn.prod.website-files.com/6938719a4d2bb972ec5e2c79/6940705d86df7a28e2d7c921_72182b5c9f5b2954604642f775a49999_hero-image-background-layer-mobile.svg
+    file: 06_6940705d86df7a28e2d7c921_72182b5c9f5.svg

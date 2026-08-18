@@ -1,0 +1,58 @@
+slug: atlaswork
+name: Atlas
+website: https://atlaswork.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://atlaswork.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 7
+  - url: https://atlaswork.ai/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 1
+  - url: https://atlaswork.ai/security
+    route: /security
+    file: security.md
+    status: success
+    images_saved: 0
+  - url: https://atlaswork.ai/docs
+    route: /docs
+    file: docs.md
+    status: success
+    images_saved: 0
+  - url: https://atlaswork.ai/openapi.json
+    route: /openapi.json
+    file: openapi.json.md
+    status: success
+    images_saved: 0
+  - url: https://atlaswork.ai/llms.txt
+    route: /llms.txt
+    file: llms.txt.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://atlaswork.ai/investors/goldhouse.png
+    file: 01_goldhouse.png
+  - url: https://atlaswork.ai/investors/yc-logo.png
+    file: 02_yc-logo.png
+  - url: https://atlaswork.ai/testimonials/mercoa-logo-dark.png
+    file: 03_mercoa-logo-dark.png
+  - url: https://atlaswork.ai/investors/amino.png
+    file: 04_amino.png
+  - url: https://atlaswork.ai/investors/builders.png
+    file: 05_builders.png
+  - url: https://atlaswork.ai/investors/goodwater-dark.svg
+    file: 06_goodwater-dark.svg
+  - url: https://atlaswork.ai/investors/twentytwo.png
+    file: 07_twentytwo.png
+  - url: https://atlaswork.ai/investors/yc-logo.png
+    file: 08_yc-logo.png

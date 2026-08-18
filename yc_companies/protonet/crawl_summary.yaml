@@ -1,0 +1,15 @@
+slug: protonet
+name: Protonet
+website: https://protonet.info
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 0
+pages_failed: 1
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://protonet.info
+    status: failed
+    error: "page.goto: net::ERR_TOO_MANY_REDIRECTS at https://protonet.info/\nCall log:\n\e[2m  - navigating to \"ht"
+images: []

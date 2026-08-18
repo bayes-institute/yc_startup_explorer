@@ -1,0 +1,27 @@
+slug: molagri
+name: Molagri
+website: https://molagri.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 0
+images_downloaded: 5
+skipped: null
+error: null
+pages:
+  - url: https://molagri.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 5
+images:
+  - url: https://molagri.com/assets/img/footer-bg.webp
+    file: 01_footer-bg.webp
+  - url: https://molagri.com/assets/img/card-tex-principles.webp
+    file: 02_card-tex-principles.webp
+  - url: https://molagri.com/assets/img/team-zaky.webp
+    file: 03_team-zaky.webp
+  - url: https://molagri.com/assets/img/team-min.webp
+    file: 04_team-min.webp
+  - url: https://molagri.com/assets/img/card-strip-olive.webp
+    file: 05_card-strip-olive.webp

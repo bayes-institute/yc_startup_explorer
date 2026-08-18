@@ -1,0 +1,54 @@
+slug: flip
+name: Flip
+website: http://justflip.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 6
+skipped: null
+error: null
+pages:
+  - url: http://justflip.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 3
+  - url: https://www.justflip.com/faq
+    route: /faq
+    file: faq.md
+    status: success
+    images_saved: 0
+  - url: https://www.justflip.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 3
+  - url: https://www.justflip.com/android
+    route: /android
+    file: android.md
+    status: success
+    images_saved: 0
+  - url: https://www.justflip.com/flip-protect
+    route: /flip-protect
+    file: flip-protect.md
+    status: success
+    images_saved: 0
+  - url: https://www.justflip.com/community-guidelines
+    route: /community-guidelines
+    file: community-guidelines.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.justflip.com/img/fig-hammer.svg
+    file: 01_fig-hammer.svg
+  - url: https://www.justflip.com/img/fig-stopwatch.svg
+    file: 02_fig-stopwatch.svg
+  - url: https://www.justflip.com/img/fig-money.svg
+    file: 03_fig-money.svg
+  - url: https://www.justflip.com/img/fig-hammer.svg
+    file: 04_fig-hammer.svg
+  - url: https://www.justflip.com/img/fig-stopwatch.svg
+    file: 05_fig-stopwatch.svg
+  - url: https://www.justflip.com/img/fig-money.svg
+    file: 06_fig-money.svg

@@ -1,0 +1,59 @@
+slug: zensors-inc
+name: Zensors
+website: https://www.zensors.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.zensors.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.zensors.com/zensors-ai-platform/spatial-ai-data-platform-features
+    route: /zensors-ai-platform/spatial-ai-data-platform-features
+    file: zensors-ai-platform/spatial-ai-data-platform-features.md
+    status: success
+    images_saved: 0
+  - url: https://www.zensors.com/zensors-ai-platform/features
+    route: /zensors-ai-platform/features
+    file: zensors-ai-platform/features.md
+    status: success
+    images_saved: 0
+  - url: https://www.zensors.com/zensors-ai-platform/how-zensors-computer-vision-works
+    route: /zensors-ai-platform/how-zensors-computer-vision-works
+    file: zensors-ai-platform/how-zensors-computer-vision-works.md
+    status: success
+    images_saved: 0
+  - url: https://www.zensors.com/ai-solutions/security-managers
+    route: /ai-solutions/security-managers
+    file: ai-solutions/security-managers.md
+    status: success
+    images_saved: 0
+  - url: https://www.zensors.com/zensors-ai-platform/zensors-momenta-generative-multimodal-ai-for-vision-and-text
+    route: /zensors-ai-platform/zensors-momenta-generative-multimodal-ai-for-vision-and-text
+    file: zensors-ai-platform/zensors-momenta-generative-multimodal-ai-for-vision-and-text.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://cdn.prod.website-files.com/6408e28f740642481808efdf/65f2134ce4b6c5a7f4cb79e9_Zensors-AI-Financial-Performance.gif
+    file: 01_65f2134ce4b6c5a7f4cb79e9_Zensors-AI-.gif
+  - url: https://cdn.prod.website-files.com/6408e28f740642481808efdf/65f214b7c81a7f9f09327c80_Unnamed-file.gif
+    file: 02_65f214b7c81a7f9f09327c80_Unnamed-fil.gif
+  - url: https://cdn.prod.website-files.com/6408e28f740642481808efdf/65f2144156c46e7317634a6b_V2.2_Frame-27331%20(1).gif
+    file: 03_65f2144156c46e7317634a6b_V2_2_Frame-.gif
+  - url: https://cdn.prod.website-files.com/6408e28f740642481808efdf/65f2144156c46e7317634a6b_V2.2_Frame-27331%20(1).gif
+    file: 04_65f2144156c46e7317634a6b_V2_2_Frame-.gif
+  - url: https://cdn.prod.website-files.com/6408e28f740642481808efdf/65f214b31f9e963fc14097a8_Unnamed-file%20(1).gif
+    file: 05_65f214b31f9e963fc14097a8_Unnamed-fil.gif
+  - url: https://cdn.prod.website-files.com/6408e28f740642481808efdf/64cd747e94461659b9989f35_Card%20A%20-%202.webp
+    file: 06_64cd747e94461659b9989f35_Card_20A_20.webp
+  - url: https://cdn.prod.website-files.com/6408e28f740642481808efdf/64cd747d38bf64390870f0be_Card%20A%20-%201.webp
+    file: 07_64cd747d38bf64390870f0be_Card_20A_20.webp
+  - url: https://cdn.prod.website-files.com/6408e28f740642481808efdf/6408e28f74064291b408eff6_offices1.webp
+    file: 08_6408e28f74064291b408eff6_offices1.webp

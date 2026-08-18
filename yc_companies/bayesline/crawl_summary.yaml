@@ -1,0 +1,58 @@
+slug: bayesline
+name: Bayesline
+website: https://bayesline.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://bayesline.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 7
+  - url: https://bayesline.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 1
+  - url: https://bayesline.com/product
+    route: /product
+    file: product.md
+    status: success
+    images_saved: 0
+  - url: https://bayesline.com/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://bayesline.com/blog/how-it-works
+    route: /blog/how-it-works
+    file: blog/how-it-works.md
+    status: success
+    images_saved: 0
+  - url: https://docs.bayesline.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://bayesline.com/assets/footer-r-01yq2Q.svg
+    file: 01_footer-r-01yq2Q.svg
+  - url: https://bayesline.com/assets/homepage-hero-BChWnxQt.png
+    file: 02_homepage-hero-BChWnxQt.png
+  - url: https://bayesline.com/assets/homepage-hero-alt-BSdPf2f3.png
+    file: 03_homepage-hero-alt-BSdPf2f3.png
+  - url: https://bayesline.com/assets/comparemodels-gWPdMqFm.png
+    file: 04_comparemodels-gWPdMqFm.png
+  - url: https://bayesline.com/assets/nvidia-Dpw5ZTM0.svg
+    file: 05_nvidia-Dpw5ZTM0.svg
+  - url: https://bayesline.com/assets/radial-alt-V_cjgDuX.svg
+    file: 06_radial-alt-V_cjgDuX.svg
+  - url: https://bayesline.com/assets/composition-B7QekT56.png
+    file: 07_composition-B7QekT56.png
+  - url: https://bayesline.com/assets/footer-r-01yq2Q.svg
+    file: 08_footer-r-01yq2Q.svg

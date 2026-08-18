@@ -1,0 +1,58 @@
+slug: zoios
+name: Zoios.
+website: https://zoios.io
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://zoios.io
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.zoios.io/en/solution/measure-employee-satisfaction
+    route: /en/solution/measure-employee-satisfaction
+    file: en/solution/measure-employee-satisfaction.md
+    status: success
+    images_saved: 0
+  - url: https://www.zoios.io/en/solution/employee-pulse-surveys
+    route: /en/solution/employee-pulse-surveys
+    file: en/solution/employee-pulse-surveys.md
+    status: success
+    images_saved: 0
+  - url: https://www.zoios.io/en/solution/new-employee-engagement-survey
+    route: /en/solution/new-employee-engagement-survey
+    file: en/solution/new-employee-engagement-survey.md
+    status: success
+    images_saved: 0
+  - url: https://www.zoios.io/en/solution/enps-surveys
+    route: /en/solution/enps-surveys
+    file: en/solution/enps-surveys.md
+    status: success
+    images_saved: 0
+  - url: https://www.zoios.io/en/solution/employee-stress-risk-assessment-survey
+    route: /en/solution/employee-stress-risk-assessment-survey
+    file: en/solution/employee-stress-risk-assessment-survey.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.zoios.io/brand/customer-logos/soundboks.png
+    file: 01_soundboks.png
+  - url: https://www.zoios.io/brand/customer-logos/roskilde-festival.png
+    file: 02_roskilde-festival.png
+  - url: https://www.zoios.io/brand/customer-logos/ecit-consulting.png
+    file: 03_ecit-consulting.png
+  - url: https://www.zoios.io/brand/customer-logos/soundboks.png
+    file: 04_soundboks.png
+  - url: https://www.zoios.io/brand/customer-logos/roskilde-festival.png
+    file: 05_roskilde-festival.png
+  - url: https://www.zoios.io/brand/customer-logos/ecit-consulting.png
+    file: 06_ecit-consulting.png
+  - url: https://www.zoios.io/brand/customer-logos/soundboks.png
+    file: 07_soundboks.png
+  - url: https://www.zoios.io/brand/customer-logos/roskilde-festival.png
+    file: 08_roskilde-festival.png

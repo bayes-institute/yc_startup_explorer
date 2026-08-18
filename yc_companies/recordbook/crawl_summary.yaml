@@ -1,0 +1,42 @@
+slug: recordbook
+name: RecordBook
+website: https://play.google.com/store/apps/details?id=com.foodmonk.rekordapp
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://play.google.com/store/apps/details?id=com.foodmonk.rekordapp
+    route: /store/apps/details
+    file: store/apps/details.md
+    status: success
+    images_saved: 0
+  - url: https://play.google.com/about/giftcards
+    route: /about/giftcards
+    file: about/giftcards.md
+    status: success
+    images_saved: 0
+  - url: https://play.google.com/redeem
+    route: /redeem
+    file: redeem.md
+    status: success
+    images_saved: 0
+  - url: https://www.google.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://google.com/search/howsearchworks/?fg=1
+    route: /search/howsearchworks/
+    file: search/howsearchworks.md
+    status: success
+    images_saved: 0
+  - url: https://www.google.com/intl/en_in/search/howsearchworks/features
+    route: /intl/en_in/search/howsearchworks/features
+    file: intl/en_in/search/howsearchworks/features.md
+    status: success
+    images_saved: 0
+images: []

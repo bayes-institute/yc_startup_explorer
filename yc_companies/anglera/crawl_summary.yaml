@@ -1,0 +1,58 @@
+slug: anglera
+name: Anglera
+website: https://www.anglera.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.anglera.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.anglera.com/how-it-works
+    route: /how-it-works
+    file: how-it-works.md
+    status: success
+    images_saved: 0
+  - url: https://www.anglera.com/case-studies
+    route: /case-studies
+    file: case-studies.md
+    status: success
+    images_saved: 0
+  - url: https://www.anglera.com/solutions
+    route: /solutions
+    file: solutions.md
+    status: success
+    images_saved: 0
+  - url: https://www.anglera.com/case-studies/threadfellows
+    route: /case-studies/threadfellows
+    file: case-studies/threadfellows.md
+    status: success
+    images_saved: 0
+  - url: https://www.anglera.com/case-studies/cresco-resco
+    route: /case-studies/cresco-resco
+    file: case-studies/cresco-resco.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.anglera.com/aicpa_soc2.png
+    file: 01_aicpa_soc2.png
+  - url: https://www.anglera.com/logo_green_teal.png
+    file: 02_logo_green_teal.png
+  - url: https://www.anglera.com/logo_green_teal.png
+    file: 03_logo_green_teal.png
+  - url: https://www.anglera.com/kivik-sofa.jpg
+    file: 04_kivik-sofa.jpg
+  - url: https://www.anglera.com/kivik-sofa.jpg
+    file: 05_kivik-sofa.jpg
+  - url: https://www.anglera.com/demo/dcd793.jpg
+    file: 06_dcd793.jpg
+  - url: https://www.anglera.com/demo/dcd793.jpg
+    file: 07_dcd793.jpg
+  - url: https://www.anglera.com/demo/dcd793-2.jpg
+    file: 08_dcd793-2.jpg

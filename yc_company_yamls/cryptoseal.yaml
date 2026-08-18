@@ -1,0 +1,64 @@
+slug: cryptoseal
+name: Cryptoseal
+url: https://www.ycombinator.com/companies/cryptoseal
+tagline: Server key management, VPN as a Service, Privacy VPN.  Sold to…
+description: CryptoSeal provides Virtual Private Networks (VPNs) as a service.
+batch: S11
+batch_name: Summer 2011
+status: Acquired
+year_founded: 2011
+team_size: 3
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Cloud Workload Protection
+  - DevSecOps
+  - Next-gen Network Security
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: Security, Identity & Access Infrastructure
+    confidence: 0.85
+    rationale: CryptoSeal provides VPN-as-a-service and server key management, squarely in security infrastructure sold to technical operators. The product is a security primitive protecting network traffic rather than a business workflow tool.
+tags: null
+links:
+  website: http://cryptoseal.com
+  linkedin: null
+  twitter: null
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/cryptoseal
+  github: null
+founders:
+  - name: Ryan Lackey
+    role: Founder/CEO
+    bio: Cypherpunk.
+    twitter: https://twitter.com/octal
+    linkedin: https://www.linkedin.com/in/ryanlackey
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/bb4e4e241aa641fb4eafb33f8345135007a5a49b.jpg
+  - name: Erik Berls
+    role: Founder
+    bio: |-
+      Technical Founder for CryptoSeal, S11
+      Now focusing on Security using Big Data and AI
+    twitter: null
+    linkedin: https://www.linkedin.com/in/berls
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/8a12c28ea4077f792850d169320fef82503c6ef5.jpg
+  - name: Thomas Sparks
+    role: Founder
+    bio: |-
+      Infrastructure professional with over 30 years of experience.
+      Specializing in physical infrastructure, colocation, GPU/Compute farms, Security and Network Buildouts.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/tom-sparks-46562/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/3a5e472f30c640e65aa1dbe4c981385bc896731a.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 87
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/f01716372f6f7ee7618920ade7a25141ed7d5274.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

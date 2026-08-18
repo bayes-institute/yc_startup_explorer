@@ -1,0 +1,58 @@
+slug: adam
+name: Adam
+website: https://adam.new/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://adam.new/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://adam.new/security
+    route: /security
+    file: security.md
+    status: success
+    images_saved: 0
+  - url: https://adam.new/learn
+    route: /learn
+    file: learn.md
+    status: success
+    images_saved: 0
+  - url: https://adam.new/copilot
+    route: /copilot
+    file: copilot.md
+    status: success
+    images_saved: 0
+  - url: https://adam.new/opensource
+    route: /opensource
+    file: opensource.md
+    status: success
+    images_saved: 0
+  - url: https://adam.new/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://adam.new/images/sunset-placeholder.jpeg
+    file: 01_sunset-placeholder.jpeg
+  - url: https://adam.new/images/adam-site/adam-logo-wordmark-footer.svg
+    file: 02_adam-logo-wordmark-footer.svg
+  - url: https://adam.new/images/adam-site/adam-logo-wordmark-footer.svg
+    file: 03_adam-logo-wordmark-footer.svg
+  - url: https://adam.new/adam-logo.svg
+    file: 04_adam-logo.svg
+  - url: https://adam.new/adam-logo.svg
+    file: 05_adam-logo.svg
+  - url: https://adam.new/adam-logo.svg
+    file: 06_adam-logo.svg
+  - url: https://adam.new/adam-logo.svg
+    file: 07_adam-logo.svg
+  - url: https://adam.new/adam-logo.svg
+    file: 08_adam-logo.svg

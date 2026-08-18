@@ -1,0 +1,32 @@
+slug: mbodi-ai
+name: Mbodi AI
+website: https://www.mbodi.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 4
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.mbodi.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.mbodi.ai/articles-news
+    route: /articles-news
+    file: articles-news.md
+    status: success
+    images_saved: 0
+  - url: https://www.mbodi.ai/articles-news/mbodi-ai-yc-launch-embodied-ai-for-industrial-robotics
+    route: /articles-news/mbodi-ai-yc-launch-embodied-ai-for-industrial-robotics
+    file: articles-news/mbodi-ai-yc-launch-embodied-ai-for-industrial-robotics.md
+    status: success
+    images_saved: 0
+  - url: https://www.mbodi.ai/articles-news/mbodi-ai
+    route: /articles-news/mbodi-ai
+    file: articles-news/mbodi-ai.md
+    status: success
+    images_saved: 0
+images: []

@@ -1,0 +1,25 @@
+slug: million
+name: Million
+website: https://million.dev
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 2
+pages_failed: 1
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://million.dev
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://million.dev/moka
+    route: /moka
+    file: moka.md
+    status: success
+    images_saved: 0
+  - url: https://million.dev/models/moka-model-35c1e51c.bin.gz
+    status: failed
+    error: "page.goto: Download is starting\nCall log:\n\e[2m  - navigating to \"https://million.dev/models/moka-mod"
+images: []

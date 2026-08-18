@@ -1,0 +1,61 @@
+slug: sphinx
+name: Sphinx
+website: https://sphinxhq.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://sphinxhq.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://sphinxhq.com/products/ai-agents
+    route: /products/ai-agents
+    file: products/ai-agents.md
+    status: success
+    images_saved: 0
+  - url: https://sphinxhq.com/customers/banks
+    route: /customers/banks
+    file: customers/banks.md
+    status: success
+    images_saved: 0
+  - url: https://sphinxhq.com/products/frontline
+    route: /products/frontline
+    file: products/frontline.md
+    status: success
+    images_saved: 0
+  - url: https://sphinxhq.com/products/doc-fraud
+    route: /products/doc-fraud
+    file: products/doc-fraud.md
+    status: success
+    images_saved: 0
+  - url: https://sphinxhq.com/customers/fintechs
+    route: /customers/fintechs
+    file: customers/fintechs.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/6825c21980bc985fdaa98048/686bfa3c0e71bdb41faa8b04_card-pattern.svg
+    file: 01_686bfa3c0e71bdb41faa8b04_card-patter.svg
+  - url: https://cdn.prod.website-files.com/6825c21980bc985fdaa98048/686b1de01a139a4402c0bb0a_pattern%20trimmed.svg
+    file: 02_686b1de01a139a4402c0bb0a_pattern_20t.svg
+  - url: https://cdn.prod.website-files.com/6825c21980bc985fdaa98048/686b1de01a139a4402c0bb0a_pattern%20trimmed.svg
+    file: 03_686b1de01a139a4402c0bb0a_pattern_20t.svg
+  - url: https://cdn.prod.website-files.com/6825c21980bc985fdaa98048/686b1de01a139a4402c0bb0a_pattern%20trimmed.svg
+    file: 04_686b1de01a139a4402c0bb0a_pattern_20t.svg
+  - url: https://cdn.prod.website-files.com/6825c21980bc985fdaa98048/686b1de01a139a4402c0bb0a_pattern%20trimmed.svg
+    file: 05_686b1de01a139a4402c0bb0a_pattern_20t.svg
+  - url: >-
+      https://cdn.prod.website-files.com/6825c21980bc985fdaa98048/699f70c3d0e2147f31b777fc_2b2418672f01cddec5f991b227481f17_FV.png
+    file: 06_699f70c3d0e2147f31b777fc_2b2418672f0.png
+  - url: >-
+      https://cdn.prod.website-files.com/6825c21980bc985fdaa98048/699f70c3d0e2147f31b777fc_2b2418672f01cddec5f991b227481f17_FV.png
+    file: 07_699f70c3d0e2147f31b777fc_2b2418672f0.png
+  - url: >-
+      https://cdn.prod.website-files.com/6825c21980bc985fdaa98048/699f70c3d0e2147f31b777fc_2b2418672f01cddec5f991b227481f17_FV.png
+    file: 08_699f70c3d0e2147f31b777fc_2b2418672f0.png

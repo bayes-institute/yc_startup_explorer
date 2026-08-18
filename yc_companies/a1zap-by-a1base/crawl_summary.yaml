@@ -1,0 +1,46 @@
+slug: a1zap-by-a1base
+name: A1Zap by A1Base
+website: https://www.a1zap.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 2
+skipped: null
+error: null
+pages:
+  - url: https://www.a1zap.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.a1zap.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 1
+  - url: https://www.a1zap.com/app-ideas
+    route: /app-ideas
+    file: app-ideas.md
+    status: success
+    images_saved: 0
+  - url: https://www.a1zap.com/apply
+    route: /apply
+    file: apply.md
+    status: success
+    images_saved: 1
+  - url: https://www.a1zap.com/social-builders
+    route: /social-builders
+    file: social-builders.md
+    status: success
+    images_saved: 0
+  - url: https://www.a1zap.com/community-rules
+    route: /community-rules
+    file: community-rules.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://a1base-public.s3.us-east-1.amazonaws.com/brand-assets/a1base_pasha_rayan.JPG
+    file: 01_a1base_pasha_rayan.jpg
+  - url: https://a1base-public.s3.us-east-1.amazonaws.com/brand-assets/a1base_pasha_rayan.JPG
+    file: 02_a1base_pasha_rayan.jpg

@@ -1,0 +1,43 @@
+slug: infer
+name: Infer
+website: https://www.infer.so/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 2
+pages_failed: 3
+images_downloaded: 6
+skipped: null
+error: null
+pages:
+  - url: https://www.infer.so/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 3
+  - url: https://www.infer.so/case-studies
+    route: /case-studies
+    file: case-studies.md
+    status: success
+    images_saved: 3
+  - url: https://infer.so/case-study/insurance-mga
+    status: failed
+    error: "page.goto: Timeout 22000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://infer.so/case-study/in"
+  - url: https://www.infer.so/blog
+    status: failed
+    error: "page.goto: Timeout 22000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.infer.so/blog\", wa"
+  - url: https://www.infer.so/dpa
+    status: failed
+    error: "page.goto: Timeout 22000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.infer.so/dpa\", wai"
+images:
+  - url: https://www.infer.so/static/media/excel.d3a962c43b53c37298f9.png
+    file: 01_excel_d3a962c43b53c37298f9.png
+  - url: https://www.infer.so/static/media/century.80199a8cd2793605a9fd.png
+    file: 02_century_80199a8cd2793605a9fd.png
+  - url: https://www.infer.so/static/media/bamboo.5c5b68697403a69b44fe.png
+    file: 03_bamboo_5c5b68697403a69b44fe.png
+  - url: https://www.infer.so/static/media/insurance-mga.9def80d61f7bbacf1e6a.jpg
+    file: 04_insurance-mga_9def80d61f7bbacf1e6a.jpg
+  - url: https://www.infer.so/static/media/SG-thumbnail.20c382a4b3dbea5e66fe.jpg
+    file: 05_SG-thumbnail_20c382a4b3dbea5e66fe.jpg
+  - url: https://www.infer.so/static/media/excel-impact.06e78453091252dda31c.jpg
+    file: 06_excel-impact_06e78453091252dda31c.jpg

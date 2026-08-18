@@ -1,0 +1,722 @@
+[
+  {
+    "slug": "sira",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "HR, Recruiting & Workforce",
+    "confidence": 0.84,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Sira is an AI-powered platform for time tracking, scheduling, payroll, and HR built specifically for hourly/deskless teams. The buyer is an HR or operations leader and the core value is workforce management automation."
+  },
+  {
+    "slug": "sitefire",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.72,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Sitefire helps brands get their products discovered and used by AI agents (GEO/AEO), which is fundamentally a marketing and growth function. The buyer is a marketing team, though the agentic-web angle creates overlap with enabling infrastructure."
+  },
+  {
+    "slug": "sivo",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.83,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Sivo provides an API and risk protocol that lets fintechs and gig platforms lend money to their users at scale — a core financial infrastructure and lending product sold to financial players."
+  },
+  {
+    "slug": "sixtyfour",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Fraud, Identity & Financial Compliance",
+    "confidence": 0.68,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Search, Research & Analytics",
+    "rationale": "Sixtyfour deploys AI agents to investigate people and entities, resolve identities, map relationships, and surface risk signals — capabilities primarily bought by compliance, fraud, and KYC teams in financial services. The general research use case creates a plausible horizontal alternative."
+  },
+  {
+    "slug": "sizeless",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Real Estate, Architecture & Property",
+    "confidence": 0.85,
+    "adjacent": "Vertical Intelligence > Built World > Construction & Field Operations",
+    "rationale": "Sizeless creates instant 3D digital twins for real estate, enabling property managers to make data-driven decisions on inspections and property management — a clearly property-vertical product."
+  },
+  {
+    "slug": "skillsync",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.80,
+    "adjacent": "Horizontal Work > Software Engineering & IT > Coding, Build & Documentation",
+    "rationale": "Skillsync is infrastructure for AI developer teams — it lets users push agent sessions like code, making the best sessions into reusable skills across teams and agents. The direct customer is an AI builder managing agent workflows."
+  },
+  {
+    "slug": "skylink",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Restaurants, Hospitality & Travel",
+    "confidence": 0.80,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "SkyLink is a corporate travel management platform with AI-driven route optimization, directly targeting the travel booking and management vertical for enterprises."
+  },
+  {
+    "slug": "skymerse",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Logistics, Supply Chain & Fleet",
+    "confidence": 0.62,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Manufacturing, Quality & Maintenance",
+    "rationale": "Skymerse builds one AI system for airline flight operations — planning, monitoring, and cockpit support — a deeply specialized vertical product for airlines. No single taxonomy bucket covers aviation operations precisely; Logistics/Fleet is the closest given fleet operations relevance."
+  },
+  {
+    "slug": "skypher",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Legal, Compliance & Risk",
+    "confidence": 0.86,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Skypher automates security, privacy, DDQ, and ESG compliance questionnaire responses — a cross-industry compliance workflow tool used by engineering, sales, and security teams across organizations."
+  },
+  {
+    "slug": "skyvern",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Browser & Computer-Use Infrastructure",
+    "confidence": 0.92,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Skyvern is an open-source API for automating browser-based workflows using LLMs and Computer Vision — canonical browser/computer-use infrastructure sold to developers building automation workflows."
+  },
+  {
+    "slug": "skyways",
+    "l1": "Embodied AI",
+    "l2": "Autonomous Mobility",
+    "l3": "Vehicles, Drones & Navigation",
+    "confidence": 0.58,
+    "adjacent": "Vertical Intelligence > Public Sector > Defense, Aerospace & Public Safety",
+    "rationale": "With no description available, the tagline 'Creating a new form of air transportation to advance our civilization' strongly implies a physical autonomous air mobility system. Classified as Embodied AI > Autonomous Mobility with moderate confidence given limited information."
+  },
+  {
+    "slug": "slashy",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Meetings, Documents & Collaboration",
+    "confidence": 0.78,
+    "adjacent": "Personal AI > Assist & Discover > Personal Assistants & Search",
+    "rationale": "Slashy ('Cursor for Email') is an AI inbox management tool — email is a core collaboration and communication surface in knowledge work. The B2B positioning (similar to productivity tools) places it in Horizontal Work; consumer email creates a plausible Personal AI adjacent."
+  },
+  {
+    "slug": "sleek",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Retail & E-commerce Operations",
+    "confidence": 0.70,
+    "adjacent": "Enabling AI > Build & Orchestrate > Browser & Computer-Use Infrastructure",
+    "rationale": "Sleek builds AI agents that automate eCommerce flows for consumer businesses via the browser, with the buyer being eCommerce merchants. The browser automation tech creates a clear adjacent tie to enabling infrastructure."
+  },
+  {
+    "slug": "slicker",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.76,
+    "adjacent": "Horizontal Work > Revenue > Customer Support & Success",
+    "rationale": "Slicker recovers failed recurring payments through AI-powered retry logic — a financial operations tool applicable across subscription businesses and industries, targeting the finance/revenue function."
+  },
+  {
+    "slug": "slidely-ai",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Meetings, Documents & Collaboration",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Content, Design & Media Production",
+    "rationale": "Slidely AI creates and upgrades PowerPoint slides inside PowerPoint itself, respecting company branding and templates — a document and presentation collaboration tool for business knowledge workers."
+  },
+  {
+    "slug": "slope",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.80,
+    "adjacent": "Horizontal Work > Business Operations > Finance, Accounting & Procurement",
+    "rationale": "Slope is a B2B payments platform for accepting and reconciling payments — a payments infrastructure product serving the financial services market, though the cross-industry B2B payments angle could fit horizontal."
+  },
+  {
+    "slug": "smarking",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Automotive & Mobility Services",
+    "confidence": 0.72,
+    "adjacent": "Vertical Intelligence > Built World > Real Estate, Architecture & Property",
+    "rationale": "Smarking digitizes the parking industry via enterprise analytics software, enabling efficient urban mobility — parking sits at the intersection of mobility services and built-environment management."
+  },
+  {
+    "slug": "smartbase",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Manufacturing, Quality & Maintenance",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Smartbase is an AI-native ERP purpose-built for manufacturers — deeply vertical software requiring manufacturing-specific data models and operational knowledge."
+  },
+  {
+    "slug": "smarthelio",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Energy, Climate & Utilities",
+    "confidence": 0.90,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Manufacturing, Quality & Maintenance",
+    "rationale": "SmartHelio provides predictive-maintenance software that prevents downtime in solar plants, directly serving solar utility operators — a clear energy vertical product."
+  },
+  {
+    "slug": "smooth",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Browser & Computer-Use Infrastructure",
+    "confidence": 0.88,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Smooth is an autonomous AI browser agent that performs mouse and keyboard actions on the web, positioned as infrastructure for developers building browser automation workflows."
+  },
+  {
+    "slug": "snapcalorie",
+    "l1": "Personal AI",
+    "l2": "Health & Wellbeing",
+    "l3": "Personal Health, Fitness & Wellness",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "SnapCalorie is a consumer app that uses a single photo to deliver accurate calorie counts — a direct-to-consumer personal health and nutrition tracking tool."
+  },
+  {
+    "slug": "snapmagic",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Materials & Scientific Engineering",
+    "confidence": 0.76,
+    "adjacent": "Horizontal Work > Software Engineering & IT > Coding, Build & Documentation",
+    "rationale": "SnapMagic provides electronic component data and AI-assisted design tools for electrical engineers — highly specialized engineering tooling for the electronics/hardware design domain."
+  },
+  {
+    "slug": "social-construct",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Construction & Field Operations",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Social Construct designs and assembles large apartment buildings using new processes and technologies — a construction technology company targeting the built environment."
+  },
+  {
+    "slug": "soco",
+    "l1": "Personal AI",
+    "l2": "Manage Life",
+    "l3": "Personal Finance, Shopping & Home",
+    "confidence": 0.70,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Retail & E-commerce Operations",
+    "rationale": "Soco is a consumer-facing visual AI shopping product ('You talk to it, it brings you hundreds of products') designed for individual shoppers — a personal shopping assistant."
+  },
+  {
+    "slug": "socratix-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Fraud, Identity & Financial Compliance",
+    "confidence": 0.87,
+    "adjacent": "Vertical Intelligence > Financial Services & Insurance > Banking, Lending, Payments & Investing",
+    "rationale": "Socratix builds AI coworkers specifically for fraud and compliance teams at fintechs and banks, automating alert investigation and risk decisioning — squarely in financial fraud and compliance."
+  },
+  {
+    "slug": "soff",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Manufacturing, Quality & Maintenance",
+    "confidence": 0.63,
+    "adjacent": "Horizontal Work > Revenue > Sales & Prospecting",
+    "rationale": "Soff deploys AI sales agents that handle quotes, orders, and communications for manufacturers and industrial distributors — the industrial commerce context anchors it in the manufacturing vertical, though the sales automation function creates a plausible horizontal adjacent."
+  },
+  {
+    "slug": "sohar-health",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "Sohar Health automates insurance verification for healthcare providers with 95% automation rate, directly improving patient conversion and reducing administrative burden — core RCM and patient access work."
+  },
+  {
+    "slug": "sola",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Browser & Computer-Use Infrastructure",
+    "confidence": 0.72,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Sola is a copilot for RPA that helps automation teams build robotic agents using LLMs and computer vision to handle data entry and scraping — browser/computer-use infrastructure layer for builders."
+  },
+  {
+    "slug": "solari-ai",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Enterprise Agents & AI Coworkers",
+    "confidence": 0.67,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Solari gives non-technical business team members access to ready-to-run AI agents, positioning as enterprise AI coworkers rather than developer tooling. The no-code nature creates adjacent overlap with AI app builders."
+  },
+  {
+    "slug": "solbrowser",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Browser & Computer-Use Infrastructure",
+    "confidence": 0.80,
+    "adjacent": "Horizontal Work > Software Engineering & IT > Coding, Build & Documentation",
+    "rationale": "Sol is a developer browser where agents can see, navigate, and act on the user's workspace, built for orchestrating coding agents from browser tabs — developer-facing computer-use infrastructure."
+  },
+  {
+    "slug": "solidroad",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Customer Support & Success",
+    "confidence": 0.83,
+    "adjacent": "Enabling AI > Deploy & Control > Evaluation, Observability & FinOps",
+    "rationale": "Solidroad builds AI agents that train human CX reps in simulated environments and evaluate live performance — a customer experience training and QA tool for support teams."
+  },
+  {
+    "slug": "solo-labs",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Solo Labs makes an open-source low-RAM coding agent enabling extreme parallelization for coding tasks — a developer tool primarily valued for accelerating software engineering work."
+  },
+  {
+    "slug": "solum-health",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.85,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "Solum Health automates therapy practice admin — VoiceAI for intakes, prior authorizations, referrals, and scheduling — which maps squarely to healthcare administrative and patient access workflows."
+  },
+  {
+    "slug": "solve-intelligence",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Legal, Compliance & Risk",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Solve Intelligence is an AI platform for legal professionals covering the entire patent process (drafting, prosecution, litigation) — a legal workflow tool with $55M in backing from Microsoft and Thomson Reuters."
+  },
+  {
+    "slug": "sonauto",
+    "l1": "Personal AI",
+    "l2": "Create & Produce",
+    "l3": "Personal Creation & Productivity",
+    "confidence": 0.78,
+    "adjacent": "Vertical Intelligence > Media & Entertainment > Media, Creator & Entertainment Operations",
+    "rationale": "Sonauto is an AI music editor for creating original songs from prompts or melodies in any style, marketed to individual consumers for personal creative projects like birthday songs."
+  },
+  {
+    "slug": "sonia",
+    "l1": "Personal AI",
+    "l2": "Health & Wellbeing",
+    "l3": "Personal Health, Fitness & Wellness",
+    "confidence": 0.85,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "Sonia delivers voice-based AI mental health support accessible to any individual — a consumer-facing personal wellness app, though the clinical validation angle creates some healthcare vertical overlap."
+  },
+  {
+    "slug": "sonnet",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Meetings, Documents & Collaboration",
+    "confidence": 0.87,
+    "adjacent": "Horizontal Work > Revenue > Sales & Prospecting",
+    "rationale": "Sonnet combines AI meeting transcription/summarization with an auto-updating CRM — primarily a meeting intelligence and collaboration tool, with CRM enrichment as a secondary function."
+  },
+  {
+    "slug": "sophys",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.80,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "Sophys builds AI agents for healthcare intake — patient intake is an administrative and patient access function in healthcare delivery. Limited description; tagline is definitive."
+  },
+  {
+    "slug": "soraban",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.86,
+    "adjacent": "Horizontal Work > Business Operations > Legal, Compliance & Risk",
+    "rationale": "Soraban is an AI-native tax workflow platform for accounting firms, automating the end-to-end process from client request to delivery — a finance and accounting professional tool."
+  },
+  {
+    "slug": "sorce",
+    "l1": "Personal AI",
+    "l2": "Learn & Advance",
+    "l3": "Learning, Tutoring & Career",
+    "confidence": 0.74,
+    "adjacent": "Horizontal Work > Business Operations > HR, Recruiting & Workforce",
+    "rationale": "Sorce ('Tinder for jobs') is a consumer job-search app where individuals swipe and an AI applies on their behalf — the individual job seeker is the primary user and beneficiary."
+  },
+  {
+    "slug": "sorcerer",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Energy, Climate & Utilities",
+    "confidence": 0.70,
+    "adjacent": "Vertical Intelligence > Public Sector > Defense, Aerospace & Public Safety",
+    "rationale": "Sorcerer deploys a global network of high-altitude balloon sensors for weather forecasting, used by meteorologists to track extreme weather — atmospheric sensing infrastructure serving the climate and utilities sector."
+  },
+  {
+    "slug": "soren",
+    "l1": "Enabling AI",
+    "l2": "Models & Training",
+    "l3": "Training, Fine-tuning & Optimization",
+    "confidence": 0.77,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Soren helps organizations turn frontier AI into specialized systems by training, deploying, and continuously improving models around their specific data and workflows — a model customization and deployment service for AI builders."
+  },
+  {
+    "slug": "soria",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.76,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "Soria is an AI financial research terminal delivered to hedge funds and banks, converting public and private sources into always-on financial models for sector-focused investors — a capital markets research tool."
+  },
+  {
+    "slug": "sorting-robotics",
+    "l1": "Embodied AI",
+    "l2": "Industrial Autonomy",
+    "l3": "Industrial, Warehouse & Field Robots",
+    "confidence": 0.60,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Manufacturing, Quality & Maintenance",
+    "rationale": "Sorting Robotics creates automation technology for the cannabis industry; the name implies physical robotic sorting systems for an industrial vertical. Classified as industrial robotics with moderate confidence given the absent description."
+  },
+  {
+    "slug": "sota2",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Search, Research & Analytics",
+    "confidence": 0.65,
+    "adjacent": "Enabling AI > Deploy & Control > Evaluation, Observability & FinOps",
+    "rationale": "Sota2 is a Yelp-style discovery and comparison platform for AI products, helping businesses find the best AI solutions via reviews and benchmarks — primarily a research/decision-support tool for buyers."
+  },
+  {
+    "slug": "soteris",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Insurance Distribution & Operations",
+    "confidence": 0.86,
+    "adjacent": "Vertical Intelligence > Financial Services & Insurance > Fraud, Identity & Financial Compliance",
+    "rationale": "Soteris writes ML software specifically for more accurately selecting and pricing insurance risk, starting with personal auto — a core insurance underwriting and risk selection product."
+  },
+  {
+    "slug": "soundry-ai",
+    "l1": "Personal AI",
+    "l2": "Create & Produce",
+    "l3": "Personal Creation & Productivity",
+    "confidence": 0.72,
+    "adjacent": "Vertical Intelligence > Media & Entertainment > Media, Creator & Entertainment Operations",
+    "rationale": "Soundry AI builds generative AI music tools (remixing songs in any style) for fan engagement and creative expression — consumer-facing music creation tools, though the 'fan engagement' angle suggests some media/entertainment professional use."
+  },
+  {
+    "slug": "sourcebot",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.83,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Sourcebot is an open-source code understanding platform that helps engineers (and AI agents) navigate massive codebases — a developer tool for the software engineering function."
+  },
+  {
+    "slug": "sourceress",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "HR, Recruiting & Workforce",
+    "confidence": 0.86,
+    "adjacent": "Horizontal Work > Revenue > Sales & Prospecting",
+    "rationale": "Sourceress is an AI recruiter that defines job requirements, identifies candidates, and engages them with personalized outreach — a talent acquisition automation tool for the HR and recruiting function."
+  },
+  {
+    "slug": "spaceflow-technologies-inc",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "SpaceFlow is a managed runtime for AI agents executing supply-chain work across ERPs and enterprise tools, providing a governed context layer and reusable agent skills — infrastructure for building and running enterprise agents."
+  },
+  {
+    "slug": "spade",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.76,
+    "adjacent": "Enabling AI > Data & Context > Data Pipelines & Transformation",
+    "rationale": "Spade takes messy financial transaction data and turns it into structured, verified records with models and tooling for finance teams — a data and AI platform specifically for the financial services industry."
+  },
+  {
+    "slug": "spadeworks",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Construction & Field Operations",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Revenue > Customer Support & Success",
+    "rationale": "SpadeWorks deploys AI agents that answer calls, schedule jobs, and follow up with customers specifically for trade contractors (HVAC, plumbing, etc.) — field service coordination for the construction and trades vertical."
+  },
+  {
+    "slug": "spark",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Energy, Climate & Utilities",
+    "confidence": 0.79,
+    "adjacent": "Vertical Intelligence > Built World > Construction & Field Operations",
+    "rationale": "Spark provides AI workflow software for solar, storage, and data center developers, covering zoning, permitting, and project documents — directly serving energy infrastructure development."
+  },
+  {
+    "slug": "spark-studio",
+    "l1": "Personal AI",
+    "l2": "Learn & Advance",
+    "l3": "Learning, Tutoring & Career",
+    "confidence": 0.82,
+    "adjacent": "Vertical Intelligence > Education & Training > Institutional Learning & Teaching",
+    "rationale": "Spark Studio's Sparky is a voice AI English-learning buddy for children — a consumer product used by individual kids (or their families) for language learning and fluency building."
+  },
+  {
+    "slug": "spate",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.83,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Search, Research & Analytics",
+    "rationale": "SPATE is a machine intelligence platform for spotting the next big trend in beauty and food, giving marketers early-mover advantage — a trend prediction and competitive intelligence tool for marketing teams."
+  },
+  {
+    "slug": "speak",
+    "l1": "Personal AI",
+    "l2": "Learn & Advance",
+    "l3": "Learning, Tutoring & Career",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Speak is a superhuman AI-powered language tutor delivered on mobile — a consumer language-learning application used by individuals for personal skill development."
+  },
+  {
+    "slug": "specific",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.74,
+    "adjacent": "Enabling AI > Compute & Silicon > Cloud, GPU & Distributed Compute",
+    "rationale": "Specific ('AWS for coding agents') provides the runtime and cloud infrastructure for coding agents to write code and deploy it — an orchestration and compute platform built specifically for coding agents."
+  },
+  {
+    "slug": "specific-labs",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Acquisition & Labeling",
+    "confidence": 0.82,
+    "adjacent": "Enabling AI > Data & Context > Synthetic & Multimodal Data",
+    "rationale": "Specific Labs builds audio and enterprise human datasets for AI development, supplying the hard-to-access real-world data that AI labs need — a data acquisition and curation service for AI builders."
+  },
+  {
+    "slug": "speck",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Meetings, Documents & Collaboration",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Speck automates pre-call research, generates meeting notes, follow-ups, and action items tailored to the user's style — a comprehensive meeting intelligence and document automation tool for knowledge workers."
+  },
+  {
+    "slug": "spect",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Clinical Care, Diagnostics & Documentation",
+    "confidence": 0.91,
+    "adjacent": null,
+    "rationale": "Spect provides value-based retinal screening in primary care to detect diabetic retinopathy and glaucoma — a medical imaging and diagnostic AI product squarely in clinical diagnostics."
+  },
+  {
+    "slug": "speechly",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Voice & Speech Infrastructure",
+    "confidence": 0.91,
+    "adjacent": null,
+    "rationale": "Speechly provides on-device Natural Language Understanding APIs for speech — voice infrastructure sold to developers building voice-enabled applications, with high accuracy and low latency as core differentiators."
+  },
+  {
+    "slug": "speedy-labs",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.65,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Manufacturing, Quality & Maintenance",
+    "rationale": "Speedy Labs automates rebate management and unlocks financial insights for manufacturers and distributors — while the buyer is industrial, rebate tracking and financial analytics is a finance/accounting workflow applicable across the sector."
+  },
+  {
+    "slug": "speko",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Voice & Speech Infrastructure",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Speko is 'OpenRouter for voice AI' — an infrastructure routing and aggregation layer for voice AI models and services, directly analogous to enabling-layer voice infrastructure."
+  },
+  {
+    "slug": "spellbrush",
+    "l1": "Vertical Intelligence",
+    "l2": "Media & Entertainment",
+    "l3": "Gaming & Sports Industry Tools",
+    "confidence": 0.74,
+    "adjacent": "Personal AI > Create & Produce > Personal Creation & Productivity",
+    "rationale": "Spellbrush is a generative AI studio building an anime game and powering niji·journey, working at the professional game and creative studio level — Media & Entertainment > Gaming fits best for a studio building AI tools for game development."
+  },
+  {
+    "slug": "sphere",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Legal, Compliance & Risk",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Business Operations > Finance, Accounting & Procurement",
+    "rationale": "Sphere automates sales tax, VAT, and GST compliance obligations for cross-border companies — a regulatory compliance function that sits at the intersection of legal compliance and financial operations."
+  },
+  {
+    "slug": "spherecast",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Logistics, Supply Chain & Fleet",
+    "confidence": 0.82,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Manufacturing, Quality & Maintenance",
+    "rationale": "Spherecast's Agnes is an AI Supply Chain Manager for Consumer Packaged Goods, deciding production, sourcing, and movement through factories, warehouses, and channels — an end-to-end supply chain intelligence product."
+  },
+  {
+    "slug": "sphinx",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Fraud, Identity & Financial Compliance",
+    "confidence": 0.91,
+    "adjacent": null,
+    "rationale": "Sphinx automates the manual work of compliance analysts at banks and fintechs, with AI agents making AML decisions to eliminate onboarding bottlenecks — squarely in financial AML/compliance."
+  },
+  {
+    "slug": "spinach-ai",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Meetings, Documents & Collaboration",
+    "confidence": 0.73,
+    "adjacent": "Enabling AI > Data & Context > Retrieval, Memory & Knowledge",
+    "rationale": "Spinach AI captures and transforms conversations into structured knowledge powering people, agents, and LLMs across the enterprise — positioned as a meeting and conversation data system, though the knowledge graph/retrieval angle creates enabling-layer overlap."
+  },
+  {
+    "slug": "spine-ai",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.76,
+    "adjacent": "Horizontal Work > Business Operations > Enterprise Agents & AI Coworkers",
+    "rationale": "Spine AI is a visual workspace that spins up swarms of AI agents from a single prompt, breaking work into delegatable steps on a shared canvas — a multi-agent orchestration framework for builders and teams."
+  },
+  {
+    "slug": "spiral-genetics",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Drug Discovery & Biological R&D",
+    "confidence": 0.85,
+    "adjacent": "Vertical Intelligence > Life Sciences > Labs, Trials & Biomanufacturing",
+    "rationale": "Spiral Genetics makes genomic data mining software enabling large-scale comparison of whole human genomes for genetics testing companies, governments, and pharma — genomics R&D infrastructure for life sciences."
+  },
+  {
+    "slug": "spline",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Content, Design & Media Production",
+    "confidence": 0.78,
+    "adjacent": "Personal AI > Create & Produce > Personal Creation & Productivity",
+    "rationale": "Spline is a 3D design and collaboration tool for creating and publishing 3D content across platforms — a professional-grade design tool for creative and product teams, though individual creators also use it."
+  },
+  {
+    "slug": "spoken",
+    "l1": "Personal AI",
+    "l2": "Manage Life",
+    "l3": "Personal Finance, Shopping & Home",
+    "confidence": 0.76,
+    "adjacent": null,
+    "rationale": "Spoken is a consumer price-comparison website helping individual shoppers never overpay — a personal shopping and price-discovery tool."
+  },
+  {
+    "slug": "spokn",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Content, Design & Media Production",
+    "confidence": 0.76,
+    "adjacent": "Horizontal Work > Business Operations > HR, Recruiting & Workforce",
+    "rationale": "Spokn enables People and Comms teams to easily create employee-starring videos for internal communications, employer branding, and HR — a video content creation tool for business teams."
+  },
+  {
+    "slug": "sponge",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.68,
+    "adjacent": "Vertical Intelligence > Financial Services & Insurance > Banking, Lending, Payments & Investing",
+    "rationale": "Sponge provides financial infrastructure (bank accounts, cards, crypto) for AI agents to hold and spend money autonomously — an enabling-layer financial API for agent developers, though the financial infrastructure angle suggests vertical adjacency."
+  },
+  {
+    "slug": "spotlight-realty",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Real Estate, Architecture & Property",
+    "confidence": 0.86,
+    "adjacent": null,
+    "rationale": "Spotlight Realty is an AI-powered residential rental brokerage using an AI agent to screen tenants and schedule showings at reduced commission — deeply embedded in real estate transaction operations."
+  },
+  {
+    "slug": "spott",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "HR, Recruiting & Workforce",
+    "confidence": 0.86,
+    "adjacent": null,
+    "rationale": "Spott is an AI-native ATS/CRM built specifically for recruiting and staffing firms, combining workflow automation with AI agents across the full recruitment lifecycle."
+  },
+  {
+    "slug": "sprintai",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Retail & E-commerce Operations",
+    "confidence": 0.79,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Logistics, Supply Chain & Fleet",
+    "rationale": "SprintAI is an AI platform for inventory management and omnichannel fulfillment optimization for brands and retailers — a retail operations product at the intersection of merchandising and supply chain."
+  },
+  {
+    "slug": "sprites",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.87,
+    "adjacent": null,
+    "rationale": "Sprites is an AI performance marketing agent that automates paid ads across Meta, Google, LinkedIn, Reddit, and TikTok, plus SEO/AEO content — a comprehensive marketing automation tool for growth teams."
+  },
+  {
+    "slug": "spur",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Testing, Quality & App Security",
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "Spur is an AI QA engineer that handles and automates functional and end-to-end website testing using natural language — a direct replacement for manual QA work in software engineering."
+  },
+  {
+    "slug": "squid",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Energy, Climate & Utilities",
+    "confidence": 0.89,
+    "adjacent": null,
+    "rationale": "Squid deploys AI agents for power grid planning, creating a unified trusted network model for electricity grid teams — a specialized vertical product for utility planning and operations."
+  }
+]

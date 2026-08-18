@@ -1,0 +1,48 @@
+slug: screenpipe
+name: screenpipe
+website: https://screenpipe.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 3
+skipped: null
+error: null
+pages:
+  - url: https://screenpipe.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 3
+  - url: https://screenpipe.com/resources/use-cases/screenpipe-for-healthcare
+    route: /resources/use-cases/screenpipe-for-healthcare
+    file: resources/use-cases/screenpipe-for-healthcare.md
+    status: success
+    images_saved: 0
+  - url: https://screenpipe.com/resources/use-cases/open-source-rewind-alternative
+    route: /resources/use-cases/open-source-rewind-alternative
+    file: resources/use-cases/open-source-rewind-alternative.md
+    status: success
+    images_saved: 0
+  - url: https://screenpipe.com/resources/use-cases/ai-meeting-notes
+    route: /resources/use-cases/ai-meeting-notes
+    file: resources/use-cases/ai-meeting-notes.md
+    status: success
+    images_saved: 0
+  - url: https://screenpipe.com/resources/use-cases/local-ai-assistant
+    route: /resources/use-cases/local-ai-assistant
+    file: resources/use-cases/local-ai-assistant.md
+    status: success
+    images_saved: 0
+  - url: https://screenpipe.com/resources/use-cases/ai-recall-tools
+    route: /resources/use-cases/ai-recall-tools
+    file: resources/use-cases/ai-recall-tools.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://screenpipe.com/logos/obsidian.png
+    file: 01_obsidian.png
+  - url: https://screenpipe.com/logos/hubspot.svg
+    file: 02_hubspot.svg
+  - url: https://screenpipe.com/logos/slack.svg
+    file: 03_slack.svg

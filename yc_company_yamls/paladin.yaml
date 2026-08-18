@@ -1,0 +1,52 @@
+slug: paladin
+name: Paladin
+url: https://www.ycombinator.com/companies/paladin
+tagline: We deploy autonomous drones to 911 calls. Our software gives first…
+description: 'When a 911 call is received, our drone is autonomously dispatched from a fire station and flies to the scene. It streams a live video feed back to the first responders, providing them with key situational details, such as the size and exact location of a fire. '
+batch: S18
+batch_name: Summer 2018
+status: Active
+year_founded: 2018
+team_size: 12
+location: Houston, TX
+city: Houston
+country: US
+industries:
+  - SaaS
+  - Drones
+  - GovTech
+market_industries:
+  primary: Software
+  secondary: Government & Public Sector
+  segment:
+    l1: Vertical & Industry-Specific Software
+    l2: Government, Nonprofit & Social Impact
+    confidence: 0.68
+    adjacent: Vertical & Industry-Specific Software > Real Estate, Construction & Field Operations
+    rationale: Paladin autonomously dispatches drones to 911 calls, streaming live video to first responders — a public safety and emergency services software platform native to government/municipal operations.
+tags: null
+links:
+  website: http://paladindrones.io
+  linkedin: https://www.linkedin.com/company/35696806/
+  twitter: null
+  facebook: https://www.facebook.com/PaladinDronesInc
+  crunchbase: null
+  github: null
+founders:
+  - name: Divyaditya Shrivastava
+    role: Founder
+    bio: Founder and CEO of Paladin
+    twitter: https://x.com/Shrivastavad24
+    linkedin: https://www.linkedin.com/in/divyaditya-s-775959108/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/948771a986c1440bc8ba9bf90c848592e6de3cc4.jpg
+news:
+  - title: Paladin publicly launches Knighthawk, a first response drone for cities – TechCrunch
+    url: https://techcrunch.com/2021/08/19/paladin-publicly-launches-knighthawk-a-first-response-drone-for-cities/
+    date: Aug 19, 2021
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 1934
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/8d5942ba09555d929f556c3c20d281485efbde5d.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

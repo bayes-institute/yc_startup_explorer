@@ -1,0 +1,19 @@
+slug: solbrowser
+name: Sol
+website: https://www.solbrowser.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 0
+images_downloaded: 1
+skipped: null
+error: null
+pages:
+  - url: https://www.solbrowser.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+images:
+  - url: https://www.solbrowser.com/brand/sol/secondary-logo.svg
+    file: 01_secondary-logo.svg

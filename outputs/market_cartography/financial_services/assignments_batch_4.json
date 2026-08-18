@@ -1,0 +1,722 @@
+[
+  {
+    "slug": "meson",
+    "l1": "Crypto & Digital Assets",
+    "l2": "DeFi & On-Chain Financial Protocols",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": "Payments & Money Movement > Stablecoin & Alternative Payment Rails",
+    "rationale": "Meson is a smart-contract-based stablecoin cross-chain swap protocol, operating on public blockchains without centralized intermediaries — the core definition of DeFi. The stablecoin framing creates proximity to payment rails, but the on-chain, protocol-native architecture places it firmly in DeFi."
+  },
+  {
+    "slug": "middesk",
+    "l1": "Financial Infrastructure & Developer Tools",
+    "l2": "Identity, KYC/AML & Compliance",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Middesk provides business identity verification and KYB data infrastructure sold as an API to financial services companies for onboarding decisions — a textbook KYC/KYB compliance tool. There is no meaningful competing classification."
+  },
+  {
+    "slug": "miden",
+    "l1": "Financial Infrastructure & Developer Tools",
+    "l2": "Banking-as-a-Service & Embedded Finance",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Banking & Accounts > Business & SMB Neobanks",
+    "rationale": "Miden builds card-issuing infrastructure and banking software for fintechs and businesses in Sub-Saharan Africa, enabling others to launch card programs — a BaaS infrastructure play. The adjacent neobank classification applies only if they serve end consumers directly."
+  },
+  {
+    "slug": "milio",
+    "l1": "Payments & Money Movement",
+    "l2": "Merchant Acceptance & Payment Processing",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Payments & Money Movement > Payout & Disbursement Infrastructure",
+    "rationale": "Milio provides a payment API enabling real-time account-to-account collections and payables in Colombia, replacing ACH rails — the merchant acceptance model for B2B payments. The dual payable/receivable function creates some overlap with payout infrastructure."
+  },
+  {
+    "slug": "mochatrade",
+    "l1": "Crypto & Digital Assets",
+    "l2": "Crypto Exchanges & Trading Platforms",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": "Investing & Wealth Management > Prediction Markets & Derivatives",
+    "rationale": "Mochatrade offers self-custodial perpetual futures on US stocks settled on crypto rails, making the crypto exchange/trading infrastructure the primary product even though the underlying assets are equities. The perpetuals/derivatives component creates overlap with the prediction markets segment."
+  },
+  {
+    "slug": "modern-treasury",
+    "l1": "Payments & Money Movement",
+    "l2": "Cross-Border Payments & Remittances",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Payments & Money Movement > Payout & Disbursement Infrastructure",
+    "rationale": "Modern Treasury automates the full money movement lifecycle — initiation, approvals, reconciliation — primarily for B2B cross-border payment operations. The taxonomy explicitly lists them as a Cross-Border example; their orchestration layer also overlaps with payout/disbursement infrastructure."
+  },
+  {
+    "slug": "mogara",
+    "l1": "Business Finance & Treasury",
+    "l2": "Financial Planning & Analysis (FP&A)",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": "Business Finance & Treasury > Accounts Payable & Receivable Automation",
+    "rationale": "Mogara automates software R&D capitalization accounting by integrating with developer workflows — a finance-team tool that improves financial reporting accuracy, fitting FP&A. The workflow automation element creates proximity to AP/AR automation."
+  },
+  {
+    "slug": "momence",
+    "l1": "Payments & Money Movement",
+    "l2": "Merchant Acceptance & Payment Processing",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": "Business Finance & Treasury > Accounts Payable & Receivable Automation",
+    "rationale": "Momence combined scheduling and payment collection for experience businesses (fitness studios, classes), making payment acceptance its core financial function. The scheduling platform nature means only the payments component is financial-services-relevant."
+  },
+  {
+    "slug": "moneco",
+    "l1": "Banking & Accounts",
+    "l2": "Niche & Demographic-Specific Banking",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": "Payments & Money Movement > Cross-Border Payments & Remittances",
+    "rationale": "Moneco is a neobank explicitly targeting African diaspora migrants in Europe, offering current accounts, payment cards, and free remittances — a demographic-specific banking product by definition. The free remittance feature creates adjacency to cross-border payments."
+  },
+  {
+    "slug": "monet",
+    "l1": "Lending & Credit",
+    "l2": "Earned Wage Access & Salary Finance",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": "Lending & Credit > Consumer Lending & BNPL",
+    "rationale": "Monet provides instant payroll-backed cash advances to employees in Latin America via a mobile app — the classic earned wage access model distributed directly to workers rather than through employers. The consumer lending adjacency applies given the personal loan structure."
+  },
+  {
+    "slug": "mono",
+    "l1": "Financial Infrastructure & Developer Tools",
+    "l2": "Open Banking & Financial Data APIs",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Mono (Africa) is explicitly 'Plaid for Africa' — connecting to customer bank accounts to retrieve data and enable debits. The taxonomy lists them as a canonical Open Banking example and the product description matches perfectly."
+  },
+  {
+    "slug": "mono-2",
+    "l1": "Financial Infrastructure & Developer Tools",
+    "l2": "Banking-as-a-Service & Embedded Finance",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": "Payments & Money Movement > Payout & Disbursement Infrastructure",
+    "rationale": "Mono (LatAm) provides an API-first embedded finance platform letting any company offer wallets, Visa cards, and real-time payouts without becoming a fintech — the BaaS model. The payout/card issuance components create adjacency with disbursement infrastructure."
+  },
+  {
+    "slug": "monto",
+    "l1": "Lending & Credit",
+    "l2": "Earned Wage Access & Salary Finance",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Monto is a salary on-demand platform in Latin America where employees access earned wages before payday for a fixed fee — a direct earned wage access product distributed to affiliated company employees."
+  },
+  {
+    "slug": "morada-uno",
+    "l1": "Insurance",
+    "l2": "Consumer & Personal Lines Insurance",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Lending & Credit > Real Estate & Mortgage Finance",
+    "rationale": "Morada Uno screens, collects, and underwrites residential rental leases in LatAm, replacing the traditional property-owner guarantor with insurance — a personal lines rental insurance product. The taxonomy explicitly lists them as an example in both Insurance and Real Estate."
+  },
+  {
+    "slug": "moreta",
+    "l1": "Payments & Money Movement",
+    "l2": "Merchant Acceptance & Payment Processing",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Payments & Money Movement > Cross-Border Payments & Remittances",
+    "rationale": "Moreta lets international travelers pay local merchants by syncing with local payment networks, abstracting away card/cash friction — a merchant acceptance solution for cross-border consumer spend. The cross-border element creates adjacency with remittances."
+  },
+  {
+    "slug": "mozper",
+    "l1": "Banking & Accounts",
+    "l2": "Niche & Demographic-Specific Banking",
+    "l3": null,
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "Mozper provides a debit card and app for children in Latin America with parental controls — a textbook demographic-specific neobank for minors, analogous to FamPay and Akudo listed in the taxonomy examples."
+  },
+  {
+    "slug": "mudrex",
+    "l1": "Crypto & Digital Assets",
+    "l2": "Crypto Exchanges & Trading Platforms",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": "Investing & Wealth Management > Robo-Advisory & Managed Portfolios",
+    "rationale": "Mudrex is India's largest crypto investing platform offering a wide range of crypto products — a crypto exchange and investment platform. The curated investment products create some overlap with robo-advisory but the underlying assets are crypto."
+  },
+  {
+    "slug": "multis",
+    "l1": "Crypto & Digital Assets",
+    "l2": "Web3 Financial Infrastructure & Security",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Business Finance & Treasury > Treasury & Cash Management",
+    "rationale": "Multis builds accounting and treasury management software specifically for web3 organizations and crypto wallets — a financial infrastructure tool native to the blockchain ecosystem. Traditional treasury management is the closest adjacent category."
+  },
+  {
+    "slug": "munify",
+    "l1": "Banking & Accounts",
+    "l2": "Niche & Demographic-Specific Banking",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": "Payments & Money Movement > Cross-Border Payments & Remittances",
+    "rationale": "Munify is a cross-border neobank for the Middle East diaspora offering USD accounts, virtual cards, and best-rate remittances — a demographic-specific banking product for migrants. The remittance functionality creates adjacency with cross-border payments."
+  },
+  {
+    "slug": "mythia",
+    "l1": "Banking & Accounts",
+    "l2": "Niche & Demographic-Specific Banking",
+    "l3": null,
+    "confidence": 0.60,
+    "adjacent": "Crypto & Digital Assets > Web3 Financial Infrastructure & Security",
+    "rationale": "Mythia launched as a rewards card specifically for gamers — a demographic-specific financial product — and later pivoted toward crypto analytics per founder bio. With limited public information, the rewards card framing best fits niche banking."
+  },
+  {
+    "slug": "nala",
+    "l1": "Payments & Money Movement",
+    "l2": "Cross-Border Payments & Remittances",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Payments & Money Movement > Stablecoin & Alternative Payment Rails",
+    "rationale": "NALA operates a consumer cross-border payment product to emerging markets and a stablecoin payment rail (Rafiki) — with cross-border remittances as the established core business. The stablecoin rail product creates genuine adjacency with alternative payment rails."
+  },
+  {
+    "slug": "nash-2",
+    "l1": "Business Finance & Treasury",
+    "l2": "Treasury & Cash Management",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Banking & Accounts > Business & SMB Neobanks",
+    "rationale": "Nash is a finance OS for African businesses connecting money accounts, accounting systems, treasury, and spend management — primarily a treasury/cash management orchestration layer. The breadth of functionality creates genuine adjacency with business neobanks."
+  },
+  {
+    "slug": "neema",
+    "l1": "Banking & Accounts",
+    "l2": "Niche & Demographic-Specific Banking",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Payments & Money Movement > Cross-Border Payments & Remittances",
+    "rationale": "Neema serves the 70 million underbanked Americans with a digital wallet, paycheck cashing, international remittances, and a debit card — a demographic-targeted neobank for unbanked workers. The remittance feature creates adjacency with cross-border payments."
+  },
+  {
+    "slug": "newfront-insurance",
+    "l1": "Insurance",
+    "l2": "Commercial & Specialty Insurance",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Newfront is a modern insurance brokerage focused on business insurance and total rewards, working with 20% of US unicorns and 150+ public companies — firmly in commercial/specialty insurance. The business-only client base leaves no meaningful adjacency."
+  },
+  {
+    "slug": "nextpay",
+    "l1": "Banking & Accounts",
+    "l2": "Business & SMB Neobanks",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": "Payments & Money Movement > Merchant Acceptance & Payment Processing",
+    "rationale": "NextPay is a digital bank for small businesses in the Philippines combining invoicing, payment collection, payroll, and bill pay — the Brex model localized for the Filipino market. Payment collection features create adjacency with merchant processing."
+  },
+  {
+    "slug": "nexu",
+    "l1": "Lending & Credit",
+    "l2": "SMB & Trade Finance",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Lending & Credit > Real Estate & Mortgage Finance",
+    "rationale": "Nexu provides a financing platform for LatAm car dealerships — a trade finance/working capital product for SMB dealers. Auto-dealer financing is an SMB trade finance use case; the asset-backed nature creates proximity to secured lending."
+  },
+  {
+    "slug": "nexus",
+    "l1": "Banking & Accounts",
+    "l2": "Consumer Neobanks & Digital Banking",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": "Investing & Wealth Management > Robo-Advisory & Managed Portfolios",
+    "rationale": "Nexus offered a unified checking and investment account where the full balance earns market returns — core banking is the primary product since it holds and manages deposits. The investment return feature creates strong adjacency with robo-advisory."
+  },
+  {
+    "slug": "nftscoring",
+    "l1": "Crypto & Digital Assets",
+    "l2": "Crypto Exchanges & Trading Platforms",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Crypto & Digital Assets > Web3 Financial Infrastructure & Security",
+    "rationale": "NFTScoring is an NFT exchange for professional traders, consolidating NFT liquidity — a crypto trading venue for digital assets. The analytics/scoring infrastructure element creates adjacency with web3 infrastructure."
+  },
+  {
+    "slug": "noble",
+    "l1": "Financial Infrastructure & Developer Tools",
+    "l2": "Lending & Credit Infrastructure",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Financial Infrastructure & Developer Tools > Identity, KYC/AML & Compliance",
+    "rationale": "Noble provides a modular credit-underwriting and risk decisioning platform sold as infrastructure to companies extending credit — a pure lending infrastructure play without taking credit risk. The creditworthiness assessment function creates proximity to KYC/identity."
+  },
+  {
+    "slug": "nohq",
+    "l1": "Payroll, Benefits & Equity",
+    "l2": "Payroll Processing & Compliance",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": "Payments & Money Movement > Payout & Disbursement Infrastructure",
+    "rationale": "noHQ enables companies to set up legal entities globally and compliantly hire and pay international teams — multi-jurisdiction payroll processing and compliance. The international payment element creates adjacency with payout infrastructure."
+  },
+  {
+    "slug": "nomba",
+    "l1": "Banking & Accounts",
+    "l2": "Business & SMB Neobanks",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Payments & Money Movement > Merchant Acceptance & Payment Processing",
+    "rationale": "Nomba provides banking and payment services to 200k+ businesses in Africa (Nigeria and DRC) — a business-facing neobank with integrated payment processing. The payments component creates meaningful adjacency with merchant acceptance."
+  },
+  {
+    "slug": "nomiku",
+    "l1": "Payments & Money Movement",
+    "l2": "Merchant Acceptance & Payment Processing",
+    "l3": null,
+    "confidence": 0.30,
+    "adjacent": null,
+    "rationale": "Nomiku is a food technology company making sous vide kitchen equipment and meal delivery services — it appears misclassified in the financial services corpus. No meaningful financial services taxonomy assignment applies; forced placement in Payments is a poor fit."
+  },
+  {
+    "slug": "nomod",
+    "l1": "Payments & Money Movement",
+    "l2": "Merchant Acceptance & Payment Processing",
+    "l3": null,
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "Nomod is the UAE's leading small business payments platform processing $500M+ in annualized TPV for 55,000+ merchants — a textbook merchant payment acceptance platform."
+  },
+  {
+    "slug": "notabene",
+    "l1": "Financial Infrastructure & Developer Tools",
+    "l2": "Identity, KYC/AML & Compliance",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Crypto & Digital Assets > Web3 Financial Infrastructure & Security",
+    "rationale": "Notabene is a SaaS compliance platform helping crypto businesses meet FATF Travel Rule requirements, perform counterparty due diligence, and manage transaction risk — KYC/AML compliance infrastructure sold to VASPs. The crypto-native context creates adjacency with web3 infrastructure."
+  },
+  {
+    "slug": "notebook-labs",
+    "l1": "Crypto & Digital Assets",
+    "l2": "Web3 Financial Infrastructure & Security",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Financial Infrastructure & Developer Tools > Identity, KYC/AML & Compliance",
+    "rationale": "Notebook Labs provides zero-knowledge proof-of-humanity and credential aggregation for Web3 identity — developer infrastructure for blockchain applications. The identity verification function creates adjacency with traditional KYC/AML compliance tools."
+  },
+  {
+    "slug": "nova-2",
+    "l1": "Investing & Wealth Management",
+    "l2": "Alternative & Private Market Investing",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Nova provides an investor management platform — digital subscriptions, data rooms, and ongoing communication — specifically for private funds, serving the private market investing infrastructure. There is no meaningful competing classification."
+  },
+  {
+    "slug": "nova-credit",
+    "l1": "Financial Infrastructure & Developer Tools",
+    "l2": "Identity, KYC/AML & Compliance",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": "Financial Infrastructure & Developer Tools > Lending & Credit Infrastructure",
+    "rationale": "Nova Credit is a Consumer Reporting Agency that transforms international and alternative credit data into compliant risk insights for lenders — primarily credit data infrastructure and compliance. The credit-risk analytics function creates adjacency with lending infrastructure."
+  },
+  {
+    "slug": "nsave",
+    "l1": "Banking & Accounts",
+    "l2": "Niche & Demographic-Specific Banking",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "nsave provides USD and EUR accounts abroad for people from countries with high inflation or broken banking systems — a demographic-specific neobank targeting citizens of unstable economies. The use case is near-identical to the diaspora/migrant banking examples in the taxonomy."
+  },
+  {
+    "slug": "nucypher-aka-threshold-network",
+    "l1": "Crypto & Digital Assets",
+    "l2": "Web3 Financial Infrastructure & Security",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "NuCypher/Threshold Network provides decentralized threshold cryptography, proxy re-encryption, and access control infrastructure for blockchain applications — foundational web3 security infrastructure. The taxonomy explicitly lists NuCypher as a DeFi example."
+  },
+  {
+    "slug": "numida",
+    "l1": "Lending & Credit",
+    "l2": "SMB & Trade Finance",
+    "l3": null,
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "Numida provides unsecured working capital loans to African micro businesses with proprietary alternative credit scoring — a perfect fit for SMB & Trade Finance, matching the taxonomy's stated focus on underwriting using business-data signals rather than personal credit history."
+  },
+  {
+    "slug": "obie",
+    "l1": "Insurance",
+    "l2": "Commercial & Specialty Insurance",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Insurance > Consumer & Personal Lines Insurance",
+    "rationale": "Obie focuses on real estate investment property insurance for landlords, property managers, agents, and investors — insurance tied to investment assets rather than personal homes, placing it closer to commercial/specialty. The landlord coverage type exists in a gray zone between personal and commercial lines."
+  },
+  {
+    "slug": "octavewealth",
+    "l1": "Payroll, Benefits & Equity",
+    "l2": "Employee Benefits Administration",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": "Investing & Wealth Management > Robo-Advisory & Managed Portfolios",
+    "rationale": "OctaveWealth provides 401(k) administration for employers — a retirement benefit product distributed through employers as a benefit. The investment management component of the 401k creates adjacency with robo-advisory."
+  },
+  {
+    "slug": "octifi",
+    "l1": "Lending & Credit",
+    "l2": "Consumer Lending & BNPL",
+    "l3": null,
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "OctiFi is a buy now pay later platform for Southeast Asia offering 0% interest loans for consumer purchases — a textbook BNPL product targeting the same segment as Atrato, BharatX, and Wibond in the taxonomy."
+  },
+  {
+    "slug": "oddpool",
+    "l1": "Investing & Wealth Management",
+    "l2": "Prediction Markets & Derivatives",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Oddpool is institutional infrastructure for prediction markets, helping quant funds and trading desks access and analyze prediction market venues — a direct fit for the Prediction Markets & Derivatives segment targeting institutional players."
+  },
+  {
+    "slug": "okcredit",
+    "l1": "Business Finance & Treasury",
+    "l2": "Accounts Payable & Receivable Automation",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": "Financial Infrastructure & Developer Tools > Lending & Credit Infrastructure",
+    "rationale": "OkCredit is a bookkeeping app that helps Indian SMBs track informal credit extended to customers, manage collections, and reconcile accounts — a digital AR ledger and credit tracking tool. The credit management function creates adjacency with lending infrastructure."
+  },
+  {
+    "slug": "onefin",
+    "l1": "Financial Infrastructure & Developer Tools",
+    "l2": "Lending & Credit Infrastructure",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Financial Infrastructure & Developer Tools > Banking-as-a-Service & Embedded Finance",
+    "rationale": "OneFin provides APIs and a lending tech stack enabling NBFCs, banks, and fintechs in India to build and disburse loans — a core lending infrastructure play. The taxonomy explicitly lists OneFin as an example in both Lending Infrastructure and BaaS."
+  },
+  {
+    "slug": "onetext",
+    "l1": "Payments & Money Movement",
+    "l2": "Merchant Acceptance & Payment Processing",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "OneText enables e-commerce brands to process purchases via SMS — a payment acceptance mechanism that drives incremental sales for merchants. The product is fundamentally a checkout/payment layer for direct-to-consumer brands."
+  },
+  {
+    "slug": "ontop",
+    "l1": "Payroll, Benefits & Equity",
+    "l2": "Payroll Processing & Compliance",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Payments & Money Movement > Payout & Disbursement Infrastructure",
+    "rationale": "Ontop enables companies to hire global workers and gives those workers access to a Global Financial Account — a global payroll and contractor payment platform. The global account feature creates adjacency with cross-border payout infrastructure."
+  },
+  {
+    "slug": "onyx-private",
+    "l1": "Banking & Accounts",
+    "l2": "Niche & Demographic-Specific Banking",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Investing & Wealth Management > Robo-Advisory & Managed Portfolios",
+    "rationale": "Onyx Private is a digital private bank targeting affluent young professionals and illiquid entrepreneurs — a demographic-specific banking product differentiated for high earners. The wealth management component creates meaningful adjacency with robo-advisory."
+  },
+  {
+    "slug": "openinvest",
+    "l1": "Investing & Wealth Management",
+    "l2": "Robo-Advisory & Managed Portfolios",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "OpenInvest is a technology-backed SRI asset management platform that constructs low-cost portfolios tailored to investor values while tracking indices — a robo-advisory product with ESG personalization. It is listed as an example in the taxonomy."
+  },
+  {
+    "slug": "opentrade",
+    "l1": "Investing & Wealth Management",
+    "l2": "Retail Brokerage & Self-Directed Trading",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Crypto & Digital Assets > Crypto Exchanges & Trading Platforms",
+    "rationale": "OpenTrade is rebuilding the trading experience for a generation raised on social products and AI — a retail trading/brokerage interface play. The limited description makes the crypto vs. equities scope uncertain, creating genuine adjacency with crypto trading platforms."
+  },
+  {
+    "slug": "orca",
+    "l1": "Banking & Accounts",
+    "l2": "Niche & Demographic-Specific Banking",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": "Banking & Accounts > Consumer Neobanks & Digital Banking",
+    "rationale": "Orca is banking built specifically for Gen Z from the ground up — a demographic-specific neobank targeting a distinct age cohort. The fine line between Gen Z neobank and generic consumer neobank creates meaningful adjacency."
+  },
+  {
+    "slug": "oxygen",
+    "l1": "Banking & Accounts",
+    "l2": "Consumer Neobanks & Digital Banking",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Banking & Accounts > Business & SMB Neobanks",
+    "rationale": "Oxygen is a digital bank in the US offering personal and business banking — primarily consumer-facing with a business tier added. The personal/consumer account is the core product, with business banking as adjacency."
+  },
+  {
+    "slug": "paasa",
+    "l1": "Investing & Wealth Management",
+    "l2": "Retail Brokerage & Self-Directed Trading",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Paasa helps wealthy Indians invest in global equities with streamlined outward remittance and onboarding — a retail brokerage providing cross-border equity market access for Indian HNWIs."
+  },
+  {
+    "slug": "pagaloop",
+    "l1": "Business Finance & Treasury",
+    "l2": "Corporate Spend & Expense Management",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": "Payments & Money Movement > Merchant Acceptance & Payment Processing",
+    "rationale": "Pagaloop lets businesses in LatAm use credit cards to pay vendors (rent, taxes, payroll, suppliers) that don't normally accept cards, extending credit card spend coverage — a corporate spend management tool. The payment routing function creates adjacency with payment processing."
+  },
+  {
+    "slug": "paid",
+    "l1": "Business Finance & Treasury",
+    "l2": "Accounts Payable & Receivable Automation",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Paid is an API for accounts receivable automation — creating invoices, issuing them, accepting payments, and reconciling accounts — a direct fit for the AP/AR Automation segment."
+  },
+  {
+    "slug": "palla",
+    "l1": "Payments & Money Movement",
+    "l2": "Cross-Border Payments & Remittances",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Palla enables instant P2P cross-border payments from the US to other countries, with receivers getting funds in seconds — a consumer remittance product. The taxonomy explicitly lists Palla as an example."
+  },
+  {
+    "slug": "palus-finance",
+    "l1": "Business Finance & Treasury",
+    "l2": "Treasury & Cash Management",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Business Finance & Treasury > Financial Planning & Analysis (FP&A)",
+    "rationale": "Palus Finance is a financial advisor for startups helping with cash storage decisions, runway management, and finance/ops optimization — primarily a treasury and cash management advisory product. FP&A overlaps given the runway modeling and forecasting component."
+  },
+  {
+    "slug": "pana",
+    "l1": "Payments & Money Movement",
+    "l2": "Stablecoin & Alternative Payment Rails",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Payments & Money Movement > Cross-Border Payments & Remittances",
+    "rationale": "Pana is a global bank on chain offering end-to-end cross-border USD accounts integrating fiat and stablecoins for direct-to-bank settlement — a stablecoin payment rail. The taxonomy explicitly lists Pana as an example in Stablecoin & Alternative Payment Rails."
+  },
+  {
+    "slug": "pantore-pay",
+    "l1": "Lending & Credit",
+    "l2": "SMB & Trade Finance",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Pantore Pay provides working capital credit lines to Brazilian restaurants for supply purchases and bill payments — a classic SMB trade finance product targeting a specific vertical (food service)."
+  },
+  {
+    "slug": "paribus",
+    "l1": "Personal Finance & Tax",
+    "l2": "Personal Finance Management & Budgeting",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": null,
+    "rationale": "Paribus (acquired by Capital One) was a price protection and refund-tracking tool helping consumers automatically claim price adjustments on recent purchases — a personal finance optimization tool. The minimal public data reduces confidence but the FinOps/consumer-savings framing points clearly to Personal Finance."
+  },
+  {
+    "slug": "parker",
+    "l1": "Banking & Accounts",
+    "l2": "Business & SMB Neobanks",
+    "l3": null,
+    "confidence": 0.68,
+    "adjacent": "Business Finance & Treasury > Corporate Spend & Expense Management",
+    "rationale": "Parker describes itself as a digital bank — contextually a corporate card/banking product for e-commerce companies. With minimal public description, the best fit is Business & SMB Neobanks with a plausible overlap with corporate spend management."
+  },
+  {
+    "slug": "partna",
+    "l1": "Payments & Money Movement",
+    "l2": "Stablecoin & Alternative Payment Rails",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": "Payments & Money Movement > Cross-Border Payments & Remittances",
+    "rationale": "Partna provides stablecoin-powered payment infrastructure to collect, convert, and settle between Africa and global markets — a stablecoin payment rail for cross-border settlement. The taxonomy explicitly lists Partna as an example."
+  },
+  {
+    "slug": "path",
+    "l1": "Personal Finance & Tax",
+    "l2": "Personal Finance Management & Budgeting",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Personal Finance & Tax > Financial Education & Comparison",
+    "rationale": "Path provides Gen-Z consumers with credit building, savings accounts, financial advisor guidance, and income optimization — a personal finance management product. The financial education/advisory component creates adjacency with the Financial Education segment."
+  },
+  {
+    "slug": "pave-2",
+    "l1": "Payroll, Benefits & Equity",
+    "l2": "Equity & Compensation Management",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Pave allows companies to plan, communicate, and benchmark compensation in real-time with integrations to HRIS, ATS, and cap tables — a compensation management and benchmarking platform listed as an example in the taxonomy."
+  },
+  {
+    "slug": "pay-swifter",
+    "l1": "Payments & Money Movement",
+    "l2": "Merchant Acceptance & Payment Processing",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Pay Swifter is Stripe for Cannabis — a vertical-specific payment processing suite (ACH, APIs) for cannabis dispensaries and marketplaces. The product is a payment acceptance infrastructure identical in function to Stripe, differentiated only by industry specialization."
+  },
+  {
+    "slug": "payable",
+    "l1": "Payroll, Benefits & Equity",
+    "l2": "Payroll Processing & Compliance",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": "Payments & Money Movement > Payout & Disbursement Infrastructure",
+    "rationale": "Payable manages onboarding, payments, and 1099 tax compliance for contract workforces — a contractor payroll and compliance platform. The taxonomy lists Payable as an example in Payroll Processing & Compliance."
+  },
+  {
+    "slug": "paycaddy",
+    "l1": "Financial Infrastructure & Developer Tools",
+    "l2": "Banking-as-a-Service & Embedded Finance",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "PayCaddy provides a BaaS API platform for LatAm companies to open digital wallets, automate payments, and issue debit and prepaid cards — a textbook Banking-as-a-Service product. The taxonomy explicitly lists PayCaddy as an example."
+  },
+  {
+    "slug": "paycrunch",
+    "l1": "Lending & Credit",
+    "l2": "Consumer Lending & BNPL",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "PayCrunch provides a credit card for Indian college students using alternative credit scoring on UPI data — a consumer credit product targeting underserved borrowers without traditional credit history."
+  },
+  {
+    "slug": "payflow",
+    "l1": "Lending & Credit",
+    "l2": "Earned Wage Access & Salary Finance",
+    "l3": null,
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "Payflow lets employees get paid on-demand rather than waiting for monthly payroll, sold as a B2B SaaS benefit to companies in Spain — a direct earned wage access product. The taxonomy description matches exactly."
+  },
+  {
+    "slug": "payfura",
+    "l1": "Crypto & Digital Assets",
+    "l2": "Web3 Financial Infrastructure & Security",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": "Payments & Money Movement > Stablecoin & Alternative Payment Rails",
+    "rationale": "Payfura is a fiat-crypto on/off ramp gateway for web3 applications, enabling user onboarding across geographies with local payment methods — crypto developer infrastructure. The stablecoin payment rail adjacency applies given the fiat settlement function."
+  },
+  {
+    "slug": "payhippo",
+    "l1": "Lending & Credit",
+    "l2": "SMB & Trade Finance",
+    "l3": null,
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "Payhippo provides fast loans to Nigerian SMEs (under 3 hours) with a high repayment rate — a straightforward SMB working capital lender in Africa targeting the same segment as Numida and similar companies in the taxonomy."
+  },
+  {
+    "slug": "paymongo",
+    "l1": "Payments & Money Movement",
+    "l2": "Merchant Acceptance & Payment Processing",
+    "l3": null,
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "PayMongo builds payment APIs and plugins for businesses in the Philippines to accept cards, e-wallets, and OTC payments — a textbook merchant payment processing platform for an emerging market."
+  },
+  {
+    "slug": "paystack",
+    "l1": "Payments & Money Movement",
+    "l2": "Merchant Acceptance & Payment Processing",
+    "l3": null,
+    "confidence": 0.97,
+    "adjacent": null,
+    "rationale": "Paystack is modern payment infrastructure for Africa enabling businesses to accept credit card, debit card, bank transfer, and mobile money payments — one of the most canonical merchant payment processors in the corpus, acquired by Stripe."
+  },
+  {
+    "slug": "paytango",
+    "l1": "Business Finance & Treasury",
+    "l2": "Accounts Payable & Receivable Automation",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "PayTango is a simple, modern invoicing tool for businesses — a lightweight AR automation product that creates and sends PDF invoices. The invoicing function places it firmly in AP/AR Automation."
+  },
+  {
+    "slug": "payze",
+    "l1": "Payments & Money Movement",
+    "l2": "Merchant Acceptance & Payment Processing",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "PAYZE is Stripe for former Soviet Union countries, enabling businesses to accept global payments through a single integration — a merchant payment gateway for an underserved regional market."
+  },
+  {
+    "slug": "peg",
+    "l1": "Crypto & Digital Assets",
+    "l2": "Wallets & Self-Custody",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": "Payments & Money Movement > Stablecoin & Alternative Payment Rails",
+    "rationale": "Peg is a self-custodial stablecoin wallet enabling P2P payments to any email or phone globally — it was the first self-custodial stablecoin-focused wallet. The non-custodial architecture and wallet-first design place it in Wallets & Self-Custody despite the payments use case."
+  },
+  {
+    "slug": "pesto",
+    "l1": "Lending & Credit",
+    "l2": "Consumer Lending & BNPL",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "Pesto is a credit card startup taking on pawn shops — likely an asset-backed credit card using jewelry/valuables as collateral for consumers without traditional credit access. The consumer credit card model places it in Consumer Lending."
+  },
+  {
+    "slug": "pideaky",
+    "l1": "Business Finance & Treasury",
+    "l2": "Accounts Payable & Receivable Automation",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": "Lending & Credit > SMB & Trade Finance",
+    "rationale": "Pideaky uses AI collection agents to remind, collect, and negotiate bills on behalf of Mexican SMBs — an AR automation/collections tool for cash-flow management. The cash-flow acceleration element creates adjacency with SMB trade finance."
+  },
+  {
+    "slug": "pigeon-2",
+    "l1": "Lending & Credit",
+    "l2": "Consumer Lending & BNPL",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Pigeon facilitates the creation and management of loans between friends, family, and trusted individuals — a peer-to-peer personal lending platform. The underlying product is a consumer loan, placing it in Consumer Lending despite the relationship-based distribution."
+  }
+]

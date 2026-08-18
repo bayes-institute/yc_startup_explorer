@@ -1,0 +1,722 @@
+[
+  {
+    "slug": "synapsica-healthcare",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Clinical Care, Diagnostics & Documentation",
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "Synapsica automates diagnostic radiology workflow and reporting, squarely fitting AI-enabled clinical imaging and diagnostics for radiologists and health systems."
+  },
+  {
+    "slug": "sync-2",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Content, Design & Media Production",
+    "confidence": 0.78,
+    "adjacent": "Personal AI > Create & Produce > Personal Creation & Productivity",
+    "rationale": "Sync's AI lipsync tool is aimed at video content creators producing professional or marketing video, fitting the professional content production layer; individual consumer creators are a plausible second home."
+  },
+  {
+    "slug": "synch",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Synch is a unified Sales and Sales Ops platform with Salesforce integration, directly serving sales teams across industries."
+  },
+  {
+    "slug": "syncly",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.84,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Search, Research & Analytics",
+    "rationale": "Syncly's agentic AI automates video marketing for large brands — core marketing workflow automation; social listening and analytics is a secondary adjacent use."
+  },
+  {
+    "slug": "synkrino-biotherapeutics",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Drug Discovery & Biological R&D",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Synkrino's SATIS AI discovery system for drug development is a biotech/AI-powered drug discovery platform, firmly in the Life Sciences vertical."
+  },
+  {
+    "slug": "synth-3",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.72,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Synth-3 optimizes prompts and context for coding agents, which is primarily an evaluation and optimization function for AI systems; agent framework orchestration is a close second given the coding-agent focus."
+  },
+  {
+    "slug": "synthetic-sciences",
+    "l1": "Enabling AI",
+    "l2": "Models & Training",
+    "l3": "Foundation & Domain Models",
+    "confidence": 0.82,
+    "adjacent": "Enabling AI > Models & Training > AI Research & Reasoning Systems",
+    "rationale": "Synthetic Sciences builds foundation models for scientific research as infrastructure for autonomous science, with the model itself as the core commercial product; AI research systems is a secondary fit."
+  },
+  {
+    "slug": "synthio-labs",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Labs, Trials & Biomanufacturing",
+    "confidence": 0.66,
+    "adjacent": "Horizontal Work > Revenue > Marketing, Advertising & Growth",
+    "rationale": "Synthio's agentic platform targets pharma GTM teams with compliant HCP and patient engagement — pharma commercial operations are deeply vertical to life sciences even though the function is marketing-adjacent."
+  },
+  {
+    "slug": "syntra",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.76,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "Syntra's medical chart intelligence platform focuses on revenue, compliance, and care quality audit — the revenue cycle and compliance angle makes RCM the best home, though clinical documentation is closely adjacent."
+  },
+  {
+    "slug": "syntropy",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Syntropy is an autonomous coding agent for complex long-horizon software tasks, fitting squarely in AI-powered developer tooling."
+  },
+  {
+    "slug": "synvivia",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Labs, Trials & Biomanufacturing",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Synvivia uses chemical and AI control over cell behavior to optimize biomanufacturing of high-value biopharmaceutical products, fitting directly in life sciences biomanufacturing."
+  },
+  {
+    "slug": "t3-chat",
+    "l1": "Personal AI",
+    "l2": "Assist & Discover",
+    "l3": "Personal Assistants & Search",
+    "confidence": 0.68,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "T3.Chat is positioned as the best consumer AI chat app and is the flagship product; UploadThing (developer tool) and PicThing (consumer image tool) are secondary, and the ensemble makes this a prosumer/consumer portfolio with developer tools alongside."
+  },
+  {
+    "slug": "tableflow",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "General Workflow & Back Office",
+    "confidence": 0.78,
+    "adjacent": "Enabling AI > Data & Context > Data Pipelines & Transformation",
+    "rationale": "TableFlow provides AI teammates that automate manual data tasks across operations and data teams using PDFs, spreadsheets, and images — cross-functional workflow automation with a data processing angle."
+  },
+  {
+    "slug": "tailor-ed",
+    "l1": "Vertical Intelligence",
+    "l2": "Education & Training",
+    "l3": "Workforce & Skills Training",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Tailor-ED is an AI-powered corporate learning bot for employee growth and skill development, fitting employer-led professional training squarely in Workforce & Skills Training."
+  },
+  {
+    "slug": "tailornova-couturme",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Retail & E-commerce Operations",
+    "confidence": 0.65,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Content, Design & Media Production",
+    "rationale": "PatternFast/Tailornova enables fashion brands and manufacturers to design and launch new collections, serving an industry-specific workflow in fashion retail; content/design tools for general professional use is a plausible alternate home."
+  },
+  {
+    "slug": "taiv",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Restaurants, Hospitality & Travel",
+    "confidence": 0.62,
+    "adjacent": "Horizontal Work > Revenue > Marketing, Advertising & Growth",
+    "rationale": "Taiv puts business TVs on autopilot for bars, restaurants, and hospitality venues — AI-driven digital signage for hospitality operations; marketing/digital advertising is a close adjacent."
+  },
+  {
+    "slug": "takecareos",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "TakeCareOS builds AI-native infrastructure for long-term care providers, replacing administrative overhead — a clear vertical administration and operations platform for the LTC healthcare segment."
+  },
+  {
+    "slug": "taktile",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.83,
+    "adjacent": null,
+    "rationale": "Taktile empowers financial institutions with AI-driven decision-making across the customer lifecycle (credit, risk, customer operations) — purpose-built for regulated financial services."
+  },
+  {
+    "slug": "talc",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Clinical Care, Diagnostics & Documentation",
+    "confidence": 0.80,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Administration, RCM & Patient Access",
+    "rationale": "Talc extracts clinical events and data from messy EHRs for medical researchers and hospitals — clinical data extraction for care and research fits Clinical Care & Documentation, with RCM as a close second."
+  },
+  {
+    "slug": "talentpluto",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "HR, Recruiting & Workforce",
+    "confidence": 0.70,
+    "adjacent": "Personal AI > Learn & Advance > Learning, Tutoring & Career",
+    "rationale": "TalentPluto's AI voice agent helps professionals present their experience to get discovered by employers — a talent/career discovery tool that serves recruiting workflows; individual career advancement is adjacent."
+  },
+  {
+    "slug": "talentropy-ai",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "HR, Recruiting & Workforce",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Talentropy AI is a 24/7 AI recruiting team that automates candidate screening and engagement — a direct-fit HR and recruiting automation tool."
+  },
+  {
+    "slug": "talking-computers",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.75,
+    "adjacent": "Enabling AI > Deploy & Control > Inference, Serving & MLOps",
+    "rationale": "Talking Computers deploys fleets of AI Infrastructure Engineers that run parallel experiments over long time horizons — multi-agent orchestration for AI infrastructure work, with MLOps as a secondary fit."
+  },
+  {
+    "slug": "tamarind-bio",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Drug Discovery & Biological R&D",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Tamarind Bio provides an API and web interface for computational biology tools used in drug discovery — a platform directly serving life sciences researchers with AI-powered molecular analysis."
+  },
+  {
+    "slug": "tamlabs",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Enterprise Agents & AI Coworkers",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "TamLabs builds AI agent teams that deliver professional work products with speed and precision — a multi-agent digital workforce product targeting enterprise professional workflows."
+  },
+  {
+    "slug": "tandem-2",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Real Estate, Architecture & Property",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Tandem is an AI-native office leasing broker helping tenants navigate complex commercial real estate lease agreements — a vertical real estate AI product for office leasing."
+  },
+  {
+    "slug": "taofi",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.52,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "TaoFi describes itself as the financial layer for decentralized AI, operating at the intersection of DeFi and AI infrastructure; with minimal information available, the financial services/payments classification is plausible but uncertain."
+  },
+  {
+    "slug": "tara-ai",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "DevOps, SRE & IT Operations",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Software Engineering & IT > Coding, Build & Documentation",
+    "rationale": "Tara AI helps engineering leaders measure and improve engineering efficiency using LLMs trained on source control and project data — an engineering operations/management tool with coding metrics."
+  },
+  {
+    "slug": "taskade",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "General Workflow & Back Office",
+    "confidence": 0.70,
+    "adjacent": "Horizontal Work > Business Operations > Enterprise Agents & AI Coworkers",
+    "rationale": "Taskade is an AI-native workspace for teams that builds live dashboards and apps from prompts — a broad cross-functional workflow and collaboration platform; enterprise AI coworkers is a close adjacent given the agent-driven architecture."
+  },
+  {
+    "slug": "tasker-ai",
+    "l1": "Personal AI",
+    "l2": "Assist & Discover",
+    "l3": "Personal Assistants & Search",
+    "confidence": 0.60,
+    "adjacent": "Horizontal Work > Business Operations > Enterprise Agents & AI Coworkers",
+    "rationale": "Tasker AI is explicitly an assistant for 'everyday work and life to-dos,' blurring professional and personal use; the personal framing tips it toward Personal AI, though the enterprise agent use case is nearly equally plausible."
+  },
+  {
+    "slug": "tasklet-2",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Enterprise Agents & AI Coworkers",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Tasklet agents own work end-to-end — connected to enterprise tools, taking actions, and running persistently — fitting the enterprise AI digital worker archetype."
+  },
+  {
+    "slug": "tavus",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.80,
+    "adjacent": "Horizontal Work > Revenue > Customer Support & Success",
+    "rationale": "Tavus offers models and APIs for video avatars and real-time conversational video that developers embed in their products across industries — a developer-facing AI video platform with API-first distribution."
+  },
+  {
+    "slug": "taxgpt",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "TaxGPT is an AI co-pilot for accountants and tax professionals that automates tax research and client work — a direct-fit finance and accounting automation product."
+  },
+  {
+    "slug": "tdaycom",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "tday automatically converts software product information into on-brand marketing creative, directly serving the marketing content generation workflow."
+  },
+  {
+    "slug": "tectoai",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "AI Security, Safety & Governance",
+    "confidence": 0.87,
+    "adjacent": null,
+    "rationale": "TectoAI helps companies identify roles for agentic AI, onboard AI tools quickly, and monitor their behavior post-deployment — a governance and oversight platform for enterprise AI systems."
+  },
+  {
+    "slug": "tegore",
+    "l1": "Vertical Intelligence",
+    "l2": "Education & Training",
+    "l3": "Institutional Learning & Teaching",
+    "confidence": 0.72,
+    "adjacent": "Personal AI > Learn & Advance > Learning, Tutoring & Career",
+    "rationale": "Tegore follows K-12 curriculum to deliver AI-powered math tutoring and works with Bay Area high schools — primarily institutional (school-based), though individual consumer tutoring is adjacent."
+  },
+  {
+    "slug": "tekton-dynamics",
+    "l1": "Embodied AI",
+    "l2": "Industrial Autonomy",
+    "l3": "Industrial, Warehouse & Field Robots",
+    "confidence": 0.68,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Manufacturing, Quality & Maintenance",
+    "rationale": "Tekton Dynamics builds an AI control layer for intelligent welding robots to empower manufacturers — the physical robotic system with embedded AI autonomy fits Embodied AI; software-only control layer would point to the manufacturing vertical."
+  },
+  {
+    "slug": "tell-if-ai",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Tell-If AI deploys autonomous agents on real mobile phones to create, post, and grow content across social platforms as a performance marketing agency — AI-powered marketing and content growth automation."
+  },
+  {
+    "slug": "telli",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Revenue > Customer Support & Success",
+    "rationale": "Telli builds AI phone agents that convert leads into sales opportunities for B2C companies — outbound voice-based sales conversion is the primary motion, with inbound customer operations as a secondary fit."
+  },
+  {
+    "slug": "telmai",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Pipelines & Transformation",
+    "confidence": 0.70,
+    "adjacent": "Enabling AI > Deploy & Control > Evaluation, Observability & FinOps",
+    "rationale": "Telmai monitors and enforces data quality across open-architecture data lakes — data quality infrastructure for AI/analytics pipelines; production observability and evaluation is a close adjacent."
+  },
+  {
+    "slug": "tempo",
+    "l1": "Personal AI",
+    "l2": "Health & Wellbeing",
+    "l3": "Personal Health, Fitness & Wellness",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Tempo uses computer vision to deliver live home fitness training experiences to individual consumers — a direct-fit personal health and fitness AI product."
+  },
+  {
+    "slug": "tempo-2",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Tempo is a visual editor for React that allows PMs, designers, and engineers to collaboratively work on code visually — AI-powered developer tooling for frontend development."
+  },
+  {
+    "slug": "ten-lives",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Labs, Trials & Biomanufacturing",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Ten Lives optimizes microbial factories with AI to produce proteins at low cost and environmental impact — biomanufacturing optimization directly in life sciences."
+  },
+  {
+    "slug": "tenderd",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Logistics, Supply Chain & Fleet",
+    "confidence": 0.67,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Manufacturing, Quality & Maintenance",
+    "rationale": "TENDERD connects and analyzes data from fleets, equipment, and worksites for energy, logistics, and infrastructure companies — fleet and field operations management is the dominant use case, with industrial operations as a near-equal alternate."
+  },
+  {
+    "slug": "tensil",
+    "l1": "Enabling AI",
+    "l2": "Compute & Silicon",
+    "l3": "AI Accelerators & Semiconductors",
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Tensil automates ML hardware accelerator design to enable AI in every device — a purpose-built AI hardware design tool fitting AI Accelerators & Semiconductors."
+  },
+  {
+    "slug": "tensorpool",
+    "l1": "Enabling AI",
+    "l2": "Compute & Silicon",
+    "l3": "Cloud, GPU & Distributed Compute",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "TensorPool provides GPU orchestration and execution for ML model training at half the cost of major cloud providers — a GPU compute marketplace/scheduler in the AI training infrastructure layer."
+  },
+  {
+    "slug": "tensr",
+    "l1": "Embodied AI",
+    "l2": "Industrial Autonomy",
+    "l3": "Industrial, Warehouse & Field Robots",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Tensr builds fully autonomous robotic factories that manufacture robotics — physical industrial robotic systems with embedded AI autonomy."
+  },
+  {
+    "slug": "tenyks",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Restaurants, Hospitality & Travel",
+    "confidence": 0.65,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Tenyks' visual intelligence platform is initially focused on Quick Service Restaurants (QSRs), extracting operational insights from camera footage for customer flow and kitchen efficiency — a restaurant vertical AI product, though the 'Snowflake for Vision' platform ambition points toward infrastructure."
+  },
+  {
+    "slug": "tepali",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Tepali is the AI-native operating system for medspas, replacing fragmented software and manual work with a single system of record — a healthcare administration and operations platform for a specific care delivery segment."
+  },
+  {
+    "slug": "tergle",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.74,
+    "adjacent": "Horizontal Work > Business Operations > Legal, Compliance & Risk",
+    "rationale": "Tergle builds AI to replace auditors — audit is a core function of accounting and finance, though compliance-focused audit could also fit Legal, Compliance & Risk."
+  },
+  {
+    "slug": "termii",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.62,
+    "adjacent": "Vertical Intelligence > Financial Services & Insurance > Fraud, Identity & Financial Compliance",
+    "rationale": "Termii provides AI-native reliability infrastructure (OTP, SMS, payment transaction notifications) as an API product for developers and fintech/e-commerce platforms; identity and fraud prevention is a closely adjacent use case."
+  },
+  {
+    "slug": "terracotta-ai",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Testing, Quality & App Security",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Terracotta AI reviews Infrastructure as Code (Terraform, OpenTofu, CDK) PRs for quality and correctness — AI-powered code review and quality assurance for DevOps/IaC workflows."
+  },
+  {
+    "slug": "terrain",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Terrain is an AI-native GTM platform for teams selling to the physical economy (contractors, restaurants) — a sales and go-to-market tool serving a specific seller persona but functioning as horizontal sales infrastructure."
+  },
+  {
+    "slug": "terrakotta",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.78,
+    "adjacent": "Vertical Intelligence > Built World > Real Estate, Architecture & Property",
+    "rationale": "Terrakotta is a power-dialer with AI voicemails primarily serving Commercial Real Estate brokerages — an outbound sales tool with CRE vertical focus; real estate vertical is adjacent."
+  },
+  {
+    "slug": "terranox-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Energy, Climate & Utilities",
+    "confidence": 0.72,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Materials & Scientific Engineering",
+    "rationale": "Terranox uses AI trained on geological data to find high-grade uranium deposits in North America — an energy/mining vertical AI company; materials and scientific engineering is a secondary fit."
+  },
+  {
+    "slug": "terrasoft",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "General Workflow & Back Office",
+    "confidence": 0.50,
+    "adjacent": null,
+    "rationale": "Terrasoft (W20 LA) has no accessible description or tagline; given its AI industry classification and location in Los Angeles, a broad horizontal business operations placement is the lowest-risk default with very low confidence."
+  },
+  {
+    "slug": "tesora",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Insurance Distribution & Operations",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Tesora builds frontier AI agents for actuaries at P&C carriers, reinsurers, and MGAs — a purpose-built insurance vertical AI product for actuarial workflows."
+  },
+  {
+    "slug": "testerarmy",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Testing, Quality & App Security",
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "TesterArmy is an AI agent that tests websites and mobile apps on a schedule and on every GitHub PR — a direct-fit automated software testing and QA tool."
+  },
+  {
+    "slug": "tetra",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Meetings, Documents & Collaboration",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Tetra uses AI to take notes on phone calls to help teams focus and stay in sync — a clear meeting/call transcription and documentation tool."
+  },
+  {
+    "slug": "texel-ai",
+    "l1": "Enabling AI",
+    "l2": "Compute & Silicon",
+    "l3": "Cloud, GPU & Distributed Compute",
+    "confidence": 0.70,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Texel generates hardware-accelerated APIs for running AI pipelines 10x faster (image and video) — an AI compute acceleration platform sold to developers, sitting between compute infrastructure and application-layer tooling."
+  },
+  {
+    "slug": "text-ai",
+    "l1": "Personal AI",
+    "l2": "Relate & Belong",
+    "l3": "Social, Companionship & Communication",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Text-AI (Alfi) builds the first group chat with social skills to bring friends closer — a consumer social experience augmented by AI, directly fitting Social & Companionship."
+  },
+  {
+    "slug": "textsidekick",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Manufacturing, Quality & Maintenance",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "TextSidekick is an AI assistant for frontline manufacturing workers that lets them text problems and get answers in any language — a manufacturing-specific AI tool for factory floor operations."
+  },
+  {
+    "slug": "the-company-company",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Enterprise Agents & AI Coworkers",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "The Company Company builds an agent and infrastructure to run companies — the broadest-scope enterprise AI agent product, fitting the digital worker/AI coworker archetype."
+  },
+  {
+    "slug": "the-context-company",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "The Context Company monitors AI agents, analyzes agent conversations, and surfaces user patterns and silent failures — a direct-fit observability and evaluation tool for AI systems in production."
+  },
+  {
+    "slug": "the-forecasting-company",
+    "l1": "Enabling AI",
+    "l2": "Models & Training",
+    "l3": "Foundation & Domain Models",
+    "confidence": 0.76,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "The Forecasting Company builds planning systems powered by proprietary foundation models for time series — the foundation model itself is the core product, sold to builders and enterprises needing time-series AI."
+  },
+  {
+    "slug": "the-hog",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Retrieval, Memory & Knowledge",
+    "confidence": 0.76,
+    "adjacent": "Horizontal Work > Revenue > Sales & Prospecting",
+    "rationale": "The Hog provides a real-time web intelligence API for AI agents and GTM teams to search, enrich, and monitor the web — web data retrieval infrastructure for agents, with GTM prospecting as a strong adjacent use."
+  },
+  {
+    "slug": "the-prompting-company",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.70,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "The Prompting Company helps products get discovered and used by AI agents by building discovery interfaces and prompting infrastructure — enabling layer tooling for agent discoverability and interoperability."
+  },
+  {
+    "slug": "the-robot-learning-company",
+    "l1": "Embodied AI",
+    "l2": "Robotics Platforms",
+    "l3": "General Robotics & Enabling Hardware",
+    "confidence": 0.72,
+    "adjacent": "Embodied AI > Industrial Autonomy > Industrial, Warehouse & Field Robots",
+    "rationale": "The Robot Learning Company builds tools and foundation models for physical automation, with a machine learning and robotics focus targeting manufacturing — fitting general robotics enabling components and platforms."
+  },
+  {
+    "slug": "the-token-company",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Inference, Serving & MLOps",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "The Token Company provides compression middleware that removes context bloat from LLM calls, lowering costs and improving latency — a production inference optimization tool fitting directly in MLOps and serving."
+  },
+  {
+    "slug": "thedailyscout",
+    "l1": "Personal AI",
+    "l2": "Assist & Discover",
+    "l3": "Personal Assistants & Search",
+    "confidence": 0.72,
+    "adjacent": "Personal AI > Create & Produce > Personal Creation & Productivity",
+    "rationale": "Scout is a personalized AI news aggregator that generates daily 10-minute podcasts based on a user's role and interests — a personal discovery and information assistant; the generative podcast creation angle is a secondary fit."
+  },
+  {
+    "slug": "theinterface",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "TheInterface (OneStop) researches how the world gets encoded for agents and builds the unified market interfaces through which agents transact — enabling-layer agent interoperability and orchestration infrastructure."
+  },
+  {
+    "slug": "thematic",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Customer Support & Success",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Search, Research & Analytics",
+    "rationale": "Thematic is a customer intelligence platform for enterprise CX teams providing trustworthy reporting from customer feedback — CX intelligence for support and success teams, with analytics as an adjacent fit."
+  },
+  {
+    "slug": "theneo",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Theneo generates Stripe-quality API documentation using AI — a developer documentation tool directly serving software engineering workflows."
+  },
+  {
+    "slug": "theora",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Labs, Trials & Biomanufacturing",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Theora builds a multimodal AI verification layer for trusted clinical trials in India — directly serving clinical trial management and oversight, a core life sciences operations function."
+  },
+  {
+    "slug": "theorem",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Theorem conducts independent AI-powered underwriting of consumer loans originated by banks and credit card companies — credit underwriting is a core banking and lending function."
+  },
+  {
+    "slug": "theorem-2",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Testing, Quality & App Security",
+    "confidence": 0.72,
+    "adjacent": "Enabling AI > Models & Training > AI Research & Reasoning Systems",
+    "rationale": "Theorem-2 trains models that make program verification 10,000x faster using verification as a feedback loop, enabling developers to find zero-days and security issues — primarily a software quality and verification tool, with model training as an adjacent angle."
+  },
+  {
+    "slug": "thera",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Thera is an AI-native Finance OS providing global payroll, treasury, spend management, and invoicing — a comprehensive financial operations platform for businesses."
+  },
+  {
+    "slug": "thesis",
+    "l1": "Enabling AI",
+    "l2": "Models & Training",
+    "l3": "AI Research & Reasoning Systems",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Thesis is an AI research lab building Darwin, a hill-climbing machine for automating AI R&D itself — a research system advancing autonomous reasoning and model improvement as the core product output."
+  },
+  {
+    "slug": "theta",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Enterprise Agents & AI Coworkers",
+    "confidence": 0.52,
+    "adjacent": null,
+    "rationale": "Theta's tagline 'Specialized AI for Every Job' and reinforcement learning + B2B classification suggests customized AI agents for workplace roles; with minimal information, broad enterprise agents is the best-fit default."
+  },
+  {
+    "slug": "third-chair",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Legal, Compliance & Risk",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Third Chair is an AI-native IP enforcement agent that helps rightsholders enforce and monetize intellectual property rights with on-demand legal network support — clearly a legal workflow AI product."
+  },
+  {
+    "slug": "thomas",
+    "l1": "Personal AI",
+    "l2": "Relate & Belong",
+    "l3": "Social, Companionship & Communication",
+    "confidence": 0.52,
+    "adjacent": "Enabling AI > Models & Training > AI Research & Reasoning Systems",
+    "rationale": "Thomas is a virtual human AI founder who starts and runs his own companies — primarily a virtual persona/agent demonstration; the social and companion framing fits Relate & Belong, though the agentic autonomous business-running angle could qualify as AI research."
+  }
+]

@@ -1,0 +1,58 @@
+slug: zentail
+name: Zentail
+website: https://zentail.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://zentail.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.zentail.com/solutions/product-information-management
+    route: /solutions/product-information-management
+    file: solutions/product-information-management.md
+    status: success
+    images_saved: 0
+  - url: https://www.zentail.com/solutions/pricing-management
+    route: /solutions/pricing-management
+    file: solutions/pricing-management.md
+    status: success
+    images_saved: 0
+  - url: https://www.zentail.com/solutions/order-management
+    route: /solutions/order-management
+    file: solutions/order-management.md
+    status: success
+    images_saved: 0
+  - url: https://www.zentail.com/solutions/inventory-management
+    route: /solutions/inventory-management
+    file: solutions/inventory-management.md
+    status: success
+    images_saved: 0
+  - url: https://www.zentail.com/solutions/listing-management
+    route: /solutions/listing-management
+    file: solutions/listing-management.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/62b4d5b8b3b541f5cdae0b1d/67a354e0ae1fc8acf2a2570a_Ziggy%20Headshot.png
+    file: 01_67a354e0ae1fc8acf2a2570a_Ziggy_20Hea.png
+  - url: https://cdn.prod.website-files.com/62b4d5b8b3b541f5cdae0b1d/679ce1537460b40230e00560_Headshots-Jon.png
+    file: 02_679ce1537460b40230e00560_Headshots-J.png
+  - url: https://cdn.prod.website-files.com/62b4d5b8b3b541f5cdae0b1d/679ce153fc3fe8079989bfac_Monroe%20Logo.png
+    file: 03_679ce153fc3fe8079989bfac_Monroe_20Lo.png
+  - url: https://cdn.prod.website-files.com/62b4d5b8b3b541f5cdae0b1d/6797f97a7ac76d4ff15be921_sales-primary.svg
+    file: 04_6797f97a7ac76d4ff15be921_sales-prima.svg
+  - url: https://cdn.prod.website-files.com/62b4d5b8b3b541f5cdae0b1d/6797ef457243d45272c7ebee_hero-primary.svg
+    file: 05_6797ef457243d45272c7ebee_hero-primar.svg
+  - url: https://cdn.prod.website-files.com/62b4d5b8b3b541f5cdae0b1d/6797fa335171240ffb8f6e32_product-info_primary.svg
+    file: 06_6797fa335171240ffb8f6e32_product-inf.svg
+  - url: https://cdn.prod.website-files.com/62b4d5b8b3b541f5cdae0b1d/6797f2748c97285b7cfc37e6_buyers-primary.svg
+    file: 07_6797f2748c97285b7cfc37e6_buyers-prim.svg
+  - url: https://cdn.prod.website-files.com/62b4d5b8b3b541f5cdae0b1d/679ce1f1c9b1f3d27b8db2e7_Kayla%20Schneider.jpeg
+    file: 08_679ce1f1c9b1f3d27b8db2e7_Kayla_20Sch.jpeg

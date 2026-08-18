@@ -1,0 +1,23 @@
+slug: rescript
+name: Rescript
+website: https://rescript.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 2
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://rescript.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://rescript.ai/product
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://rescript.ai/product\", "
+  - url: https://rescript.ai/company
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://rescript.ai/company\", "
+images: []

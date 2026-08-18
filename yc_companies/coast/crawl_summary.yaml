@@ -1,0 +1,62 @@
+slug: coast
+name: Coast
+website: https://trycoast.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://trycoast.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.trycoast.com/solutions/solutions-engineering
+    route: /solutions/solutions-engineering
+    file: solutions/solutions-engineering.md
+    status: success
+    images_saved: 0
+  - url: https://www.trycoast.com/solutions/sales
+    route: /solutions/sales
+    file: solutions/sales.md
+    status: success
+    images_saved: 0
+  - url: https://www.trycoast.com/solutions/marketing
+    route: /solutions/marketing
+    file: solutions/marketing.md
+    status: success
+    images_saved: 0
+  - url: https://www.trycoast.com/blog/merge-scaled-solutions-engineering-with-coast
+    route: /blog/merge-scaled-solutions-engineering-with-coast
+    file: blog/merge-scaled-solutions-engineering-with-coast.md
+    status: success
+    images_saved: 0
+  - url: https://www.trycoast.com/enterprise
+    route: /enterprise
+    file: enterprise.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://cdn.prod.website-files.com/6828db78292840b5a7f1329b/685c2a31b8b160931a775d52_analyitics%20and%20insights.webp
+    file: 01_685c2a31b8b160931a775d52_analyitics_.webp
+  - url: >-
+      https://cdn.prod.website-files.com/6828db78292840b5a7f1329b/685c29e8cd785f1045ca655a_e579fb7cea7d478c512e3f896f940614_mock%20sandbox%20and%20production%20environments.webp
+    file: 02_685c29e8cd785f1045ca655a_e579fb7cea7.webp
+  - url: >-
+      https://cdn.prod.website-files.com/6828db78292840b5a7f1329b/685c2a678eaa0875ff24e426_fully%20customizable%20template%20builder.webp
+    file: 03_685c2a678eaa0875ff24e426_fully_20cus.webp
+  - url: >-
+      https://cdn.prod.website-files.com/6828db78292840b5a7f1329b/685c2987ae4696d62cb10033_personalized%20demo%20links.webp
+    file: 04_685c2987ae4696d62cb10033_personalize.webp
+  - url: https://cdn.prod.website-files.com/6828db78292840b5a7f1329b/68421a2ff9f3cdcdbf227305_Frontend.png
+    file: 05_68421a2ff9f3cdcdbf227305_Frontend.png
+  - url: https://cdn.prod.website-files.com/6828db78292840b5a7f1329b/683e5e7abe6a015749da3edb_API%20Execution.svg
+    file: 06_683e5e7abe6a015749da3edb_API_20Execu.svg
+  - url: https://cdn.prod.website-files.com/6828db78292840b5a7f1329b/683e5e7ad12ec85cb367bc17_Workflow.svg
+    file: 07_683e5e7ad12ec85cb367bc17_Workflow.svg
+  - url: https://cdn.prod.website-files.com/6828db78292840b5a7f1329b/6840e25faa194a42332043d6_Data.svg
+    file: 08_6840e25faa194a42332043d6_Data.svg

@@ -1,0 +1,59 @@
+slug: ember-robotics
+name: Ember Robotics
+website: https://www.emberrobotics.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.emberrobotics.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 5
+  - url: https://www.emberrobotics.com/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 2
+  - url: https://sandbox.emberrobotics.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.emberrobotics.com/trial
+    route: /trial
+    file: trial.md
+    status: success
+    images_saved: 1
+  - url: https://sandbox.emberrobotics.com/fleet
+    route: /fleet
+    file: fleet.md
+    status: success
+    images_saved: 0
+  - url: https://sandbox.emberrobotics.com/schedule
+    route: /schedule
+    file: schedule.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.emberrobotics.com/logo_assets/EmberRoboticsTextAndLogoOrangeOnTransparent.png
+    file: 01_EmberRoboticsTextAndLogoOrangeOnTran.png
+  - url: https://www.emberrobotics.com/logo_assets/EmberRoboticsTextAndLogoOrangeOnTransparent.png
+    file: 02_EmberRoboticsTextAndLogoOrangeOnTran.png
+  - url: https://www.emberrobotics.com/yc_logo_assets/Backed%20By%20badges/PNG/White.png
+    file: 03_White.png
+  - url: https://www.emberrobotics.com/logo_assets/EmberRoboticsLogoOrange.png
+    file: 04_EmberRoboticsLogoOrange.png
+  - url: >-
+      https://www.emberrobotics.com/nvidia_inception_logo_assets/for-screen/nvidia-inception-program-badge-rgb-for-screen.png
+    file: 05_nvidia-inception-program-badge-rgb-f.png
+  - url: https://www.emberrobotics.com/logo_assets/EmberRoboticsTextAndLogoOrangeOnTransparent.png
+    file: 06_EmberRoboticsTextAndLogoOrangeOnTran.png
+  - url: https://www.emberrobotics.com/logo_assets/EmberRoboticsTextAndLogoOrangeOnTransparent.png
+    file: 07_EmberRoboticsTextAndLogoOrangeOnTran.png
+  - url: https://www.emberrobotics.com/logo_assets/EmberRoboticsTextAndLogoOrangeOnTransparent.png
+    file: 08_EmberRoboticsTextAndLogoOrangeOnTran.png

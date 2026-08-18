@@ -1,0 +1,59 @@
+slug: telli
+name: telli
+website: https://telli.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://telli.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.telli.com/use-case/customer-engagement
+    route: /use-case/customer-engagement
+    file: use-case/customer-engagement.md
+    status: success
+    images_saved: 0
+  - url: https://www.telli.com/de/use-case/customer-engagement
+    route: /de/use-case/customer-engagement
+    file: de/use-case/customer-engagement.md
+    status: success
+    images_saved: 0
+  - url: https://www.telli.com/use-case/reactivation
+    route: /use-case/reactivation
+    file: use-case/reactivation.md
+    status: success
+    images_saved: 0
+  - url: https://www.telli.com/use-case/payment-reminders
+    route: /use-case/payment-reminders
+    file: use-case/payment-reminders.md
+    status: success
+    images_saved: 0
+  - url: https://www.telli.com/use-case/lead-qualification
+    route: /use-case/lead-qualification
+    file: use-case/lead-qualification.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://cdn.prod.website-files.com/6979afcc2dfc96bf89143e23/6a478d9f692f40f7c9ebae0b_0cf57b1c22eea68ce1266b0145c930fa_image%20%2821%29.png
+    file: 01_6a478d9f692f40f7c9ebae0b_0cf57b1c22e.png
+  - url: https://cdn.prod.website-files.com/6979afcc2dfc96bf89143e23/6a54d93636e990a2e2354713_vaillant%20(1).webp
+    file: 02_6a54d93636e990a2e2354713_vaillant_20.webp
+  - url: https://cdn.prod.website-files.com/6979afcc2dfc96bf89143e23/698494e4fec6c99f3d946b87_homeday.webp
+    file: 03_698494e4fec6c99f3d946b87_homeday.webp
+  - url: https://cdn.prod.website-files.com/6979afcc2dfc96bf89143e23/6979d6fce3b976f5bd738ad9_logo-enpal.svg
+    file: 04_6979d6fce3b976f5bd738ad9_logo-enpal.svg
+  - url: https://cdn.prod.website-files.com/6979afcc2dfc96bf89143e23/6979eca2f1dbf86ffe1a05e8_telli-logo-black.svg
+    file: 05_6979eca2f1dbf86ffe1a05e8_telli-logo-.svg
+  - url: https://cdn.prod.website-files.com/6979afcc2dfc96bf89143e23/697a03d7440c00e5d8167b46_TELLI-LOGO-WHITE.svg
+    file: 06_697a03d7440c00e5d8167b46_TELLI-LOGO-.svg
+  - url: https://cdn.prod.website-files.com/6979afcc2dfc96bf89143e23/6979eca2f1dbf86ffe1a05e8_telli-logo-black.svg
+    file: 07_6979eca2f1dbf86ffe1a05e8_telli-logo-.svg
+  - url: https://cdn.prod.website-files.com/6979afcc2dfc96bf89143e23/6979eca2f1dbf86ffe1a05e8_telli-logo-black.svg
+    file: 08_6979eca2f1dbf86ffe1a05e8_telli-logo-.svg

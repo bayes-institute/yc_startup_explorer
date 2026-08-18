@@ -1,0 +1,27 @@
+slug: flowmanual
+name: FlowManual
+website: https://flowmanual.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 2
+pages_failed: 1
+images_downloaded: 1
+skipped: null
+error: null
+pages:
+  - url: https://flowmanual.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://flowmanual.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://flowmanual.com/security
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://flowmanual.com/securit"
+images:
+  - url: https://flowmanual.com/brand/lockup.svg
+    file: 01_lockup.svg

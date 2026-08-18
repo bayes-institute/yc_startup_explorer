@@ -1,0 +1,53 @@
+slug: coasts
+name: Coasts
+website: https://coasts.dev
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://coasts.dev
+    route: /
+    file: index.md
+    status: success
+    images_saved: 5
+  - url: https://coasts.dev/docs
+    route: /docs
+    file: docs.md
+    status: success
+    images_saved: 0
+  - url: https://coasts.dev/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 1
+  - url: https://coasts.dev/blog/introducing-remote-coasts
+    route: /blog/introducing-remote-coasts
+    file: blog/introducing-remote-coasts.md
+    status: success
+    images_saved: 2
+  - url: https://coasts.dev/blog/a-better-pattern-than-mcp-for-agent-friendly-clis
+    route: /blog/a-better-pattern-than-mcp-for-agent-friendly-clis
+    file: blog/a-better-pattern-than-mcp-for-agent-friendly-clis.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://coasts.dev/brands/claude-code.png
+    file: 01_claude-code.png
+  - url: https://coasts.dev/brands/cursor.png
+    file: 02_cursor.png
+  - url: https://coasts.dev/brands/codex.png
+    file: 03_codex.png
+  - url: https://coasts.dev/coasts-logo.svg
+    file: 04_coasts-logo.svg
+  - url: https://coasts.dev/brands/conductor.png
+    file: 05_conductor.png
+  - url: https://coasts.dev/coasts-logo.svg
+    file: 06_coasts-logo.svg
+  - url: https://coasts.dev/coasts-logo.svg
+    file: 07_coasts-logo.svg
+  - url: https://coasts.dev/blog/remote-coasts-ram.svg
+    file: 08_remote-coasts-ram.svg

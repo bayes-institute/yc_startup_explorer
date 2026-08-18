@@ -1,0 +1,58 @@
+slug: bramante
+name: Bramante
+website: https://www.bramantebio.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.bramantebio.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://bramantebio.com/products/#quick-order
+    route: /products/
+    file: products.md
+    status: success
+    images_saved: 0
+  - url: https://bramantebio.com/products/growth-factors/
+    route: /products/growth-factors/
+    file: products/growth-factors.md
+    status: success
+    images_saved: 0
+  - url: https://bramantebio.com/products/growth-factors/family/interleukins/
+    route: /products/growth-factors/family/interleukins/
+    file: products/growth-factors/family/interleukins.md
+    status: success
+    images_saved: 0
+  - url: https://bramantebio.com/products/growth-factors/family/egf-vegf-family/
+    route: /products/growth-factors/family/egf-vegf-family/
+    file: products/growth-factors/family/egf-vegf-family.md
+    status: success
+    images_saved: 0
+  - url: https://bramantebio.com/products/growth-factors/family/fgf-family/
+    route: /products/growth-factors/family/fgf-family/
+    file: products/growth-factors/family/fgf-family.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://bramantebio.com/img/catalog/12-tube-pcr-strip.svg
+    file: 01_12-tube-pcr-strip.svg
+  - url: https://bramantebio.com/img/catalog/12-tube-pcr-strip.svg
+    file: 02_12-tube-pcr-strip.svg
+  - url: https://bramantebio.com/img/catalog/12-tube-pcr-strip.svg
+    file: 03_12-tube-pcr-strip.svg
+  - url: https://bramantebio.com/img/catalog/narrow-mouth-reagent-bottle-glass-stopper.svg
+    file: 04_narrow-mouth-reagent-bottle-glass-st.svg
+  - url: https://bramantebio.com/img/catalog/duran-media-bottle-graduated.svg
+    file: 05_duran-media-bottle-graduated.svg
+  - url: https://bramantebio.com/img/catalog/duran-media-bottle-graduated.svg
+    file: 06_duran-media-bottle-graduated.svg
+  - url: https://bramantebio.com/img/catalog/recombinant-protein-vial.svg
+    file: 07_recombinant-protein-vial.svg
+  - url: https://bramantebio.com/img/catalog/recombinant-protein-vial.svg
+    file: 08_recombinant-protein-vial.svg

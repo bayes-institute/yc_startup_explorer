@@ -1,0 +1,58 @@
+slug: crunched
+name: Crunched
+website: https://usecrunched.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://usecrunched.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.usecrunched.com/#platform
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.usecrunched.com/case-studies
+    route: /case-studies
+    file: case-studies.md
+    status: success
+    images_saved: 0
+  - url: https://www.usecrunched.com/security
+    route: /security
+    file: security.md
+    status: success
+    images_saved: 0
+  - url: https://www.usecrunched.com/enterprise
+    route: /enterprise
+    file: enterprise.md
+    status: success
+    images_saved: 0
+  - url: https://www.usecrunched.com/case-study/dw-real-estate
+    route: /case-study/dw-real-estate
+    file: case-study/dw-real-estate.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.usecrunched.com/assets/CBRE_logo_New.png
+    file: 01_CBRE_logo_New.png
+  - url: https://www.usecrunched.com/assets/excel_new_vPB2.png
+    file: 02_excel_new_vPB2.png
+  - url: https://www.usecrunched.com/assets/pptx_new_vPB2.png
+    file: 03_pptx_new_vPB2.png
+  - url: https://www.usecrunched.com/assets/review_new_vPB.png
+    file: 04_review_new_vPB.png
+  - url: https://www.usecrunched.com/assets/hero-poster.jpg
+    file: 05_hero-poster.jpg
+  - url: https://www.usecrunched.com/assets/logo-bdo.png
+    file: 06_logo-bdo.png
+  - url: https://www.usecrunched.com/assets/Dentsu_logo_NEW.png
+    file: 07_Dentsu_logo_NEW.png
+  - url: https://www.usecrunched.com/assets/caleb%20picture.jpeg
+    file: 08_caleb_20picture.jpeg

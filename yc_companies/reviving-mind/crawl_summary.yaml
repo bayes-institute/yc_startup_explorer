@@ -1,0 +1,58 @@
+slug: reviving-mind
+name: Reviving Mind
+website: https://www.revivingmind.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.revivingmind.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.revivingmind.com/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://www.revivingmind.com/the-reviving-mind-team
+    route: /the-reviving-mind-team
+    file: the-reviving-mind-team.md
+    status: success
+    images_saved: 0
+  - url: https://www.revivingmind.com/old-home-2
+    route: /old-home-2
+    file: old-home-2.md
+    status: success
+    images_saved: 0
+  - url: https://www.revivingmind.com/make-a-referral
+    route: /make-a-referral
+    file: make-a-referral.md
+    status: success
+    images_saved: 0
+  - url: https://www.revivingmind.com/referral-program
+    route: /referral-program
+    file: referral-program.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/5e9c63771b847f733b53a170/637d3f69efe1a704422c028e_RM_darkgreen300ppi.png
+    file: 01_637d3f69efe1a704422c028e_RM_darkgree.png
+  - url: https://cdn.prod.website-files.com/5e9c63771b847f733b53a170/65f2485e437b20f03a36a5c1_RM%20Platform%20(34).png
+    file: 02_65f2485e437b20f03a36a5c1_RM_20Platfo.png
+  - url: https://cdn.prod.website-files.com/5e9c63771b847f733b53a170/65e63f1e181054c2546c29d2_RM%20Platform%20(1).png
+    file: 03_65e63f1e181054c2546c29d2_RM_20Platfo.png
+  - url: https://cdn.prod.website-files.com/5e9c63771b847f733b53a170/65f31d9bf0bf4686bc37771d_RM%20Platform%20(40).png
+    file: 04_65f31d9bf0bf4686bc37771d_RM_20Platfo.png
+  - url: https://cdn.prod.website-files.com/5e9c63771b847f733b53a170/65f30bffe512d5c09e37c6d9_RM%20Platform%20(36).png
+    file: 05_65f30bffe512d5c09e37c6d9_RM_20Platfo.png
+  - url: https://cdn.prod.website-files.com/5e9c63771b847f733b53a170/65f30c69397abae1c5ff2fd2_RM%20Platform%20(37).png
+    file: 06_65f30c69397abae1c5ff2fd2_RM_20Platfo.png
+  - url: https://cdn.prod.website-files.com/5e9c63771b847f733b53a170/65f342951622d39670a30644_Patient-Centered%20Care.jpg
+    file: 07_65f342951622d39670a30644_Patient-Cen.jpg
+  - url: https://cdn.prod.website-files.com/5e9c63771b847f733b53a170/65f342a5d682ea1b918641ba_Multidisciplinary%20Team.jpg
+    file: 08_65f342a5d682ea1b918641ba_Multidiscip.jpg

@@ -1,0 +1,722 @@
+[
+  {
+    "slug": "getdot",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Search, Research & Analytics",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "GetDot is an AI data analyst that democratizes access to data-driven decisions for everyone in an organization. This is a horizontal knowledge-work tool for business intelligence and analytics, not tied to a specific industry."
+  },
+  {
+    "slug": "ghosteye",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "AI Security, Safety & Governance",
+    "confidence": 0.73,
+    "adjacent": "Horizontal Work > Software Engineering & IT > Testing, Quality & App Security",
+    "rationale": "GhostEye runs continuous red-team exercises simulating AI-powered attack vectors — vishing, deepfaked executives, MFA fatigue — to harden enterprise security posture. Its primary value is protecting AI-era threat surfaces, fitting AI Security & Governance over general application security testing."
+  },
+  {
+    "slug": "giga",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Customer Support & Success",
+    "confidence": 0.80,
+    "adjacent": "Horizontal Work > Business Operations > Enterprise Agents & AI Coworkers",
+    "rationale": "Giga is described as an AI Support Agent for Enterprises, directly serving the customer support and success function across industries."
+  },
+  {
+    "slug": "gigacatalyst",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.70,
+    "adjacent": "Horizontal Work > Revenue > Customer Support & Success",
+    "rationale": "Gigacatalyst lets sales and CS teams build missing product features using in-app AI agents, effectively acting as a no-code/low-code platform for building AI-powered features inside existing software. The core value is enabling non-engineers to create AI applications rather than delivering a business outcome directly."
+  },
+  {
+    "slug": "gigs",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.52,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Gigs provides embedded connectivity infrastructure and APIs bridging telecom carriers and digital platforms, functioning as a platform/API layer. Its telecom focus is not natively AI but its positioning as an OS-layer API for enterprises places it closest to AI App Builders & APIs among the taxonomy options; confidence is low given limited AI specificity."
+  },
+  {
+    "slug": "glade",
+    "l1": "Vertical Intelligence",
+    "l2": "Media & Entertainment",
+    "l3": "Gaming & Sports Industry Tools",
+    "confidence": 0.75,
+    "adjacent": "Personal AI > Play & Experience > Games & Entertainment",
+    "rationale": "Glade's GladeCore powers studios and developers to build games with AI at speed. The buyer is a game studio or developer, placing it in the vertical intelligence layer for the gaming industry rather than as a consumer gaming experience."
+  },
+  {
+    "slug": "glass-health",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Clinical Care, Diagnostics & Documentation",
+    "confidence": 0.97,
+    "adjacent": null,
+    "rationale": "Glass Health provides AI-powered clinical decision support for differential diagnoses and clinical plan drafting plus ambient scribing — a textbook fit for clinical care and documentation tools used by clinicians."
+  },
+  {
+    "slug": "gleam",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Labs, Trials & Biomanufacturing",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Gleam automates data entry for clinical research sites, directly serving clinical trial operations — the core use case of the Labs, Trials & Biomanufacturing segment."
+  },
+  {
+    "slug": "glen",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Retrieval, Memory & Knowledge",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Meetings, Documents & Collaboration",
+    "rationale": "Glen aggregates unified organizational context from Slack, PRs, issues, and docs into a single knowledge layer for AI agents and humans. This is infrastructure-level retrieval and memory for agentic systems, fitting the Retrieval, Memory & Knowledge segment for AI builders."
+  },
+  {
+    "slug": "glide",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.83,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Glide is a no-code/low-code app builder that turns spreadsheets into intelligent applications, primarily enabling non-programmers to create internal business apps — a canonical AI app-builder product."
+  },
+  {
+    "slug": "glimmer",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Search, Research & Analytics",
+    "confidence": 0.82,
+    "adjacent": "Enabling AI > Data & Context > Retrieval, Memory & Knowledge",
+    "rationale": "Glimmer is an AI search tool for massive PDFs, serving knowledge workers who need to find and extract information from large documents — a horizontal search and research capability not tied to any specific industry."
+  },
+  {
+    "slug": "glimpse-2",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Retail & E-commerce Operations",
+    "confidence": 0.83,
+    "adjacent": "Horizontal Work > Business Operations > Finance, Accounting & Procurement",
+    "rationale": "Glimpse is the AI platform for CPG brands automating back-office workflows like deductions management and revenue. CPG retail operations require deep industry-specific knowledge of trade promotions and deductions, making this a vertical retail/e-commerce play."
+  },
+  {
+    "slug": "glisten-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Retail & E-commerce Operations",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Glisten AI automatically categorizes and tags e-commerce product data for retailers and marketplaces, a core operational task specific to e-commerce merchandising and catalog management."
+  },
+  {
+    "slug": "gloglo",
+    "l1": "Personal AI",
+    "l2": "Health & Wellbeing",
+    "l3": "Personal Health, Fitness & Wellness",
+    "confidence": 0.87,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "GloGlo is a consumer health brand and AI companion for diabetics and the glucose-conscious, marketed directly to individuals for personal health management rather than to clinical providers."
+  },
+  {
+    "slug": "glopdev",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.65,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Glop.dev's tagline 'How great teams ship with AI' strongly implies a developer productivity or software delivery tool; without a description, the coding/build segment is the most plausible fit."
+  },
+  {
+    "slug": "gluetrail",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Meetings, Documents & Collaboration",
+    "confidence": 0.73,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Content, Design & Media Production",
+    "rationale": "Gluetrail is a Chrome extension that generates step-by-step articles with screenshots 10x faster for support, training, or marketing use — primarily a documentation and knowledge-creation tool for business teams."
+  },
+  {
+    "slug": "godela",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Materials & Scientific Engineering",
+    "confidence": 0.80,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Manufacturing, Quality & Maintenance",
+    "rationale": "Godela is an AI-powered physics engine enabling engineers to model experiments and replace physical simulations and prototypes — a scientific engineering tool for R&D workflows not tied to a single production industry."
+  },
+  {
+    "slug": "godhands",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Meetings, Documents & Collaboration",
+    "rationale": "GodHands builds a self-updating living knowledge base for engineering teams, ingesting code, docs, and architectural decisions — primarily a documentation and knowledge tool for software development teams."
+  },
+  {
+    "slug": "gojiberry-ai",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Gojiberry AI builds AI GTM agents for B2B companies, starting with outbound prospecting to find buyers showing intent — a direct fit for the Sales & Prospecting segment."
+  },
+  {
+    "slug": "gojom",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Real Estate, Architecture & Property",
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "GoJom is a one-stop-shop for real estate solutions, creating technology for faster and easier buying, selling, and renting of properties — a vertical real estate platform."
+  },
+  {
+    "slug": "goldbridge",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Real Estate, Architecture & Property",
+    "confidence": 0.82,
+    "adjacent": "Vertical Intelligence > Financial Services & Insurance > Banking, Lending, Payments & Investing",
+    "rationale": "Goldbridge is building the financial operating system for real estate — a financial management platform specifically designed for the real estate asset class, combining property finance with operational management."
+  },
+  {
+    "slug": "golf",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "AI Security, Safety & Governance",
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "Golf gives enterprises visibility into shadow AI and control over AI agents and MCP connections, enforcing policies around what AI can access — a textbook AI security and governance platform for production AI systems."
+  },
+  {
+    "slug": "golinks",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Meetings, Documents & Collaboration",
+    "confidence": 0.68,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "GoLinks creates AI-powered internal short links for companies to share internal resources easily — an information-access and knowledge-management tool for teams, though it is lightweight compared to most collaboration tools."
+  },
+  {
+    "slug": "golpo",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Content, Design & Media Production",
+    "confidence": 0.82,
+    "adjacent": "Personal AI > Create & Produce > Personal Creation & Productivity",
+    "rationale": "Golpo creates fully produced whiteboard explainer videos from prompts or documents for business and marketing use — a professional content creation tool aligned with the Content, Design & Media Production segment."
+  },
+  {
+    "slug": "goodfin",
+    "l1": "Personal AI",
+    "l2": "Manage Life",
+    "l3": "Personal Finance, Shopping & Home",
+    "confidence": 0.70,
+    "adjacent": "Vertical Intelligence > Financial Services & Insurance > Banking, Lending, Payments & Investing",
+    "rationale": "GoodFin reimagines private wealth management for a new generation of individual consumers — a consumer-focused wealth and financial planning tool marketed to individuals rather than institutions."
+  },
+  {
+    "slug": "gooseworks",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Gooseworks is a self-improving AI creative engine that turns brand assets into a continuous stream of on-brand ads — a direct fit for AI-powered advertising creative and marketing."
+  },
+  {
+    "slug": "govdash",
+    "l1": "Vertical Intelligence",
+    "l2": "Public Sector",
+    "l3": "Government & Public Administration",
+    "confidence": 0.82,
+    "adjacent": "Vertical Intelligence > Public Sector > Defense, Aerospace & Public Safety",
+    "rationale": "GovDash helps government contractors win and manage government contracts using an AI-native platform — deeply embedded in government procurement workflows requiring specialized knowledge of federal contracting."
+  },
+  {
+    "slug": "goveagle",
+    "l1": "Vertical Intelligence",
+    "l2": "Public Sector",
+    "l3": "Government & Public Administration",
+    "confidence": 0.82,
+    "adjacent": "Vertical Intelligence > Public Sector > Defense, Aerospace & Public Safety",
+    "rationale": "GovEagle is an AI-native platform helping public sector teams find, win, and manage government work — same government contracting vertical as GovDash, requiring deep understanding of public procurement."
+  },
+  {
+    "slug": "gpt",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.83,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Nexus enables non-technical teams in large organizations to build production-ready AI agents without code — a no-code AI application builder targeting enterprise users rather than developers."
+  },
+  {
+    "slug": "grade",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "HR, Recruiting & Workforce",
+    "confidence": 0.70,
+    "adjacent": "Horizontal Work > Business Operations > Finance, Accounting & Procurement",
+    "rationale": "Grade is an API for performance-based payroll — tying compensation to completed work outputs — which is a workforce management and compensation tool straddling HR and finance but most naturally belonging to workforce operations."
+  },
+  {
+    "slug": "graphify-labs",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Retrieval, Memory & Knowledge",
+    "confidence": 0.82,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Graphify builds queryable on-device knowledge graphs from codebases, docs, and Jira — graph-based retrieval infrastructure that grounds AI systems in enterprise contextual knowledge."
+  },
+  {
+    "slug": "gravy",
+    "l1": "Personal AI",
+    "l2": "Manage Life",
+    "l3": "Personal Finance, Shopping & Home",
+    "confidence": 0.72,
+    "adjacent": "Vertical Intelligence > Financial Services & Insurance > Banking, Lending, Payments & Investing",
+    "rationale": "Gravy builds AI agents that move money, trade stocks, and file taxes on behalf of individual users — a consumer personal finance agent product despite the lack of further description."
+  },
+  {
+    "slug": "greenboard",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Fraud, Identity & Financial Compliance",
+    "confidence": 0.78,
+    "adjacent": "Vertical Intelligence > Financial Services & Insurance > Banking, Lending, Payments & Investing",
+    "rationale": "Greenboard is an AI-powered platform for the financial back office, specifically managing compliance for financial firms — a compliance and regulatory operations tool for regulated financial institutions."
+  },
+  {
+    "slug": "greentally",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Energy, Climate & Utilities",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Business Operations > Legal, Compliance & Risk",
+    "rationale": "GreenTally is a carbon accounting platform for businesses transforming environmental reporting — climate and emissions tracking is squarely in the Energy, Climate & Utilities segment."
+  },
+  {
+    "slug": "greptile",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Testing, Quality & App Security",
+    "confidence": 0.88,
+    "adjacent": "Horizontal Work > Software Engineering & IT > Coding, Build & Documentation",
+    "rationale": "Greptile is an AI code review agent that reviews pull requests with full codebase context — a quality and review tool for software development teams."
+  },
+  {
+    "slug": "grip",
+    "l1": "Embodied AI",
+    "l2": "Industrial Autonomy",
+    "l3": "Industrial, Warehouse & Field Robots",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Grip builds intelligent robotic systems for waste and recycling operations, combining machine learning with physical hardware to automate sorting in field/industrial environments."
+  },
+  {
+    "slug": "groundcontrol",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Manufacturing, Quality & Maintenance",
+    "confidence": 0.88,
+    "adjacent": "Vertical Intelligence > Public Sector > Defense, Aerospace & Public Safety",
+    "rationale": "GroundControl builds mission-critical software for manufacturers in highly-regulated industries (aerospace, defense, medical) — vertical AI for complex manufacturing operations and compliance."
+  },
+  {
+    "slug": "grubmarket",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Agriculture & Food Systems",
+    "confidence": 0.73,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Logistics, Supply Chain & Fleet",
+    "rationale": "GrubMarket is the AI-powered technology enabler and digital transformer of the American Food Supply Chain — primarily serving agricultural and food production companies, though supply chain logistics is a close adjacent."
+  },
+  {
+    "slug": "guac",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Retail & E-commerce Operations",
+    "confidence": 0.78,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Agriculture & Food Systems",
+    "rationale": "Guac provides AI-powered demand forecasting and replenishment for grocery supermarkets — an inventory optimization tool for retail grocery operations."
+  },
+  {
+    "slug": "guggy",
+    "l1": "Personal AI",
+    "l2": "Relate & Belong",
+    "l3": "Social, Companionship & Communication",
+    "confidence": 0.65,
+    "adjacent": "Personal AI > Create & Produce > Personal Creation & Productivity",
+    "rationale": "Guggy built an AI-powered messaging app with real-time creation features for consumer communication, reaching global audiences through contextual messaging and content generation in social contexts."
+  },
+  {
+    "slug": "guide-labs",
+    "l1": "Enabling AI",
+    "l2": "Models & Training",
+    "l3": "Foundation & Domain Models",
+    "confidence": 0.78,
+    "adjacent": "Enabling AI > Models & Training > AI Research & Reasoning Systems",
+    "rationale": "Guide Labs builds frontier AI models and agents designed to be steerable, auditable, and interpretable — the core product is the model itself, accessed and used by AI builders."
+  },
+  {
+    "slug": "guild",
+    "l1": "Vertical Intelligence",
+    "l2": "Public Sector",
+    "l3": "Defense, Aerospace & Public Safety",
+    "confidence": 0.88,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Manufacturing, Quality & Maintenance",
+    "rationale": "GUILD wins defense contracts and automates manufacturing of aerospace parts faster and cheaper — a defense supply chain company serving the aerospace and defense sector specifically."
+  },
+  {
+    "slug": "gumloop",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.82,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Gumloop is a no-code platform for automating complex workflows end-to-end with AI using a drag-and-drop builder — an AI application and workflow builder for non-technical users."
+  },
+  {
+    "slug": "guruhotel",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Restaurants, Hospitality & Travel",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "GuruHotel is building AI-native direct booking infrastructure for global hotel hospitality — deeply embedded in hotel reservation workflows and distribution."
+  },
+  {
+    "slug": "gym-class",
+    "l1": "Personal AI",
+    "l2": "Play & Experience",
+    "l3": "Games & Entertainment",
+    "confidence": 0.78,
+    "adjacent": "Personal AI > Relate & Belong > Social, Companionship & Communication",
+    "rationale": "Gym Class is a social gaming platform where consumers play games, make friends, and create and share experiences — a consumer entertainment and gaming product."
+  },
+  {
+    "slug": "habit",
+    "l1": "Embodied AI",
+    "l2": "Industrial Autonomy",
+    "l3": "Industrial, Warehouse & Field Robots",
+    "confidence": 0.63,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Restaurants, Hospitality & Travel",
+    "rationale": "HABIT deploys conversational robots in physical businesses to greet customers, answer questions, and upsell — physical AI hardware deployed in commercial settings. The robots are embodied systems though deployed in consumer-facing business contexts rather than pure industrial settings."
+  },
+  {
+    "slug": "haddock",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Restaurants, Hospitality & Travel",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "haddock is an AI-native restaurant operations platform combining a System of Record with AI-powered operations automation — deeply vertical to the restaurant industry."
+  },
+  {
+    "slug": "hadrius",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Fraud, Identity & Financial Compliance",
+    "confidence": 0.82,
+    "adjacent": "Vertical Intelligence > Financial Services & Insurance > Banking, Lending, Payments & Investing",
+    "rationale": "Hadrius automates securities compliance for regulated financial firms — specialized compliance tooling that would lose most of its value outside regulated financial services."
+  },
+  {
+    "slug": "haladir",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Logistics, Supply Chain & Fleet",
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "Haladir is a decisional AI layer for logistics, sitting on top of WMS, TMS, and OMS systems to unify data and manage complex logistics operations — a clear vertical logistics intelligence platform."
+  },
+  {
+    "slug": "hamming-ai",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.87,
+    "adjacent": "Enabling AI > Build & Orchestrate > Voice & Speech Infrastructure",
+    "rationale": "Hamming AI is a complete QA platform for voice agents covering pre-deployment testing and production monitoring — evaluation and observability tooling specifically for AI voice systems."
+  },
+  {
+    "slug": "handl",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Pipelines & Transformation",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Handl converts documents (invoices, income stubs, custom forms) into structured data through a simple API — a data extraction and transformation pipeline for document-heavy workflows."
+  },
+  {
+    "slug": "handled",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Retail & E-commerce Operations",
+    "confidence": 0.85,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Logistics, Supply Chain & Fleet",
+    "rationale": "Handled automates post-order operations for e-commerce brands and 3PLs — returns, exchanges, and post-purchase workflows that are core to e-commerce retail operations."
+  },
+  {
+    "slug": "handoff",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Construction & Field Operations",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Handoff creates instant AI-powered construction estimates and automates business operations for remodeling contractors — a construction-specific estimating and operations tool."
+  },
+  {
+    "slug": "hanji",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Pipelines & Transformation",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Hanji turns scanned, faxed, and handwritten documents into structured data with a pipeline tuned to customer workflows — a document digitization and data transformation service for AI-ready data."
+  },
+  {
+    "slug": "haplotype-labs",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Drug Discovery & Biological R&D",
+    "confidence": 0.73,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "Haplotype Labs builds a genetics and AI platform (HaploHub) for personalized prevention, serving genetic testing labs, concierge medical practices, and payers — rooted in genomics analysis for biological research and preventive medicine."
+  },
+  {
+    "slug": "happenstance",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "HR, Recruiting & Workforce",
+    "confidence": 0.70,
+    "adjacent": "Horizontal Work > Revenue > Sales & Prospecting",
+    "rationale": "Happenstance is an AI people-search tool that finds individuals by skill, role, and network connections — usable for both recruiting and sales prospecting, but the people-search capability maps most naturally to talent acquisition and workforce intelligence."
+  },
+  {
+    "slug": "happyrobot",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Logistics, Supply Chain & Fleet",
+    "confidence": 0.63,
+    "adjacent": "Horizontal Work > Business Operations > Enterprise Agents & AI Coworkers",
+    "rationale": "HappyRobot is the AI-native operating system for the 'real economy,' combining real-time intelligence with specialized AI workers for complex multi-step operations. The 'real economy' framing and operational focus suggest logistics and physical commerce as its primary vertical, though the platform may serve multiple industries."
+  },
+  {
+    "slug": "harbera",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Harbera automates physician credentialing and compliance monitoring for clinics — a healthcare administrative workflow deeply specific to provider operations and regulatory requirements."
+  },
+  {
+    "slug": "hardware-intelligence",
+    "l1": "Enabling AI",
+    "l2": "Compute & Silicon",
+    "l3": "AI Accelerators & Semiconductors",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Hardware Intelligence builds AI tools specifically for chip design and semiconductor engineering — tools for the silicon layer on which AI runs, squarely in the Compute & Silicon segment."
+  },
+  {
+    "slug": "harper",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Insurance Distribution & Operations",
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "Harper is a fully autonomous commercial insurance brokerage powered by AI — a vertical insurance distribution company where the AI is inseparable from the insurance product itself."
+  },
+  {
+    "slug": "hatch",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Customer Support & Success",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Hatch is an AI CSR platform that builds AI agents to communicate with customers over voice, email, and SMS — a horizontal customer support and communication platform sold across industries."
+  },
+  {
+    "slug": "haven-2",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Real Estate, Architecture & Property",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Haven builds AI Agents to automate property management operations, starting with maintenance coordination — a vertical AI platform deeply embedded in property management workflows."
+  },
+  {
+    "slug": "haystackeditor",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Testing, Quality & App Security",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Software Engineering & IT > Coding, Build & Documentation",
+    "rationale": "Haystack is the agent-native control layer for managing the growing volume of AI-generated pull requests — a code quality and review management tool for engineering teams dealing with AI-generated code."
+  },
+  {
+    "slug": "hazel-2",
+    "l1": "Vertical Intelligence",
+    "l2": "Public Sector",
+    "l3": "Government & Public Administration",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Hazel builds AI-powered procurement software for U.S. state, local, and federal government agencies, automating the full procurement cycle — a vertical AI product serving government operations specifically."
+  },
+  {
+    "slug": "headstart",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "HR, Recruiting & Workforce",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Headstart uses ML to help employers identify best-suited talent in the shortest time — a talent acquisition and screening platform serving the HR and recruiting function across industries."
+  },
+  {
+    "slug": "health-harbor",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "Health Harbor uses generative AI to call insurance companies on behalf of healthcare clinics — a healthcare administrative automation tool for benefits verification and prior authorization, core RCM tasks."
+  },
+  {
+    "slug": "healthkey",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Labs, Trials & Biomanufacturing",
+    "confidence": 0.88,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Administration, RCM & Patient Access",
+    "rationale": "HealthKey matches and identifies eligible patients for clinical trials, helping doctor offices recruit trial participants — a clinical trial operations tool for the life sciences industry."
+  },
+  {
+    "slug": "healthspark",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.78,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "HealthSpark empowers physical therapists to start and run independent practices with an AI-native business platform — a healthcare practice management and administrative tool for independent PT clinicians."
+  },
+  {
+    "slug": "heartbyte",
+    "l1": "Personal AI",
+    "l2": "Create & Produce",
+    "l3": "Personal Creation & Productivity",
+    "confidence": 0.72,
+    "adjacent": "Vertical Intelligence > Media & Entertainment > Media, Creator & Entertainment Operations",
+    "rationale": "HeartByte's Storio is a consumer content platform where creators write original fiction 10x faster and readers engage with fan fiction — primarily a personal creative tool, though it has community/creator monetization elements."
+  },
+  {
+    "slug": "hebbian-robotics",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Acquisition & Labeling",
+    "confidence": 0.73,
+    "adjacent": "Enabling AI > Data & Context > Synthetic & Multimodal Data",
+    "rationale": "Hebbian Robotics builds APIs for searching and analyzing physical AI data at scale, enabling data providers to get quality signals about their robotics and physical AI datasets — data quality and acquisition infrastructure for the physical AI ecosystem."
+  },
+  {
+    "slug": "hedge",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Insurance Distribution & Operations",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Hedge is an AI-native specialty insurance company helping brokers find faster and better coverage — a vertical insurance distribution and underwriting product deeply embedded in the insurance industry."
+  },
+  {
+    "slug": "hedgehog-2",
+    "l1": "Embodied AI",
+    "l2": "Industrial Autonomy",
+    "l3": "Industrial, Warehouse & Field Robots",
+    "confidence": 0.82,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Agriculture & Food Systems",
+    "rationale": "Hedgehog builds robotic mushroom farms where robots eliminate labor and AI optimizes grow conditions — physical robotic systems for agricultural automation, fitting Industrial Autonomy despite the agricultural context."
+  },
+  {
+    "slug": "hegel-ai",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Deploy & Control > Evaluation, Observability & FinOps",
+    "rationale": "Hegel AI builds open source tools for developing generative AI applications using LLMs, vector databases, and related infrastructure — a developer SDK and tooling company for building AI applications."
+  },
+  {
+    "slug": "helicone",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Helicone is an advanced observability platform for developers working with LLMs — a textbook LLM monitoring, tracing, and cost management tool for AI systems in production."
+  },
+  {
+    "slug": "helios",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Enterprise Agents & AI Coworkers",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Helios builds AI-powered digital workers that automate B2B operations for companies — broad-purpose AI workforce tools designed to handle multiple enterprise functions autonomously."
+  },
+  {
+    "slug": "helix-nanotechnologies",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Drug Discovery & Biological R&D",
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "Helix Nanotechnologies develops a next-generation mRNA platform targeting cancer, COVID, and climate — a biotech company advancing biological therapeutics using AI and molecular biology."
+  },
+  {
+    "slug": "helixdb",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Retrieval, Memory & Knowledge",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "HelixDB is a fast graph-vector database for AI agents to store, recall, and reason over contextual data — core retrieval and memory infrastructure purpose-built for agentic AI systems."
+  },
+  {
+    "slug": "hellometer",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Restaurants, Hospitality & Travel",
+    "confidence": 0.87,
+    "adjacent": null,
+    "rationale": "Hellometer helps fast food owners grow same-store sales using security cameras to improve customer wait times and speed of service — a restaurant operations intelligence platform specific to the QSR industry."
+  },
+  {
+    "slug": "helloverify",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "HR, Recruiting & Workforce",
+    "confidence": 0.82,
+    "adjacent": "Vertical Intelligence > Financial Services & Insurance > Fraud, Identity & Financial Compliance",
+    "rationale": "Helloverify is a background screening platform for India (comparable to Checkr) — a talent acquisition and HR compliance tool used by employers for candidate verification, a horizontal HR function."
+  },
+  {
+    "slug": "helonic",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Construction & Field Operations",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Helonic provides automatic construction drawing clash detection by analyzing PDF plans — a pre-construction document analysis tool specific to the construction industry."
+  }
+]

@@ -1,0 +1,58 @@
+slug: chestnut
+name: Chestnut
+website: https://chestnutmortgage.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://chestnutmortgage.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://chestnutmortgage.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://chestnutmortgage.com/compare-rates
+    route: /compare-rates
+    file: compare-rates.md
+    status: success
+    images_saved: 0
+  - url: https://chestnutmortgage.com/news/how-mortgage-rates-work-and-how-to-get-the-best-one
+    route: /news/how-mortgage-rates-work-and-how-to-get-the-best-one
+    file: news/how-mortgage-rates-work-and-how-to-get-the-best-one.md
+    status: success
+    images_saved: 0
+  - url: https://chestnutmortgage.com/news/how-refinancing-can-save-you-money
+    route: /news/how-refinancing-can-save-you-money
+    file: news/how-refinancing-can-save-you-money.md
+    status: success
+    images_saved: 0
+  - url: https://chestnutmortgage.com/about/spencer-brown
+    route: /about/spencer-brown
+    file: about/spencer-brown.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://chestnutmortgage.com/_astro/how-it-works-photo.Cflvmds8_Z27k1mW.webp
+    file: 01_how-it-works-photo_Cflvmds8_Z27k1mW.webp
+  - url: https://chestnutmortgage.com/_astro/hero-photo.Bhlaa1OF_1GTF78.webp
+    file: 02_hero-photo_Bhlaa1OF_1GTF78.webp
+  - url: https://chestnutmortgage.com/_astro/hero-card-4.6-xQmOJI_mOBSc.webp
+    file: 03_hero-card-4_6-xQmOJI_mOBSc.webp
+  - url: https://chestnutmortgage.com/_astro/hero-card-1.BnRzzccJ_1rXRri.webp
+    file: 04_hero-card-1_BnRzzccJ_1rXRri.webp
+  - url: https://chestnutmortgage.com/_astro/how-it-works-card-details.Dov6CZ3e_MkGRD.webp
+    file: 05_how-it-works-card-details_Dov6CZ3e_M.webp
+  - url: https://chestnutmortgage.com/_astro/how-it-works-card-pi.BEVEbp6Q_Z1rSG0w.webp
+    file: 06_how-it-works-card-pi_BEVEbp6Q_Z1rSG0.webp
+  - url: https://chestnutmortgage.com/_astro/hero-card-3.c5w0tGTW_Z1MXBKB.webp
+    file: 07_hero-card-3_c5w0tGTW_Z1MXBKB.webp
+  - url: https://chestnutmortgage.com/_astro/hero-card-2.DyWfT_gK_12qHiV.webp
+    file: 08_hero-card-2_DyWfT_gK_12qHiV.webp

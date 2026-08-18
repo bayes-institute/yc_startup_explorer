@@ -1,0 +1,48 @@
+slug: sciloop
+name: Sciloop
+website: https://sciloop.dev
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 4
+skipped: null
+error: null
+pages:
+  - url: https://sciloop.dev
+    route: /
+    file: index.md
+    status: success
+    images_saved: 3
+  - url: https://www.sciloop.dev/enterprises
+    route: /enterprises
+    file: enterprises.md
+    status: success
+    images_saved: 0
+  - url: https://platform.sciloop.dev/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.sciloop.dev/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.sciloop.dev/experts
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.sciloop.dev/expert"
+  - url: https://www.sciloop.dev/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 1
+images:
+  - url: https://www.sciloop.dev/logos/institutions/cambridge.png
+    file: 01_cambridge.png
+  - url: https://www.sciloop.dev/logos/institutions/cambridge.png
+    file: 02_cambridge.png
+  - url: https://www.sciloop.dev/logos/institutions/cambridge.png
+    file: 03_cambridge.png
+  - url: https://www.sciloop.dev/blog/featured/image.png
+    file: 04_image.png

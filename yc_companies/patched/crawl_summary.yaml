@@ -1,0 +1,50 @@
+slug: patched
+name: Patched
+website: https://patched.codes
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 4
+skipped: null
+error: null
+pages:
+  - url: https://patched.codes
+    route: /
+    file: index.md
+    status: success
+    images_saved: 4
+  - url: https://patched.codes/p1
+    route: /p1
+    file: p1.md
+    status: success
+    images_saved: 0
+  - url: https://patched.codes/p2
+    route: /p2
+    file: p2.md
+    status: success
+    images_saved: 0
+  - url: https://patched.codes/p3
+    route: /p3
+    file: p3.md
+    status: success
+    images_saved: 0
+  - url: https://patched.codes/invisible-workload-cybercrime
+    route: /invisible-workload-cybercrime
+    file: invisible-workload-cybercrime.md
+    status: success
+    images_saved: 0
+  - url: https://patched.codes/work-done-vs-workflows
+    route: /work-done-vs-workflows
+    file: work-done-vs-workflows.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://patched.codes/logos/sginnovate-logo.png
+    file: 01_sginnovate-logo.png
+  - url: https://patched.codes/logos/YC-logo.png
+    file: 02_YC-logo.png
+  - url: https://patched.codes/logos/iqt-logo.png
+    file: 03_iqt-logo.png
+  - url: https://patched.codes/logo-v4.svg
+    file: 04_logo-v4.svg

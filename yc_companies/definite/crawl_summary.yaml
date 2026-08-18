@@ -1,0 +1,34 @@
+slug: definite
+name: Definite
+website: https://www.usedefinite.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 2
+pages_failed: 0
+images_downloaded: 6
+skipped: null
+error: null
+pages:
+  - url: https://www.usedefinite.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 6
+  - url: https://www.usedefinite.com/security
+    route: /security
+    file: security.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.usedefinite.com/shot-excel.png
+    file: 01_shot-excel.png
+  - url: https://www.usedefinite.com/shot-exception.png
+    file: 02_shot-exception.png
+  - url: https://www.usedefinite.com/shot-report-final.png
+    file: 03_shot-report-final.png
+  - url: https://www.usedefinite.com/definite-logo.png
+    file: 04_definite-logo.png
+  - url: https://www.usedefinite.com/definite-logo.png
+    file: 05_definite-logo.png
+  - url: https://www.usedefinite.com/shot-evidence.png
+    file: 06_shot-evidence.png

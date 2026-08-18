@@ -1,0 +1,58 @@
+slug: ontra-mobility
+name: Ontra Mobility
+website: https://www.ontramobility.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.ontramobility.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.ontramobility.com/solutions/planning
+    route: /solutions/planning
+    file: solutions/planning.md
+    status: success
+    images_saved: 0
+  - url: https://www.ontramobility.com/solutions/white-label
+    route: /solutions/white-label
+    file: solutions/white-label.md
+    status: success
+    images_saved: 0
+  - url: https://www.ontramobility.com/solutions/operations
+    route: /solutions/operations
+    file: solutions/operations.md
+    status: success
+    images_saved: 0
+  - url: https://www.ontramobility.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.ontramobility.com/data-policy
+    route: /data-policy
+    file: data-policy.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://dodx62b0kg4z3.cloudfront.net/assets/client_logos/bodewell.svg
+    file: 01_bodewell.svg
+  - url: https://dodx62b0kg4z3.cloudfront.net/assets/client_logos/bodewell.svg
+    file: 02_bodewell.svg
+  - url: https://dodx62b0kg4z3.cloudfront.net/assets/client_logos/bodewell.svg
+    file: 03_bodewell.svg
+  - url: https://dodx62b0kg4z3.cloudfront.net/assets/client_logos/bodewell.svg
+    file: 04_bodewell.svg
+  - url: https://dodx62b0kg4z3.cloudfront.net/assets/government-technology-logo.svg
+    file: 05_government-technology-logo.svg
+  - url: https://dodx62b0kg4z3.cloudfront.net/assets/client_logos/ddot.svg
+    file: 06_ddot.svg
+  - url: https://dodx62b0kg4z3.cloudfront.net/assets/client_logos/ddot.svg
+    file: 07_ddot.svg
+  - url: https://dodx62b0kg4z3.cloudfront.net/assets/client_logos/ddot.svg
+    file: 08_ddot.svg

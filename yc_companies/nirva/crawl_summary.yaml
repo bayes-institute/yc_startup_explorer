@@ -1,0 +1,58 @@
+slug: nirva
+name: Nirva
+website: https://nirvahealth.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://nirvahealth.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.nirvahealth.com/faqs
+    route: /faqs
+    file: faqs.md
+    status: success
+    images_saved: 0
+  - url: https://www.nirvahealth.com/blog?ref=homepage
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://www.nirvahealth.com/cms
+    route: /cms
+    file: cms.md
+    status: success
+    images_saved: 0
+  - url: https://www.nirvahealth.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.nirvahealth.com/evidence-library
+    route: /evidence-library
+    file: evidence-library.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.nirvahealth.com/static/images/landingPage/ctaDesktop.png
+    file: 01_ctaDesktop.png
+  - url: https://www.nirvahealth.com/static/images/landingPage/ctaMobile.png
+    file: 02_ctaMobile.png
+  - url: https://www.nirvahealth.com/static/images/landingPage/why-medicine/mobile.png
+    file: 03_mobile.png
+  - url: https://www.nirvahealth.com/static/logos/BSLM.png
+    file: 04_BSLM.png
+  - url: https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1eb.svg
+    file: 05_1f1e6-1f1eb.svg
+  - url: https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1f1.svg
+    file: 06_1f1e6-1f1f1.svg
+  - url: https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e9-1f1ff.svg
+    file: 07_1f1e9-1f1ff.svg
+  - url: https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/svg/1f1e6-1f1e9.svg
+    file: 08_1f1e6-1f1e9.svg

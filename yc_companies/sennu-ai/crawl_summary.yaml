@@ -1,0 +1,58 @@
+slug: sennu-ai
+name: Sennu AI
+website: https://www.sennu.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.sennu.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 4
+  - url: https://www.sennu.ai/services/integration
+    route: /services/integration
+    file: services/integration.md
+    status: success
+    images_saved: 4
+  - url: https://www.sennu.ai/services/security
+    route: /services/security
+    file: services/security.md
+    status: success
+    images_saved: 0
+  - url: https://www.sennu.ai/case-studies
+    route: /case-studies
+    file: case-studies.md
+    status: success
+    images_saved: 0
+  - url: https://www.sennu.ai/case-studies/vertical-saas
+    route: /case-studies/vertical-saas
+    file: case-studies/vertical-saas.md
+    status: success
+    images_saved: 0
+  - url: https://www.sennu.ai/case-studies/lender-marketplace
+    route: /case-studies/lender-marketplace
+    file: case-studies/lender-marketplace.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.sennu.ai/assets/team-1024-B0Mvmyut.webp
+    file: 01_team-1024-B0Mvmyut.webp
+  - url: https://www.sennu.ai/assets/salesforce-BxaqqpZa.svg
+    file: 02_salesforce-BxaqqpZa.svg
+  - url: https://www.sennu.ai/assets/salesforce-BxaqqpZa.svg
+    file: 03_salesforce-BxaqqpZa.svg
+  - url: https://www.sennu.ai/assets/salesforce-BxaqqpZa.svg
+    file: 04_salesforce-BxaqqpZa.svg
+  - url: https://www.sennu.ai/assets/outreach-YFtMoSKX.png
+    file: 05_outreach-YFtMoSKX.png
+  - url: https://www.sennu.ai/assets/salesforce-BxaqqpZa.svg
+    file: 06_salesforce-BxaqqpZa.svg
+  - url: https://www.sennu.ai/assets/salesforce-BxaqqpZa.svg
+    file: 07_salesforce-BxaqqpZa.svg
+  - url: https://www.sennu.ai/assets/salesforce-BxaqqpZa.svg
+    file: 08_salesforce-BxaqqpZa.svg

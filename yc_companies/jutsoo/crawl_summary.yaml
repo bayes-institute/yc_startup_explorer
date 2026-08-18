@@ -1,0 +1,60 @@
+slug: jutsoo
+name: Jutsoo
+website: https://www.jutsoo.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 0
+images_downloaded: 8
+error: null
+pages:
+  - url: https://www.jutsoo.com/
+    route: /
+    file: index.md
+    status: success
+    images: 8
+  - url: https://www.jutsoo.com/about
+    route: /about
+    file: about.md
+    status: success
+    images: 0
+  - url: https://www.jutsoo.com/security
+    route: /security
+    file: security.md
+    status: success
+    images: 0
+  - url: https://ai.jutsoo.com/
+    route: /
+    file: index.md
+    status: success
+    images: 0
+  - url: https://ai.jutsoo.com/forgot-password
+    route: /forgot-password
+    file: forgot-password.md
+    status: success
+    images: 0
+images:
+  - url: https://www.jutsoo.com/assets/investors/yc.webp
+    file: 01_yc.webp
+    alt: Y Combinator
+  - url: https://www.jutsoo.com/assets/investors/east-ventures.png
+    file: 02_east-ventures.png
+    alt: East Ventures
+  - url: https://www.jutsoo.com/assets/investors/smdv.webp
+    file: 03_smdv.webp
+    alt: SMDV
+  - url: https://www.jutsoo.com/assets/investors/arise.webp
+    file: 04_arise.webp
+    alt: Arise
+  - url: https://www.jutsoo.com/assets/investors/venturra.svg
+    file: 05_venturra.svg
+    alt: Venturra
+  - url: https://www.jutsoo.com/assets/investors/centra.webp
+    file: 06_centra.webp
+    alt: Centra Capital
+  - url: https://www.jutsoo.com/assets/investors/ocbc.png
+    file: 07_ocbc.png
+    alt: OCBC Ventura
+  - url: https://www.jutsoo.com/assets/investors/arkana.png
+    file: 08_arkana.png
+    alt: Arkana Ventures

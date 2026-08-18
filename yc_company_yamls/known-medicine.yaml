@@ -1,0 +1,46 @@
+slug: known-medicine
+name: Known Medicine
+url: https://www.ycombinator.com/companies/known-medicine
+tagline: Combining 3D cell culture & AI to translate drugs to clinical success
+description: "Known Medicine combines patient-specific 3D cell culture & AI to translate drugs to clinical success. We receive patient tumors, break them down, make thousands of micro-tumors, and then treat each with different drugs to determine which they will respond best to. \r\n"
+batch: S20
+batch_name: Summer 2020
+status: Acquired
+year_founded: 2020
+team_size: 17
+location: Salt Lake City, UT
+city: Salt Lake City
+country: US
+industries:
+  - AI-powered Drug Discovery
+  - Oncology
+market_industries:
+  primary: AI
+  secondary: Healthcare
+  segment:
+    l1: Vertical Intelligence
+    l2: Life Sciences
+    l3: Labs, Trials & Biomanufacturing
+    confidence: 0.72
+    adjacent: Vertical Intelligence > Life Sciences > Drug Discovery & Biological R&D
+    rationale: Known Medicine combines patient-specific 3D cell culture with AI to test drug candidates on micro-tumors, providing experimental efficacy and safety data to guide drug development. This is a lab-based experimental platform rather than pure computational discovery, placing it in Labs, Trials & Biomanufacturing.
+tags: null
+links:
+  website: http://knownmed.com
+  linkedin: https://www.linkedin.com/company/known-medicine/?viewAsMember=true
+  twitter: https://twitter.com/known_med
+  facebook: null
+  crunchbase: null
+  github: null
+founders: []
+news:
+  - title: Known Medicine is using machine learning to cure cancer
+    url: https://www.utahbusiness.com/known-medicine-is-using-machine-learning-to-cure-cancer/
+    date: Mar 28, 2023
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 21852
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/64559b981b2b0426448690c07d39ec63246c6492.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

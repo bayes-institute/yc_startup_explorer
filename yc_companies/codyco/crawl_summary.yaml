@@ -1,0 +1,58 @@
+slug: codyco
+name: Codyco
+website: https://www.codyco.ai/en
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.codyco.ai/en
+    route: /en
+    file: en.md
+    status: success
+    images_saved: 8
+  - url: https://www.codyco.ai/#how-it-works
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.codyco.ai/faq
+    route: /faq
+    file: faq.md
+    status: success
+    images_saved: 0
+  - url: https://www.codyco.ai/integrations/opera-cloud
+    route: /integrations/opera-cloud
+    file: integrations/opera-cloud.md
+    status: success
+    images_saved: 0
+  - url: https://www.codyco.ai/de/faq
+    route: /de/faq
+    file: de/faq.md
+    status: success
+    images_saved: 0
+  - url: https://www.codyco.ai/de/integrationen/opera-cloud
+    route: /de/integrationen/opera-cloud
+    file: de/integrationen/opera-cloud.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.ploy.ai/81ce677b-f4a1-48fc-b9fa-991b297e3e24/user/9cef99ed-ai-generated-1784042775692.png
+    file: 01_9cef99ed-ai-generated-1784042775692.png
+  - url: https://cdn.ploy.ai/81ce677b-f4a1-48fc-b9fa-991b297e3e24/user/05b270d2-story-line.png
+    file: 02_05b270d2-story-line.png
+  - url: https://cdn.ploy.ai/81ce677b-f4a1-48fc-b9fa-991b297e3e24/user/95cd6a97-g2s-logo.webp
+    file: 03_95cd6a97-g2s-logo.webp
+  - url: https://cdn.ploy.ai/81ce677b-f4a1-48fc-b9fa-991b297e3e24/user/25854e3e-revo-logo.webp
+    file: 04_25854e3e-revo-logo.webp
+  - url: https://cdn.ploy.ai/81ce677b-f4a1-48fc-b9fa-991b297e3e24/user/04e86dae-sunway-hotels-resorts-logo-transparent.webp
+    file: 05_04e86dae-sunway-hotels-resorts-logo-.webp
+  - url: https://cdn.ploy.ai/81ce677b-f4a1-48fc-b9fa-991b297e3e24/user/670c4e12-flemings-hotels-logo-transparent.webp
+    file: 06_670c4e12-flemings-hotels-logo-transp.webp
+  - url: https://cdn.ploy.ai/81ce677b-f4a1-48fc-b9fa-991b297e3e24/user/20039e09-elaya-hotels-logo-transparent.webp
+    file: 07_20039e09-elaya-hotels-logo-transpare.webp
+  - url: https://cdn.ploy.ai/81ce677b-f4a1-48fc-b9fa-991b297e3e24/user/95cd6a97-g2s-logo.webp
+    file: 08_95cd6a97-g2s-logo.webp

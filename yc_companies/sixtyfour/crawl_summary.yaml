@@ -1,0 +1,40 @@
+slug: sixtyfour
+name: Sixtyfour
+website: https://www.sixtyfour.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.sixtyfour.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://demo.sixtyfour.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://compliance.sixtyfour.ai/overview
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://compliance.sixtyfour.a"
+  - url: https://demos.sixtyfour.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.sixtyfour.ai/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://demos.sixtyfour.ai/demos/founder-background-check
+    route: /demos/founder-background-check
+    file: demos/founder-background-check.md
+    status: success
+    images_saved: 0
+images: []

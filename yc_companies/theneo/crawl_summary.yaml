@@ -1,0 +1,58 @@
+slug: theneo
+name: Theneo
+website: https://theneo.io
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://theneo.io
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.theneo.io/blog/meet-elva-the-api-management-platform-that-makes-your-apis-agent-ready
+    route: /blog/meet-elva-the-api-management-platform-that-makes-your-apis-agent-ready
+    file: blog/meet-elva-the-api-management-platform-that-makes-your-apis-agent-ready.md
+    status: success
+    images_saved: 0
+  - url: https://www.theneo.io/enterprise
+    route: /enterprise
+    file: enterprise.md
+    status: success
+    images_saved: 0
+  - url: https://www.theneo.io/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.theneo.io/security
+    route: /security
+    file: security.md
+    status: success
+    images_saved: 0
+  - url: https://www.theneo.io/blog/how-to-review-documentation-before-publishing-without-git
+    route: /blog/how-to-review-documentation-before-publishing-without-git
+    file: blog/how-to-review-documentation-before-publishing-without-git.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/6618f6e1f5adf20e074c3a5b/69dfde195c777d24be406123_Group%201000004984.svg
+    file: 01_69dfde195c777d24be406123_Group_20100.svg
+  - url: https://cdn.prod.website-files.com/6618f6e1f5adf20e074c3a5b/69dfde195c777d24be406123_Group%201000004984.svg
+    file: 02_69dfde195c777d24be406123_Group_20100.svg
+  - url: https://cdn.prod.website-files.com/6618f6e1f5adf20e074c3a5b/66190715f30e5b8264a36ad7_nav%20button%20gradient.webp
+    file: 03_66190715f30e5b8264a36ad7_nav_20butto.webp
+  - url: https://cdn.prod.website-files.com/6618f6e1f5adf20e074c3a5b/66190715f30e5b8264a36ad7_nav%20button%20gradient.webp
+    file: 04_66190715f30e5b8264a36ad7_nav_20butto.webp
+  - url: https://cdn.prod.website-files.com/6618f6e1f5adf20e074c3a5b/66190715f30e5b8264a36ad7_nav%20button%20gradient.webp
+    file: 05_66190715f30e5b8264a36ad7_nav_20butto.webp
+  - url: https://cdn.prod.website-files.com/6618f6e1f5adf20e074c3a5b/66190715f30e5b8264a36ad7_nav%20button%20gradient.webp
+    file: 06_66190715f30e5b8264a36ad7_nav_20butto.webp
+  - url: https://cdn.prod.website-files.com/6618f6e1f5adf20e074c3a5b/69d9192e82e2ead056654b35_Frame%201321314262.svg
+    file: 07_69d9192e82e2ead056654b35_Frame_20132.svg
+  - url: https://cdn.prod.website-files.com/6618f6e1f5adf20e074c3a5b/69d9192e7526699ac050fd37_Frame%201321314228.svg
+    file: 08_69d9192e7526699ac050fd37_Frame_20132.svg

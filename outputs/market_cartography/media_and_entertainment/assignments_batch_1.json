@@ -1,0 +1,722 @@
+[
+  {
+    "slug": "jemi",
+    "l1": "Creator Economy",
+    "l2": "Creator Monetization & Commerce",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Website and store builder for creators and entrepreneurs."
+  },
+  {
+    "slug": "jinba",
+    "l1": "Digital Media & Publishing",
+    "l2": "Niche & Vertical Media Brands",
+    "l3": null,
+    "confidence": 0.5,
+    "adjacent": null,
+    "rationale": "Enterprise workflow automation; peripheral to media/entertainment."
+  },
+  {
+    "slug": "jitter",
+    "l1": "Video & Film Technology",
+    "l2": "Video Creation & Editing Tools",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Motion design and animation tool for video content creation."
+  },
+  {
+    "slug": "jumpcut",
+    "l1": "Creator Economy",
+    "l2": "Creator Monetization & Commerce",
+    "l3": null,
+    "confidence": 0.86,
+    "adjacent": null,
+    "rationale": "Helps creators go viral and monetize content."
+  },
+  {
+    "slug": "khabri",
+    "l1": "Audio Content & Podcasting",
+    "l2": "Podcast Platforms & Apps",
+    "l3": null,
+    "confidence": 0.87,
+    "adjacent": null,
+    "rationale": "India's largest podcast platform for audio content discovery."
+  },
+  {
+    "slug": "koala",
+    "l1": "Video & Film Technology",
+    "l2": "Niche Streaming & Video Content Platforms",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "Interactive platform for online teaching with game-based mechanics."
+  },
+  {
+    "slug": "koduco",
+    "l1": "Games & Interactive Entertainment",
+    "l2": "Game Studios & Publishers",
+    "l3": null,
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "Mobile game developer focused on multiplayer games."
+  },
+  {
+    "slug": "laudable",
+    "l1": "Creator Economy",
+    "l2": "Creator Monetization & Commerce",
+    "l3": null,
+    "confidence": 0.6,
+    "adjacent": null,
+    "rationale": "B2B tool for finding customer stories; borderline for media vertical."
+  },
+  {
+    "slug": "launchhear",
+    "l1": "Digital Media & Publishing",
+    "l2": "Publishing & Reading Platforms",
+    "l3": null,
+    "confidence": 0.55,
+    "adjacent": null,
+    "rationale": "PR platform for product launch; tangential to publishing."
+  },
+  {
+    "slug": "laylo",
+    "l1": "Music Technology",
+    "l2": "Music Industry & Artist Tools",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "CRM for musicians and events to manage drops and fan engagement."
+  },
+  {
+    "slug": "likebetter",
+    "l1": "Games & Interactive Entertainment",
+    "l2": "Esports, Competitive & Social Play",
+    "l3": null,
+    "confidence": 0.6,
+    "adjacent": null,
+    "rationale": "Online personality test game with voting mechanics."
+  },
+  {
+    "slug": "limrun",
+    "l1": "Games & Interactive Entertainment",
+    "l2": "Gaming Infrastructure & Backend",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": null,
+    "rationale": "Cloud sandbox infrastructure for game and app development."
+  },
+  {
+    "slug": "lithit",
+    "l1": "Sports, Live Events & Wagering",
+    "l2": "Live Event Infrastructure & Ticketing",
+    "l3": null,
+    "confidence": 0.7,
+    "adjacent": null,
+    "rationale": "Smart targets for shooting sports with analytics; niche sports tech."
+  },
+  {
+    "slug": "livement",
+    "l1": "Sports, Live Events & Wagering",
+    "l2": "Live Event Infrastructure & Ticketing",
+    "l3": null,
+    "confidence": 0.84,
+    "adjacent": null,
+    "rationale": "Event ticketing platform with fraud prevention and revenue control."
+  },
+  {
+    "slug": "loom",
+    "l1": "Video & Film Technology",
+    "l2": "Video Infrastructure & Delivery",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Cloud storage for media content (acquired by Dropbox)."
+  },
+  {
+    "slug": "lowkey",
+    "l1": "Games & Interactive Entertainment",
+    "l2": "Esports, Competitive & Social Play",
+    "l3": null,
+    "confidence": 0.83,
+    "adjacent": null,
+    "rationale": "Gaming moment capture and sharing platform (acquired by Niantic)."
+  },
+  {
+    "slug": "lucid",
+    "l1": "Games & Interactive Entertainment",
+    "l2": "User-Generated & Creator Game Platforms",
+    "l3": null,
+    "confidence": 0.81,
+    "adjacent": null,
+    "rationale": "Interactive video models for game simulation and world creation."
+  },
+  {
+    "slug": "lvl6",
+    "l1": "Games & Interactive Entertainment",
+    "l2": "Game Studios & Publishers",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Mobile MMO game studio focused on social gaming."
+  },
+  {
+    "slug": "machine-zone",
+    "l1": "Games & Interactive Entertainment",
+    "l2": "Game Studios & Publishers",
+    "l3": null,
+    "confidence": 0.87,
+    "adjacent": null,
+    "rationale": "Mobile social gaming pioneer with multiplayer focus."
+  },
+  {
+    "slug": "magic-instruments",
+    "l1": "Music Technology",
+    "l2": "Music Creation & Performance",
+    "l3": null,
+    "confidence": 0.84,
+    "adjacent": null,
+    "rationale": "Hardware instruments enabling anyone to play music instantly."
+  },
+  {
+    "slug": "makrwatch",
+    "l1": "Creator Economy",
+    "l2": "Creator Marketing, Analytics & Distribution",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "User acquisition platform connecting D2C brands with YouTube creators."
+  },
+  {
+    "slug": "matter",
+    "l1": "Digital Media & Publishing",
+    "l2": "Publishing & Reading Platforms",
+    "l3": null,
+    "confidence": 0.84,
+    "adjacent": null,
+    "rationale": "Modern reading app with content curation and audio features."
+  },
+  {
+    "slug": "mayhem",
+    "l1": "Games & Interactive Entertainment",
+    "l2": "Esports, Competitive & Social Play",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Gaming community platform with tournaments and leaderboards."
+  },
+  {
+    "slug": "meta",
+    "l1": "AR/VR & Immersive Experiences",
+    "l2": "AR/VR Hardware & Input Devices",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Augmented reality glasses with hand gesture control."
+  },
+  {
+    "slug": "minefold",
+    "l1": "Games & Interactive Entertainment",
+    "l2": "Gaming Infrastructure & Backend",
+    "l3": null,
+    "confidence": 0.86,
+    "adjacent": null,
+    "rationale": "Game server infrastructure for multiplayer games like Minecraft."
+  },
+  {
+    "slug": "mini-exhibitions",
+    "l1": "Video & Film Technology",
+    "l2": "Niche Streaming & Video Content Platforms",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": null,
+    "rationale": "Virtual events platform for remote teams using video."
+  },
+  {
+    "slug": "mino-games",
+    "l1": "Games & Interactive Entertainment",
+    "l2": "Game Studios & Publishers",
+    "l3": null,
+    "confidence": 0.89,
+    "adjacent": null,
+    "rationale": "Top-25 mobile gaming studio with proprietary games."
+  },
+  {
+    "slug": "miru",
+    "l1": "AR/VR & Immersive Experiences",
+    "l2": "AR/VR Applications & Developer Tools",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "AR app for furniture visualization using computer vision."
+  },
+  {
+    "slug": "mixed-media-labs",
+    "l1": "Video & Film Technology",
+    "l2": "Video Infrastructure & Delivery",
+    "l3": null,
+    "confidence": 0.55,
+    "adjacent": null,
+    "rationale": "Limited information; likely video/media infrastructure."
+  },
+  {
+    "slug": "mixr",
+    "l1": "Games & Interactive Entertainment",
+    "l2": "Esports, Competitive & Social Play",
+    "l3": null,
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "Social platform for remote team building through game tournaments."
+  },
+  {
+    "slug": "mixwit",
+    "l1": "Music Technology",
+    "l2": "Music Discovery & Consumer Apps",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": null,
+    "rationale": "Online mixtape creation and sharing service for music."
+  },
+  {
+    "slug": "mofe",
+    "l1": "AR/VR & Immersive Experiences",
+    "l2": "Immersive Content & Experience Platforms",
+    "l3": null,
+    "confidence": 0.83,
+    "adjacent": null,
+    "rationale": "VR media company creating immersive cinematic experiences."
+  },
+  {
+    "slug": "mojo",
+    "l1": "Video & Film Technology",
+    "l2": "Video Creation & Editing Tools",
+    "l3": null,
+    "confidence": 0.84,
+    "adjacent": null,
+    "rationale": "Mobile app for creating professional social media videos."
+  },
+  {
+    "slug": "multiverse",
+    "l1": "Games & Interactive Entertainment",
+    "l2": "User-Generated & Creator Game Platforms",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Web-based game creation platform with D&D-inspired mechanics."
+  },
+  {
+    "slug": "nettrons",
+    "l1": "Creator Economy",
+    "l2": "Social Content Creation",
+    "l3": null,
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "SciTok: platform for scientists to share research via short videos."
+  },
+  {
+    "slug": "novig",
+    "l1": "Sports, Live Events & Wagering",
+    "l2": "Sports Betting & Prediction Markets",
+    "l3": null,
+    "confidence": 0.89,
+    "adjacent": null,
+    "rationale": "Sports prediction market with commission-free trading."
+  },
+  {
+    "slug": "oddsview",
+    "l1": "Sports, Live Events & Wagering",
+    "l2": "Sports Betting & Prediction Markets",
+    "l3": null,
+    "confidence": 0.87,
+    "adjacent": null,
+    "rationale": "Sports betting analytics and odds aggregation terminal."
+  },
+  {
+    "slug": "omg-digital",
+    "l1": "Digital Media & Publishing",
+    "l2": "Niche & Vertical Media Brands",
+    "l3": null,
+    "confidence": 0.83,
+    "adjacent": null,
+    "rationale": "Digital media brand and content discovery for African audiences."
+  },
+  {
+    "slug": "omgpop",
+    "l1": "Games & Interactive Entertainment",
+    "l2": "Game Studios & Publishers",
+    "l3": null,
+    "confidence": 0.86,
+    "adjacent": null,
+    "rationale": "Social game developer for Facebook, mobile, and web."
+  },
+  {
+    "slug": "omnisio",
+    "l1": "Video & Film Technology",
+    "l2": "Video Creation & Editing Tools",
+    "l3": null,
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "Online video annotation and editing tool (acquired by Google)."
+  },
+  {
+    "slug": "peer5",
+    "l1": "Video & Film Technology",
+    "l2": "Video Infrastructure & Delivery",
+    "l3": null,
+    "confidence": 0.87,
+    "adjacent": null,
+    "rationale": "P2P CDN for efficient video streaming delivery."
+  },
+  {
+    "slug": "pengram",
+    "l1": "AR/VR & Immersive Experiences",
+    "l2": "AR/VR Applications & Developer Tools",
+    "l3": null,
+    "confidence": 0.81,
+    "adjacent": null,
+    "rationale": "Indoor navigation using AR on smartphones."
+  },
+  {
+    "slug": "pensil",
+    "l1": "Games & Interactive Entertainment",
+    "l2": "Gaming Infrastructure & Backend",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "White-label community platform SDKs for games and apps."
+  },
+  {
+    "slug": "players-lounge",
+    "l1": "Games & Interactive Entertainment",
+    "l2": "Esports, Competitive & Social Play",
+    "l3": null,
+    "confidence": 0.86,
+    "adjacent": null,
+    "rationale": "Gaming betting platform; gamers bet on their own gameplay."
+  },
+  {
+    "slug": "playmaker",
+    "l1": "Sports, Live Events & Wagering",
+    "l2": "Sports Media & Fan Engagement",
+    "l3": null,
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "Social infrastructure for fantasy sports players."
+  },
+  {
+    "slug": "playreader",
+    "l1": "Digital Media & Publishing",
+    "l2": "Publishing & Reading Platforms",
+    "l3": null,
+    "confidence": 0.55,
+    "adjacent": null,
+    "rationale": "Limited information; likely reading or publishing platform."
+  },
+  {
+    "slug": "plexus",
+    "l1": "AR/VR & Immersive Experiences",
+    "l2": "AR/VR Hardware & Input Devices",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "High-performance gloves for VR/AR interaction."
+  },
+  {
+    "slug": "pocket-worlds",
+    "l1": "Games & Interactive Entertainment",
+    "l2": "User-Generated & Creator Game Platforms",
+    "l3": null,
+    "confidence": 0.87,
+    "adjacent": null,
+    "rationale": "Platform for creators to build games and virtual worlds (Highrise)."
+  },
+  {
+    "slug": "pokerclubhub",
+    "l1": "Games & Interactive Entertainment",
+    "l2": "Game Marketplaces & Distribution",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Licensed poker club platform with regulated gameplay."
+  },
+  {
+    "slug": "product-hunt",
+    "l1": "Creator Economy",
+    "l2": "Social Content Creation",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": null,
+    "rationale": "Community platform for product discovery and sharing."
+  },
+  {
+    "slug": "pursuit",
+    "l1": "Games & Interactive Entertainment",
+    "l2": "Esports, Competitive & Social Play",
+    "l3": null,
+    "confidence": 0.84,
+    "adjacent": null,
+    "rationale": "Revlo: streamer engagement and monetization for esports."
+  },
+  {
+    "slug": "quest",
+    "l1": "Audio Content & Podcasting",
+    "l2": "Audio Subscriptions & Monetization",
+    "l3": null,
+    "confidence": 0.76,
+    "adjacent": null,
+    "rationale": "Audio Q&A platform with expert-recorded career advice clips."
+  },
+  {
+    "slug": "qulture-rocks",
+    "l1": "Digital Media & Publishing",
+    "l2": "Niche & Vertical Media Brands",
+    "l3": null,
+    "confidence": 0.5,
+    "adjacent": null,
+    "rationale": "HR/culture platform; peripheral to media/entertainment."
+  },
+  {
+    "slug": "rally",
+    "l1": "Video & Film Technology",
+    "l2": "Video Infrastructure & Delivery",
+    "l3": null,
+    "confidence": 0.7,
+    "adjacent": null,
+    "rationale": "Video chat platform for social events with group visibility."
+  },
+  {
+    "slug": "reble",
+    "l1": "Music Technology",
+    "l2": "Music Discovery & Consumer Apps",
+    "l3": null,
+    "confidence": 0.77,
+    "adjacent": null,
+    "rationale": "P2P music sharing service across devices."
+  },
+  {
+    "slug": "recurious",
+    "l1": "Music Technology",
+    "l2": "Music Discovery & Consumer Apps",
+    "l3": null,
+    "confidence": 0.76,
+    "adjacent": null,
+    "rationale": "TheSixtyOne: community-driven music discovery and voting."
+  },
+  {
+    "slug": "remix-3",
+    "l1": "Creator Economy",
+    "l2": "Creator Marketing, Analytics & Distribution",
+    "l3": null,
+    "confidence": 0.84,
+    "adjacent": null,
+    "rationale": "AI-powered social media content creation and distribution."
+  },
+  {
+    "slug": "rune",
+    "l1": "Games & Interactive Entertainment",
+    "l2": "Gaming Infrastructure & Backend",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Multiplayer game SDK and backend for indie game developers."
+  },
+  {
+    "slug": "scope-ar",
+    "l1": "AR/VR & Immersive Experiences",
+    "l2": "AR/VR Applications & Developer Tools",
+    "l3": null,
+    "confidence": 0.86,
+    "adjacent": null,
+    "rationale": "Enterprise AR platform for remote guidance and training."
+  },
+  {
+    "slug": "shortkit",
+    "l1": "Video & Film Technology",
+    "l2": "Video Infrastructure & Delivery",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Media infrastructure SDK for TikTok-grade short-form video experiences."
+  },
+  {
+    "slug": "shred-video",
+    "l1": "Video & Film Technology",
+    "l2": "Video Creation & Editing Tools",
+    "l3": null,
+    "confidence": 0.83,
+    "adjacent": null,
+    "rationale": "Automatic video editing matched to music for sports footage."
+  },
+  {
+    "slug": "simmery",
+    "l1": "Digital Media & Publishing",
+    "l2": "Niche & Vertical Media Brands",
+    "l3": null,
+    "confidence": 0.5,
+    "adjacent": null,
+    "rationale": "Limited information; likely inactive small project."
+  },
+  {
+    "slug": "sketchbox",
+    "l1": "AR/VR & Immersive Experiences",
+    "l2": "AR/VR Applications & Developer Tools",
+    "l3": null,
+    "confidence": 0.84,
+    "adjacent": null,
+    "rationale": "WordPress-like platform for creating VR training simulations."
+  },
+  {
+    "slug": "skylights",
+    "l1": "AR/VR & Immersive Experiences",
+    "l2": "Immersive Content & Experience Platforms",
+    "l3": null,
+    "confidence": 0.83,
+    "adjacent": null,
+    "rationale": "VR cinematic entertainment for captive audiences (passengers)."
+  },
+  {
+    "slug": "slinkset",
+    "l1": "Digital Media & Publishing",
+    "l2": "Publishing & Reading Platforms",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": null,
+    "rationale": "Social news platform allowing community voting on content."
+  },
+  {
+    "slug": "snipd",
+    "l1": "Digital Media & Publishing",
+    "l2": "Publishing & Reading Platforms",
+    "l3": null,
+    "confidence": 0.68,
+    "adjacent": null,
+    "rationale": "Content bookmarking and curation tool for web articles."
+  },
+  {
+    "slug": "snipshot",
+    "l1": "Video & Film Technology",
+    "l2": "Video Creation & Editing Tools",
+    "l3": null,
+    "confidence": 0.76,
+    "adjacent": null,
+    "rationale": "Browser-based photo editor with quick-edit capabilities."
+  },
+  {
+    "slug": "songkick",
+    "l1": "Music Technology",
+    "l2": "Music Industry & Artist Tools",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Concert tracking and live music event discovery service."
+  },
+  {
+    "slug": "startplaying-games",
+    "l1": "Games & Interactive Entertainment",
+    "l2": "Esports, Competitive & Social Play",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Marketplace for finding DMs and players for tabletop games."
+  },
+  {
+    "slug": "storyboarder",
+    "l1": "Creator Economy",
+    "l2": "Creator Monetization & Commerce",
+    "l3": null,
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "Platform for creating, sharing, and monetizing webcomics."
+  },
+  {
+    "slug": "streamup",
+    "l1": "Music Technology",
+    "l2": "Music Discovery & Consumer Apps",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": null,
+    "rationale": "Live streaming community for music videos and discovery."
+  },
+  {
+    "slug": "streem",
+    "l1": "Video & Film Technology",
+    "l2": "Video Infrastructure & Delivery",
+    "l3": null,
+    "confidence": 0.76,
+    "adjacent": null,
+    "rationale": "Cloud storage and streaming for personal media content."
+  },
+  {
+    "slug": "sunu",
+    "l1": "AR/VR & Immersive Experiences",
+    "l2": "AR/VR Hardware & Input Devices",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "AR wearable using radar and haptics for blind users; accessibility focus."
+  },
+  {
+    "slug": "supermedium",
+    "l1": "AR/VR & Immersive Experiences",
+    "l2": "Immersive Content & Experience Platforms",
+    "l3": null,
+    "confidence": 0.84,
+    "adjacent": null,
+    "rationale": "VR space for reading, browsing, socializing in immersive environment."
+  },
+  {
+    "slug": "supertone",
+    "l1": "Music Technology",
+    "l2": "Music Creation & Performance",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "Platform for finding and sharing music samples with musicians."
+  },
+  {
+    "slug": "svbtle",
+    "l1": "Digital Media & Publishing",
+    "l2": "Publishing & Reading Platforms",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Clean publishing platform designed for long-form writing."
+  },
+  {
+    "slug": "swipehouse",
+    "l1": "Creator Economy",
+    "l2": "Creator Marketing, Analytics & Distribution",
+    "l3": null,
+    "confidence": 0.84,
+    "adjacent": null,
+    "rationale": "TikTok creator network connecting celebs with brand deals."
+  },
+  {
+    "slug": "tagmango",
+    "l1": "Creator Economy",
+    "l2": "Creator Monetization & Commerce",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Creator SaaS tool for monetization and community building in India."
+  },
+  {
+    "slug": "taro",
+    "l1": "Creator Economy",
+    "l2": "Creator Marketing, Analytics & Distribution",
+    "l3": null,
+    "confidence": 0.7,
+    "adjacent": null,
+    "rationale": "Tech engineer community platform; borderline for creator economy focus."
+  },
+  {
+    "slug": "tech-in-asia",
+    "l1": "Digital Media & Publishing",
+    "l2": "Niche & Vertical Media Brands",
+    "l3": null,
+    "confidence": 0.87,
+    "adjacent": null,
+    "rationale": "Technology media brand focused on Asia tech and startups."
+  }
+]

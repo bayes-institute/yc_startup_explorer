@@ -1,0 +1,43 @@
+slug: huscarl
+name: Huscarl
+website: https://www.huscarl.io/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 3
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.huscarl.io/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 3
+  - url: https://www.huscarl.io/about.html
+    route: /about.html
+    file: about.html.md
+    status: success
+    images_saved: 2
+  - url: https://www.huscarl.io/index.html
+    route: /index.html
+    file: index.html.md
+    status: success
+    images_saved: 3
+images:
+  - url: https://www.huscarl.io/images/high/flood_risk_first_frame.webp
+    file: 01_flood_risk_first_frame.webp
+  - url: https://www.huscarl.io/1_sEsXxO_47cgt3ZCf5cthRw.webp
+    file: 02_1_sEsXxO_47cgt3ZCf5cthRw.webp
+  - url: https://www.huscarl.io/logo-white-transparent.webp
+    file: 03_logo-white-transparent.webp
+  - url: https://www.huscarl.io/1_sEsXxO_47cgt3ZCf5cthRw.webp
+    file: 04_1_sEsXxO_47cgt3ZCf5cthRw.webp
+  - url: https://www.huscarl.io/logo-white-transparent.webp
+    file: 05_logo-white-transparent.webp
+  - url: https://www.huscarl.io/1_sEsXxO_47cgt3ZCf5cthRw.webp
+    file: 06_1_sEsXxO_47cgt3ZCf5cthRw.webp
+  - url: https://www.huscarl.io/logo-white-transparent.webp
+    file: 07_logo-white-transparent.webp
+  - url: https://www.huscarl.io/images/low/flood_risk_first_frame.webp
+    file: 08_flood_risk_first_frame.webp

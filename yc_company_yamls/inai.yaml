@@ -1,0 +1,61 @@
+slug: inai
+name: inai
+url: https://www.ycombinator.com/companies/inai
+tagline: Segment for global payments
+description: "inai provides a single integration for global payments to help companies take digital payments across the globe.  \r\n\r\nIts a single integration for a merchant that will provide connections to all payment gateways ( Stripe/ Adyen/ Braintree), wallets ( Paypal, Apple Pay, Google Pay) , BNPL providers ( Klarna / affirm / afterpay), fraud ( Sift , riskified etc). \r\n\r\nMerchants will have a no-code dashboard to customize the checkout by region ( Show Apple pay and stripe in US along with USD pricing but show Klarna, Google Pay and Sofort in Germany with pricing in Eur for e.g)\r\n\r\nMerchants can also easily switch between providers and your data stays with you on Inai rather than with PSP like stripe making switch to Adyen or Braintree easy."
+batch: S21
+batch_name: Summer 2021
+status: Acquired
+year_founded: 2021
+team_size: 14
+location: London, United Kingdom
+city: London
+country: GB
+industries:
+  - Fintech
+  - SaaS
+market_industries:
+  primary: Financial Services
+  secondary: Software
+  segment:
+    l1: Payments & Money Movement
+    l2: Merchant Acceptance & Payment Processing
+    confidence: 0.95
+    rationale: Global payments integration platform for merchants accepting multiple payment methods and gateways.
+tags: null
+links:
+  website: https://www.inai.io
+  linkedin: https://www.linkedin.com/company/inai-co/?viewAsMember=true
+  twitter: https://twitter.com/inaitech
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/inai
+  github: https://github.com/inaitech
+founders:
+  - name: Anta Pattabiraman
+    role: Founder
+    bio: |-
+      Ex-banker turned serial entrepreneur
+      Sold my first startup Auro ( Connected fitness ) to start my new venture Inai
+      At Inai , we are building segment for payments- single integration for all your payment needs ( Gateways, wallets, BNPLs, open banking, crypto, fraud, tax , loyalty and more)
+      Love tech and sport
+      Live in the Uk with wife and son
+    twitter: null
+    linkedin: https://www.linkedin.com/in/anantharaman-pattabiraman-87532a4/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/e0af433ec7a05eac0e243b71b068513cd8c0e3bd.jpg
+news:
+  - title: How Inai is enabling Indian merchants collect cross-border payments
+    url: https://yourstory.com/2022/08/inai-enables-indian-merchants-collect-border-payments/amp
+    date: Aug 02, 2022
+  - title: Fintech startup inai lets businesses set up a global payment stack in minutes
+    url: https://yourstory.com/2022/06/fintech-startup-inai-businesses-no-code-global-payment-stack/amp
+    date: Jun 22, 2022
+  - title: YC-backed fintech startup inai raises $4M from Paua Ventures, 9Unicorns, others
+    url: https://yourstory.com/2021/09/fintech-saas-startup-inai-funding-9unicorns-paua-ventures/amp
+    date: Sep 20, 2021
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 24329
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/da59c4349b82e705e29606d58cbb24dfe644ab79.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

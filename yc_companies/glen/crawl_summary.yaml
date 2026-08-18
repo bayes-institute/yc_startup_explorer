@@ -1,0 +1,42 @@
+slug: glen
+name: Glen
+website: https://www.tryglen.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.tryglen.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://app.tryglen.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.tryglen.com/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://www.tryglen.com/vision
+    route: /vision
+    file: vision.md
+    status: success
+    images_saved: 0
+  - url: https://www.tryglen.com/sub-processors
+    route: /sub-processors
+    file: sub-processors.md
+    status: success
+    images_saved: 0
+  - url: https://www.tryglen.com/blog/replaying-100-prs
+    route: /blog/replaying-100-prs
+    file: blog/replaying-100-prs.md
+    status: success
+    images_saved: 0
+images: []

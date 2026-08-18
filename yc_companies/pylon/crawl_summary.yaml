@@ -1,0 +1,66 @@
+slug: pylon
+name: Pylon
+website: https://www.pylonump.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.pylonump.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://pylonump.com/products/utility-management-platform
+    route: /products/utility-management-platform
+    file: products/utility-management-platform.md
+    status: success
+    images_saved: 0
+  - url: https://pylonump.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://pylonump.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://pylonump.com/demo
+    route: /demo
+    file: demo.md
+    status: success
+    images_saved: 0
+  - url: https://pylonump.com/solutions
+    route: /solutions
+    file: solutions.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://cdn.sanity.io/images/xfnv1cfk/test/d0dfb7c4655966b8fdb4d04a0179ad98d08fb505-5461x8192.jpg?w=5461&h=8192&auto=format
+    file: 01_d0dfb7c4655966b8fdb4d04a0179ad98d08f.jpg
+  - url: >-
+      https://cdn.sanity.io/images/xfnv1cfk/test/bd140b3b1d436338e0192b5efb4eaf62c6e41189-3456x4320.jpg?w=3456&h=4320&auto=format
+    file: 02_bd140b3b1d436338e0192b5efb4eaf62c6e4.jpg
+  - url: >-
+      https://cdn.sanity.io/images/xfnv1cfk/test/bd140b3b1d436338e0192b5efb4eaf62c6e41189-3456x4320.jpg?w=3456&h=4320&auto=format
+    file: 03_bd140b3b1d436338e0192b5efb4eaf62c6e4.jpg
+  - url: >-
+      https://cdn.sanity.io/images/xfnv1cfk/test/416c3e75eff3c90c368603d9a90ebde2a4494086-2903x3629.jpg?w=2903&h=3629&auto=format
+    file: 04_416c3e75eff3c90c368603d9a90ebde2a449.jpg
+  - url: >-
+      https://cdn.sanity.io/images/xfnv1cfk/test/6112ae1f815989473314b8e1c1cacd0adc75c690-7254x4841.jpg?w=7254&h=4841&auto=format
+    file: 05_6112ae1f815989473314b8e1c1cacd0adc75.jpg
+  - url: >-
+      https://cdn.sanity.io/images/xfnv1cfk/test/6112ae1f815989473314b8e1c1cacd0adc75c690-7254x4841.jpg?w=7254&h=4841&auto=format
+    file: 06_6112ae1f815989473314b8e1c1cacd0adc75.jpg
+  - url: >-
+      https://cdn.sanity.io/images/xfnv1cfk/test/1888be56bc4998a7a47559b5c96f20d8477d2f86-4000x2667.jpg?w=4000&h=2667&auto=format
+    file: 07_1888be56bc4998a7a47559b5c96f20d8477d.jpg
+  - url: >-
+      https://cdn.sanity.io/images/xfnv1cfk/test/be837224d37370dba78373a772af51d362e04377-2048x1365.jpg?w=2048&h=1365&auto=format
+    file: 08_be837224d37370dba78373a772af51d362e0.jpg

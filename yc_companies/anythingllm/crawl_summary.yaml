@@ -1,0 +1,58 @@
+slug: anythingllm
+name: AnythingLLM
+website: https://anythingllm.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://anythingllm.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://docs.anythingllm.com/pro/overview
+    route: /pro/overview
+    file: pro/overview.md
+    status: success
+    images_saved: 0
+  - url: https://docs.anythingllm.com/features/security-and-access
+    route: /features/security-and-access
+    file: features/security-and-access.md
+    status: success
+    images_saved: 0
+  - url: https://docs.anythingllm.com/features/all-features
+    route: /features/all-features
+    file: features/all-features.md
+    status: success
+    images_saved: 0
+  - url: https://docs.anythingllm.com/features/ai-agents
+    route: /features/ai-agents
+    file: features/ai-agents.md
+    status: success
+    images_saved: 0
+  - url: https://docs.anythingllm.com/features/agent-surveys
+    route: /features/agent-surveys
+    file: features/agent-surveys.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://anythingllm.com/images/home/meeting-assistant.webp
+    file: 01_meeting-assistant.webp
+  - url: https://anythingllm.com/images/home/step-download.webp
+    file: 02_step-download.webp
+  - url: https://anythingllm.com/images/home/step-model.webp
+    file: 03_step-model.webp
+  - url: https://anythingllm.com/images/home/step-chat.webp
+    file: 04_step-chat.webp
+  - url: https://anythingllm.com/images/home/step-cloud.webp
+    file: 05_step-cloud.webp
+  - url: https://anythingllm.com/images/home/logos/nokia.webp
+    file: 06_nokia.webp
+  - url: https://anythingllm.com/images/home/logos/nokia.webp
+    file: 07_nokia.webp
+  - url: https://anythingllm.com/images/home/logos/nokia.webp
+    file: 08_nokia.webp

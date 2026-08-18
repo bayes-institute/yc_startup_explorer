@@ -1,0 +1,64 @@
+slug: arini
+name: Arini
+website: https://www.arini.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 4
+pages_failed: 2
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.arini.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.arini.ai/case-study/how-wolfe-dental-turned-500-missed-calls-per-month-into-140k-of-added-production
+    route: /case-study/how-wolfe-dental-turned-500-missed-calls-per-month-into-140k-of-added-production
+    file: case-study/how-wolfe-dental-turned-500-missed-calls-per-month-into-140k-of-added-production.md
+    status: success
+    images_saved: 0
+  - url: >-
+      https://www.arini.ai/case-study/how-sunrise-oral-surgery-books-9-000-in-monthly-production-from-calls-that-used-to-go-unanswered
+    route: /case-study/how-sunrise-oral-surgery-books-9-000-in-monthly-production-from-calls-that-used-to-go-unanswered
+    file: case-study/how-sunrise-oral-surgery-books-9-000-in-monthly-production-from-calls-that-used-to-go-unanswered.md
+    status: success
+    images_saved: 0
+  - url: https://www.arini.ai/case-study/how-normandy-lake-dentistry-turned-missed-calls-into-500k-in-production
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.arini.ai/case-stud"
+  - url: >-
+      https://www.arini.ai/case-study/how-arini-enabled-rapid-growth-in-record-time-and-booked-1m-in-production-for-unified-dental-care
+    route: /case-study/how-arini-enabled-rapid-growth-in-record-time-and-booked-1m-in-production-for-unified-dental-care
+    file: case-study/how-arini-enabled-rapid-growth-in-record-time-and-booked-1m-in-production-for-unified-dental-care.md
+    status: success
+    images_saved: 0
+  - url: >-
+      https://www.arini.ai/case-study/how-arini-generated-pearl-street-dental-partners-342-000-of-production-value-in-10-months
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.arini.ai/case-stud"
+images:
+  - url: https://cdn.prod.website-files.com/6979ee185c5ab85c39c968f9/6a2009f152da44f6a54e574d_Hero%20(1)%20(1).png
+    file: 01_6a2009f152da44f6a54e574d_Hero_20_1__.png
+  - url: >-
+      https://cdn.prod.website-files.com/6989ef9f85127d3eab34cbb4/6a26c293e983b794da92e663_ian-max-mccusker-sunrise-os%20(1)%20(3)%20(1).jpeg
+    file: 02_6a26c293e983b794da92e663_ian-max-mcc.jpeg
+  - url: >-
+      https://cdn.prod.website-files.com/6989ef9f85127d3eab34cbb4/6a201d6f81a556888b2673f6_Jeff%20Wolfe%20-%20Wolfe%20Dental%20(1)%20(1).jpg
+    file: 03_6a201d6f81a556888b2673f6_Jeff_20Wolf.jpg
+  - url: >-
+      https://cdn.prod.website-files.com/6989ef9f85127d3eab34cbb4/6a201d6f81a556888b2673f6_Jeff%20Wolfe%20-%20Wolfe%20Dental%20(1)%20(1).jpg
+    file: 04_6a201d6f81a556888b2673f6_Jeff_20Wolf.jpg
+  - url: >-
+      https://cdn.prod.website-files.com/6989ef9f85127d3eab34cbb4/6a3b6dd23b040c6d0cd3d624_normandy-lake-danya-croped.jpeg
+    file: 05_6a3b6dd23b040c6d0cd3d624_normandy-la.jpeg
+  - url: >-
+      https://cdn.prod.website-files.com/6989ef9f85127d3eab34cbb4/6a3b6dd23b040c6d0cd3d624_normandy-lake-danya-croped.jpeg
+    file: 06_6a3b6dd23b040c6d0cd3d624_normandy-la.jpeg
+  - url: >-
+      https://cdn.prod.website-files.com/6989ef9f85127d3eab34cbb4/6a46198634f15c18c135c903_Gemini_Generated_Image_74lp6j74lp6j74lp%20(1).png
+    file: 07_6a46198634f15c18c135c903_Gemini_Gene.png
+  - url: >-
+      https://cdn.prod.website-files.com/6989ef9f85127d3eab34cbb4/6a46198634f15c18c135c903_Gemini_Generated_Image_74lp6j74lp6j74lp%20(1).png
+    file: 08_6a46198634f15c18c135c903_Gemini_Gene.png

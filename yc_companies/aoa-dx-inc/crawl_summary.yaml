@@ -1,0 +1,33 @@
+slug: aoa-dx-inc
+name: AOA Dx
+website: https://www.aoadx.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.aoadx.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+images:
+  - url: https://aoadx.com/wp-content/uploads/2023/12/pic.webp
+    file: 01_pic.webp
+  - url: https://aoadx.com/wp-content/uploads/2022/11/akrivis-GD.png
+    file: 02_akrivis-GD.png
+  - url: https://aoadx.com/wp-content/uploads/2022/11/logo-aoa.png
+    file: 03_logo-aoa.png
+  - url: https://aoadx.com/wp-content/uploads/2022/11/AOA-logo-white.png
+    file: 04_AOA-logo-white.png
+  - url: https://aoadx.com/wp-content/uploads/2023/12/bloomberg.png
+    file: 05_bloomberg.png
+  - url: https://aoadx.com/wp-content/uploads/2022/12/41591f_3794b7c3fa134343a45534e92b8ae237mv2.png
+    file: 06_41591f_3794b7c3fa134343a45534e92b8ae.png
+  - url: https://aoadx.com/wp-content/uploads/2022/12/41591f_80cabe0f77934601846574966ef57f24mv2.png
+    file: 07_41591f_80cabe0f77934601846574966ef57.png
+  - url: https://aoadx.com/wp-content/uploads/2022/12/Business_Insider_Logo.svg.png
+    file: 08_Business_Insider_Logo_svg.png

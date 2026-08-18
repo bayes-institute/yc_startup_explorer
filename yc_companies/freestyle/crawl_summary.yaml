@@ -1,0 +1,58 @@
+slug: freestyle
+name: Freestyle
+website: https://www.freestyle.sh
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.freestyle.sh
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.freestyle.sh/products
+    route: /products
+    file: products.md
+    status: success
+    images_saved: 0
+  - url: https://www.freestyle.sh/products/vms
+    route: /products/vms
+    file: products/vms.md
+    status: success
+    images_saved: 0
+  - url: https://www.freestyle.sh/products/git
+    route: /products/git
+    file: products/git.md
+    status: success
+    images_saved: 0
+  - url: https://www.freestyle.sh/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.freestyle.sh/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.freestyle.sh/investor-logos/ycombinator.png
+    file: 01_ycombinator.png
+  - url: https://www.freestyle.sh/investor-logos/hustle-fund.svg
+    file: 02_hustle-fund.svg
+  - url: https://www.freestyle.sh/investor-logos/two-sigma-ventures.png
+    file: 03_two-sigma-ventures.png
+  - url: https://www.freestyle.sh/customer-logos/vibeflow.png
+    file: 04_vibeflow.png
+  - url: https://www.freestyle.sh/customer-logos/vibeflow.png
+    file: 05_vibeflow.png
+  - url: https://www.freestyle.sh/investor-logos/floodgate.svg
+    file: 06_floodgate.svg
+  - url: https://www.freestyle.sh/customer-logos/a0.svg
+    file: 07_a0.svg
+  - url: https://www.freestyle.sh/customer-logos/a0.svg
+    file: 08_a0.svg

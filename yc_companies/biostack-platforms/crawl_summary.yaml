@@ -1,0 +1,66 @@
+slug: biostack-platforms
+name: BioStack Platforms
+website: https://www.getbiostack.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.getbiostack.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.getbiostack.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.getbiostack.com/cart
+    route: /cart
+    file: cart.md
+    status: success
+    images_saved: 0
+  - url: https://www.getbiostack.com/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://www.getbiostack.com/get-started
+    route: /get-started
+    file: get-started.md
+    status: success
+    images_saved: 0
+  - url: https://www.getbiostack.com/blog/trojan-horsing-evals
+    route: /blog/trojan-horsing-evals
+    file: blog/trojan-horsing-evals.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://images.squarespace-cdn.com/content/v1/6714140e7373782978f9d3a6/87e1a3e9-f45c-480b-89bc-8c849e387250/hp3.jpg
+    file: 01_hp3.jpg
+  - url: >-
+      https://images.squarespace-cdn.com/content/v1/6714140e7373782978f9d3a6/1730790185493-KXDUES134V74LYPNI9ZZ/unsplash-image-L7en7Lb-Ovc.jpg
+    file: 02_unsplash-image-L7en7Lb-Ovc.jpg
+  - url: >-
+      https://images.squarespace-cdn.com/content/v1/6714140e7373782978f9d3a6/5649c710-7b86-4901-943f-a8faf28afaec/bfx2.png
+    file: 03_bfx2.png
+  - url: >-
+      https://images.squarespace-cdn.com/content/v1/6714140e7373782978f9d3a6/84a8b931-9d2e-4c52-842a-be37c0efd416/Yup%2C+We+are+Skewed+-+Statistics+Stochastic+Math+by+merchmafia.jpg
+    file: 04_Yup_2C_We_are_Skewed_-_Statistics_St.jpg
+  - url: >-
+      https://images.squarespace-cdn.com/content/v1/6714140e7373782978f9d3a6/75cc52fa-b345-4112-abc7-81f8bab327c4/Screenshot+2024-11-04+at+23.30.23.jpg
+    file: 05_Screenshot_2024-11-04_at_23_30_23.jpg
+  - url: >-
+      https://images.squarespace-cdn.com/content/v1/6714140e7373782978f9d3a6/e7c94e57-1720-4716-9451-a6e39daf0ba4/heart.jpg
+    file: 06_heart.jpg
+  - url: >-
+      https://images.squarespace-cdn.com/content/v1/6714140e7373782978f9d3a6/345bd649-384d-4a31-ae4d-29af1bb84ae0/yc.webp
+    file: 07_yc.webp
+  - url: >-
+      https://images.squarespace-cdn.com/content/v1/6714140e7373782978f9d3a6/b4f152e9-87e2-4e3b-a978-2d1699df868f/verdict.png
+    file: 08_verdict.png

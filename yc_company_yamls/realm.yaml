@@ -1,0 +1,51 @@
+slug: realm
+name: Realm
+url: https://www.ycombinator.com/companies/realm
+tagline: Better data structures = no DB.
+description: Realm (formerly tight.db) is a mobile database that enables its users to develop applications faster, develop applications that are fast, and craft amazing user experiences. Realm is a replacement for SQLite & Core Data. It can save users thousands of lines of code & weeks of work, and lets them craft amazing new user experiences. It is a Y Combinator company, headquartered in San Francisco.
+batch: S11
+batch_name: Summer 2011
+status: Acquired
+year_founded: 2011
+team_size: 51
+location: San Francisco
+city: San Francisco
+country: US
+industries: null
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: Databases, Storage & Data Engineering Infrastructure
+    confidence: 0.9
+    rationale: Realm is a mobile database replacing SQLite and Core Data with better data structures, bought by backend and mobile engineers to power applications. This is a canonical database infrastructure product.
+tags: null
+links:
+  website: http://realm.io
+  linkedin: null
+  twitter: null
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/realm-2
+  github: null
+founders:
+  - name: Alexander Stigsen
+    role: Founder/CEO
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/astigsen/
+    avatar: /avatars/thumb/missing.png
+  - name: Bjarne Christiansen
+    role: Founder
+    bio: Experienced founder and CEO known for driving growth through technology and creative problem-solving. I have successfully built and led startups like Cohera Inc and Realm, delivering cutting-edge solutions in industrial condition monitoring and mobile database technology. With expertise in software development, strategic planning, and team leadership, I continue to make a significant impact in the industry as a Founder in the byFounders Collective and strategic advisor at SafeDeploy.
+    twitter: https://twitter.com/bjarnec
+    linkedin: https://www.linkedin.com/in/bjchrist
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a6b710c11b4a8632c93fea25fd9bd8ce9a577649.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 96
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/e7c0efa8c2a26fb6420ba78e65ca6bed2a565d94.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

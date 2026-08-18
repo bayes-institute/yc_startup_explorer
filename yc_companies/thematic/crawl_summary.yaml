@@ -1,0 +1,61 @@
+slug: thematic
+name: Thematic
+website: http://www.getthematic.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://www.getthematic.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.getthematic.com/product/security-and-compliance
+    route: /product/security-and-compliance
+    file: product/security-and-compliance.md
+    status: success
+    images_saved: 0
+  - url: https://www.getthematic.com/product/watch-demo
+    route: /product/watch-demo
+    file: product/watch-demo.md
+    status: success
+    images_saved: 0
+  - url: https://www.getthematic.com/solutions/customer-experience
+    route: /solutions/customer-experience
+    file: solutions/customer-experience.md
+    status: success
+    images_saved: 0
+  - url: https://www.getthematic.com/solutions/voice-of-customer
+    route: /solutions/voice-of-customer
+    file: solutions/voice-of-customer.md
+    status: success
+    images_saved: 0
+  - url: https://www.getthematic.com/product/plan-and-pricing
+    route: /product/plan-and-pricing
+    file: product/plan-and-pricing.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/6641d3051a4e3c3f8f0e3063/69dc500885187a07e415baeb_step%203%20-%20understand.png
+    file: 01_69dc500885187a07e415baeb_step_203_20.png
+  - url: https://cdn.prod.website-files.com/6641d3051a4e3c3f8f0e3063/69dc5008729f9ab3c076b14c_One%20layer.png
+    file: 02_69dc5008729f9ab3c076b14c_One_20layer.png
+  - url: https://cdn.prod.website-files.com/6641d3051a4e3c3f8f0e3063/69dc5008f3ed7d916fdabea8_Route.png
+    file: 03_69dc5008f3ed7d916fdabea8_Route.png
+  - url: https://cdn.prod.website-files.com/6641d3051a4e3c3f8f0e3063/69dc5008aad8390f6e3fec50_Predictive%20score.png
+    file: 04_69dc5008aad8390f6e3fec50_Predictive_.png
+  - url: >-
+      https://cdn.prod.website-files.com/6641d3051a4e3c3f8f0e3063/692f6084efe21cabf45f98ac_testimonial-cards_client-image.webp
+    file: 05_692f6084efe21cabf45f98ac_testimonial.webp
+  - url: >-
+      https://cdn.prod.website-files.com/6641d3051a4e3c3f8f0e3063/692f6083d1c392d49324fddf_testimonial-cards_client-image2.webp
+    file: 06_692f6083d1c392d49324fddf_testimonial.webp
+  - url: >-
+      https://cdn.prod.website-files.com/6641d3051a4e3c3f8f0e3063/692f60842a63c97ab48e8c64_testimonial-cards_client-image5.webp
+    file: 07_692f60842a63c97ab48e8c64_testimonial.webp
+  - url: https://cdn.prod.website-files.com/6641d3051a4e3c3f8f0e3063/6937903a44033a36f455065e_DD_RoyAls_1.jpg
+    file: 08_6937903a44033a36f455065e_DD_RoyAls_1.jpg

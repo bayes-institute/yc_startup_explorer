@@ -1,0 +1,50 @@
+slug: audiofocus
+name: AudioFocus
+url: https://www.ycombinator.com/companies/audiofocus
+tagline: Hearing aids that work in noisy places, like restaurants, using ML.
+description: "If we've learned anything in the last few years it's that spending time with our friends and family is essential to our well-being and happiness. Unfortunately, loud and noisy places like weddings and family gatherings hinder human connection, especially for the hearing impaired. In fact, the biggest unmet need in the entire hearing healthcare industry is hearing in noisy places. AudioFocus helps patients hear in these environments by only enhancing voices nearby the patients and ignoring ones farther away. We do this using acoustics informed machine learning and custom microphone array design.\r\n\r\nOur goal is to increase the adoption rate of 37M US adults with hearing loss, only 8M use hearing aids today.\r\n\r\nFounded by Auditory Neuroscientist & AI expert and a Hearing Aid hardware design expert."
+batch: S19
+batch_name: Summer 2019
+status: Inactive
+year_founded: 2019
+team_size: 4
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Deep Learning
+  - Hardware
+  - Medical Devices
+market_industries:
+  primary: AI
+  secondary: Manufacturing
+  segment:
+    l1: Embodied AI
+    l2: Medical & Care Robotics
+    l3: Medical, Surgical & Care Robots
+    confidence: 0.68
+    adjacent: Personal AI > Health & Wellbeing > Personal Health, Fitness & Wellness
+    rationale: AudioFocus builds ML-powered hearing aids that filter out noise in environments like restaurants — physical medical devices with embedded AI whose value requires the hardware, fitting Embodied AI's medical device category.
+tags: null
+links:
+  website: http://audiofocus.io
+  linkedin: null
+  twitter: https://twitter.com/AudioFocus
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Shariq Mobin
+    role: Founder
+    bio: Machine Learning and Distributed Systems hacker. Accessibility advocate.
+    twitter: https://twitter.com/shariqmobin
+    linkedin: https://www.linkedin.com/in/shariqmobin
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c82eb01ac64fdb2b5a0f0a7812213707960af3fd.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 12611
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/dfd0e481274d2ce049ec8ba610428a947f18b71a.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

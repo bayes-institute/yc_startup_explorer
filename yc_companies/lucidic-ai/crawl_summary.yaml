@@ -1,0 +1,58 @@
+slug: lucidic-ai
+name: Lucidic AI
+website: https://lucidic.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://lucidic.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://lucidic.ai/case-studies/
+    route: /case-studies/
+    file: case-studies.md
+    status: success
+    images_saved: 0
+  - url: https://lucidic.ai/case-studies/fect/
+    route: /case-studies/fect/
+    file: case-studies/fect.md
+    status: success
+    images_saved: 0
+  - url: https://lucidic.ai/case-studies/anonymous/
+    route: /case-studies/anonymous/
+    file: case-studies/anonymous.md
+    status: success
+    images_saved: 0
+  - url: https://lucidic.ai/research/
+    route: /research/
+    file: research.md
+    status: success
+    images_saved: 0
+  - url: https://lucidic.ai/research/why-ai-agents-still-fail/
+    route: /research/why-ai-agents-still-fail/
+    file: research/why-ai-agents-still-fail.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://lucidic.ai/_astro/berkeley_white.DgY_lbR9.webp
+    file: 01_berkeley_white_DgY_lbR9.webp
+  - url: https://lucidic.ai/_astro/berkeley_white.DgY_lbR9.webp
+    file: 02_berkeley_white_DgY_lbR9.webp
+  - url: https://lucidic.ai/_astro/berkeley_white.DgY_lbR9.webp
+    file: 03_berkeley_white_DgY_lbR9.webp
+  - url: https://lucidic.ai/_astro/berkeley_white.DgY_lbR9.webp
+    file: 04_berkeley_white_DgY_lbR9.webp
+  - url: https://lucidic.ai/_astro/cresta_with_background.BepiRPib.webp
+    file: 05_cresta_with_background_BepiRPib.webp
+  - url: https://lucidic.ai/_astro/3m_white.mOpkdQ-S.webp
+    file: 06_3m_white_mOpkdQ-S.webp
+  - url: https://lucidic.ai/_astro/stanford_white.ysyKDfVM.webp
+    file: 07_stanford_white_ysyKDfVM.webp
+  - url: https://lucidic.ai/_astro/overstone_white.9huRx-s_.webp
+    file: 08_overstone_white_9huRx-s_.webp

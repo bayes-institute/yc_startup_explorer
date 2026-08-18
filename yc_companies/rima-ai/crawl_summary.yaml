@@ -1,0 +1,39 @@
+slug: rima-ai
+name: Rima AI (formerly Garage)
+website: https://www.getrima.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 2
+pages_failed: 1
+images_downloaded: 7
+skipped: null
+error: null
+pages:
+  - url: https://www.getrima.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 7
+  - url: https://www.getrima.ai/security
+    route: /security
+    file: security.md
+    status: success
+    images_saved: 0
+  - url: https://www.getrima.ai/blog
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.getrima.ai/blog\", "
+images:
+  - url: https://www.getrima.ai/hero/form-433a-p2@2x.webp
+    file: 02_form-433a-p2_2x.webp
+  - url: https://www.getrima.ai/hero/form-433a-p3@2x.webp
+    file: 03_form-433a-p3_2x.webp
+  - url: https://www.getrima.ai/hero/form-433a-p4@2x.webp
+    file: 04_form-433a-p4_2x.webp
+  - url: https://www.getrima.ai/hero/form-433a-p5@2x.webp
+    file: 05_form-433a-p5_2x.webp
+  - url: https://www.getrima.ai/hero/form-433a-p6@2x.webp
+    file: 06_form-433a-p6_2x.webp
+  - url: https://www.getrima.ai/hero/form-433a-p7@2x.webp
+    file: 07_form-433a-p7_2x.webp
+  - url: https://www.getrima.ai/hero/form-433a-p1@2x.webp
+    file: 08_form-433a-p1_2x.webp

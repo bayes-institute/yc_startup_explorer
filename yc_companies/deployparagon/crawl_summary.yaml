@@ -1,0 +1,58 @@
+slug: deployparagon
+name: Paragon
+website: https://www.runparagon.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.runparagon.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://www.runparagon.com/platforms/forge
+    route: /platforms/forge
+    file: platforms/forge.md
+    status: success
+    images_saved: 0
+  - url: https://www.runparagon.com/platforms/surge
+    route: /platforms/surge
+    file: platforms/surge.md
+    status: success
+    images_saved: 6
+  - url: https://www.runparagon.com/platforms/alloy
+    route: /platforms/alloy
+    file: platforms/alloy.md
+    status: success
+    images_saved: 0
+  - url: https://www.runparagon.com/book-demo
+    route: /book-demo
+    file: book-demo.md
+    status: success
+    images_saved: 0
+  - url: https://www.runparagon.com/company
+    route: /company
+    file: company.md
+    status: success
+    images_saved: 1
+images:
+  - url: https://www.runparagon.com/images/gallery/manufacturing-facility.jpeg
+    file: 01_manufacturing-facility.jpeg
+  - url: https://www.runparagon.com/images/erp-logos/sap.png
+    file: 02_sap.png
+  - url: https://www.runparagon.com/images/erp-logos/netsuite.png
+    file: 03_netsuite.png
+  - url: https://www.runparagon.com/images/erp-logos/dynamics.png
+    file: 04_dynamics.png
+  - url: https://www.runparagon.com/images/erp-logos/infor.webp
+    file: 05_infor.webp
+  - url: https://www.runparagon.com/images/erp-logos/epicor.png
+    file: 06_epicor.png
+  - url: https://www.runparagon.com/images/erp-logos/sage.png
+    file: 07_sage.png
+  - url: https://www.runparagon.com/images/gallery/building-materials.jpeg
+    file: 08_building-materials.jpeg

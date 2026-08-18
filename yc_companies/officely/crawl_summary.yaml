@@ -1,0 +1,63 @@
+slug: officely
+name: Officely
+website: https://getofficely.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://getofficely.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://getofficely.com/solutions/desk-booking-software
+    route: /solutions/desk-booking-software
+    file: solutions/desk-booking-software.md
+    status: success
+    images_saved: 8
+  - url: https://getofficely.com/solutions/meeting-room-booking-software
+    route: /solutions/meeting-room-booking-software
+    file: solutions/meeting-room-booking-software.md
+    status: success
+    images_saved: 0
+  - url: https://getofficely.com/solutions/parkly
+    route: /solutions/parkly
+    file: solutions/parkly.md
+    status: success
+    images_saved: 0
+  - url: https://getofficely.com/solutions/hybrid-work-software
+    route: /solutions/hybrid-work-software
+    file: solutions/hybrid-work-software.md
+    status: success
+    images_saved: 0
+  - url: https://getofficely.com/solutions/office-usage-analytics
+    route: /solutions/office-usage-analytics
+    file: solutions/office-usage-analytics.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://cdn.prod.website-files.com/5fa13dc51bdcf3e992f1ecdd/66fd91daf3083733db81ba3f_Office%20Insights%20Increase%201.webp
+    file: 01_66fd91daf3083733db81ba3f_Office_20In.webp
+  - url: >-
+      https://cdn.prod.website-files.com/5fa13dc51bdcf3e992f1ecdd/6570e0f05b3322d4a54c3eae_Officely%20Simple%20Interface.webp
+    file: 02_6570e0f05b3322d4a54c3eae_Officely_20.webp
+  - url: https://cdn.prod.website-files.com/5fa13dc51bdcf3e992f1ecdd/653660281b88bdfadf696614_Zoe_BW.webp
+    file: 03_653660281b88bdfadf696614_Zoe_BW.webp
+  - url: https://cdn.prod.website-files.com/5fa13dc51bdcf3e992f1ecdd/653660281b88bdfadf696614_Zoe_BW.webp
+    file: 04_653660281b88bdfadf696614_Zoe_BW.webp
+  - url: https://cdn.prod.website-files.com/5fa13dc51bdcf3e992f1ecdd/651af5371b02852207aac02e_Wordmark.svg
+    file: 05_651af5371b02852207aac02e_Wordmark.svg
+  - url: >-
+      https://cdn.prod.website-files.com/5fa13dc51bdcf3e992f1ecdd/65dca8e2edc0378eb5ae9eb1_Nordcloud-Blue-Logo_Horizontal_tagline.webp
+    file: 06_65dca8e2edc0378eb5ae9eb1_Nordcloud-B.webp
+  - url: >-
+      https://cdn.prod.website-files.com/5fa13dc51bdcf3e992f1ecdd/65dca8e2edc0378eb5ae9eb1_Nordcloud-Blue-Logo_Horizontal_tagline.webp
+    file: 07_65dca8e2edc0378eb5ae9eb1_Nordcloud-B.webp
+  - url: >-
+      https://cdn.ploy.ai/891d3a9c-d720-47c6-b907-655ff01626ef/user/62653e37-slurp-651c03dadbff28c6273bedf2-rectangle-2045386.webp
+    file: 08_62653e37-slurp-651c03dadbff28c6273be.webp

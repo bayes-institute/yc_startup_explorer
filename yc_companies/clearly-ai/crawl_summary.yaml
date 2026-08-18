@@ -1,0 +1,42 @@
+slug: clearly-ai
+name: Clearly AI
+website: https://clearly-ai.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://clearly-ai.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://clearly-ai.com/solutions/security-teams
+    route: /solutions/security-teams
+    file: solutions/security-teams.md
+    status: success
+    images_saved: 0
+  - url: https://clearly-ai.com/use-cases/threat-modeling
+    route: /use-cases/threat-modeling
+    file: use-cases/threat-modeling.md
+    status: success
+    images_saved: 0
+  - url: https://clearly-ai.com/use-cases/ai-risk-reviews
+    route: /use-cases/ai-risk-reviews
+    file: use-cases/ai-risk-reviews.md
+    status: success
+    images_saved: 0
+  - url: https://clearly-ai.com/use-cases/vendor-risk
+    route: /use-cases/vendor-risk
+    file: use-cases/vendor-risk.md
+    status: success
+    images_saved: 0
+  - url: https://clearly-ai.com/use-cases/automate-triage
+    route: /use-cases/automate-triage
+    file: use-cases/automate-triage.md
+    status: success
+    images_saved: 0
+images: []

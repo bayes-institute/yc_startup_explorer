@@ -1,0 +1,56 @@
+slug: labric
+name: Labric
+website: https://labric.co
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://labric.co
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.labric.co/features
+    route: /features
+    file: features.md
+    status: success
+    images_saved: 0
+  - url: https://www.labric.co/solutions/enterprise
+    route: /solutions/enterprise
+    file: solutions/enterprise.md
+    status: success
+    images_saved: 0
+  - url: https://www.labric.co/solutions/academia
+    route: /solutions/academia
+    file: solutions/academia.md
+    status: success
+    images_saved: 0
+  - url: https://www.labric.co/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://platform.labric.co/
+    status: failed
+    error: 'page.evaluate: Execution context was destroyed, most likely because of a navigation'
+images:
+  - url: https://cdn.prod.website-files.com/698381ad11842a5a257f87af/69b81507e991a64c9ac0facf_Rigaku.png
+    file: 01_69b81507e991a64c9ac0facf_Rigaku.png
+  - url: https://cdn.prod.website-files.com/698381ad11842a5a257f87af/69b814b87244b02b1b4b4851_Biologic.png
+    file: 02_69b814b87244b02b1b4b4851_Biologic.png
+  - url: https://cdn.prod.website-files.com/698381ad11842a5a257f87af/69b8146d3cf96fb231559e5f_Angstrom.png
+    file: 03_69b8146d3cf96fb231559e5f_Angstrom.png
+  - url: https://cdn.prod.website-files.com/698381ad11842a5a257f87af/69b814fa1b9205817c33d99a_Maccor.png
+    file: 04_69b814fa1b9205817c33d99a_Maccor.png
+  - url: https://cdn.prod.website-files.com/698381ad11842a5a257f87af/69b814b87244b02b1b4b4851_Biologic.png
+    file: 05_69b814b87244b02b1b4b4851_Biologic.png
+  - url: https://cdn.prod.website-files.com/698381ad11842a5a257f87af/69b814fa1b9205817c33d99a_Maccor.png
+    file: 06_69b814fa1b9205817c33d99a_Maccor.png
+  - url: https://cdn.prod.website-files.com/698381ad11842a5a257f87af/69b81507e991a64c9ac0facf_Rigaku.png
+    file: 07_69b81507e991a64c9ac0facf_Rigaku.png
+  - url: https://cdn.prod.website-files.com/698381ad11842a5a257f87af/69b8146d3cf96fb231559e5f_Angstrom.png
+    file: 08_69b8146d3cf96fb231559e5f_Angstrom.png

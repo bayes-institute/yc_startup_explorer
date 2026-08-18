@@ -1,0 +1,42 @@
+slug: duffel
+name: Duffel
+website: https://duffel.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://duffel.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://duffel.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://duffel.com/blog/ulysse-uses-duffel-to-put-customers-first
+    route: /blog/ulysse-uses-duffel-to-put-customers-first
+    file: blog/ulysse-uses-duffel-to-put-customers-first.md
+    status: success
+    images_saved: 0
+  - url: https://duffel.com/about-us
+    route: /about-us
+    file: about-us.md
+    status: success
+    images_saved: 0
+  - url: https://duffel.com/security
+    route: /security
+    file: security.md
+    status: success
+    images_saved: 0
+  - url: https://app.duffel.com/join
+    route: /join
+    file: join.md
+    status: success
+    images_saved: 0
+images: []

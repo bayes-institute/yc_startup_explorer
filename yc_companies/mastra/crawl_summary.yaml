@@ -1,0 +1,58 @@
+slug: mastra
+name: Mastra
+website: https://mastra.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://mastra.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://mastra.ai/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://mastra.ai/customers
+    route: /customers
+    file: customers.md
+    status: success
+    images_saved: 0
+  - url: https://mastra.ai/platform-observability
+    route: /platform-observability
+    file: platform-observability.md
+    status: success
+    images_saved: 0
+  - url: https://mastra.ai/customers/replit
+    route: /customers/replit
+    file: customers/replit.md
+    status: success
+    images_saved: 0
+  - url: https://mastra.ai/customers/sanity
+    route: /customers/sanity
+    file: customers/sanity.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://mastra.ai/_next/static/media/agent-use-cases-mask.04j6ngwy~cail.svg
+    file: 01_agent-use-cases-mask_04j6ngwy_cail.svg
+  - url: https://mastra.ai/_next/static/media/observability-preview-evals.0ly8i0zydqx46.svg
+    file: 02_observability-preview-evals_0ly8i0zy.svg
+  - url: https://mastra.ai/_next/static/media/observability-preview-metrics.0kx2aoa61oc38.svg
+    file: 03_observability-preview-metrics_0kx2ao.svg
+  - url: https://mastra.ai/_next/static/media/observability-preview-datasets.0t9v1yvo28c7e.svg
+    file: 04_observability-preview-datasets_0t9v1.svg
+  - url: https://mastra.ai/_next/static/media/observability-preview-traces.04018tq~oribu.svg
+    file: 05_observability-preview-traces_04018tq.svg
+  - url: https://mastra.ai/_next/static/media/observability-preview-evals.0ly8i0zydqx46.svg
+    file: 06_observability-preview-evals_0ly8i0zy.svg
+  - url: https://mastra.ai/_next/static/media/observability-preview-metrics.0kx2aoa61oc38.svg
+    file: 07_observability-preview-metrics_0kx2ao.svg
+  - url: https://mastra.ai/_next/static/media/observability-preview-datasets.0t9v1yvo28c7e.svg
+    file: 08_observability-preview-datasets_0t9v1.svg

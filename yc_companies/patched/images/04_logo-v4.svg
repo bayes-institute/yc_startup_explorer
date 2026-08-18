@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-350 -350 700 700">
+  <rect x="-350" y="-350" width="700" height="700" fill="none" />
+  <defs>
+    <clipPath id="dark-bars-cutout" clipPathUnits="userSpaceOnUse">
+      <path
+        d="M -350 -350 H 350 V 350 H -350 Z
+           M -37 45 H 45 V -210 H 105 V 105 H -37 Z"
+        fill-rule="evenodd"
+        clip-rule="evenodd"
+      />
+    </clipPath>
+  </defs>
+  <g transform="rotate(45)" stroke-width="8" fill="none">
+    <g clip-path="url(#dark-bars-cutout)">
+      <!-- Main Top-Left to Bottom-Right Bar (Lower) -->
+      <rect x="-210" y="45" width="420" height="60" stroke="#145C47" fill="#145C47" />
+      
+      <!-- Main Top-Right to Bottom-Left Bar (Upper) -->
+      <rect x="-105" y="-210" width="60" height="420" stroke="#145C47" fill="#145C47" />
+      
+      <!-- Partial Top-Left to Bottom-Right Bar (Upper) -->
+      <rect x="-210" y="-105" width="420" height="60" stroke="#145C47" fill="#145C47" />
+      
+      <!-- Partial Top-Right to Bottom-Left Bar (Lower) -->
+      <rect x="45" y="-30" width="60" height="240" stroke="#145C47" fill="#145C47" />
+    </g>
+    
+    <!-- Light Green Checkmark Shape -->
+    <polygon points="-37,45 45,45 45,-210 105,-210 105,105 -37,105" stroke="#6FDFA0" />
+    <polyline points="-37,75 75,75 75,-210" stroke="#6FDFA0" />
+  </g>
+</svg>

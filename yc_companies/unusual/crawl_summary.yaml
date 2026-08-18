@@ -1,0 +1,42 @@
+slug: unusual
+name: Unusual
+website: https://unusual.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://unusual.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.unusual.ai/blog/ai-is-a-new-audience-for-brands
+    route: /blog/ai-is-a-new-audience-for-brands
+    file: blog/ai-is-a-new-audience-for-brands.md
+    status: success
+    images_saved: 0
+  - url: https://www.unusual.ai/blog/ai-search-is-already-dying
+    route: /blog/ai-search-is-already-dying
+    file: blog/ai-search-is-already-dying.md
+    status: success
+    images_saved: 0
+  - url: https://www.unusual.ai/blog/the-80-20-guide-to-ai-visibility
+    route: /blog/the-80-20-guide-to-ai-visibility
+    file: blog/the-80-20-guide-to-ai-visibility.md
+    status: success
+    images_saved: 0
+  - url: https://analytics.unusual.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.unusual.ai/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+images: []

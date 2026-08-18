@@ -1,0 +1,47 @@
+[
+  {
+    "slug": "talkray-tikl",
+    "l1": "Messaging & Real-Time Communication",
+    "l2": "Consumer Messaging Apps",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": "Entertainment, Gaming & Creator Economy > Live Streaming & Gaming Communities",
+    "rationale": "Push-to-talk walkie-talkie functionality for friends/groups clearly fits consumer messaging. Slight adjacency to gaming/creator tools due to group communication emphasis, but core value is message transmission."
+  },
+  {
+    "slug": "tellfi",
+    "l1": "Messaging & Real-Time Communication",
+    "l2": "Business Messaging & Engagement Platforms",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Professional Networks, Commerce & Lifestyle > Professional Networking, Career Development & Events",
+    "rationale": "Tagline 'Google Voice for business' indicates B2B phone/messaging infrastructure for small businesses. Fits B2B messaging tier despite positioning as phone system rather than traditional messaging channel."
+  },
+  {
+    "slug": "the-breakaway",
+    "l1": "Health, Fitness & Wellness",
+    "l2": "Fitness Tracking & Performance Coaching",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "AI-driven personal performance coach for cyclists explicitly targeting fitness improvement. Clear fit in performance coaching; extension to mass market fitness coaching confirms core domain."
+  },
+  {
+    "slug": "the-buttermilk-company",
+    "l1": "Professional Networks, Commerce & Lifestyle",
+    "l2": "Food, Beverage & Consumer Lifestyle Products",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": "Health, Fitness & Wellness > Nutrition, Diet & Habit Management",
+    "rationale": "DTC ethnic meal kits with fresh ingredients and no preservatives fit consumer packaged food category. Health-adjacent positioning (homemade, authentic recipes) creates mild overlap with nutrition platforms."
+  },
+  {
+    "slug": "the-juggernaut",
+    "l1": "Social Networks & Community Platforms",
+    "l2": "Identity & Interest Communities",
+    "l3": null,
+    "confidence": 0.91,
+    "adjacent": null,
+    "rationale": "Subscription media community for South Asia diaspora explicitly organized around shared identity and cultural affinity. Textbook example of identity-based community where belonging is the hook."
+  }
+]

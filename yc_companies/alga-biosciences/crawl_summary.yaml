@@ -1,0 +1,45 @@
+slug: alga-biosciences
+name: Alga Biosciences
+website: https://www.alga.bio/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 3
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.alga.bio/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 6
+  - url: https://www.alga.bio/old-home
+    route: /old-home
+    file: old-home.md
+    status: success
+    images_saved: 0
+  - url: https://www.alga.bio/apply
+    route: /apply
+    file: apply.md
+    status: success
+    images_saved: 2
+images:
+  - url: https://cdn.prod.website-files.com/63d1434312f0f9698647687e/6669d3eebbb16e4281ac2b8c_Alex%20team%20pic.jpg
+    file: 01_6669d3eebbb16e4281ac2b8c_Alex_20team.jpg
+  - url: https://cdn.prod.website-files.com/63d1434312f0f9698647687e/6669d3ee2af425dba198aefe_Team%20Daria.jpg
+    file: 02_6669d3ee2af425dba198aefe_Team_20Dari.jpg
+  - url: >-
+      https://cdn.prod.website-files.com/63d1434312f0f9698647687e/63d9906d0f28b68ba19e286c_Alga%20Biosciences%20Logotype%20Green.svg
+    file: 03_63d9906d0f28b68ba19e286c_Alga_20Bios.svg
+  - url: https://cdn.prod.website-files.com/63d1434312f0f9698647687e/63d143efacb275b577429e15_Logo.svg
+    file: 04_63d143efacb275b577429e15_Logo.svg
+  - url: https://cdn.prod.website-files.com/63d1434312f0f9698647687e/63d2c7ab25dd22f2fa376a02_Nebraska.svg
+    file: 05_63d2c7ab25dd22f2fa376a02_Nebraska.svg
+  - url: https://cdn.prod.website-files.com/63d1434312f0f9698647687e/63d2c7ab19b634ffb5a7fdaa_Kentucky.svg
+    file: 06_63d2c7ab19b634ffb5a7fdaa_Kentucky.svg
+  - url: >-
+      https://cdn.prod.website-files.com/63d1434312f0f9698647687e/63d9906d0f28b68ba19e286c_Alga%20Biosciences%20Logotype%20Green.svg
+    file: 07_63d9906d0f28b68ba19e286c_Alga_20Bios.svg
+  - url: https://cdn.prod.website-files.com/63d1434312f0f9698647687e/63d143efacb275b577429e15_Logo.svg
+    file: 08_63d143efacb275b577429e15_Logo.svg

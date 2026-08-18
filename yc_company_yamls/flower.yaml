@@ -1,0 +1,69 @@
+slug: flower
+name: Flower
+url: https://www.ycombinator.com/companies/flower
+tagline: Train AI on distributed data
+description: "Flower Labs is the world-class AI startup behind Flower, the most popular open-source framework and ecosystem in the world for training AI on distributed data and compute resources using federated learning. Trusted by industry leaders such as Mozilla, Banking Circle, Samsung, Temenos and Bosch, Flower empowers organizations to improve their AI models on sensitive data that remains securely distributed across organizational silos or user devices. In a world where most AI relies on centralized public datasets - just a fraction of the data available - we believe unlocking access to (orders of magnitude more) private data will drive the next breakthroughs in artificial intelligence.\r\nFlower Labs is a Y Combinator (YCW23) graduate and backed by top-tier investors and renowned angels, including Felicis, First Spark Ventures, Mozilla Ventures, Hugging Face CEO Clem Delangue, GitHub Co-Founder Scott Chacon, Factorial Capital, Betaworks, and Pioneer Fund. Together, we are redefining how AI is built, deployed, and scaled for privacy, collaboration, and real-world impact."
+batch: W23
+batch_name: Winter 2023
+status: Active
+year_founded: 2023
+team_size: 20
+location: null
+city: null
+country: null
+industries: null
+market_industries:
+  primary: AI
+  secondary: null
+  segment:
+    l1: Enabling AI
+    l2: Models & Training
+    l3: Training, Fine-tuning & Optimization
+    confidence: 0.9
+    adjacent: Enabling AI > Data & Context > Data Pipelines & Transformation
+    rationale: Flower Labs is the creator of the most popular open-source federated learning framework, enabling AI training on distributed data without centralizing it. Federated learning is a training methodology, firmly in the Models & Training segment.
+tags: null
+links:
+  website: https://flower.ai
+  linkedin: https://www.linkedin.com/company/flwrlabs
+  twitter: https://twitter.com/flwrlabs
+  facebook: null
+  crunchbase: null
+  github: http://github.com/adap/flower
+founders:
+  - name: Daniel J. Beutel
+    role: Founder
+    bio: Daniel is one of the creators of Flower, the first fully agnostic federated learning framework, which is now being used at many Fortune 500 companies and most top universities worldwide. He previously held roles as Head of AI and CTO and has considerable experience in running and scaling engineering teams. Daniel is a CS PhD candidate at the University of Cambridge and has an MSc (with distinction) in Software Engineering from the University of Oxford.
+    twitter: https://twitter.com/daniel_janes
+    linkedin: https://www.linkedin.com/in/daniel-janes/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5ff359f2691c7dc45e4f2d1aeb155b2cc57253df.jpg
+  - name: Nic Lane
+    role: Founder
+    bio: Nic Lane is a co-founder of Flower Labs, and has been working on Flower since its creation. Nic is also a full Professor in Machine Learning Systems at the University of Cambridge . Previously, he has been on the faculty of Oxford and UCL. Nic additionally has 12-years experience in industrial research (including Microsoft Research and Nokia Bell Labs). Most recently as co-founder and Head of the Samsung AI Center in Cambridge; a 50-staff AI lab started in 2018.
+    twitter: https://twitter.com/niclane7
+    linkedin: https://www.linkedin.com/in/niclane/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9480e7511c3a06d9e4860f2faacf52d3fe75a5f0.jpg
+  - name: Taner Topal
+    role: Founder
+    bio: Taner is one of the creators of Flower, the first fully agnostic federated learning framework, which is now being used at many Fortune 500 companies and most top universities worldwide. He previously held roles as Head of Engineering and CTO in two prior startups. Some companies using products he helped build include Porsche, Lufthansa, and Vattenfall. Taner is also a Visiting Researcher at the University of Cambridge.
+    twitter: https://twitter.com/_tanertopal
+    linkedin: https://www.linkedin.com/in/taner-topal/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/b3e05868fd8de3dad6ef6a05ef6f2118ebc9c248.jpg
+news:
+  - title: AI startup aimed at 'federated learning' Flower Labs valued at $100 million following venture capital deal | Fortune
+    url: https://fortune.com/2024/02/15/flower-labs-federated-learning-pioneer-valued-at-100-million-in-venture-capital-funding-round/
+    date: Feb 15, 2024
+launches:
+  - title: 'Flower: Train AI on distributed data'
+    url: https://www.ycombinator.com/launches/IBl-flower-train-ai-on-distributed-data
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 27838
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/fd58b70bf08ebd04681433b867e55d90f1a18a12.png
+  primary_group_partner:
+    id: 5628
+    full_name: Nicolas Dessaigne
+    avatar_thumb_url: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2827f95ab4f63f6fc0195211105d03de01ff1381.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAQC4NIECAFD7WTEAK%2F20260809%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20260809T070728Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjELf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJHMEUCIBVkyxvBxs4BAyXWMOfoVpGN%2B%2BXvas1WkN9BzELGFCuUAiEApsI0TW5g%2BO%2Fe82JxV0RdmIJv%2Byag2PVpySNhb4sXAD0q7gMIgP%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgwwMDYyMDE4MTEwNzIiDK1BNJtyXlhqv0R9wirCAxl9xHIXqwlCNgwirkPYBngm8nDslWRQhVlGLmQNM3ttf5BNzvVHYNUQq%2B8KZDd6fzebx4P8%2BoGegSbFVm5FGP%2Fk%2F36qZo3Twnhzd39b2JyKPZu19JCqKaIc4Rp%2F7k%2FOdWXPfJiaf1iR3vehFz8n0lKhM3Mx6mYyQeFPn3U9haVKZ9troa2XTPM6H28TCcNXy2gPcH4Dh3qW51dTeaER0tkU3KwxSrq9knQlPzj1od1X2olFSfO2bdRHYCR%2FzZiXiqKTK76Vxk7y5DBREFiB6DBfBZHwGZj6k7iBz42nrFPmp7mWjqv69BMLzYIssiXUxMnCkU8C30C7KxJlzTeb3Qjl0Rb4J5vIIZBwVAYvrS2jLntcJZRMHLPBCZnmMzUuzVvL3EVP5qUx%2FDyAVBOgyGxKd45EfJnQaUyCpq90c8HIMtNVGMmmoscBKLzT7SPkCVYih6qoabHME84GKLByrQtBX4Y9r669dHA1Y%2FsQbl5ogHJlfsO1Yk68BCDoBkXkd4kjdwYoEtCktzmkW6Y96e5382I%2BFmDc0OlOcZysNo%2BlcP3cZLq4J5KIct8VWMR3F05nexPF%2F9fw%2FR%2F2GGNTLTs6BjC3xuDTBjqlARIe8q6TX7h4Z6hcwPh%2Fs%2F5fhQVdTiL%2BMuBYXK4K3xxyGAlSysP8i2Hr7bIVHafhvV1wQ8xE4R3t9ue2uc%2FKDE4nGE7md6xCxkMTFRO9Axm1Fvcz2zCNYzObX8x43dutOugLSE6GOtByjLNvr9M0FC2CgIXNNieQ39VBmVegKLJNNFWtDpHTH6w%2Bx%2FFrrauTln7RsU161NdxttmqwfpA7azix42jcg%3D%3D&X-Amz-SignedHeaders=host&X-Amz-Signature=1499dcff408e2f29a9151c9162c211261c6c045a246e20a977b60692e2a8c30b
+    url: https://www.ycombinator.com/people/nicolas-dessaigne
+  scraped_at: '2026-08-09'

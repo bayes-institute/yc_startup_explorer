@@ -1,0 +1,22 @@
+slug: cosmic-robotics
+name: Cosmic Robotics
+website: https://www.cosmicrobotics.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 1
+images_downloaded: 1
+skipped: null
+error: null
+pages:
+  - url: https://www.cosmicrobotics.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://constellation.cosmicrobotics.com/
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://constellation.cosmicro"
+images:
+  - url: https://www.cosmicrobotics.com/assets/img/hero-photo.jpg
+    file: 01_hero-photo.jpg

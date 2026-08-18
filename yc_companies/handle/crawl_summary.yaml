@@ -1,0 +1,58 @@
+slug: handle
+name: Handle
+website: https://www.handle.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.handle.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.handle.com/customer-stories/
+    route: /customer-stories/
+    file: customer-stories.md
+    status: success
+    images_saved: 0
+  - url: https://www.handle.com/customer-stories/hieidelberg-materials/#69as6g451s
+    route: /customer-stories/hieidelberg-materials/
+    file: customer-stories/hieidelberg-materials.md
+    status: success
+    images_saved: 0
+  - url: https://www.handle.com/customer-stories/floor-and-decor/#q2yb3g8hn2
+    route: /customer-stories/floor-and-decor/
+    file: customer-stories/floor-and-decor.md
+    status: success
+    images_saved: 0
+  - url: https://www.handle.com/customer-stories/delta-steel/#wfvoqmu8m8
+    route: /customer-stories/delta-steel/
+    file: customer-stories/delta-steel.md
+    status: success
+    images_saved: 0
+  - url: https://www.handle.com/erp-integrations/
+    route: /erp-integrations/
+    file: erp-integrations.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.handle.com/wp-content/themes/handle/dist/images/svg/full-service-verification-1.svg
+    file: 01_full-service-verification-1.svg
+  - url: https://www.handle.com/wp-content/themes/handle/dist/images/svg/full-service-verification-2.svg
+    file: 02_full-service-verification-2.svg
+  - url: https://www.handle.com/wp-content/themes/handle/dist/images/svg/waiver-management-1.svg
+    file: 03_waiver-management-1.svg
+  - url: https://www.handle.com/wp-content/themes/handle/dist/images/svg/notice-management-2.svg
+    file: 04_notice-management-2.svg
+  - url: https://www.handle.com/wp-content/themes/handle/dist/images/svg/construction-native-2.svg
+    file: 05_construction-native-2.svg
+  - url: https://www.handle.com/wp-content/themes/handle/dist/images/svg/notice-management-1.svg
+    file: 06_notice-management-1.svg
+  - url: https://www.handle.com/wp-content/themes/handle/dist/images/svg/construction-native-1.svg
+    file: 07_construction-native-1.svg
+  - url: https://www.handle.com/wp-content/themes/handle/dist/images/svg/waiver-management-2.svg
+    file: 08_waiver-management-2.svg

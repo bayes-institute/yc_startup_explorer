@@ -1,0 +1,42 @@
+slug: double-robotics
+name: Double Robotics
+website: https://doublerobotics.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://doublerobotics.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://drive.doublerobotics.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.doublerobotics.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.doublerobotics.com/fleet-management.html
+    route: /fleet-management.html
+    file: fleet-management.html.md
+    status: success
+    images_saved: 0
+  - url: https://www.doublerobotics.com/warranty.html
+    route: /warranty.html
+    file: warranty.html.md
+    status: success
+    images_saved: 0
+  - url: https://www.doublerobotics.com/double3.html
+    route: /double3.html
+    file: double3.html.md
+    status: success
+    images_saved: 0
+images: []

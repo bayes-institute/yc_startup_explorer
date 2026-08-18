@@ -1,0 +1,668 @@
+[
+  {
+    "slug": "microhealth",
+    "l1": "Care Delivery & Telehealth",
+    "l2": "Specialty Telehealth & Virtual Clinics",
+    "l3": "Chronic Disease & Specialty Condition Clinics",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Digital platform for telehealth services managing chronic conditions like diabetes and COPD."
+  },
+  {
+    "slug": "mighty-health",
+    "l1": "Consumer Health & Wellness",
+    "l2": "Fitness, Nutrition & Longevity",
+    "l3": "Longevity, Stem Cells & Anti-Aging",
+    "confidence": 0.72,
+    "adjacent": "Fitness, Nutrition & Longevity > Fitness & Performance Tracking",
+    "rationale": "Senior wellness program blends consumer health coaching with clinical elements; primarily wellness-focused."
+  },
+  {
+    "slug": "million-marker",
+    "l1": "Consumer Health & Wellness",
+    "l2": "At-Home Testing & Self-Monitoring",
+    "l3": "General Wellness & Environmental Testing",
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "At-home biomarker testing for environmental exposures and general health tracking."
+  },
+  {
+    "slug": "miracle",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "Life Sciences Services & CRO",
+    "l3": "Regulatory Affairs & Clinical Documentation",
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "AI platform accelerating clinical trial data collection and regulatory submission processes."
+  },
+  {
+    "slug": "modern-fertility",
+    "l1": "Consumer Health & Wellness",
+    "l2": "At-Home Testing & Self-Monitoring",
+    "l3": "Hormonal, Fertility & Reproductive Testing",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "At-home fertility hormone testing for women tracking reproductive health."
+  },
+  {
+    "slug": "modern-health",
+    "l1": "Care Delivery & Telehealth",
+    "l2": "Specialty Telehealth & Virtual Clinics",
+    "l3": "Mental & Behavioral Health Care Delivery",
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "Employer mental health benefits platform connecting to licensed therapists and psychiatrists."
+  },
+  {
+    "slug": "modulari-t",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "Genomics, Gene Therapy & Cell Engineering",
+    "l3": "Cell Therapy & Cellular Reprogramming",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Developing CAR-T cell therapies for cancer immunotherapy targeting tumor-specific antigens."
+  },
+  {
+    "slug": "morf-health",
+    "l1": "Health IT & Operations",
+    "l2": "Healthcare Data Infrastructure & APIs",
+    "l3": "Interoperability, Medical Records & Data Exchange",
+    "confidence": 0.78,
+    "adjacent": null,
+    "rationale": "Workflow automation and interoperability platform enabling healthcare provider data exchange."
+  },
+  {
+    "slug": "my-nextderma",
+    "l1": "Care Delivery & Telehealth",
+    "l2": "Specialty Telehealth & Virtual Clinics",
+    "l3": "Chronic Disease & Specialty Condition Clinics",
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "Telehealth dermatology platform for Latin America providing virtual skin condition consultations."
+  },
+  {
+    "slug": "nectome",
+    "l1": "Consumer Health & Wellness",
+    "l2": "Fitness, Nutrition & Longevity",
+    "l3": "Longevity, Stem Cells & Anti-Aging",
+    "confidence": 0.6,
+    "adjacent": null,
+    "rationale": "Memory preservation through cryopreservation; longevity/neuroscience focus with marginal healthcare fit."
+  },
+  {
+    "slug": "nephrogen",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "Therapeutics Pipeline",
+    "l3": "Neurology, Rare Disease & Metabolic Disorders",
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "Gene therapy platform for inherited kidney diseases targeting rare genetic metabolic disorders."
+  },
+  {
+    "slug": "nest-genomics",
+    "l1": "Health IT & Operations",
+    "l2": "Clinical Systems: EHR, Practice Management & Documentation",
+    "l3": "EHR & Practice Management Platforms",
+    "confidence": 0.72,
+    "adjacent": null,
+    "rationale": "Software platform integrating genetic testing data into clinical workflows and EHR systems."
+  },
+  {
+    "slug": "nirva",
+    "l1": "Care Delivery & Telehealth",
+    "l2": "Specialty Telehealth & Virtual Clinics",
+    "l3": "Chronic Disease & Specialty Condition Clinics",
+    "confidence": 0.7,
+    "adjacent": null,
+    "rationale": "Lifestyle medicine platform enabling clinicians to prescribe behavior change and health coaching."
+  },
+  {
+    "slug": "nonu",
+    "l1": "Pharmaceutical Services & Drug Access",
+    "l2": "Digital Pharmacy & Prescription Fulfillment",
+    "l3": "Consumer Digital Pharmacies",
+    "confidence": 0.78,
+    "adjacent": null,
+    "rationale": "Direct-to-consumer digital pharmacy delivering hair loss medications (minoxidil/finasteride) in India."
+  },
+  {
+    "slug": "noora-health",
+    "l1": "Care Delivery & Telehealth",
+    "l2": "Home Care, Senior & Post-Acute Services",
+    "l3": "Home Health & In-Home Care Delivery",
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "Patient education platform enabling hospital-to-home transitions through family training."
+  },
+  {
+    "slug": "northwind",
+    "l1": "Care Delivery & Telehealth",
+    "l2": "Specialty Telehealth & Virtual Clinics",
+    "l3": "Chronic Disease & Specialty Condition Clinics",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Telehealth dermatology clinic providing management of chronic skin conditions via virtual visits."
+  },
+  {
+    "slug": "notable-labs",
+    "l1": "Diagnostics & Medical Devices",
+    "l2": "In Vitro Diagnostics & Genetic Testing",
+    "l3": "Liquid Biopsy & Cancer Diagnostics",
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "Personalized drug discovery platform for blood cancers using patient genomic and clinical data."
+  },
+  {
+    "slug": "nourish",
+    "l1": "Care Delivery & Telehealth",
+    "l2": "Specialty Telehealth & Virtual Clinics",
+    "l3": "Chronic Disease & Specialty Condition Clinics",
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "Telehealth dietitian services for chronic disease management covered by insurance reimbursement."
+  },
+  {
+    "slug": "nuntius-therapeutics",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "Genomics, Gene Therapy & Cell Engineering",
+    "l3": "Gene Therapy & Delivery Vectors",
+    "confidence": 0.78,
+    "adjacent": null,
+    "rationale": "Gene therapy platform enabling cell-specific targeting for precise genetic medicine delivery."
+  },
+  {
+    "slug": "nurx",
+    "l1": "Pharmaceutical Services & Drug Access",
+    "l2": "Digital Pharmacy & Prescription Fulfillment",
+    "l3": "Consumer Digital Pharmacies",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Direct-to-consumer telehealth and prescription delivery for contraception and preventive medications."
+  },
+  {
+    "slug": "nutrigene",
+    "l1": "Consumer Health & Wellness",
+    "l2": "Nutraceuticals, Supplements & Consumer Biotech",
+    "l3": "Personalized Supplements & Vitamins",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Personalized supplement formulation based on individual health assessment and genetic profiles."
+  },
+  {
+    "slug": "ochre-bio",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "RNA & Nucleic Acid Technologies",
+    "l3": "mRNA Therapeutics & Manufacturing",
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "mRNA therapeutics platform for liver diseases combining nucleic acid optimization and hepatic targeting."
+  },
+  {
+    "slug": "ohmic-biosciences",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "Drug Discovery Platforms & Tools",
+    "l3": "Proteomics, Synthetic Biology & Platform Reagents",
+    "confidence": 0.7,
+    "adjacent": null,
+    "rationale": "Synthetic biology platform for plant genetic engineering used in agricultural and pharmaceutical applications."
+  },
+  {
+    "slug": "okani",
+    "l1": "Care Delivery & Telehealth",
+    "l2": "Primary, Urgent & Multispecialty Care",
+    "l3": "Virtual & In-Person Primary Care",
+    "confidence": 0.78,
+    "adjacent": null,
+    "rationale": "Preventive healthcare app for Latin America offering telehealth primary care consultations."
+  },
+  {
+    "slug": "olio-labs",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "Therapeutics Pipeline",
+    "l3": "Oncology & Immuno-Oncology",
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "Developing combination drug therapies for cancer and complex diseases targeting resistant malignancies."
+  },
+  {
+    "slug": "oma-care",
+    "l1": "Care Delivery & Telehealth",
+    "l2": "Home Care, Senior & Post-Acute Services",
+    "l3": "Senior Care & Aging Services",
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "Marketplace connecting seniors and elderly with family caregivers; enables paid family-based care."
+  },
+  {
+    "slug": "oncobox",
+    "l1": "Diagnostics & Medical Devices",
+    "l2": "In Vitro Diagnostics & Genetic Testing",
+    "l3": "Liquid Biopsy & Cancer Diagnostics",
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "Cancer genomics platform identifying optimal drug treatments through tumor molecular profiling."
+  },
+  {
+    "slug": "one-codex",
+    "l1": "Diagnostics & Medical Devices",
+    "l2": "In Vitro Diagnostics & Genetic Testing",
+    "l3": "Infectious Disease, Microbiome & POC Diagnostics",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Metagenomics and microbiome analysis platform for environmental and clinical sample analysis."
+  },
+  {
+    "slug": "onederful",
+    "l1": "Health Insurance & Benefits",
+    "l2": "Health Insurance Products & Plan Design",
+    "l3": "Employer & SMB Health Insurance",
+    "confidence": 0.6,
+    "adjacent": null,
+    "rationale": "Dental insurance API platform; borders between insurance product and health IT billing infrastructure."
+  },
+  {
+    "slug": "opalite-health",
+    "l1": "Health IT & Operations",
+    "l2": "Patient Engagement & Care Coordination",
+    "l3": "Patient Messaging, Engagement & Navigation",
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "Language translation software enabling healthcare providers to communicate with diverse patients."
+  },
+  {
+    "slug": "opentrons",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "Drug Discovery Platforms & Tools",
+    "l3": "Lab Automation & Biomanufacturing",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Liquid handling robots used in drug discovery, biotech, and clinical labs for workflow automation."
+  },
+  {
+    "slug": "ophelia",
+    "l1": "Care Delivery & Telehealth",
+    "l2": "Specialty Telehealth & Virtual Clinics",
+    "l3": "Chronic Disease & Specialty Condition Clinics",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Telehealth clinic providing medications and support for opioid addiction treatment."
+  },
+  {
+    "slug": "orange-health-labs",
+    "l1": "Diagnostics & Medical Devices",
+    "l2": "In Vitro Diagnostics & Genetic Testing",
+    "l3": "Infectious Disease, Microbiome & POC Diagnostics",
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "Rapid diagnostic testing and home sample collection service for infectious diseases in India."
+  },
+  {
+    "slug": "origami-therapeutics-inc",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "Therapeutics Pipeline",
+    "l3": "Neurology, Rare Disease & Metabolic Disorders",
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "Developing oral small molecule drugs for neurodegeneration and age-related disease treatment."
+  },
+  {
+    "slug": "osmind",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "Drug Discovery Platforms & Tools",
+    "l3": "Computational Drug Discovery & AI Platforms",
+    "confidence": 0.65,
+    "adjacent": null,
+    "rationale": "AI platform for mental health research and clinical trial outcomes; drug discovery focus."
+  },
+  {
+    "slug": "oto",
+    "l1": "Care Delivery & Telehealth",
+    "l2": "Specialty Telehealth & Virtual Clinics",
+    "l3": "Chronic Disease & Specialty Condition Clinics",
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "Digital therapeutic app providing evidence-based tinnitus management and treatment protocols."
+  },
+  {
+    "slug": "pair-team",
+    "l1": "Care Delivery & Telehealth",
+    "l2": "Home Care, Senior & Post-Acute Services",
+    "l3": "Home Health & In-Home Care Delivery",
+    "confidence": 0.7,
+    "adjacent": null,
+    "rationale": "Platform connecting vetted community support workers for vulnerable and aging population home care."
+  },
+  {
+    "slug": "papa",
+    "l1": "Care Delivery & Telehealth",
+    "l2": "Home Care, Senior & Post-Acute Services",
+    "l3": "Senior Care & Aging Services",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Marketplace connecting seniors with screened companion care providers for in-home support services."
+  },
+  {
+    "slug": "parallel-bio",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "Therapeutics Pipeline",
+    "l3": "Immunology, Autoimmune & Inflammation",
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "Immunotherapy platform leveraging immune system engineering for cancer and autoimmune disease."
+  },
+  {
+    "slug": "paratus-health",
+    "l1": "Health IT & Operations",
+    "l2": "Healthcare Data Infrastructure & APIs",
+    "l3": "Healthcare Data Cleaning, Analytics & Provider Data",
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "Go-to-market intelligence platform providing healthcare provider and market analytics data."
+  },
+  {
+    "slug": "parcelbio",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "RNA & Nucleic Acid Technologies",
+    "l3": "mRNA Therapeutics & Manufacturing",
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "mRNA manufacturing platform optimizing nucleotide chemistry for improved therapeutic efficacy."
+  },
+  {
+    "slug": "pardes-bio",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "Therapeutics Pipeline",
+    "l3": "Infectious Disease, Antiviral & Antimicrobial",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Antiviral drug discovery platform targeting viral infection pathogenesis."
+  },
+  {
+    "slug": "patientbank",
+    "l1": "Health IT & Operations",
+    "l2": "Healthcare Data Infrastructure & APIs",
+    "l3": "Interoperability, Medical Records & Data Exchange",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Platform enabling secure patient and provider access to medical records across healthcare systems."
+  },
+  {
+    "slug": "peakpath",
+    "l1": "Consumer Health & Wellness",
+    "l2": "Fitness, Nutrition & Longevity",
+    "l3": "Fitness & Performance Tracking",
+    "confidence": 0.72,
+    "adjacent": null,
+    "rationale": "Wearable-powered team wellness coaching app for workplace health promotion and employee tracking."
+  },
+  {
+    "slug": "pelago",
+    "l1": "Care Delivery & Telehealth",
+    "l2": "Specialty Telehealth & Virtual Clinics",
+    "l3": "Chronic Disease & Specialty Condition Clinics",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Digital clinic providing telehealth treatment for substance use disorders and addiction recovery."
+  },
+  {
+    "slug": "perception-biosystems",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "Genomics, Gene Therapy & Cell Engineering",
+    "l3": "Gene Therapy & Delivery Vectors",
+    "confidence": 0.78,
+    "adjacent": null,
+    "rationale": "Gene therapy manufacturing platform simplifying viral vector production and reducing costs."
+  },
+  {
+    "slug": "perlara",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "Therapeutics Pipeline",
+    "l3": "Neurology, Rare Disease & Metabolic Disorders",
+    "confidence": 0.7,
+    "adjacent": null,
+    "rationale": "Community platform supporting rare disease research and drug discovery initiatives."
+  },
+  {
+    "slug": "persephone-biosciences",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "Therapeutics Pipeline",
+    "l3": "Oncology & Immuno-Oncology",
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "Microbiome-engineered bacterial therapeutics for cancer immunotherapy treatment."
+  },
+  {
+    "slug": "phoenix",
+    "l1": "Care Delivery & Telehealth",
+    "l2": "Specialty Telehealth & Virtual Clinics",
+    "l3": "Chronic Disease & Specialty Condition Clinics",
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "Digital health clinic providing telehealth services for mens health conditions in Canada."
+  },
+  {
+    "slug": "physiohealth",
+    "l1": "Health Insurance & Benefits",
+    "l2": "Value-Based Care, Analytics & Cost Containment",
+    "l3": "Value-Based Program Management",
+    "confidence": 0.72,
+    "adjacent": null,
+    "rationale": "Employer health benefits platform with wellness incentives and health-based rewards programs."
+  },
+  {
+    "slug": "pillar",
+    "l1": "Health IT & Operations",
+    "l2": "Patient Engagement & Care Coordination",
+    "l3": "Patient Messaging, Engagement & Navigation",
+    "confidence": 0.78,
+    "adjacent": null,
+    "rationale": "White-label patient engagement and care coordination platform for telehealth providers."
+  },
+  {
+    "slug": "pine-park-health",
+    "l1": "Care Delivery & Telehealth",
+    "l2": "Home Care, Senior & Post-Acute Services",
+    "l3": "Senior Care & Aging Services",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Primary care delivered in senior living communities combining in-person and telehealth services."
+  },
+  {
+    "slug": "pirouette-pharma",
+    "l1": "Pharmaceutical Services & Drug Access",
+    "l2": "Drug Delivery Technologies & Novel Formulations",
+    "l3": "Injectable Devices & Smart Delivery Systems",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Auto-injector device platform simplifying and improving drug administration for patients."
+  },
+  {
+    "slug": "platejoy",
+    "l1": "Consumer Health & Wellness",
+    "l2": "Fitness, Nutrition & Longevity",
+    "l3": "Nutrition, Weight & Chronic Lifestyle Management",
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "Personalized nutrition coaching and meal planning app for disease management and wellness."
+  },
+  {
+    "slug": "play-health",
+    "l1": "Care Delivery & Telehealth",
+    "l2": "Specialty Telehealth & Virtual Clinics",
+    "l3": "Women's, Reproductive & Sexual Health",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Telehealth platform providing licensed clinician consultations for perimenopause care."
+  },
+  {
+    "slug": "pnoe",
+    "l1": "Consumer Health & Wellness",
+    "l2": "Fitness, Nutrition & Longevity",
+    "l3": "Fitness & Performance Tracking",
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "Metabolic fitness testing device and personalized coaching for athletic performance optimization."
+  },
+  {
+    "slug": "posturehealth-inc",
+    "l1": "Consumer Health & Wellness",
+    "l2": "Fitness, Nutrition & Longevity",
+    "l3": "Fitness & Performance Tracking",
+    "confidence": 0.55,
+    "adjacent": null,
+    "rationale": "Posture correction app; marginal clinical healthcare benefit; primarily ergonomic/fitness focused."
+  },
+  {
+    "slug": "predxion-bio",
+    "l1": "Diagnostics & Medical Devices",
+    "l2": "In Vitro Diagnostics & Genetic Testing",
+    "l3": "Infectious Disease, Microbiome & POC Diagnostics",
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "Rapid point-of-care diagnostic platform for COVID-19 and infectious disease detection."
+  },
+  {
+    "slug": "prescience-inc",
+    "l1": "Health Insurance & Benefits",
+    "l2": "Health Insurance Products & Plan Design",
+    "l3": "Employer & SMB Health Insurance",
+    "confidence": 0.68,
+    "adjacent": null,
+    "rationale": "AI-powered health insurance product for employers; positioning emphasizes data intelligence."
+  },
+  {
+    "slug": "promakhos-therapeutics",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "Therapeutics Pipeline",
+    "l3": "Immunology, Autoimmune & Inflammation",
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "Drug discovery platform for inflammatory diseases through immune system modulation."
+  },
+  {
+    "slug": "psylaris",
+    "l1": "Care Delivery & Telehealth",
+    "l2": "Specialty Telehealth & Virtual Clinics",
+    "l3": "Mental & Behavioral Health Care Delivery",
+    "confidence": 0.78,
+    "adjacent": null,
+    "rationale": "Autonomous AI-powered psychotherapy platform providing personalized mental health treatment."
+  },
+  {
+    "slug": "pulse",
+    "l1": "Health IT & Operations",
+    "l2": "Clinical Systems: EHR, Practice Management & Documentation",
+    "l3": "EHR & Practice Management Platforms",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Electronic medical records system for healthcare providers in India."
+  },
+  {
+    "slug": "pulse-active-stations-network",
+    "l1": "Consumer Health & Wellness",
+    "l2": "Fitness, Nutrition & Longevity",
+    "l3": "Fitness & Performance Tracking",
+    "confidence": 0.65,
+    "adjacent": null,
+    "rationale": "Network of connected smart health/fitness machines; consumer wellness focus."
+  },
+  {
+    "slug": "pyrls",
+    "l1": "Health IT & Operations",
+    "l2": "Patient Engagement & Care Coordination",
+    "l3": "Clinical Decision Support & Reference Tools",
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "Clinical reference and medical information app providing decision support for healthcare providers."
+  },
+  {
+    "slug": "quan",
+    "l1": "Consumer Health & Wellness",
+    "l2": "Mental & Behavioral Wellness Apps",
+    "l3": "Meditation, Mindfulness & Sleep Apps",
+    "confidence": 0.65,
+    "adjacent": null,
+    "rationale": "Workplace wellness platform for team wellbeing; primarily B2B consumer wellness not clinical mental health."
+  },
+  {
+    "slug": "qvin",
+    "l1": "Diagnostics & Medical Devices",
+    "l2": "In Vitro Diagnostics & Genetic Testing",
+    "l3": "Genetic, Prenatal & Reproductive Testing",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "At-home reproductive health testing platform for women including hormonal and fertility biomarkers."
+  },
+  {
+    "slug": "radix-labs",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "Drug Discovery Platforms & Tools",
+    "l3": "Lab Automation & Biomanufacturing",
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "Operating system software for biology labs providing data management and workflow automation."
+  },
+  {
+    "slug": "rarebird",
+    "l1": "Care Delivery & Telehealth",
+    "l2": "Specialty Telehealth & Virtual Clinics",
+    "l3": "Mental & Behavioral Health Care Delivery",
+    "confidence": 0.78,
+    "adjacent": null,
+    "rationale": "Mental health platform integrating therapy, psychiatric care, and peer community support."
+  },
+  {
+    "slug": "recover",
+    "l1": "Care Delivery & Telehealth",
+    "l2": "Specialty Telehealth & Virtual Clinics",
+    "l3": "Chronic Disease & Specialty Condition Clinics",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Government-funded telehealth program providing addiction treatment and recovery support services."
+  },
+  {
+    "slug": "redcliffe-lifetech",
+    "l1": "Diagnostics & Medical Devices",
+    "l2": "In Vitro Diagnostics & Genetic Testing",
+    "l3": "Infectious Disease, Microbiome & POC Diagnostics",
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "Indias largest omni-channel diagnostic laboratory offering comprehensive clinical testing services."
+  },
+  {
+    "slug": "reframe",
+    "l1": "Consumer Health & Wellness",
+    "l2": "Mental & Behavioral Wellness Apps",
+    "l3": "Addiction & Behavioral Change Apps",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Consumer app helping users reduce or quit alcohol use through behavioral change support."
+  },
+  {
+    "slug": "rejuvenation-technologies-inc",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "Therapeutics Pipeline",
+    "l3": "Neurology, Rare Disease & Metabolic Disorders",
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "mRNA therapeutics platform for aging diseases aimed at extending healthspan."
+  },
+  {
+    "slug": "relay-health",
+    "l1": "Consumer Health & Wellness",
+    "l2": "Mental & Behavioral Wellness Apps",
+    "l3": "Addiction & Behavioral Change Apps",
+    "confidence": 0.78,
+    "adjacent": null,
+    "rationale": "App providing behavior change support and community for addiction recovery (compulsive use)."
+  },
+  {
+    "slug": "relevium-medical",
+    "l1": "Pharmaceutical Services & Drug Access",
+    "l2": "Drug Delivery Technologies & Novel Formulations",
+    "l3": "Injectable Devices & Smart Delivery Systems",
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "Injectable gel-based platform technology for therapeutic drug delivery applications."
+  }
+]

@@ -1,0 +1,40 @@
+slug: datafruit
+name: Datafruit
+website: https://datafruit.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://datafruit.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.datafruit.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.datafruit.ai/resources
+    route: /resources
+    file: resources.md
+    status: success
+    images_saved: 0
+  - url: https://www.datafruit.ai/hiring
+    route: /hiring
+    file: hiring.md
+    status: success
+    images_saved: 0
+  - url: https://www.datafruit.ai/resources/7
+    route: /resources/7
+    file: resources/7.md
+    status: success
+    images_saved: 0
+  - url: https://www.datafruit.ai/resources?category=research
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.datafruit.ai/resou"
+images: []

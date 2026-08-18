@@ -1,0 +1,48 @@
+slug: wordware
+name: Wordware
+website: https://wordware.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 4
+skipped: null
+error: null
+pages:
+  - url: https://wordware.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.wordware.ai/story
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.wordware.ai/story\""
+  - url: https://www.wordware.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://app.wordware.ai/lp
+    route: /lp
+    file: lp.md
+    status: success
+    images_saved: 3
+  - url: https://app.wordware.ai/features
+    route: /features
+    file: features.md
+    status: success
+    images_saved: 1
+  - url: https://www.wordware.ai/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://app.wordware.ai/brand/wordware_white.svg
+    file: 01_wordware_white.svg
+  - url: https://app.wordware.ai/producthunt-badge-featured.svg
+    file: 02_producthunt-badge-featured.svg
+  - url: https://app.wordware.ai/producthunt-badge-year.svg
+    file: 03_producthunt-badge-year.svg
+  - url: https://app.wordware.ai/brand/wordware_black.svg
+    file: 04_wordware_black.svg

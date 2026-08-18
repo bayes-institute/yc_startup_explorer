@@ -1,0 +1,15 @@
+slug: lucira-health
+name: Lucira Health
+website: https://www.lucirahealth.com/
+status: Public
+crawled_at: '2026-08-09'
+pages_visited: 0
+pages_failed: 1
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.lucirahealth.com/
+    status: failed
+    error: "page.goto: net::ERR_SSL_VERSION_OR_CIPHER_MISMATCH at https://www.lucirahealth.com/\nCall log:\n\e[2m  "
+images: []

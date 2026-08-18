@@ -1,0 +1,58 @@
+slug: stownest
+name: Stownest
+website: https://stownest.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://stownest.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://stownest.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://stownest.com/faq
+    route: /faq
+    file: faq.md
+    status: success
+    images_saved: 0
+  - url: https://stownest.com/self-storage
+    route: /self-storage
+    file: self-storage.md
+    status: success
+    images_saved: 0
+  - url: https://stownest.com/business-storage
+    route: /business-storage
+    file: business-storage.md
+    status: success
+    images_saved: 0
+  - url: https://stownest.com/packers-movers
+    route: /packers-movers
+    file: packers-movers.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://stownest.com/img/content/bgs/V2/auth-1.webp
+    file: 01_auth-1.webp
+  - url: https://stownest.com/img/content/bgs/V2/auth-2.webp
+    file: 02_auth-2.webp
+  - url: https://stownest.com/img/content/bgs/V2/auth-3.webp
+    file: 03_auth-3.webp
+  - url: https://stownest.com/img/content/bgs/V2/packers1.webp
+    file: 04_packers1.webp
+  - url: https://stownest.com/img/content/bgs/V2/packers2.webp
+    file: 05_packers2.webp
+  - url: https://stownest.com/img/content/bgs/V2/packers4.webp
+    file: 06_packers4.webp
+  - url: https://stownest.com/img/content/bgs/V2/packers3.webp
+    file: 07_packers3.webp
+  - url: https://stownest.com/img/content/bgs/V2/logo.png
+    file: 08_logo.png

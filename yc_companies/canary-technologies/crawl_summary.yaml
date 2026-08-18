@@ -1,0 +1,53 @@
+slug: canary-technologies
+name: Canary Technologies
+website: https://www.canarytechnologies.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 2
+pages_failed: 4
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.canarytechnologies.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 7
+  - url: https://www.canarytechnologies.com/use-cases/increase-hotel-revenue
+    route: /use-cases/increase-hotel-revenue
+    file: use-cases/increase-hotel-revenue.md
+    status: success
+    images_saved: 1
+  - url: https://www.canarytechnologies.com/use-cases/streamline-hospitality-operations
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.canarytechnologies"
+  - url: https://www.canarytechnologies.com/use-cases/boost-hotel-guest-satisfaction
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.canarytechnologies"
+  - url: https://www.canarytechnologies.com/use-cases/reduce-fraud-chargebacks
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.canarytechnologies"
+  - url: https://www.canarytechnologies.com/use-cases/hotel-staff-retention
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.canarytechnologies"
+images:
+  - url: >-
+      https://cdn.prod.website-files.com/5c6d1141d51c77692887d502/6a32f9269b4a995ce776feb7_admin_free_arrivals_departures.webp
+    file: 01_6a32f9269b4a995ce776feb7_admin_free_.webp
+  - url: https://cdn.prod.website-files.com/5c6d1141d51c77692887d502/6a32f92650616bb14cdd8abe_answer_calls_book_direct.webp
+    file: 02_6a32f92650616bb14cdd8abe_answer_call.webp
+  - url: https://cdn.prod.website-files.com/5c6d1141d51c77692887d502/6a32f9268da4b47d2d52b8a9_self_service_guest_hub.webp
+    file: 03_6a32f9268da4b47d2d52b8a9_self_servic.webp
+  - url: >-
+      https://cdn.prod.website-files.com/5c6d1141d51c77692887d502/6a32f926bc3ef930eba17e95_automated_intelligent_upselling.webp
+    file: 04_6a32f926bc3ef930eba17e95_automated_i.webp
+  - url: >-
+      https://cdn.prod.website-files.com/5c6d1141d51c77692887d502/6a32f926dae2491fb307d072_24_7_concierge_every_channel.webp
+    file: 05_6a32f926dae2491fb307d072_24_7_concie.webp
+  - url: https://cdn.prod.website-files.com/5c6d1141d51c77692887d502/6a32f9265a776222a9e3b7b6_close_more_sales_events.webp
+    file: 06_6a32f9265a776222a9e3b7b6_close_more_.webp
+  - url: https://cdn.prod.website-files.com/5c6d1141d51c77692887d502/6a0f8bbfc5a2dfa9f07585ed_newhpintegration.webp
+    file: 08_6a0f8bbfc5a2dfa9f07585ed_newhpintegr.webp
+  - url: https://cdn.prod.website-files.com/5c6d1141d51c77692887d502/645a2ad3b999bbb8a42eb188_canary-logo%201.webp
+    file: 08_645a2ad3b999bbb8a42eb188_canary-logo.webp

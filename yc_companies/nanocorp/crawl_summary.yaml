@@ -1,0 +1,42 @@
+slug: nanocorp
+name: NanoCorp
+website: https://nanocorp.so
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://nanocorp.so
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.nanocorp.so/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.nanocorp.so/live
+    route: /live
+    file: live.md
+    status: success
+    images_saved: 0
+  - url: https://www.nanocorp.so/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://docs.nanocorp.so/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://docs.nanocorp.so/faq
+    route: /faq
+    file: faq.md
+    status: success
+    images_saved: 0
+images: []

@@ -1,0 +1,55 @@
+slug: storia-ai
+name: Storia AI
+url: https://www.ycombinator.com/companies/storia-ai
+tagline: Open source AI copilot that knows your company's code and its context
+description: "With AI increasingly automating away code generation, software engineers will spend more time reading, judging, and architecting code rather than writing it. Storia is building an open-source copilot that knows a company's codebase and its context.\r\n\r\nWe are starting with Sage, a Perplexity-like agent for helping developers understand, judge, and generate software. Given an existing codebase, developers can ask Sage questions such as:\r\n1) Given my project’s SLA and latency constraints, what is the appropriate underlying vector database to use? How would I incorporate it into my existing codebase?\r\n2) Why should I pick Redis over Milvus as my underlying vector store?\r\n3) Does this codebase in our organization still work and what steps are required for a complex integration with another library?\r\n\r\nSage’s answers are directly supported by documentation and external references like GitHub, Stack Overflow, technical design documents, and project management software, preventing hallucinations. Today, Sage has up-to-date knowledge about open-source repositories (indexed daily). Tomorrow it will have a deep understanding of every line of code on the Internet. For teams, Sage will know about your private codebase too.\r\n\r\nNo group has yet solved how to build an AI system that comprehends a codebase and its context and can empower every developer to architect better code, faster. This requires new research advances because vanilla RAG and out-of-the-box LLMs aren’t going to cut it. \r\n\r\nWe have 20+ years of software engineering and AI research experience. Julia worked on precursors of Gemini using contextual neural techniques before they were called “RAG” (and applied it to products like Google Keyboard and Pixel phones). Mihail built the earliest LLMs at Amazon Alexa and launched the first contextual deep learning conversational AI system in production at Alexa.\r\n"
+batch: S24
+batch_name: Summer 2024
+status: Active
+year_founded: 2023
+team_size: 2
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Artificial Intelligence
+  - Developer Tools
+  - Machine Learning
+  - SaaS
+tags: null
+links:
+  website: https://storia.ai
+  linkedin: https://www.linkedin.com/company/storia-ai/
+  twitter: https://x.com/StoriaAI
+  facebook: null
+  crunchbase: null
+  github: https://github.com/Storia-AI
+founders:
+  - name: Julia Turc
+    role: Founder
+    bio: >-
+      Cofounder @ Storia & previously at Google Research.
+
+
+      10+ years in NLP. Built the first bidirectional RNN for machine translation at Oxford. At Google, I helped build
+      pivotal technologies like federated learning, the AI layer on top of Android, and RAG for precursors of Gemini.
+      Excited about how NLP is now redefining software engineering.
+    twitter: https://twitter.com/juliarturc
+    linkedin: https://www.linkedin.com/in/iulia-raluca-turc/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f5db934f711d17168c390835067d38e60b8e84fc.jpg
+news: []
+launches:
+  - title: 'Storia: A contextual AI pair programmer for developer teams'
+    url: https://www.ycombinator.com/launches/LhF-storia-a-contextual-ai-pair-programmer-for-developer-teams
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 29673
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/b303aec8b08b8ee5b7c074ef02f910506fd73654.png
+  primary_group_partner:
+    id: 11216
+    full_name: David Lieb
+    avatar_thumb_url: >-
+      https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6e415a060218fc99589322800cec5173b48ce926.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAQC4NIECAI4HOD357%2F20260809%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20260809T070815Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjELf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJHMEUCIQCSrTZHRUTuOJAFpSKZETQm7Ut%2BlFHjZUjNtlQSre6HrwIgazQhcMExRBuWk%2FBcgfUyLS6aiiDp4KqzgMjCEjS%2FM4Uq7gMIgP%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgwwMDYyMDE4MTEwNzIiDKrOWmDJF8VAvk3EGCrCAzr2suDp86ntqD14oklqBM7v6Ph8QQlN17RARlEETwLw6KgfRGOKJpYfG7F7Qr%2Fp2tCcGAFxicvzk6sFJT2OvRDhIyV4MqT3ZlVlcusYVhymNeVuz8PPwJ6LVpHe8JDF1v2uzocVWPnt%2FQ8KXv8w5mUunatmIUbSiPVJ%2BJgev4r7Mn%2FfJvk1Z7NyfWkWQ1TO%2FShQQ6lFVBm867fuqBPhIkif66gU4P3GS1k%2FxqnVIlC%2BYptkSJMt2AkZOUVZSjgehgpOCNNA7nTalPP7iYXfl8lpWZ26ONpnDMbtya1g1%2FNsFMoP%2Fthrd7ZkfGoKFOgWFUPN1qVrJr9Axy%2F36SIqR3gZBIdA2mxfXQ27SxPnsiHvBdCr4Uht9doRsU61rUjiFzLWRTAMFDpNCXfhdAXZf6JA7AroUyiSzcxnXXIL9PfNgstXYBrdV1%2FXtdyFUe%2FdhBrmbctTBrW2BV9odi4f8G9pV%2B4pTWzsg2Rrq7XAElU%2BKKOIpYiUkNis76Pzn4ymr165o1TNX33dq60LacRPQKp5UnSibwyPL%2BYWvkXSfbgOqA3j5Pgzg9v3m%2F6Gxe%2BckMVEOOKB1t15JeeaFEyu2cFgMDC3xuDTBjqlAa4Gmub%2BVm3gqjbrb5FbuvCzrLVkgmdWUeT3%2BO0csVC%2Bk6wycjPSPObaTetK7%2FwtGtNSxsJgMxcXxJ9wfckQ1zWlPDRO1BhBAtYKmtMMX76ZoQVL50OlUKiRgqS4x2Jev8yO%2B20VdbGwSgZACH%2Fnu%2BBsdd3oawGKiPNMhmuhnUcP8QYn4iSlhMOJDQ0MmvC6rezex63ESPbqshv%2FvJLxByp%2F1Ks2Ig%3D%3D&X-Amz-SignedHeaders=host&X-Amz-Signature=68f2200421bbeb371925be52fa9c88769c9232d553c8a0c7d6ae1de0d506d4af
+    url: https://www.ycombinator.com/people/david-lieb
+  scraped_at: '2026-08-09'

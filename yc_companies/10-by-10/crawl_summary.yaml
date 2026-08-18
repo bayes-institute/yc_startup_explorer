@@ -1,0 +1,58 @@
+slug: 10-by-10
+name: 10 By 10
+website: https://10by10.io
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://10by10.io
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.10by10.io/about/
+    route: /about/
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.10by10.io/recruiterfaq/
+    route: /recruiterfaq/
+    file: recruiterfaq.md
+    status: success
+    images_saved: 0
+  - url: https://www.10by10.io/employerfaq/
+    route: /employerfaq/
+    file: employerfaq.md
+    status: success
+    images_saved: 0
+  - url: https://www.10by10.io/#content
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.10by10.io/employer/
+    route: /employer/
+    file: employer.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.10by10.io/wp-content/uploads/2020/02/Basil-Hashem-2019-WithJacket-CloseCrop-scaled.jpg
+    file: 01_Basil-Hashem-2019-WithJacket-CloseCr.jpg
+  - url: https://www.10by10.io/wp-content/uploads/2021/09/Panther_Labs_Logo-scaled.jpg
+    file: 02_Panther_Labs_Logo-scaled.jpg
+  - url: https://www.10by10.io/wp-content/uploads/2019/09/MOBILE-Logo-Set-2.png
+    file: 03_MOBILE-Logo-Set-2.png
+  - url: https://www.10by10.io/wp-content/uploads/2020/06/1_RrQYFnZaufZEaHJyL1yYDw-scaled-e1592445134338.jpeg
+    file: 04_1_RrQYFnZaufZEaHJyL1yYDw-scaled-e159.jpeg
+  - url: https://www.10by10.io/wp-content/uploads/2020/06/1_RrQYFnZaufZEaHJyL1yYDw-scaled-e1592445134338.jpeg
+    file: 05_1_RrQYFnZaufZEaHJyL1yYDw-scaled-e159.jpeg
+  - url: https://www.10by10.io/wp-content/uploads/2020/02/IMG_1531-scaled-e1582164026362.jpg
+    file: 06_IMG_1531-scaled-e1582164026362.jpg
+  - url: https://www.10by10.io/wp-content/uploads/2020/02/IMG_1531-scaled-e1582164026362.jpg
+    file: 07_IMG_1531-scaled-e1582164026362.jpg
+  - url: https://www.10by10.io/wp-content/uploads/2020/05/distru-logo-with-text.png
+    file: 08_distru-logo-with-text.png

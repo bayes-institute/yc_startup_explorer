@@ -1,0 +1,57 @@
+slug: roger-2
+name: Roger
+website: https://hireroger.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 5
+skipped: null
+error: null
+pages:
+  - url: https://hireroger.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.hireroger.com/#features
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.hireroger.com/blogs
+    route: /blogs
+    file: blogs.md
+    status: success
+    images_saved: 0
+  - url: https://www.hireroger.com/blogs/attio-pricing
+    route: /blogs/attio-pricing
+    file: blogs/attio-pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.hireroger.com/blogs/instantly-pricing
+    route: /blogs/instantly-pricing
+    file: blogs/instantly-pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.hireroger.com/blogs/how-to-improve-email-deliverability
+    route: /blogs/how-to-improve-email-deliverability
+    file: blogs/how-to-improve-email-deliverability.md
+    status: success
+    images_saved: 5
+images:
+  - url: >-
+      https://cdn.outrank.so/aa84cd7c-13a6-41b2-a95a-d3a7dfb3cd02/611b1cf9-51bc-4393-8a58-40b960f959e5/how-to-improve-email-deliverability-email-trust.jpg
+    file: 01_how-to-improve-email-deliverability-.jpg
+  - url: >-
+      https://cdn.outrank.so/aa84cd7c-13a6-41b2-a95a-d3a7dfb3cd02/f1dc2b20-e04f-4876-b75a-e983cf2c58f3/how-to-improve-email-deliverability-authentication.jpg
+    file: 02_how-to-improve-email-deliverability-.jpg
+  - url: >-
+      https://cdn.outrank.so/aa84cd7c-13a6-41b2-a95a-d3a7dfb3cd02/f1dc2b20-e04f-4876-b75a-e983cf2c58f3/how-to-improve-email-deliverability-authentication.jpg
+    file: 03_how-to-improve-email-deliverability-.jpg
+  - url: >-
+      https://cdn.outrank.so/aa84cd7c-13a6-41b2-a95a-d3a7dfb3cd02/ece57ca3-0bda-43b0-94e1-ecf699bf0f5c/how-to-improve-email-deliverability-list-hygiene.jpg
+    file: 04_how-to-improve-email-deliverability-.jpg
+  - url: >-
+      https://cdn.outrank.so/aa84cd7c-13a6-41b2-a95a-d3a7dfb3cd02/23294830-b148-4a30-86c2-455b77d52781/how-to-improve-email-deliverability-email-process.jpg
+    file: 05_how-to-improve-email-deliverability-.jpg

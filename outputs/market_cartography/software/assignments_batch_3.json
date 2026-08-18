@@ -1,0 +1,722 @@
+[
+  {
+    "slug": "fileforge",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "APIs, Integration & Communication Infrastructure",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Business Operations & Productivity Software > Legal, Compliance & Document Automation",
+    "rationale": "Fileforge is a developer-facing API for generating, manipulating, hosting, signing, and tracking PDF documents, with an open-source library for building document-centric workflows. The primary buyer is an engineer integrating PDF capabilities into their application, making it infrastructure for developers rather than a business-user document tool."
+  },
+  {
+    "slug": "filestack",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "APIs, Integration & Communication Infrastructure",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Business Operations & Productivity Software > Collaboration, Productivity & Knowledge Management",
+    "rationale": "Filestack provides developer APIs for file ingestion, processing (via ML models), and delivery across 100,000 apps, selling to engineers who need to embed file-handling into their products. The product is a developer-facing infrastructure primitive for file workflows, not a business-user application."
+  },
+  {
+    "slug": "finch",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "APIs, Integration & Communication Infrastructure",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": "Business Operations & Productivity Software > HR, People Operations & Workforce Management",
+    "rationale": "Finch is a unified API for developers to access employment data systems (HRIS, payroll) in a compliant and standardized way, enabling third-party apps in insurance, benefits, and tax to consume HR data. While it serves HR use cases, the primary buyer is an engineering team building on top of employment data, placing it squarely in developer API infrastructure."
+  },
+  {
+    "slug": "finmark",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Finance, Accounting & Procurement Software",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Finmark is financial planning software for startups, helping founders manage runway, hiring, and cash—a clear FP&A tool for finance and operations teams. There is no plausible second home; it is a canonical finance software product."
+  },
+  {
+    "slug": "finta",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Finance, Accounting & Procurement Software",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Finta offers automated bookkeeping, tax filing, and real-time financial insights for founders, targeting the same small-business accounting automation segment as Pilot and Mercury. It is a clear fit for the Finance, Accounting & Procurement sub-market."
+  },
+  {
+    "slug": "firebase",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Cloud, Hosting & Deployment Infrastructure",
+    "l3": null,
+    "confidence": 0.87,
+    "adjacent": "Developer Platform & Infrastructure > Databases, Storage & Data Engineering Infrastructure",
+    "rationale": "Firebase is a mobile and web development platform providing backend-as-a-service (database, auth, hosting, cloud functions) for developers, acquired by Google. It is developer infrastructure that runs applications, with a secondary adjacency in databases given its Realtime Database product."
+  },
+  {
+    "slug": "firezone",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Security, Identity & Access Infrastructure",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Firezone provides Zero Trust Access (VPN replacement) using least-privilege access controls integrated with identity providers, bought by IT and security teams as network security infrastructure. It is a clear security and access management product for technical buyers."
+  },
+  {
+    "slug": "fivetran",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Databases, Storage & Data Engineering Infrastructure",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": "Data Analytics & Intelligence Software > Data Quality, Governance & Pipeline Operations",
+    "rationale": "Fivetran automates data movement (ELT) from sources to cloud data warehouses for data engineering teams, with self-healing pipelines and schema drift handling. It is foundational data pipeline infrastructure bought by data engineers, not an analytics product whose primary value is insight."
+  },
+  {
+    "slug": "flagr",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Events, Community & Lifecycle Engagement",
+    "l3": null,
+    "confidence": 0.50,
+    "adjacent": "Business Operations & Productivity Software > Collaboration, Productivity & Knowledge Management",
+    "rationale": "Flagr is a consumer location-sharing app (W06) that lets users share places with photos and videos and create embeddable maps—a community/social engagement product. The lack of a clear B2B buyer and the consumer-social nature make this the most plausible but genuinely borderline classification."
+  },
+  {
+    "slug": "floobits",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Floobits enables real-time collaborative code editing inside native text editors, sold to developer pairs or engineering teams that need live pair-programming over the network. It is a clear developer tooling product within the SDLC."
+  },
+  {
+    "slug": "flotype",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "APIs, Integration & Communication Infrastructure",
+    "l3": null,
+    "confidence": 0.77,
+    "adjacent": "Developer Platform & Infrastructure > Cloud, Hosting & Deployment Infrastructure",
+    "rationale": "Flotype builds enterprise-grade real-time messaging middleware (Bridge, NowJS) for developers and enterprises needing high-performance event streaming across social, financial, and fleet management use cases. The product is developer-facing communication infrastructure, though the overlap with cloud/runtime is moderate."
+  },
+  {
+    "slug": "flow",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": null,
+    "rationale": "Flow is a browser productivity tool targeting knowledge workers who want organized, intentful browsing and reduced distraction—a collaboration and productivity application. The product is inactive and consumer-adjacent, but best fits the knowledge-worker productivity sub-market."
+  },
+  {
+    "slug": "flowdash",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "No-Code, Low-Code & Internal Tools Platforms",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Revenue & Customer Engagement Software > Customer Support, Success & Onboarding",
+    "rationale": "Flowdash lets teams build semi-automated internal workflow tools for manual operations processes without code, positioning it directly in the no-code internal tools segment alongside Retool and similar builders. It is explicitly for ops teams managing internal processes, not customer-facing workflows."
+  },
+  {
+    "slug": "flowdeploy",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Healthcare, Life Sciences & Regulated Industries",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": "Developer Platform & Infrastructure > Cloud, Hosting & Deployment Infrastructure",
+    "rationale": "FlowDeploy is purpose-built for bioinformaticians to manage, run, and share data analysis pipelines on AWS using bioinformatics-specific workflow managers (Nextflow, Snakemake). The domain-specific buyer, toolchain integrations, and life-sciences focus make this a vertical software product despite the infrastructure-adjacent functionality."
+  },
+  {
+    "slug": "floweq",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "No-Code, Low-Code & Internal Tools Platforms",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": "Revenue & Customer Engagement Software > Customer Support, Success & Onboarding",
+    "rationale": "FlowEQ is a no-code workflow automation platform using interactive decision trees for customer support, operations, and product teams to accelerate high-volume recurring workflows requiring human judgment. While customer support is a prominent use case, the product is sold as a horizontal no-code internal automation tool."
+  },
+  {
+    "slug": "fly-io",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Cloud, Hosting & Deployment Infrastructure",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Fly.io is a PaaS/edge compute platform that runs Docker images close to end users across global regions, sold to DevOps and platform teams. It is a canonical cloud hosting and deployment infrastructure product with no ambiguity."
+  },
+  {
+    "slug": "flyflow",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "CRM, Sales Intelligence & Deal Execution",
+    "l3": null,
+    "confidence": 0.83,
+    "adjacent": null,
+    "rationale": "Flyflow uses AI workflows to help sales teams find high-quality, relevant sales leads—a prospecting and sales intelligence tool. The primary buyer is a sales or growth team seeking pipeline, placing it in CRM and sales intelligence."
+  },
+  {
+    "slug": "font-awesome",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.73,
+    "adjacent": null,
+    "rationale": "Font Awesome provides icon and social logo libraries embedded into web products via a single line of code, serving web developers as part of their front-end development toolkit. While it is a relatively thin product, the buyer is a developer building a UI and it functions as a developer experience asset."
+  },
+  {
+    "slug": "formal",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Security, Identity & Access Infrastructure",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Developer Platform & Infrastructure > Databases, Storage & Data Engineering Infrastructure",
+    "rationale": "Formal is a security reverse-proxy that secures access to databases and internal applications at the network level, used by companies like Notion and Ramp to control real-time data access. It is security infrastructure bought by engineering and security teams as a data-access governance primitive."
+  },
+  {
+    "slug": "formula-insight",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Fintech & Financial Services Infrastructure",
+    "l3": null,
+    "confidence": 0.83,
+    "adjacent": "Data Analytics & Intelligence Software > Business Intelligence & Self-Service Analytics",
+    "rationale": "Formula Insight serves institutional investors by providing a centralized repository to manage, track changes to, and query Excel financial models—a workflow deeply native to financial services buy-side firms. The regulatory context and domain-specific buyer make it vertical fintech software rather than general BI."
+  },
+  {
+    "slug": "foxpass",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Security, Identity & Access Infrastructure",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Foxpass offers cloud-hosted LDAP and RADIUS systems for server and network access control, backed by Google Apps accounts—canonical identity and access infrastructure for engineering and IT teams. There is no meaningful adjacent category."
+  },
+  {
+    "slug": "framebase",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "APIs, Integration & Communication Infrastructure",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Vertical & Industry-Specific Software > Scientific, Media & Specialized Domain Software",
+    "rationale": "Framebase is a video API that treats video as a first-class programmable object, letting developers embed video recording and delivery into applications with two lines of code. The developer-API framing and infrastructure primitive nature place it firmly in the API and communication infrastructure segment."
+  },
+  {
+    "slug": "framed-data",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Product & Digital Analytics",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Revenue & Customer Engagement Software > CRM, Sales Intelligence & Deal Execution",
+    "rationale": "Framed Data uses machine learning to predict user churn and identify why users are leaving, providing product and growth teams with retention insights. It is an analytics product competing on predictive power, not a workflow tool, making Product & Digital Analytics the right home."
+  },
+  {
+    "slug": "freshpaint",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Healthcare, Life Sciences & Regulated Industries",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Data Analytics & Intelligence Software > Marketing, Revenue & Attribution Analytics",
+    "rationale": "Freshpaint makes healthcare websites and marketing stacks HIPAA-compliant by controlling the flow of PHI to third-party analytics and marketing tools—a product whose entire value proposition is native to the healthcare regulatory environment. Without the HIPAA-compliance mission it would simply be a CDP, but the regulatory moat defines it as vertical healthcare software."
+  },
+  {
+    "slug": "freshplum",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Product & Digital Analytics",
+    "l3": null,
+    "confidence": 0.73,
+    "adjacent": "Revenue & Customer Engagement Software > Marketing Automation, Email & Growth",
+    "rationale": "Freshplum delivers decision-making through data science for e-commerce companies, with predictive analytics powering actions like pricing and personalization. The core output is insight and prediction rather than workflow automation, fitting Product & Digital Analytics, though the downstream marketing activation creates an adjacent adjacency."
+  },
+  {
+    "slug": "front",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Customer Support, Success & Onboarding",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": "Business Operations & Productivity Software > Collaboration, Productivity & Knowledge Management",
+    "rationale": "Front is a collaborative customer communication hub (shared inbox) that manages email, chat, and social channels for teams to build lasting customer relationships—a customer support platform competing with Zendesk and Intercom. The buyer and value metric (customer response quality, CSAT) are firmly in customer support."
+  },
+  {
+    "slug": "furmacy",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Healthcare, Life Sciences & Regulated Industries",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Furmacy provides digital e-prescribing software for veterinarians, a domain-specific regulated workflow tool for the veterinary/animal health sector. The regulatory and clinical context make it a clear vertical software product."
+  },
+  {
+    "slug": "fuse",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Fintech & Financial Services Infrastructure",
+    "l3": null,
+    "confidence": 0.83,
+    "adjacent": "Developer Platform & Infrastructure > APIs, Integration & Communication Infrastructure",
+    "rationale": "Fuse provides a unified API abstracting over multiple bank-connectivity vendors (Plaid, MX, Teller, Finicity, Yodlee), with a drop-in component and reliability routing—infrastructure whose data assets and regulatory context are native to financial services. The adjacent is the developer API infrastructure category given its pure API delivery model."
+  },
+  {
+    "slug": "fuzzbuzz",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": "Developer Platform & Infrastructure > Security, Identity & Access Infrastructure",
+    "rationale": "Fuzzbuzz is a fuzzing-as-a-service platform that automates security and correctness testing for software, purchased by engineering or security teams as part of the testing and SDLC toolchain. Fuzzing sits between testing and security; Build, Test & Developer Experience is the primary home given the testing workflow framing."
+  },
+  {
+    "slug": "fuzzwich",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Scientific, Media & Specialized Domain Software",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": null,
+    "rationale": "Fuzzwich is an online animation platform developed by Habit Industries (S07), a specialized creative media production tool. It fits the Scientific, Media & Specialized Domain segment for specialized professional creative workflows, though the minimal available information limits confidence."
+  },
+  {
+    "slug": "gantto",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Gantto is a Gantt chart and project management tool positioning itself as a better Microsoft Project, used by teams to plan projects and generate status presentations—a collaboration and productivity product for knowledge workers across industries."
+  },
+  {
+    "slug": "gas-pos",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Hospitality, Food & Retail Operations",
+    "l3": null,
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "Gas Pos is a modern SaaS point-of-sale system purpose-built for gas stations and truck stops, replacing an entrenched legacy market with domain-native software. There is no ambiguity; it is a vertical retail operations platform."
+  },
+  {
+    "slug": "gather",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "HR, People Operations & Workforce Management",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Gather is project management and automation software for People Operations teams to build and execute onboarding, offboarding, and HR programs through Slack—a clear HR/people operations workflow tool."
+  },
+  {
+    "slug": "genuity",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Finance, Accounting & Procurement Software",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": "Business Operations & Productivity Software > Collaboration, Productivity & Knowledge Management",
+    "rationale": "Genuity helps companies manage IT assets, track SaaS spend, and buy software at wholesale prices—a procurement and IT asset management platform for operations teams. The spend management and software procurement angle lands it in Finance, Accounting & Procurement, though the IT management component overlaps with collaboration tools."
+  },
+  {
+    "slug": "geosite",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Government, Nonprofit & Social Impact",
+    "l3": null,
+    "confidence": 0.60,
+    "adjacent": "Vertical & Industry-Specific Software > Real Estate, Construction & Field Operations",
+    "rationale": "Geosite is a geospatial data marketplace and management platform explicitly serving both commercial and military customers with satellite imagery and spatial analytics—a dual-use technology where government and defense are the primary vertical buyers. The adjacent real-estate/field-operations segment applies to commercial spatial planning use cases."
+  },
+  {
+    "slug": "getaccept",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Sales Enablement, Coaching & Revenue Intelligence",
+    "l3": null,
+    "confidence": 0.83,
+    "adjacent": "Business Operations & Productivity Software > Legal, Compliance & Document Automation",
+    "rationale": "GetAccept is a Digital Sales Room platform combining e-signature, video reminders, live chat, and mutual action plans to close deals faster, competing with Docusign and Highspot. The primary buyer is sales leadership and the value is measured in conversion and deal velocity."
+  },
+  {
+    "slug": "gigster",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "HR, People Operations & Workforce Management",
+    "l3": null,
+    "confidence": 0.62,
+    "adjacent": "Business Operations & Productivity Software > No-Code, Low-Code & Internal Tools Platforms",
+    "rationale": "Gigster is a marketplace for on-demand distributed software development teams, helping companies access engineers for project-based work. The buyer is a CTO or operations leader managing workforce and contractor relationships, placing it closest to HR/Workforce Management, though the software-delivery angle is distinct."
+  },
+  {
+    "slug": "gitcafe",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "GitCafe is positioned as a modern replacement for GitHub, a code hosting and collaboration platform for software developers. It is a clear developer tooling product in the SDLC category."
+  },
+  {
+    "slug": "gitduck",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Duckly (GitDuck) provides real-time developer collaboration through video chat combined with shared code editing, terminal sharing, and IDE plugins—a developer experience tool that facilitates pair programming and remote code collaboration."
+  },
+  {
+    "slug": "gitlab",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.93,
+    "adjacent": "Developer Platform & Infrastructure > Observability, Reliability & DevOps Operations",
+    "rationale": "GitLab is a complete DevOps platform covering source code management, CI/CD, testing, security scanning, and deployment in a single application—the quintessential developer tooling and SDLC platform. The observability and operations features are secondary to the core SDLC build-and-ship workflow."
+  },
+  {
+    "slug": "gitprime",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Data Analytics & Intelligence Software > Business Intelligence & Self-Service Analytics",
+    "rationale": "GitPrime provides analytics and visibility into software development velocity, team activity, and delivery metrics for engineering leaders—analytics embedded in the developer toolchain. The primary buyer is an engineering manager using the data to improve development processes, making it developer-experience analytics rather than a general BI tool."
+  },
+  {
+    "slug": "gitstart",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.83,
+    "adjacent": null,
+    "rationale": "GitStart offers Pull Requests as a Service, using a combination of AI models and full-time engineers to autonomously complete tickets and produce merge-ready code—a developer productivity service within the SDLC. The output is code delivered to engineering teams, making it a developer experience product."
+  },
+  {
+    "slug": "giveffect",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Government, Nonprofit & Social Impact",
+    "l3": null,
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "Giveffect is an all-in-one SaaS platform exclusively for nonprofits covering fundraising, events, volunteer management, donor CRM, and marketing automation—native to the nonprofit sector with regulatory and operational workflows specific to tax-exempt organizations."
+  },
+  {
+    "slug": "glasskube",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Cloud, Hosting & Deployment Infrastructure",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Glasskube (Distr) is a software distribution platform that simplifies deploying, managing, and updating enterprise software in on-premises, VPC, and air-gapped environments—cloud/infrastructure tooling for software vendors to deliver their products. The buyer is a DevOps or platform engineering team managing enterprise software distribution."
+  },
+  {
+    "slug": "glide-2",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Fintech & Financial Services Infrastructure",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Glide provides infrastructure for apps to accept crypto deposits from any chain or wallet using pre-built funding flows, a product whose regulatory context, wallet mechanics, and data assets are native to decentralized finance and fintech."
+  },
+  {
+    "slug": "glider",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Legal, Compliance & Document Automation",
+    "l3": null,
+    "confidence": 0.67,
+    "adjacent": "Business Operations & Productivity Software > Collaboration, Productivity & Knowledge Management",
+    "rationale": "Glider (originally Backlift) brought clarity and workflow to the deal/contract process, helping industry leaders manage contracts without babysitting them—a contract lifecycle management tool. The description explicitly references contracts and deal workflow, placing it in Legal, Compliance & Document Automation, though the email-filtering angle overlaps with collaboration."
+  },
+  {
+    "slug": "goscale",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Cloud, Hosting & Deployment Infrastructure",
+    "l3": null,
+    "confidence": 0.87,
+    "adjacent": null,
+    "rationale": "GoScale is a dynamically scaling virtual machines as a service platform, providing cloud compute infrastructure for developers and platform teams. It is a canonical cloud hosting product with no ambiguity."
+  },
+  {
+    "slug": "grai",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Data Quality, Governance & Pipeline Operations",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Developer Platform & Infrastructure > Databases, Storage & Data Engineering Infrastructure",
+    "rationale": "Grai is open-source version control for metadata, enabling data teams to understand cross-system data lineage so they can predict downstream impacts of database changes on ML models, APIs, and dashboards. This is data governance and pipeline quality tooling for data engineering teams."
+  },
+  {
+    "slug": "great-question",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Customer Support, Success & Onboarding",
+    "l3": null,
+    "confidence": 0.73,
+    "adjacent": "Data Analytics & Intelligence Software > Product & Digital Analytics",
+    "rationale": "Great Question automates user research end-to-end—recruiting participants, scheduling interviews, sending surveys, and sharing findings—a voice-of-customer and customer feedback platform. The taxonomy places customer feedback collection in Customer Support, Success & Onboarding, though the insight-generation angle creates adjacency with Product Analytics."
+  },
+  {
+    "slug": "grepdata",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "CRM, Sales Intelligence & Deal Execution",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Data Analytics & Intelligence Software > Marketing, Revenue & Attribution Analytics",
+    "rationale": "GrepData was acquired by 6sense, a leading B2B sales and marketing intelligence platform that identifies buyers in active buying cycles—the product was big data analytics applied to sales and marketing prospecting. As a precursor to 6sense, it fits CRM and sales intelligence best."
+  },
+  {
+    "slug": "growthbook",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Product & Digital Analytics",
+    "l3": null,
+    "confidence": 0.87,
+    "adjacent": "Developer Platform & Infrastructure > Build, Test & Developer Experience",
+    "rationale": "GrowthBook is an open-source feature flagging and A/B testing platform that helps product and engineering teams make data-driven decisions—a product analytics tool competing with LaunchDarkly and Optimizely. The primary output is decision-support insight from experiments, placing it in Product & Digital Analytics."
+  },
+  {
+    "slug": "hackpad",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.87,
+    "adjacent": null,
+    "rationale": "HackPad is a real-time collaborative wiki for notes, event planning, and classroom collaboration—a document collaboration and knowledge management tool used by knowledge workers across industries. It was acquired and eventually folded into Dropbox Paper."
+  },
+  {
+    "slug": "haiku",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.67,
+    "adjacent": "Business Operations & Productivity Software > No-Code, Low-Code & Internal Tools Platforms",
+    "rationale": "Haiku built developer collaboration tools for software companies, including design-to-code (Haiku Animator), design systems (Diez), and marketing optimization—a suite centered on front-end developer experience and design tooling. The adjacent no-code category applies to their marketing optimization product."
+  },
+  {
+    "slug": "hatchet-run",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Cloud, Hosting & Deployment Infrastructure",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": "Developer Platform & Infrastructure > Observability, Reliability & DevOps Operations",
+    "rationale": "Hatchet is a workflow orchestration platform for managing and observing AI agents, background tasks, and mission-critical workflows, providing developers a managed execution environment. While it has observability features, the core value is reliable execution infrastructure for developer workloads."
+  },
+  {
+    "slug": "haystack",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.77,
+    "adjacent": "Data Analytics & Intelligence Software > Business Intelligence & Self-Service Analytics",
+    "rationale": "Haystack is a delivery analytics platform for engineering teams, plugging into GitHub to surface insights on delivery speed, bottlenecks, and risks—analytics consumed by engineering leaders to improve developer productivity and velocity. The primary buyer is an engineering manager, placing it in developer experience rather than general BI."
+  },
+  {
+    "slug": "heap",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Product & Digital Analytics",
+    "l3": null,
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "Heap auto-captures all user interactions without manual event tracking and generates product analytics for product managers and growth teams—the canonical product analytics platform competing with Amplitude and Mixpanel."
+  },
+  {
+    "slug": "helium",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Product & Digital Analytics",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Revenue & Customer Engagement Software > Marketing Automation, Email & Growth",
+    "rationale": "Helium is an AI-powered self-improving software platform that continuously experiments on key user funnel moments (paywalls, onboarding) to boost revenue—growth experimentation and A/B testing at scale. The core output is measured product insight from experiments, fitting Product & Digital Analytics."
+  },
+  {
+    "slug": "hellosign",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Legal, Compliance & Document Automation",
+    "l3": null,
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "HelloSign is an e-signature and digital workflow platform for small and mid-market businesses, competing directly with DocuSign—a canonical legal document automation product. It was acquired by Dropbox."
+  },
+  {
+    "slug": "hexclave",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Security, Identity & Access Infrastructure",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "Hexclave positions itself as the user infrastructure platform—authentication, identity, and user management services for developers. While information is limited, the framing as infrastructure for user management places it in Security, Identity & Access Infrastructure alongside Better Auth and Authy."
+  },
+  {
+    "slug": "highlight-io",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Observability, Reliability & DevOps Operations",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Highlight.io is an open-source full-stack monitoring platform that correlates logs, metrics, traces, and browser session replays to help engineers resolve production bugs faster—a canonical observability product for SRE and platform teams."
+  },
+  {
+    "slug": "hioperator",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Customer Support, Success & Onboarding",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "HiOperator provides customer support as a service, helping companies handle ticket backlogs and free in-house teams for higher-level work—a direct customer support outsourcing and tooling product. The buyer and value metric are purely in the customer support segment."
+  },
+  {
+    "slug": "hipmob",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Customer Support, Success & Onboarding",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Hipmob provides live chat, helpdesk, feedback, and mobile customer engagement tools for iOS and Android businesses—a mobile-native customer support and communication platform for product and support teams."
+  },
+  {
+    "slug": "hivy",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "HR, People Operations & Workforce Management",
+    "l3": null,
+    "confidence": 0.68,
+    "adjacent": "Business Operations & Productivity Software > Collaboration, Productivity & Knowledge Management",
+    "rationale": "Hivy is an office management and employee helpdesk platform that collects employee requests, manages tasks, and tracks completion for office operations teams—workplace management software for facilities and HR/ops buyers. The employee-request and facilities workflow is closer to HR/Workforce Management than general collaboration."
+  },
+  {
+    "slug": "holy-grail-inc",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.50,
+    "adjacent": null,
+    "rationale": "Holy Grail (holygrail.ai) is classified as Enterprise Software with minimal public description; news coverage referenced modular carbon capture hardware, but the .ai domain and YC software classification suggest a pivot to an AI-based enterprise product. Assigned to Collaboration & Knowledge Management as a best-effort catch-all given insufficient data."
+  },
+  {
+    "slug": "hona",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Legal, Compliance & Document Automation",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Revenue & Customer Engagement Software > Customer Support, Success & Onboarding",
+    "rationale": "Hona automates personal injury law firm workflows including real-time case status tracking, AI-powered client communication, document uploads, and medical management—a legal technology platform for PI law firm operations. While legal-vertical, its cross-cutting legal workflow automation places it in Legal, Compliance & Document Automation rather than the broader vertical segment."
+  },
+  {
+    "slug": "honeydew",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Data Quality, Governance & Pipeline Operations",
+    "l3": null,
+    "confidence": 0.87,
+    "adjacent": "Developer Platform & Infrastructure > Databases, Storage & Data Engineering Infrastructure",
+    "rationale": "Honeydew is a semantic layer that validates and propagates data logic changes across all data flows automatically, helping data teams maintain a shared source of truth at scale. It is governance and pipeline quality tooling for data engineering and analytics teams."
+  },
+  {
+    "slug": "hoop-dev",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Observability, Reliability & DevOps Operations",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Developer Platform & Infrastructure > Security, Identity & Access Infrastructure",
+    "rationale": "Hoop.dev enables engineers to perform DevOps tasks (database queries, production access) under Devops team supervision with audit trails—a DevOps governance and operational access management tool. It sits between observability/DevOps operations and security/access infrastructure; the DevOps workflow management framing is primary."
+  },
+  {
+    "slug": "hoss",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "APIs, Integration & Communication Infrastructure",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Developer Platform & Infrastructure > Build, Test & Developer Experience",
+    "rationale": "Hoss is a developer experience platform specifically for API-driven companies, providing documentation portals, API usage analytics, third-party API monitoring, and developer dashboards—tooling that wraps and manages API developer experiences. The API-centric nature places it in APIs, Integration & Communication Infrastructure."
+  },
+  {
+    "slug": "hotglue",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "APIs, Integration & Communication Infrastructure",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Hotglue is an embedded integration platform that lets developers add user-facing native SaaS integrations into their products with minimal engineering, giving developers control over customer data pipelines—a classic embedded iPaaS product in the API and integration infrastructure segment."
+  },
+  {
+    "slug": "hotspots",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Product & Digital Analytics",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": null,
+    "rationale": "Hotspots (acq. by Twitter 2012) was a real-time analytics product for digital products—a product analytics tool from an early YC batch. With minimal surviving information, confidence is moderate but the real-time analytics framing is clear."
+  },
+  {
+    "slug": "hubble",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Business Intelligence & Self-Service Analytics",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": "Developer Platform & Infrastructure > Databases, Storage & Data Engineering Infrastructure",
+    "rationale": "Lightdash (Hubble) is an open-source Looker alternative built on dbt that centralizes business logic and lets teams build and explore BI reports—a canonical business intelligence and self-service analytics platform for data teams and business users."
+  },
+  {
+    "slug": "huddlefire",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "CRM, Sales Intelligence & Deal Execution",
+    "l3": null,
+    "confidence": 0.63,
+    "adjacent": "Revenue & Customer Engagement Software > Marketing Automation, Email & Growth",
+    "rationale": "Huddlefire helps SaaS companies accelerate customer acquisition through exclusive SaaS partnerships—a partnership-led sales and growth channel tool. The primary buyer is a sales or BD team seeking pipeline through partner-channel deals, placing it in CRM and Sales Intelligence, though the growth/marketing angle is an adjacent fit."
+  },
+  {
+    "slug": "hudu",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Hudu is an IT documentation and knowledge management platform that helps IT departments share passwords, network documentation, and technical procedures in a secure, customizable interface—a knowledge management tool for IT operations teams."
+  },
+  {
+    "slug": "hungry-labs",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Scientific, Media & Specialized Domain Software",
+    "l3": null,
+    "confidence": 0.50,
+    "adjacent": null,
+    "rationale": "Hungry Labs (S11, now part of Snaplayer) has no surviving description; Snaplayer is associated with video/media playback, suggesting a media or content platform. Classification is highly uncertain and assigned to Scientific, Media & Specialized Domain Software as a best-effort estimate."
+  },
+  {
+    "slug": "hunter2",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Security, Identity & Access Infrastructure",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Developer Platform & Infrastructure > Build, Test & Developer Experience",
+    "rationale": "Hunter2 teaches application security to engineering teams through interactive hands-on labs where developers exploit and patch real web applications—security education infrastructure for engineering teams. The buyer and security-skills-development focus place it in Security, Identity & Access Infrastructure, though the testing/dev-learning angle creates a Build & Test adjacency."
+  },
+  {
+    "slug": "hydra",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Databases, Storage & Data Engineering Infrastructure",
+    "l3": null,
+    "confidence": 0.83,
+    "adjacent": "Data Analytics & Intelligence Software > Business Intelligence & Self-Service Analytics",
+    "rationale": "Hydra is a serverless analytics database built on Postgres with compute-storage separation, autoscale, and automatic caching for time-series and event data—a specialized database product for software engineers building analytics systems. The primary buyer is a backend or data engineer managing a database, not a business analyst seeking insights."
+  },
+  {
+    "slug": "hyperbeam",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "APIs, Integration & Communication Infrastructure",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Developer Platform & Infrastructure > Cloud, Hosting & Deployment Infrastructure",
+    "rationale": "Hyperbeam is an API for embedding shared virtual computers (browsers, apps) into any platform with synchronized audio/video and multi-user control—developer infrastructure for embedding compute environments. It is an API product delivering a communication/compute capability to developers."
+  },
+  {
+    "slug": "hypercontext",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Business Operations & Productivity Software > HR, People Operations & Workforce Management",
+    "rationale": "Hypercontext helps managers run effective 1:1s, team meetings, and track OKRs in a unified meeting management workflow used by 100k+ managers at Netflix, LinkedIn, and Meta—a collaboration and productivity tool for knowledge workers and people managers."
+  },
+  {
+    "slug": "hyperdx",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Observability, Reliability & DevOps Operations",
+    "l3": null,
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "HyperDX is an open-source full-stack observability platform correlating logs, metrics, traces, and browser session replays on ClickHouse—a Datadog alternative for SRE and platform teams focused on production monitoring and debugging."
+  },
+  {
+    "slug": "hypestream",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Marketing Automation, Email & Growth",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Revenue & Customer Engagement Software > Events, Community & Lifecycle Engagement",
+    "rationale": "Hypestream helps livestream sellers increase sales during live commerce events, combining social selling and growth tools for a marketing and sales audience. The growth and revenue-acquisition focus on livestream channels places it in Marketing Automation & Growth, with an adjacent fit in Events & Community given the live-event format."
+  }
+]

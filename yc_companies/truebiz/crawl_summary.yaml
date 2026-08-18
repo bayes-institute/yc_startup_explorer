@@ -1,0 +1,42 @@
+slug: truebiz
+name: TrueBiz
+website: https://truebiz.io/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://truebiz.io/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://truebiz.io/case-studies
+    route: /case-studies
+    file: case-studies.md
+    status: success
+    images_saved: 0
+  - url: https://truebiz.io/blog/visa-case-study
+    route: /blog/visa-case-study
+    file: blog/visa-case-study.md
+    status: success
+    images_saved: 0
+  - url: https://truebiz.io/case-studies/kurv-case-study
+    route: /case-studies/kurv-case-study
+    file: case-studies/kurv-case-study.md
+    status: success
+    images_saved: 0
+  - url: https://truebiz.io/case-studies/lightspeed-case-study
+    route: /case-studies/lightspeed-case-study
+    file: case-studies/lightspeed-case-study.md
+    status: success
+    images_saved: 0
+  - url: https://truebiz.io/case-studies/visa-case-study
+    route: /case-studies/visa-case-study
+    file: case-studies/visa-case-study.md
+    status: success
+    images_saved: 0
+images: []

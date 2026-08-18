@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 512" role="img" aria-labelledby="t d" font-family="var(--font-sans,Inter),Inter,system-ui,-apple-system,'Segoe UI',sans-serif">
+  <title id="t">Live trading performance</title>
+  <desc id="d">Prodigy cumulative return rose steadily to +108% over two months, while the S&amp;P 500 was up 0.6% and the NASDAQ was down 3.5% over the same period.</desc>
+  <defs>
+    <linearGradient id="fillGreen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0e7a4f" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#0e7a4f" stop-opacity="0.02"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="512" fill="#fbfaf7"/>
+  <text x="48" y="44" font-size="12" letter-spacing="1.9" fill="#6b6862" font-weight="500">LIVE TRADING PERFORMANCE</text>
+  <text x="48" y="66" font-size="13" fill="#6b6862">Cumulative net return, indexed to 0%</text>
+  <line x1="48" y1="443.1" x2="1032" y2="443.1" stroke="#e8e5dd" stroke-width="1"/><text x="48" y="436.1" font-family="var(--font-sans,Inter),Inter,system-ui,-apple-system,'Segoe UI',sans-serif" font-size="12" fill="#6b6862">0%</text><line x1="48" y1="293.5" x2="1032" y2="293.5" stroke="#e8e5dd" stroke-width="1"/><text x="48" y="286.5" font-family="var(--font-sans,Inter),Inter,system-ui,-apple-system,'Segoe UI',sans-serif" font-size="12" fill="#6b6862">+50%</text><line x1="48" y1="143.9" x2="1032" y2="143.9" stroke="#e8e5dd" stroke-width="1"/><text x="48" y="136.9" font-family="var(--font-sans,Inter),Inter,system-ui,-apple-system,'Segoe UI',sans-serif" font-size="12" fill="#6b6862">+100%</text>
+  <line x1="48" y1="443.1" x2="1032" y2="443.1" stroke="#d6d2c8" stroke-width="1"/>
+  <path d="M48.0 443.1 L72.6 431.1 L97.2 416.1 L121.8 404.2 L146.4 396.7 L171.0 389.2 L195.6 380.2 L220.2 365.3 L244.8 350.3 L269.4 339.8 L294.0 333.9 L318.6 320.4 L343.2 306.9 L367.8 295.0 L392.4 293.5 L417.0 292.0 L441.6 289.0 L466.2 287.5 L490.8 286.0 L515.4 278.5 L540.0 271.0 L559.7 265.0 L579.4 254.6 L599.0 244.1 L613.8 239.6 L628.6 245.6 L648.2 242.6 L667.9 235.1 L687.6 227.6 L712.2 223.2 L736.8 221.7 L756.5 217.2 L786.0 209.7 L810.6 203.7 L835.2 190.2 L859.8 179.8 L884.4 170.8 L904.1 158.8 L918.8 161.8 L933.6 154.3 L958.2 143.9 L982.8 133.4 L1007.4 127.4 L1032.0 119.9 L1032.0 443.1 L48.0 443.1 Z" fill="url(#fillGreen)"/>
+  <path d="M48.0 443.1 L72.6 431.1 L97.2 416.1 L121.8 404.2 L146.4 396.7 L171.0 389.2 L195.6 380.2 L220.2 365.3 L244.8 350.3 L269.4 339.8 L294.0 333.9 L318.6 320.4 L343.2 306.9 L367.8 295.0 L392.4 293.5 L417.0 292.0 L441.6 289.0 L466.2 287.5 L490.8 286.0 L515.4 278.5 L540.0 271.0 L559.7 265.0 L579.4 254.6 L599.0 244.1 L613.8 239.6 L628.6 245.6 L648.2 242.6 L667.9 235.1 L687.6 227.6 L712.2 223.2 L736.8 221.7 L756.5 217.2 L786.0 209.7 L810.6 203.7 L835.2 190.2 L859.8 179.8 L884.4 170.8 L904.1 158.8 L918.8 161.8 L933.6 154.3 L958.2 143.9 L982.8 133.4 L1007.4 127.4 L1032.0 119.9" fill="none" stroke="#0e7a4f" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M48.0 443.1 L126.7 442.2 L205.4 443.7 L284.2 441.9 L362.9 441.3 L441.6 442.2 L520.3 440.7 L599.0 441.9 L677.8 443.4 L756.5 442.2 L835.2 441.0 L913.9 441.9 L973.0 441.6 L1032.0 441.3" fill="none" stroke="#3f6fb5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M48.0 443.1 L126.7 444.3 L205.4 445.8 L284.2 444.9 L362.9 446.7 L441.6 447.6 L520.3 447.0 L599.0 448.8 L677.8 450.0 L756.5 449.4 L835.2 451.2 L913.9 452.6 L973.0 453.2 L1032.0 453.5" fill="none" stroke="#b0652c" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="1032.0" cy="119.9" r="5" fill="#0e7a4f" stroke="#fbfaf7" stroke-width="2"/>
+  <text x="1018.0" y="97.9" text-anchor="end" font-family="var(--font-serif,'Instrument Serif'),'Instrument Serif',Georgia,serif" font-size="56" fill="#0f0e0c" letter-spacing="-1">+108%</text>
+  <circle cx="1050" cy="119.9" r="4" fill="#0e7a4f"/><text x="1061" y="123.9" font-family="var(--font-sans,Inter),Inter,system-ui,-apple-system,'Segoe UI',sans-serif" font-size="13" fill="#4a4742">Prodigy<tspan dx="6" font-weight="600" fill="#0f0e0c">+108%</tspan></text>
+  <circle cx="1050" cy="427.3" r="4" fill="#3f6fb5"/><text x="1061" y="431.3" font-family="var(--font-sans,Inter),Inter,system-ui,-apple-system,'Segoe UI',sans-serif" font-size="13" fill="#4a4742">S&amp;P 500<tspan dx="6" font-weight="600" fill="#0f0e0c">+0.6%</tspan></text>
+  <circle cx="1050" cy="469.5" r="4" fill="#b0652c"/><text x="1061" y="473.5" font-family="var(--font-sans,Inter),Inter,system-ui,-apple-system,'Segoe UI',sans-serif" font-size="13" fill="#4a4742">NASDAQ<tspan dx="6" font-weight="600" fill="#0f0e0c">−3.5%</tspan></text>
+</svg>

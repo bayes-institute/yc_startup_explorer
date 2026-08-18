@@ -1,0 +1,58 @@
+slug: eigenpal
+name: EigenPal
+website: https://www.eigenpal.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.eigenpal.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 4
+  - url: https://www.eigenpal.com/solutions/finance-industry
+    route: /solutions/finance-industry
+    file: solutions/finance-industry.md
+    status: success
+    images_saved: 4
+  - url: https://www.eigenpal.com/solutions/insurance
+    route: /solutions/insurance
+    file: solutions/insurance.md
+    status: success
+    images_saved: 0
+  - url: https://www.eigenpal.com/solutions/logistics
+    route: /solutions/logistics
+    file: solutions/logistics.md
+    status: success
+    images_saved: 0
+  - url: https://www.eigenpal.com/solutions/manufacturing
+    route: /solutions/manufacturing
+    file: solutions/manufacturing.md
+    status: success
+    images_saved: 0
+  - url: https://www.eigenpal.com/solutions/healthcare
+    route: /solutions/healthcare
+    file: solutions/healthcare.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.eigenpal.com/images/logos/accenture_logo.svg
+    file: 01_accenture_logo.svg
+  - url: https://www.eigenpal.com/images/logos/mit_logo.svg
+    file: 02_mit_logo.svg
+  - url: https://www.eigenpal.com/images/logos/elastic_logo.svg
+    file: 03_elastic_logo.svg
+  - url: https://www.eigenpal.com/images/logos/mckinsey_co_logo.svg
+    file: 04_mckinsey_co_logo.svg
+  - url: https://www.eigenpal.com/images/logos/accenture_logo.svg
+    file: 05_accenture_logo.svg
+  - url: https://www.eigenpal.com/images/logos/mit_logo.svg
+    file: 06_mit_logo.svg
+  - url: https://www.eigenpal.com/images/logos/elastic_logo.svg
+    file: 07_elastic_logo.svg
+  - url: https://www.eigenpal.com/images/logos/mckinsey_co_logo.svg
+    file: 08_mckinsey_co_logo.svg

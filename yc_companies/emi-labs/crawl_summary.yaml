@@ -1,0 +1,42 @@
+slug: emi-labs
+name: Emi Labs
+website: https://www.emilabs.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.emilabs.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.emilabs.ai/es/product
+    route: /es/product
+    file: es/product.md
+    status: success
+    images_saved: 0
+  - url: https://www.emilabs.ai/es/about
+    route: /es/about
+    file: es/about.md
+    status: success
+    images_saved: 0
+  - url: https://www.emilabs.ai/es/request-demo
+    route: /es/request-demo
+    file: es/request-demo.md
+    status: success
+    images_saved: 0
+  - url: https://www.emilabs.ai/es/integrations
+    route: /es/integrations
+    file: es/integrations.md
+    status: success
+    images_saved: 0
+  - url: https://www.emilabs.ai/es/security
+    route: /es/security
+    file: es/security.md
+    status: success
+    images_saved: 0
+images: []

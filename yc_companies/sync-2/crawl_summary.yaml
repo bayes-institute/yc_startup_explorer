@@ -1,0 +1,42 @@
+slug: sync-2
+name: sync.
+website: https://sync.so/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://sync.so/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://sync.so/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://sync.so/enterprise
+    route: /enterprise
+    file: enterprise.md
+    status: success
+    images_saved: 0
+  - url: https://sync.so/studios
+    route: /studios
+    file: studios.md
+    status: success
+    images_saved: 0
+  - url: https://sync.so/try
+    route: /try
+    file: try.md
+    status: success
+    images_saved: 0
+  - url: https://sync.so/sync-3
+    route: /sync-3
+    file: sync-3.md
+    status: success
+    images_saved: 0
+images: []

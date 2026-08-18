@@ -1,0 +1,58 @@
+slug: cleva
+name: Cleva
+website: https://www.getcleva.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.getcleva.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.getcleva.com/faq
+    route: /faq
+    file: faq.md
+    status: success
+    images_saved: 4
+  - url: https://www.getcleva.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 4
+  - url: https://www.getcleva.com/pricing/cards
+    route: /pricing/cards
+    file: pricing/cards.md
+    status: success
+    images_saved: 0
+  - url: https://www.getcleva.com/pricing/transfers
+    route: /pricing/transfers
+    file: pricing/transfers.md
+    status: success
+    images_saved: 0
+  - url: https://www.getcleva.com/pricing/conversions
+    route: /pricing/conversions
+    file: pricing/conversions.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.getcleva.com/asset/_optimized/landing_photos/faq-95.webp
+    file: 01_faq-95.webp
+  - url: https://www.getcleva.com/_next/static/media/faq.19e259ba.png
+    file: 02_faq_19e259ba.png
+  - url: https://www.getcleva.com/_next/static/media/cleva-logo.465e8a1e.svg
+    file: 03_cleva-logo_465e8a1e.svg
+  - url: https://www.getcleva.com/_next/static/media/cleva-logo.465e8a1e.svg
+    file: 04_cleva-logo_465e8a1e.svg
+  - url: https://www.getcleva.com/_next/static/media/usd2.a200aa37.png
+    file: 05_usd2_a200aa37.png
+  - url: https://www.getcleva.com/_next/static/media/usd1.480ccbe8.svg
+    file: 06_usd1_480ccbe8.svg
+  - url: https://www.getcleva.com/_next/static/media/cleva-logo.465e8a1e.svg
+    file: 07_cleva-logo_465e8a1e.svg
+  - url: https://www.getcleva.com/_next/static/media/cleva-logo.465e8a1e.svg
+    file: 08_cleva-logo_465e8a1e.svg

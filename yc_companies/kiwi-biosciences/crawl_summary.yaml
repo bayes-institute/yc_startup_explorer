@@ -1,0 +1,63 @@
+slug: kiwi-biosciences
+name: Kiwi Biosciences
+website: https://www.fodzyme.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.fodzyme.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://fodzyme.com/products/fodzyme?variant=40148499923142
+    route: /products/fodzyme
+    file: products/fodzyme.md
+    status: success
+    images_saved: 0
+  - url: https://fodzyme.com/pages/our-story
+    route: /pages/our-story
+    file: pages/our-story.md
+    status: success
+    images_saved: 0
+  - url: https://fodzyme.com/products/fodzyme
+    route: /products/fodzyme
+    file: products/fodzyme.md
+    status: success
+    images_saved: 0
+  - url: https://fodzyme.com/products/fodzyme?variant=40148499923142&selling_plan=3789455588#MainContent
+    route: /products/fodzyme
+    file: products/fodzyme.md
+    status: success
+    images_saved: 0
+  - url: https://fodzyme.com/products/fodzyme?selling_plan=3789455588#MainContent
+    route: /products/fodzyme
+    file: products/fodzyme.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://fodzyme.com/cdn/shop/files/preview_images/e5a97229cc4b4c71bda053d5c9782b3c.thumbnail.0000000000_2500x.jpg?v=1763661752
+    file: 01_e5a97229cc4b4c71bda053d5c9782b3c_thu.jpg
+  - url: >-
+      https://fodzyme.com/cdn/shop/files/preview_images/304d650181bb4a3db1b941c37be9d7e1.thumbnail.0000000000.jpg?v=1760470639&width=1946
+    file: 02_304d650181bb4a3db1b941c37be9d7e1_thu.jpg
+  - url: >-
+      https://fodzyme.com/cdn/shop/files/preview_images/8b7db07587ac4bedab63b2a9b344f0de.thumbnail.0000000000_2500x.jpg?v=1758744351
+    file: 03_8b7db07587ac4bedab63b2a9b344f0de_thu.jpg
+  - url: >-
+      https://fodzyme.com/cdn/shop/files/preview_images/560270b6378c4cb2b4dd6c0583632cd4.thumbnail.0000000000_2500x.jpg?v=1758744464
+    file: 04_560270b6378c4cb2b4dd6c0583632cd4_thu.jpg
+  - url: >-
+      https://fodzyme.com/cdn/shop/files/preview_images/304d650181bb4a3db1b941c37be9d7e1.thumbnail.0000000000_2500x.jpg?v=1760470639
+    file: 05_304d650181bb4a3db1b941c37be9d7e1_thu.jpg
+  - url: https://fodzyme.com/cdn/shop/files/de391a52c4668920b65cd75a6ec7e6e49957ed1c.png?v=1770386399&width=3840
+    file: 06_de391a52c4668920b65cd75a6ec7e6e49957.png
+  - url: https://fodzyme.com/cdn/shop/files/Wheatbread_7b315797-ae42-4ef5-b001-404574715a83.png?v=1770387912&width=100
+    file: 07_Wheatbread_7b315797-ae42-4ef5-b001-4.png
+  - url: https://fodzyme.com/cdn/shop/files/Onion_cd3a43c1-607f-4c79-8911-5bbccf4e2639.png?v=1770387926&width=100
+    file: 08_Onion_cd3a43c1-607f-4c79-8911-5bbccf.png

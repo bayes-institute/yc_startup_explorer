@@ -1,0 +1,44 @@
+slug: inkbox
+name: Inkbox
+website: https://inkbox.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 1
+skipped: null
+error: null
+pages:
+  - url: https://inkbox.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://inkbox.ai/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://inkbox.ai/docs
+    status: failed
+    error: |-
+      page.evaluate: TypeError: Cannot read properties of undefined (reading 'trim')
+          at eval (eval at 
+  - url: https://inkbox.ai/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://inkbox.ai/dpa
+    route: /dpa
+    file: dpa.md
+    status: success
+    images_saved: 0
+  - url: https://inkbox.ai/discord-invite
+    route: /discord-invite
+    file: discord-invite.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://inkbox.ai/static/logos/claude-code.png
+    file: 01_claude-code.png

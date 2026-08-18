@@ -1,0 +1,41 @@
+slug: vera-health
+name: Vera Health
+website: https://www.vera-health.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.vera-health.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+images:
+  - url: >-
+      https://cdn.sanity.io/images/eqrfvjm8/production/54b3076ddc8ed3d2aa70ee63901994bf09fb394c-690x148.svg?w=170&fit=max&auto=format
+    file: 01_54b3076ddc8ed3d2aa70ee63901994bf09fb.svg
+  - url: >-
+      https://cdn.sanity.io/images/eqrfvjm8/production/2ad66714d9bd46b4aba065ca77f33e9089165cee-1180x320.svg?w=170&fit=max&auto=format
+    file: 02_2ad66714d9bd46b4aba065ca77f33e908916.svg
+  - url: >-
+      https://cdn.sanity.io/images/eqrfvjm8/production/6029c96b29f882fd5248d0422adf2648f0235465-288x65.svg?w=170&fit=max&auto=format
+    file: 03_6029c96b29f882fd5248d0422adf2648f023.svg
+  - url: >-
+      https://cdn.sanity.io/images/eqrfvjm8/production/ef0eb8c87a288683255522807a94c6c55a5f8f61-250x50.svg?w=470&fit=max&auto=format
+    file: 04_ef0eb8c87a288683255522807a94c6c55a5f.svg
+  - url: >-
+      https://cdn.sanity.io/images/eqrfvjm8/production/bcd5c226c2b88b1692868e8712e78b771744d61f-133x133.svg?w=266&fit=max&auto=format
+    file: 05_bcd5c226c2b88b1692868e8712e78b771744.svg
+  - url: >-
+      https://cdn.sanity.io/images/eqrfvjm8/production/d03b0d52d18874d311d73ca1dc01c7a15c97a7a2-133x133.svg?w=266&fit=max&auto=format
+    file: 06_d03b0d52d18874d311d73ca1dc01c7a15c97.svg
+  - url: >-
+      https://cdn.sanity.io/images/eqrfvjm8/production/653542113133b2983e3092ea200c2642a65ed54c-133x133.svg?w=266&fit=max&auto=format
+    file: 07_653542113133b2983e3092ea200c2642a65e.svg
+  - url: >-
+      https://cdn.sanity.io/images/eqrfvjm8/production/db30990bb16409798618ec9d6d842c5db902fd6f-133x133.svg?w=266&fit=max&auto=format
+    file: 08_db30990bb16409798618ec9d6d842c5db902.svg

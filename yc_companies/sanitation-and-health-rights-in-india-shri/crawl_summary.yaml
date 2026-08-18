@@ -1,0 +1,42 @@
+slug: sanitation-and-health-rights-in-india-shri
+name: Sanitation and Health Rights in India (SHRI)
+website: http://www.sanrights.org
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: http://www.sanrights.org
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.sanrights.org/about-our-data
+    route: /about-our-data
+    file: about-our-data.md
+    status: success
+    images_saved: 0
+  - url: https://www.sanrights.org/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.sanrights.org/strategic-approach
+    route: /strategic-approach
+    file: strategic-approach.md
+    status: success
+    images_saved: 0
+  - url: https://www.sanrights.org/leadership-team
+    route: /leadership-team
+    file: leadership-team.md
+    status: success
+    images_saved: 0
+  - url: https://www.sanrights.org/where-we-work
+    route: /where-we-work
+    file: where-we-work.md
+    status: success
+    images_saved: 0
+images: []

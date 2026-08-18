@@ -1,0 +1,146 @@
+[
+  {
+    "slug": "80-000-hours",
+    "l1": "Donor-Side Capital & Guidance",
+    "l2": "Impact Philosophy & Career Guidance",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": "Nonprofit Operations Infrastructure > Data-Driven Public Service Building",
+    "rationale": "Explicitly provides research, career guidance, and community to help individuals maximize social impact through career choices. Clear membership in EA-aligned donor-side advisory segment with minimal ambiguity."
+  },
+  {
+    "slug": "aclu",
+    "l1": "Civic Advocacy & Systemic Change",
+    "l2": "Legal Rights & Civil Liberties Advocacy",
+    "l3": null,
+    "confidence": 0.98,
+    "adjacent": null,
+    "rationale": "Textbook litigating nonprofit defending constitutional rights in courts and legislatures with a membership base. No plausible alternative classification."
+  },
+  {
+    "slug": "bayes-impact",
+    "l1": "Nonprofit Operations Infrastructure",
+    "l2": "Data-Driven Public Service Building",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": "Open Knowledge, Research & Scientific Public Goods > Open Data & Global Knowledge Publications",
+    "rationale": "Acts as engineering and data-science partner to governments and NGOs, building algorithmic tools. Competitive position is as service provider to nonprofit/government operations, not as knowledge disseminator."
+  },
+  {
+    "slug": "charityvest",
+    "l1": "Donor-Side Capital & Guidance",
+    "l2": "Charitable Giving Platforms",
+    "l3": null,
+    "confidence": 0.96,
+    "adjacent": null,
+    "rationale": "Donor-advised fund platform providing financial rails and tax optimization for philanthropic capital. Core value is enabling donors to direct resources more efficiently."
+  },
+  {
+    "slug": "givefront",
+    "l1": "Nonprofit Operations Infrastructure",
+    "l2": "Financial & Administrative SaaS",
+    "l3": null,
+    "confidence": 0.94,
+    "adjacent": null,
+    "rationale": "Financial management platform designed specifically for nonprofits, replacing spreadsheets with automated systems. Buyer is the nonprofit itself, classic operations enablement."
+  },
+  {
+    "slug": "givespark",
+    "l1": "Donor-Side Capital & Guidance",
+    "l2": "Charitable Giving Platforms",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Celebrity-enabled fundraising platform providing donor-facing infrastructure for charitable campaigns. Though inactive, positioned as donor-side capital intermediary, though with less clear tax/asset optimization than pure DAF platforms."
+  },
+  {
+    "slug": "mind-emulation-foundation",
+    "l1": "Open Knowledge, Research & Scientific Public Goods",
+    "l2": "Scientific & Medical Public Goods Nonprofits",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Donor-Side Capital & Guidance > Impact Philosophy & Career Guidance",
+    "rationale": "Limited corpus information, but foundation focus suggests long-horizon scientific research addressing market undersupply. Classification is tentative pending additional context on actual mission and outputs."
+  },
+  {
+    "slug": "mrelief",
+    "l1": "Direct Beneficiary Services & Programs",
+    "l2": "Benefits Access & Social Services Navigation",
+    "l3": null,
+    "confidence": 0.93,
+    "adjacent": "Nonprofit Operations Infrastructure > Beneficiary Communication & Language Access",
+    "rationale": "Web and SMS platform helping low-income individuals discover and enroll in government benefits (SNAP). Value flows directly to beneficiary end-users, not nonprofits or donors."
+  },
+  {
+    "slug": "new-incentives",
+    "l1": "Direct Beneficiary Services & Programs",
+    "l2": "Cash, Incentive & Mobility Programs",
+    "l3": null,
+    "confidence": 0.96,
+    "adjacent": null,
+    "rationale": "Implements evidence-driven cash transfer programs in Nigeria to improve health outcomes. Direct value delivery to beneficiaries with emphasis on program design rigor and delivery efficiency."
+  },
+  {
+    "slug": "no-lean-season",
+    "l1": "Direct Beneficiary Services & Programs",
+    "l2": "Cash, Incentive & Mobility Programs",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Provides travel subsidies to rural laborers to enable labor mobility during agricultural off-season. Direct cash transfer intervention addressing seasonal poverty through evidence-based program design."
+  },
+  {
+    "slug": "one-degree",
+    "l1": "Direct Beneficiary Services & Programs",
+    "l2": "Benefits Access & Social Services Navigation",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": "Nonprofit Operations Infrastructure > Beneficiary Communication & Language Access",
+    "rationale": "Mobile and web platform helping low-income families find and manage nonprofit and government services. Direct value to beneficiary users, though aggregates broader service network than mRelief's SNAP focus, creating slight ambiguity."
+  },
+  {
+    "slug": "openbiome",
+    "l1": "Open Knowledge, Research & Scientific Public Goods",
+    "l2": "Scientific & Medical Public Goods Nonprofits",
+    "l3": null,
+    "confidence": 0.91,
+    "adjacent": null,
+    "rationale": "Nonprofit stool bank providing physical scientific resource (fecal microbiota) for research and medical use. Supplies goods that private market undersupplies, catalyzing microbiome research."
+  },
+  {
+    "slug": "our-world-in-data",
+    "l1": "Open Knowledge, Research & Scientific Public Goods",
+    "l2": "Open Data & Global Knowledge Publications",
+    "l3": null,
+    "confidence": 0.94,
+    "adjacent": null,
+    "rationale": "Publishes open-access data visualizations and research synthesis on global challenges. Impact measured by citation and policy influence; primary output is freely available knowledge, not services."
+  },
+  {
+    "slug": "tarjimly-acquired",
+    "l1": "Nonprofit Operations Infrastructure",
+    "l2": "Beneficiary Communication & Language Access",
+    "l3": null,
+    "confidence": 0.87,
+    "adjacent": "Direct Beneficiary Services & Programs > Benefits Access & Social Services Navigation",
+    "rationale": "Language-access infrastructure serving nonprofits and social services across healthcare and legal domains. Primarily sells to nonprofit/government operations (enabling them to serve multilingual beneficiaries) rather than directly to beneficiaries, though serves beneficiary need."
+  },
+  {
+    "slug": "the-centre-for-effective-altruism",
+    "l1": "Donor-Side Capital & Guidance",
+    "l2": "Impact Philosophy & Career Guidance",
+    "l3": null,
+    "confidence": 0.94,
+    "adjacent": null,
+    "rationale": "Portfolio manager mentality for donors, providing guidance on cause prioritization and resource allocation using evidence-based effective altruism methodology. Core value is improving philanthropic decision-making upstream."
+  },
+  {
+    "slug": "vote-org",
+    "l1": "Civic Advocacy & Systemic Change",
+    "l2": "Civic Participation & Voter Engagement",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Limited corpus data, but name and YC status suggest voter registration and election access infrastructure. Positioned in civic technology / voter mobilization segment, though taxonomy designation would benefit from clearer operational detail."
+  }
+]

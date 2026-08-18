@@ -1,0 +1,42 @@
+slug: mercura
+name: Mercura
+website: https://www.mercura.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.mercura.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.mercura.ai/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.mercura.ai/product-pages/specifications
+    route: /product-pages/specifications
+    file: product-pages/specifications.md
+    status: success
+    images_saved: 0
+  - url: https://www.mercura.ai/product-pages/voice-assistant
+    route: /product-pages/voice-assistant
+    file: product-pages/voice-assistant.md
+    status: success
+    images_saved: 0
+  - url: https://www.mercura.ai/product-pages/email
+    route: /product-pages/email
+    file: product-pages/email.md
+    status: success
+    images_saved: 0
+  - url: https://www.mercura.ai/integrations
+    route: /integrations
+    file: integrations.md
+    status: success
+    images_saved: 0
+images: []

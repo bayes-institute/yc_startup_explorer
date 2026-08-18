@@ -1,0 +1,52 @@
+slug: duckie
+name: Duckie
+website: https://duckie.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 3
+pages_failed: 3
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://duckie.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 7
+  - url: https://duckie.ai/customers
+    route: /customers
+    file: customers.md
+    status: success
+    images_saved: 1
+  - url: https://duckie.ai/customers/grid
+    route: /customers/grid
+    file: customers/grid.md
+    status: success
+    images_saved: 0
+  - url: https://duckie.ai/integrations
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://duckie.ai/integrations"
+  - url: https://duckie.ai/about
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://duckie.ai/about\", wait"
+  - url: https://duckie.ai/security
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://duckie.ai/security\", w"
+images:
+  - url: https://duckie.ai/images/ocean-bg-5.webp
+    file: 01_ocean-bg-5.webp
+  - url: https://duckie.ai/images/hero-ocean-4.svg?dpl=dpl_71eU93qNqjuSF8okVtALv2hViWoR
+    file: 02_hero-ocean-4.svg
+  - url: https://duckie.ai/images/jonathan-automox.png
+    file: 03_jonathan-automox.png
+  - url: https://duckie.ai/images/logos/wb.svg?dpl=dpl_71eU93qNqjuSF8okVtALv2hViWoR
+    file: 05_wb.svg
+  - url: https://duckie.ai/images/logos/snowplow.svg?dpl=dpl_71eU93qNqjuSF8okVtALv2hViWoR
+    file: 06_snowplow.svg
+  - url: https://duckie.ai/images/logos/webgility.svg?dpl=dpl_71eU93qNqjuSF8okVtALv2hViWoR
+    file: 07_webgility.svg
+  - url: https://duckie.ai/images/logos/mudflap.svg?dpl=dpl_71eU93qNqjuSF8okVtALv2hViWoR
+    file: 08_mudflap.svg
+  - url: https://duckie.ai/images/pond-3.webp
+    file: 08_pond-3.webp

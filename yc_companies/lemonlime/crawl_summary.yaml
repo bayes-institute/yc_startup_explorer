@@ -1,0 +1,58 @@
+slug: lemonlime
+name: LemonLime
+website: https://www.lemonlime.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.lemonlime.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://lemonlime.ai/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://lemonlime.ai/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://lemonlime.ai/security
+    route: /security
+    file: security.md
+    status: success
+    images_saved: 0
+  - url: https://lemonlime.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://lemonlime.ai/knowledge
+    route: /knowledge
+    file: knowledge.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://lemonlime.ai/lemonlime-logo.png
+    file: 01_lemonlime-logo.png
+  - url: https://lemonlime.ai/lemonlime-logo.png
+    file: 02_lemonlime-logo.png
+  - url: https://lemonlime.ai/mark-dark.png
+    file: 03_mark-dark.png
+  - url: https://lemonlime.ai/logos/apps/google.webp
+    file: 04_google.webp
+  - url: https://lemonlime.ai/logos/apps/salesforce.png
+    file: 05_salesforce.png
+  - url: https://lemonlime.ai/logos/apps/stripe.webp
+    file: 06_stripe.webp
+  - url: https://lemonlime.ai/logos/apps/gmail.webp
+    file: 07_gmail.webp
+  - url: https://lemonlime.ai/logos/apps/quickbooks.png
+    file: 08_quickbooks.png

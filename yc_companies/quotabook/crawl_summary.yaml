@@ -1,0 +1,15 @@
+slug: quotabook
+name: QuotaBook
+website: https://www.quotabook.com/en
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 0
+pages_failed: 1
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.quotabook.com/en
+    status: failed
+    error: "page.goto: Timeout 22000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.quotabook.com/en\","
+images: []

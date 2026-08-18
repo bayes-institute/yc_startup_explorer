@@ -1,0 +1,58 @@
+slug: mintlify
+name: Mintlify
+website: https://mintlify.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://mintlify.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.mintlify.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.mintlify.com/customers
+    route: /customers
+    file: customers.md
+    status: success
+    images_saved: 0
+  - url: https://www.mintlify.com/customers/anthropic
+    route: /customers/anthropic
+    file: customers/anthropic.md
+    status: success
+    images_saved: 0
+  - url: https://www.mintlify.com/customers/coinbase
+    route: /customers/coinbase
+    file: customers/coinbase.md
+    status: success
+    images_saved: 0
+  - url: https://www.mintlify.com/customers/cognition
+    route: /customers/cognition
+    file: customers/cognition.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.mintlify.com/images/customer-stories/att-light.svg
+    file: 01_att-light.svg
+  - url: https://www.mintlify.com/images/docs-preview/preview-light.svg
+    file: 02_preview-light.svg
+  - url: https://www.mintlify.com/images/docs-preview/preview-dark.svg
+    file: 03_preview-dark.svg
+  - url: https://www.mintlify.com/images/featured/mintlify-index.webp
+    file: 04_mintlify-index.webp
+  - url: https://www.mintlify.com/new/blog/state-of-docs-traffic.webp
+    file: 05_state-of-docs-traffic.webp
+  - url: https://www.mintlify.com/new/blog/agent-score.webp
+    file: 06_agent-score.webp
+  - url: https://www.mintlify.com/images/customer-stories/solana-light.svg
+    file: 07_solana-light.svg
+  - url: https://www.mintlify.com/images/customer-stories/anthropic-dark.svg
+    file: 08_anthropic-dark.svg

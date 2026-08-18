@@ -1,0 +1,42 @@
+slug: goodfin
+name: goodfin
+website: http://www.goodfin.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: http://www.goodfin.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.goodfin.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.goodfin.com/membership
+    route: /membership
+    file: membership.md
+    status: success
+    images_saved: 0
+  - url: https://blog.goodfin.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://blog.goodfin.com/blog/pre-ipo-investing-how-access-works-where-returns-come-from-and-what-can-go-wrong
+    route: /blog/pre-ipo-investing-how-access-works-where-returns-come-from-and-what-can-go-wrong
+    file: blog/pre-ipo-investing-how-access-works-where-returns-come-from-and-what-can-go-wrong.md
+    status: success
+    images_saved: 0
+  - url: https://blog.goodfin.com/blog/how-goodfin-orchestrates-multi-model-ai-for-cfa-level-reasoning
+    route: /blog/how-goodfin-orchestrates-multi-model-ai-for-cfa-level-reasoning
+    file: blog/how-goodfin-orchestrates-multi-model-ai-for-cfa-level-reasoning.md
+    status: success
+    images_saved: 0
+images: []

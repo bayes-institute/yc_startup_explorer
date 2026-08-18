@@ -1,0 +1,56 @@
+slug: bujeti
+name: Bujeti
+website: https://www.bujeti.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 7
+skipped: null
+error: null
+pages:
+  - url: https://www.bujeti.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.bujeti.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://booking.bujeti.com/alero/product-demo?duration=60
+    route: /alero/product-demo
+    file: alero/product-demo.md
+    status: success
+    images_saved: 0
+  - url: https://booking.bujeti.com/team/sales/website-demo
+    route: /team/sales/website-demo
+    file: team/sales/website-demo.md
+    status: success
+    images_saved: 0
+  - url: https://tour.bujeti.com/get-started
+    route: /get-started
+    file: get-started.md
+    status: success
+    images_saved: 7
+  - url: https://www.bujeti.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://tour.bujeti.com/static/media/Requests.35d781f3d85ee521b6c0.png
+    file: 01_Requests_35d781f3d85ee521b6c0.png
+  - url: https://tour.bujeti.com/static/media/invoice-2.fecd83db9b00a3af2c0a.png
+    file: 02_invoice-2_fecd83db9b00a3af2c0a.png
+  - url: https://tour.bujeti.com/static/media/invoice-3.90f8578e16af4f796684.png
+    file: 03_invoice-3_90f8578e16af4f796684.png
+  - url: https://tour.bujeti.com/static/media/invoice-1.6d40f4ce32e3ed8830f6.png
+    file: 04_invoice-1_6d40f4ce32e3ed8830f6.png
+  - url: https://tour.bujeti.com/static/media/airtel.a2b755f3e68495ff15df.png
+    file: 05_airtel_a2b755f3e68495ff15df.png
+  - url: https://tour.bujeti.com/static/media/glo.ca6199193b528014aa25.png
+    file: 06_glo_ca6199193b528014aa25.png
+  - url: https://tour.bujeti.com/static/media/mtn.57fcdcb0985ac5790302.png
+    file: 07_mtn_57fcdcb0985ac5790302.png

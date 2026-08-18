@@ -1,0 +1,58 @@
+slug: apprentice-health
+name: Apprentice Health
+website: https://www.apprenticehealth.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.apprenticehealth.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.apprenticehealth.com/about.html
+    route: /about.html
+    file: about.html.md
+    status: success
+    images_saved: 0
+  - url: https://www.apprenticehealth.com/workflow.html
+    route: /workflow.html
+    file: workflow.html.md
+    status: success
+    images_saved: 0
+  - url: https://www.apprenticehealth.com/scheduling.html
+    route: /scheduling.html
+    file: scheduling.html.md
+    status: success
+    images_saved: 0
+  - url: https://www.apprenticehealth.com/analytics.html
+    route: /analytics.html
+    file: analytics.html.md
+    status: success
+    images_saved: 0
+  - url: https://www.apprenticehealth.com/hospital.html
+    route: /hospital.html
+    file: hospital.html.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.apprenticehealth.com/assets/images/divider-1.png
+    file: 01_divider-1.png
+  - url: https://www.apprenticehealth.com/assets/images/divider-footer.png
+    file: 02_divider-footer.png
+  - url: https://www.apprenticehealth.com/assets/images/divider-2.png
+    file: 03_divider-2.png
+  - url: https://www.apprenticehealth.com/assets/images/hero.svg
+    file: 04_hero.svg
+  - url: https://www.apprenticehealth.com/assets/images/icon-improved-access.svg
+    file: 05_icon-improved-access.svg
+  - url: https://www.apprenticehealth.com/assets/images/icon-smart-hospital.svg
+    file: 06_icon-smart-hospital.svg
+  - url: https://www.apprenticehealth.com/assets/images/icon-intelligent-patient-scheduling.svg
+    file: 07_icon-intelligent-patient-scheduling.svg
+  - url: https://www.apprenticehealth.com/assets/images/icon-smart-workflow-notifications.svg
+    file: 08_icon-smart-workflow-notifications.svg

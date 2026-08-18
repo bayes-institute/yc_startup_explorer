@@ -1,0 +1,58 @@
+slug: casey
+name: Casey
+website: https://caseyinsure.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://caseyinsure.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://caseyinsure.com/industries
+    route: /industries
+    file: industries.md
+    status: success
+    images_saved: 0
+  - url: https://caseyinsure.com/industries/demolition
+    route: /industries/demolition
+    file: industries/demolition.md
+    status: success
+    images_saved: 0
+  - url: https://caseyinsure.com/industries/trucking
+    route: /industries/trucking
+    file: industries/trucking.md
+    status: success
+    images_saved: 0
+  - url: https://caseyinsure.com/industries/roofing
+    route: /industries/roofing
+    file: industries/roofing.md
+    status: success
+    images_saved: 0
+  - url: https://caseyinsure.com/industries/restaurants
+    route: /industries/restaurants
+    file: industries/restaurants.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://caseyinsure.com/assets/images/carriers/hiscox.svg?dpl=dpl_Fce4Jvb5HtMSt6E5eBB17FXdwinq
+    file: 01_hiscox.svg
+  - url: https://caseyinsure.com/assets/images/carriers/great-american.svg?dpl=dpl_Fce4Jvb5HtMSt6E5eBB17FXdwinq
+    file: 02_great-american.svg
+  - url: https://caseyinsure.com/assets/images/carriers/kinsale.svg?dpl=dpl_Fce4Jvb5HtMSt6E5eBB17FXdwinq
+    file: 03_kinsale.svg
+  - url: https://caseyinsure.com/assets/images/carriers/cna.svg?dpl=dpl_Fce4Jvb5HtMSt6E5eBB17FXdwinq
+    file: 04_cna.svg
+  - url: https://caseyinsure.com/assets/images/carriers/amtrust.svg?dpl=dpl_Fce4Jvb5HtMSt6E5eBB17FXdwinq
+    file: 05_amtrust.svg
+  - url: https://caseyinsure.com/assets/images/carriers/markel.svg?dpl=dpl_Fce4Jvb5HtMSt6E5eBB17FXdwinq
+    file: 06_markel.svg
+  - url: https://caseyinsure.com/assets/images/carriers/employers.svg?dpl=dpl_Fce4Jvb5HtMSt6E5eBB17FXdwinq
+    file: 07_employers.svg
+  - url: https://caseyinsure.com/assets/images/carriers/progressive.svg?dpl=dpl_Fce4Jvb5HtMSt6E5eBB17FXdwinq
+    file: 08_progressive.svg

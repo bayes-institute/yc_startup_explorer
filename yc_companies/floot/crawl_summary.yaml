@@ -1,0 +1,60 @@
+slug: floot
+name: Floot
+website: https://floot.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://floot.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://floot.com/en/showcase
+    route: /en/showcase
+    file: en/showcase.md
+    status: success
+    images_saved: 8
+  - url: https://floot.com/en/showcase/m_tBFBpvz-F4iMnfFAqwB
+    route: /en/showcase/m_tBFBpvz-F4iMnfFAqwB
+    file: en/showcase/m_tBFBpvz-F4iMnfFAqwB.md
+    status: success
+    images_saved: 0
+  - url: https://floot.com/en/showcase/F8qbxBMEntPMs4j_vimdJ
+    route: /en/showcase/F8qbxBMEntPMs4j_vimdJ
+    file: en/showcase/F8qbxBMEntPMs4j_vimdJ.md
+    status: success
+    images_saved: 0
+  - url: https://floot.com/en/showcase/IYJdQLiV1kPoGOQ_xcRh2
+    route: /en/showcase/IYJdQLiV1kPoGOQ_xcRh2
+    file: en/showcase/IYJdQLiV1kPoGOQ_xcRh2.md
+    status: success
+    images_saved: 0
+  - url: https://floot.com/en/showcase/zwkUzv9hbxH2hTsjVZgrl
+    route: /en/showcase/zwkUzv9hbxH2hTsjVZgrl
+    file: en/showcase/zwkUzv9hbxH2hTsjVZgrl.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://assets.floot.app/d3392271-ca0a-4433-b9ec-0c78c11c7ecd/79ade268-00b1-4ccd-ac08-287d7b808953.png
+    file: 01_79ade268-00b1-4ccd-ac08-287d7b808953.png
+  - url: https://assets.floot.app/showcase/EQ0-I6NhV1Fqkl6_Ppjnt.png
+    file: 02_EQ0-I6NhV1Fqkl6_Ppjnt.png
+  - url: >-
+      https://37734746-353c-4178-8a66-89bc04253606.sandbox.floot.app/_cdn/static/46bad3a4-2499-4ef5-8627-0e859bc24028.png
+    file: 03_46bad3a4-2499-4ef5-8627-0e859bc24028.png
+  - url: https://assets.floot.app/8bb1f400-1847-4c9e-88c5-973806b4bdb9/86a6c63b-b493-4c2f-ab66-7b16735ca0ce.png
+    file: 04_86a6c63b-b493-4c2f-ab66-7b16735ca0ce.png
+  - url: >-
+      https://c40f2d4b-fe93-4280-b40d-62684d54857d.sandbox.floot.app/_cdn/static/9360a942-e2a4-4210-893b-57b409abfc53.png
+    file: 05_9360a942-e2a4-4210-893b-57b409abfc53.png
+  - url: https://assets.floot.app/25c71835-a947-4ef3-800d-141fd610b0a9/825e82c5-8363-4c1e-82ce-5992a446ff97.png
+    file: 06_825e82c5-8363-4c1e-82ce-5992a446ff97.png
+  - url: https://66ee9e7e-b73e-460c-890b-afad81111583.sandbox.floot.app/_cdn/static/photozum-icon.png
+    file: 07_photozum-icon.png
+  - url: https://c64.etienne.design/_cdn/static/project-icon.png
+    file: 08_project-icon.png

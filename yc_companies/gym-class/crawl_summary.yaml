@@ -1,0 +1,48 @@
+slug: gym-class
+name: Gym Class
+website: https://gymclass.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 2
+skipped: null
+error: null
+pages:
+  - url: https://gymclass.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.gymclass.com/#
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.gymclass.com/nba-bundle-gym-class-blog
+    route: /nba-bundle-gym-class-blog
+    file: nba-bundle-gym-class-blog.md
+    status: success
+    images_saved: 1
+  - url: https://www.gymclass.com/mlb-bundle-gym-class-blog
+    route: /mlb-bundle-gym-class-blog
+    file: mlb-bundle-gym-class-blog.md
+    status: success
+    images_saved: 1
+  - url: https://www.gymclass.com/tos
+    route: /tos
+    file: tos.md
+    status: success
+    images_saved: 0
+  - url: http://gymclass.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://cdn.prod.website-files.com/5f5538d133882b4188e23dce/683e42bb1c40b8c719fdd5b9_NBA%20Bundle%2025%20Season%20Update%20Images%20-%20NBA%20Bundle%20Logo%20-%20Landscape.png
+    file: 01_683e42bb1c40b8c719fdd5b9_NBA_20Bundl.png
+  - url: >-
+      https://cdn.prod.website-files.com/5f5538d133882b4188e23dce/683e440524c5f4ded630d7f4_MLB%20Bundle%20-%20Cover%20Art%20-%20Landscape%20copy.png
+    file: 02_683e440524c5f4ded630d7f4_MLB_20Bundl.png

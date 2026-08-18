@@ -1,0 +1,42 @@
+slug: calii
+name: Calii
+website: https://calii.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://calii.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://app.calii.com/producto/421775
+    route: /producto/421775
+    file: producto/421775.md
+    status: success
+    images_saved: 0
+  - url: https://app.calii.com/producto/421868
+    route: /producto/421868
+    file: producto/421868.md
+    status: success
+    images_saved: 0
+  - url: https://app.calii.com/producto/421760
+    route: /producto/421760
+    file: producto/421760.md
+    status: success
+    images_saved: 0
+  - url: https://app.calii.com/producto/421742
+    route: /producto/421742
+    file: producto/421742.md
+    status: success
+    images_saved: 0
+  - url: https://app.calii.com/producto/526037
+    route: /producto/526037
+    file: producto/526037.md
+    status: success
+    images_saved: 0
+images: []

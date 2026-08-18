@@ -1,0 +1,722 @@
+[
+  {
+    "slug": "inquery-2",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.70,
+    "adjacent": "Horizontal Work > Business Operations > Legal, Compliance & Risk",
+    "rationale": "InQuery automates medical record review — indexing, labeling, and summarizing patient records for both physicians and attorneys handling medical-legal cases. The core product is medical-records processing, placing it in healthcare administration, though its legal-case application creates a plausible legal-tech adjacent."
+  },
+  {
+    "slug": "inscribe",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Fraud, Identity & Financial Compliance",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Inscribe sells AI-powered document fraud detection specifically to banks, credit unions, and lenders — a textbook fit for financial compliance and fraud prevention with no plausible alternative home."
+  },
+  {
+    "slug": "insforge",
+    "l1": "Enabling AI",
+    "l2": "Compute & Silicon",
+    "l3": "Cloud, GPU & Distributed Compute",
+    "confidence": 0.72,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "InsForge is an 'agent-native AWS' — cloud infrastructure explicitly designed for AI coding agents to understand, operate, and recover from, making it a cloud/compute platform for AI builders. The agent-native framing creates adjacency with agent orchestration infrastructure."
+  },
+  {
+    "slug": "inspectmind-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Construction & Field Operations",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Inspectmind builds an AI agent that reviews construction drawings to catch issues before they become costly mistakes — a clear, single-segment fit within construction field operations."
+  },
+  {
+    "slug": "instalab",
+    "l1": "Personal AI",
+    "l2": "Health & Wellbeing",
+    "l3": "Personal Health, Fitness & Wellness",
+    "confidence": 0.82,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "Instalab gives individual consumers direct access to preventative health tests, positioning it as a consumer health product rather than a clinical enterprise tool. The direct-to-consumer access model anchors it in Personal AI."
+  },
+  {
+    "slug": "instance",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.80,
+    "adjacent": "Embodied AI > Robotics Platforms > General Robotics & Enabling Hardware",
+    "rationale": "Instance automates evaluation of robot policies (ML control policies), which is an evaluation and benchmarking infrastructure play for AI builders working in robotics. The product serves AI engineers rather than robot operators, placing it in Enabling AI evaluation tooling."
+  },
+  {
+    "slug": "instant",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Instant provides backend infrastructure (auth, permissions, storage, presence) for AI-coded apps — a developer-facing SDK/backend service that enables AI application development without building from scratch."
+  },
+  {
+    "slug": "instaplay",
+    "l1": "Personal AI",
+    "l2": "Play & Experience",
+    "l3": "Games & Entertainment",
+    "confidence": 0.62,
+    "adjacent": "Vertical Intelligence > Media & Entertainment > Gaming & Sports Industry Tools",
+    "rationale": "Instaplay is an AI-native social platform starting with games, tagged as Gaming/Media & Entertainment by YC itself — best placed in consumer gaming and entertainment. Limited description creates some uncertainty about whether it targets consumers or game developers."
+  },
+  {
+    "slug": "instinct-xyz",
+    "l1": "Personal AI",
+    "l2": "Manage Life",
+    "l3": "Personal Finance, Shopping & Home",
+    "confidence": 0.65,
+    "adjacent": "Vertical Intelligence > Financial Services & Insurance > Banking, Lending, Payments & Investing",
+    "rationale": "Instinct is a mobile trading app for individual consumers accessing global markets and DeFi liquidity via Hyperliquid, positioning it as a consumer-facing personal finance/trading tool. The institutional financial services adjacent is plausible given the trading functionality."
+  },
+  {
+    "slug": "insurf",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Insurance Distribution & Operations",
+    "confidence": 0.80,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Administration, RCM & Patient Access",
+    "rationale": "Insurf is explicitly the AI-native data and decision layer for health insurance companies — a vertical financial services product for insurers. The health insurance focus creates adjacency with healthcare administration."
+  },
+  {
+    "slug": "integrated-reasoning",
+    "l1": "Enabling AI",
+    "l2": "Compute & Silicon",
+    "l3": "AI Accelerators & Semiconductors",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Integrated Reasoning builds specialized computer processors tailored for NP-complete computational problems — custom silicon optimized for specific AI/optimization workloads, squarely within AI accelerators and semiconductor design."
+  },
+  {
+    "slug": "integuru",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.78,
+    "adjacent": "Enabling AI > Data & Context > Data Pipelines & Transformation",
+    "rationale": "Integuru converts any platform into a reliable, low-latency API for AI agents — an API generation and integration tool that enables AI applications to connect to external platforms. The data-pipeline adjacent reflects the ETL/integration character of the work."
+  },
+  {
+    "slug": "intelligent",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Search, Research & Analytics",
+    "confidence": 0.65,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Intelligent offers demand forecasting as a service to help businesses cut operational costs — a cross-industry analytics and business intelligence product sold to operational decision-makers. The back-office adjacent reflects the operational planning use case."
+  },
+  {
+    "slug": "interfaze",
+    "l1": "Enabling AI",
+    "l2": "Models & Training",
+    "l3": "Foundation & Domain Models",
+    "confidence": 0.72,
+    "adjacent": "Enabling AI > Models & Training > Training, Fine-tuning & Optimization",
+    "rationale": "Interfaze builds an AI model with a novel architecture merging specialized DNNs for high-accuracy deterministic tasks — the model itself is the product, accessed as an infrastructure service for builders requiring precise outputs."
+  },
+  {
+    "slug": "interfere",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "DevOps, SRE & IT Operations",
+    "confidence": 0.70,
+    "adjacent": "Horizontal Work > Software Engineering & IT > Testing, Quality & App Security",
+    "rationale": "Interfere gives engineering, product, and design teams real-time understanding of unseen issues — an observability and monitoring product for software teams. The quality/testing adjacent reflects its issue-detection focus."
+  },
+  {
+    "slug": "interlock",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.50,
+    "adjacent": null,
+    "rationale": "Interlock is inactive and in stealth with no public description available. As a W23 AI company, this is a best-guess placement in the most commonly occupied Enabling AI segment; confidence is minimal due to absence of product information."
+  },
+  {
+    "slug": "inth",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "AI Security, Safety & Governance",
+    "confidence": 0.75,
+    "adjacent": "Horizontal Work > Business Operations > Legal, Compliance & Risk",
+    "rationale": "Inth provides enterprise privacy governance for fast-moving software teams, preventing privacy failures before they reach production — an AI governance and policy enforcement product that fits within AI security and safety tooling for builders. The legal/compliance adjacent reflects the regulatory nature of privacy obligations."
+  },
+  {
+    "slug": "intryc",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Customer Support & Success",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Intryc uses AI to automate quality assurance for customer support tickets at consumer enterprises — a direct fit for AI-powered customer support operations and QA automation."
+  },
+  {
+    "slug": "intuned",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Browser & Computer-Use Infrastructure",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Intuned is a code-first browser automation platform with an AI agent that builds and maintains scrapers and RPAs — infrastructure enabling AI agents to operate browsers and interact with websites."
+  },
+  {
+    "slug": "invaria",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "DevOps, SRE & IT Operations",
+    "confidence": 0.78,
+    "adjacent": "Enabling AI > Deploy & Control > Evaluation, Observability & FinOps",
+    "rationale": "Invaria automates logging from code to storage as a next-generation observability platform — a DevOps/SRE tool for engineering teams managing production infrastructure. The AI observability adjacent reflects its positioning as a potential AI-specific logging layer."
+  },
+  {
+    "slug": "inventive-ai",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "General Workflow & Back Office",
+    "confidence": 0.80,
+    "adjacent": "Horizontal Work > Revenue > Sales & Prospecting",
+    "rationale": "Inventive automates RFP and questionnaire response management — a cross-functional back-office workflow that doesn't belong to a single function like sales or legal. The sales adjacent reflects that RFP responses are often a sales motion."
+  },
+  {
+    "slug": "inventoryquant",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Insurance Distribution & Operations",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "InventoryQuant automates inventory and contents processing specifically for insurance and insurance-adjacent companies — a clear vertical insurance operations product covering claims-related inventory assessment."
+  },
+  {
+    "slug": "invert",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Labs, Trials & Biomanufacturing",
+    "confidence": 0.87,
+    "adjacent": null,
+    "rationale": "Invert builds data analytics software specifically for biomanufacturing — managing, analyzing, and optimizing bioprocessing data — a clear fit for life sciences laboratory and manufacturing operations."
+  },
+  {
+    "slug": "inviscid-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Energy, Climate & Utilities",
+    "confidence": 0.67,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Manufacturing, Quality & Maintenance",
+    "rationale": "Inviscid AI builds physics-informed AI (real-time fluid dynamics/thermal simulations) for industrial facilities and data centers — primarily optimizing energy systems and building operations. The manufacturing adjacent reflects industrial-facility use cases beyond energy."
+  },
+  {
+    "slug": "invision-medical-technology",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Clinical Care, Diagnostics & Documentation",
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "InVision uses AI to streamline interpretation of cardiac ultrasounds for heart disease diagnosis — a pure clinical diagnostics product with no plausible alternative home."
+  },
+  {
+    "slug": "invo",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Browser & Computer-Use Infrastructure",
+    "confidence": 0.83,
+    "adjacent": null,
+    "rationale": "Invo self-describes as 'infra for computer use agents' — infrastructure explicitly enabling AI agents to operate browser and computer interfaces, the defining characteristic of this L3."
+  },
+  {
+    "slug": "invofox",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Invofox is a document processing AI for software companies handling invoices and financial documents — an accounts-payable/document-processing tool that maps to finance and accounting workflows."
+  },
+  {
+    "slug": "invoid",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Fraud, Identity & Financial Compliance",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Invoid processes over 5 million KYC verifications per month through customizable identity verification workflows — a clear fit for regulated financial compliance and identity verification."
+  },
+  {
+    "slug": "ion-design",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Retail & E-commerce Operations",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Revenue > Marketing, Advertising & Growth",
+    "rationale": "ION is an AI website platform for e-commerce brands that uses AI agents to grow revenue — vertical e-commerce operations and merchandising intelligence. The marketing adjacent reflects its revenue-growth positioning."
+  },
+  {
+    "slug": "iotflows-inc",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Manufacturing, Quality & Maintenance",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "IoTFlows combines AI-powered hardware and software to give manufacturers real-time production insights — a manufacturing intelligence platform with sensors and dashboards for factory operations."
+  },
+  {
+    "slug": "irbc",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "IRBC is an AI-native financial institution serving global businesses and AI agents with financial services — a fintech banking and payments product for the emerging agentic economy."
+  },
+  {
+    "slug": "iris-automation",
+    "l1": "Embodied AI",
+    "l2": "Autonomous Mobility",
+    "l3": "Vehicles, Drones & Navigation",
+    "confidence": 0.85,
+    "adjacent": "Vertical Intelligence > Public Sector > Defense, Aerospace & Public Safety",
+    "rationale": "Iris Automation provides AI software enabling autonomous industrial drone operations globally — navigation autonomy software for commercial and industrial drone fleets. The defense/aerospace adjacent reflects industrial drone regulatory overlap."
+  },
+  {
+    "slug": "iron-leap",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Enterprise Agents & AI Coworkers",
+    "confidence": 0.50,
+    "adjacent": null,
+    "rationale": "Iron Leap describes itself only as 'Enterprise AI' with no available product description. The enterprise-focus implies a horizontal AI product for business operations; confidence is minimal due to lack of product detail."
+  },
+  {
+    "slug": "ironclad",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Legal, Compliance & Risk",
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "Ironclad is an AI-powered contract management platform used by enterprises to create and manage business contracts — a canonical legal workflow product with no meaningful alternative placement."
+  },
+  {
+    "slug": "ironledger-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Real Estate, Architecture & Property",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Business Operations > Finance, Accounting & Procurement",
+    "rationale": "IronLedger automates property accounting — corporate cards and invoice processing specifically for property managers, real estate developers, and owners — a real estate vertical finance product. The finance/accounting adjacent reflects the accounting automation core."
+  },
+  {
+    "slug": "isengard-industries-inc",
+    "l1": "Embodied AI",
+    "l2": "Defense & Space Autonomy",
+    "l3": "Defense, Aerospace & Space Systems",
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "Isengard Industries builds mass-produced AI strike systems and Counter-UAS platforms — autonomous physical defense hardware with no plausible civilian alternative classification."
+  },
+  {
+    "slug": "isono-health",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Clinical Care, Diagnostics & Documentation",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "iSono Health combines automated 3D ultrasound hardware with cloud AI for accessible breast health screening — a clinical diagnostics product combining medical imaging and AI diagnosis."
+  },
+  {
+    "slug": "issen",
+    "l1": "Personal AI",
+    "l2": "Learn & Advance",
+    "l3": "Learning, Tutoring & Career",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "ISSEN is an AI conversational language learning app helping individual users become fluent through real-time voice conversation — a consumer language-learning product with a direct personal tutoring model."
+  },
+  {
+    "slug": "item",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Revenue > Customer Support & Success",
+    "rationale": "Item is an AI-native CRM that connects to customer tools, gathers and enriches context automatically — a sales and relationship management product for commercial teams. The customer success adjacent reflects CRM's dual use in post-sale relationships."
+  },
+  {
+    "slug": "jarmin",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Enterprise Agents & AI Coworkers",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Jarmin builds AI employees for human-level roles that learn their responsibilities over time — broad-purpose AI digital workers designed to operate across enterprise functions as autonomous assistants."
+  },
+  {
+    "slug": "jasmine-energy",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Energy, Climate & Utilities",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Jasmine Energy makes it easy to register, sell, finance, and retire RECs (renewable energy certificates) using AI — a vertical energy market product for clean energy tracking and incentive management."
+  },
+  {
+    "slug": "jasper-ai",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Content, Design & Media Production",
+    "confidence": 0.90,
+    "adjacent": "Horizontal Work > Revenue > Marketing, Advertising & Growth",
+    "rationale": "Jasper is a leading AI content platform for creators and marketing teams producing text, images, and other media — a professional content creation tool. The marketing adjacent reflects its heavy use for campaign content."
+  },
+  {
+    "slug": "jeevy-fabrication",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Manufacturing, Quality & Maintenance",
+    "confidence": 0.78,
+    "adjacent": "Vertical Intelligence > Built World > Construction & Field Operations",
+    "rationale": "Jeevy Fabrication is an AI-powered contractor connecting complex weld fabrication jobs to shops, with software that converts manufacturing drawings to bills of materials and schedules — a manufacturing operations and procurement platform. The construction adjacent reflects overlapping EPC use cases."
+  },
+  {
+    "slug": "jerry-inc",
+    "l1": "Personal AI",
+    "l2": "Manage Life",
+    "l3": "Personal Finance, Shopping & Home",
+    "confidence": 0.80,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Automotive & Mobility Services",
+    "rationale": "Jerry is a personal AI agent for managing individual consumers' most expensive physical assets — cars and homes — making it a consumer life-management tool. The automotive adjacent reflects the car-focused product starting point."
+  },
+  {
+    "slug": "jestor",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "General Workflow & Back Office",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Jestor is a no-code platform for building custom internal business tools with a few clicks — a cross-functional workflow automation and internal tooling product that doesn't fit a single business function."
+  },
+  {
+    "slug": "jido-maps",
+    "l1": "Enabling AI",
+    "l2": "Models & Training",
+    "l3": "Training, Fine-tuning & Optimization",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Jido Maps helps teams quickly turn their data into deployed computer vision models — tooling for building, training, and deploying ML models from custom datasets, serving AI builders rather than end users."
+  },
+  {
+    "slug": "jitx",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Materials & Scientific Engineering",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "JITX provides automatic circuit board design — AI-driven electronic design automation for hardware engineers, fitting squarely in materials and scientific engineering for semiconductor/electronics."
+  },
+  {
+    "slug": "jo",
+    "l1": "Personal AI",
+    "l2": "Assist & Discover",
+    "l3": "Personal Assistants & Search",
+    "confidence": 0.75,
+    "adjacent": "Horizontal Work > Business Operations > Enterprise Agents & AI Coworkers",
+    "rationale": "Jo is a personal AI agent that tracks work and life, surfaces relevant information, and manages personal context — marketed to individuals for their personal and work life. The enterprise agents adjacent reflects the blurring of personal-professional use."
+  },
+  {
+    "slug": "joindex",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Meetings, Documents & Collaboration",
+    "confidence": 0.70,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Search, Research & Analytics",
+    "rationale": "Joindex/ThirdLayer builds Dex, an AI copilot embedded in the browser for knowledge work — 'Cursor for knowledge work' that transforms the browser into an intelligent workspace across tabs, tools, and evolving decisions. The research analytics adjacent reflects its information synthesis capability."
+  },
+  {
+    "slug": "joinlore",
+    "l1": "Personal AI",
+    "l2": "Create & Produce",
+    "l3": "Personal Creation & Productivity",
+    "confidence": 0.80,
+    "adjacent": "Personal AI > Relate & Belong > Social, Companionship & Communication",
+    "rationale": "Joinlore transforms individual iMessage conversations into shareable stories — a consumer creative tool for personal expression and memory. The social adjacent reflects the sharing and relationship-preservation use case."
+  },
+  {
+    "slug": "joinmarble",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Restaurants, Hospitality & Travel",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Marble is the AI-native operating system for restaurant back-of-house operations — a vertical product purpose-built for restaurant management with no meaningful alternative placement."
+  },
+  {
+    "slug": "journey",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Journey is a no-code platform for sales teams to create better sales stories and close more deals — a sales enablement and deal-execution tool within the sales and prospecting segment."
+  },
+  {
+    "slug": "jovian",
+    "l1": "Vertical Intelligence",
+    "l2": "Education & Training",
+    "l3": "Institutional Learning & Teaching",
+    "confidence": 0.72,
+    "adjacent": "Personal AI > Learn & Advance > Learning, Tutoring & Career",
+    "rationale": "Jovian is an online university for tech professionals offering courses in software development and data science — an institutional learning product with structured curricula. The personal learning adjacent reflects its individual-user enrollment model."
+  },
+  {
+    "slug": "juicebox",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "HR, Recruiting & Workforce",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Juicebox is an AI-powered talent sourcing platform specifically for recruiters — a direct fit for HR/recruiting and talent acquisition workflows."
+  },
+  {
+    "slug": "julius",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Search, Research & Analytics",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Julius is an AI Data Scientist that analyzes and visualizes massive datasets for knowledge workers — a cross-industry business analytics and research assistant with no vertical constraint."
+  },
+  {
+    "slug": "junction-bioscience",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Drug Discovery & Biological R&D",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Junction Bioscience builds an autonomous AI scientist for molecular discovery — an AI hypothesis engine navigating the discovery space for life science R&D, clearly within drug discovery and biological research."
+  },
+  {
+    "slug": "juno-chat",
+    "l1": "Personal AI",
+    "l2": "Health & Wellbeing",
+    "l3": "Personal Health, Fitness & Wellness",
+    "confidence": 0.80,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "Juno is a personal AI health assistant for the 1B+ individuals living with chronic illness — a consumer-facing health guidance product used by patients, not clinical enterprises. The healthcare delivery adjacent reflects its clinical knowledge domain."
+  },
+  {
+    "slug": "justai",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "JustAI is an agentic marketing platform delivering always-on AI agents for 1-to-1 personalization at scale — a horizontal marketing automation product sold to marketing teams across industries."
+  },
+  {
+    "slug": "justspotted",
+    "l1": "Personal AI",
+    "l2": "Assist & Discover",
+    "l3": "Personal Assistants & Search",
+    "confidence": 0.62,
+    "adjacent": null,
+    "rationale": "JustSpotted (formerly Scoopler) was a real-time search engine that aggregated live social content, later pivoting to celebrity tracking — a consumer search/discovery product acquired by Google in 2011. Confidence is lower due to the company being inactive and the product predating modern AI."
+  },
+  {
+    "slug": "k-scale-labs",
+    "l1": "Embodied AI",
+    "l2": "Robotics Platforms",
+    "l3": "General Robotics & Enabling Hardware",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "K-Scale Labs builds open-source humanoid robots designed for general-purpose physical tasks — a robotics platform play providing foundation hardware and software for general robot development."
+  },
+  {
+    "slug": "kabilah",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Clinical Care, Diagnostics & Documentation",
+    "confidence": 0.83,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Administration, RCM & Patient Access",
+    "rationale": "Kabilah is an enterprise-grade AI platform specifically for nursing workflows — clinical care tooling for nursing staff. The administration adjacent reflects that nursing documentation often overlaps with administrative processes."
+  },
+  {
+    "slug": "kaelio",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Retrieval, Memory & Knowledge",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Kaelio builds ktx, an open-source context layer that makes data agents work — infrastructure providing context retrieval and memory for data-focused AI agents, fitting squarely in the retrieval and knowledge infrastructure segment."
+  },
+  {
+    "slug": "kaigo-health",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Kaigo Health provides an AI-powered outpatient care management platform automating care coordination workflows — administrative and care management operations within healthcare delivery."
+  },
+  {
+    "slug": "kairos",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Inference, Serving & MLOps",
+    "confidence": 0.60,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Manufacturing, Quality & Maintenance",
+    "rationale": "Kairos closes the 'last-mile reliability gap in AI deployments' by deploying specialized agents for critical industries — primarily an AI deployment and productionization service for builders taking AI into production. The industrial adjacent reflects its critical-industries focus."
+  },
+  {
+    "slug": "kalam-labs",
+    "l1": "Embodied AI",
+    "l2": "Defense & Space Autonomy",
+    "l3": "Defense, Aerospace & Space Systems",
+    "confidence": 0.80,
+    "adjacent": "Embodied AI > Autonomous Mobility > Vehicles, Drones & Navigation",
+    "rationale": "Kalam Labs builds world's highest-flying UAVs deployable from high-altitude balloons for EO/IR and hyperspectral reconnaissance — autonomous aerial hardware for intelligence gathering with clear defense/surveillance application. The autonomous mobility adjacent reflects the drone platform character."
+  },
+  {
+    "slug": "kanava-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Logistics, Supply Chain & Fleet",
+    "confidence": 0.68,
+    "adjacent": "Horizontal Work > Revenue > Sales & Prospecting",
+    "rationale": "Kanava AI builds voice-based sales agents specifically for wholesale distributors, integrating with live ERP data to handle inbound calls, stock/price checks, and CRM updates — a vertical product for the distribution/supply chain industry. The sales prospecting adjacent reflects the AI sales rep function."
+  },
+  {
+    "slug": "kapa-ai",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Revenue > Customer Support & Success",
+    "rationale": "Kapa.ai makes it easy for technical companies to build AI support and onboarding assistants on top of their documentation — a platform and API for creating AI assistants, serving developers/technical companies. The customer support adjacent reflects the end-user application."
+  },
+  {
+    "slug": "karmen",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Construction & Field Operations",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Karmen is an AI scheduling assistant specifically for construction that builds baselines and manages project schedules — a purpose-built construction operations tool with no meaningful alternative."
+  },
+  {
+    "slug": "karoo",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.85,
+    "adjacent": "Personal AI > Manage Life > Personal Finance, Shopping & Home",
+    "rationale": "Karoo is an AI-native consumer lending platform for underserved Americans — a fintech lending product that serves as a financial institution for consumer credit. The personal finance adjacent reflects the consumer-facing nature of the lending product."
+  },
+  {
+    "slug": "kashikoi",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Kashikoi is a simulation engine for benchmarking AI agents — evaluation infrastructure that generates test scenarios for measuring AI product performance, squarely within AI evaluation and observability tooling."
+  },
+  {
+    "slug": "kaso",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Restaurants, Hospitality & Travel",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Kaso is an AI group purchasing platform for independent restaurants, helping them access chain-level pricing for food supplies — a restaurant operations tool addressing procurement specifically within the restaurant vertical."
+  },
+  {
+    "slug": "kastle",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.87,
+    "adjacent": null,
+    "rationale": "Kastle is an AI platform for loan operations helping banks automate consumer lending — a vertical fintech product for bank lending workflows with a clear financial services placement."
+  },
+  {
+    "slug": "kater-ai",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Search, Research & Analytics",
+    "confidence": 0.83,
+    "adjacent": null,
+    "rationale": "Kater AI delivers complete data analysis from a single question — an AI-powered business analytics tool that identifies the most important data questions and provides full analytical answers for knowledge workers across industries."
+  },
+  {
+    "slug": "kaya",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Kaya is a digital marketing agency for startups using AI to deliver growth through digital advertising at 10x lower cost — a marketing and growth services product targeting businesses across industries."
+  },
+  {
+    "slug": "kebra",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Construction & Field Operations",
+    "confidence": 0.72,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Manufacturing, Quality & Maintenance",
+    "rationale": "Kebra makes field service companies AI-native by capturing field technician job details and turning them into notes, warranty claims, and parts orders — field operations documentation that maps to the construction and field operations segment. The manufacturing adjacent reflects that field service spans industrial maintenance contexts."
+  },
+  {
+    "slug": "keep",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "DevOps, SRE & IT Operations",
+    "confidence": 0.88,
+    "adjacent": "Enabling AI > Deploy & Control > Evaluation, Observability & FinOps",
+    "rationale": "Keep is an open-source AIOps platform providing a single pane of glass for alert management across engineering teams — a DevOps/SRE observability and incident management product. The enabling AI adjacent reflects its AI-specific alerting capabilities."
+  },
+  {
+    "slug": "keeper-2",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.68,
+    "adjacent": "Personal AI > Manage Life > Personal Finance, Shopping & Home",
+    "rationale": "Keeper provides AI tax filing for complex returns, serving both individuals and small businesses — the small-business and 'complex returns' positioning skews it toward professional accounting rather than pure consumer use. The personal finance adjacent reflects the substantial individual-user base."
+  },
+  {
+    "slug": "keet",
+    "l1": "Personal AI",
+    "l2": "Learn & Advance",
+    "l3": "Learning, Tutoring & Career",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Keet is a mobile app that generates micro-courses on any topic with short videos for individual learners — a consumer learning tool with broad personal education use cases."
+  },
+  {
+    "slug": "kelai",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Kelai is an autonomous alpha engine for funds and traders, built by a former WorldQuant portfolio manager — a quantitative trading and investment tool specifically for financial market participants."
+  },
+  {
+    "slug": "kenley",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Business Operations > Enterprise Agents & AI Coworkers",
+    "rationale": "Kenley builds AI agents specifically for advisory and financial services workflows — a vertical AI agent product for financial professionals. The enterprise agents adjacent reflects the broad autonomous-agent positioning."
+  }
+]

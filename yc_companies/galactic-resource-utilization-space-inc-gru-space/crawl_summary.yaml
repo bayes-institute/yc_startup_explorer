@@ -1,0 +1,15 @@
+slug: galactic-resource-utilization-space-inc-gru-space
+name: Galactic Resource Utilization Space, Inc. (GRU Space)
+website: https://gru.space
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 0
+pages_failed: 1
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://gru.space
+    status: failed
+    error: 'page.evaluate: Execution context was destroyed, most likely because of a navigation'
+images: []

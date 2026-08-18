@@ -1,0 +1,61 @@
+slug: permitflow
+name: PermitFlow
+website: http://www.permitflow.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://www.permitflow.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.permitflow.com/product-old
+    route: /product-old
+    file: product-old.md
+    status: success
+    images_saved: 0
+  - url: https://www.permitflow.com/solutions/home-services-contractors
+    route: /solutions/home-services-contractors
+    file: solutions/home-services-contractors.md
+    status: success
+    images_saved: 0
+  - url: https://www.permitflow.com/solutions/commercial-contractors
+    route: /solutions/commercial-contractors
+    file: solutions/commercial-contractors.md
+    status: success
+    images_saved: 0
+  - url: https://www.permitflow.com/solutions/home-builders
+    route: /solutions/home-builders
+    file: solutions/home-builders.md
+    status: success
+    images_saved: 0
+  - url: https://www.permitflow.com/solutions/developers
+    route: /solutions/developers
+    file: solutions/developers.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/68a6cde46b14dd9b96588a82/68a7a3eaf14aff4e8c851b2e_commercial-contractors.webp
+    file: 01_68a7a3eaf14aff4e8c851b2e_commercial-.webp
+  - url: https://cdn.prod.website-files.com/68a6cde46b14dd9b96588a82/68b944a11fbb36f3cadc8789_Home%20Builders.webp
+    file: 02_68b944a11fbb36f3cadc8789_Home_20Buil.webp
+  - url: >-
+      https://cdn.prod.website-files.com/68a6cde46b14dd9b96588a82/68b94436d05c3c80343f71e0_Home%20Services%20Contractors.webp
+    file: 03_68b94436d05c3c80343f71e0_Home_20Serv.webp
+  - url: https://cdn.prod.website-files.com/68a6cde46b14dd9b96588a82/68a7a3eaf14aff4e8c851b2e_commercial-contractors.webp
+    file: 04_68a7a3eaf14aff4e8c851b2e_commercial-.webp
+  - url: https://cdn.prod.website-files.com/68a6cde46b14dd9b96588a82/68b944a11fbb36f3cadc8789_Home%20Builders.webp
+    file: 05_68b944a11fbb36f3cadc8789_Home_20Buil.webp
+  - url: >-
+      https://cdn.prod.website-files.com/68a6cde46b14dd9b96588a82/68b94436d05c3c80343f71e0_Home%20Services%20Contractors.webp
+    file: 06_68b94436d05c3c80343f71e0_Home_20Serv.webp
+  - url: https://cdn.prod.website-files.com/68a85d3cf3b5ff0419318c91/6a70ba8f8e0797fbbfdc1500_guide-to-servicetitan.jpg
+    file: 07_6a70ba8f8e0797fbbfdc1500_guide-to-se.jpg
+  - url: >-
+      https://cdn.prod.website-files.com/68a85d3cf3b5ff0419318c91/6a6a504ca44e94b8f8fa63eb_Vertical%20Page%20-%20Home%20Builders%20-%20Scatter%20Lot%202.jpg
+    file: 08_6a6a504ca44e94b8f8fa63eb_Vertical_20.jpg

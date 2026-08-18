@@ -1,0 +1,722 @@
+[
+  {
+    "slug": "bron",
+    "l1": "Personal AI",
+    "l2": "Play & Experience",
+    "l3": "Games & Entertainment",
+    "confidence": 0.75,
+    "adjacent": "Vertical Intelligence > Financial Services & Insurance > Banking, Lending, Payments & Investing",
+    "rationale": "Bron is a consumer app for sports betting — a TikTok-style feed of recommended bets across 150+ sportsbooks with one-tap placement. The primary value is entertainment-driven consumption, not a regulated financial workflow."
+  },
+  {
+    "slug": "bronco-ai",
+    "l1": "Enabling AI",
+    "l2": "Compute & Silicon",
+    "l3": "AI Accelerators & Semiconductors",
+    "confidence": 0.85,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Materials & Scientific Engineering",
+    "rationale": "Bronco builds AI silicon verification engineers to find bugs and drive functional coverage for chipmakers, directly supporting the semiconductor design and tapeout process. The buyer is a chip design team, and the product sits at the AI-for-silicon-tooling layer."
+  },
+  {
+    "slug": "brownie",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "DevOps, SRE & IT Operations",
+    "confidence": 0.88,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "IncidentFox (Brownie) builds AI SRE agents that automatically learn a customer's system and triage/fix production incidents like an in-house engineer. The buyer is an engineering operations team and the core function is incident response and reliability."
+  },
+  {
+    "slug": "browser-buddy",
+    "l1": "Personal AI",
+    "l2": "Assist & Discover",
+    "l3": "Personal Assistants & Search",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Search, Research & Analytics",
+    "rationale": "Browser Buddy is a consumer recommendation engine for finding great essays and internet writing on topics of personal interest. The primary user is an individual reader, not a business buyer."
+  },
+  {
+    "slug": "browser-use",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Browser & Computer-Use Infrastructure",
+    "confidence": 0.95,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Browser Use is the leading open-source project enabling AI to control browsers, selling directly to developers building web-capable agents. It is definitionally browser-use infrastructure."
+  },
+  {
+    "slug": "browseros",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Browser & Computer-Use Infrastructure",
+    "confidence": 0.95,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "BrowserOS is an open-source agentic browser runtime that executes AI agents locally, squarely within the browser and computer-use infrastructure layer for developers."
+  },
+  {
+    "slug": "brumby",
+    "l1": "Embodied AI",
+    "l2": "Autonomous Mobility",
+    "l3": "Vehicles, Drones & Navigation",
+    "confidence": 0.80,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Agriculture & Food Systems",
+    "rationale": "Brumby builds autonomous drones that physically herd cattle on command — the value proposition requires the physical drone hardware and its autonomous navigation, placing it firmly in Embodied AI. The agricultural use case is secondary to the autonomous drone platform."
+  },
+  {
+    "slug": "bubble-lab",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Meetings, Documents & Collaboration",
+    "confidence": 0.52,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Bubble Lab helps career networks, investor communities, and operator collectives launch and run branded professional communities — a collaboration/knowledge-sharing platform sold to community operators. The fit is imperfect but collaboration is the closest functional category."
+  },
+  {
+    "slug": "bucket-robotics",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Manufacturing, Quality & Maintenance",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Data & Context > Synthetic & Multimodal Data",
+    "rationale": "Bucket Robotics deploys computer vision systems for manufacturing defect detection built from CAD and synthetic data, with the primary value being quality inspection on the factory floor."
+  },
+  {
+    "slug": "bud",
+    "l1": "Personal AI",
+    "l2": "Assist & Discover",
+    "l3": "Personal Assistants & Search",
+    "confidence": 0.65,
+    "adjacent": "Enabling AI > Build & Orchestrate > Browser & Computer-Use Infrastructure",
+    "rationale": "Bud is a general-purpose AI agent accessible via web, text, and Telegram that handles both personal tasks and professional work for individual users. Its consumer accessibility and mixed personal/professional scope put it closest to a personal AI assistant."
+  },
+  {
+    "slug": "buildbox",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Software Engineering & IT > DevOps, SRE & IT Operations",
+    "rationale": "Buildbox analyzes user intent, agent behavior, and outcomes to identify where users get stuck or lose trust in AI agent products — this is agent-experience observability and evaluation tooling sold to AI product teams."
+  },
+  {
+    "slug": "bunkerhill-health",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.70,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "Bunkerhill is described as an agentic AI platform for health systems that lets organizations turn ideas into operational reality — the broad platform framing with a health system buyer best fits the administrative/operational side of healthcare delivery."
+  },
+  {
+    "slug": "burnt",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Logistics, Supply Chain & Fleet",
+    "confidence": 0.78,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Restaurants, Hospitality & Travel",
+    "rationale": "Burnt builds an agentic OS for food supply chain companies replacing legacy ERPs, targeting the procurement, inventory, and coordination workflows that span food production to delivery."
+  },
+  {
+    "slug": "burt",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Logistics, Supply Chain & Fleet",
+    "confidence": 0.90,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Burt builds AI teammates specifically for freight brokers and forwarders, deeply integrating with the relationship-driven, margin-thin logistics industry where AI replaces coordination labor."
+  },
+  {
+    "slug": "businessonbot",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.70,
+    "adjacent": "Horizontal Work > Revenue > Sales & Prospecting",
+    "rationale": "BusinessOnBot helps D2C brands and SMBs acquire customers and sell on WhatsApp through attribution-based marketing and storefront ordering — the primary value is customer acquisition and growth rather than pipeline prospecting."
+  },
+  {
+    "slug": "butter",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Browser & Computer-Use Infrastructure",
+    "confidence": 0.80,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Butter builds bVisor, a lightweight sandbox runtime that embeds into local processes to provide a safe execution environment for AI agents running bash and browser tasks — core computer-use infrastructure for agent developers."
+  },
+  {
+    "slug": "button-computer",
+    "l1": "Enabling AI",
+    "l2": "Compute & Silicon",
+    "l3": "Edge & Specialized Compute",
+    "confidence": 0.78,
+    "adjacent": "Enabling AI > Build & Orchestrate > Voice & Speech Infrastructure",
+    "rationale": "Button Computer is a small wearable hardware device purpose-built for instant voice AI interaction, representing edge compute hardware specialized for AI workloads."
+  },
+  {
+    "slug": "buzzle",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.70,
+    "adjacent": "Horizontal Work > Revenue > Customer Support & Success",
+    "rationale": "Buzzle automatically extracts voice-of-customer trends and competitive intelligence from sales conversations for product marketing and marketing teams — the primary buyer is a marketing/product team using it for growth insights."
+  },
+  {
+    "slug": "byte-kitchen",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Restaurants, Hospitality & Travel",
+    "confidence": 0.85,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Logistics, Supply Chain & Fleet",
+    "rationale": "Byte Kitchen provides an AI operating system for restaurants, helping brands expand geographically by licensing IP and rolling out cuisine concepts — deeply embedded in restaurant operations and profitability."
+  },
+  {
+    "slug": "bytebot",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Browser & Computer-Use Infrastructure",
+    "confidence": 0.90,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Bytebot is an open-source container for AI desktop agents providing APIs for mouse movements and desktop automation — infrastructure for developers building computer-use agents."
+  },
+  {
+    "slug": "cactus",
+    "l1": "Enabling AI",
+    "l2": "Compute & Silicon",
+    "l3": "Edge & Specialized Compute",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Models & Training > Training, Fine-tuning & Optimization",
+    "rationale": "Cactus is a low-latency AI engine for mobile devices and wearables, enabling on-device AI inference in resource-constrained environments — edge and specialized compute infrastructure."
+  },
+  {
+    "slug": "caddy",
+    "l1": "Personal AI",
+    "l2": "Assist & Discover",
+    "l3": "Personal Assistants & Search",
+    "confidence": 0.70,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Caddy is explicitly positioned as a Personal AI that lives in your texts and helps individuals stay on top of their work life — the consumer-style delivery channel and personal framing place it in Personal AI despite a work focus."
+  },
+  {
+    "slug": "cair-health",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.95,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "Cair Health provides AI-driven RCM solutions for billing companies, EHRs, provider groups, and specialty pharmacies — a direct and unambiguous fit for healthcare revenue cycle management."
+  },
+  {
+    "slug": "caire-health",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Clinical Care, Diagnostics & Documentation",
+    "confidence": 0.90,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Administration, RCM & Patient Access",
+    "rationale": "Caire Health builds AI that instantly reads medical scans and enables critical care teams to make fast, data-driven diagnostic decisions in emergency settings — core clinical diagnostics."
+  },
+  {
+    "slug": "cairns-health",
+    "l1": "Personal AI",
+    "l2": "Health & Wellbeing",
+    "l3": "Personal Health, Fitness & Wellness",
+    "confidence": 0.65,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Administration, RCM & Patient Access",
+    "rationale": "Cairns Health creates a better healthcare experience for patients with chronic conditions and their caregivers, with a voice-based, patient-centric design suggesting a consumer health application rather than a clinical system."
+  },
+  {
+    "slug": "callab-ai",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Voice & Speech Infrastructure",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Revenue > Customer Support & Success",
+    "rationale": "Callab AI brings AI voice automation to on-premises telephony stacks without requiring infrastructure replacement — it is voice infrastructure tooling sold to organizations running legacy phone systems."
+  },
+  {
+    "slug": "callback",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "General Workflow & Back Office",
+    "confidence": 0.72,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Callback is a general enterprise workflow automation platform that integrates with existing systems to manage complicated real-world operational processes across industries — a cross-functional back-office automation tool."
+  },
+  {
+    "slug": "calltree",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Customer Support & Success",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Build & Orchestrate > Voice & Speech Infrastructure",
+    "rationale": "Calltree makes AI support reps for call centers that handle voice calls and chats — the primary value is customer-facing support automation for contact centers across industries."
+  },
+  {
+    "slug": "cambio-2",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Real Estate, Architecture & Property",
+    "confidence": 0.90,
+    "adjacent": "Vertical Intelligence > Built World > Construction & Field Operations",
+    "rationale": "Cambio is an AI-native commercial real estate operations platform built by investors for investors, automating building data collection and property management — squarely in the real estate operations segment."
+  },
+  {
+    "slug": "cambridge-cancer-genomics",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Drug Discovery & Biological R&D",
+    "confidence": 0.82,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "CCG.ai builds AI software to enable data-driven precision oncology, helping clinicians make personalized treatment strategies — primarily a life sciences computational tool, though it touches clinical decision support."
+  },
+  {
+    "slug": "camelai",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.75,
+    "adjacent": "Enabling AI > Build & Orchestrate > Browser & Computer-Use Infrastructure",
+    "rationale": "CamelAI is an AI software engineer that lives on its own computer, autonomously building custom software solutions for companies — a coding agent that competes in the AI developer tooling space."
+  },
+  {
+    "slug": "camfer",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Materials & Scientific Engineering",
+    "confidence": 0.68,
+    "adjacent": "Horizontal Work > Software Engineering & IT > Coding, Build & Documentation",
+    "rationale": "Camfer is an AI CAD tool that allows mechanical engineers to create parametric designs with natural language — specialized to industrial engineering design workflows that do not generalize across knowledge-worker roles."
+  },
+  {
+    "slug": "campfire-2",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Campfire is a modern accounting platform for startups and mid-size tech companies, serving as an AI-native replacement for traditional accounting software for CFO-adjacent functions."
+  },
+  {
+    "slug": "canary",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Testing, Quality & App Security",
+    "confidence": 0.92,
+    "adjacent": "Horizontal Work > Software Engineering & IT > Coding, Build & Documentation",
+    "rationale": "Canary is explicitly an AI QA engineer that understands code and catches issues before they reach production — a clear fit for AI-powered testing and quality assurance."
+  },
+  {
+    "slug": "candle",
+    "l1": "Personal AI",
+    "l2": "Relate & Belong",
+    "l3": "Social, Companionship & Communication",
+    "confidence": 0.85,
+    "adjacent": "Personal AI > Health & Wellbeing > Personal Health, Fitness & Wellness",
+    "rationale": "Candle helps friends and couples grow closer through daily 5-minute interactions — a consumer relationship-strengthening app that mediates interpersonal connection."
+  },
+  {
+    "slug": "candor",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.60,
+    "adjacent": "Vertical Intelligence > Public Sector > Government & Public Administration",
+    "rationale": "Candor helps defense and deeptech companies win government funding by injecting AI agents into the procurement process — primarily a procurement assistance tool for private companies, though the domain specificity of government contracting creates a genuine borderline with the public sector vertical."
+  },
+  {
+    "slug": "candor-security",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Legal, Compliance & Risk",
+    "confidence": 0.72,
+    "adjacent": "Enabling AI > Deploy & Control > AI Security, Safety & Governance",
+    "rationale": "Candor Security is an agentic DLP and insider risk management platform that prevents employees from leaking sensitive data — enterprise compliance and risk management sold to security and legal teams across industries."
+  },
+  {
+    "slug": "canopy-labs",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Revenue > Customer Support & Success",
+    "rationale": "Canopy Labs automates customer analytics for SMBs, helping businesses track and optimize their customer journey — a marketing analytics and growth tool focused on understanding conversion and retention."
+  },
+  {
+    "slug": "canvas",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.82,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Canvas builds the continual-improvement layer for AI in production — combining post-training, evals, infrastructure, and observability into a compound flywheel for agent developers."
+  },
+  {
+    "slug": "capacitive",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Retrieval, Memory & Knowledge",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Capacitive creates secure data gateways that provide AI agents with product and team-level context from internal data sources (S3, SharePoint, etc.) — retrieval and knowledge infrastructure for agentic systems."
+  },
+  {
+    "slug": "caper",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Retail & E-commerce Operations",
+    "confidence": 0.72,
+    "adjacent": "Embodied AI > Industrial Autonomy > Industrial, Warehouse & Field Robots",
+    "rationale": "Caper builds AI-powered smart shopping carts enabling cashier-less retail checkout — the primary value is the retail transaction experience, though the physical hardware creates a plausible Embodied AI classification."
+  },
+  {
+    "slug": "capitol-ai",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.65,
+    "adjacent": "Vertical Intelligence > Financial Services & Insurance > Banking, Lending, Payments & Investing",
+    "rationale": "Capitol AI is building a sovereign operating system for intelligence across regulated industries (financial services, government, professional services) — a platform/infrastructure play for AI deployment rather than a single-vertical application."
+  },
+  {
+    "slug": "capix",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Search, Research & Analytics",
+    "rationale": "Capix aggregates and enriches data on private equity firms to make finding and evaluating PE firms fast and accurate — a financial services intelligence tool for investment professionals."
+  },
+  {
+    "slug": "capsule",
+    "l1": "Personal AI",
+    "l2": "Manage Life",
+    "l3": "Personal Finance, Shopping & Home",
+    "confidence": 0.85,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Retail & E-commerce Operations",
+    "rationale": "CAPSULE is a consumer mobile app that saves and enables purchasing of items found on social media — a personal shopping assistant for individuals."
+  },
+  {
+    "slug": "captain",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Retrieval, Memory & Knowledge",
+    "confidence": 0.90,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Captain provides high-performance file search and retrieval for AI agents, indexing data from S3, SharePoint, and Google Drive — purpose-built retrieval infrastructure for agentic systems."
+  },
+  {
+    "slug": "capuchin",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Manufacturing, Quality & Maintenance",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Capuchin provides search and automation for engineer-to-order (ETO) manufacturing companies — a specialized vertical tool for the custom manufacturing workflow unique to ETO production."
+  },
+  {
+    "slug": "capy",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Capy is an IDE for the parallel age that lets developers orchestrate an army of coding agents to ship entire sprints in parallel — an AI-powered developer tool for software engineers."
+  },
+  {
+    "slug": "carbic",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Energy, Climate & Utilities",
+    "confidence": 0.65,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Manufacturing, Quality & Maintenance",
+    "rationale": "Carbic uses ultrasonics and ML to analyze fluid behavior in high-throughput infrastructure systems — primarily applicable to pipelines, utilities, and industrial fluid infrastructure, with energy/utility operations as the best fit."
+  },
+  {
+    "slug": "cardamon",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Fraud, Identity & Financial Compliance",
+    "confidence": 0.88,
+    "adjacent": "Horizontal Work > Business Operations > Legal, Compliance & Risk",
+    "rationale": "Cardamon ingests financial regulation and gets compliance officers at regulated financial firms from obligation to action — deeply specialized financial compliance tooling that loses value outside the regulated finance context."
+  },
+  {
+    "slug": "cardboard",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Content, Design & Media Production",
+    "confidence": 0.85,
+    "adjacent": "Vertical Intelligence > Media & Entertainment > Media, Creator & Entertainment Operations",
+    "rationale": "Cardboard is an agentic video editor for growth and marketing teams to ship videos consistently — professional content creation tooling for a broadly shared business function."
+  },
+  {
+    "slug": "cardinal",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Cardinal is an AI-powered product backlog that ingests customer feedback, CRM data, and task management issues to assess feature priorities — a product management tool within the software development workflow."
+  },
+  {
+    "slug": "cardinal-gray",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.88,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Cardinal Gray automates the lien-filing process between lenders and the DMV for auto loan transactions — a highly specialized lending operations workflow tied to automotive finance."
+  },
+  {
+    "slug": "care-gp",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.88,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "Care GP builds AI agents to run operations for primary healthcare clinics — scheduling, patient coordination, and administrative workflows that keep practices running."
+  },
+  {
+    "slug": "carecycle",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.88,
+    "adjacent": "Enabling AI > Build & Orchestrate > Voice & Speech Infrastructure",
+    "rationale": "careCycle provides voice AI teams for Medicare agencies and FMOs to improve conversions and retention — a healthcare administrative/sales automation tool specific to the Medicare insurance distribution channel."
+  },
+  {
+    "slug": "careforce",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.90,
+    "adjacent": "Enabling AI > Build & Orchestrate > Voice & Speech Infrastructure",
+    "rationale": "Careforce builds AI workers for healthcare organizations to autonomously identify and outreach patients to schedule care — patient access and coordination automation within healthcare."
+  },
+  {
+    "slug": "careswift",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Clinical Care, Diagnostics & Documentation",
+    "confidence": 0.90,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Administration, RCM & Patient Access",
+    "rationale": "CareSwift is a real-time AI scribe built into ambulance reporting systems that guides medics through documentation and flags errors — clinical documentation at the point of care."
+  },
+  {
+    "slug": "caretta",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.87,
+    "adjacent": "Horizontal Work > Revenue > Customer Support & Success",
+    "rationale": "Caretta is real-time sales intelligence that joins live sales calls to help reps handle questions and objections — a sales enablement tool for revenue teams."
+  },
+  {
+    "slug": "carma",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Logistics, Supply Chain & Fleet",
+    "confidence": 0.92,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Carma builds an AI-native fleet operations platform that automates the tedious manual workflows of fleet management — deeply vertical tooling for fleet operators."
+  },
+  {
+    "slug": "carousel-technologies",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Meetings, Documents & Collaboration",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Business Operations > Finance, Accounting & Procurement",
+    "rationale": "Carousel is an AI assistant for Excel that builds spreadsheets and financial models — a document productivity tool for knowledge workers, with finance as the most common use case."
+  },
+  {
+    "slug": "carrot-labs",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.92,
+    "adjacent": "Horizontal Work > Business Operations > Finance, Accounting & Procurement",
+    "rationale": "Carrot Labs tracks and attributes AI spend across every provider, solving the FinOps problem for organizations with AI costs scattered across multiple provider consoles."
+  },
+  {
+    "slug": "carsignal",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Automotive & Mobility Services",
+    "confidence": 0.88,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Logistics, Supply Chain & Fleet",
+    "rationale": "CarSignal is a smart operating system for auto shops — specialized workflow and operations software for the automotive repair and service industry."
+  },
+  {
+    "slug": "cartage",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Logistics, Supply Chain & Fleet",
+    "confidence": 0.92,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Cartage is an autonomous freight coordination platform eliminating the need for human coordinators — deeply embedded in freight logistics workflows."
+  },
+  {
+    "slug": "cartpole",
+    "l1": "Enabling AI",
+    "l2": "Models & Training",
+    "l3": "Training, Fine-tuning & Optimization",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Models & Training > AI Research & Reasoning Systems",
+    "rationale": "Cartpole creates reinforcement learning environments for training frontier models — infrastructure for the model training pipeline sold to AI research labs and model developers."
+  },
+  {
+    "slug": "casca",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.92,
+    "adjacent": "Vertical Intelligence > Financial Services & Insurance > Fraud, Identity & Financial Compliance",
+    "rationale": "Casca is an AI-native platform for small business lending that enables banks and lenders to originate more loans — core banking and lending operations software."
+  },
+  {
+    "slug": "casco",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Testing, Quality & App Security",
+    "confidence": 0.82,
+    "adjacent": "Enabling AI > Deploy & Control > AI Security, Safety & Governance",
+    "rationale": "Casco performs autonomous security testing for web apps, APIs, cloud, and AI systems — application security testing sold to engineering and security teams across industries."
+  },
+  {
+    "slug": "caseflood-ai",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Legal, Compliance & Risk",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Revenue > Sales & Prospecting",
+    "rationale": "Caseflood.ai automates intake for elite law firms — a specialized legal operations tool for client intake and case management within law firm workflows."
+  },
+  {
+    "slug": "casetext",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Legal, Compliance & Risk",
+    "confidence": 0.92,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Search, Research & Analytics",
+    "rationale": "Casetext is the most widely used AI legal research technology, adopted across law firms from solo practices to Am Law 100 — a flagship legal AI tool."
+  },
+  {
+    "slug": "casey",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Insurance Distribution & Operations",
+    "confidence": 0.92,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Casey is an AI-native commercial insurance brokerage where brokers focus on relationships while AI handles all operational backend — deeply embedded in insurance distribution workflows."
+  },
+  {
+    "slug": "catamaran",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Legal, Compliance & Risk",
+    "confidence": 0.58,
+    "adjacent": "Vertical Intelligence > Financial Services & Insurance > Fraud, Identity & Financial Compliance",
+    "rationale": "Catamaran is an AI-powered risk decision platform that consolidates internal and external risk data for clearer risk decisions — the generic risk management positioning suggests a cross-industry Horizontal Work fit, though financial services is the most plausible concentration."
+  },
+  {
+    "slug": "caucus",
+    "l1": "Vertical Intelligence",
+    "l2": "Public Sector",
+    "l3": "Government & Public Administration",
+    "confidence": 0.90,
+    "adjacent": "Horizontal Work > Revenue > Sales & Prospecting",
+    "rationale": "Caucus is an AI CRM built specifically for government workers to manage constituent relationships and streamline government workflows — a purpose-built public sector application."
+  },
+  {
+    "slug": "cedalio",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.88,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Cedalio is an AI agent platform for the Office of the CFO, automating AP, procurement, and financial data flows from invoice intake to 3-way matching — a clear finance and procurement automation tool."
+  },
+  {
+    "slug": "cedana",
+    "l1": "Enabling AI",
+    "l2": "Compute & Silicon",
+    "l3": "Cloud, GPU & Distributed Compute",
+    "confidence": 0.88,
+    "adjacent": "Enabling AI > Deploy & Control > Inference, Serving & MLOps",
+    "rationale": "Cedana provides GPU live migration and hyperscaler-grade orchestration capabilities for AI workflows — compute infrastructure that enables efficient GPU utilization across AI training and inference jobs."
+  },
+  {
+    "slug": "cekura-ai",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Build & Orchestrate > Voice & Speech Infrastructure",
+    "rationale": "Cekura provides automated QA, simulation, and production monitoring for voice AI and chat AI agents — evaluation and observability tooling specifically for conversational AI systems."
+  },
+  {
+    "slug": "cellbyte",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Labs, Trials & Biomanufacturing",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Revenue > Marketing, Advertising & Growth",
+    "rationale": "Cellbyte's AI agents help pharma companies launch drugs globally by addressing market access, pricing, and launch strategy questions — specialized to the pharma commercialization and launch phase rather than drug discovery."
+  },
+  {
+    "slug": "cellchorus",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Drug Discovery & Biological R&D",
+    "confidence": 0.88,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "CellChorus applies AI to evaluate thousands of microscopy videos of immune cells to assess how they move and interact — computational biology and cell analysis for drug development research."
+  },
+  {
+    "slug": "celltype",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Drug Discovery & Biological R&D",
+    "confidence": 0.90,
+    "adjacent": "Vertical Intelligence > Life Sciences > Labs, Trials & Biomanufacturing",
+    "rationale": "CellType is an agentic drug company running the full drug discovery pipeline on biological foundation models that simulate human biology — a pure drug discovery AI platform."
+  },
+  {
+    "slug": "cembla",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Legal, Compliance & Risk",
+    "confidence": 0.60,
+    "adjacent": "Vertical Intelligence > Public Sector > Government & Public Administration",
+    "rationale": "Cembla is described only as 'AI for legal & government' with no further detail — legal is placed first and is the more established AI market, making Legal, Compliance & Risk the best-fit primary, while government remains a strong secondary."
+  },
+  {
+    "slug": "cenote",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.80,
+    "adjacent": "Horizontal Work > Revenue > Customer Support & Success",
+    "rationale": "Cenote builds AI sales reps that call and text online shoppers to convert them — outbound sales automation for D2C brands focused on shopper conversion."
+  },
+  {
+    "slug": "centaur",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Acquisition & Labeling",
+    "confidence": 0.88,
+    "adjacent": "Enabling AI > Data & Context > Synthetic & Multimodal Data",
+    "rationale": "Centaur creates superior annotation data by making the labeling process competitive, producing the high-quality human feedback datasets used to train and evaluate AI models."
+  },
+  {
+    "slug": "centauri-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.82,
+    "adjacent": "Enabling AI > Data & Context > Data Pipelines & Transformation",
+    "rationale": "Centauri AI is a modern ETL and data science platform for banks and investment firms starting with structured finance — deep financial services data infrastructure for the investment workflow."
+  }
+]

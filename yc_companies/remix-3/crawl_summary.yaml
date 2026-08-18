@@ -1,0 +1,21 @@
+slug: remix-3
+name: Remix
+website: https://remix.re
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 0
+images_downloaded: 2
+skipped: null
+error: null
+pages:
+  - url: https://remix.re
+    route: /
+    file: index.md
+    status: success
+    images_saved: 2
+images:
+  - url: https://remix.re/bottom-bar.png
+    file: 01_bottom-bar.png
+  - url: https://remix.re/app-icon.png
+    file: 02_app-icon.png

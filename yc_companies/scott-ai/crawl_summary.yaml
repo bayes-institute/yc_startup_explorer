@@ -1,0 +1,58 @@
+slug: scott-ai
+name: Scott AI
+website: https://tryscott.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://tryscott.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 6
+  - url: https://www.tryscott.ai/enterprise
+    route: /enterprise
+    file: enterprise.md
+    status: success
+    images_saved: 2
+  - url: https://www.tryscott.ai/products/compass
+    route: /products/compass
+    file: products/compass.md
+    status: success
+    images_saved: 0
+  - url: https://www.tryscott.ai/security
+    route: /security
+    file: security.md
+    status: success
+    images_saved: 0
+  - url: https://docs.tryscott.ai/planspaces/overview
+    route: /planspaces/overview
+    file: planspaces/overview.md
+    status: success
+    images_saved: 0
+  - url: https://www.tryscott.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.tryscott.ai/scott-logo-text.svg
+    file: 01_scott-logo-text.svg
+  - url: https://www.tryscott.ai/aicpa-soc-badge.png
+    file: 02_aicpa-soc-badge.png
+  - url: https://www.tryscott.ai/aicpa-soc-badge.png
+    file: 03_aicpa-soc-badge.png
+  - url: https://www.tryscott.ai/yc-logo.svg
+    file: 04_yc-logo.svg
+  - url: https://www.tryscott.ai/scott-logo-icon-text-white.svg
+    file: 05_scott-logo-icon-text-white.svg
+  - url: https://www.tryscott.ai/scott-logo-icon-text-white.svg
+    file: 06_scott-logo-icon-text-white.svg
+  - url: https://www.tryscott.ai/scott-logo-text.svg
+    file: 07_scott-logo-text.svg
+  - url: https://www.tryscott.ai/aicpa-soc-badge.png
+    file: 08_aicpa-soc-badge.png

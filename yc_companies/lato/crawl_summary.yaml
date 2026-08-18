@@ -1,0 +1,30 @@
+slug: lato
+name: LATO
+website: https://www.latolabs.io/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 2
+pages_failed: 0
+images_downloaded: 4
+skipped: null
+error: null
+pages:
+  - url: https://www.latolabs.io/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 4
+  - url: https://www.latolabs.io/book
+    route: /book
+    file: book.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.latolabs.io/_astro/study-responses-shot.CizhIQTi_Vxb1Q.webp
+    file: 01_study-responses-shot_CizhIQTi_Vxb1Q.webp
+  - url: https://www.latolabs.io/_astro/study-report-shot.ukMP8OC1_2c7t29.webp
+    file: 02_study-report-shot_ukMP8OC1_2c7t29.webp
+  - url: https://eleven-public-cdn.elevenlabs.io/payloadcms/pwsc4vchsqt-ElevenLabsGrants.webp
+    file: 03_pwsc4vchsqt-ElevenLabsGrants.webp
+  - url: https://eleven-public-cdn.elevenlabs.io/payloadcms/cy7rxce8uki-IIElevenLabsGrants%201.webp
+    file: 04_cy7rxce8uki-IIElevenLabsGrants_201.webp

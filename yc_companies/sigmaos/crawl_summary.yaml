@@ -1,0 +1,42 @@
+slug: sigmaos
+name: SigmaOS
+website: https://www.sigmaos.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.sigmaos.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://sigmaos.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://sigmaos.com/community
+    route: /community
+    file: community.md
+    status: success
+    images_saved: 0
+  - url: https://sigmaos.com/app-actions/upgrade-pro
+    route: /app-actions/upgrade-pro
+    file: app-actions/upgrade-pro.md
+    status: success
+    images_saved: 0
+  - url: https://sigmaos.com/app-actions/upgrade-max
+    route: /app-actions/upgrade-max
+    file: app-actions/upgrade-max.md
+    status: success
+    images_saved: 0
+  - url: https://sigmaos.com/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+images: []

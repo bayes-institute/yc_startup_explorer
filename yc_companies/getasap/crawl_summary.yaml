@@ -1,0 +1,44 @@
+slug: getasap
+name: GETASAP
+website: https://www.getasap.us
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 1
+skipped: null
+error: null
+pages:
+  - url: https://www.getasap.us
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://www.getasap.us/distribution/same-day-delivery
+    route: /distribution/same-day-delivery
+    file: distribution/same-day-delivery.md
+    status: success
+    images_saved: 0
+  - url: https://www.getasap.us/distribution/cold-chain
+    route: /distribution/cold-chain
+    file: distribution/cold-chain.md
+    status: success
+    images_saved: 0
+  - url: https://www.getasap.us/distribution/network
+    route: /distribution/network
+    file: distribution/network.md
+    status: success
+    images_saved: 0
+  - url: https://www.getasap.us/distribution/retailers
+    route: /distribution/retailers
+    file: distribution/retailers.md
+    status: success
+    images_saved: 0
+  - url: https://www.getasap.us/distribution/restaurants
+    route: /distribution/restaurants
+    file: distribution/restaurants.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.getasap.us/logos/y-combinator.svg
+    file: 01_y-combinator.svg

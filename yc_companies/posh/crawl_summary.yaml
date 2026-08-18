@@ -1,0 +1,58 @@
+slug: posh
+name: Posh
+website: https://www.poshenergy.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.poshenergy.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.poshenergy.com/product-flex100
+    route: /product-flex100
+    file: product-flex100.md
+    status: success
+    images_saved: 0
+  - url: https://www.poshenergy.com/products
+    route: /products
+    file: products.md
+    status: success
+    images_saved: 0
+  - url: https://www.poshenergy.com/about-us
+    route: /about-us
+    file: about-us.md
+    status: success
+    images_saved: 0
+  - url: https://www.poshenergy.com/faq
+    status: failed
+    error: |-
+      page.evaluate: TypeError: Cannot read properties of undefined (reading 'trim')
+          at eval (eval at 
+  - url: https://www.poshenergy.com/technology/power-monitoring-node
+    route: /technology/power-monitoring-node
+    file: technology/power-monitoring-node.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/6599e03c80468e6edfefcb26/6756ea28ff71ac9bdf512c9b_posh-team.png
+    file: 01_6756ea28ff71ac9bdf512c9b_posh-team.png
+  - url: https://cdn.prod.website-files.com/6599e03c80468e6edfefcb26/68396f5dece3beb5fdadc061_posh-logo-cropped.webp
+    file: 02_68396f5dece3beb5fdadc061_posh-logo-c.webp
+  - url: https://cdn.prod.website-files.com/6599e03c80468e6edfefcb26/6917b77b8f696e1164da5ffe_Teichert%20Image.jpg
+    file: 03_6917b77b8f696e1164da5ffe_Teichert_20.jpg
+  - url: https://cdn.prod.website-files.com/6599e03c80468e6edfefcb26/6917b77b8f696e1164da5ffe_Teichert%20Image.jpg
+    file: 04_6917b77b8f696e1164da5ffe_Teichert_20.jpg
+  - url: https://cdn.prod.website-files.com/6599e03c80468e6edfefcb26/6762b9b8d76f0c09e8f96ac2_us-doe-badge-HF.webp
+    file: 05_6762b9b8d76f0c09e8f96ac2_us-doe-badg.webp
+  - url: https://cdn.prod.website-files.com/6599e03c80468e6edfefcb26/681c8fe3f613eecf74c57427_uplink-award-HF-white.webp
+    file: 06_681c8fe3f613eecf74c57427_uplink-awar.webp
+  - url: https://cdn.prod.website-files.com/6599e03c80468e6edfefcb26/65a062f18c27a96f0ab76390_white%201.webp
+    file: 07_65a062f18c27a96f0ab76390_white_201.webp
+  - url: https://cdn.prod.website-files.com/6599e03c80468e6edfefcb26/65a062f18c27a96f0ab76390_white%201.webp
+    file: 08_65a062f18c27a96f0ab76390_white_201.webp

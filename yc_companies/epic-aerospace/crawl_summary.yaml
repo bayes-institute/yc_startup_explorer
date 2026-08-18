@@ -1,0 +1,66 @@
+slug: epic-aerospace
+name: EPIC AEROSPACE
+website: http://epic-aerospace.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://epic-aerospace.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://epic-aerospace.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://epic-aerospace.com/mission
+    route: /mission
+    file: mission.md
+    status: success
+    images_saved: 4
+  - url: https://epic-aerospace.com/spacecraft
+    route: /spacecraft
+    file: spacecraft.md
+    status: success
+    images_saved: 0
+  - url: https://epic-aerospace.com/capabilities
+    route: /capabilities
+    file: capabilities.md
+    status: success
+    images_saved: 0
+  - url: https://epic-aerospace.com/team
+    route: /team
+    file: team.md
+    status: success
+    images_saved: 4
+images:
+  - url: >-
+      https://cdn.sanity.io/images/f2tmcetv/production/cefef6ca4b1e1f34e0308428da1cfb61d1c272d6-3000x2748.jpg?w=1280&q=100&auto=format
+    file: 01_cefef6ca4b1e1f34e0308428da1cfb61d1c2.jpg
+  - url: >-
+      https://cdn.sanity.io/images/f2tmcetv/production/c890022597a3a2f6a43a71bcda75b10ae98f6785-2560x1707.jpg?w=1280&q=100&auto=format
+    file: 02_c890022597a3a2f6a43a71bcda75b10ae98f.jpg
+  - url: >-
+      https://cdn.sanity.io/images/f2tmcetv/production/8e45b46df96407c6df7efbd6d434ef204986a98a-2000x926.jpg?rect=807,0,1044,926&w=1280&q=100&auto=format
+    file: 03_8e45b46df96407c6df7efbd6d434ef204986.jpg
+  - url: >-
+      https://cdn.sanity.io/images/f2tmcetv/production/2089b3edfc03ccdd0e89a22e731930eb1337d332-3000x2000.webp?w=1280&q=100&auto=format
+    file: 04_2089b3edfc03ccdd0e89a22e731930eb1337.webp
+  - url: >-
+      https://cdn.sanity.io/images/f2tmcetv/production/769ef2e4530b1087d26f27c86d73d8f5d2319261-2832x3776.jpg?w=1280&q=100&auto=format
+    file: 05_769ef2e4530b1087d26f27c86d73d8f5d231.jpg
+  - url: >-
+      https://cdn.sanity.io/images/f2tmcetv/production/b27b51ffded3f6e390c091ed466af7a4c0bce06b-2832x3776.jpg?w=1280&q=2&auto=format
+    file: 06_b27b51ffded3f6e390c091ed466af7a4c0bc.jpg
+  - url: >-
+      https://cdn.sanity.io/images/f2tmcetv/production/44b0cd9c7a80364bda05423b3d41f8fa60da132d-2832x3776.jpg?w=1280&q=2&auto=format
+    file: 07_44b0cd9c7a80364bda05423b3d41f8fa60da.jpg
+  - url: >-
+      https://cdn.sanity.io/images/f2tmcetv/production/8c9437cd3a448e397d40a866a297078588125cea-2832x3776.jpg?w=1280&q=2&auto=format
+    file: 08_8c9437cd3a448e397d40a866a29707858812.jpg

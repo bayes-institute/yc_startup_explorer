@@ -1,0 +1,40 @@
+slug: better-auth
+name: Better Auth
+website: https://better-auth.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://better-auth.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://better-auth.com/enterprise
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://better-auth.com/enterp"
+  - url: https://better-auth.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://better-auth.com/docs
+    route: /docs
+    file: docs.md
+    status: success
+    images_saved: 0
+  - url: https://better-auth.com/blog/better-auth-joins-vercel
+    route: /blog/better-auth-joins-vercel
+    file: blog/better-auth-joins-vercel.md
+    status: success
+    images_saved: 0
+  - url: https://better-auth.com/community
+    route: /community
+    file: community.md
+    status: success
+    images_saved: 0
+images: []

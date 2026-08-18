@@ -1,0 +1,58 @@
+slug: float-health
+name: Float Health
+website: https://floathealth.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://floathealth.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://floathealth.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://floathealth.com/demo
+    route: /demo
+    file: demo.md
+    status: success
+    images_saved: 0
+  - url: https://floathealth.com/nurses
+    route: /nurses
+    file: nurses.md
+    status: success
+    images_saved: 0
+  - url: https://floathealth.com/faq
+    route: /faq
+    file: faq.md
+    status: success
+    images_saved: 0
+  - url: https://floathealth.com/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://floathealth.com/_astro/hero-dashboard.Bo4hyp-B_2hJaaP.webp
+    file: 01_hero-dashboard_Bo4hyp-B_2hJaaP.webp
+  - url: https://floathealth.com/_astro/hero-calendar.IG3urJ36_1d7fw.webp
+    file: 02_hero-calendar_IG3urJ36_1d7fw.webp
+  - url: https://floathealth.com/_astro/float-buoy.DpyfIZET_C2dUo.webp
+    file: 03_float-buoy_DpyfIZET_C2dUo.webp
+  - url: https://floathealth.com/_astro/care-fusion.DRdI79Pi_Z14NxTu.webp
+    file: 04_care-fusion_DRdI79Pi_Z14NxTu.webp
+  - url: https://floathealth.com/_astro/care-fusion.DRdI79Pi_Z14NxTu.webp
+    file: 05_care-fusion_DRdI79Pi_Z14NxTu.webp
+  - url: https://floathealth.com/_astro/cvs.BrFm7sop_ZByLnG.webp
+    file: 06_cvs_BrFm7sop_ZByLnG.webp
+  - url: https://floathealth.com/_astro/cvs.BrFm7sop_ZByLnG.webp
+    file: 07_cvs_BrFm7sop_ZByLnG.webp
+  - url: https://floathealth.com/_astro/biomatrix.213P9He4_2atag3.webp
+    file: 08_biomatrix_213P9He4_2atag3.webp

@@ -1,0 +1,62 @@
+slug: zoko
+name: ZOKO
+website: https://www.zoko.io/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.zoko.io/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.zoko.io/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 8
+  - url: https://www.zoko.io/case-study
+    route: /case-study
+    file: case-study.md
+    status: success
+    images_saved: 0
+  - url: https://www.zoko.io/learning-centre/home
+    route: /learning-centre/home
+    file: learning-centre/home.md
+    status: success
+    images_saved: 0
+  - url: https://www.zoko.io/learning-centre/faq
+    route: /learning-centre/faq
+    file: learning-centre/faq.md
+    status: success
+    images_saved: 0
+  - url: https://www.zoko.io/learning-article/customer-segment
+    route: /learning-article/customer-segment
+    file: learning-article/customer-segment.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/62c7d8a855813a593f39ae0c/69db76d77de437abb9d12ffb_Zoko_Ai_Positive_cropped.svg
+    file: 01_69db76d77de437abb9d12ffb_Zoko_Ai_Pos.svg
+  - url: >-
+      https://cdn.prod.website-files.com/62c7d8a855813a593f39ae0c/69db76853831403ade0e5de2_Zoko_Chat_Positive_cropped.svg
+    file: 02_69db76853831403ade0e5de2_Zoko_Chat_P.svg
+  - url: https://cdn.live.zoko.io/store/customers/c92b5b6c-563a-432a-8c3c-af36debe1165-zo-ko-wp_widget_icon.png
+    file: 03_c92b5b6c-563a-432a-8c3c-af36debe1165.png
+  - url: >-
+      https://cdn.prod.website-files.com/62c7d8a855813a593f39ae0c/69db76d77de437abb9d12ffa_Zoko_Flows_Positive_cropped.svg
+    file: 04_69db76d77de437abb9d12ffa_Zoko_Flows_.svg
+  - url: >-
+      https://cdn.prod.website-files.com/62c7d8a855813a593f39ae0c/62c7d8a855813ad09c39b08b_Horisontal_Digital_black_small_new.webp
+    file: 05_62c7d8a855813ad09c39b08b_Horisontal_.webp
+  - url: >-
+      https://cdn.prod.website-files.com/62c7d8a855813a593f39ae0c/62c7d8a855813ad09c39b08b_Horisontal_Digital_black_small_new.webp
+    file: 06_62c7d8a855813ad09c39b08b_Horisontal_.webp
+  - url: https://cdn.prod.website-files.com/62c7d8a855813a593f39ae0c/69dc883776341911c3fc91d2_Image%20(Sello).svg
+    file: 07_69dc883776341911c3fc91d2_Image_20_Se.svg
+  - url: https://cdn.prod.website-files.com/62c7d8a855813a593f39ae0c/69dc8837207ddce3deda06f1_Image%20(Wismo).svg
+    file: 08_69dc8837207ddce3deda06f1_Image_20_Wi.svg

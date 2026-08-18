@@ -1,0 +1,722 @@
+[
+  {
+    "slug": "central",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "HR, Recruiting & Workforce",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Central handles payroll, benefits, compliance, accounting, and taxes for startups using AI agents and human experts. While it spans multiple back-office functions, HR and payroll is the anchoring workflow and the primary pain point articulated."
+  },
+  {
+    "slug": "centralcoms",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Real Estate, Architecture & Property",
+    "confidence": 0.82,
+    "adjacent": "Vertical Intelligence > Built World > Construction & Field Operations",
+    "rationale": "CentralComs builds AI agents specifically for property managers, tracking maintenance calls, open tickets, and stakeholder communications inside AppFolio, Buildium, and Yardi. The product is deeply embedded in property management workflows and systems."
+  },
+  {
+    "slug": "centralize",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Search, Research & Analytics",
+    "rationale": "Centralize is a relationship intelligence platform that shows sales reps who they know in deals, who is missing, and the fastest path to decision-makers. It is squarely a sales intelligence and deal-execution tool for enterprise revenue teams."
+  },
+  {
+    "slug": "cercli",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "HR, Recruiting & Workforce",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Cercli is an AI-native platform for businesses to hire and manage their workforce, directly targeting HR and recruitment functions."
+  },
+  {
+    "slug": "cerebrium",
+    "l1": "Enabling AI",
+    "l2": "Compute & Silicon",
+    "l3": "Cloud, GPU & Distributed Compute",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Cerebrium is a serverless GPU infrastructure platform for AI applications offering low cold-start times, multiple GPU varieties, batch jobs, and real-time voice workloads — a clear enabling-layer compute provider."
+  },
+  {
+    "slug": "cerenovus",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Retrieval, Memory & Knowledge",
+    "confidence": 0.68,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Search, Research & Analytics",
+    "rationale": "Cerenovus aggregates all company documents into a unified markdown knowledge graph with native AI-agent integration, acting as a retrieval and contextual memory layer for AI systems operating within an organization. Its explicit framing as infrastructure for AI agents reading the graph places it in enabling-layer data infrastructure."
+  },
+  {
+    "slug": "cero",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Cero automates appointment confirmations, cancellations, and scheduling between hospitals and patients in Latin America via WhatsApp, directly addressing patient access and administrative coordination in healthcare."
+  },
+  {
+    "slug": "cerrion",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Manufacturing, Quality & Maintenance",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Cerrion applies video-based computer vision to detect and respond to production line problems in real time using standard CCTV cameras, with a deployed customer example in a Pepsi bottling plant — a canonical manufacturing quality and process monitoring product."
+  },
+  {
+    "slug": "certus-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Restaurants, Hospitality & Travel",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Certus AI is an AI voice agent built specifically for restaurants, handling every inbound call for order-taking, delivery processing, and reservation booking, replacing the restaurant phone line."
+  },
+  {
+    "slug": "chamber",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Inference, Serving & MLOps",
+    "confidence": 0.82,
+    "adjacent": "Enabling AI > Deploy & Control > Evaluation, Observability & FinOps",
+    "rationale": "Chamber is an AIOps agent that puts AI infrastructure on autopilot for ML teams — continuously monitoring, detecting failures, providing root-cause analysis, and optimizing AI workloads across clouds. This is production ML operations tooling sold to ML engineers."
+  },
+  {
+    "slug": "champ",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Champ is an AI SDR (Sales Development Representative) — an outbound sales automation tool, consistent with the Sales & Prospecting segment."
+  },
+  {
+    "slug": "channel3",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Retrieval, Memory & Knowledge",
+    "confidence": 0.65,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Retail & E-commerce Operations",
+    "rationale": "Channel3 is building a product database for developers to power shopping AI experiences and agents with structured product data and affiliate monetization. While the use cases are e-commerce, the primary customer is the developer/builder, placing it in enabling-layer data infrastructure."
+  },
+  {
+    "slug": "chaos-genius",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Chaos Genius is a DataOps observability platform for Snowflake focused on cost reduction and query performance optimization — monitoring and FinOps tooling for data/AI workloads."
+  },
+  {
+    "slug": "char",
+    "l1": "Personal AI",
+    "l2": "Assist & Discover",
+    "l3": "Personal Assistants & Search",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Meetings, Documents & Collaboration",
+    "rationale": "Char is a daily notepad for individuals where typing a checkbox dispatches an agent to research, draft, or schedule on the user's behalf — a personal productivity assistant primarily for individual use."
+  },
+  {
+    "slug": "characterquilt",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.75,
+    "adjacent": "Enabling AI > Build & Orchestrate > Browser & Computer-Use Infrastructure",
+    "rationale": "CharacterQuilt builds computer use agents that deploy enterprise marketing campaigns in tools like Pardot, LinkedIn, and Marketo, eliminating the operational overhead for marketing teams. The primary buyer and business outcome is marketing campaign execution."
+  },
+  {
+    "slug": "chasi",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Logistics, Supply Chain & Fleet",
+    "confidence": 0.62,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Automotive & Mobility Services",
+    "rationale": "Chasi deploys AI agents for equipment dealers to sell, respond to inquiries, and maximize fleet utilization, targeting a specific industrial equipment dealer vertical. The fleet utilization angle and dealer-specific workflows align with Logistics, Supply Chain & Fleet, though the automotive dealer L3 captures the closest archetype."
+  },
+  {
+    "slug": "chatter",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Chatter is described as Postman for LLMs — a platform for testing LLM models, iterating on prompts, running them across model families, and evaluating against test cases. This is squarely LLM evaluation and testing tooling."
+  },
+  {
+    "slug": "chatwoot",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Customer Support & Success",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Chatwoot is an open-source, self-hosted AI customer support platform that unifies email, live chat, social media, and WhatsApp into one place — a direct alternative to Intercom and Zendesk."
+  },
+  {
+    "slug": "checkr",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "HR, Recruiting & Workforce",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Checkr builds people infrastructure for background screening of job seekers, a core component of the recruiting and HR workflow used across industries."
+  },
+  {
+    "slug": "cheers",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Cheers is a full-stack GEO (Generative Engine Optimization) platform for local service businesses, helping them win visibility on AI assistants like ChatGPT through review strategy, citation fixes, and schema markup — a new channel within the marketing and growth function."
+  },
+  {
+    "slug": "cherry-recommends",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Retail & E-commerce Operations",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Revenue > Marketing, Advertising & Growth",
+    "rationale": "Cherry is an AI promotion management platform for online stores that delivers dynamic promotions and improves targeting for new and existing customers — a retail merchandising and promotions tool."
+  },
+  {
+    "slug": "chestnut",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Chestnut is an AI mortgage lender that automates 99% of human mortgage processing work, operating in a heavily regulated lending vertical with specific state licensing requirements."
+  },
+  {
+    "slug": "chima",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Retrieval, Memory & Knowledge",
+    "confidence": 0.68,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Chima provides an interoperable layer that lets large companies customize their generative AI models with existing customer and enterprise data in real time — a context and retrieval customization layer for AI builders."
+  },
+  {
+    "slug": "chiron",
+    "l1": "Personal AI",
+    "l2": "Learn & Advance",
+    "l3": "Learning, Tutoring & Career",
+    "confidence": 0.82,
+    "adjacent": "Vertical Intelligence > Education & Training > Institutional Learning & Teaching",
+    "rationale": "Chiron is an iPad math tutoring app that understands math as it's written, described as Grammarly for algebra, targeting individual learners with personalized 1-on-1 tutoring — a consumer-facing educational product."
+  },
+  {
+    "slug": "chromie",
+    "l1": "Vertical Intelligence",
+    "l2": "Public Sector",
+    "l3": "Government & Public Administration",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Revenue > Sales & Prospecting",
+    "rationale": "Chromie is an intelligent operating system for government contracting, built by former AI engineers and government officials to help companies find, qualify, and win government contracts — deeply tied to the public sector procurement workflow."
+  },
+  {
+    "slug": "chronicle-labs",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.82,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Chronicle Labs provides staging environments for enterprise AI agents by capturing production events and backtesting, enabling safe testing of new agent behaviors without impacting production — an evaluation and testing infrastructure tool for AI teams."
+  },
+  {
+    "slug": "cifrato",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Cifrato is an AI accountant for accounting firms that executes end-to-end accounting workflows via AI agents, covering invoice capture, payment, reconciliation, tax filings, and CFO insights."
+  },
+  {
+    "slug": "cignara",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Customer Support & Success",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Revenue > Sales & Prospecting",
+    "rationale": "Cignara automates the entire revenue cycle including sales and support across voice and chat for Fortune 500 companies, with a stated goal of driving revenue increases. Support automation is the primary hook, though the product spans into sales."
+  },
+  {
+    "slug": "cinder-2",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "AI Security, Safety & Governance",
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Cinder is an infrastructure platform for digital safety and content moderation at scale, helping companies mitigate harm, investigate abuse, and produce trustworthy AI outcomes — an AI safety and governance enabler for platform companies."
+  },
+  {
+    "slug": "circleback",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Meetings, Documents & Collaboration",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Circleback provides AI-powered meeting notes, action items, automations, and search, with CRM update and task creation integrations — a canonical meeting intelligence and collaboration tool."
+  },
+  {
+    "slug": "ciro",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Ciro is an AI agent that finds prospects, researches buying signals, and drafts personalized outreach from Slack — a fully automated SDR and prospecting product."
+  },
+  {
+    "slug": "claim-health",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Claim Health prevents revenue leakage in post-acute care by catching claim denials before they happen and automating revenue cycle operations from referral to cash — a healthcare RCM platform for a specific care segment."
+  },
+  {
+    "slug": "claimglide",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "ClaimGlide automates the entire prior-authorization process end-to-end for private medical practices, a core administrative and revenue cycle function in healthcare."
+  },
+  {
+    "slug": "clara-2",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Clinical Care, Diagnostics & Documentation",
+    "confidence": 0.88,
+    "adjacent": "Personal AI > Health & Wellbeing > Personal Health, Fitness & Wellness",
+    "rationale": "Clara is an AI primary care and longevity practice with deep clinical knowledge that can see medical data and act, functioning as an AI doctor — a clinical care delivery product."
+  },
+  {
+    "slug": "clarion",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Clarion builds an AI communication layer for healthcare clinics that handles scheduling, billing, and prescription refill calls, automating high-volume inbound communication workflows — an administrative automation product for care delivery organizations."
+  },
+  {
+    "slug": "clarm",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.68,
+    "adjacent": "Enabling AI > Deploy & Control > AI Security, Safety & Governance",
+    "rationale": "Clarm lets non-technical operators in regulated industries build fully governed AI agents on their own data without code, with citation, audit logging, and source transparency. It is primarily a no-code agent building platform, with governance as a differentiating feature."
+  },
+  {
+    "slug": "clarum",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Clarum automates diligence, monitoring, and reporting for private market investors (hedge funds, PE) using AI agents that learn each firm's process — deeply embedded in financial industry research and investment workflows."
+  },
+  {
+    "slug": "clau",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Real Estate, Architecture & Property",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Clau is a real estate super app for Mexico combining a marketplace, broker CRM, mortgage brokerage, and the leading residential real estate data layer — entirely focused on the real estate vertical."
+  },
+  {
+    "slug": "clawvisor",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "AI Security, Safety & Governance",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Clawvisor is the authorization layer for AI agents, enforcing scoped permissions so agents can use apps like Gmail and Slack without going rogue or exposing credentials — an agent identity and access control security product."
+  },
+  {
+    "slug": "clayboard",
+    "l1": "Vertical Intelligence",
+    "l2": "Education & Training",
+    "l3": "Institutional Learning & Teaching",
+    "confidence": 0.62,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Meetings, Documents & Collaboration",
+    "rationale": "Clayboard creates active, collaborative learning experiences and is tagged under SaaS/B2B/Productivity and ML. Despite limited description, the learning-focused tagline and education context points to institutional learning tooling, though with lower confidence given sparse information."
+  },
+  {
+    "slug": "clear",
+    "l1": "Personal AI",
+    "l2": "Health & Wellbeing",
+    "l3": "Personal Health, Fitness & Wellness",
+    "confidence": 0.72,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "Clear is a consumer mobile app for tracking skincare routines, products, and selfies with AI recommendations, marketed directly to individual consumers. An underlying data platform for brands is secondary to the consumer-facing product."
+  },
+  {
+    "slug": "clearest-health",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Clearest Health is an AI revenue recovery platform for independent healthcare practices with underpaid out-of-network claims, automating No Surprises Act appeals and dispute support — a healthcare RCM and revenue integrity product."
+  },
+  {
+    "slug": "clearline",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Automotive & Mobility Services",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Clearline is an AI operating system specifically for car dealerships to capture, route, and convert every revenue opportunity without adding headcount — a dealership-specific operations platform."
+  },
+  {
+    "slug": "clearly-ai",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Legal, Compliance & Risk",
+    "confidence": 0.80,
+    "adjacent": "Enabling AI > Deploy & Control > AI Security, Safety & Governance",
+    "rationale": "Clearly AI automates security and privacy reviews, a compliance function that exists across industries. The founders built this from experience at Amazon and Moveworks running security review processes."
+  },
+  {
+    "slug": "click",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Retrieval, Memory & Knowledge",
+    "confidence": 0.68,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Click builds web search and connector services for ChatGPT and Claude, bringing live external context from professional platforms, financial markets, and travel sources into AI conversations — a retrieval and data connection layer for AI agents."
+  },
+  {
+    "slug": "clicks-health",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Clicks Health builds AI agents that automate back-office RCM operations for healthcare providers, working across EHRs, payer portals, and legacy systems to handle exceptions and escalate when needed — a healthcare administrative automation product."
+  },
+  {
+    "slug": "clidey",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Search, Research & Analytics",
+    "confidence": 0.70,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Clidey (WhoDB) is a platform for modeling organizations and running decisions on top of their data, letting teams define entities, relationships, and rules for real-time decision intelligence — a data-driven decision-support and analytics tool."
+  },
+  {
+    "slug": "clipdrop",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Content, Design & Media Production",
+    "confidence": 0.70,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Retail & E-commerce Operations",
+    "rationale": "ClipDrop turns regular mobile photos into professional product visuals for e-commerce sellers on platforms like Poshmark, Etsy, and eBay. While targeting a specific use case, the tool functions as a creative/design production tool for business sellers."
+  },
+  {
+    "slug": "clodo",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Business Operations > HR, Recruiting & Workforce",
+    "rationale": "CLODO is a people discovery platform used in GTM, recruiting, marketing, and ops across industries. GTM and sales prospecting appears to be the primary use case cited first, though it also serves recruiting teams."
+  },
+  {
+    "slug": "closera",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Retail & E-commerce Operations",
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Closera is an AI Shopping Agent for e-commerce stores, categorized under Commerce & Marketplaces, enabling retailers to automate the shopping experience for their customers."
+  },
+  {
+    "slug": "closure",
+    "l1": "Vertical Intelligence",
+    "l2": "Public Sector",
+    "l3": "Defense, Aerospace & Public Safety",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Closure builds AI agents for law enforcement to turn evidence overload into closed cases, specifically targeting police and public safety organizations — a defense and public safety vertical product."
+  },
+  {
+    "slug": "cloud-humans",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Customer Support & Success",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Cloud Humans offers an AI customer support bot (ClaudIA) for startups that automates 55-90% of customer support tickets with zero technical effort — a clear customer support automation product."
+  },
+  {
+    "slug": "cloudcruise",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Browser & Computer-Use Infrastructure",
+    "confidence": 0.68,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Administration, RCM & Patient Access",
+    "rationale": "CloudCruise is a developer platform for building fast and reliable browser agents, with a current focus on healthcare payer portal and EHR browser automations on managed infrastructure. The developer platform framing places it in browser/computer-use infrastructure, though its healthcare specialization is prominent."
+  },
+  {
+    "slug": "cloudglue",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Retrieval, Memory & Knowledge",
+    "confidence": 0.70,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Cloudglue is the video context layer for AI, providing a developer API to make it easy for AI to understand and retrieve context from video content — an enabling-layer data and context infrastructure product."
+  },
+  {
+    "slug": "clueso",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Content, Design & Media Production",
+    "confidence": 0.78,
+    "adjacent": "Vertical Intelligence > Education & Training > Workforce & Skills Training",
+    "rationale": "Clueso transforms screen recordings into studio-quality instructional videos and documentation for customer onboarding and employee training. It is a content production tool for business teams, primarily creating training and educational media."
+  },
+  {
+    "slug": "co-dev",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Software Engineering & IT > Coding, Build & Documentation",
+    "rationale": "co.dev is an AI-powered platform that creates scalable full-stack apps from natural language with full code ownership, bypassing no-code tool limitations — an AI app builder for developers and non-developers alike."
+  },
+  {
+    "slug": "coasty",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Browser & Computer-Use Infrastructure",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Coasty is a computer use agent that operates inside existing software (web apps, old desktop tools, legacy systems), handling real workflows reliably with self-correction — a computer-use infrastructure product for automation builders."
+  },
+  {
+    "slug": "cobbery",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Legal, Compliance & Risk",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Cobbery deploys AI agents on litigation matters to give litigation teams superpowers, born out of 9-figure litigation experience — a legal AI product focused on litigation workflows."
+  },
+  {
+    "slug": "codag",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.68,
+    "adjacent": "Enabling AI > Deploy & Control > Inference, Serving & MLOps",
+    "rationale": "Codag provides log compression for AI agents — a developer tools product that manages log data cost and storage for agentic systems, fitting within observability and operational cost management for AI."
+  },
+  {
+    "slug": "code-four",
+    "l1": "Vertical Intelligence",
+    "l2": "Public Sector",
+    "l3": "Defense, Aerospace & Public Safety",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Code Four modernizes police workflow through AI-driven automation of body camera transcription, integrating with record management systems and digital evidence systems — a public safety and law enforcement operations product."
+  },
+  {
+    "slug": "codeant-ai",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Testing, Quality & App Security",
+    "confidence": 0.82,
+    "adjacent": "Enabling AI > Deploy & Control > AI Security, Safety & Governance",
+    "rationale": "CodeAnt AI is a continuous offensive and defensive security platform that attacks systems like a real adversary and then helps build targeted defenses — an autonomous security testing and application security product."
+  },
+  {
+    "slug": "codeball",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Testing, Quality & App Security",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Codeball is an AI-powered code review tool that finds bugs in pull requests, trained on millions of code contributions to recognize risky changes — a code quality and testing automation product."
+  },
+  {
+    "slug": "codec",
+    "l1": "Personal AI",
+    "l2": "Create & Produce",
+    "l3": "Personal Creation & Productivity",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Codec turns everyday smartphone videos into movies, positioning itself as a pocket production team for individuals — a consumer creative tool for personal video creation."
+  },
+  {
+    "slug": "codecanary",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Testing, Quality & App Security",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "CodeCanary explores products like a user to find bugs, mistakes, and UX issues, then creates PRs with fixes — an AI-powered automated QA and bug detection product."
+  },
+  {
+    "slug": "codeparrot-ai",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "CodeParrot AI is a developer-first design-to-code tool that converts Figma files and screenshots into production-ready code using AI, accelerating UI development."
+  },
+  {
+    "slug": "codes-health",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Business Operations > Legal, Compliance & Risk",
+    "rationale": "Codes Health automates medical record retrieval by compiling and analyzing documents from EHRs, providers, and faxes for law firms and healthcare providers. The primary domain is healthcare records management, with law firm as an important secondary buyer."
+  },
+  {
+    "slug": "codestory",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "CodeStory builds Aide, an AI-native privacy-first IDE built on VSCode for engineers to problem-solve with agents — a direct coding and development environment product."
+  },
+  {
+    "slug": "codeviz",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "CodeViz creates interactive codebase maps to help engineers quickly understand and navigate code, addressing the 75% of development time spent reading code — a code understanding and documentation tool."
+  },
+  {
+    "slug": "codewisp",
+    "l1": "Personal AI",
+    "l2": "Create & Produce",
+    "l3": "Personal Creation & Productivity",
+    "confidence": 0.65,
+    "adjacent": "Personal AI > Play & Experience > Games & Entertainment",
+    "rationale": "CodeWisp lets anyone build and publish web games using plain-English prompts, making game creation accessible without technical skills. The primary value is consumer-facing creative expression, though the output (games) places it close to the Play & Experience segment."
+  },
+  {
+    "slug": "codingal",
+    "l1": "Vertical Intelligence",
+    "l2": "Education & Training",
+    "l3": "Institutional Learning & Teaching",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Codingal is a global leader in online AI and coding education for kids and teens (Grades 1-12), operating as an after-school program with a mission to democratize K-12 computer science education — an institutional and supplemental education product."
+  },
+  {
+    "slug": "codyco",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Restaurants, Hospitality & Travel",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Codyco is an AI reservation team for hotel groups that answers missed calls and takes bookings directly into the PMS — a hospitality-specific revenue and operations product."
+  },
+  {
+    "slug": "coffeeai",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "CoffeeAI generates hyper-personalized outbound email and LinkedIn messages at scale, researching prospects to create targeted outreach — a sales prospecting and outbound automation tool."
+  },
+  {
+    "slug": "cofia",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "General Workflow & Back Office",
+    "confidence": 0.78,
+    "adjacent": null,
+    "rationale": "Cofia learns how teams run internal operations and automatically implements the highest-ROI workflow automations — a cross-functional workflow automation product that does not fit a single business function."
+  },
+  {
+    "slug": "cognitio-labs",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Agriculture & Food Systems",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Cognitio Labs automates document-intensive back-office workflows for food product quality compliance teams, handling Certificates of Analysis, supplier audits, and ERP integration — specifically targeting mission-critical food manufacturers."
+  },
+  {
+    "slug": "cognition-ip",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Legal, Compliance & Risk",
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Cognition IP is a tech-powered IP law firm offering flat-fee patent and trademark counsel with AI-assisted filing and portfolio management — a legal services product in the IP domain."
+  },
+  {
+    "slug": "cogram",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Construction & Field Operations",
+    "confidence": 0.82,
+    "adjacent": "Vertical Intelligence > Built World > Real Estate, Architecture & Property",
+    "rationale": "Cogram is the AI platform for architects, builders, and engineers, replacing decades-old software with AI-native tools for delivering construction and engineering projects — targeting the built world professional workflow."
+  },
+  {
+    "slug": "cohere",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Customer Support & Success",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Cohere resolves 40-70% of support requests using AI across all channels within days — a customer support automation platform."
+  },
+  {
+    "slug": "cohesion",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Cohesion builds AI agents for hedge funds that autonomously track earnings and non-traditional datasets like podcasts and Twitter to surface investing signals — a financial research automation product for institutional investors."
+  },
+  {
+    "slug": "cohesive",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Cohesive is an agentic CRM for blue-collar service businesses that fully automates sales and marketing outreach to local businesses and property owners. While targeting a niche (blue-collar services), the core function — automated sales prospecting and outreach — is a horizontal sales capability."
+  },
+  {
+    "slug": "coil-inc",
+    "l1": "Vertical Intelligence",
+    "l2": "Media & Entertainment",
+    "l3": "Media, Creator & Entertainment Operations",
+    "confidence": 0.52,
+    "adjacent": "Personal AI > Play & Experience > Games & Entertainment",
+    "rationale": "Coil Inc. has minimal information — tagline is just 'ai' with no description — but YC industry tags indicate Gaming, Media, and AI with a secondary of Media & Entertainment. Assigned to the closest segment based on those signals with low confidence."
+  }
+]

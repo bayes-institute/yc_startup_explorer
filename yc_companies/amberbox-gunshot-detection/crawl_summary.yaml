@@ -1,0 +1,23 @@
+slug: amberbox-gunshot-detection
+name: AmberBox Gunshot Detection
+website: https://amberbox.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 0
+images_downloaded: 3
+skipped: null
+error: null
+pages:
+  - url: https://amberbox.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 3
+images:
+  - url: https://amberbox.com/images/home/notification.gif
+    file: 01_notification.gif
+  - url: https://amberbox.com/images/home/clock.gif
+    file: 02_clock.gif
+  - url: https://amberbox.com/images/home/demo.gif
+    file: 03_demo.gif

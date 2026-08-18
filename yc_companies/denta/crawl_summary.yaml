@@ -1,0 +1,31 @@
+slug: denta
+name: Denta
+website: https://trydenta.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 3
+pages_failed: 0
+images_downloaded: 2
+skipped: null
+error: null
+pages:
+  - url: https://trydenta.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://www.trydenta.com/work-with-us
+    route: /work-with-us
+    file: work-with-us.md
+    status: success
+    images_saved: 0
+  - url: https://www.trydenta.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+images:
+  - url: https://www.trydenta.com/brand/logo-horizontal-home.png
+    file: 01_logo-horizontal-home.png
+  - url: https://www.trydenta.com/brand/logo-horizontal-home.png
+    file: 02_logo-horizontal-home.png

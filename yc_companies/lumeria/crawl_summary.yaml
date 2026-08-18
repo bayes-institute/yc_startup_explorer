@@ -1,0 +1,58 @@
+slug: lumeria
+name: Lumeria
+website: https://lumeria.skin
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://lumeria.skin
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://lumeria.skin/how-it-works
+    route: /how-it-works
+    file: how-it-works.md
+    status: success
+    images_saved: 0
+  - url: https://lumeria.skin/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://lumeria.skin/faq
+    route: /faq
+    file: faq.md
+    status: success
+    images_saved: 0
+  - url: https://lumeria.skin/why-we-are-building-lumeria
+    route: /why-we-are-building-lumeria
+    file: why-we-are-building-lumeria.md
+    status: success
+    images_saved: 0
+  - url: https://lumeria.skin/buy
+    route: /buy
+    file: buy.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://lumeria.skin/logos/uc-berkeley.png
+    file: 01_uc-berkeley.png
+  - url: https://lumeria.skin/logos/uc-berkeley.png
+    file: 02_uc-berkeley.png
+  - url: https://lumeria.skin/hero/banner-poster.jpg
+    file: 03_banner-poster.jpg
+  - url: https://lumeria.skin/product/onyxblack.png
+    file: 04_onyxblack.png
+  - url: https://lumeria.skin/editorial/at-home-mobile-750.webp
+    file: 05_at-home-mobile-750.webp
+  - url: https://lumeria.skin/wavelengths/uv-visible.webp
+    file: 06_uv-visible.webp
+  - url: https://lumeria.skin/wavelengths/mole-nonpolarized.webp
+    file: 07_mole-nonpolarized.webp
+  - url: https://lumeria.skin/wavelengths/mole-polarized.webp
+    file: 08_mole-polarized.webp

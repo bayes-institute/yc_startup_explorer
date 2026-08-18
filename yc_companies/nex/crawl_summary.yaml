@@ -1,0 +1,42 @@
+slug: nex
+name: Nex
+website: https://nex.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://nex.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://nex.ai/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://nex.ai/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://nex.ai/blog/why-openclaw-cannot-be-your-work-ai
+    route: /blog/why-openclaw-cannot-be-your-work-ai
+    file: blog/why-openclaw-cannot-be-your-work-ai.md
+    status: success
+    images_saved: 0
+  - url: https://app.nex.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://nex.ai/blog/vibe-code-your-own-crm
+    route: /blog/vibe-code-your-own-crm
+    file: blog/vibe-code-your-own-crm.md
+    status: success
+    images_saved: 0
+images: []

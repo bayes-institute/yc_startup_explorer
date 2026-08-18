@@ -1,0 +1,45 @@
+slug: gosats
+name: GoSats
+website: https://gosats.io
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 2
+pages_failed: 0
+images_downloaded: 8
+error: null
+pages:
+  - url: https://gosats.io
+    route: /
+    file: index.md
+    status: success
+    images: 8
+  - url: https://gosats.io/card
+    route: /card
+    file: card.md
+    status: success
+    images: 0
+images:
+  - url: https://gosats.io/static/media/google-play-button.759fd8cde49f0292780f.png
+    file: 01_google-play-button_759fd8cde49f0292780f.png
+    alt: Google play
+  - url: https://gosats.io/static/media/app-store-button.01222db84bcda9c68507.png
+    file: 02_app-store-button_01222db84bcda9c68507.png
+    alt: App Store
+  - url: https://gosats.io/static/media/topBrandsPhone.592ee86bcc08e46c2d3d.png
+    file: 03_topBrandsPhone_592ee86bcc08e46c2d3d.png
+    alt: Shop and Earn
+  - url: https://assets.gosats.io/merchant/logo/png/web/myntra.png
+    file: 04_myntra.png
+    alt: images
+  - url: https://assets.gosats.io/merchant/logo/png/web/bigbasket.png
+    file: 05_bigbasket.png
+    alt: images
+  - url: https://assets.gosats.io/merchant/logo/png/web/prime.png
+    file: 06_prime.png
+    alt: images
+  - url: https://assets.gosats.io/merchant/logo/png/web/nykaa.png
+    file: 07_nykaa.png
+    alt: images
+  - url: https://assets.gosats.io/merchant/logo/png/web/book_my_show.png
+    file: 08_book_my_show.png
+    alt: images

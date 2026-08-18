@@ -1,0 +1,23 @@
+slug: soteris
+name: Soteris
+website: http://www.soteris.co
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 0
+images_downloaded: 3
+skipped: null
+error: null
+pages:
+  - url: http://www.soteris.co
+    route: /
+    file: index.md
+    status: success
+    images_saved: 3
+images:
+  - url: https://soteris.ai/assets/logo-horizontal.png
+    file: 01_logo-horizontal.png
+  - url: https://soteris.ai/assets/mark.png
+    file: 02_mark.png
+  - url: https://soteris.ai/assets/mark.png
+    file: 03_mark.png

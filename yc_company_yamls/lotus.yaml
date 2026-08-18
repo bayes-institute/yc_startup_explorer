@@ -1,0 +1,56 @@
+slug: lotus
+name: Lotus
+url: https://www.ycombinator.com/companies/lotus
+tagline: Open-Core Pricing and Billing Engine
+description: "Lotus is an open-core pricing and billing engine. We enable API companies to automate their custom usage-based pricing for any metric. Rather than guess on how to charge their customers, Lotus provides companies with powerful new tools from metering to invoicing to testing new pricing.\r\n\r\nOur self-hosted software is free on GitHub, and we offer a paid cloud version and enterprise tier for support."
+batch: S22
+batch_name: Summer 2022
+status: Inactive
+year_founded: 2022
+team_size: 2
+location: New York City, NY
+city: New York City
+country: US
+industries:
+  - Fintech
+  - SaaS
+  - Open Source
+  - Enterprise
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: APIs, Integration & Communication Infrastructure
+    confidence: 0.68
+    adjacent: Business Operations & Productivity Software > Finance, Accounting & Procurement Software
+    rationale: Lotus is an open-core usage-based pricing and billing engine enabling API companies to automate custom pricing logic. As billing infrastructure embedded in developer products, it fits APIs & Integration; however its invoicing and pricing management functions overlap with finance software.
+tags: null
+links:
+  website: http://uselotus.io
+  linkedin: https://www.linkedin.com/company/uselotusio
+  twitter: https://twitter.com/uselotusio
+  facebook: null
+  crunchbase: null
+  github: https://github.com/uselotus/
+founders:
+  - name: Mikael Nida
+    role: Founder
+    bio: Mikael graduated from MIT with two degrees in Computer Science and Physics, and has worked at a range of companies from D.E. Shaw to Lyft.
+    twitter: https://twitter.com/mikaelnida
+    linkedin: https://www.linkedin.com/in/mikaelnida/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/fb39fbdea6b8cdea0467ccd6019ef6be9eaf83e8.jpg
+  - name: Diego Escobedo
+    role: Founder
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/diegoesc
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5bb7700b6f866388fbbb7266751d08389d778fc2.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 27251
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/2939eceea0905b3a2c3c34f9f16476bbc6c94309.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

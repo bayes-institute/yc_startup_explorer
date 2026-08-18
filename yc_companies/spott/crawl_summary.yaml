@@ -1,0 +1,62 @@
+slug: spott
+name: Spott
+website: https://spott.io
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://spott.io
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://spott.io/resources/alexander-lyons-solutions-case-study
+    route: /resources/alexander-lyons-solutions-case-study
+    file: resources/alexander-lyons-solutions-case-study.md
+    status: success
+    images_saved: 0
+  - url: https://spott.io/product/ats-crm-core
+    route: /product/ats-crm-core
+    file: product/ats-crm-core.md
+    status: success
+    images_saved: 0
+  - url: https://spott.io/product/candidate-engagement
+    route: /product/candidate-engagement
+    file: product/candidate-engagement.md
+    status: success
+    images_saved: 0
+  - url: https://spott.io/product/business-development
+    route: /product/business-development
+    file: product/business-development.md
+    status: success
+    images_saved: 0
+  - url: https://spott.io/product/analytics-reporting
+    route: /product/analytics-reporting
+    file: product/analytics-reporting.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://cdn.prod.website-files.com/694a5e96fef63ffe869954d3/6a0ed04315b192258cc31b87_savanamckellar-square-noback.webp
+    file: 01_6a0ed04315b192258cc31b87_savanamckel.webp
+  - url: >-
+      https://cdn.prod.website-files.com/694a5e96fef63ffe869954d3/6a0ed03bed84eb1f2a3447e2_markmaynard-square-noback.webp
+    file: 02_6a0ed03bed84eb1f2a3447e2_markmaynard.webp
+  - url: >-
+      https://cdn.prod.website-files.com/694a5e96fef63ffe869954d3/6a0ed02c942830a4f40bcde7_kristofstevens-square-noback.webp
+    file: 03_6a0ed02c942830a4f40bcde7_kristofstev.webp
+  - url: >-
+      https://cdn.prod.website-files.com/694a5e96fef63ffe869954d3/6a0ed020223b81fffe77e351_guillaumelepercq-peterhenry-square-noback.webp
+    file: 04_6a0ed020223b81fffe77e351_guillaumele.webp
+  - url: https://cdn.prod.website-files.com/694a5e96fef63ffe869954d3/6a0ed014cd6e7c2c38e3b610_peterhenry-square-noback.webp
+    file: 05_6a0ed014cd6e7c2c38e3b610_peterhenry-.webp
+  - url: https://cdn.prod.website-files.com/694a5e96fef63ffe869954bd/69b15a5ded4a701ac8e95992_Visual.jpg
+    file: 06_69b15a5ded4a701ac8e95992_Visual.jpg
+  - url: https://cdn.prod.website-files.com/694a5e96fef63ffe869954bd/69b15a7df99990b4e9755d83_Visual%20(2).jpg
+    file: 07_69b15a7df99990b4e9755d83_Visual_20_2.jpg
+  - url: https://spott-media.b-cdn.net/competitor-overview/headshots/sarah.png
+    file: 08_sarah.png

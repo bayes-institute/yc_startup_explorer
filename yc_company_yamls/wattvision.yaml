@@ -1,0 +1,47 @@
+slug: wattvision
+name: Wattvision
+url: https://www.ycombinator.com/companies/wattvision
+tagline: Sensors and software for energy tracking. Like 'fitbit' for your…
+description: 'Wattvision offers a simple idea: Monitor your energy consumption in realtime from the web. We started by selling the complete sensor and software solution, and now we are focusing on developing software that works with our hardware partners.'
+batch: W09
+batch_name: Winter 2009
+status: Inactive
+year_founded: 2009
+team_size: null
+location: Princeton, NJ
+city: Princeton
+country: US
+industries:
+  - Sustainability
+market_industries:
+  primary: Energy & Climate
+  secondary: null
+  segment:
+    l1: Grid Intelligence & Energy Systems
+    l2: Energy Data APIs & Infrastructure
+    confidence: 0.8
+    adjacent: Grid Intelligence & Energy Systems > Grid Monitoring & Smart Metering
+    rationale: Real-time energy consumption monitoring hardware and software. Fits data infrastructure; plausible secondary in smart metering.
+tags: null
+links:
+  website: http://www.wattvision.com
+  linkedin: https://www.linkedin.com/company/wattvision
+  twitter: http://www.twitter.com/wattvision
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/wattvision
+  github: null
+founders:
+  - name: Savraj Singh
+    role: Founder
+    bio: 'YC S''07 and W''09.  Currently working at a startup: bubblegoods.com.'
+    twitter: https://twitter.com/savraj
+    linkedin: http://linkedin.com/in/savraj
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/b69cfc0125b0cf41d21ade142f13315e420becf5.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 268
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/2a004a5ad1f98a7b8df8b18dc5438fe0e6b22acd.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

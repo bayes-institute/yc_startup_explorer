@@ -1,0 +1,66 @@
+slug: play-health
+name: Play Health
+website: http://playhealth.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://playhealth.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: http://playhealth.com/how-it-works
+    route: /how-it-works
+    file: how-it-works.md
+    status: success
+    images_saved: 0
+  - url: http://playhealth.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: http://playhealth.com/cart
+    route: /cart
+    file: cart.md
+    status: success
+    images_saved: 0
+  - url: http://playhealth.com/for-providers
+    route: /for-providers
+    file: for-providers.md
+    status: success
+    images_saved: 0
+  - url: http://playhealth.com/patients
+    route: /patients
+    file: patients.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://images.squarespace-cdn.com/content/v1/68561a4b759dde7c52cf4f69/683f4a61-2155-4456-b7c4-5dd21d51b13e/PlayHealth_R4v1+copy.png
+    file: 01_PlayHealth_R4v1_copy.png
+  - url: >-
+      https://images.squarespace-cdn.com/content/v1/68561a4b759dde7c52cf4f69/7ee0f1f6-57c7-44be-baf0-ffaa8c31f2f4/Untitled+design+%2815%29.png
+    file: 02_Untitled_design__2815_29.png
+  - url: >-
+      https://images.squarespace-cdn.com/content/v1/68561a4b759dde7c52cf4f69/fc2ebc74-e998-4a21-b7e9-7a276c04f8f8/home+page_image_1.jpg
+    file: 03_home_page_image_1.jpg
+  - url: >-
+      https://images.squarespace-cdn.com/content/v1/68561a4b759dde7c52cf4f69/200bfaac-a180-437a-be61-a4a87adf34db/MASTER_dashboard+mockups+%2846%29.png
+    file: 04_MASTER_dashboard_mockups__2846_29.png
+  - url: >-
+      https://images.squarespace-cdn.com/content/v1/68561a4b759dde7c52cf4f69/8251a854-dac7-4428-8cfe-876df5917243/brown+hair+woman+holding+phone+smiling+%284%29.jpeg
+    file: 05_brown_hair_woman_holding_phone_smili.jpeg
+  - url: >-
+      https://images.squarespace-cdn.com/content/v1/68561a4b759dde7c52cf4f69/873ad10c-bc86-4682-aaef-a34cbbc8d351/Home+Dashboard+Mock+Up+%2821%29.png
+    file: 06_Home_Dashboard_Mock_Up__2821_29.png
+  - url: >-
+      https://images.squarespace-cdn.com/content/v1/68561a4b759dde7c52cf4f69/df96e78c-59aa-4781-80ad-b6edb20c8105/1736872997835.jpg
+    file: 07_1736872997835.jpg
+  - url: >-
+      https://images.squarespace-cdn.com/content/v1/68561a4b759dde7c52cf4f69/1776c944-7282-44e2-b01a-dd7e965c8a83/1778018396698.png
+    file: 08_1778018396698.png

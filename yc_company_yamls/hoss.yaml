@@ -1,0 +1,67 @@
+slug: hoss
+name: Hoss
+url: https://www.ycombinator.com/companies/hoss
+tagline: The developer experience platform
+description: Hoss is a developer experience platform that gives teams the essential tools they need to deliver a world-class customer experience. API-driven companies like Xendit, AssemblyAI, and Zentail trust Hoss to help them better acquire, understand, and support their customers. With Hoss, teams can offer superior documentation and developer content, gain deep visibility into how customers are using their API, monitoring third-party APIs, and provide robust and customizable developer dashboards. Hoss is backed by top investors like Y Combinator, Liquid2, FundersClub, and Soma Capital.
+batch: W20
+batch_name: Winter 2020
+status: Acquired
+year_founded: 2019
+team_size: 3
+location: Austin, TX
+city: Austin
+country: US
+industries:
+  - Developer Tools
+  - SaaS
+  - B2B
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: APIs, Integration & Communication Infrastructure
+    confidence: 0.72
+    adjacent: Developer Platform & Infrastructure > Build, Test & Developer Experience
+    rationale: Hoss is a developer experience platform specifically for API-driven companies, providing documentation portals, API usage analytics, third-party API monitoring, and developer dashboards—tooling that wraps and manages API developer experiences. The API-centric nature places it in APIs, Integration & Communication Infrastructure.
+tags: null
+links:
+  website: https://hoss.com
+  linkedin: https://www.linkedin.com/company/hossapp/
+  twitter: https://twitter.com/hossapp
+  facebook: https://facebook.com/hossapp
+  crunchbase: null
+  github: null
+founders:
+  - name: Cameron Cooper
+    role: Founder
+    bio: Founder of Bouncer AI, Inc.
+    twitter: null
+    linkedin: https://linkedin.com/in/cameroncooper
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6f0a3ded18872a7a0c18e7ff6be0f94ac0bb9366.jpg
+  - name: Trung Vu
+    role: Founder
+    bio: |-
+      I'm the founder and CEO of Revve AI. We help companies turn every conversation into leads and revenue no matter where it happens
+
+      Our AI agents listens, engages, and converts customer interactions across all channels - social media, messaging, text, and phone.
+    twitter: null
+    linkedin: https://linkedin.com/in/thetrungvu
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2350a029271d2d56295c22b385190a4247492a66.jpg
+  - name: Matt Hawkins
+    role: Founder
+    bio: null
+    twitter: https://www.twitter.com/mhawk
+    linkedin: https://linkedin.com/in/matthawkins
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2b831d53e94aac337421bc661e4922e94c4f9984.jpg
+news:
+  - title: Niantic acquires Hoss to improve the Lightship developer experience | VentureBeat
+    url: https://venturebeat.com/games/niantic-acquires-hoss-to-improve-the-lightship-developer-experience/
+    date: Oct 05, 2021
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 13095
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/7d30265114aa37a7614a3decc8911468482645ff.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

@@ -1,0 +1,42 @@
+slug: spade
+name: Spade
+website: https://www.spade.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.spade.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.spade.com/use-case/risk-authorization/
+    route: /use-case/risk-authorization/
+    file: use-case/risk-authorization.md
+    status: success
+    images_saved: 0
+  - url: https://www.spade.com/use-case/rewards-and-attribution/
+    route: /use-case/rewards-and-attribution/
+    file: use-case/rewards-and-attribution.md
+    status: success
+    images_saved: 0
+  - url: https://www.spade.com/use-case/analytics-and-ai/
+    route: /use-case/analytics-and-ai/
+    file: use-case/analytics-and-ai.md
+    status: success
+    images_saved: 0
+  - url: https://www.spade.com/use-case/user-experience/
+    route: /use-case/user-experience/
+    file: use-case/user-experience.md
+    status: success
+    images_saved: 0
+  - url: https://www.spade.com/customers/
+    route: /customers/
+    file: customers.md
+    status: success
+    images_saved: 0
+images: []

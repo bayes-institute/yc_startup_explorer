@@ -1,0 +1,58 @@
+slug: menza
+name: Menza
+website: https://menza.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://menza.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://menza.ai/case-studies
+    route: /case-studies
+    file: case-studies.md
+    status: success
+    images_saved: 0
+  - url: https://menza.ai/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://menza.ai/case-studies/evolve-beauty-ai-agent
+    route: /case-studies/evolve-beauty-ai-agent
+    file: case-studies/evolve-beauty-ai-agent.md
+    status: success
+    images_saved: 0
+  - url: https://menza.ai/case-studies/evolve-beauty-ga4
+    route: /case-studies/evolve-beauty-ga4
+    file: case-studies/evolve-beauty-ga4.md
+    status: success
+    images_saved: 0
+  - url: https://menza.ai/case-studies/evolve-beauty-inventory
+    route: /case-studies/evolve-beauty-inventory
+    file: case-studies/evolve-beauty-inventory.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://menza.ai/_astro/humble-crumble.Co_ENWPQ.png
+    file: 01_humble-crumble_Co_ENWPQ.png
+  - url: https://menza.ai/_astro/humble-crumble.Co_ENWPQ.png
+    file: 02_humble-crumble_Co_ENWPQ.png
+  - url: https://menza.ai/sources/logos/yotpo.svg
+    file: 03_yotpo.svg
+  - url: https://menza.ai/sources/logos/yotpo.svg
+    file: 04_yotpo.svg
+  - url: https://menza.ai/_astro/hero-people.CfZcU0-p.png
+    file: 05_hero-people_CfZcU0-p.png
+  - url: https://menza.ai/_astro/good-fluff.Dx-jPGqO.webp
+    file: 06_good-fluff_Dx-jPGqO.webp
+  - url: https://menza.ai/_astro/good-fluff.Dx-jPGqO.webp
+    file: 07_good-fluff_Dx-jPGqO.webp
+  - url: https://menza.ai/_astro/evolve-beauty2.LIXK2p1P.webp
+    file: 08_evolve-beauty2_LIXK2p1P.webp

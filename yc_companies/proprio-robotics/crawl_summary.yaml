@@ -1,0 +1,25 @@
+slug: proprio-robotics
+name: Proprio Robotics
+website: https://www.propriorobotics.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 0
+images_downloaded: 4
+skipped: null
+error: null
+pages:
+  - url: https://www.propriorobotics.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 4
+images:
+  - url: https://www.propriorobotics.com/logo-bair.png
+    file: 01_logo-bair.png
+  - url: https://www.propriorobotics.com/logo-harvard.svg
+    file: 02_logo-harvard.svg
+  - url: https://www.propriorobotics.com/logo-yc.svg
+    file: 03_logo-yc.svg
+  - url: https://www.propriorobotics.com/logo-nvidia-inception.svg
+    file: 04_logo-nvidia-inception.svg

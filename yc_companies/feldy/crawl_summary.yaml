@@ -1,0 +1,42 @@
+slug: feldy
+name: Feldy
+website: https://www.feldy.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.feldy.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://feldy.ai/prcing/ai-platform-pricing
+    route: /prcing/ai-platform-pricing
+    file: prcing/ai-platform-pricing.md
+    status: success
+    images_saved: 0
+  - url: https://feldy.ai/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://feldy.ai/products/measurements
+    route: /products/measurements
+    file: products/measurements.md
+    status: success
+    images_saved: 0
+  - url: https://feldy.ai/products/feldy-field-app
+    route: /products/feldy-field-app
+    file: products/feldy-field-app.md
+    status: success
+    images_saved: 0
+  - url: https://feldy.ai/products/ai-estimator
+    route: /products/ai-estimator
+    file: products/ai-estimator.md
+    status: success
+    images_saved: 0
+images: []

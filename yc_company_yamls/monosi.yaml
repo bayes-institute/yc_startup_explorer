@@ -1,0 +1,56 @@
+slug: monosi
+name: Monosi
+url: https://www.ycombinator.com/companies/monosi
+tagline: Open Source Data Observability
+description: Monosi is an extensible data observability platform that ensures teams achieve data reliability.
+batch: S20
+batch_name: Summer 2020
+status: Inactive
+year_founded: 2020
+team_size: 2
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Developer Tools
+  - B2B
+  - Open Source
+  - Data Engineering
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Data Analytics & Intelligence Software
+    l2: Data Quality, Governance & Pipeline Operations
+    confidence: 0.9
+    adjacent: Developer Platform & Infrastructure > Observability, Reliability & DevOps Operations
+    rationale: Monosi is an open-source data observability platform ensuring data reliability — a direct competitor to Metaplane and Monte Carlo in the data quality/governance segment. The buyer is a data engineering team.
+tags: null
+links:
+  website: https://monosi.dev
+  linkedin: https://www.linkedin.com/company/monosi
+  twitter: https://twitter.com/monosidev
+  facebook: https://facebook.com/monosidev
+  crunchbase: null
+  github: null
+founders:
+  - name: Kevin Unkrich
+    role: Founder
+    bio: Hacker & Minimalist
+    twitter: https://twitter.com/kevinunkrich
+    linkedin: https://linkedin.com/in/unkrich5
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/3ee3302980deb0ef095291b7ae7c1ee267455dd4.jpg
+  - name: Ivan Porollo
+    role: Founder
+    bio: SWE & founder
+    twitter: https://twitter.com/iporollo
+    linkedin: https://linkedin.com/in/iporollo
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/8f58a73fbb922c24c83f0a4aa7158541e653b7b4.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 21858
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/a79a7e737458c49c901b1062ceb420254ed8ac77.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

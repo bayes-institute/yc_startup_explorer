@@ -1,0 +1,46 @@
+slug: precious
+name: Precious
+website: https://preciousapp.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 3
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://preciousapp.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://start.preciousapp.com/
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://start.preciousapp.com/"
+  - url: https://www.preciousapp.com/#
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.preciousapp.com/blue
+    route: /blue
+    file: blue.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/5ca68c330adf05ae69e991bc/5ca68c330adf054e4ee991ef_Time-Lapse-Video-thumb.jpg
+    file: 01_5ca68c330adf054e4ee991ef_Time-Lapse-.jpg
+  - url: https://cdn.prod.website-files.com/5ca68c330adf05ae69e991bc/5ca68c330adf05ebcbe991f0_play-button.svg
+    file: 02_5ca68c330adf05ebcbe991f0_play-button.svg
+  - url: https://cdn.prod.website-files.com/5ca68c330adf05ae69e991bc/5ca68c330adf05720ce991df_5%20star.svg
+    file: 03_5ca68c330adf05720ce991df_5_20star.svg
+  - url: https://cdn.prod.website-files.com/5ca68c330adf05ae69e991bc/5ca68c330adf05720ce991df_5%20star.svg
+    file: 04_5ca68c330adf05720ce991df_5_20star.svg
+  - url: https://cdn.prod.website-files.com/5ca68c330adf05ae69e991bc/5ca68c330adf05720ce991df_5%20star.svg
+    file: 05_5ca68c330adf05720ce991df_5_20star.svg
+  - url: https://cdn.prod.website-files.com/5ca68c330adf05ae69e991bc/5ca68c330adf05720ce991df_5%20star.svg
+    file: 06_5ca68c330adf05720ce991df_5_20star.svg
+  - url: https://cdn.prod.website-files.com/5ca68c330adf05ae69e991bc/5ca68c330adf05720ce991df_5%20star.svg
+    file: 07_5ca68c330adf05720ce991df_5_20star.svg
+  - url: https://cdn.prod.website-files.com/5ca68c330adf05ae69e991bc/5ca68c330adf05720ce991df_5%20star.svg
+    file: 08_5ca68c330adf05720ce991df_5_20star.svg

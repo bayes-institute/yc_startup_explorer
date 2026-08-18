@@ -1,0 +1,58 @@
+slug: aura-vision
+name: Aura Vision
+website: https://auravision.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://auravision.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://auravision.ai/case-studies
+    route: /case-studies
+    file: case-studies.md
+    status: success
+    images_saved: 0
+  - url: https://auravision.ai/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://auravision.ai/case-studies/a-s-watson-kruidvat-x-aura-vision
+    route: /case-studies/a-s-watson-kruidvat-x-aura-vision
+    file: case-studies/a-s-watson-kruidvat-x-aura-vision.md
+    status: success
+    images_saved: 0
+  - url: https://auravision.ai/case-studies/dfs-x-aura-vision
+    route: /case-studies/dfs-x-aura-vision
+    file: case-studies/dfs-x-aura-vision.md
+    status: success
+    images_saved: 0
+  - url: https://auravision.ai/case-studies/onitsuka-tiger-case-study
+    route: /case-studies/onitsuka-tiger-case-study
+    file: case-studies/onitsuka-tiger-case-study.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://auravision.ai/images/hero-poster.webp
+    file: 01_hero-poster.webp
+  - url: https://auravision.ai/images/cust-path.webp
+    file: 02_cust-path.webp
+  - url: https://auravision.ai/images/staff-path.webp
+    file: 03_staff-path.webp
+  - url: https://auravision.ai/images/tres.webp
+    file: 04_tres.webp
+  - url: https://auravision.ai/images/tres.webp
+    file: 05_tres.webp
+  - url: https://auravision.ai/images/tres.webp
+    file: 06_tres.webp
+  - url: https://auravision.ai/images/entrance2.webp
+    file: 07_entrance2.webp
+  - url: https://auravision.ai/images/entrance2.webp
+    file: 08_entrance2.webp

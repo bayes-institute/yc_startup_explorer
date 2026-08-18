@@ -1,0 +1,58 @@
+slug: candidately
+name: Candidately
+website: https://www.candidately.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.candidately.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.candidately.com/features
+    route: /features
+    file: features.md
+    status: success
+    images_saved: 0
+  - url: https://www.candidately.com/customers/casestudies
+    route: /customers/casestudies
+    file: customers/casestudies.md
+    status: success
+    images_saved: 0
+  - url: https://www.candidately.com/customers/casestudies/nes-fircroft
+    route: /customers/casestudies/nes-fircroft
+    file: customers/casestudies/nes-fircroft.md
+    status: success
+    images_saved: 0
+  - url: https://www.candidately.com/customers/casestudies/benchmarkit
+    route: /customers/casestudies/benchmarkit
+    file: customers/casestudies/benchmarkit.md
+    status: success
+    images_saved: 0
+  - url: https://www.candidately.com/customers/casestudies/covenant-technologies
+    route: /customers/casestudies/covenant-technologies
+    file: customers/casestudies/covenant-technologies.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.candidately.com/logo-dark.svg?dpl=dpl_GRM849pbHHmvhZVvGTG8NEQeyu9h
+    file: 01_logo-dark.svg
+  - url: https://www.candidately.com/logo-dark.svg?dpl=dpl_GRM849pbHHmvhZVvGTG8NEQeyu9h
+    file: 02_logo-dark.svg
+  - url: https://www.candidately.com/icons/logos-2026/gqr-logo.svg?dpl=dpl_GRM849pbHHmvhZVvGTG8NEQeyu9h
+    file: 03_gqr-logo.svg
+  - url: https://www.candidately.com/icons/logos-2026/gqr-logo.svg?dpl=dpl_GRM849pbHHmvhZVvGTG8NEQeyu9h
+    file: 04_gqr-logo.svg
+  - url: https://www.candidately.com/icons/logos-2026/gqr-logo.svg?dpl=dpl_GRM849pbHHmvhZVvGTG8NEQeyu9h
+    file: 05_gqr-logo.svg
+  - url: https://www.candidately.com/icons/logos-2026/pridestaff-logo.svg?dpl=dpl_GRM849pbHHmvhZVvGTG8NEQeyu9h
+    file: 06_pridestaff-logo.svg
+  - url: https://www.candidately.com/icons/logos-2026/pridestaff-logo.svg?dpl=dpl_GRM849pbHHmvhZVvGTG8NEQeyu9h
+    file: 07_pridestaff-logo.svg
+  - url: https://www.candidately.com/icons/logos-2026/pridestaff-logo.svg?dpl=dpl_GRM849pbHHmvhZVvGTG8NEQeyu9h
+    file: 08_pridestaff-logo.svg

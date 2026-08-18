@@ -1,0 +1,66 @@
+slug: submittable
+name: Submittable
+website: https://www.submittable.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.submittable.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.submittable.com/solutions/corporate-giving-platform
+    route: /solutions/corporate-giving-platform
+    file: solutions/corporate-giving-platform.md
+    status: success
+    images_saved: 0
+  - url: https://www.submittable.com/features/fraud-prevention
+    route: /features/fraud-prevention
+    file: features/fraud-prevention.md
+    status: success
+    images_saved: 0
+  - url: https://www.submittable.com/features/integrations
+    route: /features/integrations
+    file: features/integrations.md
+    status: success
+    images_saved: 0
+  - url: https://www.submittable.com/features/funds-distribution
+    route: /features/funds-distribution
+    file: features/funds-distribution.md
+    status: success
+    images_saved: 0
+  - url: https://www.submittable.com/features/reporting
+    route: /features/reporting
+    file: features/reporting.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://cdn.prod.website-files.com/691c49a6538e4c055a9db2ed/691efe477c8ad41a856931be_131cc3a25e1bc91f3b7939fdff7ee333_hero-card-2.webp
+    file: 01_691efe477c8ad41a856931be_131cc3a25e1.webp
+  - url: >-
+      https://cdn.prod.website-files.com/691c49a6538e4c055a9db2ed/691efe3d2be4c6c78f770005_19ea780be48a24fd48dedd9f65437375_hero-card-3.webp
+    file: 02_691efe3d2be4c6c78f770005_19ea780be48.webp
+  - url: >-
+      https://cdn.prod.website-files.com/691c49a6538e4c055a9db2ed/691efe3db582954b232010b5_bc5644fc8feedf872f39843c7db38b99_hero-card-1.webp
+    file: 03_691efe3db582954b232010b5_bc5644fc8fe.webp
+  - url: >-
+      https://cdn.prod.website-files.com/692eb294305e57565335a46d/692eb2d9e5fecc9441af4808_Jack%20in%20the%20Box%20Horizontal.svg
+    file: 04_692eb2d9e5fecc9441af4808_Jack_20in_2.svg
+  - url: >-
+      https://cdn.prod.website-files.com/692eb294305e57565335a46d/692eb2d9e5fecc9441af4808_Jack%20in%20the%20Box%20Horizontal.svg
+    file: 05_692eb2d9e5fecc9441af4808_Jack_20in_2.svg
+  - url: >-
+      https://cdn.prod.website-files.com/692eb294305e57565335a46d/692eb2d9e5fecc9441af4808_Jack%20in%20the%20Box%20Horizontal.svg
+    file: 06_692eb2d9e5fecc9441af4808_Jack_20in_2.svg
+  - url: >-
+      https://cdn.prod.website-files.com/692eb294305e57565335a46d/692eb2d9e5fecc9441af4808_Jack%20in%20the%20Box%20Horizontal.svg
+    file: 07_692eb2d9e5fecc9441af4808_Jack_20in_2.svg
+  - url: >-
+      https://cdn.prod.website-files.com/692eb294305e57565335a46d/692eb2d9e5fecc9441af4808_Jack%20in%20the%20Box%20Horizontal.svg
+    file: 08_692eb2d9e5fecc9441af4808_Jack_20in_2.svg

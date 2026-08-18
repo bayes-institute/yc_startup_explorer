@@ -1,0 +1,63 @@
+slug: seabound
+name: Seabound
+website: http://seabound.co
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 4
+pages_failed: 2
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://seabound.co
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.seabound.co/#how
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: >-
+      https://www.seabound.co/news/stax-engineering-and-seabound-successfully-demonstrate-first-of-its-kind-integrated-emissions
+    status: failed
+    error: "page.goto: Timeout 22000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.seabound.co/news/s"
+  - url: https://www.seabound.co/news
+    status: failed
+    error: "page.goto: Timeout 22000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.seabound.co/news\","
+  - url: https://www.seabound.co/news/seabound-celebrates-completion-of-first-full-scale-maritime-carbon-capture
+    route: /news/seabound-celebrates-completion-of-first-full-scale-maritime-carbon-capture
+    file: news/seabound-celebrates-completion-of-first-full-scale-maritime-carbon-capture.md
+    status: success
+    images_saved: 0
+  - url: https://www.seabound.co/news/cracking-the-code-on-maritime-carbon-capture
+    route: /news/cracking-the-code-on-maritime-carbon-capture
+    file: news/cracking-the-code-on-maritime-carbon-capture.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://cdn.sanity.io/images/jano46oq/production/9bf5bbceacb9da8e65e0b5cf2f6991bc1c439073-5000x3750.webp?auto=format
+    file: 01_9bf5bbceacb9da8e65e0b5cf2f6991bc1c43.webp
+  - url: >-
+      https://cdn.sanity.io/images/jano46oq/production/150720149a5a83cec61648a12c4de5a05a733155-4554x3036.jpg?auto=format
+    file: 02_150720149a5a83cec61648a12c4de5a05a73.jpg
+  - url: >-
+      https://cdn.sanity.io/images/jano46oq/production/19caf6212c7c79461edbed67de5e9cd82ec5ea46-2560x1703.jpg?auto=format
+    file: 03_19caf6212c7c79461edbed67de5e9cd82ec5.jpg
+  - url: >-
+      https://cdn.sanity.io/images/jano46oq/production/c9026e913a3ac03c85bb853de525691891656835-1600x1600.jpg?auto=format
+    file: 04_c9026e913a3ac03c85bb853de52569189165.jpg
+  - url: >-
+      https://cdn.sanity.io/images/jano46oq/production/c7330cc325b0f960cf59f9ccc8a34a3ee9347072-1762x1436.png?auto=format
+    file: 05_c7330cc325b0f960cf59f9ccc8a34a3ee934.png
+  - url: >-
+      https://cdn.sanity.io/images/jano46oq/production/4fe5cc7ffded2827f61fbd2a091546dabafa4434-2028x1158.png?auto=format
+    file: 06_4fe5cc7ffded2827f61fbd2a091546dabafa.png
+  - url: >-
+      https://cdn.sanity.io/images/jano46oq/production/27e1d7d0fa568553626cf468a04b3d156a34c1c9-1500x1500.png?auto=format
+    file: 07_27e1d7d0fa568553626cf468a04b3d156a34.png
+  - url: >-
+      https://cdn.sanity.io/images/jano46oq/production/4a54d9807d83b2ec97819acbe06aeece24c74dcf-1712x1136.png?auto=format
+    file: 08_4a54d9807d83b2ec97819acbe06aeece24c7.png

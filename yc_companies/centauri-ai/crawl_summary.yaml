@@ -1,0 +1,22 @@
+slug: centauri-ai
+name: Centauri AI
+website: https://centauri-ai.tech
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 2
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://centauri-ai.tech
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://trust.centauri-ai.tech/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+images: []

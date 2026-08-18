@@ -1,0 +1,59 @@
+slug: amiato
+name: Amiato
+url: https://www.ycombinator.com/companies/amiato
+tagline: The BI bridge for unstructured data. We automatically bridge the gap…
+description: |-
+  Amiato's real-time integration service moves your data to where it's
+  most valuable to you. Today's flexible databases like MongoDB and
+  CouchBase let agile businesses accelerate and scale their operations,
+  but analyzing their data has been elusive. Amiato unlocks the value of
+  that unstructured data by bridging the gap to familiar tools in the
+  rich structured world of BI, all with zero setup work. Run reports, do
+  interactive ad-hoc analysis, and combine disparate silos. Our
+  Schema-lift (TM) technology allows you to immediately integrate new
+  endpoints and seamlessly keep up with changes in your data. We get
+  customers up and running in a day instead of weeks, and let them focus
+  on business instead of wrestling infrastructure.
+batch: W12
+batch_name: Winter 2012
+status: Acquired
+year_founded: null
+team_size: 2
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Analytics
+  - Big Data
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Data Analytics & Intelligence Software
+    l2: Data Quality, Governance & Pipeline Operations
+    confidence: 0.8
+    adjacent: Developer Platform & Infrastructure > Databases, Storage & Data Engineering Infrastructure
+    rationale: Amiato bridges unstructured NoSQL data to structured BI tools in real-time with zero setup — an operational data pipeline product that enables analytics on previously inaccessible data.
+tags: null
+links:
+  website: http://noudata.com
+  linkedin: null
+  twitter: null
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Nathan Binkert
+    role: Founder
+    bio: null
+    twitter: null
+    linkedin: null
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2077388f4d2dd7f53d1e0ecdf82c3e80febcb43e.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 15
+  small_logo_url: null
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

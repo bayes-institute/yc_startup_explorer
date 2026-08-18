@@ -1,0 +1,15 @@
+slug: approxima
+name: Approxima
+website: https://approxima.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 0
+pages_failed: 1
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://approxima.ai
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://approxima.ai/\", waitin"
+images: []

@@ -1,0 +1,59 @@
+slug: rally-3
+name: Rally
+website: https://www.getrally.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.getrally.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 6
+  - url: https://www.getrally.com/demo?source=home_trust_security
+    route: /demo
+    file: demo.md
+    status: success
+    images_saved: 0
+  - url: https://www.getrally.com/customers
+    route: /customers
+    file: customers.md
+    status: success
+    images_saved: 2
+  - url: https://www.getrally.com/blog/customer-spotlight-how-autohero-saved-big-with-rallys-fleet-spend-platform
+    route: /blog/customer-spotlight-how-autohero-saved-big-with-rallys-fleet-spend-platform
+    file: blog/customer-spotlight-how-autohero-saved-big-with-rallys-fleet-spend-platform.md
+    status: success
+    images_saved: 0
+  - url: >-
+      https://www.getrally.com/blog/customer-spotlight-how-autohero-saved-big-with-rallys-fleet-spend-platform?rally_locale=en
+    route: /blog/customer-spotlight-how-autohero-saved-big-with-rallys-fleet-spend-platform
+    file: blog/customer-spotlight-how-autohero-saved-big-with-rallys-fleet-spend-platform.md
+    status: success
+    images_saved: 0
+  - url: https://www.getrally.com/da/blog/kundecase-sadan-sparede-autohero-stort-med-rallys-platform-til-fladeudgifter
+    route: /da/blog/kundecase-sadan-sparede-autohero-stort-med-rallys-platform-til-fladeudgifter
+    file: da/blog/kundecase-sadan-sparede-autohero-stort-med-rallys-platform-til-fladeudgifter.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.getrally.com/assets/webflow/680b781b494ad4c37b53258b_Transaction%20Info.svg
+    file: 01_680b781b494ad4c37b53258b_Transaction.svg
+  - url: https://www.getrally.com/assets/webflow/680b7809c8e2f33aced96463_Transaction%20Infov2.svg
+    file: 02_680b7809c8e2f33aced96463_Transaction.svg
+  - url: https://www.getrally.com/assets/webflow/680b7809dd9d792cff32f046_Transaction%20Info.svg
+    file: 03_680b7809dd9d792cff32f046_Transaction.svg
+  - url: https://www.getrally.com/assets/webflow/680f819deae7489b7b6ebcea_Frame%20246.svg
+    file: 04_680f819deae7489b7b6ebcea_Frame_20246.svg
+  - url: https://www.getrally.com/assets/webflow/680f819daffc27b35a9972fb_Frame%20246-1.svg
+    file: 05_680f819daffc27b35a9972fb_Frame_20246.svg
+  - url: https://www.getrally.com/assets/webflow/680f819d83ee852c09ee751a_Frame%20246-2.svg
+    file: 06_680f819d83ee852c09ee751a_Frame_20246.svg
+  - url: https://www.getrally.com/images/customers/thermondo.svg?dpl=dpl_DyGta8XEZ8hDXqXRnTkz21y1jU8B
+    file: 07_thermondo.svg
+  - url: https://www.getrally.com/images/customers/burgermeister.svg?dpl=dpl_DyGta8XEZ8hDXqXRnTkz21y1jU8B
+    file: 08_burgermeister.svg

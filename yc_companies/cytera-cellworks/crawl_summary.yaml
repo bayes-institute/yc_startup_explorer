@@ -1,0 +1,60 @@
+slug: cytera-cellworks
+name: Mytos
+website: https://www.mytos.bio
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.mytos.bio
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.mytos.bio/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.mytos.bio/applications
+    route: /applications
+    file: applications.md
+    status: success
+    images_saved: 0
+  - url: https://www.mytos.bio/newsroom
+    route: /newsroom
+    file: newsroom.md
+    status: success
+    images_saved: 0
+  - url: https://www.mytos.bio/team
+    route: /team
+    file: team.md
+    status: success
+    images_saved: 0
+  - url: https://www.mytos.bio/old-home
+    route: /old-home
+    file: old-home.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/62042a797b21a1c243311ba5/6929cd1d309c06ecd20e478b_Cover%201.jpg
+    file: 01_6929cd1d309c06ecd20e478b_Cover_201.jpg
+  - url: https://cdn.prod.website-files.com/62042a797b21a1c243311ba5/68b7f9d4c8573c9ee9be3fdb_Mytos%20machine.webp
+    file: 02_68b7f9d4c8573c9ee9be3fdb_Mytos_20mac.webp
+  - url: https://cdn.prod.website-files.com/62042a797b21a1c243311ba5/68b995577000d7ae5c7a31da_Founderz.webp
+    file: 03_68b995577000d7ae5c7a31da_Founderz.webp
+  - url: >-
+      https://cdn.prod.website-files.com/62042a797b21a1c243311ba5/68baeab07cc76e0193270b90_Mytos%20-%20iDEM%20Process%20Development%20Lab%20Large.jpeg
+    file: 04_68baeab07cc76e0193270b90_Mytos_20-_2.jpeg
+  - url: >-
+      https://cdn.prod.website-files.com/62042a797b21a1c243311ba5/65679d1ae3795e735856ac33_Series%20A%20cover%20photo.png
+    file: 05_65679d1ae3795e735856ac33_Series_20A_.png
+  - url: https://cdn.prod.website-files.com/62042a797b21a1c243311ba5/68e21b28e657ece2caa6f8b1_Buckley.svg
+    file: 06_68e21b28e657ece2caa6f8b1_Buckley.svg
+  - url: https://cdn.prod.website-files.com/62042a797b21a1c243311ba5/62043273b7d6bb2c7fbe8886_Mytos%20logo.svg
+    file: 07_62043273b7d6bb2c7fbe8886_Mytos_20log.svg
+  - url: https://cdn.prod.website-files.com/62042a797b21a1c243311ba5/62043273b7d6bb2c7fbe8886_Mytos%20logo.svg
+    file: 08_62043273b7d6bb2c7fbe8886_Mytos_20log.svg

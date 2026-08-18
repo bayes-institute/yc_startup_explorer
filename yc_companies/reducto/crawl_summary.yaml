@@ -1,0 +1,56 @@
+slug: reducto
+name: Reducto
+website: https://reducto.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://reducto.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://reducto.ai/customers
+    route: /customers
+    file: customers.md
+    status: success
+    images_saved: 0
+  - url: https://reducto.ai/blog/reducto-doe-ai-agent-customer-story
+    route: /blog/reducto-doe-ai-agent-customer-story
+    file: blog/reducto-doe-ai-agent-customer-story.md
+    status: success
+    images_saved: 0
+  - url: https://reducto.ai/pricing
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://reducto.ai/pricing\", w"
+  - url: https://docs.reducto.ai/security/policies
+    route: /security/policies
+    file: security/policies.md
+    status: success
+    images_saved: 0
+  - url: https://docs.reducto.ai/security/sso-saml-faq
+    route: /security/sso-saml-faq
+    file: security/sso-saml-faq.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.reducto.ai/landing-page/illustrations/document-grid-illustration-mobile.svg
+    file: 01_document-grid-illustration-mobile.svg
+  - url: https://cdn.reducto.ai/landing-page/illustrations/document-grid-illustration-tablet.svg
+    file: 02_document-grid-illustration-tablet.svg
+  - url: https://cdn.reducto.ai/landing-page/illustrations/enterprise-ready-illustration-tablet.svg
+    file: 03_enterprise-ready-illustration-tablet.svg
+  - url: https://cdn.reducto.ai/landing-page/illustrations/document-grid-illustration-desktop.svg
+    file: 04_document-grid-illustration-desktop.svg
+  - url: https://cdn.reducto.ai/landing-page/illustrations/enterprise-ready-illustration-mobile.svg
+    file: 05_enterprise-ready-illustration-mobile.svg
+  - url: https://cdn.reducto.ai/landing-page/backgrounds/dotted-background.svg
+    file: 06_dotted-background.svg
+  - url: https://cdn.reducto.ai/landing-page/backgrounds/dotted-background.svg
+    file: 07_dotted-background.svg
+  - url: https://cdn.reducto.ai/landing-page/backgrounds/use-cases-background.svg
+    file: 08_use-cases-background.svg

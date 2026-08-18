@@ -1,0 +1,43 @@
+slug: numind
+name: NuMind
+website: https://www.numind.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 3
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.numind.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 2
+  - url: https://numind.ai/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 6
+  - url: https://numind.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://numind.ai/assets/numind-logo-CAHvNnYa.png
+    file: 01_numind-logo-CAHvNnYa.png
+  - url: https://numind.ai/assets/numind-logo-CAHvNnYa.png
+    file: 02_numind-logo-CAHvNnYa.png
+  - url: https://numind.ai/investors/bigbets.png
+    file: 03_bigbets.png
+  - url: https://numind.ai/team/olga.jpg
+    file: 04_olga.jpg
+  - url: https://numind.ai/team/sophie.jpg
+    file: 05_sophie.jpg
+  - url: https://numind.ai/team/etienne.webp
+    file: 06_etienne.webp
+  - url: https://numind.ai/team/samuel.jpg
+    file: 07_samuel.jpg
+  - url: https://numind.ai/team/francois.jpg
+    file: 08_francois.jpg

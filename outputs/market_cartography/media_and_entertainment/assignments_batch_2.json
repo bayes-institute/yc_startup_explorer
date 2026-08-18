@@ -1,0 +1,272 @@
+[
+  {
+    "slug": "tella",
+    "l1": "Video & Film Technology",
+    "l2": "Video Creation & Editing Tools",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Screen recording and video editing tool enabling users to create and edit professional-quality videos from footage and screen captures."
+  },
+  {
+    "slug": "the-ankler",
+    "l1": "Digital Media & Publishing",
+    "l2": "Niche & Vertical Media Brands",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Subscription entertainment news brand serving industry insiders and creators with editorial content focused on entertainment and Hollywood."
+  },
+  {
+    "slug": "the-athletic",
+    "l1": "Sports, Live Events & Wagering",
+    "l2": "Sports Media & Fan Engagement",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Direct-to-consumer sports journalism outlet covering professional and collegiate teams across multiple sports; core product is sports media content."
+  },
+  {
+    "slug": "the-ticket-fairy",
+    "l1": "Sports, Live Events & Wagering",
+    "l2": "Live Event Infrastructure & Ticketing",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Event ticketing, marketing, and management platform providing venue operators and promoters with tools for revenue optimization and fan engagement."
+  },
+  {
+    "slug": "think-gaming",
+    "l1": "Games & Interactive Entertainment",
+    "l2": "Gaming Infrastructure & Backend",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Creator Economy > Creator Marketing, Analytics & Distribution",
+    "rationale": "Data analytics and market intelligence platform specifically designed for mobile game developers to evaluate games and predict success."
+  },
+  {
+    "slug": "together-video-chat",
+    "l1": "Video & Film Technology",
+    "l2": "Video Infrastructure & Delivery",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": "Games & Interactive Entertainment > Esports, Competitive & Social Play",
+    "rationale": "Interactive video chat platform for kids and families with integrated educational activities and games; primary infrastructure is video communication."
+  },
+  {
+    "slug": "trac",
+    "l1": "Sports, Live Events & Wagering",
+    "l2": "Live Event Infrastructure & Ticketing",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "RFID-based timing system and software for track and field and athletic events; provides operational infrastructure for event timing and analytics."
+  },
+  {
+    "slug": "trendex-connect-with-stars",
+    "l1": "Sports, Live Events & Wagering",
+    "l2": "Sports Media & Fan Engagement",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Fan engagement platform enabling direct athlete-to-fan relationships through digital passes and personalized experiences at scale."
+  },
+  {
+    "slug": "trendpop",
+    "l1": "Creator Economy",
+    "l2": "Creator Marketing, Analytics & Distribution",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Analytics and insights platform for short-form video marketing; helps creators and marketers identify trends and optimize content for virality."
+  },
+  {
+    "slug": "ubiq",
+    "l1": "Video & Film Technology",
+    "l2": "Video Infrastructure & Delivery",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": "Creator Economy > Creator Marketing, Analytics & Distribution",
+    "rationale": "Wireless presentation sharing technology for enterprise meeting rooms; video distribution infrastructure rather than content-focused application."
+  },
+  {
+    "slug": "unison",
+    "l1": "AR/VR & Immersive Experiences",
+    "l2": "AR/VR Hardware & Input Devices",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Mixed reality headset hardware designed to enable users to dive in and resurface from immersive virtual environments."
+  },
+  {
+    "slug": "unnyhog",
+    "l1": "Games & Interactive Entertainment",
+    "l2": "Game Studios & Publishers",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Game development studio creating multiplayer MMO games with innovative gesture controls and immersive interactive worlds."
+  },
+  {
+    "slug": "upbeat",
+    "l1": "Digital Media & Publishing",
+    "l2": "Publishing & Reading Platforms",
+    "l3": null,
+    "confidence": 0.60,
+    "adjacent": "Creator Economy > Creator Marketing, Analytics & Distribution",
+    "rationale": "Software-powered PR agency platform connecting stories to journalists; media outreach and content distribution infrastructure rather than pure publishing."
+  },
+  {
+    "slug": "vapor",
+    "l1": "Video & Film Technology",
+    "l2": "Video Infrastructure & Delivery",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "In-video advertising infrastructure providing modular server-side software for video ad serving and monetization."
+  },
+  {
+    "slug": "vectordash",
+    "l1": "Games & Interactive Entertainment",
+    "l2": "Game Marketplaces & Distribution",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Cloud gaming service enabling users to stream high-end PC games to lower-powered devices; distributes game access to end consumers."
+  },
+  {
+    "slug": "vidpresso",
+    "l1": "Video & Film Technology",
+    "l2": "Video Creation & Editing Tools",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Live video production platform helping media companies and brands create broadcast-quality streams; live video creation and production tool."
+  },
+  {
+    "slug": "vidyard",
+    "l1": "Video & Film Technology",
+    "l2": "Video Infrastructure & Delivery",
+    "l3": null,
+    "confidence": 0.87,
+    "adjacent": null,
+    "rationale": "Video platform providing infrastructure for video hosting, analytics, and SDK services for business marketing and secure communications."
+  },
+  {
+    "slug": "vinci-games",
+    "l1": "Games & Interactive Entertainment",
+    "l2": "Game Studios & Publishers",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": "AR/VR & Immersive Experiences > Immersive Content & Experience Platforms",
+    "rationale": "Game development studio creating multiplayer VR games; games are the core product despite VR format, with focus on genre-defining gameplay."
+  },
+  {
+    "slug": "virool",
+    "l1": "Video & Film Technology",
+    "l2": "Video Infrastructure & Delivery",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Video distribution platform providing programmatic native video advertising technology and analytics; video infrastructure and ad-serving layer."
+  },
+  {
+    "slug": "wabi",
+    "l1": "Creator Economy",
+    "l2": "Creator Monetization & Commerce",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "No-code platform enabling creators to build branded storefronts and monetize through subscriptions, coaching, and digital products in LATAM."
+  },
+  {
+    "slug": "watchsend",
+    "l1": "Video & Film Technology",
+    "l2": "Video Creation & Editing Tools",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "Software analytics tool that records app behavior as video for debugging; enables visualization of app state and problem identification."
+  },
+  {
+    "slug": "wavy",
+    "l1": "AR/VR & Immersive Experiences",
+    "l2": "Immersive Content & Experience Platforms",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Music Technology > Music Discovery & Consumer Apps",
+    "rationale": "AR platform enabling users to experience music and art in augmented reality; creates immersive content experiences for entertainment."
+  },
+  {
+    "slug": "whitenoise",
+    "l1": "Music Technology",
+    "l2": "Music Industry & Artist Tools",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Social platform and tools for musicians, agents, publicists, and venues to manage tours, bookings, and professional relationships."
+  },
+  {
+    "slug": "windwalk",
+    "l1": "Sports, Live Events & Wagering",
+    "l2": "Live Event Infrastructure & Ticketing",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "Operational management platform for live music venues providing ticketing, event logistics, and artist relationship management."
+  },
+  {
+    "slug": "zelos",
+    "l1": "Video & Film Technology",
+    "l2": "Niche Streaming & Video Content Platforms",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Video content platform focused on capturing and owning the best moments in streaming; serves niche audience of streamers and fans."
+  },
+  {
+    "slug": "zerosettle",
+    "l1": "Games & Interactive Entertainment",
+    "l2": "Gaming Infrastructure & Backend",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Mobile SDK providing direct billing for in-app purchases, bypassing app store fees; critical backend monetization infrastructure for game developers."
+  },
+  {
+    "slug": "zestful",
+    "l1": "Sports, Live Events & Wagering",
+    "l2": "Live Event Infrastructure & Ticketing",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "Mobile app for managing competitive tennis leagues, scheduling matches, and building community; operational infrastructure for organized amateur sports."
+  },
+  {
+    "slug": "zigfu",
+    "l1": "AR/VR & Immersive Experiences",
+    "l2": "AR/VR Applications & Developer Tools",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Developer SDK and tools enabling interactive Kinect applications using gesture recognition; AR/VR developer API layer."
+  },
+  {
+    "slug": "zowpow",
+    "l1": "Games & Interactive Entertainment",
+    "l2": "Gaming Infrastructure & Backend",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Wireless hardware controller for mobile gaming; gaming peripheral infrastructure enabling enhanced gameplay on mobile devices."
+  },
+  {
+    "slug": "zumodrive",
+    "l1": "Video & Film Technology",
+    "l2": "Video Infrastructure & Delivery",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "Cloud storage and streaming service for media files; provides media infrastructure and unlimited cloud-based content delivery."
+  }
+]

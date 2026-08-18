@@ -1,0 +1,58 @@
+slug: koala
+name: Koala
+website: https://www.teachwithkoala.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.teachwithkoala.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://www.teachwithkoala.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 4
+  - url: https://www.teachwithkoala.com/how-to-videos
+    route: /how-to-videos
+    file: how-to-videos.md
+    status: success
+    images_saved: 0
+  - url: https://www.teachwithkoala.com/how-to-start-an-online-tutoring-business
+    route: /how-to-start-an-online-tutoring-business
+    file: how-to-start-an-online-tutoring-business.md
+    status: success
+    images_saved: 1
+  - url: https://www.teachwithkoala.com/virtual-classroom-platform-for-tutoring-companies
+    route: /virtual-classroom-platform-for-tutoring-companies
+    file: virtual-classroom-platform-for-tutoring-companies.md
+    status: success
+    images_saved: 2
+  - url: https://www.teachwithkoala.com/answers/online-tutoring-platforms/best-zoom-alternatives-for-tutoring
+    route: /answers/online-tutoring-platforms/best-zoom-alternatives-for-tutoring
+    file: answers/online-tutoring-platforms/best-zoom-alternatives-for-tutoring.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.teachwithkoala.com/img/home/Y_Combinator_logo.svg
+    file: 01_Y_Combinator_logo.svg
+  - url: https://www.teachwithkoala.com/img/go_market/cloud-upload.svg
+    file: 02_cloud-upload.svg
+  - url: https://www.teachwithkoala.com/img/go_market/cloud-upload.svg
+    file: 03_cloud-upload.svg
+  - url: https://www.teachwithkoala.com/img/go_market/cloud-upload.svg
+    file: 04_cloud-upload.svg
+  - url: https://www.teachwithkoala.com/img/go_market/pro-avatar-1.png
+    file: 05_pro-avatar-1.png
+  - url: https://www.teachwithkoala.com/img/home/Y_Combinator_logo.svg
+    file: 06_Y_Combinator_logo.svg
+  - url: https://www.teachwithkoala.com/img/b2b-customers/white-label-login.png
+    file: 07_white-label-login.png
+  - url: https://www.teachwithkoala.com/img/b2b-customers/imerica-education.webp
+    file: 08_imerica-education.webp

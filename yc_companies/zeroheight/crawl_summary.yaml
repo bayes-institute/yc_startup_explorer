@@ -1,0 +1,42 @@
+slug: zeroheight
+name: zeroheight
+website: https://zeroheight.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 3
+pages_failed: 3
+images_downloaded: 2
+skipped: null
+error: null
+pages:
+  - url: https://zeroheight.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://zeroheight.com/showcase/
+    route: /showcase/
+    file: showcase.md
+    status: success
+    images_saved: 2
+  - url: https://zeroheight.com/mcp/use-cases/
+    route: /mcp/use-cases/
+    file: mcp/use-cases.md
+    status: success
+    images_saved: 0
+  - url: https://zeroheight.com/5i96pqpw4?utm_source=showcase
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://zeroheight.com/5i96pqp"
+  - url: https://zeroheight.com/3f6a94755?utm_source=showcase
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://zeroheight.com/3f6a947"
+  - url: https://zeroheight.com/mcp/use-cases/auditing-your-documentation-in-zeroheight/
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://zeroheight.com/mcp/use"
+images:
+  - url: >-
+      https://zh-marketing-wordpress-uploads.s3.amazonaws.com/marketing-site-assets/assets/images/shapes/circle-surface-medium.svg
+    file: 01_circle-surface-medium.svg
+  - url: >-
+      https://zh-marketing-wordpress-uploads.s3.amazonaws.com/marketing-site-assets/assets/images/shapes/quarter-circle-surface-medium.svg
+    file: 02_quarter-circle-surface-medium.svg

@@ -1,0 +1,61 @@
+slug: reflect
+name: Reflect
+url: https://www.ycombinator.com/companies/reflect
+tagline: No-code test automation for web apps
+description: Reflect is a no-code tool for automated website testing. Instead of building and maintaining complex Selenium tests, companies use Reflect to run automated end-to-end tests without writing code.
+batch: S20
+batch_name: Summer 2020
+status: Acquired
+year_founded: 2019
+team_size: 6
+location: Villanova, PA
+city: Villanova
+country: US
+industries:
+  - Developer Tools
+  - SaaS
+  - B2B
+  - No-code
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: Build, Test & Developer Experience
+    confidence: 0.9
+    rationale: Reflect is a no-code test automation platform for web apps that lets teams run automated end-to-end tests without writing Selenium code, placing it firmly in the testing and developer experience segment.
+tags: null
+links:
+  website: https://reflect.run
+  linkedin: https://www.linkedin.com/company/runreflect/
+  twitter: https://twitter.com/runreflect
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Fitz Nowlan
+    role: Founder
+    bio: Software engineer and founder.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/fitz-nowlan
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7214feeb020c58767afc60f0dbad03ab4b78e4f7.jpg
+  - name: Todd McNeal
+    role: Founder
+    bio: Prior to Reflect, Todd was first engineer and later Director of Engineering at Curalate. Curalate went on to raise a Series C and was recently acquired by Bazaarvoice.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/toddmcneal/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/dde87ec339955dd25120a18826a12ebf2d441694.jpg
+news:
+  - title: 'The Next Chapter: Why we are excited to join SmartBear | Reflect'
+    url: https://reflect.run/articles/reflect-acquired-by-smartbear/
+    date: Jan 25, 2024
+launches:
+  - title: ZeroStep - AI-assisted actions and assertions for Playwright tests
+    url: https://www.ycombinator.com/launches/JnZ-zerostep-ai-assisted-actions-and-assertions-for-playwright-tests
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 22252
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/f7bfe137c38c2daa6007634c68b4c0aeb91e2862.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

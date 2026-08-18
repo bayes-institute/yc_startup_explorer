@@ -1,0 +1,58 @@
+slug: icepanel
+name: IcePanel
+website: https://icepanel.io
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://icepanel.io
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://icepanel.io/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://docs.icepanel.io/features/modelling
+    route: /features/modelling
+    file: features/modelling.md
+    status: success
+    images_saved: 0
+  - url: https://docs.icepanel.io/core-features/modelling#why-is-modelling-better
+    route: /core-features/modelling
+    file: core-features/modelling.md
+    status: success
+    images_saved: 0
+  - url: https://docs.icepanel.io/features/landscape
+    route: /features/landscape
+    file: features/landscape.md
+    status: success
+    images_saved: 0
+  - url: https://docs.icepanel.io/core-features/landscape#overview-section
+    route: /core-features/landscape
+    file: core-features/landscape.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://icepanel.io/icons/feelings/angry-brian.svg
+    file: 01_angry-brian.svg
+  - url: https://icepanel.io/icons/feelings/sad-brian.svg
+    file: 02_sad-brian.svg
+  - url: https://icepanel.io/icons/feelings/neutral-brian.svg
+    file: 03_neutral-brian.svg
+  - url: https://icepanel.io/icons/feelings/happy-brian.svg
+    file: 04_happy-brian.svg
+  - url: https://icepanel.io/icons/feelings/excited-brian.svg
+    file: 05_excited-brian.svg
+  - url: https://icepanel.io/images/footer/ycombinator.webp
+    file: 06_ycombinator.webp
+  - url: https://icepanel.io/assets/icepanel-logo.svg
+    file: 07_icepanel-logo.svg
+  - url: https://icepanel.io/assets/customers/gorgias-grey.svg
+    file: 08_gorgias-grey.svg

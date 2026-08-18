@@ -1,0 +1,42 @@
+slug: pump-co
+name: Pump.co
+website: https://www.pump.co/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.pump.co/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.pump.co/customers/how-usergems-saved-time-and-money-using-pump-view
+    route: /customers/how-usergems-saved-time-and-money-using-pump-view
+    file: customers/how-usergems-saved-time-and-money-using-pump-view.md
+    status: success
+    images_saved: 0
+  - url: https://www.pump.co/customers/how-heo-space-built-full-cloud-visibility-across-3-aws-environments-with-pump-view
+    route: /customers/how-heo-space-built-full-cloud-visibility-across-3-aws-environments-with-pump-view
+    file: customers/how-heo-space-built-full-cloud-visibility-across-3-aws-environments-with-pump-view.md
+    status: success
+    images_saved: 0
+  - url: https://www.pump.co/why
+    route: /why
+    file: why.md
+    status: success
+    images_saved: 0
+  - url: https://www.pump.co/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.pump.co/schedule-a-demo
+    route: /schedule-a-demo
+    file: schedule-a-demo.md
+    status: success
+    images_saved: 0
+images: []

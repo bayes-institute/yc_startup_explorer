@@ -1,0 +1,58 @@
+slug: inventive-ai
+name: Inventive AI
+website: https://www.inventive.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.inventive.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.inventive.ai/solution/ai-security-questionnaire-software
+    route: /solution/ai-security-questionnaire-software
+    file: solution/ai-security-questionnaire-software.md
+    status: success
+    images_saved: 0
+  - url: https://www.inventive.ai/solution/ai-rfp-response-software
+    route: /solution/ai-rfp-response-software
+    file: solution/ai-rfp-response-software.md
+    status: success
+    images_saved: 0
+  - url: https://www.inventive.ai/solution/ai-rfi-response-software
+    route: /solution/ai-rfi-response-software
+    file: solution/ai-rfi-response-software.md
+    status: success
+    images_saved: 0
+  - url: https://www.inventive.ai/solution/ddq-automation-software
+    route: /solution/ddq-automation-software
+    file: solution/ddq-automation-software.md
+    status: success
+    images_saved: 0
+  - url: https://www.inventive.ai/case-studies
+    route: /case-studies
+    file: case-studies.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/663e3e44e853521ec90f3950/69c0ee48ad2f876019d47c9e_alt%20feature%201.png
+    file: 01_69c0ee48ad2f876019d47c9e_alt_20featu.png
+  - url: https://cdn.prod.website-files.com/663e3e44e853521ec90f3950/6a75119e3d4fa93320ec2cf7_1780391432340%20(1).png
+    file: 02_6a75119e3d4fa93320ec2cf7_17803914323.png
+  - url: https://cdn.prod.website-files.com/663e3e44e853521ec90f3950/6a744155c75a7f8c2ef4b10e_images%20(1).jpeg
+    file: 03_6a744155c75a7f8c2ef4b10e_images_20_1.jpeg
+  - url: https://cdn.prod.website-files.com/663e3e44e853521ec90f3950/663e3e45e853521ec90f3a13_Inventive%20Logo.svg
+    file: 04_663e3e45e853521ec90f3a13_Inventive_2.svg
+  - url: https://cdn.prod.website-files.com/663e3e44e853521ec90f3950/663e3e45e853521ec90f3a13_Inventive%20Logo.svg
+    file: 05_663e3e45e853521ec90f3a13_Inventive_2.svg
+  - url: https://cdn.prod.website-files.com/663e3e44e853521ec90f3950/6a7441b3638fdaa6197a0c6a_1608471486880.jpeg
+    file: 06_6a7441b3638fdaa6197a0c6a_16084714868.jpeg
+  - url: https://cdn.prod.website-files.com/663e3e44e853521ec90f3950/69e1cde317d3d3f97805dd5f_unified%20knowledge%20hub.png
+    file: 07_69e1cde317d3d3f97805dd5f_unified_20k.png
+  - url: https://cdn.prod.website-files.com/663e3e44e853521ec90f3950/69c0ee4754e17a5bd6fc71f0_alt%20feature%204.png
+    file: 08_69c0ee4754e17a5bd6fc71f0_alt_20featu.png

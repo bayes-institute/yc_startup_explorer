@@ -1,0 +1,66 @@
+slug: palmier
+name: Palmier
+url: https://www.ycombinator.com/companies/palmier
+tagline: Video editor built for AI
+description: 'Palmier Pro is a video editor built for AI, where Claude and Codex can edit your timeline directly: trimming, reordering, and generating footage. We used it to make 15+ cinematic AI launch videos for YC companies and it''s now open-source and free to download at palmier.io.'
+batch: S24
+batch_name: Summer 2024
+status: Active
+year_founded: 2024
+team_size: 2
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - SaaS
+  - Consumer
+  - Video
+  - AI
+market_industries:
+  primary: AI
+  secondary: Media & Entertainment
+  segment:
+    l1: Horizontal Work
+    l2: Knowledge & Creation
+    l3: Content, Design & Media Production
+    confidence: 0.75
+    adjacent: Enabling AI > Build & Orchestrate > AI App Builders & APIs
+    rationale: Palmier is a video editor built for AI workflows where LLMs can directly edit timelines, targeting professionals producing AI-generated video content. The end product is a creative production tool, not infrastructure.
+tags: null
+links:
+  website: https://www.palmier.io
+  linkedin: https://www.linkedin.com/company/palmier-io
+  twitter: null
+  facebook: null
+  crunchbase: null
+  github: https://github.com/palmier-io/palmier-pro
+founders:
+  - name: Marcos Rico Peng
+    role: Founder
+    bio: After graduating Berkeley in three years, I worked for a year and a half as an infra engineer at LinkedIn. Now co-founder and CEO of Palmier, building something people want! Documented my journey as a professional swimmer training to make the Paris Olympics on YouTube [155k+].
+    twitter: null
+    linkedin: https://www.linkedin.com/in/marcosricopeng/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4961a13a98fa80328cc405c4fcc17e7a4848259a.jpg
+  - name: Harrison Tin
+    role: Founder
+    bio: |-
+      cofounder of palmier.
+
+      prev microsoft, studied eecs at uc berkeley.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/harrison-tin-a260321b3/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/425a469fe6f38aa6954d42c3622d02b857fcc04f.jpg
+news: []
+launches:
+  - title: Palmier Pro — an open source video editor your agents can operate
+    url: https://www.ycombinator.com/launches/QtT-palmier-pro-an-open-source-video-editor-your-agents-can-operate
+    date: null
+  - title: Palmier - AI that understands any codebase
+    url: https://www.ycombinator.com/launches/Lgb-palmier-ai-that-understands-any-codebase
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 29786
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/0186f2775062552b28ed6bdc42f5d5e89590738e.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

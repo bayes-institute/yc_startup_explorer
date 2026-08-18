@@ -1,0 +1,50 @@
+slug: toothy-ai
+name: Toothy AI
+website: https://www.toothy.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 4
+skipped: null
+error: null
+pages:
+  - url: https://www.toothy.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://toothy.ai/#pricing
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://connect.toothy.ai/meetings/explore/demo
+    route: /meetings/explore/demo
+    file: meetings/explore/demo.md
+    status: success
+    images_saved: 0
+  - url: https://toothy.ai/verifications
+    route: /verifications
+    file: verifications.md
+    status: success
+    images_saved: 4
+  - url: https://toothy.ai/billing
+    route: /billing
+    file: billing.md
+    status: success
+    images_saved: 0
+  - url: https://clinic.toothy.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://toothy.ai/assets/dentrix-logo-IBOZprWj.png
+    file: 01_dentrix-logo-IBOZprWj.png
+  - url: https://toothy.ai/assets/dentrix-ascend-logo-5U527XXc.png
+    file: 02_dentrix-ascend-logo-5U527XXc.png
+  - url: https://toothy.ai/assets/eaglesoft-logo-DWY6VIFJ.jpg
+    file: 03_eaglesoft-logo-DWY6VIFJ.jpg
+  - url: https://toothy.ai/assets/opendental-logo-byi9rkGt.png
+    file: 04_opendental-logo-byi9rkGt.png

@@ -1,0 +1,58 @@
+slug: skyways
+name: Skyways
+website: http://skyways.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://skyways.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 4
+  - url: https://www.skyways.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 3
+  - url: https://www.skyways.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://www.skyways.com/oil-gas
+    route: /oil-gas
+    file: oil-gas.md
+    status: success
+    images_saved: 0
+  - url: https://www.skyways.com/military-defense
+    route: /military-defense
+    file: military-defense.md
+    status: success
+    images_saved: 0
+  - url: https://www.skyways.com/newsroom
+    route: /newsroom
+    file: newsroom.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.skyways.com/_astro/video-still.KvHjdBXj_WuHxn.webp
+    file: 01_video-still_KvHjdBXj_WuHxn.webp
+  - url: https://www.skyways.com/_astro/hero.DmMP60zO_Z1mKK4i.webp
+    file: 02_hero_DmMP60zO_Z1mKK4i.webp
+  - url: https://www.skyways.com/_astro/v3-hover.BZwWRBFB_t27Og.webp
+    file: 03_v3-hover_BZwWRBFB_t27Og.webp
+  - url: https://www.skyways.com/_astro/v2-aboard-ship.Dm1shnLv_ZVithb.webp
+    file: 04_v2-aboard-ship_Dm1shnLv_ZVithb.webp
+  - url: https://www.skyways.com/_astro/hype-still.zGCakefh_1kEicT.webp
+    file: 05_hype-still_zGCakefh_1kEicT.webp
+  - url: https://www.skyways.com/_astro/image2.CrwZsZIk_v3iRL.webp
+    file: 06_image2_CrwZsZIk_v3iRL.webp
+  - url: https://www.skyways.com/_astro/image1.CXqs2Yt9_20n9Rg.webp
+    file: 07_image1_CXqs2Yt9_20n9Rg.webp
+  - url: https://www.skyways.com/_astro/hero.DmMP60zO_Z1mKK4i.webp
+    file: 08_hero_DmMP60zO_Z1mKK4i.webp

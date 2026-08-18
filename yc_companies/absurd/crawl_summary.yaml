@@ -1,0 +1,48 @@
+slug: absurd
+name: Absurd
+website: https://absurd.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 4
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://absurd.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://absurd.com/early-access
+    route: /early-access
+    file: early-access.md
+    status: success
+    images_saved: 0
+  - url: https://absurd.com/portfolio
+    route: /portfolio
+    file: portfolio.md
+    status: success
+    images_saved: 7
+  - url: https://absurd.com/tooling
+    route: /tooling
+    file: tooling.md
+    status: success
+    images_saved: 1
+images:
+  - url: https://lp.absurd.com/storage/v1/object/public/videos/covers/KalshiCover.jpg
+    file: 01_KalshiCover.jpg
+  - url: https://lp.absurd.com/storage/v1/object/public/videos/covers/Kalshi2Cover_v2.jpg
+    file: 02_Kalshi2Cover_v2.jpg
+  - url: https://lp.absurd.com/storage/v1/object/public/videos/covers/Micro2Cover.png
+    file: 04_Micro2Cover.png
+  - url: https://lp.absurd.com/storage/v1/object/public/videos/covers/Micro1Cover.jpg
+    file: 05_Micro1Cover.jpg
+  - url: https://lp.absurd.com/storage/v1/object/public/videos/covers/Whop20sCover.jpg
+    file: 06_Whop20sCover.jpg
+  - url: https://lp.absurd.com/storage/v1/object/public/videos/covers/BrexCover.jpg
+    file: 07_BrexCover.jpg
+  - url: https://lp.absurd.com/storage/v1/object/public/videos/covers/Knowlify2Cover.jpg
+    file: 08_Knowlify2Cover.jpg
+  - url: https://absurd.com/covers/newnarratives.png
+    file: 08_newnarratives.png

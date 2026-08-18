@@ -1,0 +1,60 @@
+slug: rutter
+name: Rutter
+website: https://rutter.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://rutter.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.rutter.com/our-features/rutter-link
+    route: /our-features/rutter-link
+    file: our-features/rutter-link.md
+    status: success
+    images_saved: 0
+  - url: https://www.rutter.com/our-features/apis
+    route: /our-features/apis
+    file: our-features/apis.md
+    status: success
+    images_saved: 0
+  - url: https://www.rutter.com/our-features/monitoring
+    route: /our-features/monitoring
+    file: our-features/monitoring.md
+    status: success
+    images_saved: 0
+  - url: https://www.rutter.com/our-features/unification-layer
+    route: /our-features/unification-layer
+    file: our-features/unification-layer.md
+    status: success
+    images_saved: 0
+  - url: https://www.rutter.com/integrations
+    route: /integrations
+    file: integrations.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://cdn.prod.website-files.com/6420a9777e674a070ce59910/661dc99b82e7693a9ec48b36_rutter-authentication-card-2x.webp
+    file: 01_661dc99b82e7693a9ec48b36_rutter-auth.webp
+  - url: https://cdn.prod.website-files.com/6420a9777e674a070ce59910/661dc9d2f81f183db3903afc_rutter-api-card-2x.webp
+    file: 02_661dc9d2f81f183db3903afc_rutter-api-.webp
+  - url: >-
+      https://cdn.prod.website-files.com/6420a9777e674a070ce59910/661dc9d44c768882178d8667_rutter-monitoring-card-2x.webp
+    file: 03_661dc9d44c768882178d8667_rutter-moni.webp
+  - url: https://cdn.prod.website-files.com/6420a9777e674a070ce59910/65e2b220feddec420d25d396_cta-background.webp
+    file: 04_65e2b220feddec420d25d396_cta-backgro.webp
+  - url: https://cdn.prod.website-files.com/6420a9777e674a070ce59910/6973cd65c75d53f77b9692bc_Aspire_logo.png
+    file: 05_6973cd65c75d53f77b9692bc_Aspire_logo.png
+  - url: https://cdn.prod.website-files.com/6420a9777e674a070ce59910/6973cd65c75d53f77b9692bc_Aspire_logo.png
+    file: 06_6973cd65c75d53f77b9692bc_Aspire_logo.png
+  - url: https://cdn.prod.website-files.com/6420a9777e674a070ce59910/6973cd65c75d53f77b9692bc_Aspire_logo.png
+    file: 07_6973cd65c75d53f77b9692bc_Aspire_logo.png
+  - url: https://cdn.prod.website-files.com/6420a9777e674a070ce59910/68fa7cbcf53b99b1bd71af7b_Partner%20logos.png
+    file: 08_68fa7cbcf53b99b1bd71af7b_Partner_20l.png

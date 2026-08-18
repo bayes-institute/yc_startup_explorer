@@ -1,0 +1,58 @@
+slug: cardda
+name: Cardda
+website: https://cardda.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://cardda.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.cardda.com/productos
+    route: /productos
+    file: productos.md
+    status: success
+    images_saved: 0
+  - url: https://www.cardda.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://blog.cardda.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.cardda.com/cuentas-por-pagar
+    route: /cuentas-por-pagar
+    file: cuentas-por-pagar.md
+    status: success
+    images_saved: 0
+  - url: https://www.cardda.com/transferencias
+    route: /transferencias
+    file: transferencias.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.cardda.com/assets/vendors/Sodimac.svg
+    file: 01_Sodimac.svg
+  - url: https://www.cardda.com/assets/images/mockup-final.webp
+    file: 02_mockup-final.webp
+  - url: https://www.cardda.com/assets/graphic-elements/Logo_cardda_black.svg
+    file: 03_Logo_cardda_black.svg
+  - url: https://www.cardda.com/assets/graphic-elements/Logo_cardda_black.svg
+    file: 04_Logo_cardda_black.svg
+  - url: https://www.cardda.com/assets/testimonials/AFP-Uno.webp
+    file: 05_AFP-Uno.webp
+  - url: https://www.cardda.com/assets/testimonials/Cardda-Image-Universidad-de-Chile.webp
+    file: 06_Cardda-Image-Universidad-de-Chile.webp
+  - url: https://www.cardda.com/assets/testimonials/Punto-Ticekt---Blog-1.webp
+    file: 07_Punto-Ticekt---Blog-1.webp
+  - url: https://www.cardda.com/assets/testimonials/kaufman.webp
+    file: 08_kaufman.webp

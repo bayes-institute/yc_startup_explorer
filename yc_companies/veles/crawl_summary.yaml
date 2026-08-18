@@ -1,0 +1,58 @@
+slug: veles
+name: Veles
+website: http://www.getveles.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://www.getveles.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: http://www.getveles.com/customers
+    route: /customers
+    file: customers.md
+    status: success
+    images_saved: 0
+  - url: http://www.getveles.com/customers/euna-solutions
+    route: /customers/euna-solutions
+    file: customers/euna-solutions.md
+    status: success
+    images_saved: 0
+  - url: http://www.getveles.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: http://www.getveles.com/demo
+    route: /demo
+    file: demo.md
+    status: success
+    images_saved: 0
+  - url: http://www.getveles.com/customers/procore
+    route: /customers/procore
+    file: customers/procore.md
+    status: success
+    images_saved: 0
+images:
+  - url: http://www.getveles.com/images/content/procore-hq-2.jpg
+    file: 01_procore-hq-2.jpg
+  - url: http://www.getveles.com/images/logo-light.svg
+    file: 02_logo-light.svg
+  - url: http://www.getveles.com/images/content/companies/euna.png
+    file: 03_euna.png
+  - url: http://www.getveles.com/images/content/companies/pepper.png
+    file: 04_pepper.png
+  - url: http://www.getveles.com/images/content/companies/turquoise-health.png
+    file: 05_turquoise-health.png
+  - url: http://www.getveles.com/images/content/companies/procore.svg
+    file: 06_procore.svg
+  - url: http://www.getveles.com/images/content/companies/maybern.svg
+    file: 07_maybern.svg
+  - url: http://www.getveles.com/images/logo-dark.svg
+    file: 08_logo-dark.svg

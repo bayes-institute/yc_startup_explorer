@@ -1,0 +1,58 @@
+slug: pally
+name: Pally
+website: https://pally.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://pally.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 6
+  - url: https://pally.com/story
+    route: /story
+    file: story.md
+    status: success
+    images_saved: 0
+  - url: https://pally.com/recipes
+    route: /recipes
+    file: recipes.md
+    status: success
+    images_saved: 2
+  - url: https://pally.com/recipes/price-scout
+    route: /recipes/price-scout
+    file: recipes/price-scout.md
+    status: success
+    images_saved: 0
+  - url: https://pally.com/whats-new
+    route: /whats-new
+    file: whats-new.md
+    status: success
+    images_saved: 0
+  - url: https://pally.com/compare
+    route: /compare
+    file: compare.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://pally.com/brand/app-icon-192.webp
+    file: 01_app-icon-192.webp
+  - url: https://pally.com/brand/app-icon-192.webp
+    file: 02_app-icon-192.webp
+  - url: https://pally.com/brand/app-icon-192.webp
+    file: 03_app-icon-192.webp
+  - url: https://pally.com/brand/app-icon-192.webp
+    file: 04_app-icon-192.webp
+  - url: https://pally.com/brand/app-icon-192.webp
+    file: 05_app-icon-192.webp
+  - url: https://pally.com/brand/logo.svg
+    file: 06_logo.svg
+  - url: https://pally.com/brand/app-icon-192.webp
+    file: 07_app-icon-192.webp
+  - url: https://pally.com/brand/app-icon-192.webp
+    file: 08_app-icon-192.webp

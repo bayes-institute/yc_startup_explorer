@@ -1,0 +1,64 @@
+slug: x3-builders
+name: Aecore
+website: https://www.aecore.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.aecore.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.aecore.com/team
+    route: /team
+    file: team.md
+    status: success
+    images_saved: 0
+  - url: https://www.aecore.com/projects
+    route: /projects
+    file: projects.md
+    status: success
+    images_saved: 0
+  - url: https://www.aecore.com/projects/abdera-therapeutics-ti
+    route: /projects/abdera-therapeutics-ti
+    file: projects/abdera-therapeutics-ti.md
+    status: success
+    images_saved: 0
+  - url: https://www.aecore.com/projects/payactiv-ti
+    route: /projects/payactiv-ti
+    file: projects/payactiv-ti.md
+    status: success
+    images_saved: 0
+  - url: https://www.aecore.com/projects/alamo-drafthouse-cinema-mountain-view
+    route: /projects/alamo-drafthouse-cinema-mountain-view
+    file: projects/alamo-drafthouse-cinema-mountain-view.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://cdn.prod.website-files.com/64b95410d47b58e50a306ca6/68de961e57e190405f160767_025-400-north-mccarthy-boulevard-100.85192.phr.025.web.jpg
+    file: 01_68de961e57e190405f160767_025-400-nor.jpg
+  - url: >-
+      https://cdn.prod.website-files.com/64b95410d47b58e50a306ca6/68bb0f566855de643a2f5b7b_050-2575-california-street.84216.phr.025.web.jpg
+    file: 02_68bb0f566855de643a2f5b7b_050-2575-ca.jpg
+  - url: >-
+      https://cdn.prod.website-files.com/64b95410d47b58e50a306ca6/67250513f688462b2c8a3fdd_070-901-gateway-boulevard.76439.phr.070.web.jpg
+    file: 03_67250513f688462b2c8a3fdd_070-901-gat.jpg
+  - url: >-
+      https://cdn.prod.website-files.com/64b95410d47b58e50a306ca6/68de961e57e190405f160767_025-400-north-mccarthy-boulevard-100.85192.phr.025.web.jpg
+    file: 04_68de961e57e190405f160767_025-400-nor.jpg
+  - url: >-
+      https://cdn.prod.website-files.com/64b95410d47b58e50a306ca6/68bb0f566855de643a2f5b7b_050-2575-california-street.84216.phr.025.web.jpg
+    file: 05_68bb0f566855de643a2f5b7b_050-2575-ca.jpg
+  - url: >-
+      https://cdn.prod.website-files.com/64b95410d47b58e50a306ca6/67250513f688462b2c8a3fdd_070-901-gateway-boulevard.76439.phr.070.web.jpg
+    file: 06_67250513f688462b2c8a3fdd_070-901-gat.jpg
+  - url: https://cdn.prod.website-files.com/64b95410d47b58e50a306ca6/6a2706367cc835f661f7bb9f_25057%20thumbnail%202.png
+    file: 07_6a2706367cc835f661f7bb9f_25057_20thu.png
+  - url: https://cdn.prod.website-files.com/64b95410d47b58e50a306ca6/6a2706367cc835f661f7bb9f_25057%20thumbnail%202.png
+    file: 08_6a2706367cc835f661f7bb9f_25057_20thu.png

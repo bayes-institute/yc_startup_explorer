@@ -1,0 +1,33 @@
+slug: bravi
+name: Bravi
+website: https://www.bravi.app/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 3
+pages_failed: 0
+images_downloaded: 3
+skipped: null
+error: null
+pages:
+  - url: https://www.bravi.app/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://www.bravi.app/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 2
+  - url: https://www.eu.pro.bravi.app/talk/dffbc066-70c3-42e4-90e4-8d42175239a4
+    route: /talk/dffbc066-70c3-42e4-90e4-8d42175239a4
+    file: talk/dffbc066-70c3-42e4-90e4-8d42175239a4.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.bravi.app/companies/pousse.svg?dpl=dpl_4F6APFuPjEdyY3p1kB28aMExwDcE
+    file: 01_pousse.svg
+  - url: https://www.bravi.app/logo.svg?dpl=dpl_4F6APFuPjEdyY3p1kB28aMExwDcE
+    file: 02_logo.svg
+  - url: https://www.bravi.app/logo.svg?dpl=dpl_4F6APFuPjEdyY3p1kB28aMExwDcE
+    file: 03_logo.svg

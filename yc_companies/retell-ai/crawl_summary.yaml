@@ -1,0 +1,58 @@
+slug: retell-ai
+name: Retell AI
+website: https://retellai.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://retellai.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.retellai.com/features/call-transfer
+    route: /features/call-transfer
+    file: features/call-transfer.md
+    status: success
+    images_saved: 0
+  - url: https://www.retellai.com/features/book-appointments
+    route: /features/book-appointments
+    file: features/book-appointments.md
+    status: success
+    images_saved: 0
+  - url: https://www.retellai.com/features/knowledge-base
+    route: /features/knowledge-base
+    file: features/knowledge-base.md
+    status: success
+    images_saved: 0
+  - url: https://www.retellai.com/features/navigate-ivr
+    route: /features/navigate-ivr
+    file: features/navigate-ivr.md
+    status: success
+    images_saved: 0
+  - url: https://www.retellai.com/features/batch-call
+    route: /features/batch-call
+    file: features/batch-call.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/6930d2d115912f84962e4a02/69368599c75712dd12cd7a97_home-highlights-image-x2.webp
+    file: 01_69368599c75712dd12cd7a97_home-highli.webp
+  - url: https://cdn.prod.website-files.com/64ada0f2685b2d18caa5e699/69c81c337304809aa77ab8fb_svgexport-11.svg
+    file: 02_69c81c337304809aa77ab8fb_svgexport-1.svg
+  - url: https://cdn.prod.website-files.com/64ada0f2685b2d18caa5e699/69c81c337304809aa77ab8fb_svgexport-11.svg
+    file: 03_69c81c337304809aa77ab8fb_svgexport-1.svg
+  - url: https://cdn.prod.website-files.com/6930d2d115912f84962e4a02/69368599e764192fcb83c0a4_banner-2-image-x2.webp
+    file: 04_69368599e764192fcb83c0a4_banner-2-im.webp
+  - url: https://cdn.prod.website-files.com/64ada0f2685b2d18caa5e699/69c81c340718ccf5f8e1b285_svgexport-10.svg
+    file: 05_69c81c340718ccf5f8e1b285_svgexport-1.svg
+  - url: https://cdn.prod.website-files.com/64ada0f2685b2d18caa5e699/69c81c340718ccf5f8e1b285_svgexport-10.svg
+    file: 06_69c81c340718ccf5f8e1b285_svgexport-1.svg
+  - url: https://cdn.prod.website-files.com/64ada0f2685b2d18caa5e699/69c81c33200605c68e3f2db6_svgexport-22.svg
+    file: 07_69c81c33200605c68e3f2db6_svgexport-2.svg
+  - url: https://cdn.prod.website-files.com/64ada0f2685b2d18caa5e699/69c81c33200605c68e3f2db6_svgexport-22.svg
+    file: 08_69c81c33200605c68e3f2db6_svgexport-2.svg

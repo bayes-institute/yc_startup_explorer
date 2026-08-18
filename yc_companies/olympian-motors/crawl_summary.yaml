@@ -1,0 +1,48 @@
+slug: olympian-motors
+name: Olympian Motors
+website: https://olympianmotors.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 3
+skipped: null
+error: null
+pages:
+  - url: https://olympianmotors.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://olympianmotors.com/demo-days
+    route: /demo-days
+    file: demo-days.md
+    status: success
+    images_saved: 0
+  - url: https://olympianmotors.com/llms.txt
+    route: /llms.txt
+    file: llms.txt.md
+    status: success
+    images_saved: 0
+  - url: https://olympianmotors.com/llms-full.txt
+    route: /llms-full.txt
+    file: llms-full.txt.md
+    status: success
+    images_saved: 0
+  - url: https://olympianmotors.com/skill.md
+    route: /skill.md
+    file: skill.md.md
+    status: success
+    images_saved: 0
+  - url: https://olympianmotors.com/model-O1
+    route: /model-O1
+    file: model-O1.md
+    status: success
+    images_saved: 2
+images:
+  - url: https://olympianmotors.com/_next/static/media/logo.1fb8db2a.svg
+    file: 01_logo_1fb8db2a.svg
+  - url: https://olympianmotors.com/images/company/Bottom.jpg
+    file: 02_Bottom.jpg
+  - url: https://olympianmotors.com/_next/static/media/logo.1fb8db2a.svg
+    file: 03_logo_1fb8db2a.svg

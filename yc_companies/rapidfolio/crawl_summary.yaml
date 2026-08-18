@@ -1,0 +1,53 @@
+slug: rapidfolio
+name: Rapidfolio
+website: https://rapidfolio.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://rapidfolio.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://rapidfolio.com/faq
+    route: /faq
+    file: faq.md
+    status: success
+    images_saved: 0
+  - url: https://rapidfolio.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://docs.rapidfolio.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://app.rapidfolio.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://rapidfolio.com/images/logo_primary.svg
+    file: 01_logo_primary.svg
+  - url: https://rapidfolio.com/images/redesign/finance-desk-760.webp
+    file: 02_finance-desk-760.webp
+  - url: https://rapidfolio.com/images/redesign/data-center-760.webp
+    file: 03_data-center-760.webp
+  - url: https://rapidfolio.com/images/redesign/analytics-760.webp
+    file: 04_analytics-760.webp
+  - url: https://rapidfolio.com/images/integrations/jira.webp
+    file: 05_jira.webp
+  - url: https://rapidfolio.com/images/integrations/onfido.webp
+    file: 06_onfido.webp
+  - url: https://rapidfolio.com/images/integrations/linear.webp
+    file: 07_linear.webp
+  - url: https://rapidfolio.com/images/integrations/slack.webp
+    file: 08_slack.webp

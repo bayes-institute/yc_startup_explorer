@@ -1,0 +1,42 @@
+slug: backerkit
+name: BackerKit
+website: https://backerkit.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://backerkit.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.backerkit.com/features
+    route: /features
+    file: features.md
+    status: success
+    images_saved: 0
+  - url: https://www.backerkit.com/c/projects/lily-moon-suits/soup-the-dragon?ref=bk-discover-hero-feature
+    route: /c/projects/lily-moon-suits/soup-the-dragon
+    file: c/projects/lily-moon-suits/soup-the-dragon.md
+    status: success
+    images_saved: 0
+  - url: https://www.backerkit.com/pricings
+    route: /pricings
+    file: pricings.md
+    status: success
+    images_saved: 0
+  - url: https://www.backerkit.com/customers
+    route: /customers
+    file: customers.md
+    status: success
+    images_saved: 0
+  - url: https://www.backerkit.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+images: []

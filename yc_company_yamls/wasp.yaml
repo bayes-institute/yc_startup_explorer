@@ -1,0 +1,75 @@
+slug: wasp
+name: Wasp
+url: https://www.ycombinator.com/companies/wasp
+tagline: Configuration language for building enterprise web apps 10x faster
+description: "Wasp is a simple configuration language for building enterprise web apps with less code and best practices. If a developer wants to build an app like Instacart, they need to know a dozen different technologies and how to make them work together - Wasp solves this problem while still letting developers use React, Node.js and their other favourite tools.\r\n\r\nWe will enable enterprises to build modern apps quickly at scale, like Databricks did for data management."
+batch: W21
+batch_name: Winter 2021
+status: Active
+year_founded: 2020
+team_size: 2
+location: Zagreb, Croatia
+city: Zagreb
+country: HR
+industries:
+  - Developer Tools
+  - Open Source
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: Build, Test & Developer Experience
+    confidence: 0.87
+    rationale: Wasp is a configuration language and framework for building enterprise web applications faster, targeting developers who want to reduce boilerplate in full-stack app development.
+tags: null
+links:
+  website: https://wasp-lang.dev/
+  linkedin: https://www.linkedin.com/company/71519348
+  twitter: https://twitter.com/wasplang
+  facebook: null
+  crunchbase: null
+  github: https://github.com/wasp-lang
+founders:
+  - name: Matija Šošić
+    role: Founder
+    bio: |-
+      Comp Sci MSc & Software Engineer.
+      I am excited about clean code, functional programming, web dev, building teams and useful products. In my free time I enjoy calisthenics and photography.
+
+      Experience:
+      - led engineering team at Lifebit Biotech
+      - Techstars Tech Associate (London), cohort of 2017
+      - CEO & Co-founder @ TalkBook (https://talkbook.co/home)
+      - Noom, New York - SWE internship (2014)
+      - A*Star, Bioinformatics institute Singapore - research internship (2011)
+    twitter: https://twitter.com/MatijaSosic
+    linkedin: https://www.linkedin.com/in/matijasosic
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ab2af3b7f638a4d4a7940797a15077a0c8345d1a.jpg
+  - name: Martin Sosic
+    role: Founder
+    bio: |
+      Software engineer, computer scientist (M.Sc.) and entrepreneur.
+      I am excited about building a product, open source, functional programming, web development, clean code, customer development.
+      Ex algorithmic competitor, SWE intern at Google, Palantir and Bioinformatic Institute (Singapore), author of Edlib library, dev associate at Techstars 2017, founder of Talkbook (startup), led engineering team at Lifebit.ai.
+      I love mechanical keyboards, emacs, haskell, calisthenics and playing instruments.
+    twitter: https://x.com/martinsosic
+    linkedin: https://www.linkedin.com/in/martinsosic
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c6e736a95346f2eeb1c60491a25190ac3069bad4.jpg
+news:
+  - title: Wasp's platform is the glue that holds web dev apps together | TechCrunch
+    url: https://techcrunch.com/2025/04/17/wasps-platform-is-the-glue-that-holds-web-apps-together/
+    date: Apr 17, 2025
+  - title: YC grad Wasp land $1.5M seed to help developers build web apps faster – TechCrunch
+    url: https://techcrunch.com/2021/10/04/yc-grads-wasp-land-1-5m-seed-to-help-developers-build-web-apps-faster/
+    date: Oct 04, 2021
+launches:
+  - title: 🐝 Wasp Beta - Develop full-stack web apps in React & Node.js without boilerplate
+    url: https://www.ycombinator.com/launches/HbQ-wasp-beta-develop-full-stack-web-apps-in-react-node-js-without-boilerplate
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 23452
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/c0dfc65176d7169b24399e9ad69bc08681240583.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

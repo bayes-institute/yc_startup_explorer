@@ -1,0 +1,58 @@
+slug: take-app
+name: Take App
+website: https://www.take.app
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.take.app
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.take.app/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.take.app/products/whatsapp
+    route: /products/whatsapp
+    file: products/whatsapp.md
+    status: success
+    images_saved: 0
+  - url: https://www.take.app/products/payments
+    route: /products/payments
+    file: products/payments.md
+    status: success
+    images_saved: 0
+  - url: https://www.take.app/products/workflows
+    route: /products/workflows
+    file: products/workflows.md
+    status: success
+    images_saved: 0
+  - url: https://www.take.app/products
+    route: /products
+    file: products.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.take.app/marketing/images/checkout-form.png?width=3840&quality=75
+    file: 01_checkout-form.png
+  - url: https://cdn.take.app/marketing/images/checkout-form.png?width=3840&quality=75
+    file: 02_checkout-form.png
+  - url: https://cdn.take.app/marketing/images/catalog/fashion.png?width=3840&quality=75
+    file: 03_fashion.png
+  - url: https://cdn.take.app/marketing/images/catalog/fashion.png?width=3840&quality=75
+    file: 04_fashion.png
+  - url: https://cdn.take.app/marketing/images/catalog/food.png?width=3840&quality=75
+    file: 05_food.png
+  - url: https://cdn.take.app/marketing/images/catalog/food.png?width=3840&quality=75
+    file: 06_food.png
+  - url: https://cdn.take.app/marketing/images/seo-serp.png?width=3840&quality=75
+    file: 07_seo-serp.png
+  - url: https://cdn.take.app/marketing/images/catalog/laundry.png?width=3840&quality=75
+    file: 08_laundry.png

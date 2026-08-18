@@ -1,0 +1,58 @@
+slug: khatabook
+name: Khatabook
+website: https://khatabook.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://khatabook.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 7
+  - url: https://khatabook.com/about/
+    route: /about/
+    file: about.md
+    status: success
+    images_saved: 1
+  - url: https://khatabook.com/hiring/
+    route: /hiring/
+    file: hiring.md
+    status: success
+    images_saved: 0
+  - url: https://khatabook.com/blog/
+    route: /blog/
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://newsroom.khatabook.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://khatabook.com/lending-partner
+    route: /lending-partner
+    file: lending-partner.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://khatabook-assets.s3.amazonaws.com/media/post/2023-04-17_071513.6522650000.webp
+    file: 01_2023-04-17_071513_6522650000.webp
+  - url: https://khatabook-assets.s3.amazonaws.com/media/post/2023-04-17_071338.1721490000.webp
+    file: 02_2023-04-17_071338_1721490000.webp
+  - url: https://khatabook-assets.s3.amazonaws.com/media/post/2023-04-17_070901.2046820000.webp
+    file: 03_2023-04-17_070901_2046820000.webp
+  - url: https://khatabook-assets.s3.amazonaws.com/media/post/2023-04-17_070517.8370720000.webp
+    file: 04_2023-04-17_070517_8370720000.webp
+  - url: https://khatabook-assets.s3.amazonaws.com/media/post/2021-06-11_085440.7923620000.webp
+    file: 06_2021-06-11_085440_7923620000.webp
+  - url: https://khatabook-assets.s3.amazonaws.com/media/post/2021-06-06_121825.7177350000.webp
+    file: 07_2021-06-06_121825_7177350000.webp
+  - url: https://khatabook-assets.s3.amazonaws.com/media/post/2021-06-06_120527.7163460000.webp
+    file: 08_2021-06-06_120527_7163460000.webp
+  - url: https://khatabook-assets.s3.amazonaws.com/static/images/about/angelInvestors/Balaji-Srinivasan.webp
+    file: 08_Balaji-Srinivasan.webp

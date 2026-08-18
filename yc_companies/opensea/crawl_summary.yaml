@@ -1,0 +1,42 @@
+slug: opensea
+name: OpenSea
+website: https://opensea.io
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://opensea.io
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://opensea.io/collection/gate-0/overview
+    route: /collection/gate-0/overview
+    file: collection/gate-0/overview.md
+    status: success
+    images_saved: 0
+  - url: https://opensea.io/collection/doomscrollx/overview
+    route: /collection/doomscrollx/overview
+    file: collection/doomscrollx/overview.md
+    status: success
+    images_saved: 0
+  - url: https://opensea.io/collection/little-worlds-robin/overview
+    route: /collection/little-worlds-robin/overview
+    file: collection/little-worlds-robin/overview.md
+    status: success
+    images_saved: 0
+  - url: https://opensea.io/collection/bettertogether/overview
+    route: /collection/bettertogether/overview
+    file: collection/bettertogether/overview.md
+    status: success
+    images_saved: 0
+  - url: https://opensea.io/collection/no-such-thing-as-overgrowth-by-amber-vittoria/overview
+    route: /collection/no-such-thing-as-overgrowth-by-amber-vittoria/overview
+    file: collection/no-such-thing-as-overgrowth-by-amber-vittoria/overview.md
+    status: success
+    images_saved: 0
+images: []

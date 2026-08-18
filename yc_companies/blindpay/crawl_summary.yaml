@@ -1,0 +1,56 @@
+slug: blindpay
+name: BlindPay
+website: https://blindpay.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://blindpay.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 3
+  - url: https://blindpay.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 3
+  - url: https://trust.blindpay.com/?tab=securityControls&frameworks=soc2_v1
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://trust.blindpay.com/?ta"
+  - url: https://blindpay.com/ai
+    route: /ai
+    file: ai.md
+    status: success
+    images_saved: 2
+  - url: https://app.blindpay.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://blindpay.com/global-payments
+    route: /global-payments
+    file: global-payments.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://blindpay.com/brand/soc2.png
+    file: 01_soc2.png
+  - url: https://blindpay.com/brand/gdpr.webp
+    file: 02_gdpr.webp
+  - url: https://blindpay.com/brand/dora.webp
+    file: 03_dora.webp
+  - url: https://blindpay.com/brand/soc2.png
+    file: 04_soc2.png
+  - url: https://blindpay.com/brand/gdpr.webp
+    file: 05_gdpr.webp
+  - url: https://blindpay.com/brand/dora.webp
+    file: 06_dora.webp
+  - url: https://blindpay.com/brand/soc2.png
+    file: 07_soc2.png
+  - url: https://blindpay.com/brand/gdpr.webp
+    file: 08_gdpr.webp

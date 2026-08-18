@@ -1,0 +1,58 @@
+slug: encarte
+name: Canopy (was Encarte)
+website: https://www.heycanopy.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.heycanopy.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.heycanopy.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.heycanopy.com/request-demo
+    route: /request-demo
+    file: request-demo.md
+    status: success
+    images_saved: 0
+  - url: https://www.heycanopy.com/career
+    route: /career
+    file: career.md
+    status: success
+    images_saved: 0
+  - url: https://www.heycanopy.com/syndicate-co-investments
+    route: /syndicate-co-investments
+    file: syndicate-co-investments.md
+    status: success
+    images_saved: 0
+  - url: https://www.heycanopy.com/private-funds
+    route: /private-funds
+    file: private-funds.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/61c1c0b4e368108c5ab02f30/61ca120d55dce2a90d9018c4_Shape-Background.svg
+    file: 01_61ca120d55dce2a90d9018c4_Shape-Backg.svg
+  - url: https://cdn.prod.website-files.com/61c1c0b4e368108c5ab02f30/61ca188a55dce22f0a905be1_haze-bg.svg
+    file: 02_61ca188a55dce22f0a905be1_haze-bg.svg
+  - url: https://cdn.prod.website-files.com/61c1c0b4e368108c5ab02f30/61ca120d55dce2a90d9018c4_Shape-Background.svg
+    file: 03_61ca120d55dce2a90d9018c4_Shape-Backg.svg
+  - url: https://cdn.prod.website-files.com/61c1c0b4e368108c5ab02f30/61cbffde5645551f47f038d3_bg-png.png
+    file: 04_61cbffde5645551f47f038d3_bg-png.png
+  - url: https://cdn.prod.website-files.com/61c1c0b4e368108c5ab02f30/61cc029c51636478b20e22c8_dots-grey.png
+    file: 05_61cc029c51636478b20e22c8_dots-grey.png
+  - url: https://cdn.prod.website-files.com/61c1c0b4e368108c5ab02f30/61cb2ca145839336afce223c_bg-dots.png
+    file: 06_61cb2ca145839336afce223c_bg-dots.png
+  - url: https://cdn.prod.website-files.com/61c1c0b4e368108c5ab02f30/61cc029c51636478b20e22c8_dots-grey.png
+    file: 07_61cc029c51636478b20e22c8_dots-grey.png
+  - url: https://cdn.prod.website-files.com/61c1c0b4e368108c5ab02f30/61cbffde5645551f47f038d3_bg-png.png
+    file: 08_61cbffde5645551f47f038d3_bg-png.png

@@ -1,0 +1,62 @@
+slug: instacart
+name: Instacart
+website: https://www.instacart.com
+status: Public
+crawled_at: '2026-08-09'
+pages_visited: 4
+pages_failed: 2
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.instacart.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 3
+  - url: https://www.instacart.com/company/retailer-platform/retailer-inquiries
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.instacart.com/comp"
+  - url: https://www.instacart.com/p/how-to-save-money-on-groceries-instacart
+    status: failed
+    error: 'page.evaluate: Execution context was destroyed, most likely because of a navigation'
+  - url: https://www.instacart.com/p/how-does-instacart-work
+    route: /p/how-does-instacart-work
+    file: p/how-does-instacart-work.md
+    status: success
+    images_saved: 5
+  - url: https://www.instacart.com/categories/316-food
+    route: /categories/316-food
+    file: categories/316-food.md
+    status: success
+    images_saved: 0
+  - url: https://www.instacart.com/categories/1772-electronics/2523-security
+    route: /categories/1772-electronics/2523-security
+    file: categories/1772-electronics/2523-security.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://www.instacart.com/assets/homepage/download_QR_code-ab339f5990df4ab486f77ec8bb373d364096838db9cfd4a7cfc8459633aa1d5b.png
+    file: 01_download_QR_code-ab339f5990df4ab486f.png
+  - url: >-
+      https://www.instacart.com/assets/homepage/affordability-hero-3a7ab0e389e5f4f278b4715eec95775f1d7d969323d22277199898ce605c6f56.png
+    file: 02_affordability-hero-3a7ab0e389e5f4f27.png
+  - url: >-
+      https://www.instacart.com/assets/homepage/QR_code_left-d5860cb8e299f89f4a14b7f556d11052dc21f59d54fdd69e2b2154538fc31946.png
+    file: 03_QR_code_left-d5860cb8e299f89f4a14b7f.png
+  - url: >-
+      https://www.instacart.com/assets/beetstrap/brand/2022/carrotlogo-1286c257354036d178c09e815906198eb7f012b8cdc4f6f8ec86d3e64d799a5b.png
+    file: 04_carrotlogo-1286c257354036d178c09e815.png
+  - url: >-
+      https://www.instacart.com/assets/beetstrap/brand/2022/carrotlogo-1286c257354036d178c09e815906198eb7f012b8cdc4f6f8ec86d3e64d799a5b.png
+    file: 05_carrotlogo-1286c257354036d178c09e815.png
+  - url: >-
+      https://www.instacart.com/assets/footer/2022/carrot-footer-acffa90f16b04b4ec635f507baed133cdf562058823c3e517b7d7d9a9742fd84.svg
+    file: 06_carrot-footer-acffa90f16b04b4ec635f5.svg
+  - url: >-
+      https://www.instacart.com/assets/beetstrap/brand/2022/instacart-logo-color-6678cb82d531f8910d5ba270a11a7e9b56fc261371bda42ea7a5abeff3492e1c.svg
+    file: 07_instacart-logo-color-6678cb82d531f89.svg
+  - url: >-
+      https://www.instacart.com/assets/beetstrap/brand/2022/instacart-logo-color-6678cb82d531f8910d5ba270a11a7e9b56fc261371bda42ea7a5abeff3492e1c.svg
+    file: 08_instacart-logo-color-6678cb82d531f89.svg

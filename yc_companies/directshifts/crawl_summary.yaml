@@ -1,0 +1,64 @@
+slug: directshifts
+name: DirectShifts
+website: https://directshifts.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://directshifts.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: >-
+      https://www.directshifts.com/for-clinicians?utm_source=mkt-website&utm_medium=mkt-navbar&utm_campaign=mkt-how-it-works&utm_content=08092026
+    route: /for-clinicians
+    file: for-clinicians.md
+    status: success
+    images_saved: 0
+  - url: >-
+      https://www.directshifts.com/healthcare-staffing-solutions?utm_source=mkt-website&utm_medium=mkt-navbar&utm_campaign=mkt-sourcing-and-staffing-solutions&utm_content=08092026
+    route: /healthcare-staffing-solutions
+    file: healthcare-staffing-solutions.md
+    status: success
+    images_saved: 0
+  - url: >-
+      https://www.directshifts.com/telehealth-staffing?utm_source=mkt-website&utm_medium=mkt-navbar&utm_campaign=mkt-telehealth-staffing-solutions&utm_content=08092026
+    route: /telehealth-staffing
+    file: telehealth-staffing.md
+    status: success
+    images_saved: 0
+  - url: >-
+      https://www.directshifts.com/telehealth-recruitment?utm_source=mkt-website&utm_medium=mkt-navbar&utm_campaign=mkt-telehealth-recruitment-solutions&utm_content=08092026
+    route: /telehealth-recruitment
+    file: telehealth-recruitment.md
+    status: success
+    images_saved: 0
+  - url: >-
+      https://www.directshifts.com/case-studies/how-headway-used-a-single-platform-to-scale-provider-onboarding-nationwide
+    route: /case-studies/how-headway-used-a-single-platform-to-scale-provider-onboarding-nationwide
+    file: case-studies/how-headway-used-a-single-platform-to-scale-provider-onboarding-nationwide.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://cdn.prod.website-files.com/5abebcf1b3e0cb4bb9718bba/66daf6ff4fb2040931c02728_Discover_Jobs_section_img.webp
+    file: 01_66daf6ff4fb2040931c02728_Discover_Jo.webp
+  - url: https://cdn.prod.website-files.com/5abebcf1b3e0cb4bb9718bba/66daf6e06bdda39c3d23720c_Home_Hero_Image.webp
+    file: 02_66daf6e06bdda39c3d23720c_Home_Hero_I.webp
+  - url: https://cdn.prod.website-files.com/5abebcf1b3e0cb4bb9718bba/693a609a0e1de860b32cb8a4_walmart_logo_horiz.png
+    file: 03_693a609a0e1de860b32cb8a4_walmart_log.png
+  - url: https://cdn.prod.website-files.com/5abebcf1b3e0cb4bb9718bba/693a609a0e1de860b32cb8a4_walmart_logo_horiz.png
+    file: 04_693a609a0e1de860b32cb8a4_walmart_log.png
+  - url: https://cdn.prod.website-files.com/5abebcf1b3e0cb4bb9718bba/690de71575f76fb11bdfdfb7_rating-client-img.png
+    file: 05_690de71575f76fb11bdfdfb7_rating-clie.png
+  - url: https://cdn.prod.website-files.com/5abebcf1b3e0cb4bb9718bba/69393a40efc8b9339602f28f_River.svg
+    file: 06_69393a40efc8b9339602f28f_River.svg
+  - url: https://cdn.prod.website-files.com/5abebcf1b3e0cb4bb9718bba/69393a41540da25bac797822_Healthier%20Minds.svg
+    file: 07_69393a41540da25bac797822_Healthier_2.svg
+  - url: https://cdn.prod.website-files.com/5abebcf1b3e0cb4bb9718bba/69393a41e1ed4951b81a6ce8_Mira%20Mace.svg
+    file: 08_69393a41e1ed4951b81a6ce8_Mira_20Mace.svg

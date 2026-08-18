@@ -1,0 +1,53 @@
+slug: deeptrace
+name: Deeptrace
+website: https://deeptrace.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://deeptrace.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://deeptrace.com/case-studies/mintlify
+    route: /case-studies/mintlify
+    file: case-studies/mintlify.md
+    status: success
+    images_saved: 0
+  - url: https://deeptrace.com/case-studies/opendoor
+    route: /case-studies/opendoor
+    file: case-studies/opendoor.md
+    status: success
+    images_saved: 0
+  - url: https://deeptrace.com/case-studies
+    route: /case-studies
+    file: case-studies.md
+    status: success
+    images_saved: 0
+  - url: https://app.deeptrace.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://deeptrace.com/_next/static/media/AlertIntelligence.df3a43ab.svg?dpl=dpl_4YrU4FtFCcBVL6HQm2iSap2bxSkj
+    file: 01_AlertIntelligence_df3a43ab.svg
+  - url: https://deeptrace.com/_next/static/media/RootCauseAnalysis.ebe4970a.svg?dpl=dpl_4YrU4FtFCcBVL6HQm2iSap2bxSkj
+    file: 02_RootCauseAnalysis_ebe4970a.svg
+  - url: https://deeptrace.com/_next/static/media/RootCauseAnalysis.ebe4970a.svg?dpl=dpl_4YrU4FtFCcBVL6HQm2iSap2bxSkj
+    file: 03_RootCauseAnalysis_ebe4970a.svg
+  - url: https://deeptrace.com/_next/static/media/AskAnything.171dede0.svg?dpl=dpl_4YrU4FtFCcBVL6HQm2iSap2bxSkj
+    file: 04_AskAnything_171dede0.svg
+  - url: https://deeptrace.com/_next/static/media/Actions.dabd0adf.svg?dpl=dpl_4YrU4FtFCcBVL6HQm2iSap2bxSkj
+    file: 05_Actions_dabd0adf.svg
+  - url: https://deeptrace.com/_next/static/media/Actions.dabd0adf.svg?dpl=dpl_4YrU4FtFCcBVL6HQm2iSap2bxSkj
+    file: 06_Actions_dabd0adf.svg
+  - url: https://deeptrace.com/_next/static/media/Integrations.403a9a8c.svg?dpl=dpl_4YrU4FtFCcBVL6HQm2iSap2bxSkj
+    file: 07_Integrations_403a9a8c.svg
+  - url: https://deeptrace.com/_next/static/media/AlertIntelligence.df3a43ab.svg?dpl=dpl_4YrU4FtFCcBVL6HQm2iSap2bxSkj
+    file: 08_AlertIntelligence_df3a43ab.svg

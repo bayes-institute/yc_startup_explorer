@@ -1,0 +1,42 @@
+slug: metorial
+name: Metorial
+website: https://metorial.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://metorial.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://metorial.com/features
+    route: /features
+    file: features.md
+    status: success
+    images_saved: 0
+  - url: https://metorial.com/integrations
+    route: /integrations
+    file: integrations.md
+    status: success
+    images_saved: 0
+  - url: https://metorial.com/integrations/categories/security
+    route: /integrations/categories/security
+    file: integrations/categories/security.md
+    status: success
+    images_saved: 0
+  - url: https://metorial.com/integrations/duo-security
+    route: /integrations/duo-security
+    file: integrations/duo-security.md
+    status: success
+    images_saved: 0
+  - url: https://metorial.com/integrations/categories/security/page/2
+    route: /integrations/categories/security/page/2
+    file: integrations/categories/security/page/2.md
+    status: success
+    images_saved: 0
+images: []

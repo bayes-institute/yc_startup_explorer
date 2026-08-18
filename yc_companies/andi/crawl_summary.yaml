@@ -1,0 +1,58 @@
+slug: andi
+name: Andi
+website: https://AndiAI.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://AndiAI.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://andiai.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://andiai.com/faq
+    route: /faq
+    file: faq.md
+    status: success
+    images_saved: 0
+  - url: https://andiai.com/community
+    route: /community
+    file: community.md
+    status: success
+    images_saved: 0
+  - url: https://andiai.com/blogs
+    route: /blogs
+    file: blogs.md
+    status: success
+    images_saved: 0
+  - url: https://andiai.com/api
+    route: /api
+    file: api.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://andiai.com/images/andi-hero-desktop.png
+    file: 01_andi-hero-desktop.png
+  - url: https://andiai.com/images/carousel-researchers.png
+    file: 02_carousel-researchers.png
+  - url: https://andiai.com/images/andi-hero-mobile.png
+    file: 03_andi-hero-mobile.png
+  - url: https://andiai.com/images/carousel-privacy.png
+    file: 04_carousel-privacy.png
+  - url: https://andiai.com/images/carousel-developers.png
+    file: 05_carousel-developers.png
+  - url: https://andiai.com/images/blog/andi-yc-advisor-v2.jpeg
+    file: 06_andi-yc-advisor-v2.jpeg
+  - url: https://andiai.com/images/blog/airun-announcement.jpg
+    file: 07_airun-announcement.jpg
+  - url: https://andiai.com/images/blog/pcmag-review-2026-03.png
+    file: 08_pcmag-review-2026-03.png

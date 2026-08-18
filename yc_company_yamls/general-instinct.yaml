@@ -1,0 +1,60 @@
+slug: general-instinct
+name: General Instinct
+url: https://www.ycombinator.com/companies/general-instinct
+tagline: Inference Infrastructure for Physical AI
+description: null
+batch: P26
+batch_name: Spring 2026
+status: Active
+year_founded: 2026
+team_size: 2
+location: San Francisco
+city: San Francisco
+country: US
+industries: null
+market_industries:
+  primary: AI
+  secondary: null
+  segment:
+    l1: Enabling AI
+    l2: Compute & Silicon
+    l3: Edge & Specialized Compute
+    confidence: 0.75
+    adjacent: Enabling AI > Deploy & Control > Inference, Serving & MLOps
+    rationale: General Instinct provides inference infrastructure specifically for physical AI systems, which requires edge-optimized or workload-specific compute rather than cloud-generic GPU infrastructure. The physical AI specialization points to Edge & Specialized Compute.
+tags: null
+links:
+  website: https://general-instinct.com/
+  linkedin: https://www.linkedin.com/company/general-instinct/
+  twitter: null
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Bill Jiao
+    role: Founder
+    bio: worked on Siemens' first multimodal foundation model, secured 2 patents on tardigrade proteins as a junior in high school, now building edge intelligence for physical AI.
+    twitter: https://x.com/BillJiao930
+    linkedin: https://www.linkedin.com/in/zhandong-jiao
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/524ded9c0f2c5c51662b75aa35a6b47d0230b153.jpg
+  - name: Guanming Wang
+    role: Founder
+    bio: Building inference infrastructure for robotic world models. Former Google DeepMind reinforcement learning researcher with robotics research published at ICRA at age 17. Previously conducted robotics research at UCL and Tsinghua University.
+    twitter: https://x.com/Guanming717
+    linkedin: https://www.linkedin.com/in/guanming-wang/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/229264e545e631dc6b28622345796c47929eedd6.jpg
+news: []
+launches:
+  - title: General Instinct - The deployment layer for physical intelligence
+    url: https://www.ycombinator.com/launches/QPE-general-instinct-the-deployment-layer-for-physical-intelligence
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 31456
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/e506831e9805799a19c0fa94ac85f0578ee4374e.png
+  primary_group_partner:
+    id: 5628
+    full_name: Nicolas Dessaigne
+    avatar_thumb_url: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2827f95ab4f63f6fc0195211105d03de01ff1381.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAQC4NIECAFD7WTEAK%2F20260809%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20260809T071201Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjELf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJHMEUCIBVkyxvBxs4BAyXWMOfoVpGN%2B%2BXvas1WkN9BzELGFCuUAiEApsI0TW5g%2BO%2Fe82JxV0RdmIJv%2Byag2PVpySNhb4sXAD0q7gMIgP%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgwwMDYyMDE4MTEwNzIiDK1BNJtyXlhqv0R9wirCAxl9xHIXqwlCNgwirkPYBngm8nDslWRQhVlGLmQNM3ttf5BNzvVHYNUQq%2B8KZDd6fzebx4P8%2BoGegSbFVm5FGP%2Fk%2F36qZo3Twnhzd39b2JyKPZu19JCqKaIc4Rp%2F7k%2FOdWXPfJiaf1iR3vehFz8n0lKhM3Mx6mYyQeFPn3U9haVKZ9troa2XTPM6H28TCcNXy2gPcH4Dh3qW51dTeaER0tkU3KwxSrq9knQlPzj1od1X2olFSfO2bdRHYCR%2FzZiXiqKTK76Vxk7y5DBREFiB6DBfBZHwGZj6k7iBz42nrFPmp7mWjqv69BMLzYIssiXUxMnCkU8C30C7KxJlzTeb3Qjl0Rb4J5vIIZBwVAYvrS2jLntcJZRMHLPBCZnmMzUuzVvL3EVP5qUx%2FDyAVBOgyGxKd45EfJnQaUyCpq90c8HIMtNVGMmmoscBKLzT7SPkCVYih6qoabHME84GKLByrQtBX4Y9r669dHA1Y%2FsQbl5ogHJlfsO1Yk68BCDoBkXkd4kjdwYoEtCktzmkW6Y96e5382I%2BFmDc0OlOcZysNo%2BlcP3cZLq4J5KIct8VWMR3F05nexPF%2F9fw%2FR%2F2GGNTLTs6BjC3xuDTBjqlARIe8q6TX7h4Z6hcwPh%2Fs%2F5fhQVdTiL%2BMuBYXK4K3xxyGAlSysP8i2Hr7bIVHafhvV1wQ8xE4R3t9ue2uc%2FKDE4nGE7md6xCxkMTFRO9Axm1Fvcz2zCNYzObX8x43dutOugLSE6GOtByjLNvr9M0FC2CgIXNNieQ39VBmVegKLJNNFWtDpHTH6w%2Bx%2FFrrauTln7RsU161NdxttmqwfpA7azix42jcg%3D%3D&X-Amz-SignedHeaders=host&X-Amz-Signature=74eff739389031cd4a1f07148d4a88c5f8c8ef7e71ab457e0baf6143ba4f7c9c
+    url: https://www.ycombinator.com/people/nicolas-dessaigne
+  scraped_at: '2026-08-09'

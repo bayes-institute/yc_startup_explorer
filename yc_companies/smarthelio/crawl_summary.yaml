@@ -1,0 +1,58 @@
+slug: smarthelio
+name: SmartHelio
+website: https://www.smarthelio.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.smarthelio.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://smarthelio.com/customers/
+    route: /customers/
+    file: customers.md
+    status: success
+    images_saved: 0
+  - url: https://smarthelio.com/pricing/
+    route: /pricing/
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://smarthelio.com/book-a-demo/
+    route: /book-a-demo/
+    file: book-a-demo.md
+    status: success
+    images_saved: 0
+  - url: https://smarthelio.com/how-ai-agents-keep-japans-solar-bess-fleet-secure-and-profitable-2/
+    route: /how-ai-agents-keep-japans-solar-bess-fleet-secure-and-profitable-2/
+    file: how-ai-agents-keep-japans-solar-bess-fleet-secure-and-profitable-2.md
+    status: success
+    images_saved: 0
+  - url: https://smarthelio.com/about/
+    route: /about/
+    file: about.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://smarthelio.com/wp-content/uploads/AP-1.png
+    file: 01_AP-1.png
+  - url: https://smarthelio.com/wp-content/uploads/AP-3-1.png
+    file: 02_AP-3-1.png
+  - url: https://smarthelio.com/wp-content/uploads/AI-Driven-Waterfall.png
+    file: 03_AI-Driven-Waterfall.png
+  - url: https://smarthelio.com/wp-content/uploads/jp-banner-for-ws-1.jpg
+    file: 04_jp-banner-for-ws-1.jpg
+  - url: https://smarthelio.com/wp-content/uploads/jp-banner-for-ws-1.jpg
+    file: 05_jp-banner-for-ws-1.jpg
+  - url: https://smarthelio.com/wp-content/uploads/announcement-1.jpg
+    file: 06_announcement-1.jpg
+  - url: https://smarthelio.com/wp-content/uploads/ai-unfiltered-1-scaled.jpg
+    file: 07_ai-unfiltered-1-scaled.jpg
+  - url: https://smarthelio.com/wp-content/uploads/sew-jp-feature.jpg
+    file: 08_sew-jp-feature.jpg

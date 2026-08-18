@@ -1,0 +1,58 @@
+slug: drymerge
+name: DryMerge
+website: https://www.drymerge.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.drymerge.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://drymerge.com/pricing/platform
+    route: /pricing/platform
+    file: pricing/platform.md
+    status: success
+    images_saved: 0
+  - url: https://drymerge.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 5
+  - url: https://drymerge.com/solutions/agents
+    route: /solutions/agents
+    file: solutions/agents.md
+    status: success
+    images_saved: 0
+  - url: https://drymerge.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://drymerge.com/apps
+    route: /apps
+    file: apps.md
+    status: success
+    images_saved: 3
+images:
+  - url: https://drymerge.com/customers/crm/contextlogic.png
+    file: 01_contextlogic.png
+  - url: https://drymerge.com/customers/crm/onyx.png
+    file: 02_onyx.png
+  - url: https://drymerge.com/customers/crm/fern.svg
+    file: 03_fern.svg
+  - url: https://drymerge.com/customers/crm/altai.png
+    file: 04_altai.png
+  - url: https://drymerge.com/customers/crm/cartage.svg
+    file: 05_cartage.svg
+  - url: https://drymerge.com/logos/svg/jira.svg
+    file: 06_jira.svg
+  - url: https://drymerge.com/logos/svg/hubspot.svg
+    file: 07_hubspot.svg
+  - url: https://drymerge.com/logos/svg/reddit.svg
+    file: 08_reddit.svg

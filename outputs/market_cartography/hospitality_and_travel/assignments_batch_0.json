@@ -1,0 +1,461 @@
+[
+  {
+    "slug": "adventurous-co",
+    "l1": "Travel & Accommodation",
+    "l2": "Travel Discovery & Booking",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Restaurant & Food Service > Corporate & Office Food",
+    "rationale": "Experiences platform for travel discovery. Disney meets Airbnb Experiences suggests leisure travel discovery focusing on activities/accommodations."
+  },
+  {
+    "slug": "atlas",
+    "l1": "Restaurant & Food Service",
+    "l2": "Restaurant Operations Software",
+    "l3": null,
+    "confidence": 0.9,
+    "adjacent": null,
+    "rationale": "Operating system for restaurants across SE Asia\u2014core product enables restaurants to start, run, and grow."
+  },
+  {
+    "slug": "bluesmart",
+    "l1": "Travel & Accommodation",
+    "l2": "Travel Infrastructure & In-Trip Services",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Connected smart luggage is a travel product/accessory consumed during journeys. Fits infrastructure/in-trip services."
+  },
+  {
+    "slug": "butter-systems",
+    "l1": "Restaurant & Food Service",
+    "l2": "Restaurant Operations Software",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Restaurant table-management and in-venue ordering tech; enables faster operations and impulse sales for operators."
+  },
+  {
+    "slug": "chow-central-inc",
+    "l1": "Restaurant & Food Service",
+    "l2": "Food Delivery Operators & Ghost Kitchens",
+    "l3": null,
+    "confidence": 0.9,
+    "adjacent": null,
+    "rationale": "Delivery-only restaurant (500chow) operating in Nigeria; ghost kitchen model with low-cost, high-volume delivery."
+  },
+  {
+    "slug": "duffel",
+    "l1": "Travel & Accommodation",
+    "l2": "Travel Infrastructure & In-Trip Services",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Travel & Accommodation > Travel Discovery & Booking",
+    "rationale": "Travel booking API and toolkit sold to third-party businesses; infrastructure layer enabling travel products."
+  },
+  {
+    "slug": "flightfox",
+    "l1": "Travel & Accommodation",
+    "l2": "Corporate & Group Travel Management",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Group and corporate travel management platform with human expertise; specializes in study-abroad organizations."
+  },
+  {
+    "slug": "flok",
+    "l1": "Travel & Accommodation",
+    "l2": "Corporate & Group Travel Management",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Restaurant & Food Service > Corporate & Office Food",
+    "rationale": "End-to-end company retreat planning combining hotel blocks and itinerary design. Primarily travel-focused."
+  },
+  {
+    "slug": "foodcourt",
+    "l1": "Restaurant & Food Service",
+    "l2": "Food Delivery Operators & Ghost Kitchens",
+    "l3": null,
+    "confidence": 0.9,
+    "adjacent": null,
+    "rationale": "Virtual restaurant / dark kitchen operator in Africa; full-stack approach controlling production and delivery."
+  },
+  {
+    "slug": "frogmetrics",
+    "l1": "Restaurant & Food Service",
+    "l2": "Restaurant Operations Software",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "Restaurant analytics and customer feedback collection via in-venue touchscreens; helps operators track metrics."
+  },
+  {
+    "slug": "getgoing",
+    "l1": "Travel & Accommodation",
+    "l2": "Travel Discovery & Booking",
+    "l3": null,
+    "confidence": 0.8,
+    "adjacent": "Travel & Accommodation > Corporate & Group Travel Management",
+    "rationale": "Travel search and booking platform; serves Fortune 500s and TMCs. Transparent opaque model suggests consumer and corporate clients."
+  },
+  {
+    "slug": "goodybag",
+    "l1": "Restaurant & Food Service",
+    "l2": "Corporate & Office Food",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Platform connecting companies to restaurants for catering orders; B2B catering marketplace for workplace food."
+  },
+  {
+    "slug": "graffitigeo",
+    "l1": "Restaurant & Food Service",
+    "l2": "Restaurant Discovery & Consumer Platforms",
+    "l3": null,
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "Mobile app for restaurant reviews and discovery; voting and restaurant profiles similar to Yelp."
+  },
+  {
+    "slug": "guesty",
+    "l1": "Travel & Accommodation",
+    "l2": "Accommodation & Rental Platforms",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Short-term rental property management system; manages listings across Airbnb, Booking.com, etc."
+  },
+  {
+    "slug": "hideout",
+    "l1": "Restaurant & Food Service",
+    "l2": "Food Delivery Operators & Ghost Kitchens",
+    "l3": null,
+    "confidence": 0.9,
+    "adjacent": null,
+    "rationale": "Portfolio of delivery-only restaurant brands; owns and operates kitchens, fits ghost kitchen operator model."
+  },
+  {
+    "slug": "higherme",
+    "l1": "Restaurant & Food Service",
+    "l2": "Restaurant Operations Software",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Hiring and HR software for restaurant and retail; helps operators recruit and manage staff."
+  },
+  {
+    "slug": "hipmunk",
+    "l1": "Travel & Accommodation",
+    "l2": "Travel Discovery & Booking",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Consumer travel metasearch comparing flights, hotels, trains with visual interface. Clear travel discovery platform."
+  },
+  {
+    "slug": "instantq",
+    "l1": "Restaurant & Food Service",
+    "l2": "Restaurant Operations Software",
+    "l3": null,
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "Platform enabling restaurants to distribute JIT promotions to customers; marketing/operations tool for operators."
+  },
+  {
+    "slug": "madeats",
+    "l1": "Restaurant & Food Service",
+    "l2": "Food Delivery Operators & Ghost Kitchens",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Delivery-only restaurant group operating ghost kitchens in Philippines; owns and operates food brands."
+  },
+  {
+    "slug": "mipos-dev",
+    "l1": "Restaurant & Food Service",
+    "l2": "Restaurant Operations Software",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "API connecting restaurant tech services in Latam; integration/middleware for restaurant software ecosystem."
+  },
+  {
+    "slug": "myvr",
+    "l1": "Travel & Accommodation",
+    "l2": "Accommodation & Rental Platforms",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Short-term rental management platform; centralizes multi-channel listings and automates operations."
+  },
+  {
+    "slug": "nextravel",
+    "l1": "Travel & Accommodation",
+    "l2": "Corporate & Group Travel Management",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Corporate travel booking platform helping companies access negotiated hotel and car rates with policy/cost optimization."
+  },
+  {
+    "slug": "nino-foods",
+    "l1": "Restaurant & Food Service",
+    "l2": "Food Delivery Operators & Ghost Kitchens",
+    "l3": null,
+    "confidence": 0.9,
+    "adjacent": null,
+    "rationale": "Owns and operates multiple QSR and cloud kitchen brands in India. Direct operator building fast-food empire."
+  },
+  {
+    "slug": "ourmenu",
+    "l1": "Restaurant & Food Service",
+    "l2": "Restaurant Operations Software",
+    "l3": null,
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "In-venue QR-code ordering platform for restaurants; replaces waiter ordering with digital ordering and payment."
+  },
+  {
+    "slug": "pop-meals",
+    "l1": "Restaurant & Food Service",
+    "l2": "Food Delivery Operators & Ghost Kitchens",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Cloud kitchen and QSR operator building food brands across Asia; owns and operates kitchens and restaurants."
+  },
+  {
+    "slug": "presto",
+    "l1": "Restaurant & Food Service",
+    "l2": "Restaurant Operations Software",
+    "l3": null,
+    "confidence": 0.9,
+    "adjacent": null,
+    "rationale": "Automation tech for big chain restaurants; next-gen operational technology for McDonald's, Starbucks, etc."
+  },
+  {
+    "slug": "pursuit-2",
+    "l1": "Travel & Accommodation",
+    "l2": "Accommodation & Rental Platforms",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "Property co-ownership and management platform for recreational properties; manages operations and shared ownership."
+  },
+  {
+    "slug": "reebee",
+    "l1": "Restaurant & Food Service",
+    "l2": "Restaurant Discovery & Consumer Platforms",
+    "l3": null,
+    "confidence": 0.7,
+    "adjacent": null,
+    "rationale": "Flyer app for browsing local deals; covers retailers and restaurants. Primarily retail but includes restaurant component."
+  },
+  {
+    "slug": "rocketrip",
+    "l1": "Travel & Accommodation",
+    "l2": "Corporate & Group Travel Management",
+    "l3": null,
+    "confidence": 0.9,
+    "adjacent": null,
+    "rationale": "Corporate travel cost optimization platform incentivizing employees to spend less with policy enforcement."
+  },
+  {
+    "slug": "roomblocker",
+    "l1": "Travel & Accommodation",
+    "l2": "Corporate & Group Travel Management",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Travel & Accommodation > Accommodation & Rental Platforms",
+    "rationale": "Hotel booking for groups and events; enables group room block reservations for events."
+  },
+  {
+    "slug": "solve",
+    "l1": "Travel & Accommodation",
+    "l2": "Travel Infrastructure & In-Trip Services",
+    "l3": null,
+    "confidence": 0.9,
+    "adjacent": null,
+    "rationale": "Airport fast-track, customs, and concierge services in 470+ airports; physical in-trip services during journeys."
+  },
+  {
+    "slug": "spice-data",
+    "l1": "Restaurant & Food Service",
+    "l2": "Restaurant Operations Software",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Restaurant data intelligence platform for enterprise; provides business insights and analytics for operators."
+  },
+  {
+    "slug": "stayflexi",
+    "l1": "Travel & Accommodation",
+    "l2": "Accommodation & Rental Platforms",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Hotel and vacation rental operating system; automates operations and increases revenue from unsold inventory."
+  },
+  {
+    "slug": "sudden-coffee",
+    "l1": "Restaurant & Food Service",
+    "l2": "Food Supply Chain & Consumer Food Products",
+    "l3": null,
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "Direct-to-consumer crystallized instant coffee product; food/beverage product with tech-enabled delivery."
+  },
+  {
+    "slug": "suiteness",
+    "l1": "Travel & Accommodation",
+    "l2": "Travel Discovery & Booking",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Niche booking platform for luxury hotel suites; consumer-facing discovery and booking for group travelers."
+  },
+  {
+    "slug": "tab",
+    "l1": "Travel & Accommodation",
+    "l2": "Travel Discovery & Booking",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Travel discovery and booking platform with recommendations from experts and friends; direct booking model."
+  },
+  {
+    "slug": "tee-time-tommy",
+    "l1": "Travel & Accommodation",
+    "l2": "Travel Discovery & Booking",
+    "l3": null,
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "Golf tee-time booking platform; niche travel activity booking aligns with travel discovery."
+  },
+  {
+    "slug": "tomoguides",
+    "l1": "Travel & Accommodation",
+    "l2": "Travel Discovery & Booking",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "Mobile travel guides for destinations; personalized context-aware travel guidance fits discovery and planning."
+  },
+  {
+    "slug": "tovala",
+    "l1": "Restaurant & Food Service",
+    "l2": "Food Supply Chain & Consumer Food Products",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "Smart-oven meal subscription service; hardware plus subscription meal delivery, tech-enabled consumer food."
+  },
+  {
+    "slug": "triply",
+    "l1": "Travel & Accommodation",
+    "l2": "Travel Infrastructure & In-Trip Services",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Operating system for travel businesses in Africa; unifies payments, operations, and accounting for travel businesses."
+  },
+  {
+    "slug": "vaya",
+    "l1": "Travel & Accommodation",
+    "l2": "Travel Discovery & Booking",
+    "l3": null,
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "Travel discovery platform helping users find vacation deals; consumer-facing leisure travel booking."
+  },
+  {
+    "slug": "vaycayhero",
+    "l1": "Travel & Accommodation",
+    "l2": "Travel Discovery & Booking",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Travel & Accommodation > Accommodation & Rental Platforms",
+    "rationale": "Vacation rental marketplace with verified listings and concierge; primarily consumer-facing discovery/booking."
+  },
+  {
+    "slug": "vendease",
+    "l1": "Restaurant & Food Service",
+    "l2": "Food Supply Chain & Consumer Food Products",
+    "l3": null,
+    "confidence": 0.9,
+    "adjacent": null,
+    "rationale": "Marketplace connecting restaurants in Africa to farms and manufacturers for procurement; supply chain infrastructure."
+  },
+  {
+    "slug": "voosh",
+    "l1": "Restaurant & Food Service",
+    "l2": "Restaurant Operations Software",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Data visualization and business intelligence platform for food service brands; analytics and decision support for operators."
+  },
+  {
+    "slug": "wheelys-cafe",
+    "l1": "Restaurant & Food Service",
+    "l2": "Food Delivery Operators & Ghost Kitchens",
+    "l3": null,
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "Bicycle cafe franchise model; asset-light food operator enabling franchisees to start cafes with minimal investment."
+  },
+  {
+    "slug": "yumbin",
+    "l1": "Restaurant & Food Service",
+    "l2": "Corporate & Office Food",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Self-checkout office food markets replacing vending machines; workplace food program and employee benefits."
+  },
+  {
+    "slug": "yumdots",
+    "l1": "Restaurant & Food Service",
+    "l2": "Restaurant Discovery & Consumer Platforms",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Mobile app for finding and reviewing local restaurants; map-based discovery service similar to Yelp."
+  },
+  {
+    "slug": "zerocater",
+    "l1": "Restaurant & Food Service",
+    "l2": "Corporate & Office Food",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Corporate catering and cafeteria platform for workplace food; manages employee meal programs and benefits."
+  },
+  {
+    "slug": "zerostorefront",
+    "l1": "Restaurant & Food Service",
+    "l2": "Restaurant Operations Software",
+    "l3": null,
+    "confidence": 0.9,
+    "adjacent": null,
+    "rationale": "Data platform connecting restaurant applications; warehouses data to improve analytics and operations for operators."
+  },
+  {
+    "slug": "zesty",
+    "l1": "Restaurant & Food Service",
+    "l2": "Corporate & Office Food",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Corporate food program provider; curates meals from local restaurants for office environments."
+  },
+  {
+    "slug": "zingbus",
+    "l1": "Travel & Accommodation",
+    "l2": "Travel Infrastructure & In-Trip Services",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Ground transport operator aggregating bus companies in India; operates intercity travel services."
+  }
+]

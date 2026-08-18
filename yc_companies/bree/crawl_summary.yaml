@@ -1,0 +1,60 @@
+slug: bree
+name: Bree
+website: https://www.trybree.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.trybree.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.trybree.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.trybree.com/faq
+    route: /faq
+    file: faq.md
+    status: success
+    images_saved: 0
+  - url: https://www.trybree.com/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://www.trybree.com/post/how-much-to-spend-on-christmas-gifts
+    route: /post/how-much-to-spend-on-christmas-gifts
+    file: post/how-much-to-spend-on-christmas-gifts.md
+    status: success
+    images_saved: 0
+  - url: https://www.trybree.com/post/how-to-borrow-money-for-christmas
+    route: /post/how-to-borrow-money-for-christmas
+    file: post/how-to-borrow-money-for-christmas.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/62a208274b86c4b7ff256f88/62cc6266229e8c0cc97ebde5_Header-Right.svg
+    file: 01_62cc6266229e8c0cc97ebde5_Header-Righ.svg
+  - url: https://cdn.prod.website-files.com/62a208274b86c4b7ff256f88/62cc6dfa1512a24dbeca2239_Header-Left.svg
+    file: 02_62cc6dfa1512a24dbeca2239_Header-Left.svg
+  - url: https://cdn.prod.website-files.com/62a208274b86c4b7ff256f88/62cc5d032b55bd3668ba7e32_Header-Bird.svg
+    file: 03_62cc5d032b55bd3668ba7e32_Header-Bird.svg
+  - url: >-
+      https://cdn.prod.website-files.com/62a208274b86c4b7ff256f88/62cc5ab080accf27ee460c7f_Pay%20when%20you%27re%20Paid-Front.svg
+    file: 04_62cc5ab080accf27ee460c7f_Pay_20when_.svg
+  - url: >-
+      https://cdn.prod.website-files.com/62a208274b86c4b7ff256f88/62cc593d87d8a3ee2e810f63_Pay%20when%20you%27re%20Paid-Back.svg
+    file: 05_62cc593d87d8a3ee2e810f63_Pay_20when_.svg
+  - url: https://cdn.prod.website-files.com/62a208274b86c4b7ff256f88/62cc593e35125a7dcca9488b_No%20Fees-Front.svg
+    file: 06_62cc593e35125a7dcca9488b_No_20Fees-F.svg
+  - url: https://cdn.prod.website-files.com/62a208274b86c4b7ff256f88/62cc593dafc44e823dbe0f6f_No%20Fees-Back.svg
+    file: 07_62cc593dafc44e823dbe0f6f_No_20Fees-B.svg
+  - url: https://cdn.prod.website-files.com/62a208274b86c4b7ff256f88/62cc593ec9f4871e2dba9358_Best%20Interest-Front.svg
+    file: 08_62cc593ec9f4871e2dba9358_Best_20Inte.svg

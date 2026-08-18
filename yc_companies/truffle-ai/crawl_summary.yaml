@@ -1,0 +1,42 @@
+slug: truffle-ai
+name: Truffle AI
+website: https://www.trytruffle.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.trytruffle.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.trytruffle.ai/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.trytruffle.ai/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://www.trytruffle.ai/app
+    route: /app
+    file: app.md
+    status: success
+    images_saved: 0
+  - url: https://docs.trytruffle.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://docs.trytruffle.ai/introduction#key-features
+    route: /introduction
+    file: introduction.md
+    status: success
+    images_saved: 0
+images: []

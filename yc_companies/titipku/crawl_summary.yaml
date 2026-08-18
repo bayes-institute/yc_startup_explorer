@@ -1,0 +1,47 @@
+slug: titipku
+name: Titipku
+website: https://titipku.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 3
+skipped: null
+error: null
+pages:
+  - url: https://titipku.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://titipku.com/faq
+    route: /faq
+    file: faq.md
+    status: success
+    images_saved: 0
+  - url: https://titipku.com/promo
+    route: /promo
+    file: promo.md
+    status: success
+    images_saved: 0
+  - url: https://titipku.com/resep
+    route: /resep
+    file: resep.md
+    status: success
+    images_saved: 0
+  - url: https://titipku.com/news
+    route: /news
+    file: news.md
+    status: success
+    images_saved: 3
+  - url: https://titipku.com/jatiper
+    status: failed
+    error: "page.goto: Timeout 22000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://titipku.com/jatiper\", "
+images:
+  - url: >-
+      https://titipku.com/_next/static/images/Cover_Titipku_Indonesia-E-Grocery-Report-2022-b2daf85da5a48e3700b4c7fe5275fd6b.jpg
+    file: 01_Cover_Titipku_Indonesia-E-Grocery-Re.jpg
+  - url: https://titipku.com/_next/static/images/impact-report-2024-db0b827620214dbde19ab2a17e4ad3ae.png
+    file: 02_impact-report-2024-db0b827620214dbde.png
+  - url: https://titipku.com/_next/static/images/press_release_2023-209c6d510f9f6e0fbe1c1c6b46f06574.png
+    file: 03_press_release_2023-209c6d510f9f6e0fb.png

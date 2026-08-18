@@ -1,0 +1,27 @@
+slug: rote
+name: Rote
+website: https://tryrote.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 3
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://tryrote.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://tryrote.com/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://tryrote.com/refund-policy
+    route: /refund-policy
+    file: refund-policy.md
+    status: success
+    images_saved: 0
+images: []

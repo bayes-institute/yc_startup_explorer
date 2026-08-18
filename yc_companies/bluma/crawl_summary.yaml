@@ -1,0 +1,52 @@
+slug: bluma
+name: Bluma
+website: https://www.getbluma.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 5
+skipped: null
+error: null
+pages:
+  - url: https://www.getbluma.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.getbluma.com/features/clone-video
+    route: /features/clone-video
+    file: features/clone-video.md
+    status: success
+    images_saved: 1
+  - url: https://www.getbluma.com/features/ai-ugc-generator
+    route: /features/ai-ugc-generator
+    file: features/ai-ugc-generator.md
+    status: success
+    images_saved: 1
+  - url: https://www.getbluma.com/features/ai-avatars
+    route: /features/ai-avatars
+    file: features/ai-avatars.md
+    status: success
+    images_saved: 1
+  - url: https://www.getbluma.com/features/text-to-speech
+    route: /features/text-to-speech
+    file: features/text-to-speech.md
+    status: success
+    images_saved: 1
+  - url: https://www.getbluma.com/features/ai-lip-sync
+    route: /features/ai-lip-sync
+    file: features/ai-lip-sync.md
+    status: success
+    images_saved: 1
+images:
+  - url: https://www.getbluma.com/backgrounds/landing_hero.svg
+    file: 01_landing_hero.svg
+  - url: https://www.getbluma.com/backgrounds/landing_hero.svg
+    file: 02_landing_hero.svg
+  - url: https://www.getbluma.com/backgrounds/landing_hero.svg
+    file: 03_landing_hero.svg
+  - url: https://www.getbluma.com/backgrounds/landing_hero.svg
+    file: 04_landing_hero.svg
+  - url: https://www.getbluma.com/backgrounds/landing_hero.svg
+    file: 05_landing_hero.svg

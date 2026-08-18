@@ -1,0 +1,44 @@
+<svg role="img" aria-labelledby="context-title context-desc" style="width:100%;min-width:43rem;height:auto;display:block;user-select:none;-webkit-user-select:none" viewBox="0 271 800 404" xmlns="http://www.w3.org/2000/svg">
+  <title id="context-title">Maple adds only 1.60 GB from 640 to 131K tokens</title>
+  <desc id="context-desc">Incremental persistent memory above the 640-token baseline through 131,072 tokens. Fixed-size recurrent and convolutional state is excluded from the increment. Maple is highlighted and grows by only 1.60 GB.</desc>
+
+  <rect x="0" y="271" width="800" height="404" fill="#F6F5F0"/>
+  <text x="50" y="313" style="font:500 17px 'Inter Tight','Inter',-apple-system,BlinkMacSystemFont,sans-serif;fill:#2F2D2A;letter-spacing:-.025em">Context memory growth to 131K</text>
+
+  <g fill="none" stroke="#C0BCB4" stroke-width=".8">
+    <path d="M84 620H620"/><path d="M84 580H620"/><path d="M84 540H620"/><path d="M84 500H620"/><path d="M84 460H620"/><path d="M84 420H620"/><path d="M84 380H620"/><path d="M84 340H620"/>
+    <path d="M84 340V620"/><path d="M201.14 340V620"/><path d="M340.76 340V620"/><path d="M480.38 340V620"/><path d="M620 340V620"/>
+  </g>
+  <path d="M84 620H620" fill="none" stroke="#7D7972" stroke-width="1.1"/>
+  <g style="font:10px 'JetBrains Mono',ui-monospace,monospace;fill:#4F4C48;text-anchor:end">
+    <text x="74" y="623">0</text><text x="74" y="583">2</text><text x="74" y="543">4</text><text x="74" y="503">6</text><text x="74" y="463">8</text><text x="74" y="423">10</text><text x="74" y="383">12</text><text x="74" y="343">14</text>
+  </g>
+  <text x="34" y="480" transform="rotate(-90 34 480)" style="font:500 11.5px 'Inter',-apple-system,BlinkMacSystemFont,sans-serif;fill:#353330;text-anchor:middle">Additional persistent memory (GB)</text>
+
+  <g fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <polyline points="84,620 201.14,618.15 340.76,610.10 480.38,577.89 620,449.04" stroke="#303030" stroke-width="1.65"/>
+    <polyline points="84,620 201.14,619.31 340.76,616.29 480.38,604.21 620,555.89" stroke="#303030" stroke-width="1.65"/>
+    <polyline points="84,620 201.14,619.08 340.76,615.05 480.38,598.94 620,534.52" stroke="#303030" stroke-width="1.65"/>
+    <polyline points="84,620 201.14,619.42 340.76,616.91 480.38,606.84 620,566.58" stroke="#303030" stroke-width="1.65"/>
+    <polyline points="84,620 201.14,617.23 340.76,605.15 480.38,556.83 620,363.56" stroke="#303030" stroke-width="1.65"/>
+    <polyline points="84,620 201.14,618.48 340.76,611.82 480.38,585.21 620,478.76" stroke="#303030" stroke-width="1.65"/>
+    <polyline points="84,620 201.14,619.65 340.76,618.14 480.38,612.10 620,587.95" stroke="#E5484D" stroke-width="2.7"/>
+  </g>
+
+  <g fill="#303030" stroke="#F6F5F0" stroke-width="1.2">
+    <circle cx="620" cy="363.56" r="3.4"/><circle cx="620" cy="449.04" r="3.4"/><circle cx="620" cy="478.76" r="3.4"/>
+    <circle cx="620" cy="534.52" r="3.4"/><circle cx="620" cy="555.89" r="3.4"/><circle cx="620" cy="566.58" r="3.4"/>
+  </g>
+  <circle cx="620" cy="587.95" r="3.4" fill="#E5484D" stroke="#F6F5F0" stroke-width="1.2"/>
+
+  <g style="font:10.5px 'Inter',-apple-system,BlinkMacSystemFont,sans-serif;fill:#303030">
+    <text x="630" y="367">Qwen3-30B · +12.82 GB</text><text x="630" y="447">Bonsai-27B (Qwen3.6 27B)</text><text x="630" y="458">+8.55 GB</text><text x="630" y="482">GLM-4.7 · +7.06 GB</text>
+    <text x="630" y="538">Qwen3.5-9B · +4.27 GB</text><text x="630" y="559">GPT-OSS · +3.21 GB</text><text x="630" y="571">LFM2 / Qwen3.5-35B · +2.67 GB</text>
+  </g>
+  <text x="630" y="592" style="font:600 11px 'Inter',-apple-system,BlinkMacSystemFont,sans-serif;fill:#C93443">Maple · +1.60 GB</text>
+
+  <g style="font:10px 'JetBrains Mono',ui-monospace,monospace;fill:#4F4C48;text-anchor:middle">
+    <text x="84" y="640">640</text><text x="201.14" y="640">2K</text><text x="340.76" y="640">8K</text><text x="480.38" y="640">32K</text><text x="620" y="640">131K</text>
+  </g>
+  <text x="352" y="660" style="font:500 11.5px 'Inter',-apple-system,BlinkMacSystemFont,sans-serif;fill:#353330;text-anchor:middle">Context length (tokens, log scale)</text>
+</svg>

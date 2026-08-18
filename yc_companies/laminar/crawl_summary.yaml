@@ -1,0 +1,50 @@
+slug: laminar
+name: Laminar
+website: https://laminar.sh
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 2
+pages_failed: 4
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://laminar.sh
+    route: /
+    file: index.md
+    status: success
+    images_saved: 7
+  - url: https://laminar.sh/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 1
+  - url: https://compliance.laminar.sh/?tab=securityControls&frameworks=hipaa_business_associate_v1
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://compliance.laminar.sh/"
+  - url: https://compliance.laminar.sh/?tab=securityControls&frameworks=soc2_v1
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://compliance.laminar.sh/"
+  - url: https://laminar.sh/docs
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://laminar.sh/docs\", wait"
+  - url: https://laminar.sh/blog
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://laminar.sh/blog\", wait"
+images:
+  - url: https://laminar.sh/assets/landing/composable-trace/transcript-v2.png
+    file: 01_transcript-v2.png
+  - url: https://laminar.sh/_next/static/media/laminar-wordmark.b38e4bfb.svg?dpl=5cf797fa28bfd1531f3bfd7418f5063d9942ff1b
+    file: 02_laminar-wordmark_b38e4bfb.svg
+  - url: https://laminar.sh/_next/static/media/laminar-wordmark.b38e4bfb.svg?dpl=5cf797fa28bfd1531f3bfd7418f5063d9942ff1b
+    file: 03_laminar-wordmark_b38e4bfb.svg
+  - url: https://laminar.sh/_next/static/media/laminar-wordmark.b38e4bfb.svg?dpl=5cf797fa28bfd1531f3bfd7418f5063d9942ff1b
+    file: 04_laminar-wordmark_b38e4bfb.svg
+  - url: https://laminar.sh/assets/landing/hipaa.svg?dpl=5cf797fa28bfd1531f3bfd7418f5063d9942ff1b
+    file: 05_hipaa.svg
+  - url: https://laminar.sh/assets/landing/soc2.svg?dpl=5cf797fa28bfd1531f3bfd7418f5063d9942ff1b
+    file: 06_soc2.svg
+  - url: https://laminar.sh/_next/static/media/browser-use-full.246dfc79.svg?dpl=5cf797fa28bfd1531f3bfd7418f5063d9942ff1b
+    file: 07_browser-use-full_246dfc79.svg
+  - url: https://laminar.sh/_next/static/media/laminar-wordmark.b38e4bfb.svg?dpl=5cf797fa28bfd1531f3bfd7418f5063d9942ff1b
+    file: 08_laminar-wordmark_b38e4bfb.svg

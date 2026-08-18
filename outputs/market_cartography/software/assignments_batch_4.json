@@ -1,0 +1,722 @@
+[
+  {
+    "slug": "iambiq-technologies",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "No-Code, Low-Code & Internal Tools Platforms",
+    "l3": null,
+    "confidence": 0.55,
+    "adjacent": "Data Analytics & Intelligence Software > Data Quality, Governance & Pipeline Operations",
+    "rationale": "Iambiq positions itself as automating large-scale text processing previously done by humans, which aligns with no-code/workflow automation for business operations. The description is sparse, making a precise fit difficult, but text-data automation for organizations sits closest to internal tools/process automation."
+  },
+  {
+    "slug": "icepanel",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Business Operations & Productivity Software > Collaboration, Productivity & Knowledge Management",
+    "rationale": "IcePanel is a collaborative diagramming tool for software architecture, targeting engineering and product teams making technical decisions. It sits squarely in the developer experience and documentation layer of the SDLC."
+  },
+  {
+    "slug": "ilumadata",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Data Quality, Governance & Pipeline Operations",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": "Business Operations & Productivity Software > No-Code, Low-Code & Internal Tools Platforms",
+    "rationale": "ilumadata enables less-technical people to edit and manage data pipelines, positioning it as a low-code data-pipeline operations tool. The primary artifact is a managed data pipeline rather than a business workflow, placing it in data quality and pipeline operations despite the no-code UX."
+  },
+  {
+    "slug": "imgix",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "APIs, Integration & Communication Infrastructure",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Developer Platform & Infrastructure > Cloud, Hosting & Deployment Infrastructure",
+    "rationale": "Imgix exposes image processing, optimization, and delivery as a developer-consumed API/CDN service. Its primary value is reliable media delivery infrastructure for engineering teams, making it a communication/delivery API product."
+  },
+  {
+    "slug": "indinero",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Finance, Accounting & Procurement Software",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "inDinero combines accounting software with a managed finance team (bookkeepers, accountants, CPAs) to handle full-service financial operations for startups and SMBs, a clear fit for Finance, Accounting & Procurement Software."
+  },
+  {
+    "slug": "inevent",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Events, Community & Lifecycle Engagement",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "InEvent is an all-in-one event management platform covering in-person, hybrid, and virtual events including registration, mobile app, check-in, and budgeting, mapping directly to Events, Community & Lifecycle Engagement."
+  },
+  {
+    "slug": "infield",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Infield automates open-source dependency upgrades for software teams, covering changelog analysis and risk assessment — a core developer experience and SDLC productivity tool."
+  },
+  {
+    "slug": "infisical",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Security, Identity & Access Infrastructure",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Infisical is a unified secrets, certificate, and privileged access management platform for developers and DevOps teams, covering secrets injection, rotation, and audit logging — an obvious fit for Security, Identity & Access Infrastructure."
+  },
+  {
+    "slug": "influxdata",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Databases, Storage & Data Engineering Infrastructure",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "InfluxData created InfluxDB, a purpose-built time-series database for metrics and events used by DevOps and IoT developers. Time-series databases are a canonical example of data infrastructure bought by backend engineers."
+  },
+  {
+    "slug": "infogami",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Business Intelligence & Self-Service Analytics",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Infogami describes itself as a Business Intelligence company transforming raw data into actionable information and enabling better decision making through BI solutions, placing it squarely in BI & Self-Service Analytics."
+  },
+  {
+    "slug": "infoharmoni",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Business Intelligence & Self-Service Analytics",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Data Analytics & Intelligence Software > Product & Digital Analytics",
+    "rationale": "Infoharmoni visualizes real-time social web data and aggregates content, functioning as a real-time data visualization and monitoring product. Without more detail, BI & Self-Service Analytics is the closest fit."
+  },
+  {
+    "slug": "infracost",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Observability, Reliability & DevOps Operations",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Infracost provides cloud cost visibility integrated into CI/CD pipelines, targeting DevOps and platform engineering teams. Cloud cost visibility is explicitly listed in the Observability, Reliability & DevOps Operations boundary."
+  },
+  {
+    "slug": "insight",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.50,
+    "adjacent": null,
+    "rationale": "Insight is described as an extensible browser for iOS; as a consumer-adjacent productivity browser with very limited descriptive detail, it most loosely fits under productivity and knowledge management tools, though the fit is weak."
+  },
+  {
+    "slug": "insight-data-science",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "HR, People Operations & Workforce Management",
+    "l3": null,
+    "confidence": 0.55,
+    "adjacent": null,
+    "rationale": "Insight Data Science is a fellowship program bridging PhDs into data science and engineering roles, functioning primarily as a workforce development and talent pipeline service. HR & People Operations is the closest taxonomy home, though the fit is imperfect."
+  },
+  {
+    "slug": "instrumentl",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Government, Nonprofit & Social Impact",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Instrumentl is a SaaS platform purpose-built for nonprofits to discover, track, and win grant funding, which is a domain-native workflow squarely within Government, Nonprofit & Social Impact."
+  },
+  {
+    "slug": "integration-labs",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "APIs, Integration & Communication Infrastructure",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Vertical & Industry-Specific Software > Fintech & Financial Services Infrastructure",
+    "rationale": "Integration Labs provides a unified API for accessing business customers' financial data, sold to SaaS and payments companies as a developer integration primitive. It is primarily API/integration infrastructure, though its data domain is financial."
+  },
+  {
+    "slug": "interana",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Product & Digital Analytics",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Data Analytics & Intelligence Software > Business Intelligence & Self-Service Analytics",
+    "rationale": "Scuba (formerly Interana) is a fast event-based analytics platform for answering questions about customer behavior, aligning with product and digital analytics focused on user engagement and conversion insight."
+  },
+  {
+    "slug": "intersect-labs",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Business Intelligence & Self-Service Analytics",
+    "l3": null,
+    "confidence": 0.68,
+    "adjacent": "Business Operations & Productivity Software > No-Code, Low-Code & Internal Tools Platforms",
+    "rationale": "Intersect Labs is a collaborative data notebook for business teams that ingests, processes, and routes data to destinations, blending BI exploration with pipeline operations. The collaborative self-service analytics frame makes BI the best home."
+  },
+  {
+    "slug": "interstate",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.68,
+    "adjacent": "Developer Platform & Infrastructure > Build, Test & Developer Experience",
+    "rationale": "Interstate is described as a tool for creating and sharing product roadmaps, which is a cross-functional collaboration artifact used by product and engineering teams. Collaboration & Knowledge Management captures the primary use case, though roadmapping overlaps with developer experience tools."
+  },
+  {
+    "slug": "iomete",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Databases, Storage & Data Engineering Infrastructure",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "IOMETE is a self-hosted data lakehouse platform that unifies data across sources regardless of location, serving data engineering teams as foundational data infrastructure."
+  },
+  {
+    "slug": "iron-grid",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Business Intelligence & Self-Service Analytics",
+    "l3": null,
+    "confidence": 0.52,
+    "adjacent": "Vertical & Industry-Specific Software > Fintech & Financial Services Infrastructure",
+    "rationale": "Iron Grid describes foundational models for risk and quality, suggesting AI-driven risk analytics or quality measurement. With minimal descriptive detail the best fit is data analytics and intelligence, though the risk domain could push it toward vertical fintech or manufacturing."
+  },
+  {
+    "slug": "jamsocket",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Cloud, Hosting & Deployment Infrastructure",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Jamsocket is a platform for deploying high-performance browser-based applications requiring compute-intensive workloads, targeting developers who need cloud-hosted runtime environments for collaborative or interactive apps."
+  },
+  {
+    "slug": "jet-admin",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "No-Code, Low-Code & Internal Tools Platforms",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Jet Admin is explicitly an app builder for internal tools, admin panels, and external portals without code, a textbook example of the No-Code, Low-Code & Internal Tools Platforms segment."
+  },
+  {
+    "slug": "jetdocs",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Revenue & Customer Engagement Software > Customer Support, Success & Onboarding",
+    "rationale": "Jetdocs is a collaborative ticketing solution integrated into Microsoft Teams and Slack for internal team workflows, fitting Collaboration & Productivity. Its ticketing component has secondary overlap with customer support platforms."
+  },
+  {
+    "slug": "jitsu",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Marketing, Revenue & Attribution Analytics",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": "Developer Platform & Infrastructure > APIs, Integration & Communication Infrastructure",
+    "rationale": "Jitsu is an open-source Customer Data Platform that collects event data from web, app, email, and CRM sources into data warehouses. CDPs are explicitly listed in the Marketing, Revenue & Attribution Analytics boundary, though the event-collection API layer has developer infrastructure characteristics."
+  },
+  {
+    "slug": "jobspice",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "HR, People Operations & Workforce Management",
+    "l3": null,
+    "confidence": 0.62,
+    "adjacent": null,
+    "rationale": "Jobspice is an online resume creation tool, which sits adjacent to HR and workforce management workflows (job seeking, recruiting). It is a thin consumer productivity tool but HR & People Operations is the closest fit."
+  },
+  {
+    "slug": "jumpwire",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Security, Identity & Access Infrastructure",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "JumpWire provides dynamic data access controls between APIs, applications, and databases, functioning as a data security and access management layer sold to engineering teams — a core Security, Identity & Access Infrastructure product."
+  },
+  {
+    "slug": "june",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Product & Digital Analytics",
+    "l3": null,
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "June is a plug-and-play product analytics platform for B2B SaaS that auto-generates key metrics like activation and retention, with its primary buyer being product managers and growth teams — the canonical Product & Digital Analytics buyer."
+  },
+  {
+    "slug": "jutsoo",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Finance, Accounting & Procurement Software",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Jutsoo is a modern treasury management platform that connects corporate bank accounts and helps finance teams manage cash efficiently, placing it clearly in Finance, Accounting & Procurement Software."
+  },
+  {
+    "slug": "juzibot",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Marketing Automation, Email & Growth",
+    "l3": null,
+    "confidence": 0.68,
+    "adjacent": "Revenue & Customer Engagement Software > Customer Support, Success & Onboarding",
+    "rationale": "JuziBot provides smart marketing and sales services on WeChat, helping companies acquire, engage, and retain customers through the WeChat channel. The acquisition and engagement focus points to Marketing Automation, though its Intercom-like framing has customer support overlap."
+  },
+  {
+    "slug": "kaagaz",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "Kaagaz is a mobile-first office suite for businesses in India enabling document management and productivity workflows, aligning with Collaboration, Productivity & Knowledge Management for knowledge workers."
+  },
+  {
+    "slug": "kable",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "APIs, Integration & Communication Infrastructure",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": "Business Operations & Productivity Software > Finance, Accounting & Procurement Software",
+    "rationale": "Kable lets developers add usage-based billing, invoicing, and authentication to their APIs as embedded developer infrastructure. Its buyer is engineering teams building API products, aligning it with API infrastructure, though billing has business operations overlap."
+  },
+  {
+    "slug": "kalpa-labs",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "APIs, Integration & Communication Infrastructure",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": "Developer Platform & Infrastructure > Build, Test & Developer Experience",
+    "rationale": "Kalpa Labs builds generalist speech models (STT, TTS, voice cloning) made available to developers as speech API capabilities. As model-as-API infrastructure for developers, it fits APIs, Integration & Communication Infrastructure, though its model-building angle touches developer tooling."
+  },
+  {
+    "slug": "karate-labs",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Karate Labs is an open-source unified test automation platform for API testing, UI testing, performance testing, and mocks — a core developer testing tool in the SDLC."
+  },
+  {
+    "slug": "keydb",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Databases, Storage & Data Engineering Infrastructure",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "KeyDB is a high-performance key-value database combining in-memory caching with flash persistence, a canonical database infrastructure product bought by backend engineers."
+  },
+  {
+    "slug": "keyri",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Security, Identity & Access Infrastructure",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Keyri helps companies implement anti-fraud and authentication solutions as developer-facing security infrastructure, directly mapping to Security, Identity & Access Infrastructure."
+  },
+  {
+    "slug": "kimono-labs",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "APIs, Integration & Communication Infrastructure",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Kimono Labs lets users turn websites into structured APIs from the browser in seconds, creating API access where none existed — a developer-facing API and integration tool."
+  },
+  {
+    "slug": "kindamagical",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Sales Enablement, Coaching & Revenue Intelligence",
+    "l3": null,
+    "confidence": 0.68,
+    "adjacent": "Revenue & Customer Engagement Software > Marketing Automation, Email & Growth",
+    "rationale": "Kindamagical is a recording and editing studio for product GIFs and content used to demonstrate and promote products. Demo experience is listed in the Sales Enablement boundary; the content creation use case also has marketing overlap."
+  },
+  {
+    "slug": "kitemaker",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Business Operations & Productivity Software > Collaboration, Productivity & Knowledge Management",
+    "rationale": "Kitemaker is a fast, collaborative alternative to Jira for remote engineering teams, functioning as a developer-focused issue tracking and project management tool within the SDLC."
+  },
+  {
+    "slug": "kivo",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Developer Platform & Infrastructure > Build, Test & Developer Experience",
+    "rationale": "Kivo is described as 'Git for Documents,' enabling easy co-editing of documents as a plugin. Its primary frame is collaborative document editing for knowledge workers, though the Git analogy suggests developer-adjacent inspiration."
+  },
+  {
+    "slug": "labric",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Scientific, Media & Specialized Domain Software",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Vertical & Industry-Specific Software > Healthcare, Life Sciences & Regulated Industries",
+    "rationale": "Labric builds a data layer for scientific research, capturing messy lab instrument data to enable AI for science. This is a domain-native scientific compute and data platform, fitting Scientific, Media & Specialized Domain Software."
+  },
+  {
+    "slug": "laguna",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Finance, Accounting & Procurement Software",
+    "l3": null,
+    "confidence": 0.52,
+    "adjacent": null,
+    "rationale": "Laguna (withlaguna.com) has no public description available; based on limited signals it appeared to be a personal or business finance tool from W20. With very limited data, Finance & Accounting is the best available guess at low confidence."
+  },
+  {
+    "slug": "latchel",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Real Estate, Construction & Field Operations",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Latchel is an end-to-end platform for automating maintenance coordination for property managers, a domain-native workflow in real estate and property management operations."
+  },
+  {
+    "slug": "laudspeaker",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Marketing Automation, Email & Growth",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Laudspeaker is an open-source mobile marketing automation and customer onboarding platform, explicitly positioned as an alternative to Braze, Customer.io, and Iterable — canonical lifecycle marketing tools."
+  },
+  {
+    "slug": "lawyaw",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Legal, Compliance & Document Automation",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Lawyaw is a vertical SaaS platform for digitizing and automating document-based legal workflows, clearly within Legal, Compliance & Document Automation."
+  },
+  {
+    "slug": "leeroo",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "No-Code, Low-Code & Internal Tools Platforms",
+    "l3": null,
+    "confidence": 0.62,
+    "adjacent": "Business Operations & Productivity Software > Collaboration, Productivity & Knowledge Management",
+    "rationale": "Leeroo is an AI that learns organizational knowledge and expert playbooks, then ships data and AI programs with operational UIs on existing stacks with human approval. This positions it as an internal no-code/AI-driven operational tool builder, though its knowledge management aspects also fit Collaboration."
+  },
+  {
+    "slug": "leftronic",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Business Intelligence & Self-Service Analytics",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Leftronic is a web-based real-time dashboard application for monitoring company metrics, a standard BI and self-service analytics product used by business teams."
+  },
+  {
+    "slug": "levers",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Finance, Accounting & Procurement Software",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Levers is an accounts receivable management SaaS that automates collections and improves cash flow for B2B companies, a direct fit for Finance, Accounting & Procurement Software."
+  },
+  {
+    "slug": "lightwell",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "No-Code, Low-Code & Internal Tools Platforms",
+    "l3": null,
+    "confidence": 0.50,
+    "adjacent": null,
+    "rationale": "Lightwell (S19, lightwell.pro) has no available description or tagline. With no descriptive signals, this classification is a placeholder at minimum confidence reflecting the software corpus context."
+  },
+  {
+    "slug": "linkana",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Finance, Accounting & Procurement Software",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": null,
+    "rationale": "Linkana is a Supplier Relationship Management platform for enterprise companies in LatAm focused on streamlining supplier onboarding and approval workflows, which fits within procurement and supply chain operations."
+  },
+  {
+    "slug": "livedocs",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Business Intelligence & Self-Service Analytics",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Business Operations & Productivity Software > Collaboration, Productivity & Knowledge Management",
+    "rationale": "Livedocs is a collaborative notebook for data storytelling mixing Python, SQL, charts, and dynamic text, enabling self-service data exploration and sharing. Its primary output is insight and visualization, placing it in BI & Self-Service Analytics."
+  },
+  {
+    "slug": "logarithm-labs",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Data Quality, Governance & Pipeline Operations",
+    "l3": null,
+    "confidence": 0.68,
+    "adjacent": "Business Operations & Productivity Software > No-Code, Low-Code & Internal Tools Platforms",
+    "rationale": "Logarithm Labs helps organizations power business workflows with quality data, focusing on data reliability and operationalization for daily operations. This sits at the data quality and pipeline operations boundary, though the workflow-powering angle has business operations overlap."
+  },
+  {
+    "slug": "logica",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Finance, Accounting & Procurement Software",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Logica is visual, collaborative financial modeling software for forecasting and budgeting finance teams, a clear fit within Finance, Accounting & Procurement Software."
+  },
+  {
+    "slug": "logisticsos",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Real Estate, Construction & Field Operations",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": "Developer Platform & Infrastructure > APIs, Integration & Communication Infrastructure",
+    "rationale": "LogisticsOS provides route optimization and fleet dispatching algorithms as services for last-mile logistics companies, functioning as domain-native field operations software. The algorithms-as-a-service model has developer API overlap."
+  },
+  {
+    "slug": "loops",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Marketing Automation, Email & Growth",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Loops is an email sending platform purpose-built for SaaS companies with lifecycle marketing features, a direct fit within Marketing Automation, Email & Growth."
+  },
+  {
+    "slug": "loopt",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Events, Community & Lifecycle Engagement",
+    "l3": null,
+    "confidence": 0.52,
+    "adjacent": null,
+    "rationale": "Loopt was a location-based social-mapping service connecting people to nearby friends and events. Its consumer lifecycle engagement model loosely fits Events, Community & Lifecycle Engagement, though it predates modern B2B SaaS categorization."
+  },
+  {
+    "slug": "lotus",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "APIs, Integration & Communication Infrastructure",
+    "l3": null,
+    "confidence": 0.68,
+    "adjacent": "Business Operations & Productivity Software > Finance, Accounting & Procurement Software",
+    "rationale": "Lotus is an open-core usage-based pricing and billing engine enabling API companies to automate custom pricing logic. As billing infrastructure embedded in developer products, it fits APIs & Integration; however its invoicing and pricing management functions overlap with finance software."
+  },
+  {
+    "slug": "luel",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Databases, Storage & Data Engineering Infrastructure",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": null,
+    "rationale": "Luel is a sourcing and licensing platform for rights-cleared multimodal training data sold to frontier AI teams. It functions as data infrastructure — managing, curating, and supplying training datasets — which sits within the data engineering infrastructure layer."
+  },
+  {
+    "slug": "luminai",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "No-Code, Low-Code & Internal Tools Platforms",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": null,
+    "rationale": "Luminai automates repetitive manual business processes across insurance, healthcare, and financial services using RPA-like automation. Automating business workflows without requiring production code is the core value proposition of No-Code, Low-Code & Internal Tools Platforms."
+  },
+  {
+    "slug": "lunasec",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Security, Identity & Access Infrastructure",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": "Developer Platform & Infrastructure > Build, Test & Developer Experience",
+    "rationale": "LunaSec (LunaTrace) is an open-source dependency security scanner that identifies vulnerabilities in software dependencies. Though it sits in the SDLC workflow, its primary focus is security scanning and vulnerability management rather than general developer experience."
+  },
+  {
+    "slug": "lunatic",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Cloud, Hosting & Deployment Infrastructure",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Lunatic is a runtime for developing low-latency, distributed networking server-side applications, functioning as a cloud-native execution environment and runtime infrastructure for developers."
+  },
+  {
+    "slug": "madrone",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Cloud, Hosting & Deployment Infrastructure",
+    "l3": null,
+    "confidence": 0.52,
+    "adjacent": null,
+    "rationale": "Madrone builds physical cooling systems for data centers, which is hardware rather than software. Within the software taxonomy, data center infrastructure is closest to Cloud, Hosting & Deployment Infrastructure, though this is a weak fit for a hardware company."
+  },
+  {
+    "slug": "magicbell",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "APIs, Integration & Communication Infrastructure",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "MagicBell provides a notification inbox API for web and mobile applications, sold to developers as communication infrastructure — an ideal fit for APIs, Integration & Communication Infrastructure."
+  },
+  {
+    "slug": "mailgun",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "APIs, Integration & Communication Infrastructure",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Mailgun is a developer-focused transactional email delivery API platform, a canonical example of the email/communication API infrastructure segment."
+  },
+  {
+    "slug": "mailmodo",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Marketing Automation, Email & Growth",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Mailmodo is a no-code email marketing platform enabling interactive, app-like emails with forms and widgets for lifecycle marketing campaigns, a direct fit for Marketing Automation, Email & Growth."
+  },
+  {
+    "slug": "mantis",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Business Intelligence & Self-Service Analytics",
+    "l3": null,
+    "confidence": 0.55,
+    "adjacent": "Vertical & Industry-Specific Software > Scientific, Media & Specialized Domain Software",
+    "rationale": "Mantis builds digital twin models of humans combining LLMs with physics simulations to generate predictive models from rare behavioral data. This is closest to data analytics and intelligence (predictive modeling), though the simulation and scientific compute angle suggests a specialized domain fit."
+  },
+  {
+    "slug": "mantlebio",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Healthcare, Life Sciences & Regulated Industries",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": "Vertical & Industry-Specific Software > Scientific, Media & Specialized Domain Software",
+    "rationale": "MantleBio brings modern data engineering to biological research labs to turn scientific insights into discoveries, serving life sciences researchers. It straddles Healthcare/Life Sciences and Scientific Software, but life sciences data pipelines map more naturally to the Healthcare, Life Sciences & Regulated Industries segment."
+  },
+  {
+    "slug": "mantys",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Marketing, Revenue & Attribution Analytics",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Mantys provides ARR reporting and forecasting for SaaS companies, calculating and projecting revenue metrics in real time — a direct fit for the revenue analytics sub-segment of Marketing, Revenue & Attribution Analytics."
+  },
+  {
+    "slug": "maquoketa-research",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Real Estate, Construction & Field Operations",
+    "l3": null,
+    "confidence": 0.55,
+    "adjacent": null,
+    "rationale": "Maquoketa Research describes itself as 'the intelligence layer for drones,' suggesting software for drone operations management. Drone intelligence for field applications most closely fits Real Estate, Construction & Field Operations, though the exact use case is unclear."
+  },
+  {
+    "slug": "marketbrief",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Fintech & Financial Services Infrastructure",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": "Data Analytics & Intelligence Software > Business Intelligence & Self-Service Analytics",
+    "rationale": "MarketBrief analyzes 30,000+ SEC filings per day to surface business headlines and breaking news, serving financial analysts and investors. Its domain-native integration with SEC regulatory filings places it in Fintech & Financial Services Infrastructure, though it competes functionally as a BI tool."
+  },
+  {
+    "slug": "marketfox",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Marketing Automation, Email & Growth",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Marketfox is a marketing automation platform optimized for mobile and web that simplifies marketing with AI, a clear fit for Marketing Automation, Email & Growth."
+  },
+  {
+    "slug": "markupwand",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Markupwand converts PSD design files to working HTML/CSS automatically, functioning as a developer productivity tool that sits in the design-to-code step of the software development lifecycle."
+  },
+  {
+    "slug": "massdriver",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Cloud, Hosting & Deployment Infrastructure",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Massdriver helps engineering and operations teams build secure, production-ready internal developer platforms, offering cloud infrastructure deployment in minutes — a core Cloud, Hosting & Deployment Infrastructure product."
+  },
+  {
+    "slug": "matano",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Security, Identity & Access Infrastructure",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Matano is a cloud-native SIEM built for cloud-first security teams, replacing Splunk and Elastic for security log management and threat detection — a direct Security, Identity & Access Infrastructure product."
+  },
+  {
+    "slug": "matidor-com",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Real Estate, Construction & Field Operations",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Matidor is a project management platform built around live maps for field-based projects in natural resources, construction, and similar industries where geographic visibility is essential."
+  },
+  {
+    "slug": "mattermost",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Mattermost is a secure messaging and collaboration platform for technical and operational teams, functioning as an enterprise-grade team communication tool within Collaboration, Productivity & Knowledge Management."
+  },
+  {
+    "slug": "mayan",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Marketing Automation, Email & Growth",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": null,
+    "rationale": "Mayan is a growth automation platform for Amazon sellers, using data-driven automations starting with advertising management — an advertising automation and growth tool for e-commerce sellers."
+  },
+  {
+    "slug": "meadow",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Healthcare, Life Sciences & Regulated Industries",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Meadow builds Point of Sale, eCommerce, and compliance software purpose-built for cannabis dispensaries. Cannabis compliance and dispensary software is explicitly named in the Healthcare, Life Sciences & Regulated Industries boundary."
+  },
+  {
+    "slug": "medplum",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Healthcare, Life Sciences & Regulated Industries",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Medplum is an API-first, open-source EHR platform with HIPAA compliance and healthcare interoperability built in, a canonical Healthcare, Life Sciences & Regulated Industries product."
+  },
+  {
+    "slug": "meetingbird",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Meetingbird is an automated meeting scheduling platform for teams, integrating with calendars and reducing scheduling friction — a core productivity and collaboration workflow tool."
+  }
+]

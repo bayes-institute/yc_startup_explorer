@@ -1,0 +1,61 @@
+slug: onebrief
+name: Onebrief
+website: https://onebrief.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://onebrief.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.onebrief.com/platform/features
+    route: /platform/features
+    file: platform/features.md
+    status: success
+    images_saved: 0
+  - url: https://www.onebrief.com/platform
+    route: /platform
+    file: platform.md
+    status: success
+    images_saved: 0
+  - url: https://www.onebrief.com/platform/ai-assist
+    route: /platform/ai-assist
+    file: platform/ai-assist.md
+    status: success
+    images_saved: 0
+  - url: https://www.onebrief.com/solutions/workflows
+    route: /solutions/workflows
+    file: solutions/workflows.md
+    status: success
+    images_saved: 0
+  - url: https://www.onebrief.com/solutions/users
+    route: /solutions/users
+    file: solutions/users.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://cdn.prod.website-files.com/6683e954c07d4cb25e84cd8d/6903bd10ed7b337e15f8d03b_Product%20Background%20Grey%2004%20847%20x%20780%20px.png
+    file: 01_6903bd10ed7b337e15f8d03b_Product_20B.png
+  - url: https://cdn.prod.website-files.com/6683e954c07d4cb25e84cd8d/686e8b0a98f2d4c8aa073b94_2.png
+    file: 02_686e8b0a98f2d4c8aa073b94_2.png
+  - url: >-
+      https://cdn.prod.website-files.com/6683e954c07d4cb25e84cd8d/68fa424e424b4d9565a864b7_XQ58A%20Valkyrie%20v1.1%207.png
+    file: 03_68fa424e424b4d9565a864b7_XQ58A_20Val.png
+  - url: https://cdn.prod.website-files.com/6683e954c07d4cb25e84cd8d/68a0f14fd4518ae5b8fd5e64_poster.jpg
+    file: 04_68a0f14fd4518ae5b8fd5e64_poster.jpg
+  - url: https://cdn.prod.website-files.com/6683e954c07d4cb25e84cd8d/66a2515f42739b7c866ecbd2_Workflow-5-C.webp
+    file: 05_66a2515f42739b7c866ecbd2_Workflow-5-.webp
+  - url: https://cdn.prod.website-files.com/6683e954c07d4cb25e84cd8d/66a2490de5468581b56ba8c7_Card-Lists_c.webp
+    file: 06_66a2490de5468581b56ba8c7_Card-Lists_.webp
+  - url: https://cdn.prod.website-files.com/6683e954c07d4cb25e84cd8d/66a24e4643572dc639ac0ec1_Contact-Image-C.webp
+    file: 07_66a24e4643572dc639ac0ec1_Contact-Ima.webp
+  - url: >-
+      https://cdn.prod.website-files.com/6683e954c07d4cb25e84cd8d/6903bcb9f901c60950518efc_Brilliant%20Decision%20Making%20(1).png
+    file: 08_6903bcb9f901c60950518efc_Brilliant_2.png

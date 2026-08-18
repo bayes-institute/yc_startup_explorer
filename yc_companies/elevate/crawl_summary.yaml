@@ -1,0 +1,42 @@
+slug: elevate
+name: Elevate (formerly Bloom)
+website: https://www.elevatepay.co
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.elevatepay.co
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.elevatepay.co/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.elevatepay.co/platform/proz-com
+    route: /platform/proz-com
+    file: platform/proz-com.md
+    status: success
+    images_saved: 0
+  - url: https://www.elevatepay.co/platform/remote
+    route: /platform/remote
+    file: platform/remote.md
+    status: success
+    images_saved: 0
+  - url: https://www.elevatepay.co/platform/freelancer
+    route: /platform/freelancer
+    file: platform/freelancer.md
+    status: success
+    images_saved: 0
+  - url: https://www.elevatepay.co/platform/ontop
+    route: /platform/ontop
+    file: platform/ontop.md
+    status: success
+    images_saved: 0
+images: []

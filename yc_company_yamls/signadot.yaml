@@ -1,0 +1,73 @@
+slug: signadot
+name: Signadot
+url: https://www.ycombinator.com/companies/signadot
+tagline: Scalable validation infrastructure for AI agents
+description: Signadot is a Kubernetes-native platform that empowers AI coding agents to verify code at scale. Combining fast, scalable ephemeral environments with a validation framework built for complex distributed systems, Signadot ensures high-velocity code generation results in safely merged pull requests.
+batch: W20
+batch_name: Winter 2020
+status: Active
+year_founded: 2020
+team_size: 8
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Developer Tools
+  - Kubernetes
+market_industries:
+  primary: AI
+  secondary: null
+  segment:
+    l1: Enabling AI
+    l2: Deploy & Control
+    l3: Evaluation, Observability & FinOps
+    confidence: 0.78
+    adjacent: Horizontal Work > Software Engineering & IT > Testing, Quality & App Security
+    rationale: Signadot provides scalable validation infrastructure for AI agents — a Kubernetes-native platform that lets AI coding agents verify code changes at scale in production-like environments. The AI-production validation and reliability function places it in the Deploy & Control enabling layer.
+tags: null
+links:
+  website: https://www.signadot.com/
+  linkedin: https://www.linkedin.com/company/signadot/
+  twitter: https://twitter.com/signadot
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/signadot
+  github: https://github.com/signadot
+founders:
+  - name: Arjun Iyer
+    role: Founder
+    bio: My background is in distributed systems and Machine Learning. I graduated from IIT-Kharagpur and did my MS at UIUC. I've led large Engineering teams and am a lifelong learner. When not at work, I love to play tennis and spend time with my family!
+    twitter: null
+    linkedin: https://www.linkedin.com/in/arjun-iyer-916332/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/e7b11fea5faf024a5866978618dafbf2b898dc1a.jpg
+  - name: Anirudh Ramanathan
+    role: Founder
+    bio: Technical Leader with a focus on distributed systems. I am passionate about containers, k8s and building better tools for systems of the future.
+    twitter: https://twitter.com/foxish_
+    linkedin: https://www.linkedin.com/in/anirudhrx/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ced238b41c4f7370e222683fe270733177b147bc.jpg
+news:
+  - title: '  The Next Key Innovation in the Shift-Left Movement by @ttunguz '
+    url: https://tomtunguz.com/investing-in-signadot/
+    date: Aug 30, 2022
+  - title: Y Combinator Alum Signadot raises $4M led by Redpoint Ventures to Reimagine Microservices Testing on Kubernetes
+    url: https://www.prnewswire.com/news-releases/y-combinator-alum-signadot-raises-4m-led-by-redpoint-ventures-to-reimagine-microservices-testing-on-kubernetes-301488164.html
+    date: Aug 30, 2022
+  - title: Signadot promises developers faster feedback loops – TechCrunch
+    url: https://techcrunch.com/2022/02/23/signadot-promises-developers-faster-feedback-loops/
+    date: Feb 23, 2022
+launches:
+  - title: "🤖\_SmartTests: AI powered Contract Testing"
+    url: https://www.ycombinator.com/launches/NaT-smarttests-ai-powered-contract-testing
+    date: null
+  - title: Developer Environments built for Kubernetes
+    url: https://www.ycombinator.com/launches/JIZ-developer-environments-built-for-kubernetes
+    date: null
+  - title: 'Signadot: Ephemeral Test Environments built for Kubernetes'
+    url: https://www.ycombinator.com/launches/H6W-signadot-ephemeral-test-environments-built-for-kubernetes
+    date: null
+job_postings_count: 2
+meta:
+  company_id: 13179
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/768c0b0d1a92b7adab11c2cc4c95cefa19ffdf27.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

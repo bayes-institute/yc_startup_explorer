@@ -1,0 +1,42 @@
+slug: golpo
+name: Golpo
+website: https://video.golpoai.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://video.golpoai.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://video.golpoai.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://video.golpoai.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://video.golpoai.com/solutions
+    route: /solutions
+    file: solutions.md
+    status: success
+    images_saved: 0
+  - url: https://video.golpoai.com/solutions/l-and-d
+    route: /solutions/l-and-d
+    file: solutions/l-and-d.md
+    status: success
+    images_saved: 0
+  - url: https://video.golpoai.com/solutions/ads-marketing
+    route: /solutions/ads-marketing
+    file: solutions/ads-marketing.md
+    status: success
+    images_saved: 0
+images: []

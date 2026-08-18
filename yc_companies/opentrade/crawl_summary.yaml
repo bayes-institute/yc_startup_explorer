@@ -1,0 +1,58 @@
+slug: opentrade
+name: OpenTrade
+website: https://opentrade.live/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://opentrade.live/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.opentrade.live/fellow
+    route: /fellow
+    file: fellow.md
+    status: success
+    images_saved: 0
+  - url: https://www.opentrade.live/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.opentrade.live/rewards
+    route: /rewards
+    file: rewards.md
+    status: success
+    images_saved: 0
+  - url: https://www.opentrade.live/higher-lower?difficulty=easy&level=1
+    route: /higher-lower
+    file: higher-lower.md
+    status: success
+    images_saved: 0
+  - url: https://www.opentrade.live/tickerdle?difficulty=easy&level=1
+    route: /tickerdle
+    file: tickerdle.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.opentrade.live/brand/hub/real-money-cash-stack.png
+    file: 01_real-money-cash-stack.png
+  - url: https://www.opentrade.live/brand/gary-emotions/celebratory.webp
+    file: 02_celebratory.webp
+  - url: https://www.opentrade.live/brand/gary-emotions/curious.webp
+    file: 03_curious.webp
+  - url: https://www.opentrade.live/brand/hub/add-game/tile-powell.webp
+    file: 04_tile-powell.webp
+  - url: https://www.opentrade.live/brand/hub/add-game/tile-bull.webp
+    file: 05_tile-bull.webp
+  - url: https://www.opentrade.live/brand/hub/add-game/tile-bull.webp
+    file: 06_tile-bull.webp
+  - url: https://www.opentrade.live/brand/hub/add-game/tile-tariff.webp
+    file: 07_tile-tariff.webp
+  - url: https://www.opentrade.live/brand/hub/add-game/tile-tariff.webp
+    file: 08_tile-tariff.webp

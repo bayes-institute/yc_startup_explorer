@@ -1,0 +1,33 @@
+slug: malibou
+name: malibou
+website: https://www.malibou.co
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.malibou.co
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+images:
+  - url: https://cdn.prod.website-files.com/6983708ca20bdc8f32b0956b/69959358b04aceb505d8dd01_Malibou_002%20(4).webp
+    file: 01_69959358b04aceb505d8dd01_Malibou_002.webp
+  - url: https://cdn.prod.website-files.com/6983708ca20bdc8f32b0956b/698c500128c72af818a87d5a_23.webp
+    file: 02_698c500128c72af818a87d5a_23.webp
+  - url: https://cdn.prod.website-files.com/6983708ca20bdc8f32b0956b/698b7121ae0ea10cd3a3e493_IMG.png
+    file: 03_698b7121ae0ea10cd3a3e493_IMG.png
+  - url: https://cdn.prod.website-files.com/6983708ca20bdc8f32b0956b/698c4ff3c6804b943f86bda1_Img%20(1).webp
+    file: 04_698c4ff3c6804b943f86bda1_Img_20_1_.webp
+  - url: https://cdn.prod.website-files.com/6983708ca20bdc8f32b0956b/699ef503eac7a3a9c431446d_Placeholder%20Lightbox.webp
+    file: 05_699ef503eac7a3a9c431446d_Placeholder.webp
+  - url: https://cdn.prod.website-files.com/6983708ca20bdc8f32b0956b/698b2200c630da5735189e8c_IMG%20(1).webp
+    file: 06_698b2200c630da5735189e8c_IMG_20_1_.webp
+  - url: https://cdn.prod.website-files.com/6983708ca20bdc8f32b0956b/698b2200ec7220a2c28530ab_Malibou_004.webp
+    file: 07_698b2200ec7220a2c28530ab_Malibou_004.webp
+  - url: https://cdn.prod.website-files.com/6983708ca20bdc8f32b0956b/698b2823856c762f3ff3c8b2_sds.webp
+    file: 08_698b2823856c762f3ff3c8b2_sds.webp

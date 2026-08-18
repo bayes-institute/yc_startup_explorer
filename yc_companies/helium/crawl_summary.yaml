@@ -1,0 +1,42 @@
+slug: helium
+name: Helium
+website: https://tryhelium.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://tryhelium.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://tryhelium.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://tryhelium.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://tryhelium.com/blog/how-locket-grew-subscriptions-by-77-with-helium
+    route: /blog/how-locket-grew-subscriptions-by-77-with-helium
+    file: blog/how-locket-grew-subscriptions-by-77-with-helium.md
+    status: success
+    images_saved: 0
+  - url: https://tryhelium.com/app-to-web
+    route: /app-to-web
+    file: app-to-web.md
+    status: success
+    images_saved: 0
+  - url: https://tryhelium.com/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+images: []

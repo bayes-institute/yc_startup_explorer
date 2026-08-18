@@ -1,0 +1,62 @@
+slug: creizer
+name: Creizer
+website: https://www.creizer.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.creizer.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.creizer.com/cart
+    route: /cart
+    file: cart.md
+    status: success
+    images_saved: 0
+  - url: https://www.creizer.com/proceso
+    route: /proceso
+    file: proceso.md
+    status: success
+    images_saved: 0
+  - url: https://www.creizer.com/programa-referidos-brokers
+    route: /programa-referidos-brokers
+    file: programa-referidos-brokers.md
+    status: success
+    images_saved: 0
+  - url: https://www.creizer.com/programa-embajadores
+    route: /programa-embajadores
+    file: programa-embajadores.md
+    status: success
+    images_saved: 0
+  - url: https://www.creizer.com/trabaja-con-nosotros
+    route: /trabaja-con-nosotros
+    file: trabaja-con-nosotros.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://images.squarespace-cdn.com/content/v1/5f5150248f0f38118027e135/b92ff6b2-b645-421c-bce0-9378a35e7615/1658346517-GettyImages-1360507858.jpg
+    file: 01_1658346517-GettyImages-1360507858.jpg
+  - url: >-
+      https://images.squarespace-cdn.com/content/v1/5f5150248f0f38118027e135/1685404904515-NDSFUOYOHTER3918KQ3C/unsplash-image-ejhjSZKTeeg.jpg
+    file: 02_unsplash-image-ejhjSZKTeeg.jpg
+  - url: >-
+      https://images.squarespace-cdn.com/content/v1/5f5150248f0f38118027e135/b96519ca-95c6-46c9-93f4-b6437410ad70/image-asset.jpeg
+    file: 03_image-asset.jpeg
+  - url: >-
+      https://images.squarespace-cdn.com/content/v1/5f5150248f0f38118027e135/a03bb77f-d11e-4161-b4d2-92d127b09bf9/image-asset+%281%29.jpeg
+    file: 04_image-asset__281_29.jpeg
+  - url: https://images.squarespace-cdn.com/content/v1/5f5150248f0f38118027e135/3fc99002-8e64-4f9d-bb49-98c29ef92209/1.png
+    file: 05_1.png
+  - url: https://images.squarespace-cdn.com/content/v1/5f5150248f0f38118027e135/1e1127b9-798c-4783-a276-9d88e65eed84/2.png
+    file: 06_2.png
+  - url: https://images.squarespace-cdn.com/content/v1/5f5150248f0f38118027e135/ddf052c5-d82e-45c8-bcbe-c0c305715982/4.png
+    file: 07_4.png
+  - url: https://images.squarespace-cdn.com/content/v1/5f5150248f0f38118027e135/525bfaf0-a686-4eb6-8512-269f4971624f/3.png
+    file: 08_3.png

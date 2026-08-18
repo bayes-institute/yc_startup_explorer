@@ -1,0 +1,73 @@
+slug: fig
+name: Fig
+url: https://www.ycombinator.com/companies/fig
+tagline: Fig adds visual apps, shortcuts, and autocomplete to your terminal.
+description: "Fig is re-imagining the terminal. We make it more accessible to beginners and more productive for advanced engineers\r\n\r\nOur first product is autocomplete, but we plan to expand into a full App Store ecosystem for the Terminal. We can do a bunch of cool stuff, check out our website.\r\n\r\nAnd if you're interested, we are hiring 😀"
+batch: S20
+batch_name: Summer 2020
+status: Acquired
+year_founded: 2020
+team_size: 5
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Developer Tools
+  - DevSecOps
+  - Open Source
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: Build, Test & Developer Experience
+    confidence: 0.93
+    rationale: Fig adds autocomplete, visual apps, and shortcuts to the terminal, directly improving developer productivity and experience in the command-line environment where developers spend much of their build and deployment time.
+tags: null
+links:
+  website: http://fig.io
+  linkedin: https://www.linkedin.com/company/withfig
+  twitter: https://twitter.com/fig
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/fig-f8aa
+  github: https://github.com/withfig
+founders:
+  - name: Brendan Falk
+    role: Founder
+    bio: |-
+      Founder / CEO @Fig. Prev. Brex. Harvard  '20. Australian.
+
+      Please email me brendan AT fig.io (seriously!)
+    twitter: https://twitter.com/brendanfalk
+    linkedin: https://www.linkedin.com/in/brendanfalk/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2242b081a4f9d62a3be6481bac5a2aec386909f6.jpg
+  - name: Matt Schrage
+    role: Founder
+    bio: |-
+      Building cool stuff. Interested in obscure programming languages, german social theorists and visions of the future that never came to fruition.
+
+      Things I am thinking about. https://schra.ge
+      Hardware. http://fab.cba.mit.edu/classes/863.19/Harvard/people/mschrage/
+    twitter: https://twitter.com/mattschrage
+    linkedin: https://www.linkedin.com/in/matt-schrage-957b6843/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4caf3ec635b3409ed7871f276a243d57ab87d071.jpg
+news:
+  - title: Amazon acquires Fig, a startup building autocomplete for the command line | TechCrunch
+    url: https://techcrunch.com/2023/08/29/amazon-fig-command-line-terminal-generative-ai/
+    date: Aug 29, 2023
+  - title: Amazon Web Services acquires Fig, a YC grad that boosts the command line for devs – GeekWire
+    url: https://www.geekwire.com/2023/amazon-web-services-acquires-fig-a-yc-grad-that-boosts-the-command-line-for-devs/
+    date: Aug 28, 2023
+  - title: Fig has joined AWS! | Fig
+    url: https://fig.io/blog/post/fig-joins-aws
+    date: Aug 28, 2023
+  - title: Fig raises $2.2M to supercharge the terminal – TechCrunch
+    url: https://techcrunch.com/2021/08/25/fig-raises-2-2m-to-supercharge-the-terminal/
+    date: Aug 25, 2021
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 13163
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/c3cdca216abc1d1dd5118f6422d7ea91ba9a1b90.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

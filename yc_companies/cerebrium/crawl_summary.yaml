@@ -1,0 +1,58 @@
+slug: cerebrium
+name: Cerebrium
+website: https://www.cerebrium.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.cerebrium.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://cerebrium.ai/use-cases/large-language-models
+    route: /use-cases/large-language-models
+    file: use-cases/large-language-models.md
+    status: success
+    images_saved: 0
+  - url: https://cerebrium.ai/use-cases/voice
+    route: /use-cases/voice
+    file: use-cases/voice.md
+    status: success
+    images_saved: 0
+  - url: https://cerebrium.ai/use-cases/image-and-video
+    route: /use-cases/image-and-video
+    file: use-cases/image-and-video.md
+    status: success
+    images_saved: 0
+  - url: https://cerebrium.ai/blog/how-distillabs-is-delivering-50percent-lower-inference-costs-with-production-grad
+    route: /blog/how-distillabs-is-delivering-50percent-lower-inference-costs-with-production-grad
+    file: blog/how-distillabs-is-delivering-50percent-lower-inference-costs-with-production-grad.md
+    status: success
+    images_saved: 0
+  - url: https://cerebrium.ai/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.datocms-assets.com/180613/1784215770-noun-search-engine-5876148.svg
+    file: 01_1784215770-noun-search-engine-587614.svg
+  - url: https://www.datocms-assets.com/180613/1775089519-sgl-logo.svg
+    file: 02_1775089519-sgl-logo.svg
+  - url: https://www.datocms-assets.com/180613/1774447840-voice-agents.svg
+    file: 03_1774447840-voice-agents.svg
+  - url: https://www.datocms-assets.com/180613/1774712182-resemble-ai.svg
+    file: 04_1774712182-resemble-ai.svg
+  - url: https://www.datocms-assets.com/180613/1774712182-resemble-ai.svg
+    file: 05_1774712182-resemble-ai.svg
+  - url: https://www.datocms-assets.com/180613/1774190408-cerebrium_0027.jpg?ar64=NDY0OjM5Mg&fit=crop&w=960
+    file: 06_1774190408-cerebrium_0027.jpg
+  - url: https://www.datocms-assets.com/180613/1774190541-cerebrium_0031.jpg?ar64=NDY0OjM5Mg&fit=crop&w=960
+    file: 07_1774190541-cerebrium_0031.jpg
+  - url: https://www.datocms-assets.com/180613/1774190448-cerebrium_0029.jpg?ar64=NDY0OjM5Mg&fit=crop&w=960
+    file: 08_1774190448-cerebrium_0029.jpg

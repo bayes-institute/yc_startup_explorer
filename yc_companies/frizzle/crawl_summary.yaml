@@ -1,0 +1,42 @@
+slug: frizzle
+name: Frizzle
+website: https://www.frizzle.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.frizzle.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.frizzle.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.frizzle.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.frizzle.com/articles
+    route: /articles
+    file: articles.md
+    status: success
+    images_saved: 0
+  - url: https://www.frizzle.com/articles/best-ai-tools-for-teacher-productivity
+    route: /articles/best-ai-tools-for-teacher-productivity
+    file: articles/best-ai-tools-for-teacher-productivity.md
+    status: success
+    images_saved: 0
+  - url: https://www.frizzle.com/grading
+    route: /grading
+    file: grading.md
+    status: success
+    images_saved: 0
+images: []

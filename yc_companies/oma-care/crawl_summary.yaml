@@ -1,0 +1,26 @@
+slug: oma-care
+name: Oma Care
+website: https://www.omacare.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 2
+pages_failed: 0
+images_downloaded: 2
+skipped: null
+error: null
+pages:
+  - url: https://www.omacare.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 2
+  - url: https://www.omacare.com/waitlist
+    route: /waitlist
+    file: waitlist.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/65d6e41dc8f4299fb00c56d0/65d6eb2d50ab38464e62777d_Component%203.png
+    file: 01_65d6eb2d50ab38464e62777d_Component_2.png
+  - url: https://cdn.prod.website-files.com/65d6e41dc8f4299fb00c56d0/65e779f35099f6f9acf0eaf2_0_qvF4A_rNHUUDelp7.png
+    file: 02_65e779f35099f6f9acf0eaf2_0_qvF4A_rNH.png

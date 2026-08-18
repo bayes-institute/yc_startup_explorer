@@ -1,0 +1,58 @@
+slug: superglue
+name: superglue
+website: https://superglue.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://superglue.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://superglue.ai/pricing/
+    route: /pricing/
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://superglue.ai/faq/
+    status: failed
+    error: |-
+      page.evaluate: TypeError: Cannot read properties of undefined (reading 'trim')
+          at eval (eval at 
+  - url: https://superglue.ai/open-source/
+    route: /open-source/
+    file: open-source.md
+    status: success
+    images_saved: 0
+  - url: https://superglue.ai/blog/
+    route: /blog/
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://superglue.ai/blog/enterprise-ai-agents/
+    route: /blog/enterprise-ai-agents/
+    file: blog/enterprise-ai-agents.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://superglue.ai/website_assets/man_on_desk.webp
+    file: 01_man_on_desk.webp
+  - url: https://superglue.ai/customers/mobile-de.svg
+    file: 02_mobile-de.svg
+  - url: https://superglue.ai/customers/mobile-de.svg
+    file: 03_mobile-de.svg
+  - url: https://superglue.ai/website_assets/header_computer.webp
+    file: 04_header_computer.webp
+  - url: https://superglue.ai/logos/graphql.webp
+    file: 05_graphql.webp
+  - url: https://superglue.ai/logos/stripe.webp
+    file: 06_stripe.webp
+  - url: https://superglue.ai/logos/shopify.webp
+    file: 07_shopify.webp
+  - url: https://superglue.ai/logos/hubspot.webp
+    file: 08_hubspot.webp

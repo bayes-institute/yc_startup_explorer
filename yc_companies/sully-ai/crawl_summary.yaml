@@ -1,0 +1,43 @@
+slug: sully-ai
+name: Sully.ai
+website: https://www.sully.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.sully.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.sully.ai/integrations
+    route: /integrations
+    file: integrations.md
+    status: success
+    images_saved: 0
+  - url: https://www.sully.ai/customer-stories
+    route: /customer-stories
+    file: customer-stories.md
+    status: success
+    images_saved: 0
+  - url: >-
+      https://www.sully.ai/customer-stories/how-nile-reclaimed-2-4-hours-daily-per-provider-while-enhancing-patient-connections
+    route: /customer-stories/how-nile-reclaimed-2-4-hours-daily-per-provider-while-enhancing-patient-connections
+    file: customer-stories/how-nile-reclaimed-2-4-hours-daily-per-provider-while-enhancing-patient-connections.md
+    status: success
+    images_saved: 0
+  - url: https://www.sully.ai/customer-stories/reducing-burnout-the-story-behind-city-health-and-sully
+    route: /customer-stories/reducing-burnout-the-story-behind-city-health-and-sully
+    file: customer-stories/reducing-burnout-the-story-behind-city-health-and-sully.md
+    status: success
+    images_saved: 0
+  - url: https://www.sully.ai/customer-stories/how-hillside-medical-reduced-onboarding-time-with-ai-medical-agents
+    route: /customer-stories/how-hillside-medical-reduced-onboarding-time-with-ai-medical-agents
+    file: customer-stories/how-hillside-medical-reduced-onboarding-time-with-ai-medical-agents.md
+    status: success
+    images_saved: 0
+images: []

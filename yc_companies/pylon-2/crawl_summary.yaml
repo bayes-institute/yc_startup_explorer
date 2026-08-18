@@ -1,0 +1,58 @@
+slug: pylon-2
+name: Pylon
+website: https://usepylon.com/?utm_source=bookface&utm_medium=referral&utm_campaign=pylon-profile
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://usepylon.com/?utm_source=bookface&utm_medium=referral&utm_campaign=pylon-profile
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.usepylon.com/customer-success
+    route: /customer-success
+    file: customer-success.md
+    status: success
+    images_saved: 0
+  - url: https://www.usepylon.com/integrations/slack
+    route: /integrations/slack
+    file: integrations/slack.md
+    status: success
+    images_saved: 0
+  - url: https://www.usepylon.com/integrations/microsoft-teams
+    route: /integrations/microsoft-teams
+    file: integrations/microsoft-teams.md
+    status: success
+    images_saved: 0
+  - url: https://www.usepylon.com/integrations/discord
+    route: /integrations/discord
+    file: integrations/discord.md
+    status: success
+    images_saved: 0
+  - url: https://www.usepylon.com/integrations/telegram
+    route: /integrations/telegram
+    file: integrations/telegram.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/6a2c6d7ab6674379553c0824/6a56d7aab983024f836bbc7f_Baseten_Logotype-9.svg
+    file: 01_6a56d7aab983024f836bbc7f_Baseten_Log.svg
+  - url: https://cdn.prod.website-files.com/6a2c6d7ab6674379553c0824/6a56d7aab983024f836bbc7f_Baseten_Logotype-9.svg
+    file: 02_6a56d7aab983024f836bbc7f_Baseten_Log.svg
+  - url: https://cdn.prod.website-files.com/6a2c6d7ab6674379553c0824/6a56d7aab983024f836bbc7f_Baseten_Logotype-9.svg
+    file: 03_6a56d7aab983024f836bbc7f_Baseten_Log.svg
+  - url: https://cdn.prod.website-files.com/6a2c6d7ab6674379553c0824/6a56d7aab983024f836bbc7f_Baseten_Logotype-9.svg
+    file: 04_6a56d7aab983024f836bbc7f_Baseten_Log.svg
+  - url: https://cdn.prod.website-files.com/6a2c6d7ab6674379553c0824/6a4e7c71510a96556e1604a9_home-portrait.webp
+    file: 05_6a4e7c71510a96556e1604a9_home-portra.webp
+  - url: https://cdn.prod.website-files.com/6a2c6d7ab6674379553c0824/6a585666af64f5443ab26d79_pylon-wallpaper.jpg
+    file: 06_6a585666af64f5443ab26d79_pylon-wallp.jpg
+  - url: https://cdn.prod.website-files.com/6a2c6d7ab6674379553c0824/6a63b844741758f84f4865a8_tab-1.webp
+    file: 07_6a63b844741758f84f4865a8_tab-1.webp
+  - url: https://cdn.prod.website-files.com/6a2c6d7ab6674379553c0824/6a63b97e7734b3211dd31a77_tab-2.webp
+    file: 08_6a63b97e7734b3211dd31a77_tab-2.webp

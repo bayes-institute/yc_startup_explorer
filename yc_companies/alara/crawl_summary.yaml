@@ -1,0 +1,40 @@
+slug: alara
+name: Alara
+website: http://alaradental.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: http://alaradental.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://alaradental.com/
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://alaradental.com/\", wai"
+  - url: https://alaradental.com/cart
+    route: /cart
+    file: cart.md
+    status: success
+    images_saved: 0
+  - url: https://alaradental.com/search
+    route: /search
+    file: search.md
+    status: success
+    images_saved: 0
+  - url: https://alaradental.com/best-sellers
+    route: /best-sellers
+    file: best-sellers.md
+    status: success
+    images_saved: 0
+  - url: https://alaradental.com/promotions
+    route: /promotions
+    file: promotions.md
+    status: success
+    images_saved: 0
+images: []

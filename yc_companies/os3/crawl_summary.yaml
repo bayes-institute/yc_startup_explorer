@@ -1,0 +1,50 @@
+slug: os3
+name: OS3
+website: https://os3robotics.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 4
+skipped: null
+error: null
+pages:
+  - url: https://os3robotics.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://os3robotics.com/lab/
+    route: /lab/
+    file: lab.md
+    status: success
+    images_saved: 0
+  - url: https://os3robotics.com/robot/
+    route: /robot/
+    file: robot.md
+    status: success
+    images_saved: 0
+  - url: https://os3robotics.com/human/
+    route: /human/
+    file: human.md
+    status: success
+    images_saved: 4
+  - url: https://os3robotics.com/footage/
+    route: /footage/
+    file: footage.md
+    status: success
+    images_saved: 0
+  - url: https://os3robotics.com/deploy/
+    route: /deploy/
+    file: deploy.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://os3robotics.com/assets/history/coinbase.png
+    file: 01_coinbase.png
+  - url: https://os3robotics.com/assets/history/microsoft.png
+    file: 02_microsoft.png
+  - url: https://os3robotics.com/assets/history/servicenow.png
+    file: 03_servicenow.png
+  - url: https://os3robotics.com/assets/history/uc-san-diego.svg
+    file: 04_uc-san-diego.svg

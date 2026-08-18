@@ -1,0 +1,66 @@
+slug: planet-a-foods
+name: Planet A Foods
+website: https://planet-a-foods.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://planet-a-foods.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://planet-a-foods.com/about/journey
+    route: /about/journey
+    file: about/journey.md
+    status: success
+    images_saved: 0
+  - url: https://planet-a-foods.com/about/mission
+    route: /about/mission
+    file: about/mission.md
+    status: success
+    images_saved: 0
+  - url: https://planet-a-foods.com/about/people
+    route: /about/people
+    file: about/people.md
+    status: success
+    images_saved: 0
+  - url: https://planet-a-foods.com/portfolio/chocolate
+    route: /portfolio/chocolate
+    file: portfolio/chocolate.md
+    status: success
+    images_saved: 0
+  - url: https://planet-a-foods.com/portfolio/butter
+    route: /portfolio/butter
+    file: portfolio/butter.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://xaimxold.cloudimg.io/https://ststrapidev002.blob.core.windows.net/strapi/assets/NAS_banner_bf406fc5b9.jpg?width=1400&height=1094
+    file: 01_NAS_banner_bf406fc5b9.jpg
+  - url: >-
+      https://xaimxold.cloudimg.io/https://ststrapidev002.blob.core.windows.net/strapi/assets/Sustainability_c1a2fe08ba.png?width=640&height=200
+    file: 02_Sustainability_c1a2fe08ba.png
+  - url: >-
+      https://xaimxold.cloudimg.io/https://ststrapidev002.blob.core.windows.net/strapi/assets/Header_Bilder_Home_1_621b58927f.jpg?width=1100&height=1454
+    file: 03_Header_Bilder_Home_1_621b58927f.jpg
+  - url: >-
+      https://xaimxold.cloudimg.io/https://ststrapidev002.blob.core.windows.net/strapi/assets/Banner_4991124838.jpg?width=818&height=1120
+    file: 04_Banner_4991124838.jpg
+  - url: >-
+      https://xaimxold.cloudimg.io/https://ststrapidev002.blob.core.windows.net/strapi/assets/choviva_chocolate_1_4df674aa79.jpg?width=896&height=1200
+    file: 05_choviva_chocolate_1_4df674aa79.jpg
+  - url: >-
+      https://xaimxold.cloudimg.io/https://ststrapidev002.blob.core.windows.net/strapi/assets/choviva_butter_c6437b2062.jpg?width=896&height=1200
+    file: 06_choviva_butter_c6437b2062.jpg
+  - url: >-
+      https://xaimxold.cloudimg.io/https://ststrapidev002.blob.core.windows.net/strapi/assets/Snacks_und_confectionery_464bd77070.jpg?width=640&height=818
+    file: 07_Snacks_und_confectionery_464bd77070.jpg
+  - url: >-
+      https://xaimxold.cloudimg.io/https://ststrapidev002.blob.core.windows.net/strapi/assets/Bakery_2_0ac0a62b97.jpg?width=640&height=818
+    file: 08_Bakery_2_0ac0a62b97.jpg

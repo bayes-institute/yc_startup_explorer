@@ -1,0 +1,59 @@
+slug: appharbor
+name: AppHarbor
+url: https://www.ycombinator.com/companies/appharbor
+tagline: .NET Cloud Platform as a Service
+description: "AppHarbor is a .NET Platform-as-a-Service. Developers push code to AppHarbor using either Git or Mercurial. AppHarbor then builds the code and runs any unit tests. If everything checks out, the code is deployed to AppHarbor's scalable cloud platform.\r\n\r\nAppHarbor lets developers spend their time coming up with ideas and developing applications, not patching servers, worrying about deployment, messing with configuration files, or scaling.\r\n\r\nAt AppHarbor, we believe that developing and deploying .NET application should be simple and fun. AppHarbor has been designed to tie in with developers day-to-day workflows. Deploying a new version to AppHarbor is as simple as checking in code when a new feature is ready.\r\n\r\nAppHarbor will run most ASP.NET applications without modification. Moving an application to our platform requires no AppHarbor-specific code modifications nor installation of plugins or other custom software. We believe developers should be able to move applications and data to different cloud-vendors with as little friction as possible.\r\n\r\nAppHarbor believes in giving developers access to an open ecosystem of addons and 3rd party services, not just the ones we decide to provide ourselves."
+batch: W11
+batch_name: Winter 2011
+status: Inactive
+year_founded: null
+team_size: 1
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Cloud Computing
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: Cloud, Hosting & Deployment Infrastructure
+    confidence: 0.88
+    adjacent: Developer Platform & Infrastructure > Build, Test & Developer Experience
+    rationale: AppHarbor is a .NET PaaS that builds, tests, and deploys code on a scalable cloud platform from Git pushes — a cloud deployment and hosting infrastructure product for developers.
+tags: null
+links:
+  website: https://appharbor.com
+  linkedin: null
+  twitter: null
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/appharbor
+  github: https://github.com/appharbor
+founders:
+  - name: Rune Soerensen
+    role: Founder/CEO
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/runesoerensen
+    avatar: /avatars/thumb/missing.png
+  - name: Michael Friis
+    role: Founder
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/michaelfriis
+    avatar: /avatars/thumb/missing.png
+  - name: Troels Thomsen
+    role: Founder
+    bio: null
+    twitter: null
+    linkedin: null
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/0ba485dee7555ca11d663155ca7ff3c84d1760f0.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 140
+  small_logo_url: null
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

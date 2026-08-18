@@ -1,0 +1,66 @@
+slug: honeylove
+name: Honeylove
+website: https://www.honeylove.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.honeylove.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.honeylove.com/en-in/products/no-show-high-waist-short?Color=Sand
+    route: /en-in/products/no-show-high-waist-short
+    file: en-in/products/no-show-high-waist-short.md
+    status: success
+    images_saved: 0
+  - url: https://www.honeylove.com/en-in/products/no-show-high-waist-short#mainContent
+    route: /en-in/products/no-show-high-waist-short
+    file: en-in/products/no-show-high-waist-short.md
+    status: success
+    images_saved: 0
+  - url: https://www.honeylove.com/en-in/products/no-show-high-waist-short?Color=Vamp
+    route: /en-in/products/no-show-high-waist-short
+    file: en-in/products/no-show-high-waist-short.md
+    status: success
+    images_saved: 0
+  - url: https://www.honeylove.com/en-in/products/no-show-high-waist-short?Color=Sand&Size=XS
+    route: /en-in/products/no-show-high-waist-short
+    file: en-in/products/no-show-high-waist-short.md
+    status: success
+    images_saved: 0
+  - url: https://www.honeylove.com/en-in/products/no-show-high-waist-short?Color=Sand&Size=Small
+    route: /en-in/products/no-show-high-waist-short
+    file: en-in/products/no-show-high-waist-short.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://cdn.shopify.com/s/files/1/0965/6676/files/split-hero-6-9-row-1-mobile.jpg?v=000048494911025&width=100&crop=center
+    file: 01_split-hero-6-9-row-1-mobile.jpg
+  - url: >-
+      https://cdn.shopify.com/s/files/1/0965/6676/files/home-hero-6-9-desktop.jpg?v=000048494911025&width=100&height=50&crop=center
+    file: 02_home-hero-6-9-desktop.jpg
+  - url: >-
+      https://cdn.shopify.com/s/files/1/0965/6676/files/sub-home-hero-6-9-desktop.jpg?v=000048494911025&width=100&height=50&crop=center
+    file: 03_sub-home-hero-6-9-desktop.jpg
+  - url: >-
+      https://cdn.shopify.com/s/files/1/0965/6676/files/product-slide-sps-desktop-2.jpg?v=1781790975&width=100&crop=center
+    file: 04_product-slide-sps-desktop-2.jpg
+  - url: >-
+      https://cdn.shopify.com/s/files/1/0965/6676/files/product-slide-qb-desktop-2.jpg?v=1744628322&width=100&crop=center
+    file: 05_product-slide-qb-desktop-2.jpg
+  - url: >-
+      https://cdn.shopify.com/s/files/1/0965/6676/files/product-slide-nshws-desktop-2.jpg?v=1744628411&width=100&crop=center
+    file: 06_product-slide-nshws-desktop-2.jpg
+  - url: >-
+      https://cdn.shopify.com/s/files/1/0965/6676/files/home-featured-product-image-1.jpg?v=000048494911025&width=100&height=100&crop=center
+    file: 07_home-featured-product-image-1.jpg
+  - url: >-
+      https://cdn.shopify.com/s/files/1/0965/6676/files/home-featured-product-image-2.jpg?v=000048494911025&width=100&height=100&crop=center
+    file: 08_home-featured-product-image-2.jpg

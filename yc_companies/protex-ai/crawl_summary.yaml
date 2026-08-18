@@ -1,0 +1,63 @@
+slug: protex-ai
+name: Protex AI
+website: https://www.protex.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.protex.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.protex.ai/safety-overview
+    route: /safety-overview
+    file: safety-overview.md
+    status: success
+    images_saved: 0
+  - url: https://www.protex.ai/operations/overview
+    route: /operations/overview
+    file: operations/overview.md
+    status: success
+    images_saved: 0
+  - url: https://www.protex.ai/reporting-integrations
+    route: /reporting-integrations
+    file: reporting-integrations.md
+    status: success
+    images_saved: 0
+  - url: https://www.protex.ai/integrations/cctv-integrations
+    route: /integrations/cctv-integrations
+    file: integrations/cctv-integrations.md
+    status: success
+    images_saved: 0
+  - url: https://www.protex.ai/case-studies/how-protex-ai-revolutionized-workplace-safety-in-manufacturing
+    route: /case-studies/how-protex-ai-revolutionized-workplace-safety-in-manufacturing
+    file: case-studies/how-protex-ai-revolutionized-workplace-safety-in-manufacturing.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://cdn.prod.website-files.com/677c0f3563b47882453866a8/677c0f3563b47882453867f7_Placeholder%20Image%20-%20Landscape.svg
+    file: 01_677c0f3563b47882453867f7_Placeholder.svg
+  - url: >-
+      https://cdn.prod.website-files.com/677c0f3563b47882453866a8/677c0f3563b47882453867f7_Placeholder%20Image%20-%20Landscape.svg
+    file: 02_677c0f3563b47882453867f7_Placeholder.svg
+  - url: >-
+      https://cdn.prod.website-files.com/677c0f3563b47882453866a8/677c0f3563b47882453867f7_Placeholder%20Image%20-%20Landscape.svg
+    file: 03_677c0f3563b47882453867f7_Placeholder.svg
+  - url: >-
+      https://cdn.prod.website-files.com/677c0f3563b47882453866a8/677c0f3563b47882453867f7_Placeholder%20Image%20-%20Landscape.svg
+    file: 04_677c0f3563b47882453867f7_Placeholder.svg
+  - url: >-
+      https://cdn.prod.website-files.com/677c0f3563b47882453866a8/6a15cc755f440615e054cd14_618a54cfce6f2ff02eb53e53f9e80d7b_EHS%20Management.svg
+    file: 05_6a15cc755f440615e054cd14_618a54cfce6.svg
+  - url: https://cdn.prod.website-files.com/677c0f3563b47882453866a8/6a343c3e310d05c10c0fb549_Frame%202147226111.svg
+    file: 06_6a343c3e310d05c10c0fb549_Frame_20214.svg
+  - url: https://cdn.prod.website-files.com/677c0f3563b47882453866a8/6a343c3f4840ee7a69afc3a9_Frame%201597882008.svg
+    file: 07_6a343c3f4840ee7a69afc3a9_Frame_20159.svg
+  - url: https://cdn.prod.website-files.com/677c0f3563b47882453866a8/6a15b38d7677371693c329e8_LindeLogo.svg
+    file: 08_6a15b38d7677371693c329e8_LindeLogo.svg

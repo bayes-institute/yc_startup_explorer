@@ -1,0 +1,32 @@
+slug: klarify
+name: Klarify
+website: https://www.klarify.ca/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 3
+pages_failed: 1
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.klarify.ca/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.klarify.ca/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.klarify.ca/environment
+    route: /environment
+    file: environment.md
+    status: success
+    images_saved: 0
+  - url: https://www.klarify.ca/therapists
+    status: failed
+    error: |-
+      page.evaluate: TypeError: Cannot read properties of undefined (reading 'trim')
+          at eval (eval at 
+images: []

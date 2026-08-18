@@ -1,0 +1,58 @@
+slug: oncactus
+name: Cactus
+website: https://oncactus.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://oncactus.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.oncactus.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.oncactus.com/ai-answering-service
+    route: /ai-answering-service
+    file: ai-answering-service.md
+    status: success
+    images_saved: 0
+  - url: https://www.oncactus.com/ai-answering-service-hvac
+    route: /ai-answering-service-hvac
+    file: ai-answering-service-hvac.md
+    status: success
+    images_saved: 0
+  - url: https://www.oncactus.com/ai-answering-service-plumbing
+    route: /ai-answering-service-plumbing
+    file: ai-answering-service-plumbing.md
+    status: success
+    images_saved: 0
+  - url: https://www.oncactus.com/ai-answering-service-roofing
+    route: /ai-answering-service-roofing
+    file: ai-answering-service-roofing.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/698cb54cfc15cdeecc1291ea/6a02c9be9c94889549408b90_Gaston.webp
+    file: 01_6a02c9be9c94889549408b90_Gaston.webp
+  - url: https://cdn.prod.website-files.com/698cb54cfc15cdeecc1291ea/6a02c9be9c94889549408b90_Gaston.webp
+    file: 02_6a02c9be9c94889549408b90_Gaston.webp
+  - url: https://cdn.prod.website-files.com/698cb54cfc15cdeecc1291ea/6a02c9be9c94889549408b90_Gaston.webp
+    file: 03_6a02c9be9c94889549408b90_Gaston.webp
+  - url: https://cdn.prod.website-files.com/698cb54cfc15cdeecc1291ea/6a02c9be9c94889549408b90_Gaston.webp
+    file: 04_6a02c9be9c94889549408b90_Gaston.webp
+  - url: https://cdn.prod.website-files.com/698cb54cfc15cdeecc1291ea/6a02c9be9e5d6a38ec0795bd_Arctic_Air.webp
+    file: 05_6a02c9be9e5d6a38ec0795bd_Arctic_Air.webp
+  - url: https://cdn.prod.website-files.com/698cb54cfc15cdeecc1291ea/6a02c9be9e5d6a38ec0795bd_Arctic_Air.webp
+    file: 06_6a02c9be9e5d6a38ec0795bd_Arctic_Air.webp
+  - url: https://cdn.prod.website-files.com/698cb54cfc15cdeecc1291ea/6a02c9be9e5d6a38ec0795bd_Arctic_Air.webp
+    file: 07_6a02c9be9e5d6a38ec0795bd_Arctic_Air.webp
+  - url: https://cdn.prod.website-files.com/698cb54cfc15cdeecc1291ea/6a02c9be9e5d6a38ec0795bd_Arctic_Air.webp
+    file: 08_6a02c9be9e5d6a38ec0795bd_Arctic_Air.webp

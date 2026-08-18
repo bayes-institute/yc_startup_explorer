@@ -1,0 +1,41 @@
+slug: keet
+name: Keet
+website: https://trykeet.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 2
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://trykeet.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.trykeet.com/#main-content
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.trykeet.com/courses/kh79z3pvegzdre8kr9z568ywfd8adkyh/cover/original.webp
+    file: 01_original.webp
+  - url: https://cdn.trykeet.com/courses/kh71f59tbz4gqtcvyks604mjg58adt5b/cover/original.webp
+    file: 02_original.webp
+  - url: >-
+      https://cdn.trykeet.com/courses/kh79z3pvegzdre8kr9z568ywfd8adkyh/modules/md7eee5rd9tme0sta0naj3fs4d8acvff/sticker.svg
+    file: 03_sticker.svg
+  - url: >-
+      https://cdn.trykeet.com/courses/kh79z3pvegzdre8kr9z568ywfd8adkyh/modules/md79pe641bfs79s611zc5c2mxd8adzkw/sticker.svg
+    file: 04_sticker.svg
+  - url: >-
+      https://cdn.trykeet.com/courses/kh79z3pvegzdre8kr9z568ywfd8adkyh/modules/md7b2pxa1fbcada41j2g7r77m18addrg/sticker.svg
+    file: 05_sticker.svg
+  - url: https://www.trykeet.com/imgs/cover-art/bigbang.webp
+    file: 06_bigbang.webp
+  - url: https://www.trykeet.com/imgs/cover-art/mongolwartactics.webp
+    file: 07_mongolwartactics.webp
+  - url: https://www.trykeet.com/imgs/cover-art/nyc.webp
+    file: 08_nyc.webp

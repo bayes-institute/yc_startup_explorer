@@ -1,0 +1,53 @@
+slug: certainly-health
+name: Certainly Health
+url: https://www.ycombinator.com/companies/certainly-health
+tagline: Marketplace to book doctors and avoid surprise bills
+description: Patients enter their insurance and visit reason, and we use machine learning to predict and guarantee their out-of-pocket costs for every health provider.  For health providers, we ensure their patients always pay the bill.
+batch: S23
+batch_name: Summer 2023
+status: Active
+year_founded: null
+team_size: 2
+location: New York City, NY
+city: New York City
+country: US
+industries: null
+market_industries:
+  primary: Healthcare
+  secondary: null
+  segment:
+    l1: Health Insurance & Benefits
+    l2: Value-Based Care, Analytics & Cost Containment
+    l3: Healthcare Price Transparency & Marketplace
+    confidence: 0.85
+    adjacent: Health Insurance & Benefits > Benefits Administration & Health Plan Navigation > Health Plan Navigation & Enrollment
+    rationale: Certainly Health is a marketplace that predicts and guarantees out-of-pocket costs for health providers based on insurance—a consumer-facing price transparency and cost-certainty platform. The taxonomy explicitly includes it in Healthcare Price Transparency & Marketplace.
+tags: null
+links:
+  website: https://certainlyhealth.com
+  linkedin: https://www.linkedin.com/company/certainly-health/
+  twitter: https://twitter.com/CertainlyHealth
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/certainly-health
+  github: null
+founders:
+  - name: Kevin Chiu
+    role: Founder
+    bio: Co-founder and CEO of Certainly Health. Previously worked at Uber for 7 years, was a founding member of the Uber Health team which grew to 100m in gross bookings in 2 years.
+    twitter: null
+    linkedin: https://linkedin.com/in/kevin-chiu-20ba902b
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/b2b171bb4d0af3e80087f5489259ca537e1f7ba0.jpg
+news:
+  - title: Healthcare price transparency marketplace Certainly Health raises $2.3M
+    url: https://vator.tv/news/2023-12-13-healthcare-price-transparency-marketplace-certainly-health-raises-23m
+    date: Dec 13, 2023
+launches:
+  - title: 'Certainly Health: Marketplace to shop for doctors with upfront out-of-pocket costs'
+    url: https://www.ycombinator.com/launches/J92-certainly-health-marketplace-to-shop-for-doctors-with-upfront-out-of-pocket-costs
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 29072
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/93fd33b253eec852e7690d78d4114094de9ecc0c.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

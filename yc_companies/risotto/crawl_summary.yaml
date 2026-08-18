@@ -1,0 +1,60 @@
+slug: risotto
+name: Risotto
+website: https://tryrisotto.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://tryrisotto.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.tryrisotto.com/features/tier-1-ticket-automation
+    route: /features/tier-1-ticket-automation
+    file: features/tier-1-ticket-automation.md
+    status: success
+    images_saved: 0
+  - url: https://www.tryrisotto.com/features/runbooks-multistep-workflows
+    route: /features/runbooks-multistep-workflows
+    file: features/runbooks-multistep-workflows.md
+    status: success
+    images_saved: 0
+  - url: https://www.tryrisotto.com/features/multi-department-ticketing
+    route: /features/multi-department-ticketing
+    file: features/multi-department-ticketing.md
+    status: success
+    images_saved: 0
+  - url: https://www.tryrisotto.com/use-cases/ticket-automation
+    route: /use-cases/ticket-automation
+    file: use-cases/ticket-automation.md
+    status: success
+    images_saved: 0
+  - url: https://www.tryrisotto.com/use-cases/iga-automation
+    route: /use-cases/iga-automation
+    file: use-cases/iga-automation.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/687df3ce131ebdf359c40fc7/6a74c4f666b90da1212a566f_instacart-logo.svg
+    file: 01_6a74c4f666b90da1212a566f_instacart-l.svg
+  - url: >-
+      https://cdn.prod.website-files.com/687df3ce131ebdf359c40fc7/6a3d397bc6de98bdd85c901c_c032ec0dd37ae6232aae2c2c84519ed8_Hero%20bg%20dots.svg
+    file: 02_6a3d397bc6de98bdd85c901c_c032ec0dd37.svg
+  - url: >-
+      https://cdn.prod.website-files.com/687df3ce131ebdf359c40fc7/6995be700efdf5b2ef0f5e00_Group%202147227118%20(11)%20(1).svg
+    file: 03_6995be700efdf5b2ef0f5e00_Group_20214.svg
+  - url: https://cdn.prod.website-files.com/687df3ce131ebdf359c40fc7/6a75a2afe8be118c8f67b733_home-tab-section-img.png
+    file: 04_6a75a2afe8be118c8f67b733_home-tab-se.png
+  - url: https://cdn.prod.website-files.com/687df3ce131ebdf359c40fc7/6995baf086806e0f8ae54b8b_Group%202147229559%20(1).svg
+    file: 05_6995baf086806e0f8ae54b8b_Group_20214.svg
+  - url: https://cdn.prod.website-files.com/687df3ce131ebdf359c40fc7/6a6c95de0fe9eda0ad2f3e6d_superhuman%20dark.webp
+    file: 06_6a6c95de0fe9eda0ad2f3e6d_superhuman_.webp
+  - url: https://cdn.prod.website-files.com/687df3ce131ebdf359c40fc7/6a6c95de0fe9eda0ad2f3e6d_superhuman%20dark.webp
+    file: 07_6a6c95de0fe9eda0ad2f3e6d_superhuman_.webp
+  - url: https://cdn.prod.website-files.com/687df3ce131ebdf359c40fc7/6a4b7e1b09b9e8e12328208b_Docker%20Main.webp
+    file: 08_6a4b7e1b09b9e8e12328208b_Docker_20Ma.webp

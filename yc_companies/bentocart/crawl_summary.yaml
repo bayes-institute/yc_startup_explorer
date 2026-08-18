@@ -1,0 +1,18 @@
+slug: bentocart
+name: Bentocart
+website: https://www.bentocart.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 1
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.bentocart.com/
+    route: /
+    file: index.md
+    status: success
+    source: wayback
+    snapshotUrl: http://web.archive.org/web/20230608155414/https://www.bentocart.com/
+images: []

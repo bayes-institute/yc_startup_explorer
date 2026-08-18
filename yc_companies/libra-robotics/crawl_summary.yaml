@@ -1,0 +1,58 @@
+slug: libra-robotics
+name: Libra Robotics
+website: https://www.librabots.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.librabots.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 2
+  - url: https://www.librabots.com/solutions/solar-installation/
+    route: /solutions/solar-installation/
+    file: solutions/solar-installation.md
+    status: success
+    images_saved: 4
+  - url: https://www.librabots.com/technology/
+    route: /technology/
+    file: technology.md
+    status: success
+    images_saved: 2
+  - url: https://www.librabots.com/safety/
+    route: /safety/
+    file: safety.md
+    status: success
+    images_saved: 0
+  - url: https://www.librabots.com/company/
+    route: /company/
+    file: company.md
+    status: success
+    images_saved: 0
+  - url: https://www.librabots.com/brochure/
+    route: /brochure/
+    file: brochure.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.librabots.com/_astro/robot-pick-and-place.DdcTOLv4.webp
+    file: 01_robot-pick-and-place_DdcTOLv4.webp
+  - url: https://www.librabots.com/_astro/panel-fastening.D90qpCwx.webp
+    file: 02_panel-fastening_D90qpCwx.webp
+  - url: https://www.librabots.com/_astro/robot-pick-and-place.DdcTOLv4.webp
+    file: 03_robot-pick-and-place_DdcTOLv4.webp
+  - url: https://www.librabots.com/_astro/libra-002b.YqMhTQns.webp
+    file: 04_libra-002b_YqMhTQns.webp
+  - url: https://www.librabots.com/_astro/libra-001a.m301dXFL.webp
+    file: 05_libra-001a_m301dXFL.webp
+  - url: https://www.librabots.com/_astro/libra-002a.B5dPcw0x.webp
+    file: 06_libra-002a_B5dPcw0x.webp
+  - url: https://www.librabots.com/_astro/vision-alignment.2x8K8B0L.jpg
+    file: 07_vision-alignment_2x8K8B0L.jpg
+  - url: https://www.librabots.com/_astro/back-of-robot.BrnYdDF3.jpg
+    file: 08_back-of-robot_BrnYdDF3.jpg

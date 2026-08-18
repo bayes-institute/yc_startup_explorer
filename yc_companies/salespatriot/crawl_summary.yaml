@@ -1,0 +1,42 @@
+slug: salespatriot
+name: SalesPatriot
+website: https://www.salespatriot.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.salespatriot.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://salespatriot.com/case-studies/echelon-supply-service-salespatriot
+    route: /case-studies/echelon-supply-service-salespatriot
+    file: case-studies/echelon-supply-service-salespatriot.md
+    status: success
+    images_saved: 0
+  - url: https://salespatriot.com/demo
+    route: /demo
+    file: demo.md
+    status: success
+    images_saved: 0
+  - url: https://salespatriot.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://salespatriot.com/fdh
+    route: /fdh
+    file: fdh.md
+    status: success
+    images_saved: 0
+  - url: https://salespatriot.com/defense
+    route: /defense
+    file: defense.md
+    status: success
+    images_saved: 0
+images: []

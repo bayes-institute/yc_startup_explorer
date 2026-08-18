@@ -1,0 +1,42 @@
+slug: cococart
+name: Cococart
+website: https://www.cococart.co
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.cococart.co
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.cococart.co/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://get.cococart.co/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.cococart.co/point-of-sale
+    route: /point-of-sale
+    file: point-of-sale.md
+    status: success
+    images_saved: 0
+  - url: https://www.cococart.co/online-store
+    route: /online-store
+    file: online-store.md
+    status: success
+    images_saved: 0
+  - url: https://www.cococart.co/qr-code-menu
+    route: /qr-code-menu
+    file: qr-code-menu.md
+    status: success
+    images_saved: 0
+images: []

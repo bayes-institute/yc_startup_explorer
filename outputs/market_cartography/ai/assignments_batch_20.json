@@ -1,0 +1,722 @@
+[
+  {
+    "slug": "pair-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Education & Training",
+    "l3": "Institutional Learning & Teaching",
+    "confidence": 0.70,
+    "adjacent": "Vertical Intelligence > Media & Entertainment > Media, Creator & Entertainment Operations",
+    "rationale": "Pair AI helps creators, educators, and experts launch mobile-first video courses and deliver AI-assisted coaching at scale. Its primary value is enabling educational content delivery and learning experiences, placing it squarely in institutional and creator-led education."
+  },
+  {
+    "slug": "pairio",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Manufacturing, Quality & Maintenance",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Pairio is an AI mobile app for factory technicians that diagnoses broken machinery by searching equipment manuals. This is a direct-fit predictive/reactive maintenance tool for industrial operations."
+  },
+  {
+    "slug": "palette-2",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Content, Design & Media Production",
+    "confidence": 0.72,
+    "adjacent": "Vertical Intelligence > Media & Entertainment > Media, Creator & Entertainment Operations",
+    "rationale": "Palette is an AI-native media platform that unifies creative workflows into a single generation engine for professional content creation. It targets creative professionals broadly, fitting the horizontal content production segment rather than a single vertical."
+  },
+  {
+    "slug": "palifer",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Manufacturing, Quality & Maintenance",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Palifer provides predictive maintenance models specifically for trains and heavy industry, extracting insights from historical logs to reduce unplanned failures—a clear fit for industrial maintenance AI."
+  },
+  {
+    "slug": "palisade-2",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Testing, Quality & App Security",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Deploy & Control > AI Security, Safety & Governance",
+    "rationale": "Palisade finds and fixes OS-level vulnerabilities across device fleets, a classic application security and vulnerability management product targeting security and IT teams."
+  },
+  {
+    "slug": "pally",
+    "l1": "Personal AI",
+    "l2": "Assist & Discover",
+    "l3": "Personal Assistants & Search",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Pally is a personal AI assistant users text like a friend, connecting to inboxes, calendar, files, tasks, and the web—a quintessential consumer personal assistant product."
+  },
+  {
+    "slug": "palmier",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Content, Design & Media Production",
+    "confidence": 0.75,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Palmier is a video editor built for AI workflows where LLMs can directly edit timelines, targeting professionals producing AI-generated video content. The end product is a creative production tool, not infrastructure."
+  },
+  {
+    "slug": "paloma",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Manufacturing, Quality & Maintenance",
+    "confidence": 0.80,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Paloma replaces manual operations at manufacturing companies with custom AI-native software, providing embedded engineering and ops teams—targeted squarely at factory and industrial operations."
+  },
+  {
+    "slug": "palomma",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.62,
+    "adjacent": "Vertical Intelligence > Built World > Real Estate, Architecture & Property",
+    "rationale": "Palomma is building an AI-native bank for real estate in LatAm, starting with AI agents for property managers and layering in payments—the financial services and payments dimension is the primary commercial product, though real estate is the vertical focus."
+  },
+  {
+    "slug": "panacea",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Labs, Trials & Biomanufacturing",
+    "confidence": 0.75,
+    "adjacent": "Horizontal Work > Business Operations > Legal, Compliance & Risk",
+    "rationale": "Panacea provides AI-native FDA regulatory services for Biotechs and Medical Device companies, a highly industry-specific compliance workflow requiring domain expertise from ex-FDA consultants—this fits life sciences regulatory operations."
+  },
+  {
+    "slug": "pandasai",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Pipelines & Transformation",
+    "confidence": 0.68,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Search, Research & Analytics",
+    "rationale": "PandasAI is an open-source library allowing enterprises to query dataframes, databases, and datalakes in plain English—primarily a developer tool for conversational data analysis, fitting the AI data pipeline and transformation layer."
+  },
+  {
+    "slug": "pando-bioscience",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Drug Discovery & Biological R&D",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Pando Bioscience uses generative AI to design enzymes for pharmaceutical innovation with ultra-high-throughput screening, a direct fit for AI-driven biological R&D and drug discovery."
+  },
+  {
+    "slug": "panels",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Acquisition & Labeling",
+    "confidence": 0.82,
+    "adjacent": "Enabling AI > Data & Context > Synthetic & Multimodal Data",
+    "rationale": "Panels is an audio data platform delivering high-quality speech datasets from vetted contributors to AI labs for training and evaluating voice models—this is human-sourced data acquisition for model development."
+  },
+  {
+    "slug": "panelytic",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "AI Security, Safety & Governance",
+    "confidence": 0.55,
+    "adjacent": "Vertical Intelligence > Financial Services & Insurance > Banking, Lending, Payments & Investing",
+    "rationale": "Panelytic provides payments, identity, and financial controls specifically for autonomous machines—fitting AI governance and agent authorization infrastructure, though the payments angle also has a fintech dimension."
+  },
+  {
+    "slug": "pangea-app",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "HR, Recruiting & Workforce",
+    "confidence": 0.70,
+    "adjacent": null,
+    "rationale": "Pangea.app is a marketplace for hiring fractional marketing and design talent with a contract-to-hire model, fitting the talent acquisition and workforce segment of horizontal business operations."
+  },
+  {
+    "slug": "pango",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Retail & E-commerce Operations",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Business Operations > Enterprise Agents & AI Coworkers",
+    "rationale": "Pango is an agentic OS that acts as an autonomous digital employee running back-office operations for e-commerce companies—deliveries, tracking, returns, and customer service—specifically targeting the e-commerce vertical."
+  },
+  {
+    "slug": "panoptive",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Labs, Trials & Biomanufacturing",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Panoptive is a continuous oversight engine for clinical trials, converting monitoring visit reports and EDC data into structured findings—a direct fit for AI-enabled clinical trial management."
+  },
+  {
+    "slug": "panora",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.68,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Manufacturing, Quality & Maintenance",
+    "rationale": "Panora automates PO entry for distributors, manufacturers, and wholesalers by converting messy inbox data into ERP-ready structured orders—primarily a procurement and accounts-payable workflow tool applicable across industries."
+  },
+  {
+    "slug": "panta",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Insurance Distribution & Operations",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Panta is an AI-native commercial insurance brokerage combining AI-powered internal workflows with licensed brokers to help businesses secure complex coverage—clearly an insurance distribution and operations player."
+  },
+  {
+    "slug": "pap",
+    "l1": "Personal AI",
+    "l2": "Manage Life",
+    "l3": "Personal Finance, Shopping & Home",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "pap! deploys AI agents that automatically read consumer email receipts and claim money (rebates, refunds, cashback) on their behalf—a consumer personal finance and shopping optimization tool."
+  },
+  {
+    "slug": "paper-instruments",
+    "l1": "Enabling AI",
+    "l2": "Models & Training",
+    "l3": "Training, Fine-tuning & Optimization",
+    "confidence": 0.78,
+    "adjacent": "Enabling AI > Models & Training > Foundation & Domain Models",
+    "rationale": "Paper Instruments post-trains open-source LLMs to accelerate knowledge work, with the model adaptation process (post-training) as the core product—fitting the training and fine-tuning segment."
+  },
+  {
+    "slug": "paperplane",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.68,
+    "adjacent": "Vertical Intelligence > Built World > Construction & Field Operations",
+    "rationale": "Paperplane provides AI credit risk management for builders' merchants, predicting customer defaults—a credit underwriting and risk tool in financial services, albeit targeting the construction trade supply chain."
+  },
+  {
+    "slug": "paperspace",
+    "l1": "Enabling AI",
+    "l2": "Compute & Silicon",
+    "l3": "Cloud, GPU & Distributed Compute",
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "Paperspace is a cloud computing platform providing scalable accelerated compute for building and deploying AI applications, a textbook cloud GPU and distributed compute infrastructure provider."
+  },
+  {
+    "slug": "parabolic",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Customer Support & Success",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Parabolic is an AI assistant that auto-drafts ready-to-send customer support responses, directly targeting support teams—a clear fit for the customer support and success segment."
+  },
+  {
+    "slug": "paradigm",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.67,
+    "adjacent": "Horizontal Work > Business Operations > Enterprise Agents & AI Coworkers",
+    "rationale": "Paradigm is described as 'the default AI agent orchestration platform for structured data,' putting swarms of intelligent agents at users' fingertips—positioned at the build/orchestration layer for AI agents rather than as an end-user business application."
+  },
+  {
+    "slug": "paragon-ai",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Paragon AI automatically converts sales call recordings into structured CRM data for sales representatives, directly enhancing the sales workflow and CRM enrichment process."
+  },
+  {
+    "slug": "parahelp",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.68,
+    "adjacent": "Horizontal Work > Revenue > Customer Support & Success",
+    "rationale": "Parahelp lets developers build and run AI support agents that resolve complex tickets end-to-end by connecting to any API—positioned as a platform for building agents rather than a finished support application, though the use case is customer support."
+  },
+  {
+    "slug": "parallel",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Parallel builds AI agents that navigate legacy hospital software to automate healthcare administrative workflows like medical records, intake, and authorization—a direct fit for healthcare admin automation."
+  },
+  {
+    "slug": "parameter-fka-hex-security",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Testing, Quality & App Security",
+    "confidence": 0.80,
+    "adjacent": "Enabling AI > Deploy & Control > AI Security, Safety & Governance",
+    "rationale": "Parameter builds AI agents running continuous penetration tests against apps and infrastructure, replacing once-a-year pen tests with 24/7 agentic offensive security—this is application security and testing for engineering teams."
+  },
+  {
+    "slug": "parasma",
+    "l1": "Enabling AI",
+    "l2": "Compute & Silicon",
+    "l3": "AI Accelerators & Semiconductors",
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "Parasma is developing algorithms to use human brain cells as compute for AI, a novel neuromorphic compute approach that falls within the AI accelerator and specialized silicon segment."
+  },
+  {
+    "slug": "parea",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "Parea is a developer platform for testing, evaluating, and monitoring LLM applications across all stages—a textbook evaluation and observability product for AI systems in production."
+  },
+  {
+    "slug": "pares-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Real Estate, Architecture & Property",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "PARES AI is an AI-native real estate services firm providing investment sales brokerage and property management to institutional investors—deeply embedded in real estate workflows."
+  },
+  {
+    "slug": "parley",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Legal, Compliance & Risk",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Parley automates flat-fee legal work using LLMs, starting with visa applications and immigration documentation for lawyers—a clear legal workflow automation product."
+  },
+  {
+    "slug": "parrot",
+    "l1": "Personal AI",
+    "l2": "Learn & Advance",
+    "l3": "Learning, Tutoring & Career",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Parrot is a TikTok-style language learning app for consumers that turns short-form video scrolling into fluency—a consumer personal learning product."
+  },
+  {
+    "slug": "parsagon",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Search, Research & Analytics",
+    "confidence": 0.68,
+    "adjacent": "Vertical Intelligence > Public Sector > Government & Public Administration",
+    "rationale": "Parsagon collects and analyzes publications from any government body in any jurisdiction—primarily sold as a regulatory and policy intelligence tool to businesses doing competitive or compliance research, fitting the research and analytics segment."
+  },
+  {
+    "slug": "parsewise",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.67,
+    "adjacent": "Horizontal Work > Business Operations > Legal, Compliance & Risk",
+    "rationale": "Parsewise provides multi-document processing that customers embed in their own products and AI agent pipelines—it is infrastructure for document ingestion and analysis, serving as a buildable component rather than an end-user application."
+  },
+  {
+    "slug": "pasito",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Insurance Distribution & Operations",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Pasito builds AI agents for insurance and benefits, transforming how benefits plans are built, delivered, and experienced by ingesting plan documents and employee data—a direct fit for insurance and benefits operations."
+  },
+  {
+    "slug": "passenger-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Automotive & Mobility Services",
+    "confidence": 0.80,
+    "adjacent": "Embodied AI > Autonomous Mobility > Vehicles, Drones & Navigation",
+    "rationale": "Passenger AI provides software for robotaxi operations—operations management software for autonomous vehicle fleets. Per the taxonomy boundary, fleet management software belongs in Vertical Intelligence > Movement & Commerce rather than Embodied AI."
+  },
+  {
+    "slug": "patched",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Legal, Compliance & Risk",
+    "confidence": 0.65,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Patched executes regulated workflows with full auditability and control, targeting compliance-sensitive operations—the regulated workflow and audit trail focus aligns with the legal, compliance, and risk segment."
+  },
+  {
+    "slug": "patchwork",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Meetings, Documents & Collaboration",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Patchwork replaces Slack with an AI-powered intelligent communication feed personalized per team member—a team collaboration and communication tool fitting the meetings and collaboration segment."
+  },
+  {
+    "slug": "patent-watch",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Legal, Compliance & Risk",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Patent Watch automates patent infringement detection by interpreting patents, identifying competing products, and generating claim charts—a legal IP and compliance workflow tool."
+  },
+  {
+    "slug": "pathmind",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Manufacturing, Quality & Maintenance",
+    "confidence": 0.82,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Logistics, Supply Chain & Fleet",
+    "rationale": "Pathmind applies deep reinforcement learning to industrial operations, supply chains, and mining to achieve performance gains for industrial engineers and simulation modelers—primarily an industrial optimization tool."
+  },
+  {
+    "slug": "pathpilot",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "PathPilot deploys AI agents to handle lending operations—onboarding, servicing, and collections—directly automating specialized workflows within the lending industry."
+  },
+  {
+    "slug": "patientdeskai",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Patientdesk.ai is an AI bookings and payments system for healthcare (dental) practices, handling scheduling, insurance, and calendar management—a clear healthcare admin and patient access product."
+  },
+  {
+    "slug": "patterns",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Search, Research & Analytics",
+    "rationale": "Patterns provides AI-powered financial analysis and reporting through natural language, functioning as an FP&A tool for executives—fitting the finance and accounting segment of business operations."
+  },
+  {
+    "slug": "pavoot",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.68,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Pavoot is an AI event manager for companies running in-person customer events like dinners and summits—event management for customer-facing marketing activities fits within marketing and growth."
+  },
+  {
+    "slug": "pax",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.63,
+    "adjacent": "Horizontal Work > Business Operations > Legal, Compliance & Risk",
+    "rationale": "Pax is an AI broker automating tariff refunds through duty drawback, managing trade compliance filings and recovering duties—a financial and procurement compliance workflow applicable across industries."
+  },
+  {
+    "slug": "pax-historia",
+    "l1": "Personal AI",
+    "l2": "Play & Experience",
+    "l3": "Games & Entertainment",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Pax Historia is an AI-powered alternate-history grand strategy sandbox game for consumers—a consumer gaming and interactive entertainment product."
+  },
+  {
+    "slug": "payflow-2",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Payflow builds Luca, an AI FP&A analyst providing executives with financial insights, analytics, detailed reporting, planning, and forecasting—a clear fit for the finance and accounting segment."
+  },
+  {
+    "slug": "payna",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Legal, Compliance & Risk",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Payna automates licensing filings, renewals, amendments, and regulator follow-ups for regulated companies across jurisdictions—a regulatory compliance workflow tool."
+  },
+  {
+    "slug": "pazi",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Business Operations > Enterprise Agents & AI Coworkers",
+    "rationale": "Pazi is a platform where people build agents that run all operations in a company, creating agents for specific roles—this is an agent-building and orchestration platform at the enabling layer."
+  },
+  {
+    "slug": "peakflo",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Peakflo offers agentic workflows automating back-office finance operations including invoice-to-cash, procure-to-pay, travel and expense reimbursement—a comprehensive finance and procurement automation platform."
+  },
+  {
+    "slug": "pearson-labs",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Legal, Compliance & Risk",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Pearson Labs builds AI agents to automate corporate transactions for large law firms, enabling them to run books of business with AI—a legal workflow automation product targeting law firms."
+  },
+  {
+    "slug": "pelica",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.78,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "Pelica is an AI-native operating system for value-based care organizations, unifying claims, EHR, pharmacy, lab, and ADT data with an AI copilot—primarily operations and care coordination rather than direct clinical decision support."
+  },
+  {
+    "slug": "penciled",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Penciled is an AI front office assistant for physical therapy that schedules plans of care, sends reminders, handles cancellations, and fills openings—direct patient scheduling and administrative automation for healthcare."
+  },
+  {
+    "slug": "penguin-ai",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Penguin AI identifies companies and people visiting a B2B website and auto-sequences them with personalized outreach to book demos—a clear sales prospecting and lead generation product."
+  },
+  {
+    "slug": "penny",
+    "l1": "Personal AI",
+    "l2": "Manage Life",
+    "l3": "Personal Finance, Shopping & Home",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Penny is a personal finance app that tracks income and spending by accessing statement history, helping consumers manage their finances—a consumer personal finance tool."
+  },
+  {
+    "slug": "pentagon",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Enterprise Agents & AI Coworkers",
+    "confidence": 0.70,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Pentagon is a workspace where AI employees communicate, coordinate, and complete work as a team—positioned as a control plane for agent-native work at the enterprise application level rather than developer infrastructure."
+  },
+  {
+    "slug": "people-ai",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "People.ai accelerates enterprise growth by harnessing business activity data to automate CRM functions, built around AI and ML for sales intelligence and pipeline management."
+  },
+  {
+    "slug": "peoplebox",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "HR, Recruiting & Workforce",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Peoplebox.ai is an AI-native talent platform used by 500+ companies to hire, manage, and grow their people with Nova, an AI teammate for all talent conversations—a comprehensive HR and talent management product."
+  },
+  {
+    "slug": "peppr-ai",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Peppr AI provides a real-time in-call overlay that surfaces approved answers and discovery questions to sales reps during enterprise sales calls—a sales enablement and deal execution tool."
+  },
+  {
+    "slug": "per-diem",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Restaurants, Hospitality & Travel",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Per Diem is an AI operating system for restaurants that replaces fragmented software (ordering, loyalty, marketing, operations) with AI agents—deeply embedded in restaurant management workflows."
+  },
+  {
+    "slug": "percept-ai",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Customer Support & Success",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Percept.AI provides end-to-end AI-powered customer support solutions for businesses using deep learning—a clear customer support automation product."
+  },
+  {
+    "slug": "perceptive-technologies",
+    "l1": "Embodied AI",
+    "l2": "Medical & Care Robotics",
+    "l3": "Medical, Surgical & Care Robots",
+    "confidence": 0.85,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "Perceptive Technologies builds automated robotic tooth cutting for dentists using imaging, AI, and robotics—physical robotic hardware for surgical/dental procedures requiring machine certification."
+  },
+  {
+    "slug": "perceptron-ml",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Legal, Compliance & Risk",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Perceptron ML builds AI systems for law firms trained on each firm's own matters—timekeeping, intake, research, discovery, and drafting—a comprehensive legal AI platform."
+  },
+  {
+    "slug": "percival",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Search, Research & Analytics",
+    "confidence": 0.72,
+    "adjacent": "Vertical Intelligence > Life Sciences > Labs, Trials & Biomanufacturing",
+    "rationale": "Percival is an AI copilot for researchers to analyze and transform real-world data—a research analytics tool that, while potentially life-sciences focused, is described broadly enough to fit horizontal research analytics."
+  },
+  {
+    "slug": "perfectbit-inc",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Synthetic & Multimodal Data",
+    "confidence": 0.70,
+    "adjacent": "Enabling AI > Data & Context > Data Acquisition & Labeling",
+    "rationale": "PerfectBit creates a new kind of high-quality, correct-by-construction training data for AI models as an alternative to noisy web-scraped text—fitting the synthetic and constructed data segment for model training."
+  },
+  {
+    "slug": "perfectly",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "HR, Recruiting & Workforce",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Perfectly is the AI-native Recruiting OS helping startups hire faster—a clear talent acquisition and recruiting platform."
+  },
+  {
+    "slug": "permitflow",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Construction & Field Operations",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "PermitFlow is an AI platform helping general contractors and developers manage the preconstruction process—a direct fit for construction operations and permitting."
+  },
+  {
+    "slug": "permitify",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Construction & Field Operations",
+    "confidence": 0.80,
+    "adjacent": "Vertical Intelligence > Public Sector > Government & Public Administration",
+    "rationale": "Permitify is an AI co-pilot for building plan review and code compliance, serving both city building departments and builders—embedded in construction permitting workflows."
+  },
+  {
+    "slug": "permitportal",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Construction & Field Operations",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "PermitPortal is an AI Operating System for pre-construction, helping developers go from site acquisition to building permit—directly automating the preconstruction and permitting workflow."
+  },
+  {
+    "slug": "persana-ai",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Persana AI provides sales agents and GTM intelligence with 100+ data sources that research, enrich, and engage prospects—a comprehensive AI-powered sales prospecting platform."
+  },
+  {
+    "slug": "perseus",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Retrieval, Memory & Knowledge",
+    "confidence": 0.75,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Perseus focuses on search in latent spaces, with a product helping coding agents find the right codebase context before writing—this is retrieval and contextual search infrastructure for AI agents."
+  },
+  {
+    "slug": "persist-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Labs, Trials & Biomanufacturing",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Persist AI uses AI-driven automation to develop long-lasting drug formulations for chronic diseases, reducing development time from 5 years to 2 years—a direct fit for life sciences lab operations and biomanufacturing."
+  },
+  {
+    "slug": "perspectives-health",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.70,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "Perspectives Health helps behavioral health treatment programs manage administrative burden, staff shortages, and payer pressure—primarily operational support for healthcare programs."
+  },
+  {
+    "slug": "pharos",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Clinical Care, Diagnostics & Documentation",
+    "confidence": 0.72,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Administration, RCM & Patient Access",
+    "rationale": "Pharos automates hospital quality reporting and helps clinicians identify and prevent avoidable patient harm—the patient safety and quality dimension links it more to clinical operations than to administrative billing."
+  },
+  {
+    "slug": "phases",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Labs, Trials & Biomanufacturing",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Phases deploys AI agents for clinical trial oversight and execution, improving operational performance, data quality, and audit readiness—a direct fit for clinical trial management."
+  },
+  {
+    "slug": "phiar",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Automotive & Mobility Services",
+    "confidence": 0.65,
+    "adjacent": "Embodied AI > Autonomous Mobility > Vehicles, Drones & Navigation",
+    "rationale": "Phiar develops AI-powered AR navigation software for driving, running on smartphones and in-vehicle displays. It is a software application enhancing the driving experience rather than an autonomous physical machine, placing it in mobility services."
+  },
+  {
+    "slug": "philon",
+    "l1": "Embodied AI",
+    "l2": "Robotics Platforms",
+    "l3": "General Robotics & Enabling Hardware",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Philon builds open-source general-purpose robots capable of performing unsafe, repetitive, or boring tasks—a foundational general robotics platform."
+  },
+  {
+    "slug": "phind",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.75,
+    "adjacent": "Personal AI > Assist & Discover > Personal Assistants & Search",
+    "rationale": "Phind is an AI search engine that uses multi-step reasoning to answer questions, primarily used by developers for coding assistance. Its developer-focused positioning and code-oriented search places it in the software engineering tools segment."
+  }
+]

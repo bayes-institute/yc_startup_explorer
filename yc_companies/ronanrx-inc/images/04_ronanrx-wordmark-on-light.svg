@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="53 31 371 70" role="img" aria-labelledby="ronanrx-wordmark-title">
+  <title id="ronanrx-wordmark-title">RonanRx</title>
+  <!--
+    RonanRx wordmark, locked Geist construction (DESIGN.md Section 1), refined 2026-06.
+    RONAN 72px ExtraBold; badge height (51) = RONAN cap height, aligned cap-line to
+    baseline; RX 36px (half of RONAN) centered. Cropped tight for width-driven <img>.
+    Inline @font-face self-hosts Geist so it renders even loaded as <img>.
+  -->
+  <defs>
+    <style>
+      :root {
+        --color-ink: #00434A;
+        --color-bg: #EDF6F9;
+        --font-display: "Geist", system-ui, sans-serif;
+        --font-mono: "Geist Mono", ui-monospace, "SF Mono", Menlo, monospace;
+      }
+      @font-face {
+        font-family: "Geist";
+        src: url("/fonts/Geist-Variable.woff2") format("woff2");
+        font-weight: 100 900;
+        font-style: normal;
+      }
+      @font-face {
+        font-family: "Geist Mono";
+        src: url("/fonts/GeistMono-Variable.woff2") format("woff2");
+        font-weight: 100 900;
+        font-style: normal;
+      }
+    </style>
+  </defs>
+
+  <text x="56" y="92" fill="var(--color-ink)" font-family="var(--font-display)" font-size="72" font-weight="800">RONAN</text>
+
+  <rect x="338" y="41" width="78" height="51" rx="4" fill="var(--color-ink)"/>
+  <text x="351" y="79.3" fill="var(--color-bg)" font-family="var(--font-mono)" font-size="36" font-weight="700" letter-spacing="0.22em">RX</text>
+</svg>

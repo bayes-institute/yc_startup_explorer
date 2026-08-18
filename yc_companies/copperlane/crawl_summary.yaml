@@ -1,0 +1,48 @@
+slug: copperlane
+name: Copperlane
+website: https://www.copperlane.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 3
+skipped: null
+error: null
+pages:
+  - url: https://www.copperlane.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 3
+  - url: https://www.copperlane.ai/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.copperlane.ai/faq
+    route: /faq
+    file: faq.md
+    status: success
+    images_saved: 0
+  - url: https://www.copperlane.ai/blog/copperlane-seed-raise
+    route: /blog/copperlane-seed-raise
+    file: blog/copperlane-seed-raise.md
+    status: success
+    images_saved: 0
+  - url: https://www.copperlane.ai/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://www.copperlane.ai/blog/the-vesting-show
+    route: /blog/the-vesting-show
+    file: blog/the-vesting-show.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.copperlane.ai/copperlane-pos-preview.png?dpl=dpl_ChUm6Bi2BbBdK1v4ZBjfNi7pgNzb
+    file: 01_copperlane-pos-preview.png
+  - url: https://www.copperlane.ai/fulllogo_light.svg?dpl=dpl_ChUm6Bi2BbBdK1v4ZBjfNi7pgNzb
+    file: 03_fulllogo_light.svg
+  - url: https://www.copperlane.ai/fulllogo_dark.svg?dpl=dpl_ChUm6Bi2BbBdK1v4ZBjfNi7pgNzb
+    file: 04_fulllogo_dark.svg

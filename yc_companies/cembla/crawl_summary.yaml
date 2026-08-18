@@ -1,0 +1,48 @@
+slug: cembla
+name: Cembla
+website: https://cembla.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 3
+skipped: null
+error: null
+pages:
+  - url: https://cembla.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.cembla.com/#features
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.cembla.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.cembla.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.cembla.com/demo/general
+    route: /demo/general
+    file: demo/general.md
+    status: success
+    images_saved: 0
+  - url: https://www.cembla.com/local-governments/permit-prescreen
+    route: /local-governments/permit-prescreen
+    file: local-governments/permit-prescreen.md
+    status: success
+    images_saved: 3
+images:
+  - url: https://cdn.cembla.com/etrakit.png
+    file: 01_etrakit.png
+  - url: https://cdn.cembla.com/energov.png
+    file: 02_energov.png
+  - url: https://cdn.cembla.com/accela.png
+    file: 03_accela.png

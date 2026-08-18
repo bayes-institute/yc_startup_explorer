@@ -1,0 +1,75 @@
+slug: nestybox
+name: Nestybox
+url: https://www.ycombinator.com/companies/nestybox
+tagline: Enables Linux containers to act as super fast & efficient VMs
+description: "Nestybox creates software that enables Linux containers to act like virtual machines. This increases the use cases for containers and gives enterprises a less expensive and more flexible alternative to virtual machines in many scenarios. \r\n\r\nOur first product is a \"container runtime\", the software that creates the containers. It's called \"Sysbox\" and integrates with the popular Docker and Kubernetes engines, enabling these tools to deploy containers that act like virtual machines. \r\n\r\nThis technology provides software engineers with an alternative to VMs, one that easier to use, much more efficiency, and easily migrated across clouds.\r\n\r\nHacker News Launch: https://news.ycombinator.com/item?id=24084758"
+batch: S20
+batch_name: Summer 2020
+status: Acquired
+year_founded: 2019
+team_size: 2
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Developer Tools
+  - DevSecOps
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: Cloud, Hosting & Deployment Infrastructure
+    confidence: 0.92
+    adjacent: Developer Platform & Infrastructure > Build, Test & Developer Experience
+    rationale: Nestybox enables Linux containers to function like VMs, enhancing container isolation and security in cloud deployments — a container platform infrastructure tool for DevOps teams.
+tags: null
+links:
+  website: https://www.nestybox.com
+  linkedin: https://www.linkedin.com/company/nestybox
+  twitter: https://twitter.com/nestybox
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Cesar Talledo
+    role: Founder
+    bio: |-
+      Entrepreneur & software engineer.
+
+      Driven by a passion to improve efficiency & ease-of-use of computer systems.
+
+      This passion led me to co-found Nestybox, a company that is pushing Linux containers beyond apps and into the realm of VMs. 
+
+      Expertise & experience in: 
+
+      - Linux containers
+      - Server virtualization
+      - Operating systems
+      - Computer hardware
+
+      20+ years of engineering experience (VMware and Integrated Device Technologies).
+
+      Graduate of UC Irvine and SCU. Born in Lima, Peru.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/cesar-talledo-22863821/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6f25593911942d045f73ac8a53b624230156130f.jpg
+  - name: Rodny Molina
+    role: Founder (acquired)
+    bio: |-
+      Software Engineer with 20+ years of experience in distributed network systems, data-center infrastructure and cloud-native technologies (Linkedin, Ericsson, Juniper Networks, Lucent, Broadnet, etc).
+
+      Co-founded Nestybox with the ultimate goal of maximizing compute utilization and portability while reducing infrastructure costs. 
+
+      B.S. Computer Science at University of Illinois. Changed countries almost as often as companies; spent a third of my live in each of these: Cuba (born), Spain, USA.
+    twitter: https://twitter.com/RodnyMolina
+    linkedin: https://www.linkedin.com/in/rodnymolina
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6eb2df42ae469efb120eb5c6bf2dc318de024cef.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 22238
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/96395197cf5391bfe46b1a049e281b2e13986adc.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

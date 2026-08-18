@@ -1,0 +1,68 @@
+slug: turntable
+name: Turntable
+url: https://www.ycombinator.com/companies/turntable
+tagline: AI-native operating system for analytics teams
+description: "Turntable allows less technical analysts to build their own data pipelines. Companies use our AI-native workspace to scale their analytics without hiring more engineers.\r\n\r\nIf you use DBT or Airflow- or you're building out your data stack for the first time- please reach out!"
+batch: W23
+batch_name: Winter 2023
+status: Inactive
+year_founded: 2023
+team_size: 3
+location: New York City, NY
+city: New York City
+country: US
+industries: null
+market_industries:
+  primary: AI
+  secondary: null
+  segment:
+    l1: Horizontal Work
+    l2: Knowledge & Creation
+    l3: Search, Research & Analytics
+    confidence: 0.83
+    adjacent: Enabling AI > Data & Context > Data Pipelines & Transformation
+    rationale: Turntable is an AI-native analytics OS for analytics teams, enabling natural language data pipeline building and BI across any organization — a horizontal analytics and intelligence tool.
+tags: null
+links:
+  website: https://www.turntable.so
+  linkedin: https://www.linkedin.com/company/turntabledata
+  twitter: https://twitter.com/turntabledata
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Wally Gurzynski
+    role: Founder
+    bio: |-
+      Wally is experienced in leading product for applied ML teams. Most recently, he led the Home Timeline team at Twitter- one of the world's largest ML recommendation systems. He also started the counterterrorism data and engineering team to build models for detecting harmful activity.
+
+      Wally started Turntable after working on teams that were consistently slowed down by the creation of new metrics and data pipelines.
+    twitter: https://www.twitter.com/wgnyc
+    linkedin: http://www.linkedin.com/gurzynski
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4dd6e671ee7cc7bd3c5f6fac5c9ed80c85a1eb0d.jpg
+  - name: Justin Leder
+    role: Founder
+    bio: Justin most recently led the Commercial Data Science team at Cruise. Previously, he worked in a variety of data, strategy, & ops roles at Cruise and McKinsey.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/justin-leder/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/8f0abf2feb77c99d193bfcc25adb18f6eb22ec74.jpg
+  - name: Ian Tracey
+    role: Founder
+    bio: |-
+      Ian is a co-founder & CTO of Turntable.
+
+      Ian has spent years as a tech lead where he led the development of some of Stripe's hosted UI products and the business ML platform at Pinterest. Previously, Ian worked on autonomous drone software at Latitude and was the founder of Hack Arizona, one of the largest collegiate hackathons in the US with over 1100 hackers attending annually.
+    twitter: https://twitter.com/ian_dot_so
+    linkedin: https://www.linkedin.com/in/itracey/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/421e1bd8217b31acff36e96cdce2efbf606d52d6.jpg
+news: []
+launches:
+  - title: Turntable - Transform data at warp speed
+    url: https://www.ycombinator.com/launches/HqB-turntable-transform-data-at-warp-speed
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 28078
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/0a15c4d80c460289d85dd7ca55681d29f3aae7ba.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

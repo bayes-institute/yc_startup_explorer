@@ -1,0 +1,50 @@
+slug: greptile
+name: Greptile
+website: https://www.greptile.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 2
+pages_failed: 4
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.greptile.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.greptile.com/pricing
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.greptile.com/prici"
+  - url: https://www.greptile.com/enterprise
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.greptile.com/enter"
+  - url: https://www.greptile.com/security-check
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.greptile.com/secur"
+  - url: https://www.greptile.com/customers
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.greptile.com/custo"
+  - url: https://www.greptile.com/security
+    route: /security
+    file: security.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.greptile.com/features/trex/sphere-trex-cta.svg
+    file: 01_sphere-trex-cta.svg
+  - url: https://www.greptile.com/logos/home/substack.svg
+    file: 02_substack.svg
+  - url: https://www.greptile.com/logos/home/klaviyo.svg
+    file: 03_klaviyo.svg
+  - url: https://www.greptile.com/logos/home/retool.svg
+    file: 04_retool.svg
+  - url: https://www.greptile.com/logos/home/nvidia.svg
+    file: 05_nvidia.svg
+  - url: https://www.greptile.com/logos/home/scale.svg
+    file: 06_scale.svg
+  - url: https://www.greptile.com/logos/home/posthog.svg
+    file: 07_posthog.svg
+  - url: https://www.greptile.com/logos/home/mintlify.svg
+    file: 08_mintlify.svg

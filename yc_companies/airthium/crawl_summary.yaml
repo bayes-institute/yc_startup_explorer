@@ -1,0 +1,22 @@
+slug: airthium
+name: Airthium
+website: http://www.airthium.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 2
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: http://www.airthium.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://airthium.com/#solution
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+images: []

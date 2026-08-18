@@ -1,0 +1,56 @@
+slug: probably-genetic
+name: Probably Genetic
+website: https://www.probablygenetic.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.probablygenetic.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 6
+  - url: https://www.probablygenetic.com/about-probably-genetic
+    route: /about-probably-genetic
+    file: about-probably-genetic.md
+    status: success
+    images_saved: 2
+  - url: https://www.probablygenetic.com/faq
+    route: /faq
+    file: faq.md
+    status: success
+    images_saved: 0
+  - url: https://www.probablygenetic.com/about-probably-genetic?phId=019fe602-a84f-7d1a-8bf5-ebd5344d20b3
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.probablygenetic.co"
+  - url: https://www.probablygenetic.com/faq?phId=019fe602-a84f-7d1a-8bf5-ebd5344d20b3
+    route: /faq
+    file: faq.md
+    status: success
+    images_saved: 0
+  - url: https://www.probablygenetic.com/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/600886e2dc64ccedc74f294f/66ec1fc910e56a5de6d38669_blob-6.png
+    file: 01_66ec1fc910e56a5de6d38669_blob-6.png
+  - url: https://cdn.prod.website-files.com/600886e2dc64ccedc74f294f/66ec1fc9c1733158645e972f_Fill-1.png
+    file: 02_66ec1fc9c1733158645e972f_Fill-1.png
+  - url: https://cdn.prod.website-files.com/600886e2dc64ccedc74f294f/66ec1fc952a858ac742e05ad_Group%201.png
+    file: 03_66ec1fc952a858ac742e05ad_Group_201.png
+  - url: https://cdn.prod.website-files.com/600886e2dc64ccedc74f294f/6244c097bb50ad3d007c640d_logo-genetic-vector.svg
+    file: 04_6244c097bb50ad3d007c640d_logo-geneti.svg
+  - url: https://cdn.prod.website-files.com/600886e2dc64ccedc74f294f/6244c097bb50ad3d007c640d_logo-genetic-vector.svg
+    file: 05_6244c097bb50ad3d007c640d_logo-geneti.svg
+  - url: https://cdn.prod.website-files.com/600886e2dc64ccedc74f294f/6244c097bb50ad3d007c640d_logo-genetic-vector.svg
+    file: 06_6244c097bb50ad3d007c640d_logo-geneti.svg
+  - url: https://cdn.prod.website-files.com/600886e2dc64ccedc74f294f/6944502e917e73a22b41d3b3_2.png
+    file: 07_6944502e917e73a22b41d3b3_2.png
+  - url: https://cdn.prod.website-files.com/600886e2dc64ccedc74f294f/6944503012d27859330cd9ad_4.png
+    file: 08_6944503012d27859330cd9ad_4.png

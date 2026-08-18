@@ -1,0 +1,58 @@
+slug: firebender
+name: Firebender
+website: https://firebender.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://firebender.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://firebender.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 6
+  - url: https://firebender.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://firebender.com/blog/case-studies/instacart
+    route: /blog/case-studies/instacart
+    file: blog/case-studies/instacart.md
+    status: success
+    images_saved: 1
+  - url: https://firebender.com/blog/case-studies/tinder
+    route: /blog/case-studies/tinder
+    file: blog/case-studies/tinder.md
+    status: success
+    images_saved: 0
+  - url: https://docs.firebender.com/get-started/pricing#flex
+    route: /get-started/pricing
+    file: get-started/pricing.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://firebender.com/testimonials/carlos.jpeg
+    file: 01_carlos.jpeg
+  - url: https://firebender.com/companies/netflix.svg
+    file: 02_netflix.svg
+  - url: https://firebender.com/companies/netflix.svg
+    file: 03_netflix.svg
+  - url: https://firebender.com/companies/rappi.svg
+    file: 04_rappi.svg
+  - url: https://firebender.com/companies/rappi.svg
+    file: 05_rappi.svg
+  - url: https://firebender.com/companies/chewy.svg
+    file: 06_chewy.svg
+  - url: https://firebender.com/companies/chewy.svg
+    file: 07_chewy.svg
+  - url: https://firebender.com/testimonials/kaushik.jpeg
+    file: 08_kaushik.jpeg

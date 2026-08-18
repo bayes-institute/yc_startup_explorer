@@ -1,0 +1,59 @@
+slug: soteri-skin
+name: SOTERI SKIN
+website: https://soteriskin.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://soteriskin.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://soteriskin.com/products/eczema-relief-kit
+    route: /products/eczema-relief-kit
+    file: products/eczema-relief-kit.md
+    status: success
+    images_saved: 0
+  - url: https://soteriskin.com/products/baby-eczema-relief-cream
+    route: /products/baby-eczema-relief-cream
+    file: products/baby-eczema-relief-cream.md
+    status: success
+    images_saved: 0
+  - url: https://soteriskin.com/products/active-flare-eczema-relief-cream
+    route: /products/active-flare-eczema-relief-cream
+    file: products/active-flare-eczema-relief-cream.md
+    status: success
+    images_saved: 0
+  - url: https://soteriskin.com/products/eczema-cream
+    route: /products/eczema-cream
+    file: products/eczema-cream.md
+    status: success
+    images_saved: 0
+  - url: https://soteriskin.com/pages/our-story
+    route: /pages/our-story
+    file: pages/our-story.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://soteriskin.com/cdn/shop/files/Frame_427322650_acc7aedf-cec4-4ef0-b060-f8f9fd798656.png?v=1773131474&width=3840
+    file: 01_Frame_427322650_acc7aedf-cec4-4ef0-b.png
+  - url: https://soteriskin.com/cdn/shop/files/Frame_427322650_3.png?v=1773132975&width=3840
+    file: 02_Frame_427322650_3.png
+  - url: https://soteriskin.com/cdn/shop/files/Frame_427322650_1.png?v=1773132907&width=3840
+    file: 03_Frame_427322650_1.png
+  - url: https://soteriskin.com/cdn/shop/files/Frame_427322650_2.png?v=1773132944&width=3840
+    file: 04_Frame_427322650_2.png
+  - url: https://soteriskin.com/cdn/shop/files/BABY-PDP-02_970370b0-bc95-473f-9dba-cb9cb33e1e33.jpg?v=1762179618&width=3840
+    file: 05_BABY-PDP-02_970370b0-bc95-473f-9dba-.jpg
+  - url: https://soteriskin.com/cdn/shop/files/KIT-PDP-02_2b8ddd68-9087-4c08-b51c-839b8de062ed.jpg?v=1762197628&width=3840
+    file: 06_KIT-PDP-02_2b8ddd68-9087-4c08-b51c-8.jpg
+  - url: https://soteriskin.com/cdn/shop/files/AFU-PDP-02_0f12b17a-a0d3-4c70-9216-120ac055db77.jpg?v=1761768789&width=3840
+    file: 07_AFU-PDP-02_0f12b17a-a0d3-4c70-9216-1.jpg
+  - url: https://soteriskin.com/cdn/shop/files/LTR-PDP-02_bf1156c5-2b9d-49af-b07d-0c58b44fda52.jpg?v=1762179687&width=3840
+    file: 08_LTR-PDP-02_bf1156c5-2b9d-49af-b07d-0.jpg

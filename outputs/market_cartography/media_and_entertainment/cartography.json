@@ -1,0 +1,241 @@
+{
+  "industry": "Media & Entertainment",
+  "slug": "media_and_entertainment",
+  "company_count": 190,
+  "depth": "L1/L2",
+  "primary_axis": "Content vertical — the type of interactive or media experience being created, distributed, or consumed defines the sharpest competitive boundaries, technology stacks, licensing regimes, and buyer profiles in this market.",
+  "candidate_axes": [
+    {
+      "axis": "Content Vertical (chosen)",
+      "structure": "Games → Video/Film → Music → Sports/Live Events → Creator Economy → Audio → AR/VR → Digital Media/Publishing",
+      "why_works": "Companies within a vertical share buyers, regulation (e.g., music licensing vs. gambling law vs. film rights), distribution channels, and talent pipelines. A mobile game studio and a podcast app use the same smartphone but face entirely different competitive dynamics, technology stacks, and data moats. Sub-segments emerge naturally within each vertical, enabling L2 differentiation by value-chain stage.",
+      "why_fails": "Several companies span verticals (e.g., VR game studios live in both Games and AR/VR; esports streamers overlap Games and Creator Economy). A small number of companies in the corpus are peripheral to Media & Entertainment and are hard to place cleanly."
+    },
+    {
+      "axis": "Value Chain Stage",
+      "structure": "Creation tools → Infrastructure/delivery → Platforms/distribution → Monetization services → Analytics",
+      "why_works": "Maps cleanly onto B2B vs. B2C dynamics and identifies which layer captures margin. Clearly separates Peer5 (CDN infrastructure) from Afrostream (streaming platform) from AIVideo.com (production service).",
+      "why_fails": "Collapses entirely different industries into the same bucket — a game server and a video CDN are both 'infrastructure' yet face completely different buyers and competitive sets. Loses the vertical-specific moats that matter most for competitive analysis."
+    },
+    {
+      "axis": "Buyer Type (B2B vs. B2C vs. Developer)",
+      "structure": "Developer/API tools → B2B SaaS → Consumer apps → Marketplace/platform",
+      "why_works": "Captures sales motion and pricing logic well. Heroic Labs (game backend SDK) and Vidyard (video for business) are clearly B2B; Mino Games and Afrostream are clearly B2C.",
+      "why_fails": "Within B2C alone sit companies as different as a mobile MMO studio, a podcast app, and a VR cinema — they share a sales channel but no customers, technology, or competitive logic. Fails to expose vertical-specific dynamics."
+    },
+    {
+      "axis": "Modality (Audio vs. Video vs. Text vs. Interactive)",
+      "structure": "Audio-only → Video → Text/reading → Interactive/games → Mixed/immersive",
+      "why_works": "Aligns with device and encoding standards. Useful for infrastructure companies.",
+      "why_fails": "Too coarse at the top and too granular at the bottom. Most modern platforms are multi-modal; streaming platforms carry audio, video, and interactive content on a single CDN, making modality a poor competitive boundary."
+    },
+    {
+      "axis": "Distribution Mechanism (Streaming vs. Live vs. Marketplace vs. SaaS vs. Hardware)",
+      "structure": "Subscription streaming → Live/events → Marketplace → SaaS tool → Physical hardware",
+      "why_works": "Aligns with revenue model and customer acquisition logic.",
+      "why_fails": "The same distribution mechanism (subscription) applies to a children's Islamic streaming app, a sports journalism outlet, and a VR gaming platform — entirely different businesses. Regulatory, content, and talent moats are invisible under this lens."
+    }
+  ],
+  "taxonomy": [
+    {
+      "l1": "Games & Interactive Entertainment",
+      "definition": "Companies that develop, distribute, or provide infrastructure for video games, esports, social/competitive play, and gamified experiences across console, mobile, PC, browser, and VR.",
+      "boundary_in": "Game studios publishing titles; platforms enabling users to create or play games; backend infrastructure (servers, SDKs, analytics) sold to game developers; esports media; game marketplaces and cloud gaming services.",
+      "boundary_out": "Fitness apps that incidentally use game mechanics (unless gaming is the core product); sports betting apps that do not run games; AR/VR hardware companies not primarily focused on gaming.",
+      "children": [
+        {
+          "l2": "Game Studios & Publishers",
+          "definition": "Companies whose primary output is developed and published game titles — mobile, PC, browser, or console — including companies with proprietary game creation platforms where the studio output is the core product.",
+          "examples": ["A Thinking Ape", "Aviron Interactive", "Blue Frog Gaming", "DreamCraft Entertainment", "FameGame", "Gamador", "Koduco", "LVL6", "Machine Zone", "Mino Games", "OMGPop", "Unnyhog", "Vinci Games"]
+        },
+        {
+          "l2": "User-Generated & Creator Game Platforms",
+          "definition": "Platforms enabling non-developers or communities to build, publish, and monetize games or interactive worlds — analogous to Roblox or Unreal for amateurs.",
+          "examples": ["Den", "Hyperpad", "Lucid", "Multiverse", "Pocket Worlds"]
+        },
+        {
+          "l2": "Gaming Infrastructure & Backend",
+          "definition": "B2B tools and services sold to game developers: multiplayer server infrastructure, game SDKs, app-store billing, analytics, cross-platform porting, and cloud development environments for games.",
+          "examples": ["Apportable", "bitrig", "Heroic Labs", "Limrun", "Minefold", "Pensil", "Rune", "Think Gaming", "ZeroSettle"]
+        },
+        {
+          "l2": "Esports, Competitive & Social Play",
+          "definition": "Platforms, media outlets, and community tools for competitive gaming — streaming, clip sharing, esports coaching, fan engagement, social play, and gaming tournaments.",
+          "examples": ["Blitz Esports", "Gamelynx", "Gamebytes", "GamerPay", "Jam.gg", "Lowkey", "Mayhem", "Mixr", "Players' Lounge", "Pursuit (Revlo)", "StartPlaying.Games"]
+        },
+        {
+          "l2": "Game Marketplaces & Distribution",
+          "definition": "Storefronts, bundles, subscription services, and cloud gaming platforms that deliver game access to end consumers, as well as licensed gambling or poker club platforms built on game mechanics.",
+          "examples": ["Dropleaf", "Humble Bundle", "PokerClubHub", "Vectordash"]
+        }
+      ]
+    },
+    {
+      "l1": "Video & Film Technology",
+      "definition": "Companies building tools, infrastructure, or platforms for creating, editing, delivering, storing, or streaming video content — from professional film production to social short-form video.",
+      "boundary_in": "Video editing software; production management platforms; CDN and streaming infrastructure; video SDKs; video advertising networks; cloud media storage; screen recording; niche video subscription services.",
+      "boundary_out": "Audio-only podcasting platforms; game streaming (placed in Games); sports-specific media outlets (placed in Sports); AR/VR experiences where immersive hardware is central; creator economy monetization tools where video is incidental.",
+      "children": [
+        {
+          "l2": "Video Creation & Editing Tools",
+          "definition": "Software and services for producing, editing, animating, dubbing, or automatically generating video content — targeting individual creators, marketers, filmmakers, and media professionals.",
+          "examples": ["AIVideo.com", "Aspect", "ClearMix", "cocreate", "Comfy Deploy", "HighlightCam", "Indivio", "Ixora", "Jitter", "Mojo", "Omnisio", "Shred Video", "Snipshot", "Tella", "Vidpresso", "Dubjoy"]
+        },
+        {
+          "l2": "Video Infrastructure & Delivery",
+          "definition": "B2B technical infrastructure for video: content delivery networks, video SDKs, embedding APIs, media storage, video analytics, screen sharing, and ad-serving layers for video.",
+          "examples": ["280 North", "All Screen (140Fire)", "Awesometalk", "Bitplay", "Dyte", "Embedly", "Loom", "Peer5", "Rally", "Shortkit", "Streem", "Ubiq", "Vapor", "Vidyard", "Virool", "Watchsend", "ZumoDrive"]
+        },
+        {
+          "l2": "Niche Streaming & Video Content Platforms",
+          "definition": "Consumer-facing video subscription or on-demand platforms targeting underserved or culturally specific audiences — distinct from general-purpose streaming due to editorial or community focus.",
+          "examples": ["Afrostream", "BlackOakTV", "Coub", "Durioo", "Gigs Live", "Mini Exhibitions", "Together Video Chat"]
+        }
+      ]
+    },
+    {
+      "l1": "Music Technology",
+      "definition": "Companies building tools, platforms, or services for music creation, performance, discovery, streaming, industry analytics, and artist career management.",
+      "boundary_in": "Music streaming and aggregation apps; social music communities; music creation hardware and software; music industry analytics; artist marketing and booking platforms; concert discovery.",
+      "boundary_out": "Audio-only spoken word / podcast platforms (placed in Audio Content); live event ticketing generalists (placed in Sports & Live Events); general creator monetization tools that incidentally support musicians.",
+      "children": [
+        {
+          "l2": "Music Creation & Performance",
+          "definition": "Tools and hardware for making, recording, remixing, or performing music — including smart instruments, sample libraries, and browser-based mixing communities.",
+          "examples": ["Jamglue", "Magic Instruments", "Supertone", "Wavy"]
+        },
+        {
+          "l2": "Music Discovery & Consumer Apps",
+          "definition": "Consumer applications for finding, streaming, sharing, and curating music — including service-agnostic aggregators, social voting platforms, P2P sharing, and curated streaming services.",
+          "examples": ["Bop.fm", "Earbits", "Echodio", "iJigg", "Mixwit", "Reble", "Recurious (thesixtyone)", "Streamup"]
+        },
+        {
+          "l2": "Music Industry & Artist Tools",
+          "definition": "B2B and prosumer platforms helping musicians, labels, agents, and venues manage their careers, understand audiences, market releases, and book concerts.",
+          "examples": ["BeatDeck", "Genius", "Goosebump", "Hipset", "Jamiphy", "Laylo", "Songkick", "Whitenoise"]
+        }
+      ]
+    },
+    {
+      "l1": "Sports, Live Events & Wagering",
+      "definition": "Companies building media, infrastructure, analytics, and wagering platforms for professional and amateur sports, live entertainment events, and the betting economy that surrounds them.",
+      "boundary_in": "Sports subscription journalism; fantasy sports communities; sports betting and prediction market platforms; odds analytics tools; live event ticketing; booking/scheduling systems for venues and artists; fan engagement platforms for athletes.",
+      "boundary_out": "General video streaming services; esports platforms (placed in Games); music-specific event discovery (partially in Music); fitness hardware not tied to spectator or competitive sport.",
+      "children": [
+        {
+          "l2": "Sports Media & Fan Engagement",
+          "definition": "Journalism, fan community apps, fantasy sports, and athlete-to-fan relationship platforms that serve sports fans as consumers of content and experiences.",
+          "examples": ["Fanvibe", "Gameday", "Playmaker", "The Athletic", "Trendex", "Closer Sports", "Balto (FuboTV)"]
+        },
+        {
+          "l2": "Sports Betting & Prediction Markets",
+          "definition": "Platforms and analytics tools for sports wagering, prediction markets, odds aggregation, and arbitrage — operating in regulated or emerging legal frameworks.",
+          "examples": ["BeeBettor", "Forum", "Novig", "OddsView", "Players' Lounge"]
+        },
+        {
+          "l2": "Live Event Infrastructure & Ticketing",
+          "definition": "Operational and financial infrastructure for live events: ticketing, booking, scheduling, payments, event communications, timing systems, and artist/venue management platforms.",
+          "examples": ["CrowdVolt", "Eventjoy", "Finnix", "Gigwell", "GoComm", "Livement", "LitHit", "The Ticket Fairy", "TRAC", "Zestful (Rally Tennis)"]
+        }
+      ]
+    },
+    {
+      "l1": "Creator Economy",
+      "definition": "Platforms, tools, and marketplaces that help individual content creators build audiences, distribute content across social platforms, and monetize their work directly or through brand partnerships.",
+      "boundary_in": "Creator monetization platforms; influencer marketing and brand-deal tools; creator analytics for social video; no-code website builders for creators; creator education and community platforms.",
+      "boundary_out": "General social networks; music industry artist tools (placed in Music); sports journalist brands (placed in Sports Media); general video production tools (placed in Video).",
+      "children": [
+        {
+          "l2": "Creator Monetization & Commerce",
+          "definition": "Platforms enabling creators to charge audiences directly — through subscriptions, digital storefronts, membership communities, coaching, or digital products.",
+          "examples": ["Jemi", "Jumpcut", "TagMango", "Wabi", "Gigs Live", "Storyboarder", "Laudable"]
+        },
+        {
+          "l2": "Creator Marketing, Analytics & Distribution",
+          "definition": "Tools helping creators or brands grow audiences, track content performance, identify trends, secure brand deals, and distribute content across social platforms at scale.",
+          "examples": ["Makrwatch", "Remix", "Swipehouse", "Trendpop", "Demeanor.co", "FanHero", "Taro"]
+        },
+        {
+          "l2": "Social Content Creation",
+          "definition": "Consumer and prosumer apps for creating and distributing short-form or niche social content — from video loops and science clips to fashion communities and webcomics.",
+          "examples": ["Coub", "Greo", "HauteDay", "Nettrons (SciTok)", "OMG Digital", "Product Hunt"]
+        }
+      ]
+    },
+    {
+      "l1": "Audio Content & Podcasting",
+      "definition": "Platforms and tools dedicated to non-music spoken-word audio: podcast listening and publishing apps, audio subscription services for books and original content, and audio-first Q&A communities.",
+      "boundary_in": "Podcast listening apps and discovery; audio subscription platforms for audiobooks, meditations, and spoken content; audio-first community or Q&A formats.",
+      "boundary_out": "Music streaming (placed in Music Tech); video content with audio (placed in Video); podcast-adjacent creator monetization tools (placed in Creator Economy).",
+      "children": [
+        {
+          "l2": "Podcast Platforms & Apps",
+          "definition": "Consumer applications for discovering, subscribing to, and listening to podcasts — including apps pursuing exclusive deals with premium podcast publishers.",
+          "examples": ["Artifact", "Breaker", "Khabri"]
+        },
+        {
+          "l2": "Audio Subscriptions & Monetization",
+          "definition": "Subscription platforms for broader spoken-word audio beyond podcasts — audiobooks, meditations, original audio series — often targeting underserved language or cultural markets.",
+          "examples": ["Beek", "Quest"]
+        }
+      ]
+    },
+    {
+      "l1": "AR/VR & Immersive Experiences",
+      "definition": "Companies building augmented reality, virtual reality, and mixed reality hardware, content platforms, enterprise tools, and consumer applications that place users in spatially computed environments.",
+      "boundary_in": "AR/VR headsets and peripherals; immersive VR content and cinema; AR developer APIs and enterprise training tools; consumer AR apps (filters, try-on, navigation); VR social spaces.",
+      "boundary_out": "VR game studios where game content rather than the immersive format is the core product (placed in Games — though overlap exists); motion design software without spatial computing.",
+      "children": [
+        {
+          "l2": "AR/VR Hardware & Input Devices",
+          "definition": "Companies building headsets, gloves, controllers, and wearable input devices that are the physical interface to augmented or virtual reality environments.",
+          "examples": ["Coco Controller", "Meta (YC S13)", "Plexus", "Sunu", "UNISON", "Zigfu", "ZowPow"]
+        },
+        {
+          "l2": "Immersive Content & Experience Platforms",
+          "definition": "Consumer-facing VR content studios and platforms that produce or aggregate immersive video, cinematic VR, and spatial social experiences as an end product.",
+          "examples": ["MoFE", "SkyLights", "Supermedium", "Wavy"]
+        },
+        {
+          "l2": "AR/VR Applications & Developer Tools",
+          "definition": "Developer APIs, enterprise training platforms, and consumer AR applications that build on AR/VR hardware to deliver specific functional use cases — from tattoo try-on to furniture visualization to industrial training.",
+          "examples": ["ConstructVR", "Escher Reality", "Filta", "INKHUNTER", "Miru", "Pengram", "Scope AR", "Sketchbox"]
+        }
+      ]
+    },
+    {
+      "l1": "Digital Media & Publishing",
+      "definition": "Digital-first media companies, publishing platforms, and content aggregation tools that produce, distribute, or organize written and multimedia editorial content for specific audiences.",
+      "boundary_in": "Niche digital media brands; writing and blogging platforms; reading apps and content aggregators; PR and media outreach tools; content bookmarking and curation.",
+      "boundary_out": "Video streaming services (placed in Video); music or sports journalism outlets with strong vertical identity (placed in their respective verticals); social media platforms (placed in Creator Economy).",
+      "children": [
+        {
+          "l2": "Niche & Vertical Media Brands",
+          "definition": "Companies that are themselves media publishers — producing editorial content for a defined geographic, cultural, or industry audience and monetizing through subscriptions or advertising.",
+          "examples": ["OMG Digital", "Tech in Asia", "The Ankler", "Upbeat"]
+        },
+        {
+          "l2": "Publishing & Reading Platforms",
+          "definition": "Tools and apps for writing, self-publishing, reading, and discovering written or multimedia content — serving individual writers, publishers, and readers.",
+          "examples": ["Everyday.me", "Hyperink", "Matter", "Svbtle", "LaunchHear", "Slinkset", "Snipd"]
+        }
+      ]
+    }
+  ],
+  "crowded_areas": [
+    "Games > Esports, Competitive & Social Play — many overlapping social gaming and esports community platforms (Gamebytes, Jam.gg, Mayhem, Mixr, StartPlaying.Games, Blitz Esports, Players' Lounge, Pursuit) with similar social/community mechanics",
+    "Video > Video Creation & Editing Tools — heavily contested with numerous AI-augmented video production and editing startups (AIVideo.com, ClearMix, cocreate, Comfy Deploy, Jitter, Tella, Shred Video, Vidpresso, Mojo)",
+    "Games > Gaming Infrastructure & Backend — multiple overlapping server/SDK/multiplayer backend providers (Heroic Labs, Rune, Minefold, ZeroSettle, Pensil)",
+    "Sports > Sports Betting & Prediction Markets — dense regulatory-adjacent cluster (BeeBettor, Novig, OddsView, Forum, Players' Lounge) all emerging around legalization waves",
+    "Music > Music Discovery & Consumer Apps — saturated early-era cluster (Bop.fm, Earbits, Echodio, iJigg, Mixwit, Reble, Recurious, Streamup) with most now inactive"
+  ],
+  "white_spaces": [
+    "Podcast monetization infrastructure for individual creators — only a few platforms exist (Beek, Breaker) and most are inactive; direct monetization tooling for independent podcasters is underrepresented",
+    "Emerging market media tech — only a handful of companies target Africa (OMG Digital), Southeast Asia (Durioo, Tech in Asia), and Latin America (Wabi, Afrostream, Livement) despite enormous and growing audiences",
+    "Music rights and royalty technology — no company in the corpus addresses mechanical licensing, royalty tracking, or music IP management, a significant pain point for the industry",
+    "Theatrical / long-form film production tools — the film production pipeline (pre-production, VFX, post-production coordination) is absent beyond cocreate and Ixora",
+    "Sports analytics and performance technology for amateur athletes — TRAC and LitHit are the only hardware/software entries; wearable sports performance data and coaching tools are a gap",
+    "Accessibility in media — Sunu (AR for blind) is the sole explicit accessibility play; captioning, audio description, and inclusive media creation tools are absent"
+  ],
+  "market_synthesis": "YC's Media & Entertainment portfolio is dominated by two massive verticals — Games (43 companies) and Video/Film (33 companies) — reflecting the internet era's shift to interactive and on-demand content, with strong B2B infrastructure plays underneath both. The music and audio segments are historically crowded with consumer apps, most of which have failed, suggesting the music tech market is winner-take-most at the consumer layer and that enduring companies are migrating to the B2B artist-tools and data-intelligence layer. A structural through-line across all eight verticals is the tension between infrastructure (backends, SDKs, CDNs, APIs) and application (content, studios, streaming services), with infrastructure showing more durable business models and application companies showing more volatility tied to platform risk and licensing complexity."
+}

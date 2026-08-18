@@ -1,0 +1,42 @@
+slug: overlap
+name: Overlap
+website: https://www.overlap.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.overlap.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://overlap.ai/case-studies/how-iheart-generated-151-million-views-in-60-days-without-hiring-a-single-editor
+    route: /case-studies/how-iheart-generated-151-million-views-in-60-days-without-hiring-a-single-editor
+    file: case-studies/how-iheart-generated-151-million-views-in-60-days-without-hiring-a-single-editor.md
+    status: success
+    images_saved: 0
+  - url: https://overlap.ai/blogs/everything-you-need-to-know-about-autonomous-post-production
+    route: /blogs/everything-you-need-to-know-about-autonomous-post-production
+    file: blogs/everything-you-need-to-know-about-autonomous-post-production.md
+    status: success
+    images_saved: 0
+  - url: https://overlap.ai/case-studies
+    route: /case-studies
+    file: case-studies.md
+    status: success
+    images_saved: 0
+  - url: https://overlap.ai/live-demo
+    route: /live-demo
+    file: live-demo.md
+    status: success
+    images_saved: 0
+  - url: https://overlap.ai/blogs/how-do-agentic-tools-work
+    route: /blogs/how-do-agentic-tools-work
+    file: blogs/how-do-agentic-tools-work.md
+    status: success
+    images_saved: 0
+images: []

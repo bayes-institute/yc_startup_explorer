@@ -1,0 +1,43 @@
+slug: click
+name: Click
+website: https://www.useclick.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 3
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.useclick.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.useclick.ai/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.useclick.ai/connectors
+    route: /connectors
+    file: connectors.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.useclick.ai/logos/backed-by-yc-badge.svg?dpl=dpl_Hts9oJpYk134RGwQR6THjYkbdxm2
+    file: 01_backed-by-yc-badge.svg
+  - url: https://www.useclick.ai/logos/nvidia-inception-program-badge.svg?dpl=dpl_Hts9oJpYk134RGwQR6THjYkbdxm2
+    file: 02_nvidia-inception-program-badge.svg
+  - url: https://www.useclick.ai/icons/youtube.svg?dpl=dpl_Hts9oJpYk134RGwQR6THjYkbdxm2
+    file: 03_youtube.svg
+  - url: https://www.useclick.ai/icons/youtube.svg?dpl=dpl_Hts9oJpYk134RGwQR6THjYkbdxm2
+    file: 04_youtube.svg
+  - url: https://www.useclick.ai/icons/youtube.svg?dpl=dpl_Hts9oJpYk134RGwQR6THjYkbdxm2
+    file: 05_youtube.svg
+  - url: https://www.useclick.ai/icons/remix-stock-fill.svg?dpl=dpl_Hts9oJpYk134RGwQR6THjYkbdxm2
+    file: 06_remix-stock-fill.svg
+  - url: https://www.useclick.ai/icons/remix-plane-fill.svg?dpl=dpl_Hts9oJpYk134RGwQR6THjYkbdxm2
+    file: 07_remix-plane-fill.svg
+  - url: https://www.useclick.ai/icons/reddit.svg?dpl=dpl_Hts9oJpYk134RGwQR6THjYkbdxm2
+    file: 08_reddit.svg

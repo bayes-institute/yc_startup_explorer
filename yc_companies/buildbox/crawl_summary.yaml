@@ -1,0 +1,23 @@
+slug: buildbox
+name: Buildbox
+website: https://heybuildbox.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 0
+images_downloaded: 3
+skipped: null
+error: null
+pages:
+  - url: https://heybuildbox.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 3
+images:
+  - url: https://heybuildbox.com/buildbox-mark.png
+    file: 01_buildbox-mark.png
+  - url: https://heybuildbox.com/buildbox-mark.png
+    file: 02_buildbox-mark.png
+  - url: https://heybuildbox.com/buildbox-gradient-blush.jpeg
+    file: 03_buildbox-gradient-blush.jpeg

@@ -1,0 +1,58 @@
+slug: trellus
+name: Trellus
+website: https://www.trellus.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.trellus.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.trellus.ai/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.trellus.ai/about-us
+    route: /about-us
+    file: about-us.md
+    status: success
+    images_saved: 0
+  - url: https://www.trellus.ai/faq
+    route: /faq
+    file: faq.md
+    status: success
+    images_saved: 0
+  - url: https://www.trellus.ai/post/how-does-real-time-sales-ai-coaching-work
+    route: /post/how-does-real-time-sales-ai-coaching-work
+    file: post/how-does-real-time-sales-ai-coaching-work.md
+    status: success
+    images_saved: 0
+  - url: https://www.trellus.ai/post/top-sales-engagement-platforms-for-enterprise-sdr-teams
+    route: /post/top-sales-engagement-platforms-for-enterprise-sdr-teams
+    file: post/top-sales-engagement-platforms-for-enterprise-sdr-teams.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/633ef5e495fbc54172ea70ad/67aba9d5f382c5c795182639_sound-aimation.webp
+    file: 01_67aba9d5f382c5c795182639_sound-aimat.webp
+  - url: https://cdn.prod.website-files.com/633ef5e495fbc54172ea70ad/67bb716dcabf6acfef6ee861_vector-arrow.svg
+    file: 02_67bb716dcabf6acfef6ee861_vector-arro.svg
+  - url: https://cdn.prod.website-files.com/633ef5e495fbc54172ea70ad/67bb716dcabf6acfef6ee861_vector-arrow.svg
+    file: 03_67bb716dcabf6acfef6ee861_vector-arro.svg
+  - url: https://cdn.prod.website-files.com/633ef5e495fbc54172ea70ad/67ac7a3a688566123526a9c1_sales-floor.webp
+    file: 04_67ac7a3a688566123526a9c1_sales-floor.webp
+  - url: https://cdn.prod.website-files.com/633ef5e495fbc54172ea70ad/686393851edf5b741a41c57c_brand-salesloft.png
+    file: 05_686393851edf5b741a41c57c_brand-sales.png
+  - url: https://cdn.prod.website-files.com/633ef5e495fbc54172ea70ad/68639385b1cd0d1279d5b6f0_brand-salesforce.png
+    file: 06_68639385b1cd0d1279d5b6f0_brand-sales.png
+  - url: https://cdn.prod.website-files.com/633ef5e495fbc54172ea70ad/68639385027761f8df254832_brand-apollo.png
+    file: 07_68639385027761f8df254832_brand-apoll.png
+  - url: https://cdn.prod.website-files.com/633ef5e495fbc54172ea70ad/68638b5c8a73c519cd1061f5_brand-clay.png
+    file: 08_68638b5c8a73c519cd1061f5_brand-clay.png

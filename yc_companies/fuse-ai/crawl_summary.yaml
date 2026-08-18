@@ -1,0 +1,42 @@
+slug: fuse-ai
+name: Fuse AI
+website: https://fuseai.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://fuseai.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://fuseai.com/product/prospect
+    route: /product/prospect
+    file: product/prospect.md
+    status: success
+    images_saved: 0
+  - url: https://fuseai.com/product/engage
+    route: /product/engage
+    file: product/engage.md
+    status: success
+    images_saved: 0
+  - url: https://fuseai.com/product/signals
+    route: /product/signals
+    file: product/signals.md
+    status: success
+    images_saved: 0
+  - url: https://fuseai.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://fuseai.com/manifesto
+    route: /manifesto
+    file: manifesto.md
+    status: success
+    images_saved: 0
+images: []

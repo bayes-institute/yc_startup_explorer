@@ -1,0 +1,53 @@
+slug: stillwind
+name: Stillwind
+website: https://stillwind.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://stillwind.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://stillwind.ai/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 2
+  - url: https://stillwind.ai/company
+    route: /company
+    file: company.md
+    status: success
+    images_saved: 0
+  - url: https://stillwind.ai/blog/stillwind-system-builder
+    route: /blog/stillwind-system-builder
+    file: blog/stillwind-system-builder.md
+    status: success
+    images_saved: 6
+  - url: https://stillwind.ai/blog/stillwind-search-launch
+    route: /blog/stillwind-search-launch
+    file: blog/stillwind-search-launch.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://stillwind.ai/_app/immutable/assets/stillwind-system-builder.D2sXtRkb.webp
+    file: 01_stillwind-system-builder_D2sXtRkb.webp
+  - url: https://stillwind.ai/_app/immutable/assets/stillwind-search-launch.DouSQzxS.webp
+    file: 02_stillwind-search-launch_DouSQzxS.webp
+  - url: https://stillwind.ai/_app/immutable/assets/candidates.CTolR5Cu.webp
+    file: 03_candidates_CTolR5Cu.webp
+  - url: https://stillwind.ai/_app/immutable/assets/datasheet.ChFBBqkL.webp
+    file: 04_datasheet_ChFBBqkL.webp
+  - url: https://stillwind.ai/_app/immutable/assets/components.Dp7VSOPL.webp
+    file: 05_components_Dp7VSOPL.webp
+  - url: https://stillwind.ai/_app/immutable/assets/equations.DH5RUL4D.webp
+    file: 06_equations_DH5RUL4D.webp
+  - url: https://stillwind.ai/_app/immutable/assets/stillwind-system-builder.D2sXtRkb.webp
+    file: 07_stillwind-system-builder_D2sXtRkb.webp
+  - url: https://stillwind.ai/_app/immutable/assets/initial-request.BDxLdomU.webp
+    file: 08_initial-request_BDxLdomU.webp

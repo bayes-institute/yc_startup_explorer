@@ -1,0 +1,58 @@
+slug: lucis
+name: Lucis
+website: https://www.lucis.life
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.lucis.life
+    route: /
+    file: index.md
+    status: success
+    images_saved: 3
+  - url: https://www.lucis.life/how-it-works
+    route: /how-it-works
+    file: how-it-works.md
+    status: success
+    images_saved: 3
+  - url: https://www.lucis.life/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 2
+  - url: https://faq.lucis.life/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://faq.lucis.life/fr/#main-content
+    route: /fr/
+    file: fr.md
+    status: success
+    images_saved: 0
+  - url: https://faq.lucis.life/fr/collections/1428667-general
+    route: /fr/collections/1428667-general
+    file: fr/collections/1428667-general.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.lucis.life/_next/static/immutable/media/lucis-with-text.0osury7vur0o3.svg
+    file: 01_lucis-with-text_0osury7vur0o3.svg
+  - url: https://www.lucis.life/_next/static/immutable/media/lucis-with-text.0osury7vur0o3.svg
+    file: 02_lucis-with-text_0osury7vur0o3.svg
+  - url: https://www.lucis.life/_next/static/immutable/media/lucis-with-text.0osury7vur0o3.svg
+    file: 03_lucis-with-text_0osury7vur0o3.svg
+  - url: https://www.lucis.life/_next/static/immutable/media/lucis-with-text.0osury7vur0o3.svg
+    file: 04_lucis-with-text_0osury7vur0o3.svg
+  - url: https://www.lucis.life/_next/static/immutable/media/lucis-with-text.0osury7vur0o3.svg
+    file: 05_lucis-with-text_0osury7vur0o3.svg
+  - url: https://www.lucis.life/_next/static/immutable/media/lucis-with-text.0osury7vur0o3.svg
+    file: 06_lucis-with-text_0osury7vur0o3.svg
+  - url: https://www.lucis.life/_next/static/immutable/media/lucis-with-text.0osury7vur0o3.svg
+    file: 07_lucis-with-text_0osury7vur0o3.svg
+  - url: https://www.lucis.life/_next/static/immutable/media/lucis-with-text.0osury7vur0o3.svg
+    file: 08_lucis-with-text_0osury7vur0o3.svg

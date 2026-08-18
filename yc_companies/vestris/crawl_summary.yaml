@@ -1,0 +1,27 @@
+slug: vestris
+name: Vestris
+website: https://vestris.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 3
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://vestris.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://vestris.ai/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://vestris.ai/vision
+    route: /vision
+    file: vision.md
+    status: success
+    images_saved: 0
+images: []

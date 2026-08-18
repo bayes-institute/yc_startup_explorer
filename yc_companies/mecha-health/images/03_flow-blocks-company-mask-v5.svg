@@ -1,0 +1,191 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="900" viewBox="0 0 900 900">
+  <style>
+    path {
+      fill: #000;
+    }
+
+    .rise-stage {
+      display: none;
+    }
+
+    @media (prefers-reduced-motion: no-preference) {
+      .rise-stage {
+        display: inline;
+      }
+
+      .undulate-stage {
+        opacity: 0;
+      }
+
+      .rise-stage.stage-1 { animation: mask-arrive 1.18s cubic-bezier(0.16, 1, 0.3, 1) 0.04s both, rise-out 0.01s linear 4.21s 1 forwards; }
+      .rise-stage.stage-2 { animation: mask-arrive 1.18s cubic-bezier(0.16, 1, 0.3, 1) 0.12s both, rise-out 0.01s linear 4.37s 1 forwards; }
+      .rise-stage.stage-3 { animation: mask-arrive 1.18s cubic-bezier(0.16, 1, 0.3, 1) 0.2s both, rise-out 0.01s linear 4.28s 1 forwards; }
+      .rise-stage.stage-4 { animation: mask-arrive 1.18s cubic-bezier(0.16, 1, 0.3, 1) 0.28s both, rise-out 0.01s linear 4.54s 1 forwards; }
+      .rise-stage.stage-5 { animation: mask-arrive 1.18s cubic-bezier(0.16, 1, 0.3, 1) 0.36s both, rise-out 0.01s linear 4.48s 1 forwards; }
+      .rise-stage.stage-6 { animation: mask-arrive 1.18s cubic-bezier(0.16, 1, 0.3, 1) 0.44s both, rise-out 0.01s linear 4.7s 1 forwards; }
+
+      .undulate-stage.stage-1 { animation: undulate-in 0.01s linear 4.21s 1 forwards; }
+      .undulate-stage.stage-2 { animation: undulate-in 0.01s linear 4.37s 1 forwards; }
+      .undulate-stage.stage-3 { animation: undulate-in 0.01s linear 4.28s 1 forwards; }
+      .undulate-stage.stage-4 { animation: undulate-in 0.01s linear 4.54s 1 forwards; }
+      .undulate-stage.stage-5 { animation: undulate-in 0.01s linear 4.48s 1 forwards; }
+      .undulate-stage.stage-6 { animation: undulate-in 0.01s linear 4.7s 1 forwards; }
+
+      .rise-stage .line-1 {
+        animation: line-1-rise 2.55s cubic-bezier(0.22, 1, 0.36, 1) 1.66s 1 both;
+      }
+
+      .rise-stage .line-2 {
+        animation: line-2-rise 2.65s cubic-bezier(0.22, 1, 0.36, 1) 1.72s 1 both;
+      }
+
+      .rise-stage .line-3 {
+        animation: line-3-rise 2.5s cubic-bezier(0.22, 1, 0.36, 1) 1.78s 1 both;
+      }
+
+      .rise-stage .line-4 {
+        animation: line-4-rise 2.7s cubic-bezier(0.22, 1, 0.36, 1) 1.84s 1 both;
+      }
+
+      .rise-stage .line-5 {
+        animation: line-5-rise 2.58s cubic-bezier(0.22, 1, 0.36, 1) 1.9s 1 both;
+      }
+
+      .rise-stage .line-6 {
+        animation: line-6-rise 2.74s cubic-bezier(0.22, 1, 0.36, 1) 1.96s 1 both;
+      }
+
+      .undulate-stage .line-1 {
+        animation: line-1-undulate 13.6s ease-in-out 4.21s infinite;
+      }
+
+      .undulate-stage .line-2 {
+        animation: line-2-undulate 15.2s ease-in-out 4.37s infinite;
+      }
+
+      .undulate-stage .line-3 {
+        animation: line-3-undulate 14.4s ease-in-out 4.28s infinite;
+      }
+
+      .undulate-stage .line-4 {
+        animation: line-4-undulate 16.8s ease-in-out 4.54s infinite;
+      }
+
+      .undulate-stage .line-5 {
+        animation: line-5-undulate 14.9s ease-in-out 4.48s infinite;
+      }
+
+      .undulate-stage .line-6 {
+        animation: line-6-undulate 16.1s ease-in-out 4.7s infinite;
+      }
+
+      @keyframes rise-out {
+        to { opacity: 0; }
+      }
+
+      @keyframes mask-arrive {
+        0% {
+          clip-path: inset(0 0 0 100%);
+          opacity: 0;
+        }
+        22% { opacity: 1; }
+        100% {
+          clip-path: inset(0);
+          opacity: 1;
+        }
+      }
+
+      @keyframes undulate-in {
+        to { opacity: 1; }
+      }
+
+      @keyframes line-1-rise {
+        0% { d: path("M 68 88 H 835 V 118 H 835 C 835 118 835 118 835 118 H 68 Z"); }
+        100% { d: path("M 68 88 H 835 V 168 H 458 C 408 168 405 118 353 118 H 68 Z"); }
+      }
+
+      @keyframes line-2-rise {
+        0% { d: path("M 68 231 H 835 V 261 H 835 C 835 261 835 261 835 261 H 68 Z"); }
+        100% { d: path("M 68 231 H 835 V 311 H 528 C 478 311 475 261 423 261 H 68 Z"); }
+      }
+
+      @keyframes line-3-rise {
+        0% { d: path("M 68 374 H 835 V 404 H 835 C 835 404 835 404 835 404 H 68 Z"); }
+        100% { d: path("M 68 374 H 835 V 454 H 658 C 608 454 600 404 548 404 H 68 Z"); }
+      }
+
+      @keyframes line-4-rise {
+        0% { d: path("M 68 518 H 835 V 548 H 835 C 835 548 835 548 835 548 H 68 Z"); }
+        100% { d: path("M 68 518 H 835 V 598 H 478 C 428 598 420 548 368 548 H 68 Z"); }
+      }
+
+      @keyframes line-5-rise {
+        0% { d: path("M 68 661 H 835 V 691 H 835 C 835 691 835 691 835 691 H 68 Z"); }
+        100% { d: path("M 68 661 H 835 V 741 H 623 C 573 741 565 691 513 691 H 68 Z"); }
+      }
+
+      @keyframes line-6-rise {
+        0% { d: path("M 68 805 H 835 V 835 H 835 C 835 835 835 835 835 835 H 68 Z"); }
+        100% { d: path("M 68 805 H 835 V 885 H 758 C 708 885 705 835 653 835 H 68 Z"); }
+      }
+
+      @keyframes line-1-undulate {
+        0%, 100% { d: path("M 68 88 H 835 V 168 H 458 C 408 168 405 118 353 118 H 68 Z"); }
+        34% { d: path("M 68 88 H 835 V 168 H 478 C 428 168 425 118 373 118 H 68 Z"); }
+        68% { d: path("M 68 88 H 835 V 168 H 444 C 394 168 391 118 339 118 H 68 Z"); }
+      }
+
+      @keyframes line-2-undulate {
+        0%, 100% { d: path("M 68 231 H 835 V 311 H 528 C 478 311 475 261 423 261 H 68 Z"); }
+        31% { d: path("M 68 231 H 835 V 311 H 512 C 462 311 459 261 407 261 H 68 Z"); }
+        72% { d: path("M 68 231 H 835 V 311 H 548 C 498 311 495 261 443 261 H 68 Z"); }
+      }
+
+      @keyframes line-3-undulate {
+        0%, 100% { d: path("M 68 374 H 835 V 454 H 658 C 608 454 600 404 548 404 H 68 Z"); }
+        36% { d: path("M 68 374 H 835 V 454 H 680 C 630 454 622 404 570 404 H 68 Z"); }
+        69% { d: path("M 68 374 H 835 V 454 H 643 C 593 454 585 404 533 404 H 68 Z"); }
+      }
+
+      @keyframes line-4-undulate {
+        0%, 100% { d: path("M 68 518 H 835 V 598 H 478 C 428 598 420 548 368 548 H 68 Z"); }
+        29% { d: path("M 68 518 H 835 V 598 H 460 C 410 598 402 548 350 548 H 68 Z"); }
+        65% { d: path("M 68 518 H 835 V 598 H 498 C 448 598 440 548 388 548 H 68 Z"); }
+      }
+
+      @keyframes line-5-undulate {
+        0%, 100% { d: path("M 68 661 H 835 V 741 H 623 C 573 741 565 691 513 691 H 68 Z"); }
+        33% { d: path("M 68 661 H 835 V 741 H 643 C 593 741 585 691 533 691 H 68 Z"); }
+        74% { d: path("M 68 661 H 835 V 741 H 607 C 557 741 549 691 497 691 H 68 Z"); }
+      }
+
+      @keyframes line-6-undulate {
+        0%, 100% { d: path("M 68 805 H 835 V 885 H 758 C 708 885 705 835 653 835 H 68 Z"); }
+        37% { d: path("M 68 805 H 835 V 885 H 742 C 692 885 689 835 637 835 H 68 Z"); }
+        70% { d: path("M 68 805 H 835 V 885 H 778 C 728 885 725 835 673 835 H 68 Z"); }
+      }
+    }
+  </style>
+
+  <defs>
+    <mask id="logo-cutout" maskUnits="userSpaceOnUse" x="0" y="0" width="900" height="900" style="mask-type:luminance">
+      <rect width="900" height="900" fill="#fff"/>
+  <g transform="translate(900 0) rotate(90)">
+    <g class="rise-stage stage-1"><path class="line-1" d="M 68 88 H 835 V 168 H 458 C 408 168, 405 118, 353 118 H 68 Z"/></g>
+    <g class="rise-stage stage-2"><path class="line-2" d="M 68 231 H 835 V 311 H 528 C 478 311, 475 261, 423 261 H 68 Z"/></g>
+    <g class="rise-stage stage-3"><path class="line-3" d="M 68 374 H 835 V 454 H 658 C 608 454, 600 404, 548 404 H 68 Z"/></g>
+    <g class="rise-stage stage-4"><path class="line-4" d="M 68 518 H 835 V 598 H 478 C 428 598, 420 548, 368 548 H 68 Z"/></g>
+    <g class="rise-stage stage-5"><path class="line-5" d="M 68 661 H 835 V 741 H 623 C 573 741, 565 691, 513 691 H 68 Z"/></g>
+    <g class="rise-stage stage-6"><path class="line-6" d="M 68 805 H 835 V 885 H 758 C 708 885, 705 835, 653 835 H 68 Z"/></g>
+
+    <g class="undulate-stage stage-1"><path class="line-1" d="M 68 88 H 835 V 168 H 458 C 408 168, 405 118, 353 118 H 68 Z"/></g>
+    <g class="undulate-stage stage-2"><path class="line-2" d="M 68 231 H 835 V 311 H 528 C 478 311, 475 261, 423 261 H 68 Z"/></g>
+    <g class="undulate-stage stage-3"><path class="line-3" d="M 68 374 H 835 V 454 H 658 C 608 454, 600 404, 548 404 H 68 Z"/></g>
+    <g class="undulate-stage stage-4"><path class="line-4" d="M 68 518 H 835 V 598 H 478 C 428 598, 420 548, 368 548 H 68 Z"/></g>
+    <g class="undulate-stage stage-5"><path class="line-5" d="M 68 661 H 835 V 741 H 623 C 573 741, 565 691, 513 691 H 68 Z"/></g>
+    <g class="undulate-stage stage-6"><path class="line-6" d="M 68 805 H 835 V 885 H 758 C 708 885, 705 835, 653 835 H 68 Z"/></g>
+  </g>
+    </mask>
+  </defs>
+  <rect width="900" height="900" fill="#fff" mask="url(#logo-cutout)"/>
+</svg>

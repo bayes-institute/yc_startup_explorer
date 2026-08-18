@@ -1,0 +1,46 @@
+slug: expected-parrot
+name: Expected Parrot
+website: https://www.expectedparrot.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 2
+skipped: null
+error: null
+pages:
+  - url: https://www.expectedparrot.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 2
+  - url: https://www.expectedparrot.com/products/research-agent/use-cases
+    route: /products/research-agent/use-cases
+    file: products/research-agent/use-cases.md
+    status: success
+    images_saved: 0
+  - url: https://www.expectedparrot.com/products/polly/use-cases
+    route: /products/polly/use-cases
+    file: products/polly/use-cases.md
+    status: success
+    images_saved: 0
+  - url: https://www.expectedparrot.com/products/edsl/use-cases
+    route: /products/edsl/use-cases
+    file: products/edsl/use-cases.md
+    status: success
+    images_saved: 0
+  - url: https://www.expectedparrot.com/features
+    route: /features
+    file: features.md
+    status: success
+    images_saved: 0
+  - url: https://www.expectedparrot.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.expectedparrot.com/assets/landing-page/stanford-frame.png
+    file: 01_stanford-frame.png
+  - url: https://www.expectedparrot.com/assets/landing-page/columbia-frame.png
+    file: 02_columbia-frame.png

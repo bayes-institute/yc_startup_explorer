@@ -1,0 +1,56 @@
+slug: open
+name: Open
+website: https://open.cx
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://open.cx
+    route: /
+    file: index.md
+    status: success
+    images_saved: 5
+  - url: https://www.open.cx/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.open.cx/demo
+    route: /demo
+    file: demo.md
+    status: success
+    images_saved: 3
+  - url: https://platform.open.cx/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.open.cx/customer-stories/moneygram
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.open.cx/customer-s"
+  - url: https://www.open.cx/customer-stories/mollie
+    route: /customer-stories/mollie
+    file: customer-stories/mollie.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://platform.open.cx/changelog/phone-agent-workflows.jpg
+    file: 01_phone-agent-workflows.jpg
+  - url: https://platform.open.cx/changelog/companion-planning-mode.jpg
+    file: 02_companion-planning-mode.jpg
+  - url: https://platform.open.cx/changelog/ai-instructions-ui.jpg
+    file: 03_ai-instructions-ui.jpg
+  - url: https://platform.open.cx/changelog/versioning-audit.jpg
+    file: 04_versioning-audit.jpg
+  - url: https://platform.open.cx/changelog/phone-agent-workflows.jpg
+    file: 05_phone-agent-workflows.jpg
+  - url: https://www.open.cx/logos/logo-mollie.svg
+    file: 06_logo-mollie.svg
+  - url: https://www.open.cx/logos/logo-moneygram.svg
+    file: 07_logo-moneygram.svg
+  - url: https://www.open.cx/logos/logo-ticketswap.svg
+    file: 08_logo-ticketswap.svg

@@ -1,0 +1,42 @@
+slug: trope
+name: Trope
+website: https://trope.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 3
+pages_failed: 3
+images_downloaded: 1
+skipped: null
+error: null
+pages:
+  - url: https://trope.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://trope.ai/products/business-central
+    status: failed
+    error: |-
+      page.evaluate: TypeError: Cannot read properties of undefined (reading 'trim')
+          at eval (eval at 
+  - url: https://trope.ai/products/dynamics-gp
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://trope.ai/products/dyna"
+  - url: https://trope.ai/products/dynamics-nav
+    status: failed
+    error: |-
+      page.evaluate: TypeError: Cannot read properties of undefined (reading 'trim')
+          at eval (eval at 
+  - url: https://trope.ai/get-demo?source=header
+    route: /get-demo
+    file: get-demo.md
+    status: success
+    images_saved: 0
+  - url: https://trope.ai/services
+    route: /services
+    file: services.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://trope.ai/logo/y-combinator-downloaded.svg?dpl=dpl_J7caR78UfSniJkETNjdkBzihpixQ
+    file: 01_y-combinator-downloaded.svg

@@ -1,0 +1,42 @@
+slug: fini
+name: Fini
+website: https://www.usefini.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.usefini.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.usefini.com/product/integrations
+    route: /product/integrations
+    file: product/integrations.md
+    status: success
+    images_saved: 0
+  - url: https://www.usefini.com/product/platform
+    route: /product/platform
+    file: product/platform.md
+    status: success
+    images_saved: 0
+  - url: https://www.usefini.com/case-studies
+    route: /case-studies
+    file: case-studies.md
+    status: success
+    images_saved: 0
+  - url: https://www.usefini.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.usefini.com/blog/wefunder-case-study
+    route: /blog/wefunder-case-study
+    file: blog/wefunder-case-study.md
+    status: success
+    images_saved: 0
+images: []

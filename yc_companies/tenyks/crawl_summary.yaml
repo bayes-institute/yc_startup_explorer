@@ -1,0 +1,58 @@
+slug: tenyks
+name: Tenyks
+website: http://tenyks.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://tenyks.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.tenyks.ai/case-study/qsr
+    route: /case-study/qsr
+    file: case-study/qsr.md
+    status: success
+    images_saved: 0
+  - url: https://www.tenyks.ai/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.tenyks.ai/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.tenyks.ai/security
+    route: /security
+    file: security.md
+    status: success
+    images_saved: 0
+  - url: https://www.tenyks.ai/#
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/63a0220866f41638081f4fce/6940016cdf33af0bc472dbde_quote.svg
+    file: 01_6940016cdf33af0bc472dbde_quote.svg
+  - url: https://cdn.prod.website-files.com/63a0220866f41638081f4fce/6940016cdf33af0bc472dbde_quote.svg
+    file: 02_6940016cdf33af0bc472dbde_quote.svg
+  - url: https://cdn.prod.website-files.com/63a0220866f41638081f4fce/6940016cdf33af0bc472dbde_quote.svg
+    file: 03_6940016cdf33af0bc472dbde_quote.svg
+  - url: https://cdn.prod.website-files.com/63a0220866f41638081f4fce/6940016cdf33af0bc472dbde_quote.svg
+    file: 04_6940016cdf33af0bc472dbde_quote.svg
+  - url: https://cdn.prod.website-files.com/63a0220866f41638081f4fce/6940016cdf33af0bc472dbde_quote.svg
+    file: 05_6940016cdf33af0bc472dbde_quote.svg
+  - url: https://cdn.prod.website-files.com/63a0220866f41638081f4fce/6940016cdf33af0bc472dbde_quote.svg
+    file: 06_6940016cdf33af0bc472dbde_quote.svg
+  - url: https://cdn.prod.website-files.com/63a0220866f41638081f4fce/6940016cdf33af0bc472dbde_quote.svg
+    file: 07_6940016cdf33af0bc472dbde_quote.svg
+  - url: https://cdn.prod.website-files.com/63a0220866f41638081f4fce/6940016cdf33af0bc472dbde_quote.svg
+    file: 08_6940016cdf33af0bc472dbde_quote.svg

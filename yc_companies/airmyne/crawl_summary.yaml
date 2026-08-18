@@ -1,0 +1,16 @@
+slug: airmyne
+name: AirMyne
+website: http://www.airmyne.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 0
+images_downloaded: 0
+error: null
+pages:
+  - url: http://www.airmyne.com
+    route: /
+    file: index.md
+    status: success
+    images: 0
+images: []

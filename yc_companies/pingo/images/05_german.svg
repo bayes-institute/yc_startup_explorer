@@ -1,0 +1,16 @@
+<svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="German flag">
+  <defs>
+    <clipPath id="flag-clip"><circle cx="24" cy="24" r="24"/></clipPath>
+    <linearGradient id="flag-gloss" x1="24" y1="0" x2="24" y2="48" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#flag-clip)">
+    <circle cx="24" cy="24" r="24" fill="#F5F2EC"/>
+    <path d="M24 0C13.6808 0 4.88381 6.513 1.49278 15.6522L24 17.7391L46.5072 15.6521C43.1162 6.513 34.3192 0 24 0Z" fill="#000"/>
+    <path d="M1.49278 15.6521C0.528094 18.252 0 21.0641 0 23.9998C0 26.9355 0.528094 29.7476 1.49278 32.3476H46.5073C47.472 29.7476 48 26.9355 48 23.9998C48 21.0641 47.472 18.252 46.5072 15.6521H1.49278Z" fill="#D80027"/>
+    <path d="M24 47.9999C34.3192 47.9999 43.1162 41.4869 46.5072 32.3477H1.49278C4.88381 41.4869 13.6808 47.9999 24 47.9999Z" fill="#F9DE48"/>
+  </g>
+  <circle cx="24" cy="24" r="24" fill="url(#flag-gloss)" style="mix-blend-mode:plus-lighter"/>
+</svg>

@@ -1,0 +1,42 @@
+slug: boostly
+name: Boostly
+website: https://boostly.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://boostly.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.boostly.com/#how-it-works
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.boostly.com/demo
+    route: /demo
+    file: demo.md
+    status: success
+    images_saved: 0
+  - url: https://www.boostly.com/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://www.boostly.com/blog/how-restaurant-text-messaging-systems-drive-more-orders-and-customer-loyalty
+    route: /blog/how-restaurant-text-messaging-systems-drive-more-orders-and-customer-loyalty
+    file: blog/how-restaurant-text-messaging-systems-drive-more-orders-and-customer-loyalty.md
+    status: success
+    images_saved: 0
+  - url: https://www.boostly.com/blog/compliant-sms-marketing-platform
+    route: /blog/compliant-sms-marketing-platform
+    file: blog/compliant-sms-marketing-platform.md
+    status: success
+    images_saved: 0
+images: []

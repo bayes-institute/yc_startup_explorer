@@ -1,0 +1,208 @@
+{
+  "industry": "Education",
+  "slug": "education",
+  "company_count": 120,
+  "depth": "L1/L2",
+  "primary_axis": "Learner stage combined with buyer type — who pays for learning (the individual, a parent, an employer, or an institution) and at what life stage the learner is targeted, defining competitive boundaries through distinct procurement, regulation, and distribution dynamics.",
+  "candidate_axes": [
+    {
+      "axis": "Learner stage and buyer type (chosen)",
+      "structure": "K-12 institutional → K-12 consumer → Higher education → Adult career upskilling → Corporate L&D → EdTech infrastructure → Education finance",
+      "why_works": "Defines who you sell to, your sales motion, regulatory regime (FERPA/COPPA for K-12, lending law for EdFintech), pricing model, and who your true competitors are. A coding bootcamp for adults and a K-12 classroom platform both teach coding but compete in entirely different markets with different buyers, CAC structures, and data moats.",
+      "why_fails": "Several companies straddle stages — language learning platforms serve both teens and adults; some classroom tools are also sold to parents; requires a best-home rule for edge cases."
+    },
+    {
+      "axis": "Subject domain / learning vertical",
+      "structure": "Coding/tech → Language → K-12 academics → Professional skills → Early childhood → Arts/creative",
+      "why_works": "Useful for understanding content specialization and instructor supply; groups companies by what they teach.",
+      "why_fails": "Domain does not define competitive boundaries. A K-12 coding app, an adult bootcamp, and a corporate dev-training platform all teach coding but do not compete. Creates false peer groupings across very different buyer types and business models."
+    },
+    {
+      "axis": "B2B vs B2C",
+      "structure": "Institutional/enterprise sales → Direct consumer sales",
+      "why_works": "Cleanly separates sales motion and go-to-market strategy; B2B has longer cycles, procurement processes, and higher ACV; B2C has faster iteration but high CAC.",
+      "why_fails": "Too coarse to be useful. Lumps K-12 institutional software with corporate LMS and higher ed platforms into one segment, and conflates adult bootcamps with kids enrichment apps in another."
+    },
+    {
+      "axis": "Delivery model / product form factor",
+      "structure": "Bootcamp → MOOC/self-paced → Live classes → Mobile app → Institutional SaaS → Financing",
+      "why_works": "Captures how learning is delivered and associated unit economics; bootcamps have very different margin and retention economics than app-based learning.",
+      "why_fails": "Many companies use multiple delivery modes simultaneously; delivery model evolves rapidly, making it an unstable axis for long-term mapping."
+    },
+    {
+      "axis": "Geography / market (emerging vs. developed)",
+      "structure": "US/Western market → India → LatAm → Africa/SEA",
+      "why_works": "Education markets are highly localized; curriculum, regulation, language, and affordability differ significantly by country; explains the prevalence of ISA-model bootcamps in India vs. enterprise LMS in the US.",
+      "why_fails": "Geography is an attribute, not a structural boundary. Companies in different geographies with the same buyer type face the same competitive dynamics. Mixing geography with product type creates a matrix rather than a taxonomy."
+    }
+  ],
+  "taxonomy": [
+    {
+      "l1": "K-12 Institutional",
+      "definition": "Software and services purchased by schools, school districts, or educational administrators to support classroom teaching, student outcomes, school operations, and compliance. The institutional buyer — not the parent or student — is the customer of record.",
+      "boundary_in": "School or district is the primary buyer; products are integrated into the school's operational infrastructure; subject to K-12 data privacy law (FERPA, COPPA, and state equivalents); procurement typically involves IT approval and multi-year contracts.",
+      "boundary_out": "Parent-purchased supplemental learning apps; products sold to universities or adult learners; companies where schools are a secondary channel but not the institutional buyer.",
+      "children": [
+        {
+          "l2": "Classroom & Curriculum Tools",
+          "definition": "Technology used directly by teachers to teach, engage, assess, and communicate with students and families inside the classroom workflow — including content libraries, communication platforms, assessment builders, and coding curriculum.",
+          "companies": ["classdojo", "clever", "padlet", "rocketlit", "knowmia", "mystery-org", "lingt", "codecombat", "codenow", "vidcode", "trainzen", "skillza"]
+        },
+        {
+          "l2": "Student Analytics & Behavioral Support",
+          "definition": "Platforms that aggregate behavioral, academic, and social-emotional student data to surface early warning indicators and guide district-level or school-level interventions — including SEL tools, special education management, and outcome analytics.",
+          "companies": ["panorama-education", "emote", "glimpse-k12", "nightingale"]
+        },
+        {
+          "l2": "School Operations & Finance",
+          "definition": "Financial management, charitable fundraising, and tuition-collection tools that address the revenue and operational financing side of running a K-12 institution.",
+          "companies": ["givecampus", "schoolable"]
+        }
+      ]
+    },
+    {
+      "l1": "K-12 Consumer & Supplemental Learning",
+      "definition": "Educational products purchased directly by parents or students — either to supplement formal schooling, prepare for high-stakes exams, support enrichment interests, or replace traditional schools entirely. The parent or family is the paying customer.",
+      "boundary_in": "Parent or student is the paying customer; product targets children or adolescents in the K-12 age range (roughly ages 3–18); purchased independently of school procurement cycles.",
+      "boundary_out": "School-contracted classroom tools; adult or university learners; employer-funded training; products where schools are the buyer even if students use them.",
+      "children": [
+        {
+          "l2": "Online Tutoring & Live Classes",
+          "definition": "Live, instructor-led classes — either small-group or 1-on-1 — in academic subjects delivered online to supplement or replace formal in-school instruction.",
+          "companies": ["outschool", "marathon-education", "stayqrious", "upchieve", "prendea", "studystream"]
+        },
+        {
+          "l2": "Exam Prep & Academic Apps",
+          "definition": "Self-paced apps and platforms specifically designed to help students pass high-stakes school or college-entrance exams, covering curriculum content, practice problems, and adaptive learning.",
+          "companies": ["edurev", "filadd", "pahamify", "pandai", "pantheon", "study-edge"]
+        },
+        {
+          "l2": "Kids Enrichment & Creative Learning",
+          "definition": "Apps, platforms, and experiences for children's coding, science, reading, creative arts, or hobby learning outside the required academic curriculum — emphasizing engagement and exploration over exam performance.",
+          "companies": ["futureleague", "strive-math", "kidpass", "litnerd", "tappity", "hellosaurus", "launchpad-toys", "tap-to-learn", "toymail", "dost-education", "barsense"]
+        },
+        {
+          "l2": "Alternative & Microschool Models",
+          "definition": "Full-time or primary-school-replacement models — microschool networks, low-cost online K-12 schools — that operate entirely outside traditional brick-and-mortar institutions and often serve home-educating families.",
+          "companies": ["kaipod-learning", "prenda", "kidato"]
+        }
+      ]
+    },
+    {
+      "l1": "Higher Education",
+      "definition": "Products serving colleges and universities as institutions (operational and administrative SaaS) or the college-age student population specifically (career readiness, enrollment, student success).",
+      "boundary_in": "University or college is the institutional buyer (for SaaS tools), or the product is specifically designed for the college context and college-age students; includes tools embedded in university workflows.",
+      "boundary_out": "K-12 tools; adult career bootcamps where the individual pays; corporate training tools; generic enterprise SaaS that has some education customers but is not purpose-built for higher ed.",
+      "children": [
+        {
+          "l2": "University Operations & Student Engagement",
+          "definition": "SaaS platforms that higher-ed institutions purchase to manage academic operations, student communications, athletics administration, campus engagement, and institutional research.",
+          "companies": ["coursedog", "goodkind", "ready-education", "mimir", "dropback", "college-pulse", "kirkland-north"]
+        },
+        {
+          "l2": "Student Career Discovery & Readiness",
+          "definition": "Tools helping college students explore career paths, practice real-world job skills through simulations or externships, and connect to employers — bridging the gap between degree attainment and first employment.",
+          "companies": ["extern", "forage", "edlyft", "cspa", "assembled"]
+        },
+        {
+          "l2": "College Access & Enrollment Markets",
+          "definition": "Marketplaces and platforms that help prospective students find, compare, and enroll in degree or certificate programs — often targeting emerging-market or non-traditional student populations.",
+          "companies": ["quero-education", "unschool"]
+        }
+      ]
+    },
+    {
+      "l1": "Adult Career Upskilling",
+      "definition": "Consumer-paid courses, bootcamps, and programs for adults seeking career changes, professional advancement, or new technical and language skills — where the individual (not their employer) is the primary buyer and outcome is measured in employability and income.",
+      "boundary_in": "Individual adult pays out-of-pocket or defers via Income Share Agreement (ISA); primary motivation is career reinvention or upward mobility; learning outcome is measured in job placement or career advancement, not academic grade.",
+      "boundary_out": "Employer-funded corporate training; K-12 or college-age academic content; programs where the employer or institution is the buyer even if an individual enrolls.",
+      "children": [
+        {
+          "l2": "Coding Bootcamps & Tech Career Programs",
+          "definition": "Intensive, outcome-focused programs — often using ISA or deferred payment models — that teach software engineering, data analytics, QA, or related technical skills as a new career pathway, typically to career-changers with non-technical backgrounds.",
+          "companies": ["acciojob", "algouniversity", "avion-school", "bloom-institute-of-technology", "careerist", "functionup-fanplay", "fullstack-academy", "juno-college-of-technology", "make-school", "microverse", "nexgent", "one-month", "scrimba", "skill-lync", "strive-school", "treehouse", "buildspace", "codecademy", "codecrafters", "edyst", "coderwall"]
+        },
+        {
+          "l2": "Professional Domain Courses",
+          "definition": "Career-advancing courses for mid-career professionals in specific non-coding domains — UX/UI design, digital marketing, architecture, finance, management, journalism — typically for professionals upgrading within their field or transitioning between adjacent roles.",
+          "companies": ["avocademy", "awari", "careertu", "coderhouse", "demand-curve", "kurios", "novatr", "able", "manara", "devcolor", "recurse-center", "newslabs", "bloom-3"]
+        },
+        {
+          "l2": "Language Learning",
+          "definition": "Consumer-paid apps and platforms helping adults acquire foreign language fluency through live conversation, AI-driven pronunciation practice, or immersive video content.",
+          "companies": ["boldvoice", "cambly", "doomersion", "poliglota", "verbling"]
+        }
+      ]
+    },
+    {
+      "l1": "Corporate Learning & Workforce Development",
+      "definition": "B2B training products purchased by employers — HR departments, L&D teams, or government agencies — to upskill existing employees or develop underserved workforce populations. The employer or government is the buyer; outcome is measured in organizational capability, compliance, or retention.",
+      "boundary_in": "Employer or government agency is the paying customer; content deployed to employees as a managed workforce benefit or compliance requirement; seller has enterprise contract, not individual enrollment.",
+      "boundary_out": "Individual-paid career bootcamps where the learner is the buyer; K-12 or higher ed institutional tools; products that happen to be used in corporate settings but are sold individually.",
+      "children": [
+        {
+          "l2": "Enterprise Learning Platforms & LMS",
+          "definition": "Comprehensive SaaS platforms for deploying, tracking, and managing employee training programs at scale — including content libraries, compliance training, skill assessments, and performance integration.",
+          "companies": ["antwalk", "arist", "go1", "goodcourse", "hickory", "lapzo", "leada", "ubits"]
+        },
+        {
+          "l2": "Workforce Development & Re-entry Programs",
+          "definition": "Programs designed for government agencies or socially-focused employers to upskill underserved, blue-collar, or justice-involved workers — often with a dual social-impact and business-retention mandate.",
+          "companies": ["emerge-career", "vinco"]
+        }
+      ]
+    },
+    {
+      "l1": "EdTech Infrastructure & Creator Platforms",
+      "definition": "Platforms and tools that enable independent educators, content creators, or online school operators to build, deliver, and monetize learning experiences — the 'picks and shovels' for the education economy rather than direct learning products.",
+      "boundary_in": "Primary buyer is an educator, creator, or school operator building or operating a learning business; the platform is the substrate others use to teach; the company does not itself create the curriculum.",
+      "boundary_out": "Products sold directly to learners with the company controlling the curriculum; institutional buyers procuring for students; corporate LMS with proprietary content.",
+      "children": [
+        {
+          "l2": "Course Creation & Creator Monetization",
+          "definition": "Platforms that allow individual educators, creators, or coaches to package educational content into courses and sell directly to their audiences — handling payments, video hosting, and student management.",
+          "companies": ["appx", "kiwify", "virtually"]
+        },
+        {
+          "l2": "Learning Delivery & Collaboration Infrastructure",
+          "definition": "Tools and platforms that power the delivery of interactive, collaborative, or structured learning experiences — used across contexts from K-12 to higher education to corporate training as shared learning infrastructure.",
+          "companies": ["eduflow", "stempad", "padlet", "writewith"]
+        }
+      ]
+    },
+    {
+      "l1": "Education Finance",
+      "definition": "Financial products whose core function is enabling or managing the financial flow of education — including student loans, income share agreements, charitable fundraising for schools, and institutional tuition management. The financial instrument is the primary product, not the educational content.",
+      "boundary_in": "Financial instrument (loan, donation platform, tuition management) is the core product; company's revenue model is built on financial transactions, interest, or fees rather than content or software subscriptions.",
+      "boundary_out": "Bootcamps that use ISA as a pricing model but whose primary product is education (ISA is incidental pricing, not the core product); general investment or personal finance apps without an education-access mission.",
+      "children": [
+        {
+          "l2": "Student & Learner Financing",
+          "definition": "Loan and ISA products for individual learners or their families to fund education programs — including both traditional private student lending and alternative income-share financing.",
+          "companies": ["blair", "fynn"]
+        },
+        {
+          "l2": "School Revenue & Fundraising",
+          "definition": "Platforms that help schools collect tuition from parents on flexible payment terms, raise charitable donations from alumni and donors, or manage institutional revenue operations.",
+          "companies": ["schoolable", "givecampus"]
+        }
+      ]
+    }
+  ],
+  "crowded_areas": [
+    "Adult Career Upskilling → Coding Bootcamps & Tech Career Programs: 21 companies, heavily concentrated in India and LatAm, many with similar ISA-financed models and near-identical feature sets targeting software engineering roles",
+    "K-12 Consumer → Exam Prep & Academic Apps: 6 platforms targeting India, Indonesia, Malaysia, and LatAm with curriculum-aligned content and gamified practice — differentiation is primarily geographic, not product-level",
+    "Corporate Learning → Enterprise Learning Platforms & LMS: 8 companies with overlapping feature sets (content library, LMS, analytics), primarily differentiated by geography (LatAm vs. global) and industry focus",
+    "K-12 Institutional → Classroom & Curriculum Tools: 12 companies competing for K-12 district budgets with teacher-facing tools — commoditization pressure is high and Clever's SSO dominance creates a distribution bottleneck"
+  ],
+  "white_spaces": [
+    "Trade school and vocational education: only Fynn addresses financing; no strong YC-backed program provider exists for skilled trades (electrician, nursing, welding) despite massive labor market demand",
+    "Special education and learning differences at scale: Nightingale (inactive) is the only attempt; significant unmet need for autism, dyslexia, and IEP management at the district level",
+    "Community college and continuing education: nearly absent from this corpus despite community colleges serving ~40% of US undergraduates",
+    "Teacher productivity and instructor-side tools: few tools reduce teacher prep time or burnout — the buyer is the same school district but the value proposition targets the teacher, not the student",
+    "Credentialing and skills verification infrastructure: CSPA is one early example; no broader ecosystem of portable, employer-recognized credentials outside of traditional degrees",
+    "Early childhood / pre-K digital learning: Dost Education is the only focused entry; large unmet demand globally, especially in emerging markets where early childhood development has outsized lifetime returns",
+    "Higher ed student mental health and academic retention systems: student mental health is a recognized crisis on campuses but no YC company addresses it directly"
+  ],
+  "market_synthesis": "The YC education portfolio clusters around two high-urgency, high-volume problems — individual career reinvention through tech upskilling (especially in India and LatAm) and exam-oriented K-12 supplemental learning in emerging markets — while leaving institutional and systemic gaps largely unaddressed, including trade education, special needs, teacher tools, and community college. Adult coding bootcamps dominate the corpus by sheer count but are also the most commoditized and financially fragile segment, evidenced by the high inactive and acquired rate among early cohorts. The most structurally durable positions belong to companies with deep institutional integration and switching costs (ClassDojo's 51M-user network, Clever's K-12 SSO infrastructure, Panorama's district data relationships, Coursedog's academic operations lock-in) or rare distribution advantages (GiveCampus with $7B in facilitated giving, Go1's content aggregation moat), suggesting that the next durable wave in EdTech will require regulatory alignment, proprietary longitudinal data, or institutional workflow lock-in rather than curriculum content alone."
+}

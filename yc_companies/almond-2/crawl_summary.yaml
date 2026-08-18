@@ -1,0 +1,58 @@
+slug: almond-2
+name: Almond
+website: https://almond.bot/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://almond.bot/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 5
+  - url: https://www.almond.bot/#demos
+    route: /
+    file: index.md
+    status: success
+    images_saved: 3
+  - url: https://docs.almond.bot/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.almond.bot/axol
+    route: /axol
+    file: axol.md
+    status: success
+    images_saved: 0
+  - url: https://www.almond.bot/axol-cart
+    route: /axol-cart
+    file: axol-cart.md
+    status: success
+    images_saved: 0
+  - url: https://www.almond.bot/axol-mount
+    route: /axol-mount
+    file: axol-mount.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.almond.bot/yc.svg?dpl=dpl_AXzXa9o8vUC4n3DGGhecBLJgvmVm
+    file: 01_yc.svg
+  - url: https://www.almond.bot/yc.svg?dpl=dpl_AXzXa9o8vUC4n3DGGhecBLJgvmVm
+    file: 02_yc.svg
+  - url: https://www.almond.bot/sf.svg?dpl=dpl_AXzXa9o8vUC4n3DGGhecBLJgvmVm
+    file: 03_sf.svg
+  - url: https://www.almond.bot/ca.svg?dpl=dpl_AXzXa9o8vUC4n3DGGhecBLJgvmVm
+    file: 04_ca.svg
+  - url: https://www.almond.bot/us.svg?dpl=dpl_AXzXa9o8vUC4n3DGGhecBLJgvmVm
+    file: 05_us.svg
+  - url: https://www.almond.bot/yc.svg?dpl=dpl_AXzXa9o8vUC4n3DGGhecBLJgvmVm
+    file: 06_yc.svg
+  - url: https://www.almond.bot/yc.svg?dpl=dpl_AXzXa9o8vUC4n3DGGhecBLJgvmVm
+    file: 07_yc.svg
+  - url: https://www.almond.bot/sf.svg?dpl=dpl_AXzXa9o8vUC4n3DGGhecBLJgvmVm
+    file: 08_sf.svg

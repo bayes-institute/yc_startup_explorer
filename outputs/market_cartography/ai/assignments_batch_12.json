@@ -1,0 +1,722 @@
+[
+  {
+    "slug": "hemut",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Logistics, Supply Chain & Fleet",
+    "confidence": 0.88,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Hemut builds AI-powered operating system specifically for trucking companies, automating back-office operations with features tailored to freight/fleet workflows. The trucking-specific focus and industry distribution channel places it firmly in logistics vertical intelligence."
+  },
+  {
+    "slug": "henry",
+    "l1": "Vertical Intelligence",
+    "l2": "Education & Training",
+    "l3": "Workforce & Skills Training",
+    "confidence": 0.75,
+    "adjacent": "Horizontal Work > Business Operations > HR, Recruiting & Workforce",
+    "rationale": "Henry trains AI engineers and connects them with companies, combining skills training with talent placement for AI/ML roles. The employer-focused upskilling and AI-specific certification pipeline fits Workforce & Skills Training, though the recruiting matchmaking element creates overlap with HR."
+  },
+  {
+    "slug": "henry-2",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Real Estate, Architecture & Property",
+    "confidence": 0.87,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Meetings, Documents & Collaboration",
+    "rationale": "Henry-2 automates deal decks for commercial real estate brokers, integrating brokerage internal data to produce transaction materials specific to CRE workflows and distribution. The industry-specific data requirements and buyer persona (CRE brokers) anchor it firmly in Built World > Real Estate."
+  },
+  {
+    "slug": "heptabase",
+    "l1": "Personal AI",
+    "l2": "Learn & Advance",
+    "l3": "Learning, Tutoring & Career",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Search, Research & Analytics",
+    "rationale": "Heptabase is an intelligent visual knowledge base designed for students, researchers, and lifelong learners — individual users managing their personal learning and knowledge, not enterprise teams. The consumer/prosumer positioning around personal learning places it in Personal AI, though researchers using it professionally create some overlap with Horizontal Work."
+  },
+  {
+    "slug": "hera-video",
+    "l1": "Personal AI",
+    "l2": "Create & Produce",
+    "l3": "Personal Creation & Productivity",
+    "confidence": 0.70,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Content, Design & Media Production",
+    "rationale": "Hera is an AI motion designer turning 5-hour projects into 5-minute tasks, with the example use case of a YouTuber making infographics. The creator-economy framing and individual-use positioning favor Personal AI, though professional content teams would also benefit."
+  },
+  {
+    "slug": "herdr",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.92,
+    "adjacent": "Enabling AI > Build & Orchestrate > Browser & Computer-Use Infrastructure",
+    "rationale": "Herdr builds an open agent runtime for developers running fleets of coding agents across laptops and servers for hours or days. This is foundational infrastructure for multi-agent orchestration sold directly to AI builders."
+  },
+  {
+    "slug": "heron-data",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.76,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Heron Data automates document-heavy workflows (emails, attachments) with a primary focus on financial services. Despite the tagline saying 'and beyond,' the core go-to-market and use cases are anchored in financial document processing, placing it in Financial Services vertical."
+  },
+  {
+    "slug": "heroui",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.90,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "HeroUI is a UI framework providing components and tooling for AI agents and developers to build production-ready web interfaces. The direct customer is a developer/AI builder building AI applications, placing it squarely in the Build & Orchestrate enabling layer."
+  },
+  {
+    "slug": "hessian",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Enterprise Agents & AI Coworkers",
+    "confidence": 0.80,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Hessian is a platform for automating business operations with AI agents, forward-deployed on-site to map and automate workflows across functions. The multi-function autonomous agent positioning for enterprise business operations fits Enterprise Agents & AI Coworkers."
+  },
+  {
+    "slug": "hestus-inc",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Manufacturing, Quality & Maintenance",
+    "confidence": 0.68,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Hestus builds AI-powered CAD software specifically for hardware engineers, accelerating physical product development. The hardware engineering workflow and mechanical design domain align with the Industrial & Natural World vertical, though CAD has some horizontal tooling characteristics."
+  },
+  {
+    "slug": "hey-revia",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.88,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "Hey Revia automates complex phone calls for healthcare providers including scheduling, prior authorization, and other phone-based administrative workflows. The healthcare-specific focus on intake and access operations places it in Administration, RCM & Patient Access."
+  },
+  {
+    "slug": "hey-telo",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Restaurants, Hospitality & Travel",
+    "confidence": 0.52,
+    "adjacent": "Horizontal Work > Revenue > Customer Support & Success",
+    "rationale": "Hey Telo provides voice AI specifically for home services businesses (HVAC, plumbing, etc.), a niche vertical customer operations use case. Home services don't map perfectly to any taxonomy bucket; Restaurants, Hospitality & Travel is the closest available in Movement & Commerce for field-service businesses, though Customer Support is a plausible horizontal alternative."
+  },
+  {
+    "slug": "heyclicky",
+    "l1": "Personal AI",
+    "l2": "Assist & Discover",
+    "l3": "Personal Assistants & Search",
+    "confidence": 0.78,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "HeyClicky is a cursor-adjacent AI interface that sees everything the user sees on-screen and allows voice queries and agent spawning as a personal overlay tool. The individual consumer/prosumer utility positioning fits Personal AI assistants, though the agent-spawning capability creates proximity to Enabling AI."
+  },
+  {
+    "slug": "heysol",
+    "l1": "Personal AI",
+    "l2": "Assist & Discover",
+    "l3": "Personal Assistants & Search",
+    "confidence": 0.85,
+    "adjacent": "Personal AI > Manage Life > Personal Finance, Shopping & Home",
+    "rationale": "CORE (heysol) is an AI personal butler that learns who you are, connects to your apps, and proactively executes tasks before you ask. This is squarely a consumer-facing general-purpose personal assistant product."
+  },
+  {
+    "slug": "hightouch",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.83,
+    "adjacent": "Enabling AI > Data & Context > Data Pipelines & Transformation",
+    "rationale": "Hightouch is a Composable CDP and AI Decisioning platform that enables marketing teams to activate data warehouse data for personalization and campaign management. The primary buyer and value proposition is marketing activation, placing it in Marketing, Advertising & Growth despite having a data infrastructure component."
+  },
+  {
+    "slug": "hillclimb",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Acquisition & Labeling",
+    "confidence": 0.80,
+    "adjacent": "Enabling AI > Models & Training > Training, Fine-tuning & Optimization",
+    "rationale": "Hillclimb works with frontier AI labs to provide training data that teaches agents to become AI research scientists. The primary product is training data for AI labs, placing it in the Data Acquisition & Labeling enabling layer."
+  },
+  {
+    "slug": "hiloop",
+    "l1": "Enabling AI",
+    "l2": "Models & Training",
+    "l3": "Training, Fine-tuning & Optimization",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Data & Context > Data Acquisition & Labeling",
+    "rationale": "Hiloop provides infrastructure for recursive self-improvement, helping teams train agents for tasks where general models are insufficient by accepting a task and iteratively improving agent performance. This is agent training and optimization tooling for AI builders."
+  },
+  {
+    "slug": "hindsight",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.87,
+    "adjacent": "Horizontal Work > Revenue > Marketing, Advertising & Growth",
+    "rationale": "Hindsight is a deal intelligence and sales coaching platform that analyzes win/loss reasons to help sales teams win more. The core value — understanding deal outcomes and coaching reps — is a well-defined sales function tool."
+  },
+  {
+    "slug": "hippo-scribe",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Clinical Care, Diagnostics & Documentation",
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Hippo Scribe provides AI-assisted clinical documentation specifically for physical therapists, occupational therapists, and speech-language pathologists, addressing burnout from documentation burden. This is a clear fit for the ambient note / EHR documentation segment within Clinical Care."
+  },
+  {
+    "slug": "hirebolt",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "HR, Recruiting & Workforce",
+    "confidence": 0.82,
+    "adjacent": "Enabling AI > Deploy & Control > Evaluation, Observability & FinOps",
+    "rationale": "Hirebolt provides access to a global network of verified engineers with AI-augmented teams and expert AI evaluators, functioning as an AI-powered engineering talent marketplace. The talent acquisition and workforce access model fits HR & Recruiting, despite the AI evaluation component."
+  },
+  {
+    "slug": "hiro",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Testing, Quality & App Security",
+    "confidence": 0.62,
+    "adjacent": "Enabling AI > Deploy & Control > AI Security, Safety & Governance",
+    "rationale": "Hiro builds agents that handle security work — with no additional description, the most probable interpretation is cybersecurity/application security automation for enterprise engineering teams. The security agent framing could also fit Enabling AI's AI Security layer."
+  },
+  {
+    "slug": "histowiz",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Labs, Trials & Biomanufacturing",
+    "confidence": 0.85,
+    "adjacent": "Vertical Intelligence > Life Sciences > Drug Discovery & Biological R&D",
+    "rationale": "HistoWiz accelerates histopathology for cancer research, providing fast global pathology-based research services. The focus on laboratory pathology services for life-science research organizations aligns with Labs & Biomanufacturing operations."
+  },
+  {
+    "slug": "hoai",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Real Estate, Architecture & Property",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Revenue > Customer Support & Success",
+    "rationale": "HOAi (acquired by Vantaca) is an AI agent for community association management, automating HOA operations and resident communications. Community association management is a property management vertical, squarely in Real Estate & Property."
+  },
+  {
+    "slug": "homeroom",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Real Estate, Architecture & Property",
+    "confidence": 0.72,
+    "adjacent": null,
+    "rationale": "Homeroom rents investment properties by the room to provide affordable housing and higher landlord returns, combining property sourcing, management, and tenant matching. Despite limited AI description, its inclusion in the AI corpus reflects its tech-enabled real estate operations model."
+  },
+  {
+    "slug": "homli",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Real Estate, Architecture & Property",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "HOMLI is building the first fully autonomous real estate broker enabling homeowners to sell without agents. The autonomous AI broker targeting the property transaction workflow is a direct fit for Real Estate, Architecture & Property."
+  },
+  {
+    "slug": "hoplite",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "DevOps, SRE & IT Operations",
+    "confidence": 0.60,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Hoplite offers effortless deployment of cloud software factories with no further description available. The cloud deployment/factory framing suggests DevOps or software engineering infrastructure, with limited information limiting confidence."
+  },
+  {
+    "slug": "housewarming",
+    "l1": "Personal AI",
+    "l2": "Relate & Belong",
+    "l3": "Social, Companionship & Communication",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Housewarming is explicitly social media and AI designed to bring people closer to friends, not replace them — a consumer social product for casual moment-sharing among personal connections. This is a direct fit for Social, Companionship & Communication."
+  },
+  {
+    "slug": "hub",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Acquisition & Labeling",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Data & Context > Synthetic & Multimodal Data",
+    "rationale": "Hub is a multimodal lab providing real-world data to frontier AI labs and robotics companies. The direct customer is AI labs and robotics firms acquiring training data, placing it in Data Acquisition & Labeling; the multimodal nature creates proximity to Synthetic & Multimodal Data."
+  },
+  {
+    "slug": "hud",
+    "l1": "Enabling AI",
+    "l2": "Models & Training",
+    "l3": "Training, Fine-tuning & Optimization",
+    "confidence": 0.80,
+    "adjacent": "Enabling AI > Deploy & Control > Evaluation, Observability & FinOps",
+    "rationale": "HUD builds high-quality post-training datasets and RL environments that teach AI models to code at expert levels, used by 50+ businesses. The core product — RL training environments and post-training datasets — is model training infrastructure, though the eval/environment angle creates adjacency with Evaluation & Observability."
+  },
+  {
+    "slug": "hudson-labs",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.88,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Search, Research & Analytics",
+    "rationale": "Hudson Labs builds finance-specific AI trained on complex financial language for equity research. The domain-trained model for buy-side investment research is a vertical intelligence product for financial services professionals."
+  },
+  {
+    "slug": "humaans",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "HR, Recruiting & Workforce",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Humaans is an AI-powered HRIS (Human Resources Information System) for globally distributed organizations, managing people data and HR processes. This is a clear horizontal HR operations tool."
+  },
+  {
+    "slug": "human-archive",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Acquisition & Labeling",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Data & Context > Synthetic & Multimodal Data",
+    "rationale": "Human Archive builds data infrastructure for physical AI — designing hardware, deploying cameras, and collecting real-world multimodal data for frontier AI and robotics labs. The primary product is real-world data acquisition infrastructure for AI builders."
+  },
+  {
+    "slug": "human-behavior",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Search, Research & Analytics",
+    "rationale": "Human Behavior uses vision models to analyze all user web sessions so product and growth teams understand exactly how users use their product. The primary use case is product analytics and user experience insight for growth, straddling Marketing/Growth and Research & Analytics."
+  },
+  {
+    "slug": "humance",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Construction & Field Operations",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Humance builds AI-powered project management specifically for complex construction projects, where work is highly coordinated across many trades and stakeholders. Construction project management is a direct fit for Construction & Field Operations."
+  },
+  {
+    "slug": "humand",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "HR, Recruiting & Workforce",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Meetings, Documents & Collaboration",
+    "rationale": "Humand is an all-in-one app digitizing internal communication, culture, and HR processes for companies. While it has communication features, the core HR and people-operations focus places it in HR, Recruiting & Workforce."
+  },
+  {
+    "slug": "humanlayer",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.82,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "HumanLayer is an IDE and collaborative cloud platform that helps software engineers work 2-3x faster with AI coding agents while maintaining code quality. The core value is software development acceleration with AI, fitting Coding, Build & Documentation."
+  },
+  {
+    "slug": "humanloop",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "Humanloop is explicitly the LLM evals platform for enterprises, used by teams to ship reliable AI products through evaluation pipelines. This is a canonical fit for Evaluation, Observability & FinOps — the primary product is LLM quality evaluation infrastructure."
+  },
+  {
+    "slug": "humoniq",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Restaurants, Hospitality & Travel",
+    "confidence": 0.62,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Logistics, Supply Chain & Fleet",
+    "rationale": "Humoniq is an AI-native BPO for travel & transport industries, automating $20B of customer support outsourcing. The travel component anchors it in Restaurants, Hospitality & Travel, while the transport element creates adjacency with Logistics & Fleet; the dual-industry focus limits confidence."
+  },
+  {
+    "slug": "humwork",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.78,
+    "adjacent": "Enabling AI > Data & Context > Data Acquisition & Labeling",
+    "rationale": "Humwork lets AI agents access human experts in real-time when the agent hits a wall, functioning as a human-in-the-loop infrastructure layer for agentic systems. This is orchestration infrastructure for AI agents, sold to developers building agent pipelines."
+  },
+  {
+    "slug": "huscarl",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Insurance Distribution & Operations",
+    "confidence": 0.87,
+    "adjacent": "Vertical Intelligence > Financial Services & Insurance > Banking, Lending, Payments & Investing",
+    "rationale": "Huscarl builds an autonomous AI actuary enabling self-insurance for corporations — a specialized insurance and actuarial product for risk management. The actuarial and self-insurance domain is squarely within Insurance Distribution & Operations."
+  },
+  {
+    "slug": "hybrd",
+    "l1": "Personal AI",
+    "l2": "Health & Wellbeing",
+    "l3": "Personal Health, Fitness & Wellness",
+    "confidence": 0.88,
+    "adjacent": "Vertical Intelligence > Education & Training > Workforce & Skills Training",
+    "rationale": "HYBRD provides AI coaching agents for athletes (runners, cyclists, triathletes), making world-class coaching universally available through health data integration. The consumer athlete coaching market is a clear Personal AI Health & Wellbeing use case."
+  },
+  {
+    "slug": "hypahub",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Drug Discovery & Biological R&D",
+    "confidence": 0.82,
+    "adjacent": "Vertical Intelligence > Life Sciences > Labs, Trials & Biomanufacturing",
+    "rationale": "HypaHub is a HIPAA-compliant bioinformatics and AI platform for pharma, biotech, and life science research. The bioinformatics and biological data analysis focus primarily serves drug discovery and R&D workflows, though lab operations creates some adjacency with Labs & Biomanufacturing."
+  },
+  {
+    "slug": "hyper-4",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Enterprise Agents & AI Coworkers",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Data & Context > Retrieval, Memory & Knowledge",
+    "rationale": "Hyper is a shared company brain that ingests all internal information flows, maintains a self-updating knowledge graph, and powers AI employees across enterprise functions. The multi-function AI coworker platform built on enterprise knowledge is a strong fit for Enterprise Agents & AI Coworkers."
+  },
+  {
+    "slug": "hyper-online",
+    "l1": "Vertical Intelligence",
+    "l2": "Media & Entertainment",
+    "l3": "Media, Creator & Entertainment Operations",
+    "confidence": 0.78,
+    "adjacent": "Personal AI > Relate & Belong > Social, Companionship & Communication",
+    "rationale": "Hyper is a social avatar platform targeting VTubers (virtual YouTubers), building the largest avatar platform in the world for creator streaming. The creator economy and virtual content production focus places it in Media, Creator & Entertainment Operations, though the social interaction element creates overlap with Personal AI."
+  },
+  {
+    "slug": "hyperbound",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.80,
+    "adjacent": "Horizontal Work > Revenue > Marketing, Advertising & Growth",
+    "rationale": "Hyperbound is an enterprise Revenue Activation Platform focused on turning sales insights into actions — a deal intelligence and sales enablement product. The enterprise sales workflow acceleration positioning fits Sales & Prospecting."
+  },
+  {
+    "slug": "hyperbrowser",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Browser & Computer-Use Infrastructure",
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Hyperbrowser.ai is explicitly internet infrastructure for AI agents providing instant scalable browser infrastructure with built-in capabilities. This is a canonical fit for Browser & Computer-Use Infrastructure sold to developers building web-navigating agents."
+  },
+  {
+    "slug": "hypercubic",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "DevOps, SRE & IT Operations",
+    "confidence": 0.80,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Hypercubic is an AI-native platform for mainframe operations and modernization, helping enterprises understand and manage legacy mainframe systems. Mainframe operations and modernization is IT operations infrastructure, fitting DevOps, SRE & IT Operations."
+  },
+  {
+    "slug": "hyperglue",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Search, Research & Analytics",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Revenue > Marketing, Advertising & Growth",
+    "rationale": "Hyperglue provides business intelligence on text — helping teams synthesize the overwhelming volume of text generated across their organization and market. Text-based business intelligence and synthesis is a clear fit for Search, Research & Analytics."
+  },
+  {
+    "slug": "hypermile",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Logistics, Supply Chain & Fleet",
+    "confidence": 0.87,
+    "adjacent": "Embodied AI > Autonomous Mobility > Vehicles, Drones & Navigation",
+    "rationale": "Hypermile develops an AI driver co-pilot for trucking to improve efficiency, sustainability, and safety. The fleet-focused driver assistance software targeting trucking operations fits Logistics, Supply Chain & Fleet; the physical hardware co-pilot component creates adjacency with Autonomous Mobility."
+  },
+  {
+    "slug": "hyperprobe",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "DevOps, SRE & IT Operations",
+    "confidence": 0.83,
+    "adjacent": "Enabling AI > Deploy & Control > Evaluation, Observability & FinOps",
+    "rationale": "Hyperprobe lets AI coding agents fix production issues — extending AI from code generation into production debugging, incident response, and operational reliability. The production operations and debugging focus fits DevOps, SRE & IT Operations."
+  },
+  {
+    "slug": "hyperspell",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "General Workflow & Back Office",
+    "confidence": 0.68,
+    "adjacent": "Enabling AI > Data & Context > Retrieval, Memory & Knowledge",
+    "rationale": "Hyperspell is a 'Company Brain' providing AI agents with company context — plugging into internal information to ground AI agents in organizational knowledge. The positioning is between enabling infrastructure (knowledge retrieval for agents) and horizontal enterprise knowledge management; the enterprise productivity framing edges it toward General Workflow."
+  },
+  {
+    "slug": "hypnos",
+    "l1": "Personal AI",
+    "l2": "Health & Wellbeing",
+    "l3": "Personal Health, Fitness & Wellness",
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "Hypnos is an AI-powered sleep coach and digital sleep journal that helps individuals understand how habits impact sleep. This is a direct consumer health and wellness application for individual users."
+  },
+  {
+    "slug": "hypotenuse-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Retail & E-commerce Operations",
+    "confidence": 0.88,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Content, Design & Media Production",
+    "rationale": "Hypotenuse AI is an AI-native platform for managing, creating, and optimizing ecommerce product data and content for enterprise ecommerce companies. The deep integration with product catalog, merchandising, and ecommerce operations workflows places it in Retail & E-commerce Operations."
+  },
+  {
+    "slug": "hyrex",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.82,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Hyrex is a task orchestration framework using PostgreSQL as a durable task queue, designed for defining and running background tasks — foundational infrastructure for reliable agent and async task execution in AI applications."
+  },
+  {
+    "slug": "ideate-xyz",
+    "l1": "Personal AI",
+    "l2": "Create & Produce",
+    "l3": "Personal Creation & Productivity",
+    "confidence": 0.75,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Content, Design & Media Production",
+    "rationale": "Ideate.xyz is an AI-powered 3D art suite on the web for generating, painting, and refining 3D art concepts. The creative tool for individual designers and artists taking ideas to product fits Personal Creation & Productivity, though professional designers using it for commercial work create adjacency with Horizontal Work."
+  },
+  {
+    "slug": "idemeum",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Testing, Quality & App Security",
+    "confidence": 0.80,
+    "adjacent": "Enabling AI > Deploy & Control > AI Security, Safety & Governance",
+    "rationale": "Idemeum provides AI-powered Application Control — AI agents analyzing every application execution on Windows and macOS to enforce allowlisting policies. This is an enterprise endpoint security and application control product for IT/security teams."
+  },
+  {
+    "slug": "idler",
+    "l1": "Enabling AI",
+    "l2": "Models & Training",
+    "l3": "Training, Fine-tuning & Optimization",
+    "confidence": 0.88,
+    "adjacent": "Enabling AI > Data & Context > Data Acquisition & Labeling",
+    "rationale": "Idler builds reinforcement learning environments and training tasks that teach AI models to code at expert human levels. The RL environment construction and training data creation for coding agents is model training infrastructure for AI builders."
+  },
+  {
+    "slug": "ilabservice",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Labs, Trials & Biomanufacturing",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "iLabService builds real-time LabOps infrastructure for regulated laboratories in pharma, biotech, CRO/CDMO — monitoring, workflow, and evidence systems. The regulated lab operations focus for life science organizations is a direct fit for Labs, Trials & Biomanufacturing."
+  },
+  {
+    "slug": "iliad",
+    "l1": "Vertical Intelligence",
+    "l2": "Media & Entertainment",
+    "l3": "Gaming & Sports Industry Tools",
+    "confidence": 0.72,
+    "adjacent": "Personal AI > Create & Produce > Personal Creation & Productivity",
+    "rationale": "Iliad creates a procedural material engine and editor for adjustable 3D materials with AI agents, running in the browser for easy readability and editing. Procedural materials are primarily used in game development and VFX/3D animation production, placing it in Gaming & Sports Industry Tools."
+  },
+  {
+    "slug": "illume-labs",
+    "l1": "Personal AI",
+    "l2": "Health & Wellbeing",
+    "l3": "Personal Health, Fitness & Wellness",
+    "confidence": 0.88,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Administration, RCM & Patient Access",
+    "rationale": "Illume is a 24/7 AI personal health and longevity companion that connects wearables, blood panels, and genomic data for individual consumers. The consumer-facing personal health optimization product fits Personal Health, Fitness & Wellness."
+  },
+  {
+    "slug": "imagine-ai",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Revenue > Marketing, Advertising & Growth",
+    "rationale": "Imagine AI reverse-engineers modern B2B growth starting with LinkedIn, building research and software for B2B customer acquisition. The LinkedIn-based outbound/prospecting and growth hacking focus places it in Sales & Prospecting, with adjacency to Marketing & Growth."
+  },
+  {
+    "slug": "impact-drones",
+    "l1": "Embodied AI",
+    "l2": "Defense & Space Autonomy",
+    "l3": "Defense, Aerospace & Space Systems",
+    "confidence": 0.85,
+    "adjacent": "Embodied AI > Autonomous Mobility > Vehicles, Drones & Navigation",
+    "rationale": "IMPACT builds autonomous interceptor drones for air defense of civilian infrastructure (data centers, power plants), shipping as sealed hardware boxes for site protection. The physical autonomous hardware for defense/security missions fits Defense, Aerospace & Space Systems."
+  },
+  {
+    "slug": "imperfect",
+    "l1": "Personal AI",
+    "l2": "Health & Wellbeing",
+    "l3": "Personal Health, Fitness & Wellness",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Imperfect is an adaptive training coach for runners, cyclists, and triathletes that adapts training plans to individual goals and performance. This is a direct consumer fitness coaching application."
+  },
+  {
+    "slug": "impossible-metals",
+    "l1": "Embodied AI",
+    "l2": "Industrial Autonomy",
+    "l3": "Industrial, Warehouse & Field Robots",
+    "confidence": 0.85,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Energy, Climate & Utilities",
+    "rationale": "Impossible Metals builds underwater robotic vehicles that collect battery metals from the seabed without harming ecosystems. The physical autonomous robots performing industrial resource extraction in the field align with Industrial, Warehouse & Field Robots."
+  },
+  {
+    "slug": "imprezia",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.80,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Imprezia is the world's first AI Ad Network — advertising infrastructure designed specifically for AI apps providing contextual brand integrations. The advertising monetization infrastructure for apps fits Marketing, Advertising & Growth, though its infrastructure-for-builders aspect creates adjacency with Enabling AI."
+  },
+  {
+    "slug": "inari",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Search, Research & Analytics",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Inari is a junior AI product manager that surfaces actionable insights and product opportunities from customer feedback, CRM, and backlog. The core function — synthesizing signals into product intelligence — is research and analytics for product teams, fitting Search, Research & Analytics."
+  },
+  {
+    "slug": "inbuild",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Construction & Field Operations",
+    "confidence": 0.90,
+    "adjacent": "Horizontal Work > Business Operations > Finance, Accounting & Procurement",
+    "rationale": "inBuild automates the thousands of construction invoices home builders receive per project, boosting revenue through construction finance workflow automation. The construction-specific financial operations and invoice management is squarely in Construction & Field Operations."
+  },
+  {
+    "slug": "inconvo",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.82,
+    "adjacent": "Enabling AI > Data & Context > Retrieval, Memory & Knowledge",
+    "rationale": "Inconvo is an open-source platform for building data agents on production data with safe queries and permissions, enabling developers to build chat-with-data agents for customer-facing applications. This is a developer-facing platform for building AI-powered applications."
+  },
+  {
+    "slug": "indexical",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Pipelines & Transformation",
+    "confidence": 0.68,
+    "adjacent": "Enabling AI > Data & Context > Retrieval, Memory & Knowledge",
+    "rationale": "Indexical is described as an AI-powered data extraction engine with no further description. Data extraction is a core ETL and data pipeline function for AI workloads, suggesting Data Pipelines & Transformation; limited information reduces confidence."
+  },
+  {
+    "slug": "induction-labs",
+    "l1": "Enabling AI",
+    "l2": "Models & Training",
+    "l3": "Foundation & Domain Models",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Models & Training > AI Research & Reasoning Systems",
+    "rationale": "Induction Labs is scaling foundation models that are intellectually curious and capable of general intelligence, explicitly building frontier foundational models. The core commercial product is a curiosity-driven foundation model, fitting Foundation & Domain Models with adjacency to AI Research & Reasoning."
+  },
+  {
+    "slug": "industrial-next",
+    "l1": "Embodied AI",
+    "l2": "Industrial Autonomy",
+    "l3": "Industrial, Warehouse & Field Robots",
+    "confidence": 0.80,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Manufacturing, Quality & Maintenance",
+    "rationale": "Industrial Next brings Tesla's autonomous manufacturing technology to other automakers and producers, founded by Tesla's core autonomous manufacturing team. The physical autonomous factory systems and robotic manufacturing automation have an embodied AI character, though the platform-software angle creates adjacency with Vertical Intelligence > Manufacturing."
+  },
+  {
+    "slug": "infeedo-ai",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "HR, Recruiting & Workforce",
+    "confidence": 0.88,
+    "adjacent": "Horizontal Work > Revenue > Customer Support & Success",
+    "rationale": "Infeedo AI engages employees, predicts attrition, and automates HR/IT support — Asia's leading employee experience platform for large organizations. The employee engagement, attrition prediction, and HR automation functions clearly fit HR, Recruiting & Workforce."
+  },
+  {
+    "slug": "infera",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Labs, Trials & Biomanufacturing",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Infera enables natural language control of lab instruments — describing an experiment in plain English converts it into a validated, instrument-ready run across equipment. This AI-driven lab automation and instrument orchestration is a direct fit for Labs, Trials & Biomanufacturing."
+  },
+  {
+    "slug": "inferedge",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "InferEdge builds agentic AI for buy-side firms running autonomously across research, portfolio management, and other investment workflows. The buy-side investment operations focus with deep financial domain knowledge is a strong fit for Banking, Lending, Payments & Investing."
+  },
+  {
+    "slug": "infranew",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "DevOps, SRE & IT Operations",
+    "confidence": 0.87,
+    "adjacent": "Enabling AI > Deploy & Control > Inference, Serving & MLOps",
+    "rationale": "Infranew is an AI agent that helps teams save money and ship faster on AWS, GCP, and Azure — cloud infrastructure optimization and cost management for engineering teams. This is a DevOps/cloud operations tool for general software teams."
+  },
+  {
+    "slug": "inkbox",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Inkbox provides the identity and communication layer for AI agents — giving agents their own email, phone, iMessage, and internet addresses to interact with the outside world. This is foundational agent runtime infrastructure enabling agents to communicate through real-world channels."
+  },
+  {
+    "slug": "inkeep",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Revenue > Customer Support & Success",
+    "rationale": "Inkeep is an agent platform for both developers and non-developers to build Agent-powered assistants and automations in code or no-code. The developer-and-no-code builder positioning for creating AI agent applications fits AI App Builders & APIs."
+  },
+  {
+    "slug": "inlet-2",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Legal, Compliance & Risk",
+    "confidence": 0.85,
+    "adjacent": "Vertical Intelligence > Financial Services & Insurance > Banking, Lending, Payments & Investing",
+    "rationale": "Inlet-2 provides AI timekeeping for legal professionals at small- and medium-sized law firms, automating matter time tracking for attorneys. Legal timekeeping and billing automation is a legal operations workflow tool, fitting Legal, Compliance & Risk."
+  },
+  {
+    "slug": "innate",
+    "l1": "Embodied AI",
+    "l2": "Consumer Robotics",
+    "l3": "Home & Consumer Robots",
+    "confidence": 0.90,
+    "adjacent": "Embodied AI > Robotics Platforms > General Robotics & Enabling Hardware",
+    "rationale": "Innate makes personal AI robots — general-purpose physical machines that anyone can teach with code, language, and demonstration for personal use. This is a direct consumer robotics product targeting home and personal use cases."
+  },
+  {
+    "slug": "inpharmd",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Clinical Care, Diagnostics & Documentation",
+    "confidence": 0.88,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Administration, RCM & Patient Access",
+    "rationale": "InPharmD provides curated, evidence-based answers to clinical questions from doctors, replacing clinical pharmacist consultations in hospitals. The clinical decision support and pharmacist knowledge delivery function fits Clinical Care, Diagnostics & Documentation."
+  }
+]

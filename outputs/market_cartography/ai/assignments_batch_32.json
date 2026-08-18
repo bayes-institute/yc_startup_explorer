@@ -1,0 +1,389 @@
+[
+  {
+    "slug": "wondercraft",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Content, Design & Media Production",
+    "confidence": 0.70,
+    "adjacent": "Personal AI > Create & Produce > Personal Creation & Productivity",
+    "rationale": "Wondercraft's vibe creation platform lets users produce video through natural conversation, primarily targeting content teams and marketers for professional output. The professional use case (business content production) outweighs the consumer overlap."
+  },
+  {
+    "slug": "wondering",
+    "l1": "Personal AI",
+    "l2": "Learn & Advance",
+    "l3": "Learning, Tutoring & Career",
+    "confidence": 0.88,
+    "adjacent": "Vertical Intelligence > Education & Training > Institutional Learning & Teaching",
+    "rationale": "Positioned as 'Duolingo for learning anything,' Wondering is a consumer-facing adaptive learning application marketed to individual learners rather than institutions or employers."
+  },
+  {
+    "slug": "wordware",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Business Operations > Enterprise Agents & AI Coworkers",
+    "rationale": "Wordware sells a platform for building reliable AI agents, targeting developers and AI product teams rather than end-business users. Its value proposition is enabling reliable agent construction."
+  },
+  {
+    "slug": "workflow86",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "General Workflow & Back Office",
+    "confidence": 0.72,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Agentic workflows for complex, long-running business operations target operations leaders and business process owners rather than AI engineers, making this a horizontal workflow automation product."
+  },
+  {
+    "slug": "woz",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Software Engineering & IT > Coding, Build & Documentation",
+    "rationale": "A Claude Code plugin that reduces token consumption and cost by 50% is squarely AI FinOps tooling for developers managing LLM spend in production."
+  },
+  {
+    "slug": "writesonic",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Content, Design & Media Production",
+    "rationale": "Tracking and boosting brand visibility in AI search (GEO/SEO optimization) is a marketing and growth function sold to brand and marketing teams across industries."
+  },
+  {
+    "slug": "x1",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.80,
+    "adjacent": "Personal AI > Create & Produce > Personal Creation & Productivity",
+    "rationale": "An AI-powered no-code builder for creating and launching iPhone apps is a development platform enabling non-engineers to create AI-powered applications, firmly in the AI App Builders category."
+  },
+  {
+    "slug": "xeol",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Testing, Quality & App Security",
+    "confidence": 0.82,
+    "adjacent": "Enabling AI > Deploy & Control > AI Security, Safety & Governance",
+    "rationale": "Closing outdated dependency attack vectors is a software supply chain security tool targeting security and engineering teams; it addresses application security rather than AI-specific safety."
+  },
+  {
+    "slug": "yarn-2",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Content, Design & Media Production",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Revenue > Marketing, Advertising & Growth",
+    "rationale": "AI-powered sales and marketing video creation is professional content production tooling for business users; the cross-industry applicability for video assets fits the content production segment."
+  },
+  {
+    "slug": "yhat",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Inference, Serving & MLOps",
+    "confidence": 0.78,
+    "adjacent": "Enabling AI > Data & Context > Data Pipelines & Transformation",
+    "rationale": "End-to-end data science lifecycle management is an MLOps platform serving data scientists and ML engineers through the full model development and deployment pipeline."
+  },
+  {
+    "slug": "yondu",
+    "l1": "Embodied AI",
+    "l2": "Industrial Autonomy",
+    "l3": "Industrial, Warehouse & Field Robots",
+    "confidence": 0.92,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Logistics, Supply Chain & Fleet",
+    "rationale": "Physical robots that automate fulfillment operations in warehouses have hardware autonomy as the core value proposition, making this definitively Embodied AI industrial automation."
+  },
+  {
+    "slug": "yoneda-labs",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Materials & Scientific Engineering",
+    "confidence": 0.65,
+    "adjacent": "Vertical Intelligence > Life Sciences > Drug Discovery & Biological R&D",
+    "rationale": "AI optimization of chemical reaction parameters (temperature, concentration, catalyst) spans drug and materials manufacturing; the chemical process focus best maps to materials and scientific engineering, though the pharmaceutical angle creates adjacent classification in life sciences."
+  },
+  {
+    "slug": "youart",
+    "l1": "Vertical Intelligence",
+    "l2": "Media & Entertainment",
+    "l3": "Media, Creator & Entertainment Operations",
+    "confidence": 0.70,
+    "adjacent": "Personal AI > Create & Produce > Personal Creation & Productivity",
+    "rationale": "YouArt is a creator monetization and funding platform for AI-generated storytelling content; the marketplace and distribution layer for professional creators maps to media and entertainment operations rather than personal creation tools."
+  },
+  {
+    "slug": "youshift",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Business Operations > HR, Recruiting & Workforce",
+    "rationale": "Hospital workforce management requires deep integration with clinical scheduling, care team structures, and regulatory constraints specific to healthcare operations, making this clearly Vertical Intelligence in healthcare administration."
+  },
+  {
+    "slug": "yuma-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Retail & E-commerce Operations",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Revenue > Customer Support & Success",
+    "rationale": "Yuma AI's support agent is built specifically for ecommerce, integrating with ecommerce-specific order management, returns, and product data workflows that generic customer support tools lack."
+  },
+  {
+    "slug": "yummy-future",
+    "l1": "Embodied AI",
+    "l2": "Industrial Autonomy",
+    "l3": "Industrial, Warehouse & Field Robots",
+    "confidence": 0.82,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Restaurants, Hospitality & Travel",
+    "rationale": "Physical robotic workforces for food and beverage production require hardware manufacture and physical autonomy as the core product; the embodied AI classification captures this even though the end market is food service."
+  },
+  {
+    "slug": "zalos",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.84,
+    "adjacent": "Vertical Intelligence > Financial Services & Insurance > Banking, Lending, Payments & Investing",
+    "rationale": "Computer agents for reconciliation and other finance tasks within existing systems serve finance operations teams broadly across industries, fitting horizontal back-office finance automation."
+  },
+  {
+    "slug": "zaplar",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Restaurants, Hospitality & Travel",
+    "confidence": 0.90,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "An agentic hotel operating system is deeply embedded in hospitality-specific workflows — reservations, housekeeping, guest services — requiring specialist domain knowledge of hotel operations."
+  },
+  {
+    "slug": "zarna",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Search, Research & Analytics",
+    "rationale": "AI associates for private capital are built around deal sourcing, due diligence, and portfolio monitoring workflows that are highly specific to private equity and venture capital operations."
+  },
+  {
+    "slug": "zatanna",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.68,
+    "adjacent": "Enabling AI > Build & Orchestrate > Browser & Computer-Use Infrastructure",
+    "rationale": "Zatanna creates APIs for software without APIs by reverse-engineering web back-ends, enabling AI agents to access previously inaccessible systems; this is agent connectivity infrastructure, closely adjacent to computer-use automation."
+  },
+  {
+    "slug": "zavo",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Restaurants, Hospitality & Travel",
+    "confidence": 0.90,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "An AI operating system built specifically for restaurants addresses industry-specific workflows in ordering, kitchen operations, and staff management that require deep hospitality domain knowledge."
+  },
+  {
+    "slug": "zaz-os",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "A 'Lovable for internal products' platform is a no-code AI app builder targeting non-technical users who need to create internal tooling; the app-building infrastructure layer is the core product."
+  },
+  {
+    "slug": "zeit-ai",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Search, Research & Analytics",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Natural language interface for converting enterprise data into insights is a cross-industry business intelligence and analytics tool serving knowledge workers and decision-makers."
+  },
+  {
+    "slug": "zeitview",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Energy, Climate & Utilities",
+    "confidence": 0.85,
+    "adjacent": "Vertical Intelligence > Built World > Construction & Field Operations",
+    "rationale": "AI-powered inspection software specifically for renewable energy and sustainable infrastructure requires domain expertise in energy asset management, making this clearly an energy sector vertical product."
+  },
+  {
+    "slug": "zenbu-2",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.72,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "An extensible IDE for coding agents is a developer productivity tool in the software engineering space; it serves engineers building with AI coding assistants rather than being pure enabling infrastructure."
+  },
+  {
+    "slug": "zensors-inc",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.52,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Manufacturing, Quality & Maintenance",
+    "rationale": "AI for understanding and automating the physical world with AIOps tags suggests a platform or API layer for physical environment intelligence; insufficient description limits confidence significantly, and an industrial vertical application is equally plausible."
+  },
+  {
+    "slug": "zeon-systems",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Labs, Trials & Biomanufacturing",
+    "confidence": 0.68,
+    "adjacent": "Embodied AI > Industrial Autonomy > Industrial, Warehouse & Field Robots",
+    "rationale": "AI-powered robotics for scientific lab automation serves life science organizations as the primary buyer; the lab operations context and scientific buyer persona places it in Life Sciences over pure industrial robotics."
+  },
+  {
+    "slug": "zep-ai",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Retrieval, Memory & Knowledge",
+    "confidence": 0.90,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Zep AI solves the agent context problem — providing persistent memory and knowledge retrieval for AI agents — which is the defining use case of the Retrieval, Memory & Knowledge segment."
+  },
+  {
+    "slug": "zeroframe",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Browser & Computer-Use Infrastructure",
+    "confidence": 0.60,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Founders' background from MultiOn (browser automation for AI) strongly suggests computer-use infrastructure; the company is inactive with no public description, limiting confidence to plausible rather than confirmed."
+  },
+  {
+    "slug": "zeroheight",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.68,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "A design system layer for coding agents is developer tooling that helps AI coding agents maintain design consistency, serving software engineering teams in the development workflow."
+  },
+  {
+    "slug": "zeropath",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Testing, Quality & App Security",
+    "confidence": 0.88,
+    "adjacent": "Enabling AI > Deploy & Control > AI Security, Safety & Governance",
+    "rationale": "Automated detection and remediation of software vulnerabilities is a core application security tool targeting security and engineering teams; it addresses code-level security rather than AI system safety."
+  },
+  {
+    "slug": "zeta-surgical",
+    "l1": "Embodied AI",
+    "l2": "Medical & Care Robotics",
+    "l3": "Medical, Surgical & Care Robots",
+    "confidence": 0.92,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "Next-generation surgical navigation and robotics systems are physical hardware that physically assists in medical procedures, the definitive case for medical care robotics."
+  },
+  {
+    "slug": "zettascale",
+    "l1": "Enabling AI",
+    "l2": "Compute & Silicon",
+    "l3": "AI Accelerators & Semiconductors",
+    "confidence": 0.95,
+    "adjacent": "Enabling AI > Compute & Silicon > Cloud, GPU & Distributed Compute",
+    "rationale": "Energy-efficient chips purpose-built for AI is the clearest possible definition of AI accelerator and semiconductor hardware."
+  },
+  {
+    "slug": "zibra-labs",
+    "l1": "Enabling AI",
+    "l2": "Compute & Silicon",
+    "l3": "Cloud, GPU & Distributed Compute",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Deploy & Control > Inference, Serving & MLOps",
+    "rationale": "A distributed runtime for AI workloads at scale provides the computational infrastructure layer for running AI training and inference across distributed systems."
+  },
+  {
+    "slug": "zoa-research",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.65,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Search, Research & Analytics",
+    "rationale": "Powerful quantitative forecasting models are predominantly used by financial analysts and asset managers; the quantitative methodology strongly implies financial markets, though the product could serve other analytics buyers."
+  },
+  {
+    "slug": "zoko",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Customer Support & Success",
+    "confidence": 0.65,
+    "adjacent": "Horizontal Work > Revenue > Sales & Prospecting",
+    "rationale": "WhatsApp business platform enables customer-facing communication and commerce operations primarily for support and retention; the channel-specific (WhatsApp) positioning spans multiple revenue functions."
+  },
+  {
+    "slug": "zoltar-labs",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Customer Support & Success",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Search, Research & Analytics",
+    "rationale": "An AI-assisted CX tool built on company knowledge is a customer experience and support automation product serving customer success teams across industries."
+  },
+  {
+    "slug": "zolvo",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.87,
+    "adjacent": "Horizontal Work > Business Operations > Finance, Accounting & Procurement",
+    "rationale": "AI back-office automation specifically for commercial lenders targets credit operations, underwriting support, and loan servicing workflows that require deep lending domain knowledge."
+  },
+  {
+    "slug": "zomma",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Computer use agents designed specifically for finance back offices integrate with financial systems, compliance workflows, and regulated processes that require financial sector domain expertise."
+  },
+  {
+    "slug": "zorba",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Real Estate, Architecture & Property",
+    "confidence": 0.88,
+    "adjacent": "Horizontal Work > Revenue > Sales & Prospecting",
+    "rationale": "AI copilot for real estate sales teams powered by proprietary real estate data is a vertical product deeply tied to property transaction workflows, market data, and industry-specific sales motions."
+  },
+  {
+    "slug": "zudowork",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "General Workflow & Back Office",
+    "confidence": 0.62,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Retail & E-commerce Operations",
+    "rationale": "AI workers for warranty processing is a back-office automation task applicable across multiple industries (manufacturing, retail, insurance); without strong vertical specificity in public description, horizontal workflow automation is the best home."
+  },
+  {
+    "slug": "zumo-labs",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Synthetic & Multimodal Data",
+    "confidence": 0.92,
+    "adjacent": "Enabling AI > Data & Context > Data Acquisition & Labeling",
+    "rationale": "Generating synthetic data specifically for computer vision model training is the defining use case of the Synthetic & Multimodal Data segment."
+  },
+  {
+    "slug": "zuni",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Enterprise Agents & AI Coworkers",
+    "confidence": 0.70,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "AI agents for high-value professional work positioned as broad-purpose autonomous assistants across enterprise functions fits the Enterprise Agents & AI Coworkers segment, though the lack of detail limits confidence."
+  }
+]

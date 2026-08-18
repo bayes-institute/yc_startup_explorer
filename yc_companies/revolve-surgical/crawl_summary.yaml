@@ -1,0 +1,30 @@
+slug: revolve-surgical
+name: Revolve Surgical
+website: https://revolvesurgical.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 2
+pages_failed: 0
+images_downloaded: 4
+skipped: null
+error: null
+pages:
+  - url: https://revolvesurgical.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 2
+  - url: https://www.revolvesurgical.com/#
+    route: /
+    file: index.md
+    status: success
+    images_saved: 2
+images:
+  - url: https://cdn.prod.website-files.com/65b3c087a187154f99c5173c/65b3c3ca75dc87b36af13af5_Play%20Icon%20-%20White.svg
+    file: 01_65b3c3ca75dc87b36af13af5_Play_20Icon.svg
+  - url: https://cdn.prod.website-files.com/65b3c087a187154f99c5173c/663125efd563b3d01a00de1e_Vector%20184.svg
+    file: 02_663125efd563b3d01a00de1e_Vector_2018.svg
+  - url: https://cdn.prod.website-files.com/65b3c087a187154f99c5173c/65b3c3ca75dc87b36af13af5_Play%20Icon%20-%20White.svg
+    file: 03_65b3c3ca75dc87b36af13af5_Play_20Icon.svg
+  - url: https://cdn.prod.website-files.com/65b3c087a187154f99c5173c/663125efd563b3d01a00de1e_Vector%20184.svg
+    file: 04_663125efd563b3d01a00de1e_Vector_2018.svg

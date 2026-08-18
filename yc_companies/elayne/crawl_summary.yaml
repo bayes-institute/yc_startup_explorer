@@ -1,0 +1,63 @@
+slug: elayne
+name: Elayne
+website: https://www.elayne.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.elayne.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.elayne.com/resources/how-to-cancel-a-drivers-license-or-state-id-after-a-death
+    route: /resources/how-to-cancel-a-drivers-license-or-state-id-after-a-death
+    file: resources/how-to-cancel-a-drivers-license-or-state-id-after-a-death.md
+    status: success
+    images_saved: 8
+  - url: https://www.elayne.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.elayne.com/resources/how-much-is-a-funeral-plot-understanding-burial-plot-costs-and-options
+    route: /resources/how-much-is-a-funeral-plot-understanding-burial-plot-costs-and-options
+    file: resources/how-much-is-a-funeral-plot-understanding-burial-plot-costs-and-options.md
+    status: success
+    images_saved: 0
+  - url: https://www.elayne.com/resources/what-to-say-when-someone-dies-how-to-offer-comfort-with-words-and-actions
+    route: /resources/what-to-say-when-someone-dies-how-to-offer-comfort-with-words-and-actions
+    file: resources/what-to-say-when-someone-dies-how-to-offer-comfort-with-words-and-actions.md
+    status: success
+    images_saved: 0
+  - url: https://www.elayne.com/resources/informant-on-death-certificate-what-it-means-and-why-it-matters
+    route: /resources/informant-on-death-certificate-what-it-means-and-why-it-matters
+    file: resources/informant-on-death-certificate-what-it-means-and-why-it-matters.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://cdn.prod.website-files.com/658f287b217b82dd1d82ba54/697d8118b0ca65ed15837830_What%20Elayne%20Handles%20-%20Blue.png
+    file: 01_697d8118b0ca65ed15837830_What_20Elay.png
+  - url: >-
+      https://cdn.prod.website-files.com/658f287b217b82dd1d82ba54/697d8118b0ca65ed15837830_What%20Elayne%20Handles%20-%20Blue.png
+    file: 02_697d8118b0ca65ed15837830_What_20Elay.png
+  - url: >-
+      https://cdn.prod.website-files.com/658f287b217b82dd1d82ba54/697d8118b0ca65ed15837830_What%20Elayne%20Handles%20-%20Blue.png
+    file: 03_697d8118b0ca65ed15837830_What_20Elay.png
+  - url: >-
+      https://cdn.prod.website-files.com/659591b19af8830a2b5f144b/6941aa9c27a752e2070bcf50_pexels-thatguycraig000-1588077.jpg
+    file: 04_6941aa9c27a752e2070bcf50_pexels-that.jpg
+  - url: >-
+      https://cdn.prod.website-files.com/658f287b217b82dd1d82ba54/697d8c0762d8a23d01c443cf_What%20Elayne%20Handles%20-%20Center.png
+    file: 05_697d8c0762d8a23d01c443cf_What_20Elay.png
+  - url: https://cdn.prod.website-files.com/659591b19af8830a2b5f144b/6a7373f31f5c7d823c952f82_3xSj0QiVNyfuDjQimnyaN.jpeg
+    file: 06_6a7373f31f5c7d823c952f82_3xSj0QiVNyf.jpeg
+  - url: https://cdn.prod.website-files.com/659591b19af8830a2b5f144b/6a7487b67eb3eb244cdb69d1_26hJXy0PSmwOj-C7NDhgW.jpeg
+    file: 07_6a7487b67eb3eb244cdb69d1_26hJXy0PSmw.jpeg
+  - url: https://cdn.prod.website-files.com/659591b19af8830a2b5f144b/6a75d608c403d6e889f38929_3NZFeGYmEUI-F7u7ZvidN.jpeg
+    file: 08_6a75d608c403d6e889f38929_3NZFeGYmEUI.jpeg

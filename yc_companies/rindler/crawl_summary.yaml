@@ -1,0 +1,48 @@
+slug: rindler
+name: Rindler
+website: https://rindler.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 3
+skipped: null
+error: null
+pages:
+  - url: https://rindler.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 3
+  - url: https://rindler.ai/use-cases
+    route: /use-cases
+    file: use-cases.md
+    status: success
+    images_saved: 0
+  - url: https://rindler.ai/use-cases/procurement
+    route: /use-cases/procurement
+    file: use-cases/procurement.md
+    status: success
+    images_saved: 0
+  - url: https://rindler.ai/use-cases/government
+    route: /use-cases/government
+    file: use-cases/government.md
+    status: success
+    images_saved: 0
+  - url: https://rindler.ai/use-cases/healthcare
+    route: /use-cases/healthcare
+    file: use-cases/healthcare.md
+    status: success
+    images_saved: 0
+  - url: https://rindler.ai/use-cases/recruiting
+    route: /use-cases/recruiting
+    file: use-cases/recruiting.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://rindler.ai/site-logos/airbnb.png
+    file: 01_airbnb.png
+  - url: https://rindler.ai/site-logos/ashby.png
+    file: 02_ashby.png
+  - url: https://rindler.ai/site-logos/ashby.png
+    file: 03_ashby.png

@@ -1,0 +1,81 @@
+slug: trigo
+name: Trigo
+url: https://www.ycombinator.com/companies/trigo
+tagline: Rent verification API for landlords and lenders
+description: "Trigo aggregates consumer rent history to help landlords approve better tenants and lenders write more loans. No solution exists to consistently furnish this rent verification to landlords and lenders today. The largest database has only 3% coverage of rent data.\r\n\r\nTrigo is a Consumer Reporting Agency (CRA) that provides this missing rent data set through a real-time API and web application. We are repeat founders with consumer data and finance experience across Harvard, Citigroup, Experian, and Amazon."
+batch: W23
+batch_name: Winter 2023
+status: Acquired
+year_founded: 2022
+team_size: 4
+location: New York City, NY
+city: New York City
+country: US
+industries:
+  - Fintech
+  - B2B
+  - Proptech
+  - API
+  - Enterprise
+market_industries:
+  primary: Financial Services
+  secondary: Software
+  segment:
+    l1: Financial Infrastructure & Developer Tools
+    l2: Open Banking & Financial Data APIs
+    confidence: 0.78
+    adjacent: Financial Infrastructure & Developer Tools > Identity, KYC/AML & Compliance
+    rationale: Trigo is a Consumer Reporting Agency that aggregates rent payment history and delivers it via API to landlords and lenders for tenant and borrower verification — a data API product enabling financial decision-making, analogous to Plaid for rent data. The compliance/CRA angle creates overlap with Identity/KYC.
+tags: null
+links:
+  website: https://trigodata.com/
+  linkedin: https://www.linkedin.com/company/trigo-data/
+  twitter: https://twitter.com/TrigoData
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Sam Stein
+    role: Founder
+    bio: Sam is the Co-founder & CEO of Trigo. Sam joins Trigo as a repeat founder previously in the food tech space. Prior to that, he spent 8 years in finance and private company investing at Citi, Richard Branson's Virgin Group, and RedBird Capital. Sam is a mission-driven founder excited about social impact. Born and raised in Atlanta, GA. Currently based in New York City. Sam has a B.A. in Government from Harvard.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/samsonstein/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4613485b3a1220dd854a1c7d0720afa23c808235.jpg
+  - name: Abe Wheeler
+    role: Founder
+    bio: |-
+      Abe built Trigo (YC W23), the first API for consumer rent data. Trigo was acquired by Snappt in August 2025.
+
+      Abe is currently building self-improving, portable context for agents at alignbase.ai
+
+      Before Trigo, Abe built AI adtech systems at Amazon. He has a B.S. in Computer Science from the University of Southern California.
+    twitter: https://x.com/AbeWheeler5
+    linkedin: https://www.linkedin.com/in/abrahamwheeler/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/54bcac822afe309a0b8920baa84fcd3f24b81aea.jpg
+news:
+  - title: Snappt Acquires Trigo, Secures $50M Growth Financing - Los Angeles Times
+    url: https://www.latimes.com/b2b/ai-technology/story/2025-08-06/snappt-acquires-trigo-secures-50m-growth-financing
+    date: Aug 06, 2025
+  - title: Snappt Acquires Trigo to Strengthen Trust Infrastructure in Multifamily Leasing - Multifamily Executive
+    url: https://www.multifamilyexecutive.com/technology/snappt-acquires-trigo-to-strengthen-trust-infrastructure-in-multifamily-leasing
+    date: Aug 05, 2025
+  - title: Snappt Acquires Trigo to Enhance Applicant Trust Platform for Multifamily Housing, Secures $50M Growth Financing
+    url: https://finance.yahoo.com/news/snappt-acquires-trigo-enhance-applicant-160000786.html
+    date: Aug 04, 2025
+  - title: Snappt Acquires Trigo to Enhance Applicant Trust Platform for Multifamily Housing, Secures $50M Growth Financing – Company Announcement - FT.com
+    url: https://markets.ft.com/data/announce/detail?dockey=600-202508051200BIZWIRE_USPRX____20250805_BW739999-1
+    date: Aug 04, 2025
+launches:
+  - title: 🏠 Trigo 🏠 Rent data API for landlords and lenders
+    url: https://www.ycombinator.com/launches/IAe-trigo-rent-data-api-for-landlords-and-lenders
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 27832
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/f4995777223c0a6941873d356643ed969835aea5.png
+  primary_group_partner:
+    id: 28441
+    full_name: Jared Friedman
+    avatar_thumb_url: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/72ea194512fa6b6cbd5979e7e4e1e209513aa311.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAQC4NIECAI5VU3DJ3%2F20260809%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20260809T070740Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjELf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJHMEUCIQDypq%2FSYuImTDN83EU68XtgZ7JwBS4GvEnHQNuhNjBSdgIgDcrAQhVeb%2FRU8SOki7H9MgBMcDRiMXi%2FED52X3l1Mpsq7gMIgP%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgwwMDYyMDE4MTEwNzIiDC3Co7d32xU2XFiZLSrCA99sljSKlZ1LM9Tk2ii3gczBJgC0OLRMJ2kdPyY0yBnKI1KCylWSScas5nDIzR1rvh06Aie6qW022xNrQzzQDknYMsQORh7dXB9kwspVxgf6VKrzbKNxTBlehZWpfRA0rhN2N8deWZjV6CUSKoDXh4%2FKSUbTzuenAWURFHReu%2FbNBfP7xZdNtJLbjweCgnZi9qhmzGKJkxAdWCNu%2FWzT27Hwk8z8ZkHQ0865MnwVbdxsC%2F4dLzEBhwPqkoEfTpuWoFBLjekz95aSorqNKaMKW8zDuUeaDcUc3iC%2F7TOQNLbWrrVNxyEAzw8txtu25q10vKQKqxrNR%2Bh85rJ%2BnNnFRUhKVBzef%2BxiGm3i6uRG5vq0gjkA8BRuaoVK9yDJ4XnQt2rcHA7DlPKcJ2ToJMw8tWjzFYwlzYHS0O6jr7T26Oks6qqobEI0FZgVwwTYvSYowwiUzBD7X7z215Te0JOEQrsBkM1%2BhVJ6ntI9Ek7s3b84LmQsqT4aUjlxWqHk23ShLGArG3997crMJou8iqWZ5jhiiuyf%2BL5hWFJXAmAXEgN6lKAtpagU%2BlT6QXw21XAg%2FW6San2zo%2BVyc8YH5jos8%2BG3FDC3xuDTBjqlAdz1i3wQEIoYZC6SinwW9Mzuacym4SKuk6K5%2FASpTjEKBYVH0Q%2FFE6U8Ln%2FbuZs2kYxjvFmU0YxgyvjFwLFnC%2F%2Bajwh4KqiFBOdKcIeQpscluIvAuR2Ol63wEFkeEoUz%2BpIWliMGwtfAuGggzbtlWM4J%2BpK8y1YHJSWFFpmUHmun2OaJJGTkboXA2bgzhfiPmUv9w%2FCVZJzFKA9brmZJ2pXrZoIo1A%3D%3D&X-Amz-SignedHeaders=host&X-Amz-Signature=849e2f1ca75f3d41357111f92f9f2ad66dcddd2907ee5910fb229c47a4b60d43
+    url: https://www.ycombinator.com/people/jared-friedman
+  scraped_at: '2026-08-09'

@@ -1,0 +1,27 @@
+slug: zoa-research
+name: Zoa Research
+website: https://zoaresearch.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 3
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://zoaresearch.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://zoaresearch.com/team
+    route: /team
+    file: team.md
+    status: success
+    images_saved: 0
+  - url: https://zoaresearch.com/news
+    route: /news
+    file: news.md
+    status: success
+    images_saved: 0
+images: []

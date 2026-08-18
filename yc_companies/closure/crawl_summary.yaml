@@ -1,0 +1,45 @@
+slug: closure
+name: Closure
+website: https://closure-intel.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 4
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://closure-intel.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.closure-intel.com/security
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.closure-intel.com/"
+  - url: https://www.closure-intel.com/demo
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.closure-intel.com/"
+  - url: https://www.closure-intel.com/
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.closure-intel.com/"
+  - url: https://www.closure-intel.com/stories
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.closure-intel.com/"
+images:
+  - url: https://www.closure-intel.com/marketing/assets/v2/join-bg.png
+    file: 01_join-bg.png
+  - url: https://www.closure-intel.com/marketing/assets/v2/badges/trusted/placer-county-da.png?v=2
+    file: 02_placer-county-da.png
+  - url: https://www.closure-intel.com/marketing/assets/v2/badges/trusted/anchorage-police.png?v=2
+    file: 03_anchorage-police.png
+  - url: https://www.closure-intel.com/marketing/assets/v2/badges/trusted/del-norte-county-da.png?v=2
+    file: 04_del-norte-county-da.png
+  - url: https://www.closure-intel.com/marketing/assets/v2/badges/trusted/san-luis-obispo-da.png?v=2
+    file: 05_san-luis-obispo-da.png
+  - url: https://www.closure-intel.com/marketing/assets/v2/features/background.png?v=2
+    file: 06_background.png
+  - url: https://www.closure-intel.com/marketing/assets/v2/features/feature-d.png?v=6
+    file: 07_feature-d.png
+  - url: https://www.closure-intel.com/marketing/assets/v2/badge-soc2.png?v=6
+    file: 08_badge-soc2.png

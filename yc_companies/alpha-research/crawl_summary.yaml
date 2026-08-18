@@ -1,0 +1,44 @@
+slug: alpha-research
+name: Alpha Research
+website: https://alpharesearch.nyc/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 1
+skipped: null
+error: null
+pages:
+  - url: https://alpharesearch.nyc/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://alpharesearch.nyc/cli/
+    route: /cli/
+    file: cli.md
+    status: success
+    images_saved: 0
+  - url: https://docs.alpharesearch.nyc/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://alpharesearch.nyc/blog/
+    route: /blog/
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://alpharesearch.nyc/canonical-datasets/housing-affordability.html
+    route: /canonical-datasets/housing-affordability.html
+    file: canonical-datasets/housing-affordability.html.md
+    status: success
+    images_saved: 0
+  - url: https://docs.alpharesearch.nyc/ways-to-use
+    route: /ways-to-use
+    file: ways-to-use.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://alpharesearch.nyc/alpha-research-man.png
+    file: 01_alpha-research-man.png

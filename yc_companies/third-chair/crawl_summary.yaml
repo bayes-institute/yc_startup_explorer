@@ -1,0 +1,42 @@
+slug: third-chair
+name: Third Chair
+website: https://usethirdchair.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://usethirdchair.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://usethirdchair.com/use-cases/record-labels
+    route: /use-cases/record-labels
+    file: use-cases/record-labels.md
+    status: success
+    images_saved: 0
+  - url: https://usethirdchair.com/use-cases/music-publishers
+    route: /use-cases/music-publishers
+    file: use-cases/music-publishers.md
+    status: success
+    images_saved: 0
+  - url: https://usethirdchair.com/use-cases/investment-funds
+    route: /use-cases/investment-funds
+    file: use-cases/investment-funds.md
+    status: success
+    images_saved: 0
+  - url: https://usethirdchair.com/use-cases/distributors
+    route: /use-cases/distributors
+    file: use-cases/distributors.md
+    status: success
+    images_saved: 0
+  - url: https://usethirdchair.com/use-cases/artists-and-managers
+    route: /use-cases/artists-and-managers
+    file: use-cases/artists-and-managers.md
+    status: success
+    images_saved: 0
+images: []

@@ -1,0 +1,44 @@
+slug: henry-2
+name: Henry
+website: http://www.henry.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: http://www.henry.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.henry.ai/case-studies
+    route: /case-studies
+    file: case-studies.md
+    status: success
+    images_saved: 0
+  - url: https://www.henry.ai/case-studies/how-grandstone-uses-henry-ai-to-scale-bov-production-without-scaling-headcount
+    route: /case-studies/how-grandstone-uses-henry-ai-to-scale-bov-production-without-scaling-headcount
+    file: case-studies/how-grandstone-uses-henry-ai-to-scale-bov-production-without-scaling-headcount.md
+    status: success
+    images_saved: 0
+  - url: >-
+      https://www.henry.ai/case-studies/how-american-south-capital-partners-accelerated-investment-decisions-with-henry-ai
+    route: /case-studies/how-american-south-capital-partners-accelerated-investment-decisions-with-henry-ai
+    file: case-studies/how-american-south-capital-partners-accelerated-investment-decisions-with-henry-ai.md
+    status: success
+    images_saved: 0
+  - url: >-
+      https://www.henry.ai/case-studies/how-farbman-group-produces-institutional-quality-deal-materials-in-hours-with-henry-ai
+    route: /case-studies/how-farbman-group-produces-institutional-quality-deal-materials-in-hours-with-henry-ai
+    file: case-studies/how-farbman-group-produces-institutional-quality-deal-materials-in-hours-with-henry-ai.md
+    status: success
+    images_saved: 0
+  - url: https://www.henry.ai/case-studies/how-texsun-scales-institutional-quality-deal-marketing-with-henry-ai
+    route: /case-studies/how-texsun-scales-institutional-quality-deal-marketing-with-henry-ai
+    file: case-studies/how-texsun-scales-institutional-quality-deal-marketing-with-henry-ai.md
+    status: success
+    images_saved: 0
+images: []

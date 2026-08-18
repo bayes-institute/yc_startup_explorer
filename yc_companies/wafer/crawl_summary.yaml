@@ -1,0 +1,58 @@
+slug: wafer
+name: Wafer
+website: https://www.wafer.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.wafer.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.wafer.ai/cases
+    route: /cases
+    file: cases.md
+    status: success
+    images_saved: 0
+  - url: https://www.wafer.ai/cases/neon
+    route: /cases/neon
+    file: cases/neon.md
+    status: success
+    images_saved: 0
+  - url: https://www.wafer.ai/technology
+    route: /technology
+    file: technology.md
+    status: success
+    images_saved: 0
+  - url: https://www.wafer.ai/team
+    route: /team
+    file: team.md
+    status: success
+    images_saved: 0
+  - url: https://www.wafer.ai/manifesto
+    route: /manifesto
+    file: manifesto.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.wafer.ai/assets/logos/models/deepseek.png
+    file: 01_deepseek.png
+  - url: https://www.wafer.ai/assets/images/sensitive/low-latency.svg
+    file: 02_low-latency.svg
+  - url: https://www.wafer.ai/assets/images/sensitive/optimization.svg
+    file: 03_optimization.svg
+  - url: https://www.wafer.ai/assets/images/sensitive/high-throughput.svg
+    file: 04_high-throughput.svg
+  - url: https://www.wafer.ai/assets/images/sensitive/reliability.svg
+    file: 05_reliability.svg
+  - url: https://www.wafer.ai/assets/logos/sponsors/inworld.png
+    file: 06_inworld.png
+  - url: https://www.wafer.ai/assets/technology/hero-ring-large.svg
+    file: 07_hero-ring-large.svg
+  - url: https://www.wafer.ai/assets/technology/hero-ring-small-wide.svg
+    file: 08_hero-ring-small-wide.svg

@@ -1,0 +1,48 @@
+slug: paraquery
+name: ParaQuery
+website: https://paraquery.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 4
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://paraquery.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.paraquery.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.paraquery.com/#main-content
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.paraquery.com/waitlist
+    route: /waitlist
+    file: waitlist.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.paraquery.com/_app/immutable/assets/console-hero.DE2GQgYf.webp
+    file: 01_console-hero_DE2GQgYf.webp
+  - url: https://www.paraquery.com/_app/immutable/assets/backed-by-yc.D4Fucd8x.png
+    file: 02_backed-by-yc_D4Fucd8x.png
+  - url: https://www.paraquery.com/_app/immutable/assets/backed-by-yc.D4Fucd8x.png
+    file: 03_backed-by-yc_D4Fucd8x.png
+  - url: https://www.paraquery.com/_app/immutable/assets/results-pipeline.B92QoqzD.webp
+    file: 04_results-pipeline_B92QoqzD.webp
+  - url: https://www.paraquery.com/_app/immutable/assets/feature-speed.DiaKIBTd.webp
+    file: 05_feature-speed_DiaKIBTd.webp
+  - url: https://www.paraquery.com/_app/immutable/assets/feature-migration.BMWNpv3C.webp
+    file: 06_feature-migration_BMWNpv3C.webp
+  - url: https://www.paraquery.com/_app/immutable/assets/feature-integrations.DimgqsyU.webp
+    file: 07_feature-integrations_DimgqsyU.webp
+  - url: https://www.paraquery.com/_app/immutable/assets/logos-tools.CVexSHtx.webp
+    file: 08_logos-tools_CVexSHtx.webp

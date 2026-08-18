@@ -1,0 +1,58 @@
+slug: intuned
+name: Intuned
+website: https://intunedhq.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://intunedhq.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 4
+  - url: https://intunedhq.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 1
+  - url: https://intunedhq.com/blog/how-bot-detection-works
+    route: /blog/how-bot-detection-works
+    file: blog/how-bot-detection-works.md
+    status: success
+    images_saved: 1
+  - url: https://intunedhq.com/integrations
+    route: /integrations
+    file: integrations.md
+    status: success
+    images_saved: 2
+  - url: https://intunedhq.com/blog/selector-forge
+    route: /blog/selector-forge
+    file: blog/selector-forge.md
+    status: success
+    images_saved: 0
+  - url: https://intunedhq.com/scrapers
+    route: /scrapers
+    file: scrapers.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://intunedhq.com/_next/static/media/base-background.553f29a4.png
+    file: 01_base-background_553f29a4.png
+  - url: https://intunedhq.com/logo.svg
+    file: 02_logo.svg
+  - url: https://intunedhq.com/_next/static/media/EthanGovsignals.d909e033.png
+    file: 03_EthanGovsignals_d909e033.png
+  - url: https://intunedhq.com/_next/static/media/FibarAi.d94b137a.png
+    file: 04_FibarAi_d94b137a.png
+  - url: https://intunedhq.com/logo.svg
+    file: 05_logo.svg
+  - url: https://intunedhq.com/logo.svg
+    file: 06_logo.svg
+  - url: https://intunedhq.com/_next/static/media/base-background.553f29a4.png
+    file: 07_base-background_553f29a4.png
+  - url: https://intunedhq.com/logo.svg
+    file: 08_logo.svg

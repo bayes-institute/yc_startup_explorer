@@ -1,0 +1,50 @@
+slug: 10x
+name: 10x
+website: https://www.10xdental.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 2
+pages_failed: 4
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.10xdental.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.10xdental.com/case-studies
+    route: /case-studies
+    file: case-studies.md
+    status: success
+    images_saved: 0
+  - url: https://www.10xdental.com/case-studies/modern-dentistry
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.10xdental.com/case"
+  - url: https://www.10xdental.com/case-studies/woodbridge-comfort-dental-care
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.10xdental.com/case"
+  - url: https://www.10xdental.com/case-studies/gemini-dental-doral
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.10xdental.com/case"
+  - url: https://www.10xdental.com/case-studies/daniel-barry-dds
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.10xdental.com/case"
+images:
+  - url: https://www.10xdental.com/integrations/dentrix.svg
+    file: 01_dentrix.svg
+  - url: https://www.10xdental.com/integrations/open-dental.png
+    file: 02_open-dental.png
+  - url: https://www.10xdental.com/integrations/eaglesoft.png
+    file: 03_eaglesoft.png
+  - url: https://www.10xdental.com/integrations/curve.png
+    file: 04_curve.png
+  - url: https://www.10xdental.com/integrations/dentrix-ascend.png
+    file: 05_dentrix-ascend.png
+  - url: https://www.10xdental.com/integrations/carestack.svg
+    file: 06_carestack.svg
+  - url: https://www.10xdental.com/integrations/dentrix-enterprise.svg
+    file: 07_dentrix-enterprise.svg
+  - url: https://www.10xdental.com/integrations/identalsoft.png
+    file: 08_identalsoft.png

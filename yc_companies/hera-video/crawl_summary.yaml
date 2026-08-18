@@ -1,0 +1,48 @@
+slug: hera-video
+name: Hera
+website: https://hera.video/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 3
+skipped: null
+error: null
+pages:
+  - url: https://hera.video/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 3
+  - url: https://hera.video/use-cases/product-launch-videos
+    route: /use-cases/product-launch-videos
+    file: use-cases/product-launch-videos.md
+    status: success
+    images_saved: 0
+  - url: https://hera.video/use-cases
+    route: /use-cases
+    file: use-cases.md
+    status: success
+    images_saved: 0
+  - url: https://hera.video/use-cases/app-demo-videos
+    route: /use-cases/app-demo-videos
+    file: use-cases/app-demo-videos.md
+    status: success
+    images_saved: 0
+  - url: https://hera.video/use-cases/ecommerce-product-videos
+    route: /use-cases/ecommerce-product-videos
+    file: use-cases/ecommerce-product-videos.md
+    status: success
+    images_saved: 0
+  - url: https://hera.video/use-cases/customer-onboarding-videos
+    route: /use-cases/customer-onboarding-videos
+    file: use-cases/customer-onboarding-videos.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://hera.video/yc-backed-by.png
+    file: 01_yc-backed-by.png
+  - url: https://hera.video/logo-dark.svg
+    file: 02_logo-dark.svg
+  - url: https://hera.video/product-hunt-top-post-badge.svg
+    file: 03_product-hunt-top-post-badge.svg

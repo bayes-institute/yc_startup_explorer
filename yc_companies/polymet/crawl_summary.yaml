@@ -1,0 +1,58 @@
+slug: polymet
+name: Polymet
+website: https://polymet.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://polymet.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://docs.polymet.ai/academy/security#security
+    route: /academy/security
+    file: academy/security.md
+    status: success
+    images_saved: 0
+  - url: https://docs.polymet.ai/academy/figma-integration
+    route: /academy/figma-integration
+    file: academy/figma-integration.md
+    status: success
+    images_saved: 0
+  - url: https://docs.polymet.ai/academy/faq
+    route: /academy/faq
+    file: academy/faq.md
+    status: success
+    images_saved: 0
+  - url: https://docs.polymet.ai/academy/pricing-page-prompts
+    route: /academy/pricing-page-prompts
+    file: academy/pricing-page-prompts.md
+    status: success
+    images_saved: 0
+  - url: https://docs.polymet.ai/academy/polymet-101
+    route: /academy/polymet-101
+    file: academy/polymet-101.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://polymet.ai/landing-page/features/ds.webp
+    file: 01_ds.webp
+  - url: https://polymet.ai/landing-page/features/visual-edit.webp
+    file: 02_visual-edit.webp
+  - url: https://polymet.ai/landing-page/features/collab.webp
+    file: 03_collab.webp
+  - url: https://polymet.ai/landing-page/features/collab.webp
+    file: 04_collab.webp
+  - url: https://polymet.ai/landing-page/features/code-editor.webp
+    file: 05_code-editor.webp
+  - url: https://polymet.ai/landing-page/features/soc.webp
+    file: 06_soc.webp
+  - url: https://polymet.ai/landing-page/vectors/generation-left.svg
+    file: 07_generation-left.svg
+  - url: https://polymet.ai/landing-page/vectors/generation-right.svg
+    file: 08_generation-right.svg

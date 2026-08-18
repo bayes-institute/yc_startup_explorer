@@ -1,0 +1,180 @@
+{
+  "industry": "Agriculture",
+  "slug": "agriculture",
+  "company_count": 21,
+  "depth": "L1/L2",
+  "primary_axis": "Value chain position and innovation domain — whether the company reinvents the production paradigm (alternative proteins, controlled-environment farming), optimizes existing farm operations (precision ag, robotics), or enables market access (finance, distribution)",
+  "candidate_axes": [
+    {
+      "axis": "Value chain position and innovation domain",
+      "structure": "Alternative Proteins → Controlled Environment Ag → Precision Ag & Intelligence → Farm Automation → Market Access & Finance",
+      "why_works": "Maps real competitive boundaries: each segment faces different buyers, regulatory regimes, capital requirements, technology moats, and competitive sets. A cultivated-meat company and an autonomous-tractor company share no buyers, no supply chain, and no regulatory overlap.",
+      "why_fails": "Some companies intentionally span layers (a vertical farm is simultaneously production technology and alternative food supply), requiring a best-home rule."
+    },
+    {
+      "axis": "Buyer type",
+      "structure": "Consumer → Smallholder farmer → Large commercial grower → Food manufacturer → Institution",
+      "why_works": "Captures distribution channel and sales motion differences — consumer-facing brands vs. farm B2B vs. enterprise food companies.",
+      "why_fails": "Doesn't capture fundamentally different technology categories; multiple technology types target the same farm buyer, obscuring competitive dynamics and technology moats."
+    },
+    {
+      "axis": "Digital vs. physical vs. biotech",
+      "structure": "Software/data → Hardware/robotics → Biological/cellular → Consumer product",
+      "why_works": "Maps capital intensity, talent requirements, and IP defensibility clearly; useful for investor categorization.",
+      "why_fails": "Lumps competitors with entirely different buyers into the same bucket (a farm analytics SaaS and a soil-microbiome product are both 'biotech' but do not compete)."
+    },
+    {
+      "axis": "Stage of agricultural value chain",
+      "structure": "Inputs → Production → Processing → Distribution → Retail",
+      "why_works": "Standard agri-economics framework; maps supplier/customer relationships and regulatory touch points cleanly.",
+      "why_fails": "Blurs the alternative-protein revolution (which redefines production itself) with incremental optimization of existing supply chains, and mixes software tools with physical products at each stage."
+    },
+    {
+      "axis": "Sustainability / decarbonization angle",
+      "structure": "Land-use reduction → Water efficiency → Chemical reduction → Emissions reduction → Waste upcycling",
+      "why_works": "Useful for ESG investors and policy analysis; all companies have a sustainability claim.",
+      "why_fails": "Not a competitive axis — companies with identical sustainability positioning compete in entirely different markets; this is an attribute, not a boundary."
+    }
+  ],
+  "taxonomy": [
+    {
+      "l1": "Alternative Proteins & Novel Food Ingredients",
+      "definition": "Companies that replace conventional animal agriculture by producing protein or food ingredients at the cellular, molecular, or biological level — including cultivated meat, plant-based whole cuts, insect farming, and bioconversion of agricultural side-streams into novel ingredients.",
+      "boundary_in": "Cell-based/cultivated meat and seafood, plant-based meat alternatives, insect protein production, novel food ingredients derived from agricultural waste streams, nonprofit R&D advocacy for the alternative-protein category.",
+      "boundary_out": "Traditional animal husbandry, conventional crop farming, food logistics and distribution without novel production technology, agricultural input products targeting crop health.",
+      "children": [
+        {
+          "l2": "Cultivated & Cell-Based Meat/Seafood",
+          "definition": "Companies growing animal protein from harvested cells in bioreactors, producing meat or seafood with the same taste, texture, and nutrition as conventional products but without slaughter. Buyers are food manufacturers and eventually consumers; regulatory approval is a central milestone.",
+          "companies": ["orbillion-bio", "shiok-meats"]
+        },
+        {
+          "l2": "Plant-Based Meat Alternatives",
+          "definition": "Companies engineering plant-derived proteins into whole-cut or structured meat analogues targeting consumers who want animal-product texture without animal slaughter. Proprietary texturization technology is the core moat.",
+          "companies": ["offbeast"]
+        },
+        {
+          "l2": "Insect & Biological Protein Production",
+          "definition": "Companies farming insects or applying biological systems (including microbiome solutions) to produce protein for animal feed or human consumption. Capital-efficient relative to cultivated meat; regulatory and consumer acceptance varies by geography.",
+          "companies": ["entocycle", "boost-biomes"]
+        },
+        {
+          "l2": "Novel Food Ingredients & Agricultural Bioconversion",
+          "definition": "Companies converting agricultural side-streams (crop fiber, waste biomass) into novel food ingredients with functional nutritional properties. Buyers are food manufacturers seeking cleaner-label or functional ingredients.",
+          "companies": ["stem-sugar"]
+        },
+        {
+          "l2": "Ecosystem Enablement & Advocacy",
+          "definition": "Nonprofit or platform organizations that accelerate the alternative-protein category through open science, policy, and industry coordination rather than direct product sales.",
+          "companies": ["the-good-food-institute"]
+        }
+      ]
+    },
+    {
+      "l1": "Controlled Environment Agriculture (CEA)",
+      "definition": "Growing food crops indoors or in semi-controlled environments using vertical stacking, engineered lighting spectra, and autonomous systems — decoupling food production from geography, soil quality, and seasonal variation.",
+      "boundary_in": "Vertical farms, purpose-built indoor growing systems, LED horticultural lighting hardware, modular growing platforms for commercial-scale indoor production.",
+      "boundary_out": "Field-based farming (even if sensor-equipped), greenhouse distribution and logistics, precision ag analytics, alternative protein production.",
+      "children": [
+        {
+          "l2": "Vertical Farm Operations",
+          "definition": "Integrated operators that build, run, and sell produce from vertically stacked, robotically managed indoor farms. The value proposition is hyperlocal freshness and year-round crop consistency; buyers are restaurants and retailers.",
+          "companies": ["beanstalk"]
+        },
+        {
+          "l2": "Horticultural Lighting & Enabling Hardware",
+          "definition": "Manufacturers of energy-efficient LED fixtures and spectrum-control systems that are sold to vertical farms, greenhouses, and cannabis cultivation facilities. Revenue is equipment sales; moat is photosynthetic spectrum IP and energy efficiency.",
+          "companies": ["thrive-agritech"]
+        },
+        {
+          "l2": "Modular & Sustainable Growing Platforms",
+          "definition": "Companies developing modular or containerized growing infrastructure that makes indoor farming more accessible or scalable for smaller operators. Typically hardware-software integrated systems.",
+          "companies": ["modular-science"]
+        }
+      ]
+    },
+    {
+      "l1": "Precision Agriculture & Farm Intelligence",
+      "definition": "Digital technologies — IoT sensors, satellite and aerial imagery, and farm management software — that help operators of conventional field farms make better agronomic decisions to maximize yield and minimize input waste.",
+      "boundary_in": "Farm management software (FMS), IoT soil and crop sensors, satellite or aerial crop-health imagery, multi-source analytics dashboards for growers, agronomic decision support tools.",
+      "boundary_out": "Physical automation and robotics, indoor growing equipment, financial products for farmers, food supply-chain logistics.",
+      "children": [
+        {
+          "l2": "IoT Sensing & Field Monitoring",
+          "definition": "Companies deploying in-field sensors (soil, weather, moisture) combined with satellite or drone data to provide real-time visibility into crop and soil health. Buyers are commercial growers seeking per-acre yield improvement; recurring revenue from hardware-plus-analytics subscriptions.",
+          "companies": ["instacrops", "edyn"]
+        },
+        {
+          "l2": "Farm Management Software (FMS)",
+          "definition": "Cloud platforms that aggregate operational data — field logs, inputs, financials — to help farmers run more profitable operations. Compete on ease of use, data network effects, and integration with equipment manufacturers and ag retailers.",
+          "companies": ["farmlogs"]
+        },
+        {
+          "l2": "Remote Sensing & Aerial Imagery",
+          "definition": "Providers of high-frequency aerial or satellite crop-health imagery enabling in-season, quantitative agronomic decisions at scale. Differentiated from satellite-only providers by flight frequency, resolution, and cost-per-acre economics.",
+          "companies": ["terravion"]
+        }
+      ]
+    },
+    {
+      "l1": "Farm Automation & Robotics",
+      "definition": "Physical autonomous systems and computer-vision platforms that mechanize or automate on-farm labor tasks — including tractor guidance, precision weed control, and AI-powered quality inspection — directly addressing farm labor shortages.",
+      "boundary_in": "Autonomous farm vehicles, precision robotics for field tasks (weeding, harvesting), AI vision systems for livestock and aquaculture quality inspection.",
+      "boundary_out": "Software-only analytics without physical actuation, indoor growing hardware, food supply-chain logistics.",
+      "children": [
+        {
+          "l2": "Autonomous Field Vehicles & Tractor Guidance",
+          "definition": "Retrofitting existing farm tractors with autonomous driving and implement-control technology to automate repetitive field operations. Buyers are large commercial grain and row-crop growers; regulatory and insurance frameworks are primary adoption hurdles.",
+          "companies": ["bear-flag-robotics"]
+        },
+        {
+          "l2": "Specialized Field Robots",
+          "definition": "Purpose-built robots designed for a single high-value task — such as precision weeding — that replace both chemical herbicides and manual labor. Target smaller, lighter footprint than autonomous tractors; relevant for specialty crop and organic growers.",
+          "companies": ["red-barn-robotics"]
+        },
+        {
+          "l2": "AI Vision & Aquaculture Quality Inspection",
+          "definition": "Computer-vision systems that automate quality assessment for fish and livestock in controlled aquaculture or hatchery environments — replacing slow, error-prone manual inspection with sub-minute automated phenotyping and defect detection.",
+          "companies": ["octapulse"]
+        }
+      ]
+    },
+    {
+      "l1": "Agricultural Finance, Markets & Distribution",
+      "definition": "Platforms that connect farmers to capital, agricultural inputs, commodity buyers, or end consumers — primarily addressing finance and market-access gaps for smallholder farmers in emerging markets, or shortening the farm-to-consumer supply chain in developed markets.",
+      "boundary_in": "Agri-lending platforms, smallholder marketplace and extension services, farm-to-consumer delivery, specialty crop commercialization.",
+      "boundary_out": "Farm analytics (no financial or market transaction), production technology, food manufacturing.",
+      "children": [
+        {
+          "l2": "Smallholder Finance & Commodity Marketplaces",
+          "definition": "Platforms providing bundled services — credit, agronomic advice, input supply, and commodity market access — to smallholder farmers in Africa and other emerging markets where formal financial infrastructure is thin. Moat is rural distribution network and farmer trust.",
+          "companies": ["thrive-agric"]
+        },
+        {
+          "l2": "Farm-to-Consumer Distribution",
+          "definition": "Direct-to-consumer platforms curating and delivering locally sourced, farm-fresh produce and meat to households — bypassing traditional retail grocery supply chains. Differentiated by curation quality, chef guidance, and local-farm relationships.",
+          "companies": ["milkrun"]
+        },
+        {
+          "l2": "Specialty Crop Commercialization",
+          "definition": "Consumer-facing brands built on novel or newly legalized agricultural crops (e.g., cannabis) where the primary challenge is brand-building, regulatory navigation, and distribution in nascent legal markets.",
+          "companies": ["california-dreamin"]
+        }
+      ]
+    }
+  ],
+  "misclassified_note": "GovernGPT (governgpt) is an AI platform for automating institutional investor diligence questionnaires (RFPs) for asset managers including hedge funds and private equity firms. It has no agricultural product or customer base and appears to be miscategorized in this corpus. It is excluded from all segment assignments above.",
+  "crowded_areas": [
+    "Alternative Proteins & Novel Food Ingredients — six companies across four distinct production modalities, all targeting the same long-term consumer transition away from conventional meat",
+    "Precision Agriculture & Farm Intelligence — four companies (two IoT, one FMS, one imagery) targeting the same commercial grower buyer with overlapping data-layer value propositions",
+    "Farm Automation & Robotics — three companies addressing the farm labor shortage through different physical automation approaches"
+  ],
+  "white_spaces": [
+    "Agricultural biologicals and soil microbiome products — Boost Biomes is the only company approaching crop health through biological/microbiome inputs; the category is otherwise absent",
+    "Aquaculture farm management beyond quality inspection — OctaPulse addresses QA, but feed optimization, health monitoring, and biomass tracking for fish farms are unaddressed",
+    "Emerging-market precision agriculture — Instacrops serves Latin America, but Africa and South/Southeast Asia smallholder farm intelligence is a gap despite large addressable acreage",
+    "Post-harvest and processing automation — no company addresses the handling, sorting, grading, and processing stages between harvest and market",
+    "Carbon and sustainability markets — no company in the corpus is building carbon credit infrastructure or soil-carbon verification for farmers, a rapidly growing market"
+  ],
+  "market_synthesis": "The YC agriculture portfolio clusters around two structural bets: a food-system transformation thesis (alternative proteins and controlled-environment farming, together 9 of 21 companies) and a farm-operations modernization thesis (precision ag and robotics, 7 companies). These represent genuinely separate markets with different buyers, timelines, and regulatory complexity — the food-system bet is a multi-decade consumer transition requiring cellular biology and regulatory approval, while the farm-operations bet is a near-term ROI sale to commercial growers addressing acute labor shortages and input costs. The market access and distribution segment is thin (3 companies) and skewed toward inactive or niche players, suggesting YC has consistently underweighted the supply-chain and financial-infrastructure problems that are arguably more binding constraints for smallholder farmers globally than production technology."
+}

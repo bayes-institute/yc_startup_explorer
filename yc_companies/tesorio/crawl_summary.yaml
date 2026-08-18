@@ -1,0 +1,58 @@
+slug: tesorio
+name: Tesorio
+website: https://www.tesorio.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.tesorio.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.tesorio.com/customers/securityscorecard
+    route: /customers/securityscorecard
+    file: customers/securityscorecard.md
+    status: success
+    images_saved: 0
+  - url: https://www.tesorio.com/customers
+    route: /customers
+    file: customers.md
+    status: success
+    images_saved: 0
+  - url: https://www.tesorio.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.tesorio.com/request-demo
+    route: /request-demo
+    file: request-demo.md
+    status: success
+    images_saved: 0
+  - url: https://www.tesorio.com/demo
+    route: /demo
+    file: demo.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.tesorio.com/images/3d/render-03.png
+    file: 01_render-03.png
+  - url: https://www.tesorio.com/images/g2/summer-2026/leader.svg
+    file: 02_leader.svg
+  - url: https://www.tesorio.com/images/g2/summer-2026/most-implementable.svg
+    file: 03_most-implementable.svg
+  - url: https://www.tesorio.com/images/g2/summer-2026/best-usability.svg
+    file: 04_best-usability.svg
+  - url: https://www.tesorio.com/images/g2/summer-2026/easiest-setup.svg
+    file: 05_easiest-setup.svg
+  - url: https://www.tesorio.com/images/g2/summer-2026/easiest-admin.svg
+    file: 06_easiest-admin.svg
+  - url: https://www.tesorio.com/images/g2/summer-2026/best-meets-requirements.svg
+    file: 07_best-meets-requirements.svg
+  - url: https://www.tesorio.com/images/g2/summer-2026/leader.svg
+    file: 08_leader.svg

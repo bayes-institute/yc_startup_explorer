@@ -1,0 +1,58 @@
+slug: outtalent
+name: Outtalent
+website: http://outtalent.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://outtalent.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://outtalent.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://outtalent.com/results
+    route: /results
+    file: results.md
+    status: success
+    images_saved: 0
+  - url: https://outtalent.com/mentors
+    route: /mentors
+    file: mentors.md
+    status: success
+    images_saved: 0
+  - url: https://outtalent.com/community
+    route: /community
+    file: community.md
+    status: success
+    images_saved: 0
+  - url: https://outtalent.com/company
+    route: /company
+    file: company.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://outtalent.com/mentors/Alexey%20Katsman.webp
+    file: 01_Alexey_20Katsman.webp
+  - url: https://outtalent.com/mentors/Alexey%20Katsman.webp
+    file: 02_Alexey_20Katsman.webp
+  - url: https://outtalent.com/mentors/Ivan%20Akimov.webp
+    file: 03_Ivan_20Akimov.webp
+  - url: https://outtalent.com/mentors/Ivan%20Akimov.webp
+    file: 04_Ivan_20Akimov.webp
+  - url: https://outtalent.com/mentors/Ksenia%20Tsyganova.webp
+    file: 05_Ksenia_20Tsyganova.webp
+  - url: https://outtalent.com/mentors/Ksenia%20Tsyganova.webp
+    file: 06_Ksenia_20Tsyganova.webp
+  - url: https://outtalent.com/team_photo_smile.jpg
+    file: 07_team_photo_smile.jpg
+  - url: https://outtalent.com/batch_call.png
+    file: 08_batch_call.png

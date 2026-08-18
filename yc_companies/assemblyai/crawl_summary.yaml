@@ -1,0 +1,58 @@
+slug: assemblyai
+name: AssemblyAI
+website: https://www.assemblyai.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.assemblyai.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.assemblyai.com/use-cases/ai-notetakers
+    route: /use-cases/ai-notetakers
+    file: use-cases/ai-notetakers.md
+    status: success
+    images_saved: 0
+  - url: https://www.assemblyai.com/use-cases/call-analytics
+    route: /use-cases/call-analytics
+    file: use-cases/call-analytics.md
+    status: success
+    images_saved: 0
+  - url: https://www.assemblyai.com/use-cases/medical-transcription
+    route: /use-cases/medical-transcription
+    file: use-cases/medical-transcription.md
+    status: success
+    images_saved: 0
+  - url: https://www.assemblyai.com/use-cases/dictation
+    route: /use-cases/dictation
+    file: use-cases/dictation.md
+    status: success
+    images_saved: 0
+  - url: https://www.assemblyai.com/use-cases/agent-assist
+    route: /use-cases/agent-assist
+    file: use-cases/agent-assist.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.assemblyai.com/_aai/images/customers/earmark.svg
+    file: 01_earmark.svg
+  - url: https://www.assemblyai.com/_aai/images/customers/earmark.svg
+    file: 02_earmark.svg
+  - url: https://www.assemblyai.com/_aai/images/customers/earmark.svg
+    file: 03_earmark.svg
+  - url: https://www.assemblyai.com/_aai/images/customers/earmark.svg
+    file: 04_earmark.svg
+  - url: https://www.assemblyai.com/_aai/images/customers/earmark.svg
+    file: 05_earmark.svg
+  - url: https://www.assemblyai.com/_aai/images/customers/earmark.svg
+    file: 06_earmark.svg
+  - url: https://www.assemblyai.com/_aai/images/customers/granola-logo.svg
+    file: 07_granola-logo.svg
+  - url: https://www.assemblyai.com/_aai/images/customers/granola-logo.svg
+    file: 08_granola-logo.svg

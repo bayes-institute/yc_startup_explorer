@@ -1,0 +1,33 @@
+slug: qfex
+name: QFEX
+website: https://qfex.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://qfex.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+images:
+  - url: https://www.qfex.com/app-shell-static-image.webp
+    file: 01_app-shell-static-image.webp
+  - url: https://www.qfex.com/onboarding-step-1-signup.webp
+    file: 02_onboarding-step-1-signup.webp
+  - url: https://www.qfex.com/onboarding-step-1-signup.webp
+    file: 03_onboarding-step-1-signup.webp
+  - url: https://www.qfex.com/office-computers.webp
+    file: 04_office-computers.webp
+  - url: https://www.qfex.com/people-looking-up-in-the-pit.webp
+    file: 05_people-looking-up-in-the-pit.webp
+  - url: https://www.qfex.com/icons/brand/qfex-logo-with-text.svg
+    file: 06_qfex-logo-with-text.svg
+  - url: https://www.qfex.com/icons/brand/qfex-logo-with-text.svg
+    file: 07_qfex-logo-with-text.svg
+  - url: https://www.qfex.com/icons/brand/qfex-logo-with-text.svg
+    file: 08_qfex-logo-with-text.svg

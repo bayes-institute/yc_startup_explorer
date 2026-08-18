@@ -1,0 +1,31 @@
+slug: mage-legal
+name: Mage Legal
+website: https://magelegal.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 0
+images_downloaded: 7
+skipped: null
+error: null
+pages:
+  - url: https://magelegal.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 7
+images:
+  - url: https://magelegal.com/assets/logos/nea.png
+    file: 01_nea.png
+  - url: https://magelegal.com/assets/logos/goodwater.svg
+    file: 02_goodwater.svg
+  - url: https://magelegal.com/assets/logos/gurtin-ventures.png
+    file: 03_gurtin-ventures.png
+  - url: https://magelegal.com/assets/logos/pioneer-fund.png
+    file: 04_pioneer-fund.png
+  - url: https://magelegal.com/assets/logo.svg
+    file: 05_logo.svg
+  - url: https://magelegal.com/assets/logo.svg
+    file: 06_logo.svg
+  - url: https://magelegal.com/assets/logos/y-combinator.svg
+    file: 07_y-combinator.svg

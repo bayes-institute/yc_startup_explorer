@@ -1,0 +1,42 @@
+slug: model-ml
+name: Model ML
+website: https://www.modelml.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.modelml.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.modelml.com/security
+    route: /security
+    file: security.md
+    status: success
+    images_saved: 0
+  - url: https://www.modelml.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.modelml.com/product/workflows
+    route: /product/workflows
+    file: product/workflows.md
+    status: success
+    images_saved: 0
+  - url: https://www.modelml.com/customers/investment-banking
+    route: /customers/investment-banking
+    file: customers/investment-banking.md
+    status: success
+    images_saved: 0
+  - url: https://www.modelml.com/customers/consulting
+    route: /customers/consulting
+    file: customers/consulting.md
+    status: success
+    images_saved: 0
+images: []

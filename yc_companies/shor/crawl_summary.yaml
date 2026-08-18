@@ -1,0 +1,56 @@
+slug: shor
+name: Shor
+website: https://www.shorpay.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.shorpay.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://shorpay.com/#pricing
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://docs.shorpay.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://docs.shorpay.com/platform/overview
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://docs.shorpay.com/platf"
+  - url: https://docs.shorpay.com/platform/security
+    route: /platform/security
+    file: platform/security.md
+    status: success
+    images_saved: 0
+  - url: https://docs.shorpay.com/platform/global-coverage
+    route: /platform/global-coverage
+    file: platform/global-coverage.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://shorpay.com/founders/daivik-light.webp
+    file: 01_daivik-light.webp
+  - url: https://shorpay.com/founders/avi-light.webp
+    file: 02_avi-light.webp
+  - url: https://shorpay.com/founders/swapneel-light.webp
+    file: 03_swapneel-light.webp
+  - url: https://shorpay.com/goodwater.svg
+    file: 04_goodwater.svg
+  - url: https://shorpay.com/polychain-capital.svg
+    file: 05_polychain-capital.svg
+  - url: https://shorpay.com/founders-capital.svg
+    file: 06_founders-capital.svg
+  - url: https://shorpay.com/tailark-map.svg
+    file: 07_tailark-map.svg
+  - url: https://shorpay.com/yc.svg
+    file: 08_yc.svg

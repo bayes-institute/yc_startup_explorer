@@ -1,0 +1,50 @@
+slug: entry
+name: Entry
+url: https://www.ycombinator.com/companies/entry
+tagline: Biometric sign in and identity verification platform
+description: Easily onboard, verify IDs, authenticate and continuously verify credentials and the identities of your users - in one place.
+batch: W17
+batch_name: Winter 2017
+status: Inactive
+year_founded: 2017
+team_size: 7
+location: Los Angeles, CA
+city: Los Angeles
+country: US
+industries:
+  - Machine Learning
+  - Biometrics
+  - AI
+market_industries:
+  primary: AI
+  secondary: null
+  segment:
+    l1: Vertical Intelligence
+    l2: Financial Services & Insurance
+    l3: Fraud, Identity & Financial Compliance
+    confidence: 0.6
+    adjacent: Horizontal Work > Business Operations > General Workflow & Back Office
+    rationale: Entry provides biometric sign-in and identity verification, which the taxonomy places under Fraud, Identity & Financial Compliance (KYC/identity). The product is general-purpose but identity verification most naturally competes in the regulated financial/compliance identity market.
+tags: null
+links:
+  website: http://getentry.com
+  linkedin: https://www.linkedin.com/company/entry1/
+  twitter: https://twitter.com/getentry_com
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Emil Mikhailov
+    role: Founder/CEO
+    bio: Founder & former CEO of XIX.ai, where I led the development of Entry—a sensorless biometric SSO with cutting-edge facial recognition and anti-spoofing. Raised $5M+ from Y Combinator (W17), Two Bear Capital, CabraVC, and top angel investors.  Previously a Staff Product Manager at Cribl, building Cribl Search, a federated search engine for machine data. Pilot, passionate about aviation and building new thing. Contributed to combating human trafficking, featured in Business Insider.
+    twitter: https://twitter.com/emilmikhailov
+    linkedin: https://linkedin.com/in/emilmikhailov1
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/499d324567f67b46018c50ec83bd5b4966aae31c.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 1483
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/91f99c3342f7ef67fe23f91952d7102c8d49d799.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

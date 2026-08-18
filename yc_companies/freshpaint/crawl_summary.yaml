@@ -1,0 +1,67 @@
+slug: freshpaint
+name: Freshpaint
+website: https://freshpaint.io
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://freshpaint.io
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.freshpaint.io/platform-overview
+    route: /platform-overview
+    file: platform-overview.md
+    status: success
+    images_saved: 0
+  - url: >-
+      https://www.freshpaint.io/ebooks-reports-and-more/buyers-guide-how-to-select-the-right-healthcare-marketing-platform
+    route: /ebooks-reports-and-more/buyers-guide-how-to-select-the-right-healthcare-marketing-platform
+    file: ebooks-reports-and-more/buyers-guide-how-to-select-the-right-healthcare-marketing-platform.md
+    status: success
+    images_saved: 0
+  - url: https://www.freshpaint.io/healthcare-integrations
+    route: /healthcare-integrations
+    file: healthcare-integrations.md
+    status: success
+    images_saved: 0
+  - url: https://www.freshpaint.io/case-studies/orthocarolina
+    route: /case-studies/orthocarolina
+    file: case-studies/orthocarolina.md
+    status: success
+    images_saved: 0
+  - url: https://www.freshpaint.io/case-studies/baptist-health-freshpaint
+    route: /case-studies/baptist-health-freshpaint
+    file: case-studies/baptist-health-freshpaint.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://cdn.prod.website-files.com/69bb0d1b9ec2bc0bbc348e19/69e6662d2520120832c4e6fc_69417c9f27f09ce1d0e0669d_HackensackMeridianHealth-Logo.svg.webp
+    file: 01_69e6662d2520120832c4e6fc_69417c9f27f.webp
+  - url: >-
+      https://cdn.prod.website-files.com/69bb0d1b9ec2bc0bbc348e19/69e6662d2520120832c4e6fc_69417c9f27f09ce1d0e0669d_HackensackMeridianHealth-Logo.svg.webp
+    file: 02_69e6662d2520120832c4e6fc_69417c9f27f.webp
+  - url: >-
+      https://cdn.prod.website-files.com/69bb0d1b9ec2bc0bbc348e19/69e6662d2520120832c4e6fc_69417c9f27f09ce1d0e0669d_HackensackMeridianHealth-Logo.svg.webp
+    file: 03_69e6662d2520120832c4e6fc_69417c9f27f.webp
+  - url: >-
+      https://cdn.prod.website-files.com/69bb0d1b9ec2bc0bbc348e19/69e6662d2520120832c4e6fc_69417c9f27f09ce1d0e0669d_HackensackMeridianHealth-Logo.svg.webp
+    file: 04_69e6662d2520120832c4e6fc_69417c9f27f.webp
+  - url: >-
+      https://cdn.prod.website-files.com/69bb0d1b9ec2bc0bbc348e19/69e6662d2520120832c4e6fc_69417c9f27f09ce1d0e0669d_HackensackMeridianHealth-Logo.svg.webp
+    file: 05_69e6662d2520120832c4e6fc_69417c9f27f.webp
+  - url: >-
+      https://cdn.prod.website-files.com/69bb0d1b9ec2bc0bbc348e19/69e6662d2520120832c4e6fc_69417c9f27f09ce1d0e0669d_HackensackMeridianHealth-Logo.svg.webp
+    file: 06_69e6662d2520120832c4e6fc_69417c9f27f.webp
+  - url: >-
+      https://cdn.prod.website-files.com/69bb0d1b9ec2bc0bbc348e19/69e6662d2520120832c4e6fc_69417c9f27f09ce1d0e0669d_HackensackMeridianHealth-Logo.svg.webp
+    file: 07_69e6662d2520120832c4e6fc_69417c9f27f.webp
+  - url: >-
+      https://cdn.prod.website-files.com/69bb0d1b9ec2bc0bbc348e19/69e6662d2520120832c4e6fc_69417c9f27f09ce1d0e0669d_HackensackMeridianHealth-Logo.svg.webp
+    file: 08_69e6662d2520120832c4e6fc_69417c9f27f.webp

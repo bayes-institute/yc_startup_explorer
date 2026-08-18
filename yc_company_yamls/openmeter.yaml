@@ -1,0 +1,69 @@
+slug: openmeter
+name: OpenMeter
+url: https://www.ycombinator.com/companies/openmeter
+tagline: Usage Metering, AI & API Monetization
+description: OpenMeter's mission is to standardize metering with the goal of becoming the data source for AI and API monetization. We've built an open-source platform that processes billions of events into our usage lake in a matter of seconds, which acts as the backbone that serves revenue and efficiency teams.
+batch: W23
+batch_name: Winter 2023
+status: Acquired
+year_founded: 2023
+team_size: 7
+location: null
+city: null
+country: null
+industries: null
+market_industries:
+  primary: AI
+  secondary: null
+  segment:
+    l1: Enabling AI
+    l2: Deploy & Control
+    l3: Evaluation, Observability & FinOps
+    confidence: 0.75
+    adjacent: Enabling AI > Deploy & Control > Inference, Serving & MLOps
+    rationale: OpenMeter standardizes usage metering and API monetization for AI/API businesses — a FinOps and billing-infrastructure product for AI teams managing usage-based cost and revenue. This fits the FinOps component of Evaluation, Observability & FinOps.
+tags: null
+links:
+  website: https://openmeter.io
+  linkedin: https://www.linkedin.com/company/openmeter
+  twitter: https://twitter.com/openmeterio
+  facebook: null
+  crunchbase: null
+  github: https://github.com/openmeterio
+founders:
+  - name: Peter Marton
+    role: Founder
+    bio: Hi, I'm Peter. I worked on Stripe's usage and cost platform and built Netflix's serverless infrastructure. Earlier, I co-founded RisingStack, a Node.js performance monitoring company. I recently co-founded OpenMeter.io to help AI & API companies monetize their usage.
+    twitter: http://twitter.com/slashdotpeter
+    linkedin: https://www.linkedin.com/in/petermarton
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/44bf01f55cf0dbad0476a7b85cf94133125b4bcd.jpg
+  - name: Andras Toth
+    role: Founder
+    bio: Andras is coming from an enterprise cloud and Kubernetes platform company Banzai Cloud (acquired by Cisco) where he mainly worked on the company's service mesh product, Backyards (renamed to Calisti). Previously, he worked at DataCamp and RisingStack & participated in Google Summer of Code two times.
+    twitter: https://twitter.com/tthndrs
+    linkedin: https://www.linkedin.com/in/andrás-tóth/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9bc89451e32d3a425e16471d76e864fb1d723ddc.jpg
+news:
+  - title: Kong Acquires OpenMeter to Bring API and AI Monetization to the Agentic Era  | Kong Inc.
+    url: https://konghq.com/blog/news/kong-acquires-openmeter
+    date: Sep 03, 2025
+  - title: OpenMeter makes it easier for companies to track usage-based billing | TechCrunch
+    url: https://techcrunch.com/2024/03/12/openmeter-makes-it-easier-for-companies-to-track-usage-based-billing/
+    date: Mar 12, 2024
+launches:
+  - title: 'OpenMeter.io: Real-time and scalable OSS metering'
+    url: https://www.ycombinator.com/launches/In0-openmeter-io-real-time-and-scalable-oss-metering
+    date: null
+  - title: Tailfin - Maximize revenue with usage-based pricing
+    url: https://www.ycombinator.com/launches/Hzb-tailfin-maximize-revenue-with-usage-based-pricing
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 27877
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/926363f3ba3f7c82e427f22950ca596e978572b5.png
+  primary_group_partner:
+    id: 36180
+    full_name: Harj Taggar
+    avatar_thumb_url: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/961d8c4637cf3d7d343edaf1aeab035cb12ec157.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAQC4NIECAPGTSIRXZ%2F20260809%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20260809T070740Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjELf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJHMEUCICVz6un0Toqf3PXsLf3ycxGLUW3tzbofJbUQYQ%2BRcoRVAiEA0oUE1SsVjP04e69LY1FhkPayuTzq1zpmeK6GQPefp%2Bcq7gMIgP%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgwwMDYyMDE4MTEwNzIiDHor81MrfYOLbr1U0irCA3kehlRFqVuKAU0RmR8tDV0cj6%2FHfvByUjQq0r%2Brt33qvEWWH0GU1ZBphOUoNVWGF6h8xzJ0KnOadOfgzJNi27eAWD0uw9eUm9jVKxUhfMHde%2FA83llNmidcDiow2%2B8QgYFG50umgoRqUEvmSPKwz8bsqRx3f3ywThxYVY6TuyRZJgk0VFNAfOZSiodbxayKYF%2F7ydSfs7z8XWJtNfrvTD2O%2BIENIkIJ1FKm9Mz5g9nig92ke2P%2B%2Fn%2FXVOlgxegkoxFEdfq%2BUIHM49ZkIRTROyHQPAVFWFJY6%2Fvc%2Fk8frw2%2B8NHhXDmudgMe6zmuE2euiC9yaaM8i37U8fHQS8lbxdhbbYFqI8HRRhcBEa%2B5s7PUM%2F2%2F64ZL8Hcb6i6FnKWVDIO%2F4l07FzvGNS9NlTFnIR7Z0bUa5sq62PGLNjRWoo5LVhquHlJdzs838z5k8Cm%2FvfSgqK%2F7eb8xj3FmzDNQyBswp6RF3s2jRdqkAPgQd6suLilxUYCw8sxuZD5z4qi%2F8hyI2uqsJQGIPAn5bQ9KpjY%2FP10c0QRhAoCKRWctRgGaY%2BVZ7tvA3GR2NO2hTDeXIOjnlSePXC0lyQAaARc5dtwplzCEzeDTBjqlAXQpZBOEjmniR1H7HmmDXakTWsdlywgrZbQJ%2BzLArkH7BZviy6BIXNNL9%2BM6lYN4xFHfgWLhbK3ctYrtfEx%2FBpuUb9zJhBbmOOC1R7YyqwUv0xa4LRlmOjcvy1cG2gEab%2BEaNuTbe25uLm6DjTyHlQ0s4RS83658uey0OdpNtjk2dWWOydUveiYKHMcVNLMlXcWTnfghKO1RY5%2FMG0PW9BTLmWgv%2Bg%3D%3D&X-Amz-SignedHeaders=host&X-Amz-Signature=f0a52a7af7b64aa2d64ff962df968b49aeee18fb66149a9a04ead18bf56fafaa
+    url: https://www.ycombinator.com/people/harj-taggar
+  scraped_at: '2026-08-09'

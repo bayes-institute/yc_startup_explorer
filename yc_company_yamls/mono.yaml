@@ -1,0 +1,58 @@
+slug: mono
+name: Mono
+url: https://www.ycombinator.com/companies/mono
+tagline: 'Plaid for Africa, but better. '
+description: 'We allow companies to access data from their customers bank accounts and allow them to debit money from these same bank accounts.  '
+batch: W21
+batch_name: Winter 2021
+status: Acquired
+year_founded: 2020
+team_size: 10
+location: Lagos, Nigeria
+city: Lagos
+country: NG
+industries:
+  - Fintech
+market_industries:
+  primary: Financial Services
+  secondary: null
+  segment:
+    l1: Financial Infrastructure & Developer Tools
+    l2: Open Banking & Financial Data APIs
+    confidence: 0.95
+    rationale: Mono (Africa) is explicitly 'Plaid for Africa' — connecting to customer bank accounts to retrieve data and enable debits. The taxonomy lists them as a canonical Open Banking example and the product description matches perfectly.
+tags: null
+links:
+  website: https://mono.co
+  linkedin: https://www.linkedin.com/company/withmono
+  twitter: https://twitter.com/mono_hq
+  facebook: https://facebook.com/mono_hq
+  crunchbase: mono
+  github: null
+founders:
+  - name: Abdulhamid Hassan
+    role: Founder
+    bio: CEO at Mono, Previously a product manager at Paystack
+    twitter: https://twitter.com/ijbkid
+    linkedin: https://www.linkedin.com/in/ijbkid/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/85a15bf65d6c2061c1a0af3bb864980ab976560b.jpg
+  - name: Prakhar Singh
+    role: Founder
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/whoisprakhar/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2ad080ecb18ced732e5e6d19a1b829b670877ae1.jpg
+news:
+  - title: Tiger Global backs African fintech Mono in $15M Series A round – TechCrunch
+    url: https://techcrunch.com/2021/10/11/tiger-global-backs-african-fintech-mono-in-15m-series-a-round/
+    date: Oct 11, 2021
+launches:
+  - title: 'OWO: Send Money from WhatsApp Instantly'
+    url: https://www.ycombinator.com/launches/Np4-owo-send-money-from-whatsapp-instantly
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 23265
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/b97c4db893c7132d2d6deeb08700784456ba75dc.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

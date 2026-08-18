@@ -1,0 +1,52 @@
+slug: lemonslice
+name: LemonSlice
+website: https://www.lemonslice.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 3
+pages_failed: 3
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.lemonslice.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://lemonslice.com/pricing
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://lemonslice.com/pricing"
+  - url: https://lemonslice.com/
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://lemonslice.com/\", wait"
+  - url: https://lemonslice.com/avatar-api
+    route: /avatar-api
+    file: avatar-api.md
+    status: success
+    images_saved: 8
+  - url: https://lemonslice.com/demo
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://lemonslice.com/demo\", "
+  - url: https://lemonslice.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://lemonslice.com/landing_assets/api-build/developer-example.png
+    file: 01_developer-example.png
+  - url: https://lemonslice.com/landing_assets/api-build/developer-example.png
+    file: 02_developer-example.png
+  - url: https://lemonslice.com/landing_assets/how-it-works/phone-glow.png
+    file: 03_phone-glow.png
+  - url: https://lemonslice.com/landing_assets/how-it-works/phone-glow.png
+    file: 04_phone-glow.png
+  - url: https://lemonslice.com/landing_assets/models/lemonslice-lite-badge-icon.svg
+    file: 05_lemonslice-lite-badge-icon.svg
+  - url: https://lemonslice.com/landing_assets/models/lemonslice-pro-badge-icon.svg
+    file: 06_lemonslice-pro-badge-icon.svg
+  - url: https://lemonslice.com/landing_assets/models/lemonslice-lite-badge-icon.svg
+    file: 07_lemonslice-lite-badge-icon.svg
+  - url: https://lemonslice.com/landing_assets/models/lemonslice-pro-badge-icon.svg
+    file: 08_lemonslice-pro-badge-icon.svg

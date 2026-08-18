@@ -1,0 +1,173 @@
+[
+  {
+    "slug": "stafbook",
+    "l1": "HR & People Operations",
+    "l2": "Payroll, HRIS & Global Employment",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": "HR & People Operations > Talent Acquisition & Workforce Sourcing",
+    "rationale": "StafBook is an all-in-one HR platform for SMEs across Southeast Asia, combining HR admin, payroll, and expense management. Primary positioning is payroll and HRIS for regional markets."
+  },
+  {
+    "slug": "strongintro",
+    "l1": "HR & People Operations",
+    "l2": "Talent Acquisition & Workforce Sourcing",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "StrongIntro is a recruiting tool that leverages employee networks for sourcing, positioning it clearly in talent acquisition and workforce sourcing."
+  },
+  {
+    "slug": "supersend",
+    "l1": "Sales, Marketing & Revenue Operations",
+    "l2": "Lead Intelligence & Outbound Engagement",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "SuperSend is an outreach automation platform for prospecting across email, LinkedIn, and other channels—classic lead generation and outbound engagement infrastructure."
+  },
+  {
+    "slug": "syncro",
+    "l1": "HR & People Operations",
+    "l2": "Employee Performance, Engagement & Development",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": "Sales, Marketing & Revenue Operations > CRM, Sales Execution & Pipeline Management",
+    "rationale": "Syncro positions itself as an intelligence layer for internal communications and culture, which maps to employee engagement and development. However, tagline lacks specificity."
+  },
+  {
+    "slug": "tabula",
+    "l1": "Business Finance & Back-Office Operations",
+    "l2": "Accounting, Procurement & Financial Administration",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Tabula is autonomous accounting software that automates financial back-office tasks—clearly positioned in accounting and financial administration for companies of all sizes."
+  },
+  {
+    "slug": "talentdrop",
+    "l1": "HR & People Operations",
+    "l2": "Talent Acquisition & Workforce Sourcing",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Sales, Marketing & Revenue Operations > CRM, Sales Execution & Pipeline Management",
+    "rationale": "Talentdrop is a personal hiring page tool that helps managers source talent through their networks. Primary use case is talent acquisition, though interface resembles sales/CRM workflow."
+  },
+  {
+    "slug": "tall-poppy",
+    "l1": "HR & People Operations",
+    "l2": "Employee Performance, Engagement & Development",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": null,
+    "rationale": "Tall Poppy builds tools for employee digital safety and harassment prevention, which falls under employee engagement, safety, and workplace culture development."
+  },
+  {
+    "slug": "tapengage",
+    "l1": "Sales, Marketing & Revenue Operations",
+    "l2": "Marketing Automation & Campaign Management",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": null,
+    "rationale": "TapEngage (acquired by Dropbox) focused on touch-friendly marketing. Limited description, but positioning suggests mobile-first marketing automation and campaign management."
+  },
+  {
+    "slug": "teleborder",
+    "l1": "HR & People Operations",
+    "l2": "Payroll, HRIS & Global Employment",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Teleborder is a dashboard for managing immigration and compliance for international employees—classic global employment and immigration management within the HRIS domain."
+  },
+  {
+    "slug": "tequitable",
+    "l1": "HR & People Operations",
+    "l2": "Employee Performance, Engagement & Development",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "tEQuitable is a platform for preventing harassment and addressing bias/discrimination in the workplace—directly aligned with employee engagement, safety, and culture management."
+  },
+  {
+    "slug": "the-muse",
+    "l1": "HR & People Operations",
+    "l2": "Talent Acquisition & Workforce Sourcing",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "The Muse is a values-based job search and hiring platform serving 7M+ monthly users. Acts as a job marketplace and hiring platform for employers—core talent acquisition."
+  },
+  {
+    "slug": "twenty",
+    "l1": "Sales, Marketing & Revenue Operations",
+    "l2": "CRM, Sales Execution & Pipeline Management",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Twenty is an open-source CRM built as a modern Salesforce alternative—directly positioned in sales execution and pipeline management."
+  },
+  {
+    "slug": "unsaddl",
+    "l1": "HR & People Operations",
+    "l2": "Employee Performance, Engagement & Development",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": null,
+    "rationale": "Unsaddl offers education benefits and leave of absence management to employers. While benefits-adjacent, the primary positioning is employee engagement and development enablement."
+  },
+  {
+    "slug": "urx",
+    "l1": "Sales, Marketing & Revenue Operations",
+    "l2": "Digital Advertising & Performance Marketing",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "URX (acquired by Pinterest) is a mobile ad network enabling publishers to monetize and advertisers to drive mobile commerce—classic digital advertising and performance marketing."
+  },
+  {
+    "slug": "vessel",
+    "l1": "Sales, Marketing & Revenue Operations",
+    "l2": "CRM, Sales Execution & Pipeline Management",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Sales, Marketing & Revenue Operations > Lead Intelligence & Outbound Engagement",
+    "rationale": "Vessel is a developer-first integration platform for GTM tools (CRM, sales engagement, marketing automation). Acts as infrastructure enabling sales and marketing workflows."
+  },
+  {
+    "slug": "webflow",
+    "l1": "Sales, Marketing & Revenue Operations",
+    "l2": "Content Marketing, SEO & Organic Growth",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": "Business Finance & Back-Office Operations > Accounting, Procurement & Financial Administration",
+    "rationale": "Webflow is a no-code web development platform. While used for building websites and content, it's primarily a development platform rather than pure marketing tool. Classification is genuinely borderline."
+  },
+  {
+    "slug": "wevorce",
+    "l1": "Legal Services & Compliance Technology",
+    "l2": "Consumer Legal Services & Access to Justice",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Wevorce is a divorce mediation and resolution platform for consumers—clearly positioned in consumer legal services and access to justice for family law matters."
+  },
+  {
+    "slug": "willing",
+    "l1": "Legal Services & Compliance Technology",
+    "l2": "Consumer Legal Services & Access to Justice",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Willing makes it easy for people to create legal wills without a lawyer—directly positioned in consumer-facing legal document creation and access-to-justice."
+  },
+  {
+    "slug": "worklytics",
+    "l1": "HR & People Operations",
+    "l2": "Employee Performance, Engagement & Development",
+    "l3": null,
+    "confidence": 0.87,
+    "adjacent": null,
+    "rationale": "Worklytics provides analytics to improve team collaboration and employee engagement by analyzing workplace data—positioned in people analytics and engagement management."
+  }
+]

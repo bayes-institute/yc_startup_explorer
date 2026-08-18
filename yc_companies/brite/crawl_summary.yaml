@@ -1,0 +1,59 @@
+slug: brite
+name: Brite
+website: https://britebenefits.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://britebenefits.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.britebenefits.com/features-guide-builder
+    route: /features-guide-builder
+    file: features-guide-builder.md
+    status: success
+    images_saved: 0
+  - url: https://www.britebenefits.com/features-launch-distribution
+    route: /features-launch-distribution
+    file: features-launch-distribution.md
+    status: success
+    images_saved: 0
+  - url: https://www.britebenefits.com/features-insights-optimization
+    route: /features-insights-optimization
+    file: features-insights-optimization.md
+    status: success
+    images_saved: 0
+  - url: https://www.britebenefits.com/features
+    route: /features
+    file: features.md
+    status: success
+    images_saved: 0
+  - url: https://www.britebenefits.com/how-it-works
+    route: /how-it-works
+    file: how-it-works.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/687faf1501735ecaecd43561/68924ec339876aa66d0a4c8b_USI%20Logo_GIS%20Logo.svg
+    file: 01_68924ec339876aa66d0a4c8b_USI_20Logo_.svg
+  - url: https://cdn.prod.website-files.com/687faf1501735ecaecd43561/6890e45aa6df1f1e3d8df94d_USI%20Logo.svg
+    file: 02_6890e45aa6df1f1e3d8df94d_USI_20Logo.svg
+  - url: https://cdn.prod.website-files.com/687faf1501735ecaecd43561/6890e419ba51ce89376eb3f0_Risk%20Logo.svg
+    file: 03_6890e419ba51ce89376eb3f0_Risk_20Logo.svg
+  - url: https://cdn.prod.website-files.com/687faf1501735ecaecd43561/6890e564ad6b4018e416bdf6_Epic%20Logo.svg
+    file: 04_6890e564ad6b4018e416bdf6_Epic_20Logo.svg
+  - url: https://cdn.prod.website-files.com/687faf1501735ecaecd43561/6890e54d93031f3f7047f45d_Alliant%20Logo.svg
+    file: 05_6890e54d93031f3f7047f45d_Alliant_20L.svg
+  - url: https://cdn.prod.website-files.com/687faf1501735ecaecd43561/68924ce0abc12e6e0caa3135_USI%20Logo_Podium%20logo.svg
+    file: 06_68924ce0abc12e6e0caa3135_USI_20Logo_.svg
+  - url: https://cdn.prod.website-files.com/687faf1501735ecaecd43561/68924ce55a643a7fae839dee_USI%20Logo_Blender%20logo.svg
+    file: 07_68924ce55a643a7fae839dee_USI_20Logo_.svg
+  - url: >-
+      https://cdn.prod.website-files.com/687faf1501735ecaecd43561/68924cec471a3b75400bf695_USI%20Logo_Gallagher%20Logo.svg
+    file: 08_68924cec471a3b75400bf695_USI_20Logo_.svg

@@ -1,0 +1,46 @@
+slug: end-close
+name: End Close
+website: https://endclose.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 2
+skipped: null
+error: null
+pages:
+  - url: https://endclose.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://www.endclose.com/pricing-calculator
+    route: /pricing-calculator
+    file: pricing-calculator.md
+    status: success
+    images_saved: 0
+  - url: https://www.endclose.com/security
+    route: /security
+    file: security.md
+    status: success
+    images_saved: 0
+  - url: https://www.endclose.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://endclose.com/docs
+    route: /docs
+    file: docs.md
+    status: success
+    images_saved: 0
+  - url: https://status.endclose.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.endclose.com/xero.svg?dpl=dpl_7QvVYAqRLPf4JUb5xWxqRvK6GyxF
+    file: 01_xero.svg
+  - url: https://www.endclose.com/xero.svg?dpl=dpl_7QvVYAqRLPf4JUb5xWxqRvK6GyxF
+    file: 02_xero.svg

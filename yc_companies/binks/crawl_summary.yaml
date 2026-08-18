@@ -1,0 +1,56 @@
+slug: binks
+name: Binks
+website: https://getbinks.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://getbinks.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 7
+  - url: https://getbinks.com/collections/all-products
+    route: /collections/all-products
+    file: collections/all-products.md
+    status: success
+    images_saved: 1
+  - url: https://getbinks.com/products/saree-blouse-gold-vine-embroidery-on-cream-tissue-fabric-kiara-tyohaar
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://getbinks.com/products/"
+  - url: https://getbinks.com/products/saree-blouse-ivory-mist-plain-cotton-ananya-rozaana
+    route: /products/saree-blouse-ivory-mist-plain-cotton-ananya-rozaana
+    file: products/saree-blouse-ivory-mist-plain-cotton-ananya-rozaana.md
+    status: success
+    images_saved: 0
+  - url: https://getbinks.com/products/saree-blouse-raven-black-rekha-rozaana
+    route: /products/saree-blouse-raven-black-rekha-rozaana
+    file: products/saree-blouse-raven-black-rekha-rozaana.md
+    status: success
+    images_saved: 0
+  - url: https://getbinks.com/products/revathi-x-tyohaar-elbow-sleeves-chilli-red-mangalgiri-cotton-saree-blouse
+    route: /products/revathi-x-tyohaar-elbow-sleeves-chilli-red-mangalgiri-cotton-saree-blouse
+    file: products/revathi-x-tyohaar-elbow-sleeves-chilli-red-mangalgiri-cotton-saree-blouse.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://getbinks.com/cdn/shop/files/ChatGPT_Image_Jun_22_2026_02_23_57_PM.png?v=1782118476&width=1400
+    file: 01_ChatGPT_Image_Jun_22_2026_02_23_57_P.png
+  - url: https://getbinks.com/cdn/shop/files/8R1A3823.jpg?v=1782118558&width=1400
+    file: 02_8R1A3823.jpg
+  - url: https://getbinks.com/cdn/shop/files/Binks_Kurta_BarkhaPurple_1.jpg?v=1757936224&width=500
+    file: 04_Binks_Kurta_BarkhaPurple_1.jpg
+  - url: https://getbinks.com/cdn/shop/files/Binks_Lehenga-Set_SurayyaMulti-colour_1_d2a96d16.jpg?v=1760962283&width=500
+    file: 05_Binks_Lehenga-Set_SurayyaMulti-colou.jpg
+  - url: https://getbinks.com/cdn/shop/files/Binks_Lehenga-Set_NaazMulti-colour_1.jpg?v=1759750157&width=500
+    file: 06_Binks_Lehenga-Set_NaazMulti-colour_1.jpg
+  - url: https://getbinks.com/cdn/shop/files/Binks_Lehenga-Set_MahrooCream_1.jpg?v=1763392300&width=500
+    file: 07_Binks_Lehenga-Set_MahrooCream_1.jpg
+  - url: https://getbinks.com/cdn/shop/files/Binks_Lehenga-Set_MabihaGreen_1.jpg?v=1775486583&width=500
+    file: 08_Binks_Lehenga-Set_MabihaGreen_1.jpg
+  - url: https://getbinks.com/cdn/shop/files/Binks_Saree-Blouse_KiaraGold_1.jpg?v=1758001340&width=1400
+    file: 08_Binks_Saree-Blouse_KiaraGold_1.jpg

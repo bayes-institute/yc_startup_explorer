@@ -1,0 +1,53 @@
+slug: proxino
+name: Proxino
+url: https://www.ycombinator.com/companies/proxino
+tagline: Javascript proxy.
+description: Proxino is a cloud platform for monitoring and debugging client-side JavaScript.
+batch: S11
+batch_name: Summer 2011
+status: Inactive
+year_founded: 2011
+team_size: null
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Developer Tools
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: APIs, Integration & Communication Infrastructure
+    confidence: 0.75
+    adjacent: Developer Platform & Infrastructure > Observability, Reliability & DevOps Operations
+    rationale: Proxino is a JavaScript proxy service — a developer infrastructure tool for routing, monitoring, or intercepting JavaScript traffic, fitting the APIs and integration infrastructure category.
+tags: null
+links:
+  website: http://proxino.com
+  linkedin: null
+  twitter: null
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/proxino
+  github: null
+founders:
+  - name: Muzzammil (MZ) Zaveri
+    role: Founder
+    bio: YC S11
+    twitter: https://twitter.com/mzaveri
+    linkedin: https://www.linkedin.com/in/mzaveri/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/527bacfc9cc3c57c09cca37a54bbbaf87d3d62d5.jpg
+  - name: Ethan Fast
+    role: Founder
+    bio: null
+    twitter: https://twitter.com/unignorant
+    linkedin: https://www.linkedin.com/in/ethanfast/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/492beb37363ca88d70c7258fed93bbc6ccf4e183.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 81
+  small_logo_url: null
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

@@ -1,0 +1,46 @@
+slug: dayflow
+name: Dayflow
+website: https://www.dayflow.so
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 3
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.dayflow.so
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.dayflow.so/pricing/
+    route: /pricing/
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.dayflow.so/vision/
+    route: /vision/
+    file: vision.md
+    status: success
+    images_saved: 0
+  - url: https://www.dayflow.so/blog/
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.dayflow.so/blog/\","
+images:
+  - url: https://www.dayflow.so/images/syw-timeline-1128.webp
+    file: 01_syw-timeline-1128.webp
+  - url: https://www.dayflow.so/images/syw-daily-1128.webp
+    file: 02_syw-daily-1128.webp
+  - url: https://www.dayflow.so/images/syw-weekly-1128.webp
+    file: 03_syw-weekly-1128.webp
+  - url: https://www.dayflow.so/images/syw-chat-1128.webp
+    file: 04_syw-chat-1128.webp
+  - url: https://www.dayflow.so/images/built-standup-2000.webp
+    file: 05_built-standup-2000.webp
+  - url: https://www.dayflow.so/images/built-focus-2000.webp
+    file: 06_built-focus-2000.webp
+  - url: https://www.dayflow.so/images/companion-visual.webp
+    file: 07_companion-visual.webp
+  - url: https://www.dayflow.so/images/pby-card-1.webp
+    file: 08_pby-card-1.webp

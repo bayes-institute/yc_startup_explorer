@@ -1,0 +1,41 @@
+slug: mux
+name: Mux
+website: http://mux.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://mux.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+images:
+  - url: >-
+      https://cdn.sanity.io/images/2ejqxsnu/production/454c44f419e4f1856ebc18743433c6eefe6d7284-1000x385.svg?auto=format&fit=max&w=3840
+    file: 01_454c44f419e4f1856ebc18743433c6eefe6d.svg
+  - url: >-
+      https://cdn.sanity.io/images/2ejqxsnu/production/7d8925312aed3d83ed67fc27e65743cada225d29-1423x236.svg?auto=format&fit=max&w=3840
+    file: 02_7d8925312aed3d83ed67fc27e65743cada22.svg
+  - url: >-
+      https://cdn.sanity.io/images/2ejqxsnu/production/d23443dc184d9775e606fd3170bdd43150bb7b89-1423x230.svg?auto=format&fit=max&w=3840
+    file: 03_d23443dc184d9775e606fd3170bdd43150bb.svg
+  - url: >-
+      https://cdn.sanity.io/images/2ejqxsnu/production/d23443dc184d9775e606fd3170bdd43150bb7b89-1423x230.svg?auto=format&fit=max&w=3840
+    file: 04_d23443dc184d9775e606fd3170bdd43150bb.svg
+  - url: >-
+      https://cdn.sanity.io/images/2ejqxsnu/production/d23443dc184d9775e606fd3170bdd43150bb7b89-1423x230.svg?auto=format&fit=max&w=3840
+    file: 05_d23443dc184d9775e606fd3170bdd43150bb.svg
+  - url: >-
+      https://cdn.sanity.io/images/2ejqxsnu/production/d23443dc184d9775e606fd3170bdd43150bb7b89-1423x230.svg?auto=format&fit=max&w=3840
+    file: 06_d23443dc184d9775e606fd3170bdd43150bb.svg
+  - url: >-
+      https://cdn.sanity.io/images/2ejqxsnu/production/0182713dc696cfcce046d3fd544b026b6ba628e2-730x212.png?auto=format&fit=max&w=3840
+    file: 07_0182713dc696cfcce046d3fd544b026b6ba6.png
+  - url: >-
+      https://cdn.sanity.io/images/2ejqxsnu/production/89bbd86582cc71978acbee5bf407133066e573fd-1344x895.png?auto=format&fit=max&w=3840
+    file: 08_89bbd86582cc71978acbee5bf407133066e5.png

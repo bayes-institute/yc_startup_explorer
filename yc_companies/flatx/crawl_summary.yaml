@@ -1,0 +1,33 @@
+slug: flatx
+name: FlatX
+website: https://www.flatx.co/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.flatx.co/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+images:
+  - url: https://www.flatx.co/home-line.svg
+    file: 01_home-line.svg
+  - url: https://www.flatx.co/feature-line.png
+    file: 02_feature-line.png
+  - url: https://www.flatx.co/recent-line.png
+    file: 03_recent-line.png
+  - url: https://www.flatx.co/hero-image.svg
+    file: 04_hero-image.svg
+  - url: https://www.flatx.co/p1.png
+    file: 05_p1.png
+  - url: https://www.flatx.co/p1.png
+    file: 06_p1.png
+  - url: https://www.flatx.co/p2.png
+    file: 07_p2.png
+  - url: https://www.flatx.co/p3.png
+    file: 08_p3.png

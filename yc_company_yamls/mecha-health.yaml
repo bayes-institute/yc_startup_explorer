@@ -1,0 +1,81 @@
+slug: mecha-health
+name: Mecha Health
+url: https://www.ycombinator.com/companies/mecha-health
+tagline: Foundation models to automate x-ray analysis for radiologists
+description: "Mecha Health builds foundation models to automate x-ray analysis for radiologists. We take medical images and process them using proprietary models to produce accurate draft medical reports. Our first model was built in less than two months, and beat Microsoft, Google, and OpenAI on clinical accuracy metrics. On top of that, it’s two orders of magnitude smaller and trained with a quarter of the data.\r\n\r\nWe are partnering with the largest privately owned radiology practice in the US and a multinational tele-radiology company to provide them with their own foundation model, enabling their radiologists to go from reading 1 scan per hour to 1 scan every 5 minutes. By charging on a per scan basis, x-ray report generation represents a 40B+ market opportunity. "
+batch: W25
+batch_name: Winter 2025
+status: Active
+year_founded: 2024
+team_size: 4
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Artificial Intelligence
+  - Machine Learning
+  - Computer Vision
+  - Health Tech
+  - Healthcare
+market_industries:
+  primary: AI
+  secondary: Healthcare
+  segment:
+    l1: Vertical Intelligence
+    l2: Healthcare Delivery
+    l3: Clinical Care, Diagnostics & Documentation
+    confidence: 0.97
+    rationale: Mecha Health builds foundation models to automate x-ray analysis for radiologists — a core medical imaging diagnostics AI product.
+tags: null
+links:
+  website: https://www.mecha-health.ai/
+  linkedin: https://www.linkedin.com/company/mecha-health/
+  twitter: null
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Ahmed Abdulaal
+    role: Founder
+    bio: Medical doctor @Imperial, where I gained entry to the most competitive deanery in the country. Microsoft PhD scholar in machine learning @UCL - I have more than 20 peer reviewed publications in medicine, digital healthcare, and machine learning - including first author publications in top AI venues such as ICLR. 360+ citations on google scholar. Ex Research Scientist at the Center for Artificial Intelligence @AstraZeneca. Building the future of automated radiology @Mecha Health.
+    twitter: https://x.com/AAY1993
+    linkedin: https://www.linkedin.com/in/ahmed-abdulaal-5b8b6a295/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/47903da794d7f4d6b321cfcd16ef868b0cfcf586.jpg
+  - name: Hugo Fry
+    role: Founder
+    bio: Mathematics (BA) and Physics (MSc) graduate from the University of Cambridge, ranking top 30 in the university. British Physics Olympiad participant, ranking in the top 11 in the UK. Former ML interpretability research scholar (MATS), where I was the first in the world to use Sparse Autoencoders on vision models. My research has been cited by Anthropic and Google DeepMind. Currently working on building state of the art radiology report generation AI in a way that is interpretable and safe.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/hugo-fry-825828271/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/79920f2bd30552a4582e64400474702ed96fb8eb.jpg
+  - name: Ayodeji Ijishakin
+    role: Founder
+    bio: 'I am a Machine Learning & Medical Imaging PhD candidate from University College London (UCL). During my PhD I published work at tier-one Machine Learning venues (NeurIPS, ICML & ICLR), and was invited to present my work at international medical imaging conferences, Digitas, & Harvard Medical School. Before this startup I was poached by my Professors from UCL including the Head of Computer Science to be CEO for their spin-out. Currently building Radiology 3.0 by Automating reporting. '
+    twitter: https://x.com/AIjishakin
+    linkedin: https://www.linkedin.com/in/ayodeji-ijishakin-b6208b1a9/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/91a8103e7adc247e6c59cde54f1798dbb2c12e3f.jpg
+  - name: Nina Montaña Brown
+    role: Founder
+    bio: |-
+      Solving the interpretive moment in radiology.
+
+      ex-ML Engineer across multiple medical device startups, with experience in FDA and CE marked medical devices, as well as LLM safety in healthcare. My PhD in Medical Imaging (UCL) focussed on surgical vision; my work has been patented, cited 100+ times, and published across the world's highest impact scientific venues (Nature, NeurIPS, ICLR).
+    twitter: null
+    linkedin: https://www.linkedin.com/in/nina-monta%C3%B1a-brown-6aa24b133/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4399f9dcfff9db94bacec22dd876670a6b70d5cb.jpg
+news:
+  - title: Mecha Health Raises $4.1M Seed Round
+    url: https://www.mecha-health.ai/blog/Mecha-raises-seed
+    date: Nov 03, 2025
+launches:
+  - title: Mecha Health - Vision-language foundation models, that scale healthcare.
+    url: https://www.ycombinator.com/launches/PN3-mecha-health-vision-language-foundation-models-that-scale-healthcare
+    date: null
+  - title: Mecha Health 🩻 Trustworthy medical image reporting using AI
+    url: https://www.ycombinator.com/launches/MeX-mecha-health-trustworthy-medical-image-reporting-using-ai
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 30251
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/e851087b2c25e5bd175d39d8631791d74e04ebb1.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

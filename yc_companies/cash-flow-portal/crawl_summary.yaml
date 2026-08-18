@@ -1,0 +1,33 @@
+slug: cash-flow-portal
+name: Cash Flow Portal
+website: https://www.cashflowportal.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.cashflowportal.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+images:
+  - url: https://www.cashflowportal.com/_next/static/media/hero-texture.da560051.svg
+    file: 01_hero-texture_da560051.svg
+  - url: https://www.cashflowportal.com/_next/static/media/footer-texture.860ee3b1.svg
+    file: 02_footer-texture_860ee3b1.svg
+  - url: https://www.cashflowportal.com/_next/static/media/logo-cashflow-light.b3b2d41f.svg
+    file: 03_logo-cashflow-light_b3b2d41f.svg
+  - url: https://www.cashflowportal.com/_next/static/media/back-by-yc.28e4a74e.svg
+    file: 04_back-by-yc_28e4a74e.svg
+  - url: https://www.cashflowportal.com/_next/static/media/icon-location.ee36a7f7.svg
+    file: 05_icon-location_ee36a7f7.svg
+  - url: https://www.cashflowportal.com/_next/static/media/icon-capterra.8d38d7b6.svg
+    file: 06_icon-capterra_8d38d7b6.svg
+  - url: https://www.cashflowportal.com/_next/static/media/back-by-yc-light.f685d06b.svg
+    file: 07_back-by-yc-light_f685d06b.svg
+  - url: https://www.cashflowportal.com/_next/static/media/icon-soc.bfe13081.svg
+    file: 08_icon-soc_bfe13081.svg

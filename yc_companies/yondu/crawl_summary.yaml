@@ -1,0 +1,64 @@
+slug: yondu
+name: Yondu
+website: https://yondu.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://yondu.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.yondu.ai/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.yondu.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.yondu.ai/what-were-automating
+    route: /what-were-automating
+    file: what-were-automating.md
+    status: success
+    images_saved: 0
+  - url: https://www.yondu.ai/partner-with-us
+    route: /partner-with-us
+    file: partner-with-us.md
+    status: success
+    images_saved: 0
+  - url: https://www.yondu.ai/ourblog
+    route: /ourblog
+    file: ourblog.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://cdn.prod.website-files.com/68b78b24b8c6d7f8c97cb125/68b8afdc13baffdbd3a5a225_Screenshot_2025-09-03_at_2.14.53_PM-removebg-preview.png
+    file: 01_68b8afdc13baffdbd3a5a225_Screenshot_.png
+  - url: https://cdn.prod.website-files.com/68b78b24b8c6d7f8c97cb125/69b9e4356f434198cff31295_Untitled%20design%20(2).png
+    file: 02_69b9e4356f434198cff31295_Untitled_20.png
+  - url: https://cdn.prod.website-files.com/68b78b24b8c6d7f8c97cb125/68e051ce0273b3cbcdfea088_Untitled%20design%20(6).jpg
+    file: 03_68e051ce0273b3cbcdfea088_Untitled_20.jpg
+  - url: >-
+      https://cdn.prod.website-files.com/68b78b24b8c6d7f8c97cb125/68b9e377a317559a8371665f_Untitled%20design%20(1)%20copy%202.jpg
+    file: 04_68b9e377a317559a8371665f_Untitled_20.jpg
+  - url: >-
+      https://cdn.prod.website-files.com/68b78b24b8c6d7f8c97cb125/68d58e8bb335e21151ebbaad_Screenshot_2025-09-25_at_11.43.35_AM-removebg-preview.png
+    file: 05_68d58e8bb335e21151ebbaad_Screenshot_.png
+  - url: >-
+      https://cdn.prod.website-files.com/68b78b24b8c6d7f8c97cb125/68b89412b9c1d4122d4184c5_download-5-removebg-preview.png
+    file: 06_68b89412b9c1d4122d4184c5_download-5-.png
+  - url: >-
+      https://cdn.prod.website-files.com/68b78b24b8c6d7f8c97cb125/68b89412b9c1d4122d4184c5_download-5-removebg-preview.png
+    file: 07_68b89412b9c1d4122d4184c5_download-5-.png
+  - url: >-
+      https://cdn.prod.website-files.com/68b78b24b8c6d7f8c97cb125/68b895536a2b2763c8f6d390_Screenshot_2025-09-03_at_12.21.00_PM-removebg-preview.png
+    file: 08_68b895536a2b2763c8f6d390_Screenshot_.png

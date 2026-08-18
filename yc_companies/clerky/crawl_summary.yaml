@@ -1,0 +1,60 @@
+slug: clerky
+name: Clerky
+website: https://www.clerky.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.clerky.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.clerky.com/startups/products
+    route: /startups/products
+    file: startups/products.md
+    status: success
+    images_saved: 0
+  - url: https://www.clerky.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.clerky.com/startup-products#post-incorporation-setup
+    route: /startup-products
+    file: startup-products.md
+    status: success
+    images_saved: 0
+  - url: https://www.clerky.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.clerky.com/comparison
+    route: /comparison
+    file: comparison.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://cdn.prod.website-files.com/64bfd4a79278e7a8fe5b8d39/64bfd4a79278e7a8fe5b8d91_icon_pricing-pay-per-use%20copy%203.svg
+    file: 01_64bfd4a79278e7a8fe5b8d91_icon_pricin.svg
+  - url: >-
+      https://cdn.prod.website-files.com/64bfd4a79278e7a8fe5b8d39/64bfd4a79278e7a8fe5b8d93_icon_pricing-lifetime-package%201.svg
+    file: 02_64bfd4a79278e7a8fe5b8d93_icon_pricin.svg
+  - url: https://cdn.prod.website-files.com/64bfd4a79278e7a8fe5b8d39/64bfd4a79278e7a8fe5b8d74_logo_y-combinator.svg
+    file: 03_64bfd4a79278e7a8fe5b8d74_logo_y-comb.svg
+  - url: https://cdn.prod.website-files.com/64bfd4a79278e7a8fe5b8d39/64bfd4a79278e7a8fe5b8d6f_photo_founders%20(1).png
+    file: 04_64bfd4a79278e7a8fe5b8d6f_photo_found.png
+  - url: https://cdn.prod.website-files.com/64bfd4a79278e7a8fe5b8d7e/64bfd4a79278e7a8fe5b8dc5_logo_coinbase.svg
+    file: 05_64bfd4a79278e7a8fe5b8dc5_logo_coinba.svg
+  - url: https://cdn.prod.website-files.com/64bfd4a79278e7a8fe5b8d7e/64bfd4a79278e7a8fe5b8dee_logo_gusto.svg
+    file: 06_64bfd4a79278e7a8fe5b8dee_logo_gusto.svg
+  - url: https://cdn.prod.website-files.com/64bfd4a79278e7a8fe5b8d7e/64bfd4a79278e7a8fe5b8dc5_logo_coinbase.svg
+    file: 07_64bfd4a79278e7a8fe5b8dc5_logo_coinba.svg
+  - url: https://cdn.prod.website-files.com/64bfd4a79278e7a8fe5b8d7e/64bfd4a79278e7a8fe5b8dee_logo_gusto.svg
+    file: 08_64bfd4a79278e7a8fe5b8dee_logo_gusto.svg

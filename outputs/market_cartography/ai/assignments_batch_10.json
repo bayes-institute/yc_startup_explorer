@@ -1,0 +1,722 @@
+[
+  {
+    "slug": "flagright",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Fraud, Identity & Financial Compliance",
+    "confidence": 0.92,
+    "adjacent": "Vertical Intelligence > Financial Services & Insurance > Banking, Lending, Payments & Investing",
+    "rationale": "Flagright is purpose-built for AML compliance at fintechs and banks, covering transaction monitoring, customer screening, and financial-crime reporting with an AI layer. This is squarely in the fraud/AML/KYC segment of regulated financial services."
+  },
+  {
+    "slug": "flair-labs",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.83,
+    "adjacent": "Enabling AI > Build & Orchestrate > Voice & Speech Infrastructure",
+    "rationale": "Flair Labs builds autonomous voice-and-text agent workflows specifically for mortgage lenders, making it a vertical AI product for the lending industry. Its deep focus on lending workflows places it in Banking & Lending rather than a general voice-infra bucket."
+  },
+  {
+    "slug": "flatx",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Real Estate, Architecture & Property",
+    "confidence": 0.82,
+    "adjacent": "Personal AI > Manage Life > Personal Finance, Shopping & Home",
+    "rationale": "FlatX is an AI-powered rental platform targeting young urban renters in India, helping them find flats and flatmates without brokers. The core value is in property transactions and rental operations, fitting Real Estate."
+  },
+  {
+    "slug": "fleetline",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Logistics, Supply Chain & Fleet",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Fleetline builds an algorithmic load planner for mid-to-large trucking fleets, directly addressing fleet planning and route optimization in logistics. This is a clear fit for Logistics, Supply Chain & Fleet."
+  },
+  {
+    "slug": "fleetworks",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Logistics, Supply Chain & Fleet",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "FleetWorks is rebuilding the freight marketplace using AI to match trucks with jobs in the $1 trillion freight market. Freight brokerage and truck matching are canonical logistics use cases."
+  },
+  {
+    "slug": "flexdesk",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Real Estate, Architecture & Property",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "FlexDesk deploys AI agents for corporate real estate teams to manage their largest non-payroll expense, integrating data from brokers, landlords, and internal sources. Corporate real estate management is a property-specific vertical workflow."
+  },
+  {
+    "slug": "flick",
+    "l1": "Personal AI",
+    "l2": "Create & Produce",
+    "l3": "Personal Creation & Productivity",
+    "confidence": 0.72,
+    "adjacent": "Vertical Intelligence > Media & Entertainment > Media, Creator & Entertainment Operations",
+    "rationale": "Flick is an AI filmmaking tool that lets individuals create Hollywood-level short films, positioning it as a consumer creative tool. The consumer-directed framing edges it toward Personal AI, though professional creator use would push it toward Media & Entertainment."
+  },
+  {
+    "slug": "flike",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.90,
+    "adjacent": "Horizontal Work > Revenue > Marketing, Advertising & Growth",
+    "rationale": "Flike trains AI models on product marketing knowledge to generate high-converting sales emails for sales teams. This is AI applied to outbound sales communication, a core Sales & Prospecting use case."
+  },
+  {
+    "slug": "flint-2",
+    "l1": "Vertical Intelligence",
+    "l2": "Education & Training",
+    "l3": "Institutional Learning & Teaching",
+    "confidence": 0.93,
+    "adjacent": "Personal AI > Learn & Advance > Learning, Tutoring & Career",
+    "rationale": "Flint is an AI-powered personalized learning platform sold to K-12 schools, helping teachers deliver individualized instruction. The institutional buyer (schools, teachers) and curriculum integration place it firmly in Institutional Learning & Teaching."
+  },
+  {
+    "slug": "flock-safety",
+    "l1": "Vertical Intelligence",
+    "l2": "Public Sector",
+    "l3": "Defense, Aerospace & Public Safety",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Flock Safety is a public safety operating system that uses AI and computer vision to help communities and law enforcement eliminate crime. Serving law enforcement and public-safety bodies places it squarely in the Public Sector defense/safety segment."
+  },
+  {
+    "slug": "flockjay",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.72,
+    "adjacent": "Vertical Intelligence > Education & Training > Workforce & Skills Training",
+    "rationale": "Flockjay delivers AI-driven learning, content, and coaching specifically for sales teams. While it has a strong training flavor, the end buyer is a sales leader seeking team performance, placing it in Sales & Prospecting over generic workforce training."
+  },
+  {
+    "slug": "floot",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Software Engineering & IT > Coding, Build & Documentation",
+    "rationale": "Floot is a no-code environment for non-coders to build real web apps using AI, targeting the low-code/no-code developer segment. This positions it as an AI App Builder in the enabling layer rather than a professional coding tool."
+  },
+  {
+    "slug": "florin",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Insurance Distribution & Operations",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Florin is a full-stack insurance carrier where an AI model performs underwriting, replacing human underwriters entirely. This is a deep insurance-vertical product, automating the core insurance underwriting and operations function."
+  },
+  {
+    "slug": "flott-hq",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Logistics, Supply Chain & Fleet",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Flott HQ is an AI-native operating system for vehicle fleet management, helping transport and logistics companies run leaner operations. Fleet management is a core Logistics, Supply Chain & Fleet use case."
+  },
+  {
+    "slug": "flowbot",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.78,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Flowbot is described as a natural language-driven programming assistant, which maps to AI code generation and developer copilot tooling. Limited description makes this moderately confident; it targets software developers as the primary user."
+  },
+  {
+    "slug": "flower",
+    "l1": "Enabling AI",
+    "l2": "Models & Training",
+    "l3": "Training, Fine-tuning & Optimization",
+    "confidence": 0.90,
+    "adjacent": "Enabling AI > Data & Context > Data Pipelines & Transformation",
+    "rationale": "Flower Labs is the creator of the most popular open-source federated learning framework, enabling AI training on distributed data without centralizing it. Federated learning is a training methodology, firmly in the Models & Training segment."
+  },
+  {
+    "slug": "flowglad",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "General Workflow & Back Office",
+    "confidence": 0.75,
+    "adjacent": "Horizontal Work > Business Operations > Enterprise Agents & AI Coworkers",
+    "rationale": "Flowglad provides a unified home for cross-system automations, context, and knowledge for teams, spanning multiple functions. Its cross-functional workflow automation scope without a single-function focus places it in General Workflow & Back Office."
+  },
+  {
+    "slug": "flowiseai",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.88,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "FlowiseAI is an open-source GenAI development platform using a low-code approach to help developers build and manage LLM applications. This is a canonical AI App Builder targeting developers as the primary customer."
+  },
+  {
+    "slug": "flowmanual",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Construction & Field Operations",
+    "confidence": 0.87,
+    "adjacent": null,
+    "rationale": "FlowManual is an all-in-one AI bidding and purchasing platform for general and MEP contractors, automating construction back-office workflows. Construction-specific bidding and procurement places it squarely in Construction & Field Operations."
+  },
+  {
+    "slug": "floworks",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.80,
+    "adjacent": "Horizontal Work > Business Operations > Enterprise Agents & AI Coworkers",
+    "rationale": "Floworks builds a suite of AI employees — AI SDR, AI RevOps, AI EA — with sales automation as the primary entry point. While it has EA and RevOps components, the dominant positioning as AI sales employees makes Sales & Prospecting the best fit."
+  },
+  {
+    "slug": "flowscope",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "General Workflow & Back Office",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Business Operations > Enterprise Agents & AI Coworkers",
+    "rationale": "Flowscope is an AI-native consulting firm that deploys agents to map, optimize, and automate business processes across functions. Its cross-functional process automation mandate fits General Workflow & Back Office, though the agent-deployment model also touches Enterprise Agents."
+  },
+  {
+    "slug": "flowtel",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Restaurants, Hospitality & Travel",
+    "confidence": 0.88,
+    "adjacent": "Enabling AI > Build & Orchestrate > Voice & Speech Infrastructure",
+    "rationale": "Flowtel builds AI voice agents specifically for hotels, positioning as a next-generation operating system for hospitality. The buyer is a hotel operator, making this a vertical hospitality product rather than generic voice infrastructure."
+  },
+  {
+    "slug": "floydhub",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Inference, Serving & MLOps",
+    "confidence": 0.80,
+    "adjacent": "Enabling AI > Models & Training > Training, Fine-tuning & Optimization",
+    "rationale": "FloydHub is a Platform-as-a-Service for training and deploying deep learning models in the cloud, covering both training orchestration and deployment. Its full-lifecycle ML platform character spans training and MLOps; deployment/serving is the narrower best fit."
+  },
+  {
+    "slug": "fluently",
+    "l1": "Personal AI",
+    "l2": "Learn & Advance",
+    "l3": "Learning, Tutoring & Career",
+    "confidence": 0.88,
+    "adjacent": "Vertical Intelligence > Education & Training > Workforce & Skills Training",
+    "rationale": "Fluently is a human-like English speaking coach for non-native English professionals, priced below a human tutor and available 24/7. The individual consumer/prosumer model and personal language-learning goal place it in Personal AI's Learning & Tutoring bucket."
+  },
+  {
+    "slug": "flutter",
+    "l1": "Personal AI",
+    "l2": "Relate & Belong",
+    "l3": "Social, Companionship & Communication",
+    "confidence": 0.65,
+    "adjacent": "Personal AI > Create & Produce > Personal Creation & Productivity",
+    "rationale": "Flutter describes itself as recreating the magic of seeing someone for the first time on your phone using computer vision, suggesting a social discovery or dating-adjacent consumer product. Low confidence due to a sparse description, but the social-connection framing best fits Relate & Belong."
+  },
+  {
+    "slug": "flux-auto",
+    "l1": "Embodied AI",
+    "l2": "Industrial Autonomy",
+    "l3": "Industrial, Warehouse & Field Robots",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Flux Auto builds physical AI to automate material movement in warehouses and factories on legacy vehicles, combining hardware and AI autonomy for industrial environments. This is a clear embodied AI / industrial robotics product."
+  },
+  {
+    "slug": "flycode",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Revenue > Customer Support & Success",
+    "rationale": "FlyCode helps subscription merchants reduce involuntary churn by recovering failed payments and managing the payment retry lifecycle. This is a revenue/finance operations function sitting at the intersection of payments recovery and subscriber retention."
+  },
+  {
+    "slug": "flywheel-ai",
+    "l1": "Embodied AI",
+    "l2": "Industrial Autonomy",
+    "l3": "Industrial, Warehouse & Field Robots",
+    "confidence": 0.88,
+    "adjacent": "Vertical Intelligence > Built World > Construction & Field Operations",
+    "rationale": "Flywheel AI converts existing excavators for remote autonomous operation at construction/contractor sites, positioning itself as 'Waymo for excavators.' Autonomous physical machines in field operations fit Industrial Autonomy, with construction an adjacent vertical."
+  },
+  {
+    "slug": "foaster",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Enterprise Agents & AI Coworkers",
+    "confidence": 0.68,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Foaster positions as the AI-native McKinsey deploying AI agents for enterprise AI transformation across functions. The multi-function agent deployment model best fits Enterprise Agents & AI Coworkers, though the consulting-service delivery model also overlaps with General Workflow."
+  },
+  {
+    "slug": "focal",
+    "l1": "Vertical Intelligence",
+    "l2": "Media & Entertainment",
+    "l3": "Media, Creator & Entertainment Operations",
+    "confidence": 0.82,
+    "adjacent": "Personal AI > Create & Produce > Personal Creation & Productivity",
+    "rationale": "Focal is an AI video creation tool specifically for TV shows and movies, targeting the professional media production market. The explicit focus on episodic/movie content creation places it in Media & Entertainment operations rather than consumer creativity."
+  },
+  {
+    "slug": "focal-systems",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Retail & E-commerce Operations",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Focal Systems builds an AI and deep learning operating system for brick-and-mortar retail, automating and optimizing in-store operations. Retail-specific computer vision and store operations are canonical Retail & E-commerce Operations use cases."
+  },
+  {
+    "slug": "followupthen",
+    "l1": "Personal AI",
+    "l2": "Assist & Discover",
+    "l3": "Personal Assistants & Search",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Meetings, Documents & Collaboration",
+    "rationale": "FollowUpThen is an email-based personal assistant that surfaces exactly what you need at the right moment, functioning as a personal reminder and task-nudge service. Its email-assistant model targeting individuals places it in Personal Assistants, with some professional workflow overlap."
+  },
+  {
+    "slug": "fondo",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Fondo provides bookkeeping, tax filing, and R&D tax credit services for 2,000+ startups. This is a clear Finance & Accounting product with AI-assisted back-office automation for businesses."
+  },
+  {
+    "slug": "forage-mail",
+    "l1": "Personal AI",
+    "l2": "Assist & Discover",
+    "l3": "Personal Assistants & Search",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Meetings, Documents & Collaboration",
+    "rationale": "Forage filters low-priority emails from Gmail and delivers a daily clean summary, positioning itself explicitly as solving personal email overwhelm rather than as a business productivity tool. Its consumer framing and individual inbox management fit Personal Assistants best."
+  },
+  {
+    "slug": "foreman",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Construction & Field Operations",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Foreman is an all-in-one AI-powered project management platform built specifically for construction contractors, keeping them off desk work and on job sites. Construction-specific project management is a core Construction & Field Operations use case."
+  },
+  {
+    "slug": "forerunner-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Public Sector",
+    "l3": "Defense, Aerospace & Public Safety",
+    "confidence": 0.72,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Manufacturing, Quality & Maintenance",
+    "rationale": "Forerunner AI is an AI platform for aircraft maintenance, repair, and overhaul (MRO), which sits within the aerospace domain. The aviation MRO industry is typically classified under aerospace/defense rather than generic manufacturing."
+  },
+  {
+    "slug": "forge",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Business Operations > Legal, Compliance & Risk",
+    "rationale": "Forge helps companies recover tariffs and duties paid on imported goods that are later exported, which is a trade finance and customs-compliance workflow. The finance/accounting recovery framing is dominant, with trade compliance as an adjacent dimension."
+  },
+  {
+    "slug": "forge-rewards",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Restaurants, Hospitality & Travel",
+    "confidence": 0.78,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Retail & E-commerce Operations",
+    "rationale": "Forge Rewards is described as 'Starbucks app for restaurants,' indicating a restaurant loyalty/rewards platform. Restaurant-focused loyalty programs fit the Restaurants, Hospitality & Travel segment."
+  },
+  {
+    "slug": "foundation-2",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Real Estate, Architecture & Property",
+    "confidence": 0.87,
+    "adjacent": "Vertical Intelligence > Built World > Construction & Field Operations",
+    "rationale": "Foundation is the buyer-experience platform for homebuilders, covering new-home shopping, purchase, and closing — a property transaction workflow. While it touches construction companies, the buyer-facing real estate transaction is the primary value."
+  },
+  {
+    "slug": "fountain",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "HR, Recruiting & Workforce",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Fountain is an all-in-one high-volume hiring platform for enterprises, directly addressing talent acquisition and candidate processing. High-volume hiring automation is a canonical HR & Recruiting use case."
+  },
+  {
+    "slug": "fountain9",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Retail & E-commerce Operations",
+    "confidence": 0.70,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Agriculture & Food Systems",
+    "rationale": "Fountain9 is a predictive inventory planning solution for food brands and retailers to reduce food wastage. The retail/brand buyer and inventory management focus places it closer to retail operations, though the food-system angle also points to Agriculture & Food Systems."
+  },
+  {
+    "slug": "framewise-health",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.85,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "Framewise Health converts medical records into personalized videos for patient onboarding, medication adherence, and care navigation. This patient engagement and onboarding function is part of the care-delivery administration and patient access workflow."
+  },
+  {
+    "slug": "freebuff",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.88,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Freebuff is a free coding agent powered by open-source models, targeting developers who need AI code-generation assistance. Free-tier coding agents are a direct horizontal developer tool for software engineering."
+  },
+  {
+    "slug": "freeport-markets",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Freeport Markets is a trading platform for pre-IPO shares, equities, crypto, and perpetual futures with AI features. Multi-asset trading platforms fall within Banking, Lending, Payments & Investing in the financial services vertical."
+  },
+  {
+    "slug": "freesolo",
+    "l1": "Enabling AI",
+    "l2": "Models & Training",
+    "l3": "Training, Fine-tuning & Optimization",
+    "confidence": 0.78,
+    "adjacent": "Enabling AI > Data & Context > Retrieval, Memory & Knowledge",
+    "rationale": "Freesolo works with companies to encode user-trajectory knowledge into specialized models that outperform general ones, which is a fine-tuning and model-specialization service. The core value is adapting models with domain-specific behavioral data."
+  },
+  {
+    "slug": "freestyle",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Inference, Serving & MLOps",
+    "confidence": 0.63,
+    "adjacent": "Enabling AI > Build & Orchestrate > Browser & Computer-Use Infrastructure",
+    "rationale": "Freestyle runs and deploys code that AI wrote, suggesting a code-execution and deployment runtime for AI-generated artifacts. The deployment/execution framing points to MLOps/serving infrastructure, though the thin description limits confidence."
+  },
+  {
+    "slug": "freestyle-ai",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Meetings, Documents & Collaboration",
+    "confidence": 0.85,
+    "adjacent": "Personal AI > Assist & Discover > Personal Assistants & Search",
+    "rationale": "Freestyle AI is the AI Assistant for Gmail, helping users compose and manage email more efficiently. Email management and inbox assistance is a core Meetings, Documents & Collaboration use case for knowledge workers."
+  },
+  {
+    "slug": "frekil",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Labs, Trials & Biomanufacturing",
+    "confidence": 0.85,
+    "adjacent": "Vertical Intelligence > Life Sciences > Drug Discovery & Biological R&D",
+    "rationale": "Frekil generates Real World Evidence (RWE) in minutes, accelerating post-market drug safety and performance insights that are critical to clinical trials and regulatory submissions. RWE generation is a clinical-data and trials function, fitting Labs, Trials & Biomanufacturing."
+  },
+  {
+    "slug": "fresco",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Construction & Field Operations",
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "Fresco is an AI-powered takeoff and estimating tool for Division 8 construction (doors, frames, hardware), directly automating construction quantity takeoff and cost estimation. Construction estimating is a canonical Construction & Field Operations use case."
+  },
+  {
+    "slug": "freya",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Voice & Speech Infrastructure",
+    "confidence": 0.65,
+    "adjacent": "Horizontal Work > Business Operations > Enterprise Agents & AI Coworkers",
+    "rationale": "Freya is described simply as 'Voice AI for Enterprises,' suggesting a voice agent platform or voice infrastructure product sold to enterprise builders. Without more detail, Voice & Speech Infrastructure is the best fit, with enterprise agent applications as a plausible alternative."
+  },
+  {
+    "slug": "frigade",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Customer Support & Success",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Software Engineering & IT > Coding, Build & Documentation",
+    "rationale": "Frigade is an AI-powered in-app assistant that intelligently guides and onboards users through software products, targeting modern software teams. User onboarding, guidance, and adoption are Customer Support & Success functions focused on reducing time-to-value."
+  },
+  {
+    "slug": "friz",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Friz is an AI Social Media Manager that handles content brainstorming, creation, publishing, and ad management in one tool. Social media management and advertising are core Marketing, Advertising & Growth functions."
+  },
+  {
+    "slug": "frizzle",
+    "l1": "Vertical Intelligence",
+    "l2": "Education & Training",
+    "l3": "Institutional Learning & Teaching",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Frizzle uses AI to grade handwritten math assignments for teachers and transforms them into rich analytics, directly serving classroom teachers with assessment automation. Teacher-facing grading tools are a clear Institutional Learning & Teaching use case."
+  },
+  {
+    "slug": "fulcrum",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.82,
+    "adjacent": "Enabling AI > Deploy & Control > AI Security, Safety & Governance",
+    "rationale": "Fulcrum builds red-teaming agents that help developers find bugs in RL environments and improve their AI agents. AI red-teaming and evaluation of AI systems is a core Evaluation, Observability & FinOps function, with safety/governance as a secondary dimension."
+  },
+  {
+    "slug": "fullseam",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "FullSeam builds AI agents for corporate accounting teams, replacing manual accounting tasks such as journal entries and reconciliation. Corporate accounting automation is a direct Finance, Accounting & Procurement use case."
+  },
+  {
+    "slug": "furtherai",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Insurance Distribution & Operations",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "FurtherAI is a domain-specific AI workforce product for the insurance industry, automating complex insurance workflows such as policy analysis and claims. Its exclusive focus on insurance operations makes Insurance Distribution & Operations the clear home."
+  },
+  {
+    "slug": "fuse-2",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Fuse (fuse-2) provides AI-powered automation for US healthcare provider workflows including patient intake, eligibility verification, and benefits processing. These are administrative and patient-access functions in care delivery operations."
+  },
+  {
+    "slug": "fuse-ai",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Fuse AI is an AI-native sales platform for modern revenue teams focused on high-performance outbound sales. Outbound sales automation and SDR functions are the core of the Sales & Prospecting segment."
+  },
+  {
+    "slug": "g-lnk",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.68,
+    "adjacent": "Horizontal Work > Revenue > Sales & Prospecting",
+    "rationale": "G LNK simplifies how healthcare companies (pharma, medtech) connect with relevant medical professionals, a healthcare-specific B2B networking and engagement workflow. The healthcare-exclusive distribution and buyer profile place it in Healthcare Delivery administration, though the function resembles sales targeting."
+  },
+  {
+    "slug": "gait",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Deploy & Control > Evaluation, Observability & FinOps",
+    "rationale": "Gait is a Cursor/VS Code extension that tracks and annotates AI-generated code to help developers understand its origin and context, directly supporting AI-assisted software development workflows. This is a developer tool for coding with AI copilots."
+  },
+  {
+    "slug": "gale",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Legal, Compliance & Risk",
+    "confidence": 0.80,
+    "adjacent": "Horizontal Work > Business Operations > HR, Recruiting & Workforce",
+    "rationale": "Gale is a data-driven immigration platform for US companies, simplifying visa and immigration compliance for employers. Immigration compliance is a legal and regulatory function that applies across industries, fitting Legal, Compliance & Risk."
+  },
+  {
+    "slug": "galen-ai",
+    "l1": "Personal AI",
+    "l2": "Health & Wellbeing",
+    "l3": "Personal Health, Fitness & Wellness",
+    "confidence": 0.82,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Administration, RCM & Patient Access",
+    "rationale": "Galen is a personal AI healthcare companion that connects patients to their clinical and wearable data to provide health guidance. The individual patient is the direct beneficiary and user, placing it in Personal AI's Health & Wellbeing segment."
+  },
+  {
+    "slug": "galini",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "AI Security, Safety & Governance",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Galini provides compliance guardrails-as-a-service for AI applications, filtering harmful inputs and outputs based on company policies. This is a purpose-built AI safety and governance product for AI builders, fitting squarely in AI Security, Safety & Governance."
+  },
+  {
+    "slug": "gamgee",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Drug Discovery & Biological R&D",
+    "confidence": 0.85,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "Gamgee is building scalable personalized cancer treatment technology using AI, working at the intersection of oncology diagnostics and therapeutic decision-making. Drug discovery and computational biology for cancer treatment places it in Life Sciences R&D."
+  },
+  {
+    "slug": "gander",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Logistics, Supply Chain & Fleet",
+    "confidence": 0.78,
+    "adjacent": "Vertical Intelligence > Public Sector > Defense, Aerospace & Public Safety",
+    "rationale": "Gander builds AI for private jet operators to coordinate, maintain, and dispatch aircraft — an aviation fleet operations workflow. Fleet coordination and dispatch for aviation fit Logistics, Supply Chain & Fleet; the aerospace adjacency is also notable."
+  },
+  {
+    "slug": "garten",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "HR, Recruiting & Workforce",
+    "confidence": 0.78,
+    "adjacent": null,
+    "rationale": "Garten focuses on creating workplace wellbeing by empowering people to live healthily at work, a people-operations and employee wellness function. Workplace wellbeing programs are managed by HR and people teams, placing it in HR, Recruiting & Workforce."
+  },
+  {
+    "slug": "gauge",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Gauge is a marketing agent that helps companies appear in AI-generated search answers (GEO) as well as organic and paid search, directly serving marketing and growth objectives. AI search optimization and marketing analytics are core Marketing, Advertising & Growth functions."
+  },
+  {
+    "slug": "gauss",
+    "l1": "Personal AI",
+    "l2": "Manage Life",
+    "l3": "Personal Finance, Shopping & Home",
+    "confidence": 0.88,
+    "adjacent": "Vertical Intelligence > Financial Services & Insurance > Banking, Lending, Payments & Investing",
+    "rationale": "Gauss is an AI credit agent that automatically lowers the cost of consumers' debt, acting directly on behalf of individual users. Consumer debt management is a personal finance use case, placing it in Personal Finance, Shopping & Home."
+  },
+  {
+    "slug": "gazehawk",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Acquisition & Labeling",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Revenue > Marketing, Advertising & Growth",
+    "rationale": "GazeHawk provides low-cost eye tracking using webcams for usability studies and ad evaluation, producing behavioral attention data for researchers and marketers. Its core function is collecting and labeling human attention data, fitting Data Acquisition & Labeling."
+  },
+  {
+    "slug": "gecko-robotics",
+    "l1": "Embodied AI",
+    "l2": "Industrial Autonomy",
+    "l3": "Industrial, Warehouse & Field Robots",
+    "confidence": 0.82,
+    "adjacent": "Vertical Intelligence > Built World > Construction & Field Operations",
+    "rationale": "Gecko Robotics combines AI and physical robots to inspect and maintain critical infrastructure including industrial facilities and defense assets. The physical robot and autonomous sensing capabilities make this Embodied AI, with industrial inspection as the deployment context."
+  },
+  {
+    "slug": "gecko-security",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Testing, Quality & App Security",
+    "confidence": 0.88,
+    "adjacent": "Enabling AI > Deploy & Control > AI Security, Safety & Governance",
+    "rationale": "Gecko Security is an AI Security Engineer that finds and fixes code vulnerabilities, designed for teams building secure code quickly. Application security vulnerability detection and remediation is a core Testing, Quality & App Security function."
+  },
+  {
+    "slug": "gen1e-lifesciences",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Drug Discovery & Biological R&D",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "GEn1E Lifesciences is a clinical-stage biotech using AI to develop novel therapeutics for rare and inflammatory diseases. Its drug development pipeline and proprietary AI discovery platform place it firmly in Drug Discovery & Biological R&D."
+  },
+  {
+    "slug": "general-instinct",
+    "l1": "Enabling AI",
+    "l2": "Compute & Silicon",
+    "l3": "Edge & Specialized Compute",
+    "confidence": 0.75,
+    "adjacent": "Enabling AI > Deploy & Control > Inference, Serving & MLOps",
+    "rationale": "General Instinct provides inference infrastructure specifically for physical AI systems, which requires edge-optimized or workload-specific compute rather than cloud-generic GPU infrastructure. The physical AI specialization points to Edge & Specialized Compute."
+  },
+  {
+    "slug": "general-learning",
+    "l1": "Vertical Intelligence",
+    "l2": "Education & Training",
+    "l3": "Institutional Learning & Teaching",
+    "confidence": 0.72,
+    "adjacent": "Personal AI > Learn & Advance > Learning, Tutoring & Career",
+    "rationale": "General Learning builds AI-powered learning platforms for the world's major curricula (e.g., RevisionDo), targeting students within institutional curriculum frameworks. The curriculum-alignment and school-system positioning places it closer to Institutional Learning than purely consumer tutoring."
+  },
+  {
+    "slug": "general-legal",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Legal, Compliance & Risk",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "General Legal is an AI law firm providing top-of-market legal services for high-growth companies, delivering legal work as a service to business clients. AI-augmented legal services for businesses is a Legal, Compliance & Risk function."
+  },
+  {
+    "slug": "general-trajectory",
+    "l1": "Vertical Intelligence",
+    "l2": "Public Sector",
+    "l3": "Defense, Aerospace & Public Safety",
+    "confidence": 0.82,
+    "adjacent": "Embodied AI > Defense & Space Autonomy > Defense, Aerospace & Space Systems",
+    "rationale": "General Trajectory uses AI to solve problems in autonomous defense and the physical world, including defense mission applications. Defense AI software placing it in the Public Sector defense segment; if the product includes autonomous physical hardware, Embodied AI is the alternate home."
+  },
+  {
+    "slug": "geo-ai",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Revenue > Customer Support & Success",
+    "rationale": "Bizzy AI (geo-ai) handles inbound calls, captures and qualifies leads, and books appointments into CRM — classic front-of-funnel sales automation. Lead capture and qualification are Sales & Prospecting functions, though appointment-booking also serves support workflows."
+  },
+  {
+    "slug": "getasap",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Agriculture & Food Systems",
+    "confidence": 0.82,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Logistics, Supply Chain & Fleet",
+    "rationale": "GETASAP is an AI-native fresh produce logistics and supply chain infrastructure company, specializing in the perishable food supply chain. The fresh produce domain and food-system focus place it in Agriculture & Food Systems, with logistics as a close adjacent."
+  },
+  {
+    "slug": "getbalance",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Balance is a full-stack AI accounting firm that helps SMBs close monthly books using autonomous agents, delivering ongoing bookkeeping as a service. This is a Finance, Accounting & Procurement use case with AI agents replacing manual accounting tasks."
+  },
+  {
+    "slug": "getcrux",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "GetCrux is the AI Creative Strategist that helps companies launch winning ads by analyzing creative performance and informing ad strategy. Advertising creative strategy is a core Marketing, Advertising & Growth function."
+  }
+]

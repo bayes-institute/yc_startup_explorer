@@ -1,0 +1,58 @@
+slug: hestus-inc
+name: Hestus, Inc.
+url: https://www.ycombinator.com/companies/hestus-inc
+tagline: An AI-powered CAD software
+description: "Hestus is AI-powered CAD software that speeds up hardware development. While engineers are typically quick at coming up with initial design concepts, they are bogged down getting from idea to the final design due to countless tedious and repetitive tasks. We are building CAD software that automates these mundane tasks and speeds up the design execution process, while letting engineers spend more time on the creative part of the design process.\r\n"
+batch: S24
+batch_name: Summer 2024
+status: Active
+year_founded: 2024
+team_size: 3
+location: San Francisco
+city: San Francisco
+country: US
+industries: null
+market_industries:
+  primary: AI
+  secondary: null
+  segment:
+    l1: Vertical Intelligence
+    l2: Industrial & Natural World
+    l3: Manufacturing, Quality & Maintenance
+    confidence: 0.68
+    adjacent: Enabling AI > Build & Orchestrate > AI App Builders & APIs
+    rationale: Hestus builds AI-powered CAD software specifically for hardware engineers, accelerating physical product development. The hardware engineering workflow and mechanical design domain align with the Industrial & Natural World vertical, though CAD has some horizontal tooling characteristics.
+tags: null
+links:
+  website: https://www.hestus.co
+  linkedin: https://www.linkedin.com/company/hestus-inc
+  twitter: null
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Sohrab Haghighat
+    role: Founder
+    bio: |-
+      Sohrab is a 2x YC founder, currently running Hestus, Inc (S24). Prior to that, Sohrab was founder and CEO of SpaceRyde (W19), a space transportation company, and ran the company for 6 years before selling the IP. Before starting SpaceRyde, Sohrab was an early employee of Cruise and ran Planning and Controls Teams.
+      Sohrab holds a PhD in Aerospace Engineering, has published 13 patents and 23 technical papers.  
+    twitter: null
+    linkedin: https://www.linkedin.com/in/sohrabhaghighat/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/313bc40c9476e7147d5e842b8bae9ad2b330cad9.jpg
+  - name: Kevin Chu
+    role: Founder
+    bio: Kevin is leading the engineering and product as the CTO at Hestus (S24).  Previously, he led Autonomous Vehicle engineering at Cruise, growing the team from 20 to 300 over seven years and holds a Robotics PhD from UCLA. He also worked in multiple robotics startups including energy and medical spaces
+    twitter: null
+    linkedin: https://linkedin.com/in/kevin-chu-11a4511
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/72cc21db586a61f4bc4ee8969d5c6ce8f617529b.jpg
+news: []
+launches:
+  - title: Hestus - AI for hardware development
+    url: https://www.ycombinator.com/launches/Olg-hestus-ai-for-hardware-development
+    date: null
+job_postings_count: 2
+meta:
+  company_id: 29737
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/f2dcfde1bafa60796981ae7624ad15e71586a290.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

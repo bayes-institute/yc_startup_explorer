@@ -1,0 +1,42 @@
+slug: infinity
+name: Infinity
+website: https://www.infinityapp.in/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.infinityapp.in/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.infinityapp.in/casestudies
+    route: /casestudies
+    file: casestudies.md
+    status: success
+    images_saved: 0
+  - url: https://www.infinityapp.in/about-us
+    route: /about-us
+    file: about-us.md
+    status: success
+    images_saved: 0
+  - url: https://www.infinityapp.in/whatastory
+    route: /whatastory
+    file: whatastory.md
+    status: success
+    images_saved: 0
+  - url: https://www.infinityapp.in/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://www.infinityapp.in/blog/how-to-choose-the-right-cross-border-payment-solution-for-your-busines
+    route: /blog/how-to-choose-the-right-cross-border-payment-solution-for-your-busines
+    file: blog/how-to-choose-the-right-cross-border-payment-solution-for-your-busines.md
+    status: success
+    images_saved: 0
+images: []

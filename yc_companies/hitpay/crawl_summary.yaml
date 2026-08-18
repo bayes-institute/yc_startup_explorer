@@ -1,0 +1,32 @@
+slug: hitpay
+name: HitPay
+website: https://www.hitpayapp.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 5
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.hitpayapp.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://hitpayapp.com/solutions/nonprofit-donation-platform
+    status: failed
+    error: "page.goto: Timeout 22000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://hitpayapp.com/solution"
+  - url: https://hitpayapp.com/pricing
+    status: failed
+    error: "page.goto: Timeout 22000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://hitpayapp.com/pricing\""
+  - url: https://hitpayapp.com/integrations
+    status: failed
+    error: "page.goto: Timeout 22000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://hitpayapp.com/integrat"
+  - url: https://hitpayapp.com/solutions/ecommerce
+    status: failed
+    error: "page.goto: Timeout 22000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://hitpayapp.com/solution"
+  - url: https://hitpayapp.com/solutions/education-payment-solutions
+    status: failed
+    error: "page.goto: Timeout 22000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://hitpayapp.com/solution"
+images: []

@@ -1,0 +1,59 @@
+slug: recidiviz
+name: Recidiviz
+website: https://www.recidiviz.org/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 3
+pages_failed: 3
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.recidiviz.org/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.recidiviz.org/platform-modules/case-planning
+    status: failed
+    error: |-
+      page.evaluate: TypeError: Cannot read properties of undefined (reading 'trim')
+          at eval (eval at 
+  - url: https://www.recidiviz.org/updates/under-the-hood-why-our-platform-is-open-source-modular-and-interoperable
+    route: /updates/under-the-hood-why-our-platform-is-open-source-modular-and-interoperable
+    file: updates/under-the-hood-why-our-platform-is-open-source-modular-and-interoperable.md
+    status: success
+    images_saved: 0
+  - url: https://www.recidiviz.org/updates/how-we-deploy-ai-and-why-we-do-it-carefully
+    route: /updates/how-we-deploy-ai-and-why-we-do-it-carefully
+    file: updates/how-we-deploy-ai-and-why-we-do-it-carefully.md
+    status: success
+    images_saved: 0
+  - url: https://www.recidiviz.org/platform
+    status: failed
+    error: |-
+      page.evaluate: TypeError: Cannot read properties of undefined (reading 'trim')
+          at eval (eval at 
+  - url: https://www.recidiviz.org/platform-modules/presentence-investigation
+    status: failed
+    error: |-
+      page.evaluate: TypeError: Cannot read properties of undefined (reading 'trim')
+          at eval (eval at 
+images:
+  - url: >-
+      https://cdn.prod.website-files.com/5d30f830779cc8372354a337/6a02636533155c8e4cbebf7f_69dd212113538aa7f0e9a5f3_continuity.webp
+    file: 01_6a02636533155c8e4cbebf7f_69dd2121135.webp
+  - url: https://cdn.prod.website-files.com/5d30f830779cc8372354a337/5fa325c390a44d7f7290bc2d_ic_testimonial_michi.png
+    file: 02_5fa325c390a44d7f7290bc2d_ic_testimon.png
+  - url: https://cdn.prod.website-files.com/5d30f830779cc8372354a337/5d34db8c166bd85e3bac0325_GitHub.svg
+    file: 03_5d34db8c166bd85e3bac0325_GitHub.svg
+  - url: https://cdn.prod.website-files.com/5d30f830779cc8372354a337/623e6d0c8a2b1680512cd0b9_recidiviz.png
+    file: 04_623e6d0c8a2b1680512cd0b9_recidiviz.png
+  - url: https://cdn.prod.website-files.com/5d30f830779cc8372354a337/6a3c5fa8d288739989045cbd_20-states.png
+    file: 05_6a3c5fa8d288739989045cbd_20-states.png
+  - url: https://cdn.prod.website-files.com/5d30f830779cc8372354a337/69dd22f71d488dc614a11a8d_continuity-mobile.png
+    file: 06_69dd22f71d488dc614a11a8d_continuity-.png
+  - url: https://cdn.prod.website-files.com/5d30f830779cc8372354a337/61c5fa986dade925882ea5de_Artboard%202%20tiny.jpeg
+    file: 07_61c5fa986dade925882ea5de_Artboard_20.jpeg
+  - url: https://cdn.prod.website-files.com/5d30f830779cc8372354a337/61c5faa508b4641336b67561_Artboard%203%20tiny.jpeg
+    file: 08_61c5faa508b4641336b67561_Artboard_20.jpeg

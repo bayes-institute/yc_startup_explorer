@@ -1,0 +1,61 @@
+slug: cerulion
+name: Cerulion
+website: https://www.cerulion.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.cerulion.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 3
+  - url: https://docs.cerulion.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 2
+  - url: https://docs.cerulion.com/cerulion/why-cerulion
+    route: /cerulion/why-cerulion
+    file: cerulion/why-cerulion.md
+    status: success
+    images_saved: 2
+  - url: https://docs.cerulion.com/llms.txt
+    route: /llms.txt
+    file: llms.txt.md
+    status: success
+    images_saved: 0
+  - url: https://link.cerulion.com/book/docs
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://link.cerulion.com/book"
+  - url: https://docs.cerulion.com/cerulion/installation
+    route: /cerulion/installation
+    file: cerulion/installation.md
+    status: success
+    images_saved: 1
+images:
+  - url: https://www.cerulion.com/yc-white.svg
+    file: 01_yc-white.svg
+  - url: https://www.cerulion.com/oxford-logo.svg
+    file: 02_oxford-logo.svg
+  - url: https://www.cerulion.com/nvidia-inception-white.svg
+    file: 03_nvidia-inception-white.svg
+  - url: >-
+      https://mintcdn.com/cerulion-5327fd47/lTRLJjqSsKCVFhMl/images/hero-light.webp?fit=max&auto=format&n=lTRLJjqSsKCVFhMl&q=85&s=cfc92dbf1adbd8639a374c7e178ec724
+    file: 04_hero-light.webp
+  - url: >-
+      https://mintcdn.com/cerulion-5327fd47/lTRLJjqSsKCVFhMl/images/hero-dark.webp?fit=max&auto=format&n=lTRLJjqSsKCVFhMl&q=85&s=d75ae5a07cc1d22151258ae1dd5df8e0
+    file: 05_hero-dark.webp
+  - url: >-
+      https://mintcdn.com/cerulion-5327fd47/lTRLJjqSsKCVFhMl/images/zero-copy-cpu.webp?fit=max&auto=format&n=lTRLJjqSsKCVFhMl&q=85&s=df488241a17a3367c5a1e2711a407371
+    file: 06_zero-copy-cpu.webp
+  - url: >-
+      https://mintcdn.com/cerulion-5327fd47/lTRLJjqSsKCVFhMl/images/bridge.webp?fit=max&auto=format&n=lTRLJjqSsKCVFhMl&q=85&s=e06215c1ac5927eb3e6427c42ede719b
+    file: 07_bridge.webp
+  - url: >-
+      https://mintcdn.com/cerulion-5327fd47/lTRLJjqSsKCVFhMl/images/relaxing.webp?fit=max&auto=format&n=lTRLJjqSsKCVFhMl&q=85&s=3ec64b7a0dcb78c8d7d27e7e60d0bbd9
+    file: 08_relaxing.webp

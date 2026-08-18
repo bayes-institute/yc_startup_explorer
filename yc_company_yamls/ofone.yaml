@@ -1,0 +1,66 @@
+slug: ofone
+name: OfOne
+url: https://www.ycombinator.com/companies/ofone
+tagline: AI-powered order taker for restaurant drive-thrus
+description: "OfOne is building software to automate order taking at fast-food drive-thrus. Using conversational AI, we help restaurant chains operate more efficiently and level-up their customer experience.\r\n\r\nOfOne can answer questions, intelligently upsell - like suggesting ice cream on a hot day - and always says please and thank you.\r\n\r\nThere are 200,000 drive-thrus in the US and they are the industry's largest order channel.\r\n\r\nOur mission is to deliver human centric experiences that help restaurant operators prosper, deliver delight for their customers, and empower their workers."
+batch: W23
+batch_name: Winter 2023
+status: Acquired
+year_founded: 2022
+team_size: 5
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Generative AI
+  - Restaurant Tech
+market_industries:
+  primary: AI
+  secondary: Hospitality & Travel
+  segment:
+    l1: Vertical Intelligence
+    l2: Movement & Commerce
+    l3: Restaurants, Hospitality & Travel
+    confidence: 0.95
+    rationale: OfOne builds AI software to automate order taking at fast-food restaurant drive-thrus using conversational AI. This is a highly specific restaurant operations product.
+tags: null
+links:
+  website: https://www.of.one
+  linkedin: https://www.linkedin.com/company/of-one/
+  twitter: null
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Will Edwards
+    role: Founder
+    bio: |-
+      Previously VP, Revenue @ Crew, a frontline employee communications app. I was the first business hire and helped scale Crew from 0 to 1M+ users and millions in ARR before being acquired by Square in 2021.
+
+      Before Crew, I worked on the Corporate Development team at Intuit where I focused on M&A and venture investments.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/wedwards3/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c011c52895d609a4070290409b96ecdd4fd828ef.jpg
+  - name: Adam Proschek
+    role: Founder
+    bio: |-
+      Previously led product and engineering @ Crew, a frontline-employee communications app. I helped scale Crew from 0 to 1M+ users and millions in ARR before being acquired by Square in 2021.
+
+      Before Crew, I was an iOS engineer at Hotel Tonight (acquired by Airbnb).
+    twitter: null
+    linkedin: https://www.linkedin.com/in/aproschek/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/72acd1560e8c31c1b4776ccb1d5c2691111c65db.jpg
+news:
+  - title: Deepgram raises $130M at $1.3B valuation and buys a YC AI startup | TechCrunch
+    url: https://techcrunch.com/2026/01/13/deepgram-raises-130m-at-1-3b-valuation-and-buys-a-yc-ai-startup/
+    date: Jan 13, 2026
+launches:
+  - title: 🤖 🌮 OfOne - Automating order taking at fast food drive-thrus
+    url: https://www.ycombinator.com/launches/I5F-ofone-automating-order-taking-at-fast-food-drive-thrus
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 27815
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/6f20cb0518a4682de040512f68325cefe65fca72.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

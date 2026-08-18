@@ -1,0 +1,60 @@
+slug: abalone-bio
+name: Abalone Bio
+url: https://www.ycombinator.com/companies/abalone-bio
+tagline: We create activating antibodies to treat diseases others can’t.
+description: "Abalone Bio is tackling challenging undrugged targets underlying diseases affecting millions, focusing first cell-specific antibody drugs to treat obesity and metabolic disease without the GI side effects that cause 25% of GLP-1 drug patients to quit after 1 year. \r\n\r\n+ High throughput experimental measurement uniquely leverages AI/ML:  We’ve engineered cells to measure antibodies for pharmacological activity, not just structure or binding like others, 100 million at a time, 100X+ the throughput of others. With our large, proprietary activity datasets, we uniquely leverage ML to both unlock the discovery of rare hits and generate optimized hits for challenging targets, starting with G-protein coupled receptors (GPCRs)\r\n\r\n+ Proven success: We have developed antibody agonists (activators) for 2 out of the 8 G-protein coupled receptors ever drugged by biotech.\r\n\r\n+ Pharma traction: We’ve secured 3 partnerships with $3M in revenue and $125M in downstream value. \r\n\r\n+ Externally validated science: We’ve been awarded $7M in non-dilutive grant funding for platform and program development."
+batch: W20
+batch_name: Winter 2020
+status: Active
+year_founded: 2018
+team_size: 14
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Machine Learning
+  - Synthetic Biology
+  - Therapeutics
+  - Drug discovery
+market_industries:
+  primary: AI
+  secondary: Healthcare
+  segment:
+    l1: Vertical Intelligence
+    l2: Life Sciences
+    l3: Drug Discovery & Biological R&D
+    confidence: 0.87
+    adjacent: Vertical Intelligence > Life Sciences > Labs, Trials & Biomanufacturing
+    rationale: Abalone Bio creates activating antibody drugs for obesity and metabolic disease using high-throughput ML to measure antibodies for pharmacological activity at 100M-antibody scale — a drug discovery platform whose value is entirely in therapeutic R&D.
+tags: null
+links:
+  website: https://www.abalonebio.com
+  linkedin: https://www.linkedin.com/company/18295627
+  twitter: null
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/abalone-bio-inc
+  github: null
+founders:
+  - name: Richard Yu
+    role: Founder
+    bio: |-
+      Rich has been in or around biotech startups since 2008, when co-founded GPB, an algae biofuel startup. He was also Scientific and Operations Director at MBC Biolabs, the leading biotech incubator in SF, and Principal at Mission Bay Capital, a life science VC fund. Prior, he was an investigator at The Molecular Sciences Institute studying how cells process information.
+      PhD (2000) Molecular Biophysics and Biochemistry, Yale
+      BA (1993) Biophysics and Computer Science (AI and Graphics), UC Berkeley
+    twitter: null
+    linkedin: https://www.linkedin.com/in/richard-c-yu/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/bb31c7d480968645ca2596dcaf2b57f83d55c307.jpg
+  - name: Gustavo Pesce
+    role: Founder
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/gustavopesce/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c08a9152e6f8c7e6840cb07f18780ff8945c1305.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 13081
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/e9f1d41bc9bfabd8ecaa9963112dc25b23472f0a.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

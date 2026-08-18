@@ -1,0 +1,722 @@
+[
+  {
+    "slug": "narrative",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Testing, Quality & App Security",
+    "confidence": 0.90,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Narrative replaces Playwright/Selenium/Cypress with AI-powered self-healing end-to-end tests, serving QA engineers and developers. The core product is test generation and execution for software quality assurance."
+  },
+  {
+    "slug": "nautilus",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Retail & E-commerce Operations",
+    "confidence": 0.72,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Restaurants, Hospitality & Travel",
+    "rationale": "Nautilus is a vertical SaaS platform for car wash operators, delivering e-commerce, membership management, and automated marketing for a specific service-retail vertical. Car wash operations is a niche retail/service vertical distinct enough to classify under Retail & E-commerce Operations."
+  },
+  {
+    "slug": "navier-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Materials & Scientific Engineering",
+    "confidence": 0.75,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Navier AI automates CFD (computational fluid dynamics) simulations—from geometry cleanup and meshing to solver configuration—for engineering teams. The domain specificity of simulation-driven engineering design places it in Materials & Scientific Engineering rather than a general agent-building tool."
+  },
+  {
+    "slug": "ncompass-technologies",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Software Engineering & IT > DevOps, SRE & IT Operations",
+    "rationale": "nCompass builds an AI agent that analyzes GPU inference engine performance to identify bottlenecks across the full stack, used by AI teams to optimize inference costs and speed. This is production AI observability and cost optimization, squarely in Evaluation, Observability & FinOps."
+  },
+  {
+    "slug": "ndea-com",
+    "l1": "Enabling AI",
+    "l2": "Models & Training",
+    "l3": "AI Research & Reasoning Systems",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Models & Training > Foundation & Domain Models",
+    "rationale": "Ndea is building frontier AI systems that blend pattern recognition and formal reasoning into a unified architecture—essentially an AI research lab advancing model cognition. The product is the research and reasoning system itself, not a downstream application."
+  },
+  {
+    "slug": "nearwave",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Clinical Care, Diagnostics & Documentation",
+    "confidence": 0.80,
+    "adjacent": "Embodied AI > Medical & Care Robotics > Medical, Surgical & Care Robots",
+    "rationale": "NearWave makes a handheld medical imaging device that uses AI to help physicians select the right therapy for breast cancer patients. While it is a physical device, its primary value is clinical diagnostic decision support, placing it firmly in Clinical Care, Diagnostics & Documentation."
+  },
+  {
+    "slug": "nebula-security",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Testing, Quality & App Security",
+    "confidence": 0.80,
+    "adjacent": "Enabling AI > Deploy & Control > AI Security, Safety & Governance",
+    "rationale": "Nebula Security provides AI-augmented cybersecurity reviews and product security auditing, covering code-level vulnerabilities and architectural weak points for software products. This is application security testing, best classified under Testing, Quality & App Security."
+  },
+  {
+    "slug": "nectar",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Energy, Climate & Utilities",
+    "confidence": 0.88,
+    "adjacent": "Horizontal Work > Business Operations > Finance, Accounting & Procurement",
+    "rationale": "Nectar is an AI energy management platform for facility and sustainability teams that automates utility data analysis to optimize energy costs and report efficiency metrics. The energy and sustainability focus for facilities squarely targets the Energy, Climate & Utilities segment."
+  },
+  {
+    "slug": "neodocs",
+    "l1": "Personal AI",
+    "l2": "Health & Wellbeing",
+    "l3": "Personal Health, Fitness & Wellness",
+    "confidence": 0.82,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "Neodocs lets individuals perform instant lab tests via smartphone, targeting health optimizers and athletes wanting to track nutritional markers. The consumer-direct, self-service nature of the product places it in Personal Health, Fitness & Wellness."
+  },
+  {
+    "slug": "neoncoral",
+    "l1": "Personal AI",
+    "l2": "Relate & Belong",
+    "l3": "Social, Companionship & Communication",
+    "confidence": 0.75,
+    "adjacent": "Personal AI > Play & Experience > Games & Entertainment",
+    "rationale": "neoncoral describes itself as 'AI consumer social,' indicating a consumer social product built around AI. Without further detail, Social, Companionship & Communication is the best fit for a consumer AI social experience."
+  },
+  {
+    "slug": "neowize",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Retail & E-commerce Operations",
+    "confidence": 0.80,
+    "adjacent": "Enabling AI > Models & Training > Training, Fine-tuning & Optimization",
+    "rationale": "NeoWize uses ML to personalize e-commerce buyer experiences from the first visit by generating richer data about individual buyer intent. The product is an e-commerce personalization engine sold to retail/e-commerce operators."
+  },
+  {
+    "slug": "neptune-io",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "DevOps, SRE & IT Operations",
+    "confidence": 0.88,
+    "adjacent": "Enabling AI > Deploy & Control > Evaluation, Observability & FinOps",
+    "rationale": "Neptune.io is an incident enrichment and automation platform for IT Operations and DevOps teams, automatically healing server alerts to reduce downtime. This is core SRE and IT operations tooling, fitting DevOps, SRE & IT Operations."
+  },
+  {
+    "slug": "neptyne",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Meetings, Documents & Collaboration",
+    "confidence": 0.65,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Neptyne is a natively programmable spreadsheet combining Python/Jupyter-style notebooks with AI assistance, targeting knowledge workers who want to extend spreadsheet power into programming. It sits at the intersection of documents/collaboration tooling and developer tools."
+  },
+  {
+    "slug": "nessie",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Retrieval, Memory & Knowledge",
+    "confidence": 0.80,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Meetings, Documents & Collaboration",
+    "rationale": "Nessie provides a shared context and memory layer that auto-syncs AI conversations from Claude, ChatGPT, and Claude Code, making AI reasoning persistent and compoundable across sessions. This is infrastructure-level memory and knowledge retrieval for AI systems."
+  },
+  {
+    "slug": "netomi",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Customer Support & Success",
+    "confidence": 0.92,
+    "adjacent": "Horizontal Work > Revenue > Sales & Prospecting",
+    "rationale": "Netomi's self-driving customer care platform automates customer experience for large brands using AI, directly competing in the contact center and customer support automation space."
+  },
+  {
+    "slug": "netter",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Search, Research & Analytics",
+    "confidence": 0.70,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Netter is positioned as 'AI-native Palantir for mid-market,' helping companies aggregate and analyze data spread across disconnected tools so teams can make precision decisions. It is primarily a data analytics and business intelligence platform for mid-market companies."
+  },
+  {
+    "slug": "networkocean",
+    "l1": "Enabling AI",
+    "l2": "Compute & Silicon",
+    "l3": "Cloud, GPU & Distributed Compute",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "NetworkOcean builds and operates underwater data centers that cut power usage by up to 30% for GPU workloads. The core product is AI compute infrastructure—efficient GPU data center operation—directly classified in Cloud, GPU & Distributed Compute."
+  },
+  {
+    "slug": "neuromorphic",
+    "l1": "Embodied AI",
+    "l2": "Robotics Platforms",
+    "l3": "General Robotics & Enabling Hardware",
+    "confidence": 0.85,
+    "adjacent": "Embodied AI > Industrial Autonomy > Industrial, Warehouse & Field Robots",
+    "rationale": "Neuromorphic is building an embodiment-agnostic robot brain that makes robots fast to deploy across different physical bodies with natural interfaces. As a general-purpose robot control system, it is a foundational enabling component for robotics, fitting General Robotics & Enabling Hardware."
+  },
+  {
+    "slug": "neuron-industries",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Manufacturing, Quality & Maintenance",
+    "confidence": 0.78,
+    "adjacent": "Enabling AI > Compute & Silicon > Edge & Specialized Compute",
+    "rationale": "Neuron Industries is building purpose-built industrial controllers for AI to replace PLCs in factories and chemical processing plants. The buyers are industrial operations teams managing physical production systems, classifying this in Manufacturing, Quality & Maintenance."
+  },
+  {
+    "slug": "newscatcher",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Retrieval, Memory & Knowledge",
+    "confidence": 0.80,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "NewsCatcher's CatchAll API retrieves and structures large candidate sets of web content—tracking regulatory actions, company events—for AI developers and data teams. It is web-scale retrieval infrastructure sold to AI builders, fitting Retrieval, Memory & Knowledge."
+  },
+  {
+    "slug": "newton",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.85,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "Newton is an AI phone system built for dental and retail healthcare practices, handling patient communication and scheduling. Automating patient-facing phone interactions for healthcare practices is a core Administration & Patient Access workflow."
+  },
+  {
+    "slug": "nex",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Nex turns GTM goals into complex GTM automations, positioning itself as a coworker for go-to-market teams. GTM automation spanning outreach, lead routing, and sales workflows is best classified under Sales & Prospecting."
+  },
+  {
+    "slug": "nexa-labs",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Agriculture & Food Systems",
+    "confidence": 0.85,
+    "adjacent": "Embodied AI > Industrial Autonomy > Industrial, Warehouse & Field Robots",
+    "rationale": "Nexa Labs develops implantable microchips and AI for cattle monitoring, targeting livestock producers with precision livestock management technology. This is squarely in Agriculture & Food Systems with IoT/AI embedded in the animals."
+  },
+  {
+    "slug": "nextera-robotics-didgeai",
+    "l1": "Embodied AI",
+    "l2": "Industrial Autonomy",
+    "l3": "Industrial, Warehouse & Field Robots",
+    "confidence": 0.85,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Manufacturing, Quality & Maintenance",
+    "rationale": "Nextera Robotics / DIDGE.ai focuses on AI-native robotics and industrial automation, delivering physical robotic systems for manufacturing and industrial operations. This places it in Industrial, Warehouse & Field Robots."
+  },
+  {
+    "slug": "nextmv",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.73,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Nextmv is a DecisionOps platform offering deployment, testing, and observability tooling specifically for optimization AI—routing, scheduling, and other decision algorithms. The deployment/testing/observability focus places it in Evaluation, Observability & FinOps for AI systems."
+  },
+  {
+    "slug": "ngrow-ai",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "ngrow.ai is an AI-driven push notification marketing tool for mobile apps, enabling automated personalized push campaigns without code. This is a marketing/growth automation product for app publishers."
+  },
+  {
+    "slug": "nimbic-ai",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Nimbic AI automatically writes and updates internal documentation with every code commit, directly targeting the developer documentation workflow. This is a core coding and documentation tool for software teams."
+  },
+  {
+    "slug": "nimble",
+    "l1": "Vertical Intelligence",
+    "l2": "Education & Training",
+    "l3": "Institutional Learning & Teaching",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Business Operations > HR, Recruiting & Workforce",
+    "rationale": "Nimble is an ATS with predictive analytics specifically for K-12 school districts to identify and hire the best teacher candidates. The education-sector specificity and mission (student access to excellent teachers) places it in Institutional Learning & Teaching over generic HR tooling."
+  },
+  {
+    "slug": "nimbus-3",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Nimbus reduces Datadog costs by over 60%, providing FANG-level observability infrastructure with a focus on cost optimization. This is directly in the AI/cloud observability and FinOps space for production engineering teams."
+  },
+  {
+    "slug": "nitrode",
+    "l1": "Vertical Intelligence",
+    "l2": "Media & Entertainment",
+    "l3": "Gaming & Sports Industry Tools",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Models & Training > AI Research & Reasoning Systems",
+    "rationale": "Nitrode is an AI research company specifically focused on improving game development—building frontier AI research to advance the game development workflow for studios. This is a vertical AI tool for the games industry."
+  },
+  {
+    "slug": "no-cap",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.70,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "No Cap is an AI agent that coaches startup founders and makes investment decisions, positioning itself in the venture capital/startup investment space. Venture investment is captured under Banking, Lending, Payments & Investing in Financial Services."
+  },
+  {
+    "slug": "no-logo",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Logistics, Supply Chain & Fleet",
+    "confidence": 0.65,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Retail & E-commerce Operations",
+    "rationale": "No Logo uses generative AI to orchestrate the journey from product idea to shippable product by matching design components to factory networks—a supply-chain coordination platform for consumer product creation. The core workflow is supply chain matching between creators and manufacturers."
+  },
+  {
+    "slug": "nomi",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Nomi is a real-time sales copilot that provides on-the-spot phrase suggestions from transcribed sales conversations, helping sellers improve live call performance. This is a core sales enablement and call coaching tool."
+  },
+  {
+    "slug": "nophin",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Real Estate, Architecture & Property",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Nophin is an AI deal screening analyst specifically for commercial real estate acquisitions, helping CRE professionals screen deals faster. This is a purpose-built vertical AI tool for real estate investment workflows."
+  },
+  {
+    "slug": "nori",
+    "l1": "Personal AI",
+    "l2": "Health & Wellbeing",
+    "l3": "Personal Health, Fitness & Wellness",
+    "confidence": 0.88,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "Nori is a concierge-level AI health coach for individual consumers, ingesting personal health data from Apple Health and similar sources to provide personalized guidance. The consumer-direct, wellness-coaching framing places it firmly in Personal Health, Fitness & Wellness."
+  },
+  {
+    "slug": "normal",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Manufacturing, Quality & Maintenance",
+    "confidence": 0.75,
+    "adjacent": "Horizontal Work > Software Engineering & IT > Testing, Quality & App Security",
+    "rationale": "Normal (normalfactory.com) focuses on testing and certifying hardware for manufacturing and industrial use, with industries tagged as Hardware, Manufacturing, and Industrial. Hardware quality assurance and certification for manufactured products fits Manufacturing, Quality & Maintenance."
+  },
+  {
+    "slug": "norra",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.82,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "Norra automates equipment operations—tracking and managing medical equipment—for nursing facilities. Managing the operational machinery of care facilities (equipment ops) is an administrative workflow in healthcare delivery."
+  },
+  {
+    "slug": "noso-labs",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Construction & Field Operations",
+    "confidence": 0.75,
+    "adjacent": "Horizontal Work > Revenue > Sales & Prospecting",
+    "rationale": "NOSO Labs builds AI agents for home services field technicians (HVAC, plumbing, electrical) to help them diagnose problems and close sales better. Home services field operations is a field-service coordination use case that fits Construction & Field Operations."
+  },
+  {
+    "slug": "notte",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Browser & Computer-Use Infrastructure",
+    "confidence": 0.90,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Notte provides a platform to build and deploy enterprise-grade browser agents—an execution environment for AI agents that interact with web applications. This is core browser and computer-use infrastructure for AI agent developers."
+  },
+  {
+    "slug": "nova",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Revenue > Customer Support & Success",
+    "rationale": "Nova is an AI platform that helps sellers identify next-best actions and prioritize their time for maximum revenue impact. It is a sales intelligence and prioritization tool, fitting Sales & Prospecting."
+  },
+  {
+    "slug": "novaflow",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Labs, Trials & Biomanufacturing",
+    "confidence": 0.85,
+    "adjacent": "Vertical Intelligence > Life Sciences > Drug Discovery & Biological R&D",
+    "rationale": "Novaflow is the AI data analyst for biology labs, automating bioinformatics data analysis to accelerate lab workflows. The product targets laboratory operations and data analysis workflows, fitting Labs, Trials & Biomanufacturing."
+  },
+  {
+    "slug": "novelcare",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Labs, Trials & Biomanufacturing",
+    "confidence": 0.82,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Administration, RCM & Patient Access",
+    "rationale": "Novelcare addresses the primary bottleneck in drug development by enabling easier patient recruitment into clinical trials. Clinical trial patient recruitment and management is a core life sciences trials workflow."
+  },
+  {
+    "slug": "novoflow",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Novoflow builds AI employees to automate medical operations for clinics, including administrative and operational workflows. Automating clinic operations is a patient access and administration workflow in healthcare delivery."
+  },
+  {
+    "slug": "nowadays",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Meetings, Documents & Collaboration",
+    "confidence": 0.88,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Nowadays is an AI-native platform for corporate meetings and events, using AI to plan, personalize, and optimize event logistics based on historical data. Corporate event planning and meetings management is a cross-industry collaboration and productivity workflow."
+  },
+  {
+    "slug": "nozomio",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Retrieval, Memory & Knowledge",
+    "confidence": 0.55,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Nozomio describes itself as 'a product lab solving context in AI,' with developer tools as a primary industry. The explicit focus on 'context in AI' maps most directly to retrieval and memory infrastructure, though limited public information creates uncertainty."
+  },
+  {
+    "slug": "nuanced",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.88,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Nuanced is a desktop coding app where AI agents help developers turn rough ideas into clean implementations. This is a developer productivity and code-generation tool, fitting Coding, Build & Documentation."
+  },
+  {
+    "slug": "nucleo",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Clinical Care, Diagnostics & Documentation",
+    "confidence": 0.88,
+    "adjacent": "Vertical Intelligence > Life Sciences > Drug Discovery & Biological R&D",
+    "rationale": "Nucleo is the first agentic platform for oncology, helping oncologists and radiologists extract insights from CT scans to support tumor characterization. Clinical imaging analysis and oncology decision support is squarely in Clinical Care, Diagnostics & Documentation."
+  },
+  {
+    "slug": "numen",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Drug Discovery & Biological R&D",
+    "confidence": 0.75,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "Numen is a biotech company with ML/diagnostics focus, aiming to engineer a future without cancer deaths. The biotech and diagnostics industry tags combined with the cancer mission suggest drug discovery and biological R&D rather than clinical care operations."
+  },
+  {
+    "slug": "numeral",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.90,
+    "adjacent": "Horizontal Work > Business Operations > Legal, Compliance & Risk",
+    "rationale": "Numeral is an AI-native sales tax compliance solution for U.S. sales tax, VAT, and GST, used by 3,000+ global businesses. Tax compliance automation is a core finance and accounting workflow."
+  },
+  {
+    "slug": "numericcal-inc",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Manufacturing, Quality & Maintenance",
+    "confidence": 0.85,
+    "adjacent": "Embodied AI > Industrial Autonomy > Industrial, Warehouse & Field Robots",
+    "rationale": "numericcal provides turnkey distributed AI solutions for industrial process monitoring and optimization, including anomaly detection and asset tracking. Industrial process monitoring and predictive maintenance is a core Manufacturing, Quality & Maintenance use case."
+  },
+  {
+    "slug": "numerion-labs",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Drug Discovery & Biological R&D",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Numerion Labs is an AI-native company explicitly focused on accelerating the discovery of life-saving medicines. This is a pure-play drug discovery AI company."
+  },
+  {
+    "slug": "numind",
+    "l1": "Enabling AI",
+    "l2": "Models & Training",
+    "l3": "Training, Fine-tuning & Optimization",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "NuMind is a tool for data scientists and software engineers to create custom NLP models, enabling fine-tuning and training of specialized classification models. This is model customization and fine-tuning tooling for AI builders."
+  },
+  {
+    "slug": "nuntius",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "AI Security, Safety & Governance",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Deploy & Control > Evaluation, Observability & FinOps",
+    "rationale": "Nuntius focuses on making AI models follow rules and achieving bulletproof alignment for production AI use cases. This is AI alignment, guardrails, and governance infrastructure for AI systems in deployment."
+  },
+  {
+    "slug": "nunu-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Media & Entertainment",
+    "l3": "Gaming & Sports Industry Tools",
+    "confidence": 0.80,
+    "adjacent": "Enabling AI > Deploy & Control > Evaluation, Observability & FinOps",
+    "rationale": "nunu.ai builds multimodal AI agents to play and test games for game developers, infusing AI agents into game testing workflows. The primary buyers are game developers using AI for QA and playtesting, making this a Gaming industry tool."
+  },
+  {
+    "slug": "nuvocargo",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Logistics, Supply Chain & Fleet",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Nuvocargo is an AI partner for North American truckload freight, built for manufacturers, retailers, and freight buyers. This is a direct play in AI-powered freight logistics and supply chain operations."
+  },
+  {
+    "slug": "nyckel",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.80,
+    "adjacent": "Enabling AI > Models & Training > Training, Fine-tuning & Optimization",
+    "rationale": "Nyckel lets developers train and integrate state-of-the-art ML classification models into their applications through a simple API. It's a developer-facing API and SDK for embedding ML into products, fitting AI App Builders & APIs."
+  },
+  {
+    "slug": "o11",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "o11 builds bespoke AI software specifically for financial services firms, customized to each firm's unique workflows, data, and operations. The financial services sector specificity and custom deployment model places it in Financial Services."
+  },
+  {
+    "slug": "obento-health",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.75,
+    "adjacent": "Horizontal Work > Revenue > Sales & Prospecting",
+    "rationale": "Obento Health is a CRM co-pilot specifically designed for medtech/medical field sales representatives. While it is a sales tool, its healthcare-specific nature (medtech sales workflows, clinical access) makes it a vertical healthcare administration tool rather than generic sales software."
+  },
+  {
+    "slug": "observant-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Logistics, Supply Chain & Fleet",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Observant AI is an iPhone-based driver monitoring system for commercial fleets using machine learning to track driver behavior. Fleet safety monitoring is a core logistics and fleet management workflow."
+  },
+  {
+    "slug": "observe-ai",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Customer Support & Success",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Observe.AI is a contact center AI platform that transforms customer experiences and improves agent performance. Contact center AI is the defining product in Customer Support & Success."
+  },
+  {
+    "slug": "octolane-ai",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Revenue > Customer Support & Success",
+    "rationale": "Octolane AI positions itself as 'Revenue Superintelligence,' giving each account an AI agent that identifies next-best actions and executes them. This is an AI-driven revenue and sales intelligence platform."
+  },
+  {
+    "slug": "ocular-ai",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Voice & Speech Infrastructure",
+    "confidence": 0.62,
+    "adjacent": "Enabling AI > Data & Context > Data Acquisition & Labeling",
+    "rationale": "Ocular AI is an applied AI data research lab with speech recognition as a core industry focus, working on encoding human expertise into machines. The speech recognition emphasis and developer tools nature suggests voice and speech infrastructure, though limited public information creates uncertainty."
+  },
+  {
+    "slug": "oda",
+    "l1": "Personal AI",
+    "l2": "Manage Life",
+    "l3": "Personal Finance, Shopping & Home",
+    "confidence": 0.78,
+    "adjacent": "Vertical Intelligence > Built World > Real Estate, Architecture & Property",
+    "rationale": "Oda is an AI agent for home design targeting homebuyers and renters to discover interior design preferences. The consumer-facing, lifestyle-oriented value proposition places it in Personal Finance, Shopping & Home, though architecture firms could also use it."
+  },
+  {
+    "slug": "odo",
+    "l1": "Personal AI",
+    "l2": "Create & Produce",
+    "l3": "Personal Creation & Productivity",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Meetings, Documents & Collaboration",
+    "rationale": "Odo is an email assistant marketed with the tagline 'you deserve a better morning,' targeting individual users to organize and draft emails. The consumer-oriented framing and personal productivity positioning suggest Personal Creation & Productivity."
+  },
+  {
+    "slug": "offdeal",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "OffDeal is an AI-native investment bank offering small business owners faster, cheaper sell-side M&A services. Investment banking and deal advisory is a core Banking & Investing workflow."
+  },
+  {
+    "slug": "ofone",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Restaurants, Hospitality & Travel",
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "OfOne builds AI software to automate order taking at fast-food restaurant drive-thrus using conversational AI. This is a highly specific restaurant operations product."
+  },
+  {
+    "slug": "ohm-2",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Manufacturing, Quality & Maintenance",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Software Engineering & IT > Testing, Quality & App Security",
+    "rationale": "Ohm's AI platform helps Fortune 100 engineering teams accelerate hardware development and testing of complex components. Hardware engineering and testing for manufacturing organizations places this in Manufacturing, Quality & Maintenance."
+  },
+  {
+    "slug": "oki",
+    "l1": "Personal AI",
+    "l2": "Create & Produce",
+    "l3": "Personal Creation & Productivity",
+    "confidence": 0.78,
+    "adjacent": "Personal AI > Manage Life > Personal Finance, Shopping & Home",
+    "rationale": "Oki Home is a digital home for personal memories and experiences, using private local AI to preserve and grow a personal archive. This is a consumer memory and personal content product."
+  },
+  {
+    "slug": "okibi",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.80,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Okibi generates CLI interfaces from product codebases so AI agents can interact with software the way humans do, enabling agent-to-product integration. This is agent interoperability infrastructure for AI builders."
+  },
+  {
+    "slug": "olam-labs",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Models & Training > AI Research & Reasoning Systems",
+    "rationale": "Olam Labs builds multi-agent simulations for model evaluation and training, addressing the shortage of high-quality AI evaluations. Multi-agent simulation environments for evals are a form of AI evaluation and benchmarking infrastructure."
+  },
+  {
+    "slug": "olive",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Meetings, Documents & Collaboration",
+    "confidence": 0.58,
+    "adjacent": "Personal AI > Play & Experience > Games & Entertainment",
+    "rationale": "Olive offers 'curated stories, every day' with Productivity and Team Collaboration as its primary industries. The team collaboration framing suggests an internal knowledge or storytelling product for teams, though limited information makes this placement uncertain."
+  },
+  {
+    "slug": "ollama",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Inference, Serving & MLOps",
+    "confidence": 0.90,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Ollama is the leading platform for running large language models locally, providing model serving and inference infrastructure on developer machines. This is inference and model deployment tooling for AI builders."
+  },
+  {
+    "slug": "omanta",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Clinical Care, Diagnostics & Documentation",
+    "confidence": 0.68,
+    "adjacent": "Personal AI > Health & Wellbeing > Personal Health, Fitness & Wellness",
+    "rationale": "Omanta is a personalized research lab for patients who have exhausted standard treatment options and want to prepare for or research medical interventions. While patient-facing, the deep clinical research nature (preparing for treatment, understanding medical options) suggests a clinical information tool rather than general consumer wellness."
+  },
+  {
+    "slug": "omnara",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Omnara is an open-source, model-agnostic control plane for managed agents—one API to deploy, run, and orchestrate agents. This is precisely the infrastructure covered by Agent Frameworks & Orchestration."
+  },
+  {
+    "slug": "omni",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Search, Research & Analytics",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Revenue > Customer Support & Success",
+    "rationale": "Omni is an intelligent Chrome extension that helps teams manage and access internal knowledge to answer questions quickly for sales and support teams. Internal knowledge management and search is a core Search, Research & Analytics capability."
+  },
+  {
+    "slug": "oncactus",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Construction & Field Operations",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Revenue > Marketing, Advertising & Growth",
+    "rationale": "Cactus (oncactus) is an all-in-one AI growth partner for trades businesses—HVAC, plumbing, roofing, electrical—helping them generate leads and manage their business. Home services and trades are field-service businesses that fall under Construction & Field Operations."
+  },
+  {
+    "slug": "ondeck-ai",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.80,
+    "adjacent": "Enabling AI > Data & Context > Data Pipelines & Transformation",
+    "rationale": "OnDeck is the infrastructure layer making Vision Language Models accessible and scalable for enterprises, enabling analysis of any footage without training a model. This is a developer-facing API layer for deploying VLMs, fitting AI App Builders & APIs."
+  },
+  {
+    "slug": "onechronos",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "OneChronos is a U.S. equities alternative trading system (ATS) designed for institutional investors with AI-driven smart order matching. This is a core capital markets and institutional trading infrastructure platform."
+  },
+  {
+    "slug": "onecli",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "AI Security, Safety & Governance",
+    "confidence": 0.88,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "OneCLI is a credential isolation gateway for AI agents, showing agents placeholder tokens instead of real credentials to prevent secret exposure. This is agent access control and security infrastructure, fitting AI Security, Safety & Governance."
+  },
+  {
+    "slug": "onegrep",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "DevOps, SRE & IT Operations",
+    "confidence": 0.90,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "OneGrep is a DevOps AI agent that automates manual DevOps tasks, working across integrations to help engineers streamline operations workflows. This is a DevOps automation product for engineering and infrastructure teams."
+  }
+]

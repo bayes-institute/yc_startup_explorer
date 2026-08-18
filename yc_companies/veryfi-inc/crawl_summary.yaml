@@ -1,0 +1,58 @@
+slug: veryfi-inc
+name: Veryfi, Inc.
+website: https://www.veryfi.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.veryfi.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.veryfi.com/use-cases/
+    route: /use-cases/
+    file: use-cases.md
+    status: success
+    images_saved: 0
+  - url: https://www.veryfi.com/solutions/billpay-automation/
+    route: /solutions/billpay-automation/
+    file: solutions/billpay-automation.md
+    status: success
+    images_saved: 0
+  - url: https://www.veryfi.com/solutions/expense-management-automation/
+    route: /solutions/expense-management-automation/
+    file: solutions/expense-management-automation.md
+    status: success
+    images_saved: 0
+  - url: https://www.veryfi.com/solutions/insurance-claims
+    route: /solutions/insurance-claims
+    file: solutions/insurance-claims.md
+    status: success
+    images_saved: 0
+  - url: https://www.veryfi.com/solutions/kyc-kyb-automation/
+    route: /solutions/kyc-kyb-automation/
+    file: solutions/kyc-kyb-automation.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.veryfi.com/wp-content/uploads/product-reg-warranty_sqr.jpg
+    file: 01_product-reg-warranty_sqr.jpg
+  - url: https://www.veryfi.com/wp-content/uploads/Square-1200x1200-103.jpg
+    file: 02_Square-1200x1200-103.jpg
+  - url: https://www.veryfi.com/wp-content/uploads/product-reg-warranty_sqr.jpg
+    file: 03_product-reg-warranty_sqr.jpg
+  - url: https://www.veryfi.com/wp-content/uploads/Square-1200x1200-103.jpg
+    file: 04_Square-1200x1200-103.jpg
+  - url: https://www.veryfi.com/wp-content/uploads/fuel-miami-vs-california-700x445.jpg
+    file: 05_fuel-miami-vs-california-700x445.jpg
+  - url: https://www.veryfi.com/wp-content/uploads/fuel-miami-vs-california-700x445.jpg
+    file: 06_fuel-miami-vs-california-700x445.jpg
+  - url: https://www.veryfi.com/wp-content/uploads/Blog-Hero-1920x1080-150-700x394.jpg
+    file: 07_Blog-Hero-1920x1080-150-700x394.jpg
+  - url: https://www.veryfi.com/wp-content/uploads/Blog-Hero-1920x1080-146-700x394.jpg
+    file: 08_Blog-Hero-1920x1080-146-700x394.jpg

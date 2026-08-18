@@ -1,0 +1,722 @@
+[
+  {
+    "slug": "versable",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Automotive & Mobility Services",
+    "confidence": 0.78,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Retail & E-commerce Operations",
+    "rationale": "Versable automates product description and catalog data enhancement specifically for auto parts retailers using fine-tuned LLMs and RAG. The auto parts industry focus — with specialized catalog management workflows — places it in the Automotive & Mobility Services segment."
+  },
+  {
+    "slug": "version-story-compare",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Legal, Compliance & Risk",
+    "confidence": 0.80,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Meetings, Documents & Collaboration",
+    "rationale": "Deterministic redlining at scale is a core legal workflow — contract comparison and markup is the defining use case in contract review. The product targets legal teams and lawyers working within Claude-powered environments."
+  },
+  {
+    "slug": "versive",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Search, Research & Analytics",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Revenue > Marketing, Advertising & Growth",
+    "rationale": "Versive is an AI-first user research platform that helps product and marketing teams gather and synthesize user insights; user research is a cross-industry knowledge function best classified under Search, Research & Analytics."
+  },
+  {
+    "slug": "versori",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.68,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Versori builds agentic integrations and automations for enterprise, positioning itself as an enabling platform for constructing and orchestrating AI-driven workflows. As the primary customer is the enterprise AI builder, it fits Agent Frameworks & Orchestration rather than a horizontal workflow application."
+  },
+  {
+    "slug": "veryfi-inc",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Business Operations > Finance, Accounting & Procurement",
+    "rationale": "Veryfi offers Document AI via a single API call, serving developers who integrate document data extraction into their applications. The explicit API positioning places this in AI App Builders & APIs rather than a horizontal accounting tool."
+  },
+  {
+    "slug": "vesence",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Legal, Compliance & Risk",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Meetings, Documents & Collaboration",
+    "rationale": "Vesence positions itself as 'Cursor for Lawyers' — an agentic AI coding-style assistant embedded in MS Office for legal professionals to draft, review, and research legal documents. It targets lawyers as its primary buyer."
+  },
+  {
+    "slug": "vespper",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.78,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Vespper is an MCP (Model Context Protocol) server that enables AI agents to read and edit Microsoft Word documents, serving as protocol-level infrastructure in the agent ecosystem. MCP servers are squarely in the Agent Frameworks & Orchestration segment."
+  },
+  {
+    "slug": "vestris",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Real Estate, Architecture & Property",
+    "confidence": 0.88,
+    "adjacent": "Horizontal Work > Business Operations > Legal, Compliance & Risk",
+    "rationale": "Vestris builds an AI-native platform specifically for real estate closings, a workflow requiring title, escrow, and property transaction expertise. This is a deep vertical tool for the real estate transaction process."
+  },
+  {
+    "slug": "vetnio",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.65,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "Vetnio automates administrative workflows for veterinary professionals, analogous to practice management automation in human healthcare; while veterinary medicine is a distinct field, the closest taxonomy segment is healthcare delivery administration given the clinical practice management context."
+  },
+  {
+    "slug": "vetrec",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Clinical Care, Diagnostics & Documentation",
+    "confidence": 0.68,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Administration, RCM & Patient Access",
+    "rationale": "Vetrec is an AI scribe for veterinarians, automating clinical note-taking and documentation during patient encounters — directly analogous to ambient clinical documentation for human physicians. The clinical documentation function fits this segment even in a veterinary context."
+  },
+  {
+    "slug": "vibe",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.70,
+    "adjacent": "Horizontal Work > Software Engineering & IT > Coding, Build & Documentation",
+    "rationale": "'Making everyone a software engineer' describes a no-code or AI-powered application builder that enables non-developers to create software; this democratization-of-development framing places it in AI App Builders & APIs."
+  },
+  {
+    "slug": "vibe-kanban",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.82,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Vibe Kanban helps developers plan and review AI-generated code through a kanban-style interface, functioning as a developer productivity tool for managing AI-assisted coding workflows."
+  },
+  {
+    "slug": "vibeflow",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Content, Design & Media Production",
+    "rationale": "Vibeflow is an AI content manager that grows company online presence, targeting marketing teams with content strategy, scheduling, and distribution automation across channels."
+  },
+  {
+    "slug": "vibrant-labs",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Models & Training > Training, Fine-tuning & Optimization",
+    "rationale": "Vibrant Labs built Ragas, the widely used open-source evaluation and testing infrastructure for LLM applications; their work on autonomously scaling eval environments for post-training agents is squarely in the LLM evaluation and observability segment."
+  },
+  {
+    "slug": "videogen",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Content, Design & Media Production",
+    "confidence": 0.72,
+    "adjacent": "Personal AI > Create & Produce > Personal Creation & Productivity",
+    "rationale": "Videogen targets professional video creation for business use with both an online tool and API access, suggesting a B2B content production platform for marketers and professional creators rather than a pure consumer tool."
+  },
+  {
+    "slug": "vimmerse",
+    "l1": "Personal AI",
+    "l2": "Create & Produce",
+    "l3": "Personal Creation & Productivity",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Content, Design & Media Production",
+    "rationale": "Vimmerse animates personal photos to bring them to life, targeting individual consumers for personal photo enhancement and creative expression."
+  },
+  {
+    "slug": "visibl-semiconductors",
+    "l1": "Enabling AI",
+    "l2": "Compute & Silicon",
+    "l3": "AI Accelerators & Semiconductors",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Visibl Semiconductors provides a faster, lower-cost path to custom silicon for AI workloads, operating squarely in the AI chip design and semiconductor space."
+  },
+  {
+    "slug": "vision-lab",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Synthetic & Multimodal Data",
+    "confidence": 0.72,
+    "adjacent": "Enabling AI > Data & Context > Data Acquisition & Labeling",
+    "rationale": "Vision Lab provides an industrial data layer for robotics training, supplying the multimodal visual data infrastructure needed to develop and train robotic AI systems — fitting in the data and context enabling layer."
+  },
+  {
+    "slug": "visual-one",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Manufacturing, Quality & Maintenance",
+    "confidence": 0.58,
+    "adjacent": "Vertical Intelligence > Public Sector > Defense, Aerospace & Public Safety",
+    "rationale": "Visual One applies AI to security camera footage for surveillance and monitoring; computer vision for physical security cameras most commonly serves industrial and facility monitoring contexts, though public safety is an equally plausible fit for this ambiguous positioning."
+  },
+  {
+    "slug": "vitalstrata",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.85,
+    "adjacent": "Vertical Intelligence > Financial Services & Insurance > Fraud, Identity & Financial Compliance",
+    "rationale": "Risk adjustment integrity in healthcare involves verifying clinical documentation accuracy for insurance payment calculation, a core revenue cycle management function; this is healthcare-specific administrative AI."
+  },
+  {
+    "slug": "vizeralabs",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Retail & E-commerce Operations",
+    "confidence": 0.65,
+    "adjacent": "Vertical Intelligence > Media & Entertainment > Media, Creator & Entertainment Operations",
+    "rationale": "Vizeralabs used projector-based AR to display furniture fabrics in retail showrooms, helping furniture retailers improve in-store conversion and merchandising; the primary application is retail operations enhancement."
+  },
+  {
+    "slug": "vizly",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Search, Research & Analytics",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Business Operations > Finance, Accounting & Procurement",
+    "rationale": "Vizly transforms data into insights in seconds, serving business analysts and knowledge workers across industries who need rapid intelligence from datasets — a classic business analytics use case."
+  },
+  {
+    "slug": "vly-ai-2",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Software Engineering & IT > Coding, Build & Documentation",
+    "rationale": "Positioning as a competitor to Lovable and Replit places Vly.ai in the AI-powered app builder space for rapid, no/low-code software development; this is enabling infrastructure for building AI applications."
+  },
+  {
+    "slug": "vocality-health",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Clinical Care, Diagnostics & Documentation",
+    "confidence": 0.78,
+    "adjacent": "Enabling AI > Build & Orchestrate > Voice & Speech Infrastructure",
+    "rationale": "Vocality Health provides voice AI specifically for medical language translation in clinical settings, enabling care providers to communicate with patients across language barriers; this is a specialized clinical tool for healthcare delivery."
+  },
+  {
+    "slug": "vocode",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Voice & Speech Infrastructure",
+    "confidence": 0.92,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Vocode is an open-source voice AI platform providing infrastructure for developers to build voice AI applications; it is explicitly an enabling infrastructure layer in the voice AI stack, selling to builders not end-users."
+  },
+  {
+    "slug": "vogent",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Voice & Speech Infrastructure",
+    "confidence": 0.90,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Vogent is a platform for building voice AI agents, serving as voice-layer infrastructure for developers constructing voice applications; the tagline 'Build Voice AI Agents' explicitly targets AI builders."
+  },
+  {
+    "slug": "voiceops",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Customer Support & Success",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Revenue > Sales & Prospecting",
+    "rationale": "VoiceOps analyzes every customer interaction to help B2C companies improve their customer-facing teams, coaches reps, and surfaces insights for customer success; this is customer interaction intelligence for the revenue function."
+  },
+  {
+    "slug": "voicery",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Voice & Speech Infrastructure",
+    "confidence": 0.88,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Content, Design & Media Production",
+    "rationale": "Voicery provides automated, emotive speech synthesis for voice acting using deep neural networks, a text-to-speech infrastructure offering for developers and content creators needing AI-generated voices."
+  },
+  {
+    "slug": "void",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "Void is an open-source alternative to Cursor, the AI code editor; it serves software developers with AI-powered coding assistance and is unambiguously in the Coding, Build & Documentation segment."
+  },
+  {
+    "slug": "voiq",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Customer Support & Success",
+    "confidence": 0.75,
+    "adjacent": "Horizontal Work > Revenue > Sales & Prospecting",
+    "rationale": "VOIQ provides conversational AI voicebots for business customer interactions, automating inbound and outbound voice calls for customer support and sales; the B2B voice bot application fits Customer Support & Success."
+  },
+  {
+    "slug": "voize",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Clinical Care, Diagnostics & Documentation",
+    "confidence": 0.88,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Administration, RCM & Patient Access",
+    "rationale": "Voize builds an AI companion for nurses that documents care activities by voice, automating clinical documentation to free nurse time for direct patient care — a clear clinical documentation tool for healthcare delivery."
+  },
+  {
+    "slug": "voker",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.82,
+    "adjacent": "Enabling AI > Deploy & Control > AI Security, Safety & Governance",
+    "rationale": "Voker is the Agent Analytics Platform, providing observability and performance analytics for AI agents in production; agent monitoring and analytics is a core evaluation and observability function."
+  },
+  {
+    "slug": "voquill",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Labs, Trials & Biomanufacturing",
+    "confidence": 0.80,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Administration, RCM & Patient Access",
+    "rationale": "Voquill is described as an agentic OS for medical labs, targeting laboratory operations and workflow management in life sciences settings; this fits the Labs, Trials & Biomanufacturing segment for lab operations automation."
+  },
+  {
+    "slug": "vortexify",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Vortexify is a platform for building full-stack AI-powered applications for business operations; its focus on enabling rapid application development for businesses places it in AI App Builders & APIs."
+  },
+  {
+    "slug": "voxel-energy",
+    "l1": "Enabling AI",
+    "l2": "Compute & Silicon",
+    "l3": "Cloud, GPU & Distributed Compute",
+    "confidence": 0.72,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Energy, Climate & Utilities",
+    "rationale": "Voxel Energy builds vertically integrated energy generation and storage systems specifically for AI data centers, enabling compute capacity; while the product involves clean energy hardware, its commercial purpose is enabling AI compute infrastructure."
+  },
+  {
+    "slug": "voxops-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Automotive & Mobility Services",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Build & Orchestrate > Voice & Speech Infrastructure",
+    "rationale": "VoxOps AI delivers voice AI specifically for the automotive industry, a specialized vertical application rather than general voice infrastructure; the automotive-specific focus determines the vertical classification."
+  },
+  {
+    "slug": "voygr",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Retrieval, Memory & Knowledge",
+    "confidence": 0.72,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Voygr provides real-world place intelligence as contextual data for AI apps and agents, functioning as a geospatial knowledge layer that grounds AI responses in location context — fitting Retrieval, Memory & Knowledge."
+  },
+  {
+    "slug": "vulcan-technologies",
+    "l1": "Vertical Intelligence",
+    "l2": "Public Sector",
+    "l3": "Government & Public Administration",
+    "confidence": 0.78,
+    "adjacent": "Vertical Intelligence > Public Sector > Defense, Aerospace & Public Safety",
+    "rationale": "Vulcan Technologies provides secure frontier AI specifically for government users and adjacent knowledge workers, with sovereign procurement requirements; the government-focused positioning places it in Public Sector, primarily for civilian government knowledge work."
+  },
+  {
+    "slug": "vybe",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.75,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Vybe rapidly generates secure internal applications using AI in seconds powered by company data, serving as an AI-powered app development platform for enterprises; this is an AI app builder for internal tooling."
+  },
+  {
+    "slug": "waddle-labs",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.70,
+    "adjacent": "Embodied AI > Robotics Platforms > General Robotics & Enabling Hardware",
+    "rationale": "Waddle Labs develops software agents that control robots, positioning as developer tooling for robotics control; as a software agent framework for robotic systems, it fits within Agent Frameworks & Orchestration rather than Embodied AI, which requires the physical hardware to be the product."
+  },
+  {
+    "slug": "wafer",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Inference, Serving & MLOps",
+    "confidence": 0.82,
+    "adjacent": "Enabling AI > Compute & Silicon > Cloud, GPU & Distributed Compute",
+    "rationale": "Wafer accelerates AI performance ('AI that makes AI fast'), directly addressing inference speed and serving optimization; this is an inference acceleration product targeting the deployment layer."
+  },
+  {
+    "slug": "waffle",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Revenue > Customer Support & Success",
+    "rationale": "Waffle is a platform for discovering and building AI chatbots, serving developers and businesses that want to create conversational AI without building from the model layer up — an AI App Builder targeting the chatbot use case."
+  },
+  {
+    "slug": "walter",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Manufacturing, Quality & Maintenance",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Business Operations > Enterprise Agents & AI Coworkers",
+    "rationale": "Walter is an AI employee specifically for manufacturing operations, handling factory floor workflows, operational tasks, and production management; the manufacturing vertical focus and domain-specific positioning place it in Manufacturing, Quality & Maintenance."
+  },
+  {
+    "slug": "warmly",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.88,
+    "adjacent": "Horizontal Work > Revenue > Marketing, Advertising & Growth",
+    "rationale": "Warmly is an autonomous sales platform (acquired by HubSpot) that automates outbound email outreach and sales pipeline activities; this is a core sales automation and prospecting tool."
+  },
+  {
+    "slug": "warp",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "HR, Recruiting & Workforce",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Warp is an AI-native employee management platform for high-growth companies, targeting HR and people operations leaders with workforce management, onboarding, and employee lifecycle tools."
+  },
+  {
+    "slug": "warpbuild",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "DevOps, SRE & IT Operations",
+    "confidence": 0.82,
+    "adjacent": "Enabling AI > Compute & Silicon > Cloud, GPU & Distributed Compute",
+    "rationale": "WarpBuild provides 10x faster CI/CD infrastructure that accelerates software development pipelines; faster CI infrastructure is a core DevOps and engineering operations product."
+  },
+  {
+    "slug": "warpfy",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Retail & E-commerce Operations",
+    "confidence": 0.62,
+    "adjacent": "Personal AI > Manage Life > Personal Finance, Shopping & Home",
+    "rationale": "Warpfy is a tech-driven home lifestyle brand inspired by Shein's design-to-manufacture model; while it uses AI/tech for design and manufacturing operations, it is primarily an e-commerce retail operation in the home goods vertical."
+  },
+  {
+    "slug": "waterplan",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Energy, Climate & Utilities",
+    "confidence": 0.78,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Manufacturing, Quality & Maintenance",
+    "rationale": "Waterplan helps industrial sites manage and mitigate water risk, providing climate and resource intelligence for industrial operations; water risk is a climate and sustainability intelligence function within Energy, Climate & Utilities."
+  },
+  {
+    "slug": "wato",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "AI Security, Safety & Governance",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Wato is the control point for AI agents at work, providing authorization, access control, and policy enforcement for agentic systems; this directly fits the AI Security, Safety & Governance segment's scope covering AI agent access control."
+  },
+  {
+    "slug": "watto-ai",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Search, Research & Analytics",
+    "confidence": 0.80,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Meetings, Documents & Collaboration",
+    "rationale": "Watto AI generates McKinsey-quality business intelligence reports in seconds, serving strategy, consulting, and analyst use cases with automated research synthesis and report generation."
+  },
+  {
+    "slug": "wattson-health",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.82,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "Wattson Health provides AI voice and SMS agents specifically for healthcare, automating patient communications, appointment scheduling, and administrative workflows in clinical settings."
+  },
+  {
+    "slug": "wavedash",
+    "l1": "Personal AI",
+    "l2": "Play & Experience",
+    "l3": "Games & Entertainment",
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Wavedash is a cloud gaming platform that lets users play the latest games instantly in a browser without downloads, targeting consumer entertainment and gaming experiences."
+  },
+  {
+    "slug": "wayco",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.62,
+    "adjacent": "Horizontal Work > Business Operations > Legal, Compliance & Risk",
+    "rationale": "Wayco is an AI operator for medlegal (medical-legal) cases, coordinating medical records and administrative processes at the intersection of healthcare and legal proceedings; the medical record coordination and billing aspects make it closest to Healthcare Delivery administration, though legal is an equally strong fit."
+  },
+  {
+    "slug": "waydev",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "DevOps, SRE & IT Operations",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Software Engineering & IT > Coding, Build & Documentation",
+    "rationale": "Waydev provides engineering intelligence to help teams measure and improve engineering performance during AI transformation, functioning as an engineering analytics and operations platform."
+  },
+  {
+    "slug": "wayline",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Real Estate, Architecture & Property",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Build & Orchestrate > Voice & Speech Infrastructure",
+    "rationale": "Wayline delivers AI voice solutions specifically for property managers, automating tenant communications and property management workflows; the real estate management vertical focus determines the classification."
+  },
+  {
+    "slug": "wealor",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Wealor is an AI-native platform purpose-built for wealth managers, serving the wealth management and investment advisory segment of financial services with domain-specific intelligence."
+  },
+  {
+    "slug": "weave-2",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "HR, Recruiting & Workforce",
+    "confidence": 0.65,
+    "adjacent": "Personal AI > Learn & Advance > Learning, Tutoring & Career",
+    "rationale": "Weave provides AI-assisted professional networking for career discovery and talent connection; while it could serve individual users, the professional networking for companies and talent acquisition positions it in HR & Recruiting."
+  },
+  {
+    "slug": "weave-3",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "DevOps, SRE & IT Operations",
+    "confidence": 0.75,
+    "adjacent": "Horizontal Work > Software Engineering & IT > Coding, Build & Documentation",
+    "rationale": "Weave AI understands and routes engineering work — intelligently triaging and distributing tasks across engineering teams — functioning as an engineering operations and workflow management tool."
+  },
+  {
+    "slug": "webhound",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Search, Research & Analytics",
+    "confidence": 0.72,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Webhound builds long-horizon research agents that conduct deep, multi-step research; while it uses agent technology, the end-product value is delivering research intelligence to knowledge workers, making it a research tool rather than an agent platform for builders."
+  },
+  {
+    "slug": "wedge",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.70,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "Wedge positions itself as 'Palantir for Healthcare AI Agents,' implying a data and operational intelligence platform for managing and orchestrating AI systems in healthcare operations — an administrative and operational intelligence layer for healthcare."
+  },
+  {
+    "slug": "weekday",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "HR, Recruiting & Workforce",
+    "confidence": 0.92,
+    "adjacent": "Horizontal Work > Revenue > Sales & Prospecting",
+    "rationale": "Weekday is an AI recruiter that runs outbound sourcing campaigns to find top talent, directly targeting the recruiting and talent acquisition function within HR with autonomous sourcing automation."
+  },
+  {
+    "slug": "weekend-fmr-volley",
+    "l1": "Personal AI",
+    "l2": "Play & Experience",
+    "l3": "Games & Entertainment",
+    "confidence": 0.82,
+    "adjacent": "Vertical Intelligence > Media & Entertainment > Gaming & Sports Industry Tools",
+    "rationale": "Weekend/Volley creates AI-powered games and entertainment experiences for TV, targeting consumer entertainment and play; the product is designed for individual consumer enjoyment."
+  },
+  {
+    "slug": "weel",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Logistics, Supply Chain & Fleet",
+    "confidence": 0.72,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Automotive & Mobility Services",
+    "rationale": "Weel provides a GPS and dashcam smartphone app likely targeting fleet management, driver monitoring, and vehicle tracking for commercial fleets; GPS and dashcam functionality for vehicles fits within logistics and fleet management."
+  },
+  {
+    "slug": "well-principled",
+    "l1": "Embodied AI",
+    "l2": "Robotics Platforms",
+    "l3": "General Robotics & Enabling Hardware",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Well-Principled builds neural engines for autonomous robots, providing the foundational AI/autonomy software that powers robotic systems; as foundational robot AI, it fits in General Robotics & Enabling Hardware within Embodied AI."
+  },
+  {
+    "slug": "wereno",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Construction & Field Operations",
+    "confidence": 0.88,
+    "adjacent": "Vertical Intelligence > Built World > Real Estate, Architecture & Property",
+    "rationale": "Wereno provides AI as an owner's representative for commercial construction and renovation projects, automating project oversight, budget tracking, and decision-making in construction workflows."
+  },
+  {
+    "slug": "whip",
+    "l1": "Personal AI",
+    "l2": "Create & Produce",
+    "l3": "Personal Creation & Productivity",
+    "confidence": 0.72,
+    "adjacent": "Personal AI > Relate & Belong > Social, Companionship & Communication",
+    "rationale": "Whip is a social feed for sharing and discovering interactive AI creations, targeting individual consumers for personal AI creative expression; while it has a social dimension, the core value is personal AI creation."
+  },
+  {
+    "slug": "whirlscape",
+    "l1": "Personal AI",
+    "l2": "Assist & Discover",
+    "l3": "Personal Assistants & Search",
+    "confidence": 0.70,
+    "adjacent": "Personal AI > Create & Produce > Personal Creation & Productivity",
+    "rationale": "Whirlscape makes Dango, a mobile keyboard with deep learning for emoji suggestions and personal communication assistance; this is a consumer AI tool that enhances everyday personal communication."
+  },
+  {
+    "slug": "whitelab-genomics",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Drug Discovery & Biological R&D",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Whitelab Genomics uses AI to advance DNA and RNA-based therapeutics discovery, applying computational biology to accelerate the identification and development of nucleic acid therapies."
+  },
+  {
+    "slug": "whitespace",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Logistics, Supply Chain & Fleet",
+    "confidence": 0.80,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Retail & E-commerce Operations",
+    "rationale": "Whitespace builds an AI operating system for wholesale distributors, automating distribution operations, inventory management, and supply chain workflows for the wholesale distribution vertical."
+  },
+  {
+    "slug": "wideframe",
+    "l1": "Vertical Intelligence",
+    "l2": "Media & Entertainment",
+    "l3": "Media, Creator & Entertainment Operations",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Content, Design & Media Production",
+    "rationale": "Wideframe is an AI coworker for professional video editors, targeting the media production workflow; the focus on professional video editing as a distinct discipline points to Media & Entertainment operations rather than general content creation."
+  },
+  {
+    "slug": "wild-moose",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "DevOps, SRE & IT Operations",
+    "confidence": 0.87,
+    "adjacent": "Enabling AI > Deploy & Control > Evaluation, Observability & FinOps",
+    "rationale": "Wild Moose automates root cause analysis for engineering incidents using generative AI, directly targeting SRE and DevOps teams with on-call automation and incident resolution tooling."
+  },
+  {
+    "slug": "wildcard",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Retail & E-commerce Operations",
+    "confidence": 0.75,
+    "adjacent": "Horizontal Work > Revenue > Marketing, Advertising & Growth",
+    "rationale": "Wildcard provides AEO/GEO (Answer Engine Optimization / Generative Engine Optimization) specifically for e-commerce and retail merchants, helping them be discovered through AI search; the retail-vertical focus differentiates it from general marketing SEO tools."
+  },
+  {
+    "slug": "willow",
+    "l1": "Personal AI",
+    "l2": "Assist & Discover",
+    "l3": "Personal Assistants & Search",
+    "confidence": 0.70,
+    "adjacent": "Enabling AI > Build & Orchestrate > Voice & Speech Infrastructure",
+    "rationale": "Willow is a consumer voice interface that replaces keyboard input for everyday users, targeting personal productivity and communication through voice; this is a personal AI assistant at the conversational interface layer."
+  },
+  {
+    "slug": "windsor",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Content, Design & Media Production",
+    "rationale": "Windsor generates AI-powered personalized videos for marketing and customer outreach campaigns, directly serving the marketing growth function with personalized video at scale."
+  },
+  {
+    "slug": "winfunc",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Testing, Quality & App Security",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Deploy & Control > AI Security, Safety & Governance",
+    "rationale": "Winfunc provides AI-native security engineering for mission-critical codebases, targeting application security vulnerabilities and secure coding practices for development teams."
+  },
+  {
+    "slug": "wit-ai",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Build & Orchestrate > Voice & Speech Infrastructure",
+    "rationale": "Wit.ai provides a natural language processing API for developers to add NLP/NLU capabilities to their applications; this is squarely enabling infrastructure — an AI API for building intelligent apps."
+  },
+  {
+    "slug": "withai",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.78,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Withai provides agent harnesses specifically tailored for asset managers, delivering AI agent tooling with domain-specific knowledge for wealth and investment management; the asset management vertical focus places it in financial services."
+  },
+  {
+    "slug": "withasync",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "General Workflow & Back Office",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Business Operations > Enterprise Agents & AI Coworkers",
+    "rationale": "WithAsync uses AI agents to transform small business operations, automating cross-functional back-office and workflow tasks for SMBs; this general-purpose workflow automation for small businesses fits in General Workflow & Back Office."
+  },
+  {
+    "slug": "within",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Enterprise Agents & AI Coworkers",
+    "confidence": 0.75,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Meetings, Documents & Collaboration",
+    "rationale": "Within is a Company Brain platform that enables both human employees and AI agents to work in harmony, accessing company knowledge and coordinating across functions; this broad-purpose enterprise AI coworker architecture fits in Enterprise Agents & AI Coworkers."
+  },
+  {
+    "slug": "wolfia",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Customer Support & Success",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Business Operations > Legal, Compliance & Risk",
+    "rationale": "Wolfia helps security, legal, and sales teams answer customer questions (likely security questionnaires and RFPs), automating the process of responding to inbound customer inquiries across multiple departments; the customer-facing question-answering function fits in Customer Support & Success."
+  }
+]

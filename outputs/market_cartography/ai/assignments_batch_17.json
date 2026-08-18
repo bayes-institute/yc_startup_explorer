@@ -1,0 +1,722 @@
+[
+  {
+    "slug": "mimos",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Legal, Compliance & Risk",
+    "confidence": 0.68,
+    "adjacent": "Horizontal Work > Revenue > Sales & Prospecting",
+    "rationale": "Mimos is a growth OS for plaintiff-side law firms, automating the intake-to-retainer pipeline including lead management and case acquisition. The closest taxonomy fit is Legal, Compliance & Risk for law firm operations, though the revenue/growth focus creates adjacency with Sales & Prospecting."
+  },
+  {
+    "slug": "minded",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.82,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Minded lets developers generate AI agents in plain English, edit them visually, and customize with code, targeting developers building and deploying AI agents across support, sales, and finance workflows."
+  },
+  {
+    "slug": "mindee",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.78,
+    "adjacent": "Enabling AI > Data & Context > Data Pipelines & Transformation",
+    "rationale": "Mindee provides an AI Document Understanding API for software developers to automate document-processing workflows in their applications; the primary customer is a developer integrating document AI into products via an API."
+  },
+  {
+    "slug": "mindfi",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "HR, Recruiting & Workforce",
+    "confidence": 0.75,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "MindFi is an employee mental health and burnout-reduction app sold to corporations in Asia (Deutsche Bank, KPMG, Visa) as an HR benefit; employee wellness programs fall under HR and workforce management rather than clinical healthcare."
+  },
+  {
+    "slug": "mindfort",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Testing, Quality & App Security",
+    "confidence": 0.78,
+    "adjacent": "Enabling AI > Deploy & Control > AI Security, Safety & Governance",
+    "rationale": "MindFort builds autonomous AI agents that find, exploit, and patch complex vulnerabilities in web applications at scale, serving the application security function for engineering and security teams."
+  },
+  {
+    "slug": "mindportal",
+    "l1": "Enabling AI",
+    "l2": "Models & Training",
+    "l3": "AI Research & Reasoning Systems",
+    "confidence": 0.62,
+    "adjacent": "Embodied AI > Robotics Platforms > General Robotics & Enabling Hardware",
+    "rationale": "MindPortal is a research company advancing thought-to-language AI models enabling communication through thought; as a frontier AI research effort on novel human-AI interaction modalities, it fits AI Research & Reasoning Systems, though the physical brain-sensing hardware creates overlap with Embodied AI."
+  },
+  {
+    "slug": "mindsdb",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Retrieval, Memory & Knowledge",
+    "confidence": 0.70,
+    "adjacent": "Enabling AI > Data & Context > Data Pipelines & Transformation",
+    "rationale": "MindsDB connects and unifies data from any source and enables AI to query and respond to it with human-level capability, functioning primarily as a knowledge and retrieval layer that grounds AI in enterprise data."
+  },
+  {
+    "slug": "mindset-health",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Clinical Care, Diagnostics & Documentation",
+    "confidence": 0.80,
+    "adjacent": "Personal AI > Health & Wellbeing > Personal Health, Fitness & Wellness",
+    "rationale": "Mindset Health delivers AI-based cognitive therapy for gastrointestinal conditions through healthcare providers; the clinician-mediated delivery model and specific disease focus place it firmly in Clinical Care despite having a consumer-facing app component."
+  },
+  {
+    "slug": "mindstate-design-labs",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Drug Discovery & Biological R&D",
+    "confidence": 0.80,
+    "adjacent": "Vertical Intelligence > Life Sciences > Labs, Trials & Biomanufacturing",
+    "rationale": "Mindstate Design Labs uses an AI ensemble (Osmanthus platform) to discover and design pharmaceutical compounds targeting specific neurological and emotional states, fitting squarely in AI-driven drug discovery."
+  },
+  {
+    "slug": "mine",
+    "l1": "Personal AI",
+    "l2": "Manage Life",
+    "l3": "Personal Finance, Shopping & Home",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Mine is a consumer personal finance app designed to help individuals achieve financial independence by managing and tracking their money, with a direct-to-consumer model centered on personal budgeting and financial decision-making."
+  },
+  {
+    "slug": "minerva",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Minerva is an AI-native accounting firm where accountants collaborate with intelligent agents to close books faster and deliver financial advisory services, serving companies across industries with a cross-functional finance function."
+  },
+  {
+    "slug": "miniloop",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.70,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Miniloop is a workflow engine that turns one-shot AI prompts into structured, reusable workflows with enforced context and typed outputs, helping developers build reliable AI systems; it is an SDK-level tooling layer rather than a full agent orchestration runtime."
+  },
+  {
+    "slug": "minimal-ai",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Customer Support & Success",
+    "confidence": 0.72,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Retail & E-commerce Operations",
+    "rationale": "Minimal AI builds AI support teams for e-commerce brands that resolve 90%+ of tickets; the core value is customer support automation with an e-commerce specialization that creates adjacency to the Retail vertical."
+  },
+  {
+    "slug": "minusx",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Search, Research & Analytics",
+    "confidence": 0.82,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "MinusX is a data analytics agent that builds dashboards, monitors metrics, and answers data questions via an open-source BI platform, primarily delivering analytical intelligence to founders and analysts."
+  },
+  {
+    "slug": "mireye",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Retrieval, Memory & Knowledge",
+    "confidence": 0.68,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Mireye aggregates fragmented physical-world data (GIS, utility portals, permit systems) into a unified knowledge layer that AI agents can reliably query to understand real-world environments, functioning as geospatial retrieval and context infrastructure for agent developers."
+  },
+  {
+    "slug": "mirror-ai",
+    "l1": "Personal AI",
+    "l2": "Create & Produce",
+    "l3": "Personal Creation & Productivity",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Mirror AI creates hundreds of personalized emoji from a selfie for individual consumers to use in messaging apps, a clear consumer creative self-expression product with no professional or enterprise use case."
+  },
+  {
+    "slug": "miso",
+    "l1": "Personal AI",
+    "l2": "Manage Life",
+    "l3": "Personal Finance, Shopping & Home",
+    "confidence": 0.62,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Restaurants, Hospitality & Travel",
+    "rationale": "Miso is a consumer service marketplace offering over 1,000 home and lifestyle services (cleaning, moving, remodeling, lessons) with AI-powered booking; the primary value is helping individuals easily book local services, fitting Personal AI life management."
+  },
+  {
+    "slug": "miso-labs",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Voice & Speech Infrastructure",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Miso Labs builds emotive foundation voice models aimed at passing the voice Turing test, directly selling voice AI model capabilities to developers building voice-enabled applications and agents."
+  },
+  {
+    "slug": "mistle",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.83,
+    "adjacent": null,
+    "rationale": "Mistle is an open-source platform for running collaborative background agents for business workflows (positioning itself as the open-source alternative to Stripe Minions and Ramp Inspect), providing agent runtime infrastructure for developer teams."
+  },
+  {
+    "slug": "mito",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Search, Research & Analytics",
+    "rationale": "Mito is an AI-enabled IDE designed specifically for data scientists and analysts to automate reports and accelerate data work without relying on engineering resources, functioning as a coding assistant for the data workflow."
+  },
+  {
+    "slug": "mito-health",
+    "l1": "Personal AI",
+    "l2": "Health & Wellbeing",
+    "l3": "Personal Health, Fitness & Wellness",
+    "confidence": 0.78,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Administration, RCM & Patient Access",
+    "rationale": "Mito Health is a consumer lab-testing marketplace that profits when users make better health decisions, providing personalized recommendations on what to test and skip for individual health optimization rather than clinical care delivery."
+  },
+  {
+    "slug": "mixerbox",
+    "l1": "Personal AI",
+    "l2": "Assist & Discover",
+    "l3": "Personal Assistants & Search",
+    "confidence": 0.73,
+    "adjacent": "Personal AI > Create & Produce > Personal Creation & Productivity",
+    "rationale": "MixerBox is an AI super-apps platform offering a suite of daily-essential mobile apps to help consumers live easier, combining personal assistant, discovery, and utility functions into a consumer app ecosystem."
+  },
+  {
+    "slug": "mixy",
+    "l1": "Personal AI",
+    "l2": "Create & Produce",
+    "l3": "Personal Creation & Productivity",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Mixy is a consumer music app that lets individuals create DJ-style mashups instantly without technical skill, purely for personal creative expression and entertainment."
+  },
+  {
+    "slug": "miyagi-labs",
+    "l1": "Personal AI",
+    "l2": "Learn & Advance",
+    "l3": "Learning, Tutoring & Career",
+    "confidence": 0.80,
+    "adjacent": "Vertical Intelligence > Education & Training > Institutional Learning & Teaching",
+    "rationale": "Miyagi Labs provides an AI-powered exam preparation platform with personalized tutoring for individual students, targeting consumer learners seeking to democratize elite test prep rather than serving institutional buyers."
+  },
+  {
+    "slug": "mlop",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "mlop is a fully open-source ML model training platform with experiment tracking, directly serving ML engineers and data scientists who need actionable monitoring and visibility into model training runs."
+  },
+  {
+    "slug": "mobileboost",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Testing, Quality & App Security",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "MobileBoost uses a GPT-based driver to automate end-to-end mobile app testing, enabling QA teams to achieve 10x faster test coverage for mobile applications without extensive QA resources."
+  },
+  {
+    "slug": "moby-analytics",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.75,
+    "adjacent": "Horizontal Work > Business Operations > Legal, Compliance & Risk",
+    "rationale": "Moby Analytics is an agentic AI platform built specifically for financial auditors to automate audit workflows; financial audit is a core component of the finance and accounting function, though its compliance nature creates adjacency to Legal, Compliance & Risk."
+  },
+  {
+    "slug": "mocha",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Mocha is a no-code/AI-assisted web app builder with a state-of-the-art coding agent, allowing users to build and publish production web apps without writing code, targeting non-technical builders and designers."
+  },
+  {
+    "slug": "mochacare",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "MochaCare is an agentic management service for care organizations that handles hiring, scheduling, and client intake end-to-end, addressing the operational management needs of healthcare and home care facilities."
+  },
+  {
+    "slug": "mod-ai",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Mod AI is a fully autonomous accounts payable platform where AI clerks handle the entire AP workflow including invoice processing, GL coding, PO matching, approvals, and vendor communication."
+  },
+  {
+    "slug": "moda",
+    "l1": "Enabling AI",
+    "l2": "Models & Training",
+    "l3": "Training, Fine-tuning & Optimization",
+    "confidence": 0.78,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Moda turns production agent traces into validated improvements for the agent harness, surfacing failure patterns (hallucinations, laziness) and running targeted evals to continuously improve model and agent performance."
+  },
+  {
+    "slug": "model-ml",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Model ML provides a specialized AI workspace purpose-built for financial services professionals, with domain-specific tools and workflows requiring deep financial services knowledge and distribution."
+  },
+  {
+    "slug": "modelence",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Modelence provides a full-stack production platform giving developers auth, databases, real-time events, AI observability, and cron jobs to take AI apps from prototype to production without rebuilding infrastructure."
+  },
+  {
+    "slug": "modernbanc",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Modernbanc is a flexible and powerful accounting software platform for managing business finances, serving companies across industries with a core finance and accounting function."
+  },
+  {
+    "slug": "modus",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "HR, Recruiting & Workforce",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Modus is an AI-powered headcount management platform that helps companies make data-driven decisions about hiring, retention, and workforce sizing by integrating HRIS and ATS data for organizational leaders."
+  },
+  {
+    "slug": "moichor",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Labs, Trials & Biomanufacturing",
+    "confidence": 0.58,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Agriculture & Food Systems",
+    "rationale": "Moichor uses AI to provide veterinarians with more accurate and affordable diagnostics; without a dedicated veterinary vertical in the taxonomy, Labs, Trials & Biomanufacturing (lab-based diagnostic testing) is the closest fit, with Agriculture & Food Systems as an alternative for livestock contexts."
+  },
+  {
+    "slug": "momentic",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Testing, Quality & App Security",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Momentic is an agentic quality platform where engineering teams write E2E tests in plain English, run them in CI, and use AI agents to triage failures and maintain test coverage for web and mobile applications."
+  },
+  {
+    "slug": "momento",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Insurance Distribution & Operations",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Momento is building a full-stack auto insurance carrier for the underserved in LatAm, going through the regulatory licensing process to underwrite risk and set prices as a fully licensed insurer."
+  },
+  {
+    "slug": "monarcha",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Real Estate, Architecture & Property",
+    "confidence": 0.62,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Manufacturing, Quality & Maintenance",
+    "rationale": "Monarcha's AI-powered georeferencing platform converts scanned maps, plats, and land documents into accurate queryable spatial data for mining, infrastructure, and land intelligence teams; the land intelligence and property data focus best fits Real Estate, Architecture & Property."
+  },
+  {
+    "slug": "monte",
+    "l1": "Enabling AI",
+    "l2": "Models & Training",
+    "l3": "Training, Fine-tuning & Optimization",
+    "confidence": 0.75,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Monte is an applied research lab building products for continual learning and recursive self-improvement for AI agents, focused on improving agent capabilities through training-time mechanisms rather than runtime orchestration."
+  },
+  {
+    "slug": "monterey-ai",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Search, Research & Analytics",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Revenue > Customer Support & Success",
+    "rationale": "Monterey AI helps companies analyze user feedback across channels to understand engagement drivers and churn, functioning as a product analytics and research intelligence tool for product and growth teams."
+  },
+  {
+    "slug": "monumint",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Revenue > Customer Support & Success",
+    "rationale": "Monumint is conversational AI purpose-built for banks, credit unions, and lenders to manage customer relationships from account opening through loan origination, requiring deep financial services domain knowledge and regulated financial institution distribution."
+  },
+  {
+    "slug": "moonset-health",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.78,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "Moonset Health provides AI for post-acute senior care settings (hospice, home health, skilled nursing), with healthcare as its secondary market tag; the operational nature of managing these care facilities places it primarily in Administration, RCM & Patient Access."
+  },
+  {
+    "slug": "moonshine",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.72,
+    "adjacent": "Enabling AI > Models & Training > Foundation & Domain Models",
+    "rationale": "Moonshine provides Video Understanding APIs (per their launch) to developers, enabling applications to interpret and understand video content; as a developer-facing API for a specific AI modality, it fits AI App Builders & APIs."
+  },
+  {
+    "slug": "moonvalley",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Content, Design & Media Production",
+    "confidence": 0.65,
+    "adjacent": "Enabling AI > Models & Training > Foundation & Domain Models",
+    "rationale": "Moonvalley is building the next generation AI creative studio powered by proprietary video and image foundation models, targeting professional creators; the studio application layer for professional content creation best fits Content, Design & Media Production, though building foundational models creates clear adjacency."
+  },
+  {
+    "slug": "moots",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.70,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Restaurants, Hospitality & Travel",
+    "rationale": "Moots is a guest intelligence platform for high-value business events that helps hosts engineer meaningful client conversations and lasting relationships, functioning fundamentally as enterprise relationship management and sales cultivation at in-person events."
+  },
+  {
+    "slug": "moritz",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Legal, Compliance & Risk",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Moritz is a global AI-native law firm handling legal work with same-day turnaround, using AI to dramatically reduce deal execution time; as an AI-augmented legal services provider, it serves the legal workflow function for enterprises."
+  },
+  {
+    "slug": "morph",
+    "l1": "Enabling AI",
+    "l2": "Models & Training",
+    "l3": "Foundation & Domain Models",
+    "confidence": 0.70,
+    "adjacent": "Enabling AI > Deploy & Control > Inference, Serving & MLOps",
+    "rationale": "Morph provides fast open-source models (Kimi k3, Deepseek v4 flash, qwen 397b at 200+ tps) specifically optimized for coding agent workloads including edit application, code search, and compaction; the primary product is the specialized models themselves rather than the serving infrastructure."
+  },
+  {
+    "slug": "morphik",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Morphik provides AI workers to Skilled Nursing and Senior Living organizations to automate AP, billing, collections, and nurse admin work, directly addressing administrative overhead in post-acute healthcare operations to improve net operating income."
+  },
+  {
+    "slug": "morphoai",
+    "l1": "Embodied AI",
+    "l2": "Robotics Platforms",
+    "l3": "General Robotics & Enabling Hardware",
+    "confidence": 0.65,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Manufacturing, Quality & Maintenance",
+    "rationale": "MorphoAI is an AI-powered platform enabling engineers to invent and modify robot and machine designs in minutes rather than years; its direct role in enabling robotics hardware design fits the Robotics Platforms enabling category, though the manufacturing context creates adjacency to Industrial & Natural World."
+  },
+  {
+    "slug": "mosaic-2",
+    "l1": "Enabling AI",
+    "l2": "Models & Training",
+    "l3": "Foundation & Domain Models",
+    "confidence": 0.60,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Content, Design & Media Production",
+    "rationale": "Mosaic builds frontier video agents by codifying the language of video into AI systems with aesthetic taste; the development of foundational video understanding and generation capabilities places this primarily in Foundation & Domain Models, though the agent and creative studio framing creates classification pressure toward other segments."
+  },
+  {
+    "slug": "mosaicvoice",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Customer Support & Success",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "MosaicVoice automates Quality Assurance for call centers by listening to customer conversations in real-time and flagging issues for agents and managers, directly serving the customer support and contact-center operations function."
+  },
+  {
+    "slug": "mosaix-ai",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Voice & Speech Infrastructure",
+    "confidence": 0.72,
+    "adjacent": "Enabling AI > Models & Training > Foundation & Domain Models",
+    "rationale": "Mosaix is building a voice AI language platform for enterprise with a focus on underserved local languages in emerging markets; the voice-first nature of the product and infrastructure-layer positioning for developers fits Voice & Speech Infrastructure."
+  },
+  {
+    "slug": "moss",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Retrieval, Memory & Knowledge",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Moss provides a real-time semantic search runtime for conversational and multimodal AI, enabling voice agents, copilots, and chat interfaces to retrieve, reason, and respond in sub-10ms — core retrieval infrastructure for AI systems."
+  },
+  {
+    "slug": "motion",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Enterprise Agents & AI Coworkers",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Motion's AI-native work management platform explicitly lets teams build and manage AI Employees alongside human workers, combining project management, task management, calendar, and docs in a unified suite designed for hybrid human-AI workforce management."
+  },
+  {
+    "slug": "motives",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Search, Research & Analytics",
+    "confidence": 0.80,
+    "adjacent": "Horizontal Work > Revenue > Marketing, Advertising & Growth",
+    "rationale": "Motives runs AI-powered qualitative research projects (video interview moderation and analysis) for consumer brands to understand preferences and test ideas, serving the market research and product insights function."
+  },
+  {
+    "slug": "mount",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Insurance Distribution & Operations",
+    "confidence": 0.75,
+    "adjacent": "Enabling AI > Deploy & Control > AI Security, Safety & Governance",
+    "rationale": "Mount is building the AI agent insurance carrier, starting with liability coverage for deployed AI agents; while novel in subject matter, it is fundamentally an insurance carrier operating in a regulated financial services market, selling a financial protection product to AI-deploying enterprises."
+  },
+  {
+    "slug": "mousecat",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Fraud, Identity & Financial Compliance",
+    "confidence": 0.83,
+    "adjacent": null,
+    "rationale": "MouseCat enables companies to automatically detect, investigate, and mitigate emerging fraud trends, directly serving the fraud detection and financial compliance function across industries."
+  },
+  {
+    "slug": "movedot",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Materials & Scientific Engineering",
+    "confidence": 0.62,
+    "adjacent": "Horizontal Work > Software Engineering & IT > Coding, Build & Documentation",
+    "rationale": "MOVEdot's AI agents run hardware engineering tasks in minutes rather than hours, allowing engineers to process 100x more data; the deep domain specificity of hardware engineering (EDA, physical design, signal integrity) places it in Materials & Scientific Engineering rather than general software development tooling."
+  },
+  {
+    "slug": "movley",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Retail & E-commerce Operations",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Movley is the product quality control department for e-commerce brands on Shopify and Amazon, providing AI-powered product inspection and quality monitoring specifically for online retail supply chains, trusted by 800+ brands."
+  },
+  {
+    "slug": "mspilot",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.65,
+    "adjacent": "Horizontal Work > Revenue > Sales & Prospecting",
+    "rationale": "MSPilot enables Managed Service Providers to author, deploy, govern, and monetize AI agents across their entire client base from a single platform; the agent deployment, governance, and multi-tenant management infrastructure is the core product."
+  },
+  {
+    "slug": "mtailor",
+    "l1": "Personal AI",
+    "l2": "Manage Life",
+    "l3": "Personal Finance, Shopping & Home",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "MTailor is a consumer app that measures body dimensions via smartphone to order custom-tailored clothing delivered to the individual, providing a personalized AI-enhanced shopping experience for individual consumers."
+  },
+  {
+    "slug": "mulligan",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Insurance Distribution & Operations",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Mulligan (now Insure Stack) is an end-to-end AI automation platform for commercial insurance brokers, automating quoting, policy checking, and proposal generation by up to 90%, acquired in 2026."
+  },
+  {
+    "slug": "multifactor",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "AI Security, Safety & Governance",
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Multifactor provides zero-trust authentication, authorization, and auditing specifically for AI agents; the taxonomy notes explicitly cite Multifactor as a canonical example of AI agent authorization and access control, the fastest-growing subcategory within AI Security, Safety & Governance."
+  },
+  {
+    "slug": "mundo-ai",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Acquisition & Labeling",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Mundo AI is building the world's largest and highest-quality multilingual training data library for AI models, directly serving AI labs and teams that need non-English language training data to improve model performance."
+  },
+  {
+    "slug": "mutable-ai",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.70,
+    "adjacent": "Horizontal Work > Business Operations > Enterprise Agents & AI Coworkers",
+    "rationale": "Mutable.ai's current product (auto wiki) automatically documents and explains codebases for software teams; the immediate product is code understanding and documentation, fitting Coding, Build & Documentation, despite a stated broader mission of automating corporations."
+  },
+  {
+    "slug": "mutiny",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Revenue > Sales & Prospecting",
+    "rationale": "Mutiny is an AI agent for creating customer-facing content (ABM campaigns, executive business cases, ROI reports) in minutes, primarily serving marketing and revenue teams who need to produce personalized content for account-based marketing at scale."
+  },
+  {
+    "slug": "mysivi",
+    "l1": "Personal AI",
+    "l2": "Learn & Advance",
+    "l3": "Learning, Tutoring & Career",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "MySivi is an AI-powered English speaking practice app for individual consumers, combining AI tutoring with human practice sessions for personal language skill development."
+  },
+  {
+    "slug": "mystic",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Inference, Serving & MLOps",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Mystic provides a low-latency platform for companies to easily deploy ML models on serverless cloud or their own infrastructure, eliminating the need for a dedicated MLOps team."
+  },
+  {
+    "slug": "mystro",
+    "l1": "Personal AI",
+    "l2": "Manage Life",
+    "l3": "Personal Finance, Shopping & Home",
+    "confidence": 0.68,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Automotive & Mobility Services",
+    "rationale": "Mystro is an app that helps individual rideshare drivers earn up to 30% more by simultaneously managing Uber and Lyft and auto-accepting optimal trips; the target user is an individual gig worker managing personal income, making it a consumer life management tool."
+  },
+  {
+    "slug": "nabla-bio",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Drug Discovery & Biological R&D",
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "Nabla Bio uses AI and massively parallel experimentation to design antibodies for pharmaceutical and biotech companies targeting intractable diseases, directly serving therapeutic antibody discovery."
+  },
+  {
+    "slug": "naborly",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.70,
+    "adjacent": "Vertical Intelligence > Financial Services & Insurance > Fraud, Identity & Financial Compliance",
+    "rationale": "Naborly has reinvented credit reporting and scoring for the rental market, serving landlords with tenant screening and helping renters build credit history; credit scoring is fundamentally a banking/lending product, though the identity verification component creates adjacency to Fraud, Identity & Financial Compliance."
+  },
+  {
+    "slug": "naive",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Naive provides unified agent infrastructure including compute, payments, identity, incorporation, and 10,000+ tools in a single config file for deploying real-world AI agents, serving developers building agents that need to act in the physical and financial world."
+  },
+  {
+    "slug": "namecard-ai",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "Namecard.ai is an AI-powered business matchmaking platform that connects professionals with the right people to grow their business, serving the lead generation, networking, and sales development function across industries."
+  },
+  {
+    "slug": "nanocorp",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Enterprise Agents & AI Coworkers",
+    "confidence": 0.70,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "NanoCorp is a platform for creating and running autonomous companies driven by AI agents that maximize revenues without human oversight, fitting the Enterprise Agents & AI Coworkers category as fully autonomous business-running agent systems."
+  },
+  {
+    "slug": "nanograb",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Drug Discovery & Biological R&D",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Nanograb is a computational drug discovery company that uses AI to design novel non-viral gene therapy vectors for targeted gene delivery, directly serving therapeutic discovery for life sciences and gene therapy developers."
+  },
+  {
+    "slug": "nanonets",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Pipelines & Transformation",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "NanoNets focuses on accurate automatic data extraction from business documents (invoices, bills of lading, clinical documents) to feed AI workflows, functioning as a document-to-structured-data transformation layer for enterprise AI systems."
+  },
+  {
+    "slug": "nao-labs",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Search, Research & Analytics",
+    "rationale": "nao Labs provides an open-source framework for building and deploying analytics agents, targeting developers who want to create AI analytics products with configurable data context, modeling rules, and chat UIs."
+  },
+  {
+    "slug": "napkin-math",
+    "l1": "Personal AI",
+    "l2": "Health & Wellbeing",
+    "l3": "Personal Health, Fitness & Wellness",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Napkin Math is a personalized AI nutrition coach and gamified food journal for individual consumers, designed to improve nutrition tracking adherence for personal health optimization."
+  },
+  {
+    "slug": "nara",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Customer Support & Success",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Revenue > Sales & Prospecting",
+    "rationale": "Nara helps small and medium businesses build AI agents for websites and social media to answer support and sales questions instantly, combining customer support automation with sales assistance for SMBs."
+  }
+]

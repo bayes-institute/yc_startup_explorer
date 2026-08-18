@@ -1,0 +1,58 @@
+slug: versable
+name: Versable
+website: https://www.versableai.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.versableai.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://versableai.com/blog/jegs-case-study/
+    route: /blog/jegs-case-study/
+    file: blog/jegs-case-study.md
+    status: success
+    images_saved: 0
+  - url: https://versableai.com/#root-anchor
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://versableai.com/blog/
+    route: /blog/
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://versableai.com/blog/why-prompt-magic-isnt-real/
+    route: /blog/why-prompt-magic-isnt-real/
+    file: blog/why-prompt-magic-isnt-real.md
+    status: success
+    images_saved: 0
+  - url: https://versableai.com/blog/agentic-commerce-blind-spot/
+    route: /blog/agentic-commerce-blind-spot/
+    file: blog/agentic-commerce-blind-spot.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://versableai.com/images/cover.png
+    file: 01_cover.png
+  - url: https://versableai.com/images/navbar_glow.svg
+    file: 02_navbar_glow.svg
+  - url: https://versableai.com/images/landing_select_enhancements.svg
+    file: 03_landing_select_enhancements.svg
+  - url: https://versableai.com/images/landing_sheets.svg
+    file: 04_landing_sheets.svg
+  - url: https://versableai.com/images/landing_scraper.svg
+    file: 05_landing_scraper.svg
+  - url: https://versableai.com/images/footer_blur.svg
+    file: 06_footer_blur.svg
+  - url: https://versableai.com/images/footer_man.svg
+    file: 07_footer_man.svg
+  - url: https://versableai.com/images/full-logo.svg
+    file: 08_full-logo.svg

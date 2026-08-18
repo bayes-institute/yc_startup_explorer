@@ -1,0 +1,61 @@
+slug: pide-directo
+name: Pide Directo
+website: http://pidedirecto.mx
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://pidedirecto.mx
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://pidedirecto.mx/pricing-old
+    route: /pricing-old
+    file: pricing-old.md
+    status: success
+    images_saved: 0
+  - url: https://www.pidedirecto.mx/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://pidedirecto.mx/precios
+    route: /precios
+    file: precios.md
+    status: success
+    images_saved: 0
+  - url: https://pidedirecto.mx/comienza-ahora
+    route: /comienza-ahora
+    file: comienza-ahora.md
+    status: success
+    images_saved: 0
+  - url: https://pidedirecto.mx/terminos-y-condiciones
+    route: /terminos-y-condiciones
+    file: terminos-y-condiciones.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/65aecc3906f35f6a86ca9f9d/66fdb8c5efc3edf1d3cc2376_pide-img%20home-01-01.webp
+    file: 01_66fdb8c5efc3edf1d3cc2376_pide-img_20.webp
+  - url: >-
+      https://cdn.prod.website-files.com/65aecc3906f35f6a86ca9f9d/6617fc19fe8d52145363c5a8_img-producto_Mesa%20de%20trabajo%201.webp
+    file: 02_6617fc19fe8d52145363c5a8_img-product.webp
+  - url: >-
+      https://cdn.prod.website-files.com/65aecc3906f35f6a86ca9f9d/66cf86f30d112e53a95aa4f8_certificado-rappi_Mesa%20de%20trabajo%201.webp
+    file: 03_66cf86f30d112e53a95aa4f8_certificado.webp
+  - url: >-
+      https://cdn.prod.website-files.com/65aecc3906f35f6a86ca9f9d/6619a4194e6c33b30ee27793_logos%20clientes_Mesa%20de%20trabajo%201.webp
+    file: 04_6619a4194e6c33b30ee27793_logos_20cli.webp
+  - url: https://cdn.prod.website-files.com/65aecc3906f35f6a86ca9f9d/6619a419b443ffcda064bff9_logos%20clientes-02.webp
+    file: 05_6619a419b443ffcda064bff9_logos_20cli.webp
+  - url: https://cdn.prod.website-files.com/65aecc3906f35f6a86ca9f9d/6619a419359c84d9b80211a0_logos%20clientes-04.webp
+    file: 06_6619a419359c84d9b80211a0_logos_20cli.webp
+  - url: https://cdn.prod.website-files.com/65aecc3906f35f6a86ca9f9d/6619a4191446d1a1430e308e_logos%20clientes-03.webp
+    file: 07_6619a4191446d1a1430e308e_logos_20cli.webp
+  - url: https://cdn.prod.website-files.com/65aecc3906f35f6a86ca9f9d/6619a4192017d9c18e07fea5_logos%20clientes-05.webp
+    file: 08_6619a4192017d9c18e07fea5_logos_20cli.webp

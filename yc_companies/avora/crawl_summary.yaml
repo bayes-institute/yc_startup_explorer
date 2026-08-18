@@ -1,0 +1,50 @@
+slug: avora
+name: Avora
+website: https://www.getavora.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 4
+skipped: null
+error: null
+pages:
+  - url: https://www.getavora.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 2
+  - url: https://getavora.ai/#case-studies
+    route: /
+    file: index.md
+    status: success
+    images_saved: 2
+  - url: https://getavora.ai/demo
+    route: /demo
+    file: demo.md
+    status: success
+    images_saved: 0
+  - url: https://getavora.ai/case-presentation
+    route: /case-presentation
+    file: case-presentation.md
+    status: success
+    images_saved: 0
+  - url: https://getavora.ai/blog/state-of-case-presentation-2026
+    route: /blog/state-of-case-presentation-2026
+    file: blog/state-of-case-presentation-2026.md
+    status: success
+    images_saved: 0
+  - url: https://getavora.ai/report/case-presentation
+    route: /report/case-presentation
+    file: report/case-presentation.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://getavora.ai/logos/airwaydentists.svg?dpl=dpl_FVeFYvnD2TKaWC5Kvsg25Hvy3Y8j
+    file: 01_airwaydentists.svg
+  - url: https://getavora.ai/logos/airwaydentists.svg?dpl=dpl_FVeFYvnD2TKaWC5Kvsg25Hvy3Y8j
+    file: 02_airwaydentists.svg
+  - url: https://getavora.ai/logos/airwaydentists.svg?dpl=dpl_FVeFYvnD2TKaWC5Kvsg25Hvy3Y8j
+    file: 03_airwaydentists.svg
+  - url: https://getavora.ai/logos/airwaydentists.svg?dpl=dpl_FVeFYvnD2TKaWC5Kvsg25Hvy3Y8j
+    file: 04_airwaydentists.svg

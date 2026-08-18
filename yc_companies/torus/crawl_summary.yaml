@@ -1,0 +1,30 @@
+slug: torus
+name: Torus
+website: https://www.usetorus.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 2
+pages_failed: 0
+images_downloaded: 4
+skipped: null
+error: null
+pages:
+  - url: https://www.usetorus.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 2
+  - url: https://www.usetorus.com/team
+    route: /team
+    file: team.md
+    status: success
+    images_saved: 2
+images:
+  - url: https://www.usetorus.com/torus-logo.svg
+    file: 01_torus-logo.svg
+  - url: https://www.usetorus.com/torus-logo-dark.svg
+    file: 02_torus-logo-dark.svg
+  - url: https://www.usetorus.com/team/marcus.png
+    file: 03_marcus.png
+  - url: https://www.usetorus.com/team/rahul.jpg
+    file: 04_rahul.jpg

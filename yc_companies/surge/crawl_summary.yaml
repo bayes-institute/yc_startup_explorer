@@ -1,0 +1,45 @@
+slug: surge
+name: Surge
+website: https://surge.app
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 1
+skipped: null
+error: null
+pages:
+  - url: https://surge.app
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://surge.app/about/
+    route: /about/
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://surge.app/pricing/
+    route: /pricing/
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://surge.app/pricing/international-sms-pricing/
+    route: /pricing/international-sms-pricing/
+    file: pricing/international-sms-pricing.md
+    status: success
+    images_saved: 0
+  - url: https://docs.surge.app/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://docs.surge.app/overview/how-surge-is-organized
+    route: /overview/how-surge-is-organized
+    file: overview/how-surge-is-organized.md
+    status: success
+    images_saved: 1
+images:
+  - url: >-
+      https://mintcdn.com/surge-67d47b03/ZTF1rPDS0FPWBNB_/images/project-hierarchy.svg?fit=max&auto=format&n=ZTF1rPDS0FPWBNB_&q=85&s=41ecde8e03ded6c21e6fa6b97684c5f5
+    file: 01_project-hierarchy.svg

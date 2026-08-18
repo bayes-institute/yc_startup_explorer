@@ -1,0 +1,42 @@
+slug: understudy-labs
+name: Understudy Labs
+website: https://understudylabs.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://understudylabs.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://understudylabs.com/use-cases
+    route: /use-cases
+    file: use-cases.md
+    status: success
+    images_saved: 0
+  - url: https://understudylabs.com/use-cases/sales-crm-agents
+    route: /use-cases/sales-crm-agents
+    file: use-cases/sales-crm-agents.md
+    status: success
+    images_saved: 0
+  - url: https://understudylabs.com/use-cases/operations-json-workflows
+    route: /use-cases/operations-json-workflows
+    file: use-cases/operations-json-workflows.md
+    status: success
+    images_saved: 0
+  - url: https://understudylabs.com/use-cases/large-scale-sentiment-labeling
+    route: /use-cases/large-scale-sentiment-labeling
+    file: use-cases/large-scale-sentiment-labeling.md
+    status: success
+    images_saved: 0
+  - url: https://understudylabs.com/research/how-to-cut-llm-cost-without-making-product-worse
+    route: /research/how-to-cut-llm-cost-without-making-product-worse
+    file: research/how-to-cut-llm-cost-without-making-product-worse.md
+    status: success
+    images_saved: 0
+images: []

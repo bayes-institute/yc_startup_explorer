@@ -1,0 +1,43 @@
+slug: glowing-io
+name: Glowing.io
+website: http://www.glowing.io
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 3
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://www.glowing.io
+    route: /
+    file: index.md
+    status: success
+    images_saved: 7
+  - url: https://glowing.io/#features
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://glowing.io/request-a-demo
+    route: /request-a-demo
+    file: request-a-demo.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/6881a089c17803937744cb4d/68a36e533539337ad77f72ba_circle%20bg.webp
+    file: 01_68a36e533539337ad77f72ba_circle_20bg.webp
+  - url: https://cdn.prod.website-files.com/6881a089c17803937744cb4d/68a4a588f58852e18059af02_1%20(1).webp
+    file: 02_68a4a588f58852e18059af02_1_20_1_.webp
+  - url: https://cdn.prod.website-files.com/6881a089c17803937744cb4d/68a4a59c651e348e2a2d206c_5%20(1).webp
+    file: 03_68a4a59c651e348e2a2d206c_5_20_1_.webp
+  - url: https://cdn.prod.website-files.com/6881a089c17803937744cb4d/68a4a5b19696b9683ea32882_3%20(1).webp
+    file: 04_68a4a5b19696b9683ea32882_3_20_1_.webp
+  - url: https://cdn.prod.website-files.com/6881a089c17803937744cb4d/68a4a5b057e25154943e4660_4%20(1).webp
+    file: 05_68a4a5b057e25154943e4660_4_20_1_.webp
+  - url: https://cdn.prod.website-files.com/6881a089c17803937744cb4d/68a36e533539337ad77f72ae_Whitebulbs.webp
+    file: 06_68a36e533539337ad77f72ae_Whitebulbs.webp
+  - url: https://cdn.prod.website-files.com/6881a089c17803937744cb4d/68a36e533539337ad77f7286_Group%202131332003.webp
+    file: 08_68a36e533539337ad77f7286_Group_20213.webp
+  - url: https://cdn.prod.website-files.com/6881a089c17803937744cb4d/68a36e533539337ad77f72ba_circle%20bg.webp
+    file: 08_68a36e533539337ad77f72ba_circle_20bg.webp

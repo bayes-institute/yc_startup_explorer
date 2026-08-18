@@ -1,0 +1,22 @@
+slug: sygaldry-technologies
+name: Sygaldry Technologies
+website: https://www.sygaldry.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 2
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.sygaldry.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://sygaldry.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+images: []

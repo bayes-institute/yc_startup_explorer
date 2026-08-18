@@ -1,0 +1,61 @@
+slug: slidepay
+name: SlidePay
+url: https://www.ycombinator.com/companies/slidepay
+tagline: Banking and Payment Platform APIs. Exited October 2014.
+description: SlidePay, formerly Cube, is an API that makes it easy for any app to accept credit cards that are processed in person. Integration takes hours, not weeks, and works on any platform or device.
+batch: W12
+batch_name: Winter 2012
+status: Acquired
+year_founded: null
+team_size: 2
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Fintech
+  - Payments
+  - API
+market_industries:
+  primary: Financial Services
+  secondary: null
+  segment:
+    l1: Payments & Money Movement
+    l2: Merchant Acceptance & Payment Processing
+    confidence: 0.75
+    adjacent: Financial Infrastructure & Developer Tools > Banking-as-a-Service & Embedded Finance
+    rationale: SlidePay (formerly Cube) is a payment platform API making it easy for apps to accept credit cards — a merchant payment acceptance API. The developer API angle creates a secondary pull toward Financial Infrastructure.
+tags: null
+links:
+  website: https://angel.co/slidepay
+  linkedin: null
+  twitter: null
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Charlie Pinto
+    role: Founder/CEO
+    bio: Experience going from 0-1, 1-10, and 10-100 as operator, investor, and board observer. Operating experience includes positions as CEO, and Director of Product, BD, Operations. Most recently, helped scale Google Domains from $XM to $XXXM and into a successful exit. Investing experience includes Venture Principal at Bling Capital, helping 100+ companies (pre-seed to $B+) find and scale PMF, managing communities of founders and Product Council members, and running Fellowship and Series A Programs.
+    twitter: https://www.twitter.com/charliepinto
+    linkedin: https://www.linkedin.com/in/charlespinto
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/447ea8819aedf28bc396ff7582e3aa45c793892e.jpg
+  - name: Christopher Morton
+    role: Founder/CEO
+    bio: null
+    twitter: null
+    linkedin: https://linkedin.com/in/mortonch
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1b008e62b5c26ee93abcb757f0a24b637c5a74ec.jpg
+  - name: Joel Christner
+    role: Founder/CTO
+    bio: Passionate about distributed systems, information storage and retrieval, data management, my family and children, and Brazilian jiu-jitsu.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/joelchristner/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/104fb9e603814bc0a5b00e0c739dc261d64e7788.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 20
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/a95cbb96c6b5ae3c541364a7180555d9f08fdab7.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

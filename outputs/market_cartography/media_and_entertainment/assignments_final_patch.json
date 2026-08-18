@@ -1,0 +1,29 @@
+[
+  {
+    "slug": "crosslayer-labs",
+    "l1": null,
+    "l2": null,
+    "l3": null,
+    "confidence": 0.0,
+    "adjacent": null,
+    "rationale": "Crosslayer Labs is a cybersecurity company focused on detecting impersonation attacks and monitoring internet infrastructure (DNS, BGP, TLS certs). While classified as Media & Entertainment in YC's system, its core business is web/network security and has no connection to media, entertainment, gaming, music, sports, creator platforms, audio, AR/VR, or digital publishing. This is a data classification error."
+  },
+  {
+    "slug": "jamglue",
+    "l1": "Music Technology",
+    "l2": "Music Discovery & Consumer Apps",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Music Technology > Music Creation & Performance",
+    "rationale": "Jamglue is an online community for listening and mixing user-contributed music, combining music discovery with collaborative mixing capabilities. This best fits Music Discovery & Consumer Apps as a social music community, with secondary elements of creation/mixing that could align with Music Creation & Performance."
+  },
+  {
+    "slug": "jamiphy",
+    "l1": "Music Technology",
+    "l2": "Music Discovery & Consumer Apps",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": "Video & Film Technology > Niche Streaming & Video Content Platforms",
+    "rationale": "Jamiphy is a TikTok-like platform for discovering live music videos with tools for capturing and sharing musical moments. While positioned as social music discovery, its primary mechanics are video-based (live music video capture and streaming), making Video & Film a plausible adjacent classification, but the core audience and intent are music-focused."
+  }
+]

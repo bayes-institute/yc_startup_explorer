@@ -1,0 +1,58 @@
+slug: colab
+name: CoLab
+website: http://colabsoftware.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://colabsoftware.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.colabsoftware.com/use-case/enterprise-knowledge-management
+    route: /use-case/enterprise-knowledge-management
+    file: use-case/enterprise-knowledge-management.md
+    status: success
+    images_saved: 0
+  - url: https://www.colabsoftware.com/use-case/drawing-document-review
+    route: /use-case/drawing-document-review
+    file: use-case/drawing-document-review.md
+    status: success
+    images_saved: 0
+  - url: https://www.colabsoftware.com/use-case/design-review-cad
+    route: /use-case/design-review-cad
+    file: use-case/design-review-cad.md
+    status: success
+    images_saved: 0
+  - url: https://www.colabsoftware.com/use-case/design-for-manufacturability
+    route: /use-case/design-for-manufacturability
+    file: use-case/design-for-manufacturability.md
+    status: success
+    images_saved: 0
+  - url: https://www.colabsoftware.com/use-case/supplier-dfm
+    route: /use-case/supplier-dfm
+    file: use-case/supplier-dfm.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/5e4d9854e6dad067f4b514b3/68f626c87996f6fc26a7927b_2277724.svg
+    file: 01_68f626c87996f6fc26a7927b_2277724.svg
+  - url: https://cdn.prod.website-files.com/5e4d9854e6dad067f4b514b3/68f61ccd1b2b7801ed80dfd4_2626263.svg
+    file: 02_68f61ccd1b2b7801ed80dfd4_2626263.svg
+  - url: https://cdn.prod.website-files.com/5e4d9854e6dad067f4b514b3/68f8ae1e90b9ac45eb46910e_8858554.svg
+    file: 03_68f8ae1e90b9ac45eb46910e_8858554.svg
+  - url: https://cdn.prod.website-files.com/5e4d9854e6dad067f4b514b3/68f8ae1e90b9ac45eb46910e_8858554.svg
+    file: 04_68f8ae1e90b9ac45eb46910e_8858554.svg
+  - url: https://cdn.prod.website-files.com/5e4d9854e6dad067f4b514b3/68f2443c7568e6c1fb2c181d_Group%201010110752.svg
+    file: 05_68f2443c7568e6c1fb2c181d_Group_20101.svg
+  - url: https://cdn.prod.website-files.com/5e4d9854e6dad067f4b514b3/683967f8828732e646a5c5d0_76567756.svg
+    file: 06_683967f8828732e646a5c5d0_76567756.svg
+  - url: https://cdn.prod.website-files.com/5e4d9854e6dad067f4b514b3/6819fa16e08edc7d01b1a141_76576531.svg
+    file: 07_6819fa16e08edc7d01b1a141_76576531.svg
+  - url: https://cdn.prod.website-files.com/5e4d9854e6dad067f4b514b3/6819fa16e08edc7d01b1a141_76576531.svg
+    file: 08_6819fa16e08edc7d01b1a141_76576531.svg

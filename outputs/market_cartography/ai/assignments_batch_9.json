@@ -1,0 +1,722 @@
+[
+  {
+    "slug": "end-close",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.87,
+    "adjacent": "Horizontal Work > Business Operations > Finance, Accounting & Procurement",
+    "rationale": "End Close builds automatic reconciliation specifically for payments companies — fintechs, marketplaces, banks, and payroll companies — tracking every dollar and resolving payment exceptions. The product is deeply embedded in payments-industry workflows and requires domain expertise in multi-bank settlement rather than generic finance automation."
+  },
+  {
+    "slug": "endstack",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Browser & Computer-Use Infrastructure",
+    "confidence": 0.65,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Endstack provides a cloud-hosted Linux desktop with a built-in browser, terminal, and native apps designed for running AI agents alongside humans. The execution environment for agents — not the business outcome — is the core product, placing it squarely in the infrastructure layer for computer-use and agent execution."
+  },
+  {
+    "slug": "energent-ai",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Search, Research & Analytics",
+    "rationale": "Energent's headline value is a second independent AI agent that audits outputs from the first and flags hallucinations against source files — a production-quality verification layer for AI systems. While it also does data work (reading engineering drawings, writing code), the anti-hallucination audit is the core differentiator and fits evaluation/observability tooling."
+  },
+  {
+    "slug": "enhanced-radar",
+    "l1": "Vertical Intelligence",
+    "l2": "Public Sector",
+    "l3": "Defense, Aerospace & Public Safety",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Enhanced Radar builds AI for air traffic control systems, a sovereign safety-critical function operated by government aviation authorities. The buyer, the regulatory environment, and the mission requirements are unambiguously defense/aerospace/public-safety."
+  },
+  {
+    "slug": "enjamb-labs",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Labs, Trials & Biomanufacturing",
+    "confidence": 0.78,
+    "adjacent": "Vertical Intelligence > Life Sciences > Drug Discovery & Biological R&D",
+    "rationale": "Enjamb runs end-to-end drug programs from discovery through FDA approval, with agents specifically handling clinical evidence, trial design, statistical programming, and regulatory submissions on top of existing pharma systems like Veeva and Medidata. The emphasis on trial operations and regulatory workflow puts it primarily in Labs & Trials rather than pure discovery."
+  },
+  {
+    "slug": "entangl",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Inference, Serving & MLOps",
+    "confidence": 0.67,
+    "adjacent": "Enabling AI > Deploy & Control > Evaluation, Observability & FinOps",
+    "rationale": "Entangl uses AI to detect and automatically resolve issues in data center engineering and operations to ensure efficiency and uptime — essentially AI-for-AI-infrastructure reliability. It sits in MLOps/production operations, though it overlaps with observability given the detection and auto-remediation framing."
+  },
+  {
+    "slug": "entry",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Fraud, Identity & Financial Compliance",
+    "confidence": 0.60,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Entry provides biometric sign-in and identity verification, which the taxonomy places under Fraud, Identity & Financial Compliance (KYC/identity). The product is general-purpose but identity verification most naturally competes in the regulated financial/compliance identity market."
+  },
+  {
+    "slug": "envariant",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "AI Security, Safety & Governance",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Models & Training > AI Research & Reasoning Systems",
+    "rationale": "Envariant provides an interpretability and reasoning SDK that lets foundation model builders analyze, steer, and control model behaviors. Interpretability tooling is a core AI safety and governance capability sold to model builders."
+  },
+  {
+    "slug": "eos-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.78,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "Eos helps clinics identify eligible patients and care interventions by harmonizing historical data across systems and building a centralized patient index. The core use case — identifying overdue patients, scheduling care, and streamlining clinic operations — maps to patient access and care administration rather than clinical diagnostics."
+  },
+  {
+    "slug": "epicenter",
+    "l1": "Personal AI",
+    "l2": "Assist & Discover",
+    "l3": "Personal Assistants & Search",
+    "confidence": 0.80,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Meetings, Documents & Collaboration",
+    "rationale": "Epicenter is an open-source, local-first personal workspace that stores notes, transcripts, and chat histories in a single portable folder for individual ownership and retrieval. The product is explicitly personal data ownership and individual knowledge management, not a team or enterprise tool."
+  },
+  {
+    "slug": "epsilla",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.75,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Epsilla is an all-in-one platform for building AI agents powered by private data, targeting both domain professionals (no-code) and AI experts (deep customization). It is fundamentally an AI application/agent builder rather than a framework for orchestrating multi-agent systems."
+  },
+  {
+    "slug": "epsilon",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Search, Research & Analytics",
+    "confidence": 0.78,
+    "adjacent": "Vertical Intelligence > Education & Training > Institutional Learning & Teaching",
+    "rationale": "Epsilon is an AI search engine for academic research that provides cited answers from the academic literature. It serves researchers across disciplines as a research-assistance tool, fitting the knowledge-worker search category rather than being institution-specific enough for the education vertical."
+  },
+  {
+    "slug": "epsilon3-inc",
+    "l1": "Vertical Intelligence",
+    "l2": "Public Sector",
+    "l3": "Defense, Aerospace & Public Safety",
+    "confidence": 0.83,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Manufacturing, Quality & Maintenance",
+    "rationale": "Epsilon3 is AI-powered ERP and test-management software built by ex-SpaceX/NASA engineers specifically for complex engineering, manufacturing, and space operations. The founding team, target customers (space missions), and product focus are clearly aerospace/defense."
+  },
+  {
+    "slug": "ergo",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Meetings, Documents & Collaboration",
+    "rationale": "Ergo connects revenue team conversations (calls, email, Slack) into a unified data layer to move deals forward — its explicit value proposition is helping sales teams close more. The product is a sales acceleration tool with a data-unification backbone."
+  },
+  {
+    "slug": "et-al",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Search, Research & Analytics",
+    "confidence": 0.70,
+    "adjacent": "Personal AI > Assist & Discover > Personal Assistants & Search",
+    "rationale": "et al. aggregates newsletters, research papers, and articles and extracts key insights using LLMs. It serves knowledge workers who need to stay current in their domain, functioning as a research and intelligence feed rather than a personal consumer app."
+  },
+  {
+    "slug": "event-horizon-labs",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.82,
+    "adjacent": "Enabling AI > Models & Training > AI Research & Reasoning Systems",
+    "rationale": "Event Horizon Labs uses autonomous research agents that generate investment hypotheses, test them against markets, and compound winning strategies — with markets as the primary verification loop. This is investment-workflow automation for asset managers, not generic AI research infrastructure."
+  },
+  {
+    "slug": "eventual",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Pipelines & Transformation",
+    "confidence": 0.87,
+    "adjacent": "Enabling AI > Data & Context > Synthetic & Multimodal Data",
+    "rationale": "Eventual builds a multimodal data engine specifically to process petabytes of images, video, and complex data for AI teams (foundation models, autonomous vehicles). The product is a data platform for AI builders, replacing Databricks/Snowflake for multimodal AI workloads."
+  },
+  {
+    "slug": "evidently-ai",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Evidently AI is the canonical open-source ML model monitoring tool used by enterprise data science teams to operate models reliably and detect issues in production — a textbook Evaluation, Observability & FinOps product."
+  },
+  {
+    "slug": "evo-do",
+    "l1": "Vertical Intelligence",
+    "l2": "Media & Entertainment",
+    "l3": "Gaming & Sports Industry Tools",
+    "confidence": 0.88,
+    "adjacent": "Horizontal Work > Software Engineering & IT > Testing, Quality & App Security",
+    "rationale": "Evo.Do builds QA bots specifically for games, which is a game-development studio tool. Game QA has unique requirements (procedural content, non-deterministic AI behavior) that make it more specialized than generic software testing."
+  },
+  {
+    "slug": "evolve-makers-of-podcast-app-and-rest",
+    "l1": "Personal AI",
+    "l2": "Health & Wellbeing",
+    "l3": "Personal Health, Fitness & Wellness",
+    "confidence": 0.87,
+    "adjacent": "Personal AI > Assist & Discover > Personal Assistants & Search",
+    "rationale": "Rest is a CBT-I-based AI sleep coach for individual consumers experiencing insomnia — a direct-to-consumer health and wellness application with no enterprise or clinical-system component."
+  },
+  {
+    "slug": "evolvere-biosciences",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Drug Discovery & Biological R&D",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Evolvere uses computational co-evolutionary protein models to design next-generation antibiotics that outpace bacterial resistance — classic AI-driven drug discovery and biological R&D."
+  },
+  {
+    "slug": "exa",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Retrieval, Memory & Knowledge",
+    "confidence": 0.88,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Exa is a search engine rebuilt specifically for LLMs and AI applications, enabling developers to retrieve and filter web content for AI systems. It is retrieval/search infrastructure sold to AI builders, not a consumer or business application."
+  },
+  {
+    "slug": "excellence-learning",
+    "l1": "Personal AI",
+    "l2": "Learn & Advance",
+    "l3": "Learning, Tutoring & Career",
+    "confidence": 0.87,
+    "adjacent": "Vertical Intelligence > Education & Training > Institutional Learning & Teaching",
+    "rationale": "Excellence Learning is an AI-powered after-school math and science tutoring product where US parents are the primary customers, serving both ambitious and struggling K-12 students with adaptive instruction. It is a direct-to-consumer tutoring product rather than an institutional tool."
+  },
+  {
+    "slug": "executor",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.90,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Executor is an MCP gateway that lets developers sign in once to all integrations and expose them to any AI agent client, providing a unified management layer for connecting agents to production services. It is a canonical MCP/agent orchestration infrastructure product."
+  },
+  {
+    "slug": "exin-therapeutics",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Drug Discovery & Biological R&D",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Exin uses AI models trained on in-house high-density multimodal mouse data to discover neurotherapeutics for epilepsy and Parkinson's disease — pure AI-driven drug discovery and biological R&D."
+  },
+  {
+    "slug": "exla",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "DevOps, SRE & IT Operations",
+    "confidence": 0.92,
+    "adjacent": "Horizontal Work > Software Engineering & IT > Testing, Quality & App Security",
+    "rationale": "Exla is a 24/7 AI SRE agent that reads production logs, traces, and deploys, establishes behavioral baselines, catches regressions, and opens fix PRs autonomously — a quintessential DevOps/SRE automation product."
+  },
+  {
+    "slug": "exonic",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Drug Discovery & Biological R&D",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Exonic builds biological foundation models trained on heterogeneous biological data to design safer gene therapies, with in-vitro validation in their own lab — foundational biological AI for therapeutic discovery."
+  },
+  {
+    "slug": "expand-ai",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Browser & Computer-Use Infrastructure",
+    "confidence": 0.83,
+    "adjacent": "Enabling AI > Data & Context > Data Pipelines & Transformation",
+    "rationale": "expand.ai turns any website into a type-safe API using browser automation, handling bot protection and scaling browser infrastructure — it is web-interaction infrastructure for AI agents and developers, not a data pipeline in the traditional ETL sense."
+  },
+  {
+    "slug": "expanse",
+    "l1": "Enabling AI",
+    "l2": "Compute & Silicon",
+    "l3": "Cloud, GPU & Distributed Compute",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Deploy & Control > Inference, Serving & MLOps",
+    "rationale": "Expanse recovers idle GPU capacity through resource prediction, optimization suggestions, and failure prediction for HPC and GPU training workloads — compute efficiency infrastructure for AI training environments."
+  },
+  {
+    "slug": "expected-parrot",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.70,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Search, Research & Analytics",
+    "rationale": "Expected Parrot simulates customer AI agents to run pricing, product, and marketing scenario tests at scale — the primary use case is market research and marketing strategy exploration. It competes with traditional survey and customer research tools used by marketing and product teams."
+  },
+  {
+    "slug": "expent-inc",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.80,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Expent is a marketplace that accelerates software procurement for teams, giving organizations control over the purchasing process — a procurement workflow tool that fits squarely in the Finance, Accounting & Procurement category."
+  },
+  {
+    "slug": "experiential-labs",
+    "l1": "Enabling AI",
+    "l2": "Models & Training",
+    "l3": "Training, Fine-tuning & Optimization",
+    "confidence": 0.87,
+    "adjacent": "Enabling AI > Deploy & Control > Inference, Serving & MLOps",
+    "rationale": "Experiential Labs builds model endpoints that continuously improve smaller models on simulations from production agent traces, delivering frontier-quality, cheaper-than-frontier inference — a continuous fine-tuning and optimization service for agent builders."
+  },
+  {
+    "slug": "extend",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.75,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Extend provides production-ready document processing APIs (parse, extract, split) with specialized vision models, sold to developers who need to integrate document understanding into their applications. It is developer infrastructure rather than an end-user application."
+  },
+  {
+    "slug": "ezdubs",
+    "l1": "Personal AI",
+    "l2": "Assist & Discover",
+    "l3": "Personal Assistants & Search",
+    "confidence": 0.65,
+    "adjacent": "Enabling AI > Build & Orchestrate > Voice & Speech Infrastructure",
+    "rationale": "EzDubs is a consumer iOS/Android app for real-time speech translation of live phone calls and voice messages, with thousands of personal users communicating with friends and family across languages. The product is consumer-facing personal utility, though the underlying voice/translation models also have infrastructure potential."
+  },
+  {
+    "slug": "f2",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "F2 is an AI platform purpose-built for private credit, private equity, and commercial banking that accelerates diligence, underwriting, and portfolio monitoring. The domain-specific investment analysis and memo generation for private markets makes this a clear vertical intelligence product for financial professionals."
+  },
+  {
+    "slug": "fabius",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.87,
+    "adjacent": "Horizontal Work > Revenue > Customer Support & Success",
+    "rationale": "Fabius analyzes sales calls with AI to score performance, identify unqualified deals, and improve rep behavior — a sales coaching and pipeline quality tool squarely in the sales function."
+  },
+  {
+    "slug": "fabraix",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "AI Security, Safety & Governance",
+    "confidence": 0.92,
+    "adjacent": "Horizontal Work > Software Engineering & IT > Testing, Quality & App Security",
+    "rationale": "Fabraix builds state-of-the-art AI red-teaming agents that continuously detect security vulnerabilities in customer-facing AI systems — a pure AI security and red-teaming product sold to teams deploying AI agents."
+  },
+  {
+    "slug": "factiq",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Pipelines & Transformation",
+    "confidence": 0.70,
+    "adjacent": "Vertical Intelligence > Financial Services & Insurance > Banking, Lending, Payments & Investing",
+    "rationale": "FactIQ sources, cleans, and standardizes financial data (company financials, market prices, economic series, satellite imagery) and makes it queryable by AI agents — it is a data provider for AI builders creating investment research tools. The buyer is primarily AI product teams rather than investment analysts directly."
+  },
+  {
+    "slug": "fairway-health",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Fairway Health uses LLMs to analyze medical records and determine patient eligibility for treatment authorizations for health insurers — prior authorization is a core RCM and patient access workflow."
+  },
+  {
+    "slug": "farmstead",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Retail & E-commerce Operations",
+    "confidence": 0.78,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Logistics, Supply Chain & Fleet",
+    "rationale": "Farmstead is an AI-powered farm-to-doorstep grocery delivery startup — an e-commerce retail and last-mile delivery operation specific to the grocery/food retail market."
+  },
+  {
+    "slug": "fastshot",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.85,
+    "adjacent": "Personal AI > Create & Produce > Personal Creation & Productivity",
+    "rationale": "Fastshot is a no-code mobile development platform where anyone can build a mobile app from idea to App Store by chatting with AI — a classic AI app builder product sold to developers and non-technical creators."
+  },
+  {
+    "slug": "fathom",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Meetings, Documents & Collaboration",
+    "confidence": 0.95,
+    "adjacent": "Horizontal Work > Revenue > Sales & Prospecting",
+    "rationale": "Fathom is the #1 AI meeting notetaker on G2, capturing meetings across Zoom, Meet, and Teams with cross-history Q&A and CRM integration. It is the canonical AI meeting transcription and knowledge tool."
+  },
+  {
+    "slug": "fazeshift",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Fazeshift automates the Accounts Receivable process end-to-end — invoicing, collections, payment tracking across QuickBooks, Stripe, NetSuite, and HubSpot — a clear finance and accounting automation product."
+  },
+  {
+    "slug": "feather-2",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Voice & Speech Infrastructure",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Revenue > Customer Support & Success",
+    "rationale": "Feather provides the platform powering human-like phone calls at AI speed — voice infrastructure for businesses building AI-driven phone communication. It is a voice AI platform sold to developers and businesses, not a consumer app."
+  },
+  {
+    "slug": "fed10",
+    "l1": "Vertical Intelligence",
+    "l2": "Public Sector",
+    "l3": "Government & Public Administration",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Search, Research & Analytics",
+    "rationale": "Fed10 is a legislative consulting firm staffed by AI agents that monitors every bill across the US, flags threats to businesses, and delivers policy insights — a government affairs and legislative intelligence product requiring specialist public-sector knowledge."
+  },
+  {
+    "slug": "feldy",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Construction & Field Operations",
+    "confidence": 0.82,
+    "adjacent": "Vertical Intelligence > Built World > Real Estate, Architecture & Property",
+    "rationale": "Feldy provides field-first AI for home service businesses (roofing, remodeling, painting, landscaping) to capture jobsites via photos/3D scans and generate takeoffs, estimates, and project documentation — a construction and field operations tool."
+  },
+  {
+    "slug": "fenrock-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.80,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Fenrock AI builds AI agents for traditional banks, working with US bank CEOs to transform their banking operations — a vertical financial services product requiring banking domain expertise and regulatory knowledge."
+  },
+  {
+    "slug": "fernstone",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Insurance Distribution & Operations",
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "Fernstone is an AI-native insurance brokerage that combines AI with licensed brokers to obtain complex insurance for construction, security, and trades businesses — a vertically specialized insurance distribution and brokerage product."
+  },
+  {
+    "slug": "feroot-security",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Legal, Compliance & Risk",
+    "confidence": 0.78,
+    "adjacent": "Enabling AI > Deploy & Control > AI Security, Safety & Governance",
+    "rationale": "Feroot is a compliance platform for B2B websites covering PCI DSS 4.0.1, CCPA, HIPAA, and 50+ data privacy regulations — a cross-industry regulatory compliance product sold to legal and compliance functions."
+  },
+  {
+    "slug": "ferveret-inc",
+    "l1": "Enabling AI",
+    "l2": "Compute & Silicon",
+    "l3": "Cloud, GPU & Distributed Compute",
+    "confidence": 0.78,
+    "adjacent": "Enabling AI > Compute & Silicon > AI Accelerators & Semiconductors",
+    "rationale": "Ferveret develops Adaptive Phase Cooling for AI data centers, delivering 35% more usable compute from the same power envelope with near-1.0 PUE and compatibility with NVIDIA MGX/HGX architectures. It is data center compute infrastructure hardware that enables more efficient AI training and inference."
+  },
+  {
+    "slug": "fetchr",
+    "l1": "Personal AI",
+    "l2": "Manage Life",
+    "l3": "Personal Finance, Shopping & Home",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Fetchr is a personalized shopping app for clothes where AI buys clothing uniquely tailored to individual users — a direct-to-consumer personal shopping assistant."
+  },
+  {
+    "slug": "fetii",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Automotive & Mobility Services",
+    "confidence": 0.75,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Logistics, Supply Chain & Fleet",
+    "rationale": "Fetii is an AI-driven mobility platform using high-capacity vehicles to move groups nationwide — a mobility-as-a-service product that is distinct from generic logistics, fitting the automotive and mobility services segment."
+  },
+  {
+    "slug": "feyn",
+    "l1": "Enabling AI",
+    "l2": "Models & Training",
+    "l3": "Training, Fine-tuning & Optimization",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Feyn is an end-to-end service for building custom models from customer data — engineers define quality criteria, train a model on the customer's data, ship it, and continuously improve it from new cases. This is a managed model training and optimization service."
+  },
+  {
+    "slug": "fiber-ai",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Pipelines & Transformation",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Revenue > Sales & Prospecting",
+    "rationale": "Fiber AI provides data APIs for companies and people (40M+ companies, 850M+ people, 30M+ jobs) specifically for AI sales, recruiting, and growth product builders — a data provider for AI developers building sales and HR tools rather than a sales tool itself."
+  },
+  {
+    "slug": "ficra",
+    "l1": "Vertical Intelligence",
+    "l2": "Media & Entertainment",
+    "l3": "Media, Creator & Entertainment Operations",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Revenue > Sales & Prospecting",
+    "rationale": "Ficra helps creators and talent agencies secure brand deals through AI-powered outbound outreach — a creator monetization operations tool specific to the media and entertainment creator economy."
+  },
+  {
+    "slug": "fieldguide",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Legal, Compliance & Risk",
+    "confidence": 0.75,
+    "adjacent": "Vertical Intelligence > Financial Services & Insurance > Banking, Lending, Payments & Investing",
+    "rationale": "Fieldguide digitizes end-to-end engagement workflows for audit and advisory CPA firms. The taxonomy explicitly includes audit under Legal, Compliance & Risk; while the buyer is a specialized firm, audit workflows are functionally compliance/risk operations that also exist across industries."
+  },
+  {
+    "slug": "fifth-door",
+    "l1": "Personal AI",
+    "l2": "Play & Experience",
+    "l3": "Games & Entertainment",
+    "confidence": 0.85,
+    "adjacent": "Vertical Intelligence > Media & Entertainment > Gaming & Sports Industry Tools",
+    "rationale": "Fifth Door lets consumers create, share, and play games anywhere with AI — a consumer entertainment product focused on personal creative gaming experiences rather than game studio tooling."
+  },
+  {
+    "slug": "figments",
+    "l1": "Vertical Intelligence",
+    "l2": "Media & Entertainment",
+    "l3": "Media, Creator & Entertainment Operations",
+    "confidence": 0.68,
+    "adjacent": "Personal AI > Play & Experience > Games & Entertainment",
+    "rationale": "Figments built narrative games, virtual influencers, AI characters, and an AI writing engine (Plotdrive) for long-form storytelling — primarily professional media creation tools and virtual influencer infrastructure rather than consumer-facing games."
+  },
+  {
+    "slug": "finaldose",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Drug Discovery & Biological R&D",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "FinalDose develops a programmable DNA drug molecule for cancer and other diseases, guided by computational models of genetic code recognition — AI-driven drug discovery targeting undruggable genetic targets."
+  },
+  {
+    "slug": "finbar",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "finbar is an AI investment analyst used by top-20 AUM hedge funds that automates financial modelling, research, and data analysis for multi-million-dollar investment decisions — a specialized tool for institutional asset management."
+  },
+  {
+    "slug": "findly",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Search, Research & Analytics",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Findly is a chat-based BI co-pilot that lets business decision-makers query company metrics, generate reports, and create visualizations through natural language — a classic enterprise search and analytics tool."
+  },
+  {
+    "slug": "fini",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Customer Support & Success",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Fini builds AI agents that autonomously resolve up to 80% of enterprise support tickets across fintech, e-commerce, gaming, and fitness — a cross-industry customer support automation platform."
+  },
+  {
+    "slug": "finic",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Fraud, Identity & Financial Compliance",
+    "confidence": 0.87,
+    "adjacent": null,
+    "rationale": "Finic helps fraud teams catch organized fraud by analyzing structured and unstructured data to surface what rules and scoring models miss — a specialized fraud detection product for financial fraud operations teams."
+  },
+  {
+    "slug": "finku",
+    "l1": "Personal AI",
+    "l2": "Manage Life",
+    "l3": "Personal Finance, Shopping & Home",
+    "confidence": 0.87,
+    "adjacent": null,
+    "rationale": "Finku is a consumer AI personal finance app (budget and money manager) for Indonesian users that tracks spending behaviors and recommends goal-achievement strategies — a direct-to-consumer personal finance tool."
+  },
+  {
+    "slug": "finlens",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Finlens is an AI co-pilot for QuickBooks that automates categorization, GAAP schedules, and collaboration for founders and accounting firms — a finance and accounting workflow acceleration tool."
+  },
+  {
+    "slug": "finnt",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.87,
+    "adjacent": null,
+    "rationale": "Finnt AI Agents run controllership and accounting procedures to accelerate time-to-close and deliver ERP-ready journals and financial reports — finance automation sold to CFO and finance teams."
+  },
+  {
+    "slug": "finny-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.80,
+    "adjacent": "Horizontal Work > Revenue > Sales & Prospecting",
+    "rationale": "FINNY AI is an organic growth engine for financial advisors, helping them reach potential clients with the right message — a specialized marketing and prospecting tool for licensed financial advisors within the wealth management industry."
+  },
+  {
+    "slug": "finosu",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Finosu is an AI-native consumer loan servicer that handles loan payments, borrower communications, and loan performance tracking — a specialized fintech product for loan servicing operations."
+  },
+  {
+    "slug": "fintelite",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Fintelite provides AI-powered bank statement analysis and transaction data enrichment for loan approval automation and fraud detection — a specialized lending technology product deeply embedded in lender workflows."
+  },
+  {
+    "slug": "finto-de",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Finto automates the invoice-to-pay process from email inbox to ERP for enterprise finance teams, cutting 80% of daily accountant work in invoice recording, account coding, and approvals — a clear finance and accounting automation product."
+  },
+  {
+    "slug": "fintool",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Fintool is a financial copilot for institutional investors that delivers insights from financial documents beyond the reach of human analysis — a specialized investment research tool requiring deep financial data expertise."
+  },
+  {
+    "slug": "finvest",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.78,
+    "adjacent": "Personal AI > Manage Life > Personal Finance, Shopping & Home",
+    "rationale": "Finvest builds Finn, an AI wealth manager that monitors a user's full financial picture and helps them act across investing, cash, taxes, and debt. While consumer-facing, wealth management is a licensed financial services product competing with robo-advisors and wealth management platforms."
+  },
+  {
+    "slug": "firebender",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Firebender is a coding agent specifically for Android engineering — it has emulator access, Compose preview integration, and LSP tools, and stays current with Android SDKs. It is a developer copilot specialized for the Android platform."
+  },
+  {
+    "slug": "firecrawl",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Browser & Computer-Use Infrastructure",
+    "confidence": 0.87,
+    "adjacent": "Enabling AI > Data & Context > Data Pipelines & Transformation",
+    "rationale": "Firecrawl is a web crawling and scraping API that converts any URL into clean LLM-ready markdown or structured data, handling bot protection and browser infrastructure at scale — web-interaction infrastructure for AI developers and agents."
+  },
+  {
+    "slug": "firstignite",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.72,
+    "adjacent": "Vertical Intelligence > Education & Training > Institutional Learning & Teaching",
+    "rationale": "FirstIgnite builds AI-powered business development tools for scientific organizations — at its core, this is a sales and BD intelligence product that helps research institutions identify and engage commercial partners."
+  },
+  {
+    "slug": "firstquadrant",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "FirstQuadrant is a sales AI platform that helps revenue teams move faster, stay organized, and close more deals by streamlining behind-the-scenes sales work — a clear sales acceleration and prospecting product."
+  },
+  {
+    "slug": "firstsupport-ai",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Customer Support & Success",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "FirstSupport.ai is an AI-powered customer support assistant for Zendesk that enables faster replies, multilingual support, knowledge base search, ticket summarization, and reporting — a straightforward customer support automation tool."
+  },
+  {
+    "slug": "firstwork",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "HR, Recruiting & Workforce",
+    "confidence": 0.83,
+    "adjacent": null,
+    "rationale": "FirstWork is an HR platform for companies with dynamic workforce needs, automating onboarding, credential verification, and administrative processes for seasonal/contingent workers — an HR and workforce management product."
+  },
+  {
+    "slug": "fitnessai",
+    "l1": "Personal AI",
+    "l2": "Health & Wellbeing",
+    "l3": "Personal Health, Fitness & Wellness",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "FitnessAI is a consumer app offering AI-powered personalized workout plans with access to coaches — a direct-to-consumer personal fitness and wellness product."
+  },
+  {
+    "slug": "fixture",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Meetings, Documents & Collaboration",
+    "rationale": "Fixture is an AI-native CRM for startups that integrates communication channels, tracks marketing data, and uses AI agents to proactively advance deals — a sales intelligence and CRM product for revenue teams."
+  }
+]

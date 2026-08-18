@@ -1,0 +1,51 @@
+slug: anima-app
+name: Anima App
+website: https://www.animaapp.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 5
+skipped: null
+error: null
+pages:
+  - url: https://www.animaapp.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: >-
+      https://animaapp.com/blog/ai-design-en/claude-design-review-features-pros-cons-and-best-alternatives/?utm_content=claude-design-review-footer&utm_campaign=blog&utm_medium=website&utm_source=content
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://animaapp.com/blog/ai-d"
+  - url: https://www.animaapp.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.animaapp.com/blog/genai/how-to-go-from-claude-design-to-figma/
+    route: /blog/genai/how-to-go-from-claude-design-to-figma/
+    file: blog/genai/how-to-go-from-claude-design-to-figma.md
+    status: success
+    images_saved: 2
+  - url: https://www.animaapp.com/blog/genai/figma-design-agent-review-features-pros-cons-best-alternative/
+    route: /blog/genai/figma-design-agent-review-features-pros-cons-best-alternative/
+    file: blog/genai/figma-design-agent-review-features-pros-cons-best-alternative.md
+    status: success
+    images_saved: 2
+  - url: https://www.animaapp.com/blog/it/genai-it/figma-design-agent-review-features-pros-cons-best-alternative-it/
+    route: /blog/it/genai-it/figma-design-agent-review-features-pros-cons-best-alternative-it/
+    file: blog/it/genai-it/figma-design-agent-review-features-pros-cons-best-alternative-it.md
+    status: success
+    images_saved: 1
+images:
+  - url: https://www.animaapp.com/blog/wp-content/uploads/2026/04/Anima-claudeesign-_-figma-cover.jpg
+    file: 01_Anima-claudeesign-_-figma-cover.jpg
+  - url: https://www.animaapp.com/blog/wp-content/uploads/2021/04/Michal_Cohen_200-150x150.png
+    file: 02_Michal_Cohen_200-150x150.png
+  - url: https://www.animaapp.com/blog/wp-content/uploads/2026/05/figma-design-agent-review-cover.jpg
+    file: 03_figma-design-agent-review-cover.jpg
+  - url: https://www.animaapp.com/blog/wp-content/uploads/2026/05/figma-design-agent-reading-app-prompt.jpg
+    file: 04_figma-design-agent-reading-app-promp.jpg
+  - url: https://www.animaapp.com/blog/wp-content/uploads/2026/05/figma-design-agent-review-cover.jpg
+    file: 05_figma-design-agent-review-cover.jpg

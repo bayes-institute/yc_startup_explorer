@@ -1,0 +1,48 @@
+slug: offbeast
+name: Offbeast
+website: https://www.offbeast.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 2
+pages_failed: 0
+images_downloaded: 8
+error: null
+pages:
+  - url: https://www.offbeast.com
+    route: /
+    file: index.md
+    status: success
+    images: 8
+  - url: >-
+      https://offbeast.com/#https://www.webstaurantstore.com/offbeast-6-oz-premium-plant-based-filet-mignon-case/877OFB580169.html
+    route: /
+    file: index.md
+    status: success
+    images: 0
+images:
+  - url: https://cdn.shopify.com/s/files/1/0655/3115/0473/files/Add_a_heading_7_360x.png?v=1767374329
+    file: 01_Add_a_heading_7_360x.png
+    alt: Add a heading (7).png
+  - url: https://cdn.shopify.com/s/files/1/0655/3115/0473/files/Picture2_360x.png?v=1766890194
+    file: 02_Picture2_360x.png
+    alt: Picture2.png
+  - url: https://cdn.shopify.com/s/files/1/0655/3115/0473/files/1df9cdda-e431-4baa-90ed-c2bacaaee5ba_360x.png?v=1766819594
+    file: 03_1df9cdda-e431-4baa-90ed-c2bacaaee5ba_360.png
+    alt: 1df9cdda-e431-4baa-90ed-c2bacaaee5ba.png
+  - url: >-
+      https://cdn.shopify.com/s/files/1/0655/3115/0473/files/Copy_of_D2C-Pilot3-Productphotos_20_-Picsart-AiImageEnhancer_360x.png?v=1747084258
+    file: 04_Copy_of_D2C-Pilot3-Productphotos_20_-Pic.png
+    alt: Copy of D2C-Pilot3-Productphotos (20)-Picsart-AiImageEnhancer.png
+  - url: https://cdn.shopify.com/s/files/1/0655/3115/0473/files/CopyofD2C-Pilot3-Productphotos_1_360x.png?v=1747084330
+    file: 05_CopyofD2C-Pilot3-Productphotos_1_360x.png
+    alt: ''
+  - url: https://cdn.shopify.com/s/files/1/0655/3115/0473/files/Offbeast-Roast-No-Background_360x.png?v=1766822318
+    file: 06_Offbeast-Roast-No-Background_360x.png
+    alt: Offbeast-Roast-No-Background.png
+  - url: >-
+      https://cdn.shopify.com/s/files/1/0655/3115/0473/files/Mooji_dish_1_2_high_res_4_of_6_1_-Photoroom_360x.jpg?v=1729168141
+    file: 07_Mooji_dish_1_2_high_res_4_of_6_1_-Photor.jpg
+    alt: ''
+  - url: https://cdn.shopify.com/s/files/1/0655/3115/0473/files/Filet_Mignon_ratedvfood_4_360x.jpg?v=1766973617
+    file: 08_Filet_Mignon_ratedvfood_4_360x.jpg
+    alt: Filet Mignon @ratedvfood 4.jpeg

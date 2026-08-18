@@ -1,0 +1,69 @@
+slug: 20n
+name: 20n
+url: https://www.ycombinator.com/companies/20n
+tagline: Using AI to predict biochemistry for manufacturing and therapeutics
+description: |-
+  The next decade is going to see a biotech revolution fueled by three technologies: ability to read DNA (sequencing), ability to write DNA (synthesis), and computational systems that predict what DNA to read and write. With sequencing and synthesis being mainstream now [1], 20n provides the computational systems that predict DNA design for novel industrial biotech and health applications.
+
+  At 20n, we are taking a fresh look at turning biological data into information. We approach it as a big data learning problem, and bring to bear techniques from machine learning, distributed systems, AI planning, program synthesis, data mining, and natural language processing. With the support of DARPA [2], we are building a team of computer scientists, and bioengineers to look at biology in fundamentally new ways.
+
+  Our current customers include industrial biotech firms that are leading the charge in transitioning us from traditional unsustainable means of manufacturing to sustainable biological processes leading to advanced fuels, materials, therapeutics, and flavors and fragrances. 20n’s technology helps them enter markets previously thought inaccessible for biology.
+
+  [1] Sequencing DNA costs $4k/genome (http://www.genome.gov/sequencingcosts/) and is expected to go down to $1k/genome. Synthesizing DNA is at 20cents/bp, and is expected to go down to 0.1cents/bp.
+  [2] DARPA in the past supported work that led to the internet, stealth planes, GPS, and even Douglas Engelbart’s mother-of-all-demos.
+batch: W15
+batch_name: Winter 2015
+status: Inactive
+year_founded: null
+team_size: 2
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Artificial Intelligence
+  - Biotech
+market_industries:
+  primary: AI
+  secondary: Healthcare
+  segment:
+    l1: Vertical Intelligence
+    l2: Life Sciences
+    l3: Drug Discovery & Biological R&D
+    confidence: 0.8
+    adjacent: Vertical Intelligence > Industrial & Natural World > Materials & Scientific Engineering
+    rationale: 20n provides computational systems that predict DNA design for industrial biotech and health applications, treating biological data as a big-data problem to drive novel DNA sequences. The life-sciences focus on sequencing, synthesis, and computation for therapeutics and industrial biotech anchors it in biological R&D.
+tags: null
+links:
+  website: http://20n.com
+  linkedin: null
+  twitter: null
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/20n
+  github: null
+founders:
+  - name: Saurabh Srivastava
+    role: Founder/CEO
+    bio: |-
+      Work on building code capabilities for Nemotron at NVIDIA. Primarily focus is on pre-training, evals and data; some post-training.
+
+      Previously:
+      * Head of Code Research @ Essential AI (Ashish Vaswani's co)
+      * YC W15 and S18: Code synthesis applied to bio and desktop automations respectively.
+      * PhD / Postdoc: Code synthesis using theorem provers.
+    twitter: https://x.com/_saurabh
+    linkedin: https://www.linkedin.com/in/saurabh-sriv/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/372a965319497524c71bec098dca39064071239f.jpg
+  - name: Chris Anderson
+    role: Founder/CSO
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/profile/view?id=337176962
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/b4d6e56618c267c55cbf44fb5fdb88f666e3dbe0.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 747
+  small_logo_url: null
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

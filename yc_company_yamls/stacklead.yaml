@@ -1,0 +1,59 @@
+slug: stacklead
+name: StackLead
+url: https://www.ycombinator.com/companies/stacklead
+tagline: Lead intelligence as a service. We want to be your personal lead…
+description: |-
+  StackLead automatically analyzes sales leads. 
+
+  Starting with only an email address, we pull together all the research a sales rep needs to understand a lead and their business. With this information, sales teams close more deals because they can effectively tailor their messaging and they don't have to spend time manually researching every new lead.
+
+  You can access StackLead research wherever you need it. If you already have an internal email when a user signs up, you can forward it to StackLead and we'll reply with a complete research report. We also provide a Salesforce integration (stacklead.com/blog/qualifying-leads-in-salesforce-with-stacklead/) and webhooks API (stacklead.com/docs).
+
+  Get started at stacklead.com or contact us at team@stacklead.com
+batch: W14
+batch_name: Winter 2014
+status: Acquired
+year_founded: null
+team_size: 2
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Sales Enablement
+market_industries:
+  primary: Professional Services
+  secondary: null
+  segment:
+    l1: Sales, Marketing & Revenue Operations
+    l2: Lead Intelligence & Outbound Engagement
+    confidence: 0.78
+    rationale: Lead research and enrichment service. Lead intelligence platform for sales.
+tags: null
+links:
+  website: http://stacklead.com
+  linkedin: null
+  twitter: null
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/stacklead
+  github: null
+founders:
+  - name: Gordon Wintrob
+    role: Founder/CEO
+    bio: Co-founder & CTO of Newfront (YC W18), the modern insurance brokerage acquired by WTW for $1.3B in 2026. Raised $300M+ from YC, Founders Fund, Goldman Sachs, and Index. Previously co-founded StackLead (YC W14, acquired by LinkedIn). Angel investor in Vercel, Segment, and Clearbit. MIT EECS '12.
+    twitter: https://twitter.com/gwintrob
+    linkedin: https://www.linkedin.com/in/gwintrob
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/005bfd00f518058450662b4320df5df939963ad2.jpg
+  - name: Ted Tomlinson
+    role: Founder
+    bio: 'Engineering Director at Databricks building tools for Data Science and Machine Learning practitioners. '
+    twitter: null
+    linkedin: https://www.linkedin.com/in/ted-tomlinson-404a1317
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9701e2bcdc943d3941d1f1ce76111ea8e5f3561e.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 610
+  small_logo_url: null
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

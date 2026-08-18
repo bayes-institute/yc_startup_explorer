@@ -1,0 +1,271 @@
+{
+  "industry": "Energy & Climate",
+  "slug": "energy_and_climate",
+  "company_count": 111,
+  "depth": "L1/L2",
+  "primary_axis": "The intervention point in the energy-climate system — what segment of the fossil-to-emissions value chain each company addresses, from clean power production and storage through grid operations, transport electrification, carbon accounting, carbon removal, and sustainable material or food alternatives.",
+  "candidate_axes": [
+    {
+      "axis": "Buyer / customer type",
+      "structure": "Consumer → SMB → enterprise → utility/grid operator → government",
+      "why_works": "Captures distribution, pricing, and sales cycle differences; separates residential solar from enterprise carbon SaaS cleanly.",
+      "why_fails": "Many segments (e.g., nuclear, battery storage, alt-protein) have heterogeneous buyers across the spectrum; does not explain why a fusion company and a carbon-accounting SaaS face entirely different technology, regulatory, and competitive environments."
+    },
+    {
+      "axis": "Technology modality",
+      "structure": "Hardware/deep tech → software/data → biotech → financial/services",
+      "why_works": "Predicts capital intensity, development timelines, and investor profiles well.",
+      "why_fails": "Cuts across natural market boundaries — a nuclear hardware company and a solar inverter company both produce hardware but never compete; a carbon-accounting SaaS and an EV-charging SaaS are both software but serve entirely different markets."
+    },
+    {
+      "axis": "Intervention point in the energy-climate value chain (chosen)",
+      "structure": "Clean power generation → energy storage → grid intelligence → transport electrification → carbon measurement → carbon removal → sustainable materials → sustainable food → water/environment",
+      "why_works": "Creates genuine competitive separation with distinct buyers, regulatory regimes, distribution channels, and technology moats at every level. A grid-orchestration platform and a direct-air-capture unit never compete, yet each can be explained and compared within its own segment.",
+      "why_fails": "Some companies straddle segments (e.g., Remora/Seabound sit between transport and carbon removal; Phase Biolabs sits between materials and carbon removal); requires a best-home assignment rule."
+    },
+    {
+      "axis": "Emissions abatement mechanism",
+      "structure": "Avoid (clean generation/transport/materials) → Reduce (efficiency/grid optimization) → Remove (DAC, biochar, nature-based) → Account (MRV, reporting, markets)",
+      "why_works": "Closely matches climate policy frameworks (GHG Protocol, IPCC mitigation pathways) and investor thesis categories.",
+      "why_fails": "Too coarse at L1 — the 'Avoid' bucket swallows >40% of companies spanning nuclear, solar, alt-protein, and EVs, which have no overlap in buyers, technology, or competition."
+    }
+  ],
+  "taxonomy": [
+    {
+      "l1": "Clean Energy Generation & Storage",
+      "definition": "Companies inventing, manufacturing, or commercializing technology to produce or store zero- or low-carbon energy from primary sources, including nuclear, renewables, electrofuels, and advanced battery chemistry.",
+      "boundary_in": "Hardware and technology companies whose primary product generates or stores clean energy at the component or system level — reactors, turbines, storage cells, synthetic fuel processes, wireless power.",
+      "boundary_out": "Deployment services (e.g., residential solar-as-a-service), grid management software, and transport electrification (covered separately). Companies that deploy but do not invent energy hardware.",
+      "children": [
+        {
+          "l2": "Advanced Nuclear & Fusion",
+          "definition": "Companies developing fission or fusion reactors as primary energy sources, targeting utility-scale or off-grid power markets.",
+          "companies": ["Helion Energy", "Oklo", "Apollo Atomics", "Atomarine", "Maritime Fusion"]
+        },
+        {
+          "l2": "Renewable Energy Hardware",
+          "definition": "Novel physical hardware that generates energy from solar, wind, or other renewable flows — distinct from standard panel/turbine manufacturing.",
+          "companies": ["Kitekraft", "Beyond Reach Labs"]
+        },
+        {
+          "l2": "Alternative Power Systems & Electrofuels",
+          "definition": "Companies building engines, heat pumps, synthetic fuels, or wireless energy delivery that enable clean or fuel-flexible power for industrial and distributed applications.",
+          "companies": ["Prometheus", "Airthium", "Intelline", "Reach"]
+        },
+        {
+          "l2": "Battery & Energy Storage Technology",
+          "definition": "Companies innovating on battery materials, chemistry, manufacturing, or mobile storage systems — focused on the storage component rather than the grid or fleet application.",
+          "companies": ["Advano", "GBatteries", "Nuvola", "Moxion Power Co.", "Posh"]
+        }
+      ]
+    },
+    {
+      "l1": "Renewable Energy Deployment & Operations",
+      "definition": "Companies that get clean energy in front of end customers — through solar-as-a-service platforms, renewable asset management software, construction automation, or project financing — without themselves inventing the underlying energy hardware.",
+      "boundary_in": "Businesses whose product is the delivery, installation, operation, or financing of renewable energy assets to homeowners, businesses, or off-grid communities.",
+      "boundary_out": "Deep-tech hardware inventors (clean generation segment). Grid-side software that manages the broader electricity system (grid intelligence segment). Carbon accounting software (carbon measurement segment).",
+      "children": [
+        {
+          "l2": "Solar Access & Distributed Energy Services",
+          "definition": "Platforms and service companies that bring solar (and sometimes storage) directly to residential, commercial, or off-grid customers, often with financing or pay-as-you-go models.",
+          "companies": ["Bright", "RUUF", "SolarMente", "Oolu", "SunFarmer", "Wand Solar", "Glow Energy", "Vista Power"]
+        },
+        {
+          "l2": "Renewable Asset Management Software",
+          "definition": "Software platforms that help developers, operators, and contractors plan, build, and manage solar or wind projects over their lifecycle.",
+          "companies": ["Raptor Maps", "Coperniq", "Nira Energy", "Gaiascope"]
+        },
+        {
+          "l2": "Solar Construction Technology",
+          "definition": "Robotics and hardware that automate the physical installation and tracking of solar panels, reducing labor costs and accelerating deployment.",
+          "companies": ["Charge Robotics", "Libra Robotics", "Sunfolding"]
+        },
+        {
+          "l2": "Energy Project Finance & Market Access",
+          "definition": "Platforms that unlock financing, incentives, or retail market access for clean energy projects and energy efficiency upgrades.",
+          "companies": ["Perl Street", "Line.Build", "Green Energy Exchange"]
+        }
+      ]
+    },
+    {
+      "l1": "Grid Intelligence & Energy Systems",
+      "definition": "Hardware and software that monitor, optimize, orchestrate, or trade electricity within the grid and in connected buildings — making existing and new energy infrastructure more reliable, efficient, and renewables-ready.",
+      "boundary_in": "Products sold to utilities, grid operators, large C&I energy consumers, or building operators to manage the flow, price, or reliability of electricity.",
+      "boundary_out": "End-customer energy delivery services (deployment segment). EV charging infrastructure (transport segment). Energy storage hardware (generation/storage segment).",
+      "children": [
+        {
+          "l2": "Grid Monitoring & Smart Metering",
+          "definition": "Hardware and sensing platforms that provide real-time visibility into grid health, outages, emissions leaks, and consumption.",
+          "companies": ["Gridware", "Evoly", "HyLight"]
+        },
+        {
+          "l2": "Energy Orchestration & Virtual Power Plants",
+          "definition": "Software that aggregates and coordinates distributed energy assets — storage, EVs, thermostats, buildings — to create flexible grid capacity.",
+          "companies": ["Enode", "Kapacity.io", "BuildScience"]
+        },
+        {
+          "l2": "Energy Trading, Procurement & Markets",
+          "definition": "AI and software platforms that help large energy consumers and asset operators forecast prices, optimize procurement, and participate in energy markets.",
+          "companies": ["Condor Energy", "inBalance", "Phoenix Hydrogen"]
+        },
+        {
+          "l2": "Energy Data APIs & Infrastructure",
+          "definition": "Developer-facing API and data infrastructure that standardize access to utility and energy consumption data.",
+          "companies": ["Pelm", "Wattvision"]
+        }
+      ]
+    },
+    {
+      "l1": "Electrification of Transport",
+      "definition": "Companies replacing fossil-fuel propulsion with electric, hydrogen, or wind-based alternatives across road vehicles, aviation, and maritime, including the charging and payment infrastructure enabling EV adoption.",
+      "boundary_in": "Products whose primary market is decarbonizing how people and goods move — EV charging hardware/software, electric aircraft, electric or wind-powered vessels, fleet battery analytics.",
+      "boundary_out": "Battery chemistry R&D (generation/storage segment). Grid-side energy management (grid intelligence segment). Carbon capture retrofitted to existing transport (carbon removal segment).",
+      "children": [
+        {
+          "l2": "EV Charging Infrastructure & Enablement",
+          "definition": "Hardware, software, and payment platforms that deploy, manage, and monetize EV charging for drivers, fleets, and property operators.",
+          "companies": ["AmpUp", "HeyCharge", "Bluedot", "Enerjazz", "OneKey"]
+        },
+        {
+          "l2": "Electric & Hydrogen Aviation",
+          "definition": "Companies building commercial aircraft powered by electricity or hydrogen fuel cells to eliminate aviation emissions.",
+          "companies": ["Wright Electric", "Stralis Aircraft"]
+        },
+        {
+          "l2": "Clean Maritime",
+          "definition": "Companies decarbonizing shipping and maritime transport through electric propulsion, hydrofoils, or wind propulsion systems.",
+          "companies": ["Fleetzero", "Valo", "OutSail Technologies"]
+        },
+        {
+          "l2": "Fleet & Battery Intelligence",
+          "definition": "Software that monitors, predicts, and optimizes battery performance and lifecycle for electrified fleets.",
+          "companies": ["Zitara Technologies"]
+        }
+      ]
+    },
+    {
+      "l1": "Carbon Measurement, Markets & Compliance",
+      "definition": "Software platforms and marketplaces that help enterprises measure their greenhouse gas emissions, purchase or sell carbon offsets, and comply with emerging carbon disclosure and tax regulations.",
+      "boundary_in": "B2B SaaS and marketplace products whose core value is carbon accounting, emissions reporting, offset procurement, or regulatory compliance — not physical removal of CO2.",
+      "boundary_out": "Hardware or biological systems that physically remove CO2 (carbon removal segment). Products that primarily reduce emissions through operational changes (other segments). Consumer-only offset products where enterprise compliance is not the anchor use case.",
+      "children": [
+        {
+          "l2": "Enterprise Carbon Accounting",
+          "definition": "SaaS platforms that automate collection, calculation, and reporting of Scope 1-3 emissions for corporate sustainability teams.",
+          "companies": ["CarbonChain", "SINAI", "Minimum", "Unravel Carbon", "Validere", "Aklimate", "Carbonfact"]
+        },
+        {
+          "l2": "Carbon Markets & Offset Procurement",
+          "definition": "Marketplaces and platforms that connect carbon credit buyers with project developers, or enable individuals and enterprises to voluntarily offset their footprint.",
+          "companies": ["Abatable", "Pina Earth", "Wren", "Canopi"]
+        },
+        {
+          "l2": "Carbon Compliance & Regulatory Reporting",
+          "definition": "Platforms that automate compliance with government carbon regulations, reporting standards, and project-level permitting.",
+          "companies": ["Offstream", "CO2Stats"]
+        }
+      ]
+    },
+    {
+      "l1": "Carbon Removal & Sequestration",
+      "definition": "Companies that physically capture, store, or convert CO2 and other greenhouse gases — whether directly from the atmosphere, from industrial point sources, or through biological and materials pathways.",
+      "boundary_in": "Technologies and services whose primary output is verified tonnes of CO2 removed or avoided through a physical or biological process.",
+      "boundary_out": "Software that measures or trades carbon (carbon measurement segment). Clean energy generation that merely avoids emissions. Sustainable materials where the carbon-negative claim is secondary to the product.",
+      "children": [
+        {
+          "l2": "Direct Air Capture",
+          "definition": "Engineered systems that extract CO2 directly from ambient air and store or utilize it.",
+          "companies": ["Heimdal", "Noya"]
+        },
+        {
+          "l2": "Point-Source Carbon Capture",
+          "definition": "Retrofit systems that capture CO2 at the exhaust of existing vehicles, ships, or industrial equipment before it enters the atmosphere.",
+          "companies": ["Remora", "Seabound"]
+        },
+        {
+          "l2": "Nature-Based & Biochar Carbon Removal",
+          "definition": "Biological and material pathways — seaweed cultivation, biochar production, forest carbon projects, and carbon-binding materials in infrastructure — that sequester carbon durably.",
+          "companies": ["Phykos", "Releaf Earth", "Carbon Crusher", "Phase Biolabs"]
+        }
+      ]
+    },
+    {
+      "l1": "Sustainable Materials & Industrial Biotech",
+      "definition": "Companies replacing fossil-derived chemicals, plastics, oils, and materials with bio-based, waste-derived, or circular alternatives — decarbonizing supply chains at the ingredient level.",
+      "boundary_in": "Businesses whose primary product is a bio-based or recycled material input sold to industrial buyers (chemical companies, consumer goods manufacturers, packaging firms).",
+      "boundary_out": "Food-grade alternative proteins and dairy (sustainable food segment). Carbon-negative chemicals where carbon removal is the primary value proposition (carbon removal segment). Consumer-facing sustainable products where material innovation is not the core defensibility.",
+      "children": [
+        {
+          "l2": "Bio-based Chemicals & Industrial Processes",
+          "definition": "Fermentation, enzymatic, or catalytic processes that produce commodity chemicals, solvents, and fuels from renewable or waste feedstocks.",
+          "companies": ["Solugen", "Industrial Microbes", "Rise Reforming"]
+        },
+        {
+          "l2": "Sustainable Materials & Packaging",
+          "definition": "Materials startups producing biodegradable or bio-based alternatives to plastics, oils, and textiles for packaging and consumer goods supply chains.",
+          "companies": ["ALT TEX", "C16 Biosciences", "Genecis Bio", "Georgette Packaging"]
+        }
+      ]
+    },
+    {
+      "l1": "Alternative Protein & Sustainable Food",
+      "definition": "Companies transforming how food is produced to dramatically reduce land use, water, and greenhouse gas emissions — through plant-based products, precision fermentation, cell culture, and sustainable agriculture.",
+      "boundary_in": "Food and agriculture companies whose core environmental thesis is reducing the emissions footprint of protein and dairy supply chains by offering scalable alternatives.",
+      "boundary_out": "Bio-based industrial chemicals and non-food materials (sustainable materials segment). General food-tech companies without a clear emissions-reduction thesis.",
+      "children": [
+        {
+          "l2": "Plant-Based & Alt-Protein Products",
+          "definition": "Consumer and foodservice products that replicate the taste, texture, and functionality of meat and dairy using plants or fungi.",
+          "companies": ["Juicy Marbles", "Eclipse Foods", "Rebellyous Foods", "Nobell Foods", "Spero Foods", "Current Foods"]
+        },
+        {
+          "l2": "Precision Fermentation & Cell Culture",
+          "definition": "Biotechnology platforms that use fermentation or mammalian cell culture to produce animal-identical proteins, fats, and dairy ingredients without animal agriculture.",
+          "companies": ["Planet A Foods", "Brown Foods"]
+        },
+        {
+          "l2": "Sustainable Agriculture & Novel Food Systems",
+          "definition": "Controlled-environment agriculture, insect farming, and novel food formats that radically improve resource efficiency in food production.",
+          "companies": ["Inevitable Tech", "Ovipost", "Soylent"]
+        }
+      ]
+    },
+    {
+      "l1": "Water & Environmental Remediation",
+      "definition": "Companies addressing water scarcity, access, quality, and environmental pollution through technology — spanning smart water utilities, solar-powered desalination, water access products, and biological pollution remediation.",
+      "boundary_in": "Products whose core mission is improving water efficiency, expanding clean water access, or biologically treating environmental contamination.",
+      "boundary_out": "Energy efficiency in buildings where water is a side benefit. Carbon removal through biological systems (carbon removal segment).",
+      "children": [
+        {
+          "l2": "Water Technology & Access",
+          "definition": "Technology platforms and products that improve water efficiency, expand access to clean drinking water, or enable sustainable desalination.",
+          "companies": ["GiveMeTap", "WATERFX", "Nebia", "Valor Water Analytics"]
+        },
+        {
+          "l2": "Bioremediation & Pollution Treatment",
+          "definition": "Biological and engineered solutions that break down toxic chemicals and restore contaminated soil, water, and air.",
+          "companies": ["BLUUMBIO"]
+        }
+      ]
+    }
+  ],
+  "outliers_note": "11 companies in the corpus appear to be misclassified outside the energy-climate domain: floatingpoint (AI vision data), Halluminate (AI training environments), Sparkles (code PR tool), SubImage (security infrastructure graph), RunKit (JavaScript notebooks, acquired), Parakey (web OS, acquired 2007), Momentus (in-space transport services), Prime Lightworks (satellite electric propulsion), DAIVIN! (tankless dive gear), FREY (laundry detergent, inactive), and MaverickX (chemicals for oil/gas and mining extraction). These represent ~10% of the corpus and likely reflect loose application of the 'Energy & Climate' sector tag across some YC batches.",
+  "crowded_areas": [
+    "Renewable Energy Deployment & Operations > Solar Access & Distributed Energy Services (8 companies — residential and off-grid solar-as-a-service is heavily competed)",
+    "Carbon Measurement, Markets & Compliance > Enterprise Carbon Accounting (7 companies — driven by SEC and EU CSRD disclosure mandates)",
+    "Alternative Protein & Sustainable Food > Plant-Based & Alt-Protein Products (6 companies — consumer alt-protein is well-represented)",
+    "Electrification of Transport > EV Charging Infrastructure & Enablement (5 companies — fragmented across geography and use case)",
+    "Clean Energy Generation & Storage > Advanced Nuclear & Fusion (5 companies — high-profile bets reflecting renewed interest in nuclear)"
+  ],
+  "white_spaces": [
+    "Geothermal energy — zero companies despite being a firm, always-on renewable source",
+    "Green hydrogen production — Phoenix Hydrogen covers the marketplace but no production technology is represented",
+    "Industrial decarbonization of hard-to-abate sectors (steel, cement, industrial heat) — only Airthium touches industrial heat; no steel or cement plays",
+    "Long-duration energy storage (flow batteries, thermal, gravity-based) — represented only indirectly through Moxion mobile storage",
+    "Climate adaptation and resilience technology (flood defense, wildfire risk, extreme heat solutions)",
+    "Demand response and grid flexibility aggregation beyond buildings",
+    "Nuclear waste management and fuel recycling (beyond Oklo's recycling component)",
+    "Methane emissions monitoring and reduction beyond HyLight's airship approach"
+  ],
+  "market_synthesis": "The YC Energy & Climate portfolio clusters into three distinct risk-return bands: moonshot hardware bets (clean power generation and nuclear, 16 companies with decade-long development horizons), capital-efficient software plays (carbon measurement and compliance, 13 companies riding regulatory tailwinds from SEC and EU climate disclosure), and capital-intensive deployment services (renewable energy deployment, 18 companies doing the physical work of getting solar and storage to customers). The alternative food and sustainable materials segments — often under-counted as climate plays — together represent ~18 companies that attack emissions at the supply-chain level rather than the energy level, reflecting YC's broad interpretation of 'climate tech.' Conspicuously absent are geothermal, industrial decarbonization of cement and steel, and green hydrogen production — large markets with clear decarbonization mandates that remain white spaces in this corpus."
+}

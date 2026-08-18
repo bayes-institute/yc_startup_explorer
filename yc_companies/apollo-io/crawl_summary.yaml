@@ -1,0 +1,58 @@
+slug: apollo-io
+name: Apollo.io
+website: https://www.apollo.io/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.apollo.io/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 2
+  - url: https://www.apollo.io/product/integrations
+    route: /product/integrations
+    file: product/integrations.md
+    status: success
+    images_saved: 0
+  - url: https://www.apollo.io/magazine/accord-customer-story
+    route: /magazine/accord-customer-story
+    file: magazine/accord-customer-story.md
+    status: success
+    images_saved: 1
+  - url: https://www.apollo.io/product/security
+    route: /product/security
+    file: product/security.md
+    status: success
+    images_saved: 5
+  - url: https://www.apollo.io/magazine/the-top-10-use-cases-of-apollo-mcp-based-on-42k-queries
+    route: /magazine/the-top-10-use-cases-of-apollo-mcp-based-on-42k-queries
+    file: magazine/the-top-10-use-cases-of-apollo-mcp-based-on-42k-queries.md
+    status: success
+    images_saved: 0
+  - url: https://www.apollo.io/product/integrations/salesforce
+    route: /product/integrations/salesforce
+    file: product/integrations/salesforce.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.apollo.io/_next/static/media/google-logo.0ni1ovkk-~fo5.svg
+    file: 01_google-logo_0ni1ovkk-_fo5.svg
+  - url: https://www.apollo.io/_next/static/media/microsoft-logo.0frmfnik3yxsa.svg
+    file: 02_microsoft-logo_0frmfnik3yxsa.svg
+  - url: https://www.apollo.io/_next/static/media/logo.0pq8s8~3b84w1.svg
+    file: 03_logo_0pq8s8_3b84w1.svg
+  - url: https://www.apollo.io/_next/static/media/security-header.16rw6sv3nn652.svg
+    file: 04_security-header_16rw6sv3nn652.svg
+  - url: https://www.apollo.io/_next/static/media/encryption-teal.0-q18qb7_azvc.svg
+    file: 05_encryption-teal_0-q18qb7_azvc.svg
+  - url: https://www.apollo.io/_next/static/media/database-teal.0-6spl.3hn_94.svg
+    file: 06_database-teal_0-6spl_3hn_94.svg
+  - url: https://www.apollo.io/_next/static/media/integration-teal.0sp00~rd5j_~p.svg
+    file: 07_integration-teal_0sp00_rd5j__p.svg
+  - url: https://www.apollo.io/_next/static/media/privacy-teal.0.0.f.-dbinov.svg
+    file: 08_privacy-teal_0_0_f_-dbinov.svg

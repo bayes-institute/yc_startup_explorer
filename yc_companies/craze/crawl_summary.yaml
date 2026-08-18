@@ -1,0 +1,31 @@
+slug: craze
+name: Craze
+website: https://www.craze.ai/?utm_source=yc
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 0
+images_downloaded: 7
+skipped: null
+error: null
+pages:
+  - url: https://www.craze.ai/?utm_source=yc
+    route: /
+    file: index.md
+    status: success
+    images_saved: 7
+images:
+  - url: https://www.craze.ai/website/hero-poster.jpg
+    file: 01_hero-poster.jpg
+  - url: https://www.craze.ai/website/cap-direction.jpg
+    file: 02_cap-direction.jpg
+  - url: https://www.craze.ai/website/cap-generation.jpg
+    file: 04_cap-generation.jpg
+  - url: https://www.craze.ai/website/reel-ugc.jpg
+    file: 05_reel-ugc.jpg
+  - url: https://www.craze.ai/website/reel-motion.jpg
+    file: 06_reel-motion.jpg
+  - url: https://www.craze.ai/website/reel-feature.jpg
+    file: 07_reel-feature.jpg
+  - url: https://www.craze.ai/website/reel-product.jpg
+    file: 08_reel-product.jpg

@@ -1,0 +1,61 @@
+slug: sf-tensor
+name: SF Tensor
+url: https://www.ycombinator.com/companies/sf-tensor
+tagline: Infrastructure for AI labs to focus on research.
+description: "AI researchers should be pushing the boundaries of what's possible with new architectures and training methods. Instead, they waste weeks configuring cloud infrastructure, debugging distributed systems, and optimizing their GPU code. We know because we lived it: While training our own models across thousands of GPUs earlier this year, we spent more time fighting our infrastructure than doing actual research.\r\n\r\nThat's why we're building two things. First, Elastic Cloud: a managed platform that automatically finds the cheapest GPUs across all providers, handles spot instance preemption, and cuts compute costs by up to 80%. Second, automatic kernel optimization that makes training code run faster by modeling hardware topology, often beating hand-tuned implementations.\r\n\r\nThe problem is that getting high performance across different hardware is genuinely hard. NVIDIA's CUDA moat exists because writing fast kernels requires deep expertise. Most teams either accept vendor lock-in or hire expensive kernel engineers. Our goal is to break the CUDA moat.\r\n\r\nThe compute bottleneck is the biggest constraint on AI progress. NVIDIA can't manufacture enough GPUs, and their monopoly keeps prices astronomical. Meanwhile, AMD, Google, and Amazon are shipping capable alternative hardware that nobody uses because the software is too hard. We're breaking that moat. If we succeed, anyone will be able to train state-of-the-art models without thinking past their PyTorch code."
+batch: F25
+batch_name: Fall 2025
+status: Active
+year_founded: 2025
+team_size: 6
+location: null
+city: null
+country: null
+industries: null
+tags: null
+links:
+  website: https://sf-tensor.com
+  linkedin: https://www.linkedin.com/company/sftensor
+  twitter: https://x.com/sftensor
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Ben Koska
+    role: Founder
+    bio: Optimizing GPU Kernels @ SF Tensor.
+    twitter: null
+    linkedin: https://linkedin.com/in/benkoska
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d4a10b316ffce1af2d91c7b1b1b9437750e1c061.jpg
+  - name: Luk Koska
+    role: Founder
+    bio: |-
+      Optimizing AI infrastructure @ SF Tensor (F25).
+      Finished BSc in CS @ age 16
+    twitter: null
+    linkedin: https://www.linkedin.com/in/lukkoska/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/b168f5b428a864b72da162887ae641d20539b7bf.jpg
+  - name: Tom Koska
+    role: Founder
+    bio: |-
+      Optimizing AI infrastructure @ SF Tensor (F25).
+      Finished BSc in CS @ age 16
+    twitter: null
+    linkedin: https://www.linkedin.com/in/tomkoska/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/316bba78559c885b37648ceb2d2d637aa0bdf655.jpg
+news: []
+launches:
+  - title: "SF Tensor - Infrastructure for the Era of \LLarge-Scale AI Training ⚡"
+    url: https://www.ycombinator.com/launches/Ojq-sf-tensor-infrastructure-for-the-era-of-large-scale-ai-training
+    date: null
+job_postings_count: 4
+meta:
+  company_id: 30891
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/7b80c521c36f8132868240eedba730602859b428.png
+  primary_group_partner:
+    id: 36180
+    full_name: Harj Taggar
+    avatar_thumb_url: >-
+      https://bookface-images.s3.us-west-2.amazonaws.com/avatars/961d8c4637cf3d7d343edaf1aeab035cb12ec157.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAQC4NIECAHTTYEZQD%2F20260809%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20260809T071454Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjELf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJGMEQCIE9LQcOpoGsAx%2FLWVPcdcQ0iVbY3uCgom8ToygyR2dhrAiAEw7jbW8lrngG4nvuvTnvbB2aC%2BPSnZPfmsz8vR6GLBiruAwiA%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F8BEAAaDDAwNjIwMTgxMTA3MiIM7rE8QT%2FsEDxclskwKsIDB%2BQ4Rk6d%2BHGJO2u1Cqo9Iee0VY4uoaycH%2FdOY5XMSDsk0ZB0FS%2By7TE%2FyU7mtYTeTbziUtCxSAaUMh%2BMTDWkJKLmA1wF%2FerSepi75HgPoPzDthw1mTdP4EczTgYd08KMbp5sqhbFwZgY%2BmpxtUXUA7yBId0H1R1npuq8rWIBqjaTlxNpvpL%2BeOPnae4VLDDmBKB%2BFm3me5wo0iwyMk3Lhzt%2BuNcB46oIk598ACVTThUKOUrXydN3DP%2FMf8X0bk46pxYiC6YbfEOF%2BuLxJA4ON08Uq3hrQF5Q53gc5m7dSKhLjAvPJ7rlK%2BjF5cHqrDod0cdt1BolJgwK6l7Rw576v%2BmNWq%2BRJHWrMUQRE5Eh2dciDA93oqFo6F9DU6ReN3W4awGqByklOfGp9er2wSwehd07Sx%2BQWcqJbBDEo9q92IRl8ziZ%2FneMwuXyAzAJq5BIMJ6BMqXouBvoIKuQN9XvrlYM7OgXW4HQr11eB38Nt2%2B0xCp97XxhvimhYT7TZJ4G66q8%2BJ0AtJrtCoZvQfpij6ajIQlQh81VQxHTjqOFNQ%2FK2eKVU4UPQh%2BS8GWSNsqOvhTuy5c7G%2FmiVbr6fdN0LsGQMLbP4NMGOqYBeCW%2FCpPiPBYcERUzj43SAWyUn%2BcERXsHeawmlnOsb9tq93cALDf9j7mk%2BtJwbquDMIm8KFJsYz5x7pkfOWXaRVPsRDz4WePk7Q1hgqbIwOJyyCycwiWNfJES0cI1pqejLTkWStcRMnc6IE56UM2Imw%2FTAnBv1vZgP4A%2FS5WVdWljjzh%2F9W76j16gKFfl%2FmhMwSqD%2Bq4ZfsL9o3Zp7HoV34nurfI%2FNw%3D%3D&X-Amz-SignedHeaders=host&X-Amz-Signature=2d57b2c543e219e30914dcf4315caedfa39715f7bb5d466d29b1cc0356d9821d
+    url: https://www.ycombinator.com/people/harj-taggar
+  scraped_at: '2026-08-09'

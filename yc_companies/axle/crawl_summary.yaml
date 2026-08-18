@@ -1,0 +1,58 @@
+slug: axle
+name: Axle
+website: https://axle.insure
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://axle.insure
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.axle.insure/product/axle-for-platforms
+    route: /product/axle-for-platforms
+    file: product/axle-for-platforms.md
+    status: success
+    images_saved: 0
+  - url: https://axle.insure/product/axle-for-platforms
+    route: /product/axle-for-platforms
+    file: product/axle-for-platforms.md
+    status: success
+    images_saved: 0
+  - url: https://www.axle.insure/blog/feature-spotlight-august-2025
+    route: /blog/feature-spotlight-august-2025
+    file: blog/feature-spotlight-august-2025.md
+    status: success
+    images_saved: 0
+  - url: https://www.axle.insure/product/verification
+    route: /product/verification
+    file: product/verification.md
+    status: success
+    images_saved: 0
+  - url: https://www.axle.insure/product/monitoring
+    route: /product/monitoring
+    file: product/monitoring.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/668ce3923b95cde16ac48d7a/6992bf6c862f75a5359b3f87_Grid-mask-bg.svg
+    file: 01_6992bf6c862f75a5359b3f87_Grid-mask-b.svg
+  - url: https://cdn.prod.website-files.com/668ce3923b95cde16ac48d7a/6992bf6c5fd904590c4ec0be_Vector-919.svg
+    file: 02_6992bf6c5fd904590c4ec0be_Vector-919.svg
+  - url: https://cdn.prod.website-files.com/668ce3923b95cde16ac48d7a/6992bf6c0dfdae31682aab94_Vector-918.svg
+    file: 03_6992bf6c0dfdae31682aab94_Vector-918.svg
+  - url: https://cdn.prod.website-files.com/668ce3923b95cde16ac48d7a/69926fb761ddd06de263daba_Grid.svg
+    file: 04_69926fb761ddd06de263daba_Grid.svg
+  - url: https://cdn.prod.website-files.com/668ce3923b95cde16ac48d7a/69926fb761ddd06de263daba_Grid.svg
+    file: 05_69926fb761ddd06de263daba_Grid.svg
+  - url: https://cdn.prod.website-files.com/668ce3923b95cde16ac48d7a/69926fb761ddd06de263daba_Grid.svg
+    file: 06_69926fb761ddd06de263daba_Grid.svg
+  - url: https://cdn.prod.website-files.com/668ce3923b95cde16ac48d7a/69926fb761ddd06de263daba_Grid.svg
+    file: 07_69926fb761ddd06de263daba_Grid.svg
+  - url: https://cdn.prod.website-files.com/668ce3923b95cde16ac48d7a/69926fb761ddd06de263daba_Grid.svg
+    file: 08_69926fb761ddd06de263daba_Grid.svg

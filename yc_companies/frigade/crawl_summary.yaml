@@ -1,0 +1,58 @@
+slug: frigade
+name: Frigade
+website: https://frigade.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://frigade.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://frigade.com/features/ai-generated-tours
+    route: /features/ai-generated-tours
+    file: features/ai-generated-tours.md
+    status: success
+    images_saved: 0
+  - url: https://frigade.com/features/integrations
+    route: /features/integrations
+    file: features/integrations.md
+    status: success
+    images_saved: 0
+  - url: https://frigade.com/use-cases/feature-adoption
+    route: /use-cases/feature-adoption
+    file: use-cases/feature-adoption.md
+    status: success
+    images_saved: 0
+  - url: https://frigade.com/features/skills
+    route: /features/skills
+    file: features/skills.md
+    status: success
+    images_saved: 0
+  - url: https://frigade.com/features/suggestions
+    route: /features/suggestions
+    file: features/suggestions.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://frigade.com/logos/legora.svg
+    file: 01_legora.svg
+  - url: https://frigade.com/logos/legora.svg
+    file: 02_legora.svg
+  - url: https://frigade.com/logos/legora.svg
+    file: 03_legora.svg
+  - url: https://frigade.com/logos/perfectvenue.png
+    file: 04_perfectvenue.png
+  - url: https://frigade.com/logos/perfectvenue.png
+    file: 05_perfectvenue.png
+  - url: https://frigade.com/logos/perfectvenue.png
+    file: 06_perfectvenue.png
+  - url: https://frigade.com/images/hero-compass-base.svg?dpl=dpl_5QS6zn4bHcAs17ntUKtj8kHLAdYm
+    file: 07_hero-compass-base.svg
+  - url: https://frigade.com/logos/arc.svg
+    file: 08_arc.svg

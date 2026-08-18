@@ -1,0 +1,58 @@
+slug: hindsight
+name: Hindsight
+website: https://www.usehindsight.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.usehindsight.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.usehindsight.com/platform
+    route: /platform
+    file: platform.md
+    status: success
+    images_saved: 0
+  - url: https://www.usehindsight.com/request-demo
+    route: /request-demo
+    file: request-demo.md
+    status: success
+    images_saved: 0
+  - url: https://www.usehindsight.com/product/analyze
+    route: /product/analyze
+    file: product/analyze.md
+    status: success
+    images_saved: 0
+  - url: https://www.usehindsight.com/product/competitive-intelligence
+    route: /product/competitive-intelligence
+    file: product/competitive-intelligence.md
+    status: success
+    images_saved: 0
+  - url: https://www.usehindsight.com/product/win-loss-interviews
+    route: /product/win-loss-interviews
+    file: product/win-loss-interviews.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.usehindsight.com/customer_logos/fathom%20logo.svg?dpl=dpl_8eCQkFBwHzJKg6voh6TwjeG4r7Tp
+    file: 01_fathom_20logo.svg
+  - url: https://www.usehindsight.com/customer_logos/fathom%20logo.svg?dpl=dpl_8eCQkFBwHzJKg6voh6TwjeG4r7Tp
+    file: 02_fathom_20logo.svg
+  - url: https://www.usehindsight.com/customer_logos/simpro.svg?dpl=dpl_8eCQkFBwHzJKg6voh6TwjeG4r7Tp
+    file: 03_simpro.svg
+  - url: https://www.usehindsight.com/customer_logos/simpro.svg?dpl=dpl_8eCQkFBwHzJKg6voh6TwjeG4r7Tp
+    file: 04_simpro.svg
+  - url: https://www.usehindsight.com/customer_logos/simpro.svg?dpl=dpl_8eCQkFBwHzJKg6voh6TwjeG4r7Tp
+    file: 05_simpro.svg
+  - url: https://www.usehindsight.com/hindsighticon.svg?dpl=dpl_8eCQkFBwHzJKg6voh6TwjeG4r7Tp
+    file: 06_hindsighticon.svg
+  - url: https://www.usehindsight.com/hindsighticon.svg?dpl=dpl_8eCQkFBwHzJKg6voh6TwjeG4r7Tp
+    file: 07_hindsighticon.svg
+  - url: https://www.usehindsight.com/customer_logos/ironclad%20logo.svg?dpl=dpl_8eCQkFBwHzJKg6voh6TwjeG4r7Tp
+    file: 08_ironclad_20logo.svg

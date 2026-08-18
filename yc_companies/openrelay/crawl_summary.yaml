@@ -1,0 +1,54 @@
+slug: openrelay
+name: OpenRelay
+website: https://www.openrelay.inc
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 6
+skipped: null
+error: null
+pages:
+  - url: https://www.openrelay.inc
+    route: /
+    file: index.md
+    status: success
+    images_saved: 6
+  - url: https://openrelay.inc/use-cases
+    route: /use-cases
+    file: use-cases.md
+    status: success
+    images_saved: 0
+  - url: https://openrelay.inc/use-cases/llm-inference
+    route: /use-cases/llm-inference
+    file: use-cases/llm-inference.md
+    status: success
+    images_saved: 0
+  - url: https://openrelay.inc/use-cases/image-generation
+    route: /use-cases/image-generation
+    file: use-cases/image-generation.md
+    status: success
+    images_saved: 0
+  - url: https://openrelay.inc/use-cases/video-generation
+    route: /use-cases/video-generation
+    file: use-cases/video-generation.md
+    status: success
+    images_saved: 0
+  - url: https://openrelay.inc/use-cases/voice-ai
+    route: /use-cases/voice-ai
+    file: use-cases/voice-ai.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://openrelay.inc/_next/static/media/compute-tile.b3fce546.webp
+    file: 01_compute-tile_b3fce546.webp
+  - url: https://openrelay.inc/_next/static/media/dashboard-active.c765c581.webp
+    file: 02_dashboard-active_c765c581.webp
+  - url: https://openrelay.inc/_next/static/media/datacenter-blur.4e4d2184.webp
+    file: 03_datacenter-blur_4e4d2184.webp
+  - url: https://openrelay.inc/_next/static/media/hub-tile.70765a29.webp
+    file: 04_hub-tile_70765a29.webp
+  - url: https://openrelay.inc/_next/static/media/grad-bg.a2570b14.webp
+    file: 05_grad-bg_a2570b14.webp
+  - url: https://openrelay.inc/_next/static/media/slate-glow.f9f07da2.webp
+    file: 06_slate-glow_f9f07da2.webp

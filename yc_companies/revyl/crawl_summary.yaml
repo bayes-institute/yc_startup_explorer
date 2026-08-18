@@ -1,0 +1,58 @@
+slug: revyl
+name: Revyl
+website: https://www.revyl.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.revyl.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.revyl.com/solutions/use-cases/cross-platform-testing
+    route: /solutions/use-cases/cross-platform-testing
+    file: solutions/use-cases/cross-platform-testing.md
+    status: success
+    images_saved: 0
+  - url: https://www.revyl.com/solutions/use-cases/ai-agent-development
+    route: /solutions/use-cases/ai-agent-development
+    file: solutions/use-cases/ai-agent-development.md
+    status: success
+    images_saved: 0
+  - url: https://www.revyl.com/solutions/use-cases/mobile-test-automation
+    route: /solutions/use-cases/mobile-test-automation
+    file: solutions/use-cases/mobile-test-automation.md
+    status: success
+    images_saved: 0
+  - url: https://www.revyl.com/solutions/use-cases/pull-request-validation
+    route: /solutions/use-cases/pull-request-validation
+    file: solutions/use-cases/pull-request-validation.md
+    status: success
+    images_saved: 0
+  - url: https://www.revyl.com/solutions/use-cases/release-readiness
+    route: /solutions/use-cases/release-readiness
+    file: solutions/use-cases/release-readiness.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.revyl.com/logos/customers/whop.svg
+    file: 01_whop.svg
+  - url: https://www.revyl.com/logos/customers/whop.svg
+    file: 02_whop.svg
+  - url: https://www.revyl.com/logos/customers/readwise.svg
+    file: 03_readwise.svg
+  - url: https://www.revyl.com/logos/customers/readwise.svg
+    file: 04_readwise.svg
+  - url: https://www.revyl.com/media/product/posters/build-workspace.webp
+    file: 05_build-workspace.webp
+  - url: https://www.revyl.com/media/product/images/test-report-1600.webp
+    file: 06_test-report-1600.webp
+  - url: https://www.revyl.com/media/product/images/claude-agent-loop-1600.webp
+    file: 07_claude-agent-loop-1600.webp
+  - url: https://www.revyl.com/media/product/images/cursor-integration-1600.webp
+    file: 08_cursor-integration-1600.webp

@@ -1,0 +1,59 @@
+slug: traceforce
+name: Traceforce
+website: https://www.traceforce.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.traceforce.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.traceforce.ai/product-overview
+    route: /product-overview
+    file: product-overview.md
+    status: success
+    images_saved: 0
+  - url: https://www.traceforce.ai/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.traceforce.ai/blogs
+    route: /blogs
+    file: blogs.md
+    status: success
+    images_saved: 0
+  - url: https://www.traceforce.ai/blogs/stop-ai-breaches-at-the-endpoint-why-traditional-security-is-no-longer-enough
+    route: /blogs/stop-ai-breaches-at-the-endpoint-why-traditional-security-is-no-longer-enough
+    file: blogs/stop-ai-breaches-at-the-endpoint-why-traditional-security-is-no-longer-enough.md
+    status: success
+    images_saved: 0
+  - url: https://www.traceforce.ai/blogs/ai-observability-in-2026
+    route: /blogs/ai-observability-in-2026
+    file: blogs/ai-observability-in-2026.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/6a337860fcbf50b53c7a1c80/6a3b87e084da7649831fe532_Frame%2020%20(2)%20(1).jpg
+    file: 01_6a3b87e084da7649831fe532_Frame_2020_.jpg
+  - url: >-
+      https://cdn.prod.website-files.com/6a337860fcbf50b53c7a1c80/6a339ed9ce1075f07c2abac8_f3c8e5f349b1e70ef111b9e51a0e8156_hero%20image.svg
+    file: 02_6a339ed9ce1075f07c2abac8_f3c8e5f349b.svg
+  - url: https://cdn.prod.website-files.com/6a337860fcbf50b53c7a1c80/6a43b28f5976daa13e041a27_Group%201000007001.svg
+    file: 03_6a43b28f5976daa13e041a27_Group_20100.svg
+  - url: https://cdn.prod.website-files.com/6a337860fcbf50b53c7a1c80/6a43b68b4ef865af76b120ad_Frame%202147260934.svg
+    file: 04_6a43b68b4ef865af76b120ad_Frame_20214.svg
+  - url: https://cdn.prod.website-files.com/6a337860fcbf50b53c7a1c80/6a43b6a9312259508fec3192_Frame%202147260935.svg
+    file: 05_6a43b6a9312259508fec3192_Frame_20214.svg
+  - url: https://cdn.prod.website-files.com/6a337860fcbf50b53c7a1c80/6a43b6c25d9126845a8ba409_Frame%202147260936.svg
+    file: 06_6a43b6c25d9126845a8ba409_Frame_20214.svg
+  - url: https://cdn.prod.website-files.com/6a337860fcbf50b53c7a1c80/6a43b6da3afe3e4b6de62d7d_Frame%202147260937.svg
+    file: 07_6a43b6da3afe3e4b6de62d7d_Frame_20214.svg
+  - url: https://cdn.prod.website-files.com/6a337860fcbf50b53c7a1c80/6a43b6f0fb0d489ab9765c2a_Frame%202147260938.svg
+    file: 08_6a43b6f0fb0d489ab9765c2a_Frame_20214.svg

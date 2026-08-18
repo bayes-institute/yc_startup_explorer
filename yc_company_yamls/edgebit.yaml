@@ -1,0 +1,71 @@
+slug: edgebit
+name: EdgeBit
+url: https://www.ycombinator.com/companies/edgebit
+tagline: Autofix your software dependencies
+description: "EdgeBit was acquired by FOSSA in July 2025: https://fossa.com/blog/fossa-acquires-edgebit/\r\n\r\nEdgeBit enables engineering teams to ship security updates 10x faster with confidence by automating dependency update analysis. Our platform turns weeks of manual review into minutes, helping teams find and fix security vulnerabilities while maintaining a secure, up-to-date software supply chain without compromising productivity."
+batch: W23
+batch_name: Winter 2023
+status: Acquired
+year_founded: 2022
+team_size: 5
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - DevSecOps
+  - B2B
+  - Security
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: Security, Identity & Access Infrastructure
+    confidence: 0.9
+    adjacent: Developer Platform & Infrastructure > Build, Test & Developer Experience
+    rationale: EdgeBit automates software dependency vulnerability analysis and security updates, helping engineering teams manage their software supply chain security. It is a security tooling product for the software development pipeline.
+tags: null
+links:
+  website: https://edgebit.io
+  linkedin: https://www.linkedin.com/company/edgebit/
+  twitter: https://twitter.com/EdgebitIO
+  facebook: null
+  crunchbase: null
+  github: https://github.com/edgebitio/
+founders:
+  - name: Rob Szumski
+    role: Founder
+    bio: |-
+      Rob Szumski is CEO and co-founder of EdgeBit, the security platform that secures your software supply chain by focusing on code that is actually running. EdgeBit simplifies vulnerability management as it cuts through noise that distracts engineers merging code.
+
+      Rob was an early employee of CoreOS (YC S13) which popularized the immutable operating system and propelled Kubernetes/container tech into the mainstream. CoreOS was acquired by Red Hat in 2018, where Rob was a Director of Product.
+    twitter: https://twitter.com/robszumski
+    linkedin: https://www.linkedin.com/in/robszumski/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/60e818e2ea2e9958d82e367fd34da1797653d7ce.jpg
+  - name: Eugene Yakubovich
+    role: Founder
+    bio: |-
+      Eugene is a long time hacker who likes to work at the application / operating systems boundary. In the past, he designed the foundational layers for high-frequency trading, contributed to the container runtimes, and implemented graph algorithms for continent size road networks.
+
+      Lately he has been on a mission to secure workloads and in 2022 he teamed up with Rob and Russell to tackle the problem, starting with fixing the vulnerability fire hose.
+    twitter: https://twitter.com/eyakubovich
+    linkedin: https://www.linkedin.com/in/eugene-yakubovich-4640604/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c569124aefb1e5e87e2e6cae1108ec324218e46d.jpg
+news:
+  - title: 'FOSSA Acquires EdgeBit: From Scanning to Updating'
+    url: https://fossa.com/blog/fossa-acquires-edgebit/
+    date: Sep 28, 2025
+launches:
+  - title: EdgeBit - Secure your software supply chain
+    url: https://www.ycombinator.com/launches/HzE-edgebit-secure-your-software-supply-chain
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 27809
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/129c0d512b87fa767fbbc001172d26269d9a0ab0.png
+  primary_group_partner:
+    id: 9999
+    full_name: Gustaf Alstromer
+    avatar_thumb_url: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/682809fc93449c44da6edefb364ed69210679c4b.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAQC4NIECAI5VU3DJ3%2F20260809%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20260809T070742Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjELf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJHMEUCIQDypq%2FSYuImTDN83EU68XtgZ7JwBS4GvEnHQNuhNjBSdgIgDcrAQhVeb%2FRU8SOki7H9MgBMcDRiMXi%2FED52X3l1Mpsq7gMIgP%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgwwMDYyMDE4MTEwNzIiDC3Co7d32xU2XFiZLSrCA99sljSKlZ1LM9Tk2ii3gczBJgC0OLRMJ2kdPyY0yBnKI1KCylWSScas5nDIzR1rvh06Aie6qW022xNrQzzQDknYMsQORh7dXB9kwspVxgf6VKrzbKNxTBlehZWpfRA0rhN2N8deWZjV6CUSKoDXh4%2FKSUbTzuenAWURFHReu%2FbNBfP7xZdNtJLbjweCgnZi9qhmzGKJkxAdWCNu%2FWzT27Hwk8z8ZkHQ0865MnwVbdxsC%2F4dLzEBhwPqkoEfTpuWoFBLjekz95aSorqNKaMKW8zDuUeaDcUc3iC%2F7TOQNLbWrrVNxyEAzw8txtu25q10vKQKqxrNR%2Bh85rJ%2BnNnFRUhKVBzef%2BxiGm3i6uRG5vq0gjkA8BRuaoVK9yDJ4XnQt2rcHA7DlPKcJ2ToJMw8tWjzFYwlzYHS0O6jr7T26Oks6qqobEI0FZgVwwTYvSYowwiUzBD7X7z215Te0JOEQrsBkM1%2BhVJ6ntI9Ek7s3b84LmQsqT4aUjlxWqHk23ShLGArG3997crMJou8iqWZ5jhiiuyf%2BL5hWFJXAmAXEgN6lKAtpagU%2BlT6QXw21XAg%2FW6San2zo%2BVyc8YH5jos8%2BG3FDC3xuDTBjqlAdz1i3wQEIoYZC6SinwW9Mzuacym4SKuk6K5%2FASpTjEKBYVH0Q%2FFE6U8Ln%2FbuZs2kYxjvFmU0YxgyvjFwLFnC%2F%2Bajwh4KqiFBOdKcIeQpscluIvAuR2Ol63wEFkeEoUz%2BpIWliMGwtfAuGggzbtlWM4J%2BpK8y1YHJSWFFpmUHmun2OaJJGTkboXA2bgzhfiPmUv9w%2FCVZJzFKA9brmZJ2pXrZoIo1A%3D%3D&X-Amz-SignedHeaders=host&X-Amz-Signature=94a4e36c3f92a38c87730c134ca4874ea8f1a62a62fb6ff21bfa95326d9415ae
+    url: https://www.ycombinator.com/people/gustaf-alstromer
+  scraped_at: '2026-08-09'

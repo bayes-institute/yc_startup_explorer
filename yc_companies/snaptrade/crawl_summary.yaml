@@ -1,0 +1,58 @@
+slug: snaptrade
+name: SnapTrade
+website: https://snaptrade.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://snaptrade.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 5
+  - url: https://snaptrade.com/brokerage-integrations
+    route: /brokerage-integrations
+    file: brokerage-integrations.md
+    status: success
+    images_saved: 3
+  - url: https://snaptrade.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://snaptrade.com/about-us
+    route: /about-us
+    file: about-us.md
+    status: success
+    images_saved: 0
+  - url: https://snaptrade.com/security
+    route: /security
+    file: security.md
+    status: success
+    images_saved: 0
+  - url: https://snaptrade.com/brokerage-integrations/aj-bell-api
+    route: /brokerage-integrations/aj-bell-api
+    file: brokerage-integrations/aj-bell-api.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://snaptrade-v3.cdn.prismic.io/snaptrade-v3/Zqf-8B5LeNNTxk7Z_ruby.svg?auto=compress,format
+    file: 01_Zqf-8B5LeNNTxk7Z_ruby.svg
+  - url: https://snaptrade.com/SOC2.svg
+    file: 02_SOC2.svg
+  - url: https://snaptrade-v3.cdn.prismic.io/snaptrade-v3/Zn2OCx5LeNNTwmok_SnapTrade.svg
+    file: 03_Zn2OCx5LeNNTwmok_SnapTrade.svg
+  - url: https://snaptrade-v3.cdn.prismic.io/snaptrade-v3/Zn2OCx5LeNNTwmok_SnapTrade.svg
+    file: 04_Zn2OCx5LeNNTwmok_SnapTrade.svg
+  - url: https://snaptrade.com/_next/static/media/Ycombinator.3985e13b.png
+    file: 05_Ycombinator_3985e13b.png
+  - url: https://snaptrade.com/SOC2.svg
+    file: 06_SOC2.svg
+  - url: https://snaptrade-v3.cdn.prismic.io/snaptrade-v3/Zn2OCx5LeNNTwmok_SnapTrade.svg
+    file: 07_Zn2OCx5LeNNTwmok_SnapTrade.svg
+  - url: https://snaptrade-v3.cdn.prismic.io/snaptrade-v3/Zn2OCx5LeNNTwmok_SnapTrade.svg
+    file: 08_Zn2OCx5LeNNTwmok_SnapTrade.svg

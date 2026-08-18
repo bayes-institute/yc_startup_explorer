@@ -1,0 +1,63 @@
+slug: slite
+name: Slite
+website: https://slite.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://slite.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://slite.com/features
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://slite.com/features\", w"
+  - url: https://slite.com/solutions/product-engineering
+    route: /solutions/product-engineering
+    file: solutions/product-engineering.md
+    status: success
+    images_saved: 8
+  - url: https://slite.com/templates/feature-overview
+    route: /templates/feature-overview
+    file: templates/feature-overview.md
+    status: success
+    images_saved: 0
+  - url: https://slite.com/fr/solutions/product-engineering
+    route: /fr/solutions/product-engineering
+    file: fr/solutions/product-engineering.md
+    status: success
+    images_saved: 0
+  - url: https://slite.com/es/solutions/product-engineering
+    route: /es/solutions/product-engineering
+    file: es/solutions/product-engineering.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://cdn.sanity.io/images/dnsgqii5/production/803efa2a1e99076d11dc5b0d55ef7c65cdb75170-1200x1280.png?auto=format&q=75&dpr=1
+    file: 01_803efa2a1e99076d11dc5b0d55ef7c65cdb7.png
+  - url: >-
+      https://cdn.sanity.io/images/dnsgqii5/production/2b732300678e8cdd8208e252644b98646ebaf0cb-1200x1280.png?auto=format&q=75&dpr=1
+    file: 02_2b732300678e8cdd8208e252644b98646eba.png
+  - url: >-
+      https://cdn.sanity.io/images/dnsgqii5/production/29041d932e086dbcd694e21d9b429a6693936029-1200x1280.png?auto=format&q=75&dpr=1
+    file: 03_29041d932e086dbcd694e21d9b429a669393.png
+  - url: >-
+      https://cdn.sanity.io/images/dnsgqii5/production/491702c77429761c66c0ee9ddd3197b163840939-416x299.png?auto=format&q=75&dpr=1
+    file: 04_491702c77429761c66c0ee9ddd3197b16384.png
+  - url: >-
+      https://cdn.sanity.io/images/dnsgqii5/production/f3a4f09442ec75cdd73b38c0d794acdfb9ad1557-225x225.webp?auto=format&q=75&dpr=1
+    file: 05_f3a4f09442ec75cdd73b38c0d794acdfb9ad.webp
+  - url: >-
+      https://cdn.sanity.io/images/dnsgqii5/production/2d10f5d394c6bc4e2e01d8f18b883c65737cb41e-384x353.png?auto=format&q=75&dpr=1
+    file: 06_2d10f5d394c6bc4e2e01d8f18b883c65737c.png
+  - url: https://slite.com/assets/static/compliance-logos.BW50FLof.svg
+    file: 07_compliance-logos_BW50FLof.svg
+  - url: >-
+      https://cdn.sanity.io/images/dnsgqii5/production/ff7b46c14cf7b4f7d85ab9745b21a0a0a05b789a-2400x1400.png?auto=format&q=75&dpr=1
+    file: 08_ff7b46c14cf7b4f7d85ab9745b21a0a0a05b.png

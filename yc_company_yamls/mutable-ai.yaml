@@ -1,0 +1,62 @@
+slug: mutable-ai
+name: mutable.ai
+url: https://www.ycombinator.com/companies/mutable-ai
+tagline: Artificially Intelligent Corporations
+description: Mutable.ai is automating corporations starting by automating software and software understanding. Our product auto wiki (https://wiki.mutable.ai/kubernetes/kubernetes, https://twitter.com/mutableai/status/1744426997575553413) turns code into wikipedia style articles with citations to the code is the best way to understand complex technologies
+batch: W22
+batch_name: Winter 2022
+status: Acquired
+year_founded: 2021
+team_size: 7
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Developer Tools
+  - Productivity
+  - AI
+market_industries:
+  primary: AI
+  secondary: null
+  segment:
+    l1: Horizontal Work
+    l2: Software Engineering & IT
+    l3: Coding, Build & Documentation
+    confidence: 0.7
+    adjacent: Horizontal Work > Business Operations > Enterprise Agents & AI Coworkers
+    rationale: Mutable.ai's current product (auto wiki) automatically documents and explains codebases for software teams; the immediate product is code understanding and documentation, fitting Coding, Build & Documentation, despite a stated broader mission of automating corporations.
+tags: null
+links:
+  website: https://mutable.ai
+  linkedin: https://www.linkedin.com/company/mutableai/
+  twitter: https://twitter.com/mutableai
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Omar Shams
+    role: Founder
+    bio: Omar is the founder of Mutable.ai. He was a researcher at DeepMind, publishing on Reinforcement Learning & GraphNets in NeurIPS. Omar was also part of a small team that developed a music recommender, which tied with Amazon Music in a live bake-off, and he has three patents in the recommender space. In a previous life, Omar was a theoretical physicist working on black holes and particle physics.
+    twitter: https://x.com/smahsramo
+    linkedin: https://www.linkedin.com/in/omar-s-baa4ba61/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/e24085d979bb7d41437562186028f4ce77854b03.jpg
+news: []
+launches:
+  - title: 'Mutable.ai: A living expert on your codebase'
+    url: https://www.ycombinator.com/launches/LNO-mutable-ai-a-living-expert-on-your-codebase
+    date: null
+  - title: 'Auto Wiki v2 by Mutable.ai: Convert your codebase into a wiki style article now with diagrams'
+    url: https://www.ycombinator.com/launches/KrT-auto-wiki-v2-by-mutable-ai-convert-your-codebase-into-a-wiki-style-article-now-with-diagrams
+    date: null
+  - title: 'Auto Wiki: Turn your repo into a wiki with AI'
+    url: https://www.ycombinator.com/launches/KBT-auto-wiki-turn-your-repo-into-a-wiki-with-ai
+    date: null
+  - title: 'Mutable.ai: The AI-powered platform for software teams'
+    url: https://www.ycombinator.com/launches/J9a-mutable-ai-the-ai-powered-platform-for-software-teams
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 25831
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/5e9d67f4f9b4fe022f90fe7c836e1fa021382d31.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

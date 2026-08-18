@@ -1,0 +1,66 @@
+slug: phonic
+name: Phonic
+url: https://www.ycombinator.com/companies/phonic
+tagline: The best way to collect and analyze voice and video feedback
+description: null
+batch: W20
+batch_name: Winter 2020
+status: Acquired
+year_founded: 2019
+team_size: 8
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Artificial Intelligence
+  - SaaS
+market_industries:
+  primary: AI
+  secondary: null
+  segment:
+    l1: Horizontal Work
+    l2: Knowledge & Creation
+    l3: Search, Research & Analytics
+    confidence: 0.65
+    adjacent: Enabling AI > Data & Context > Data Acquisition & Labeling
+    rationale: Phonic collects and analyzes voice and video feedback for qualitative research, functioning as an AI-powered research tool for any organization. With minimal public description the confidence is limited, but the research-tool framing best fits enterprise search and analytics rather than a data-labeling infrastructure play.
+tags: null
+links:
+  website: https://phonic.ai
+  linkedin: https://www.linkedin.com/company/phonic-research/
+  twitter: https://twitter.com/phonicai
+  facebook: https://www.facebook.com/phonicresearch/
+  crunchbase: https://www.crunchbase.com/organization/phonic
+  github: null
+founders:
+  - name: David Ferris
+    role: Founder
+    bio: |-
+      David graduated from The University of Waterloo with a degree in Mechatronics Engineering. 
+
+      He worked as a software engineer at Google on real-time ad auctions, and as an AI engineer at Uber on Global Intelligence.  After this he was co-founder & CEO of Phonic (W20) and sold the startup in 2023 to Infillion, an LA-based ad-tech company.
+
+      David is passionate about distributed systems, AI, and social entrepreneurship.
+    twitter: https://www.twitter.com/d4ferris
+    linkedin: https://www.linkedin.com/in/davidferris21/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/8aa07d746b86c67897c8e2a2852f1c630dc97432.jpg
+  - name: Mitchell Catoen
+    role: Founder
+    bio: |-
+      AI, self-custody, trading systems.
+
+      Google -> Phonic -> Phantom
+    twitter: https://x.com/0xmcat
+    linkedin: https://www.linkedin.com/in/mitchell-catoen/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1482dabc50aa4d94eb17edaa64c4a7e951df27c5.jpg
+news:
+  - title: Phonic announces $2.2M seed round and launches voice and video survey platform
+    url: https://www.phonic.ai/blog/phonic-announces-2-2-m-seed-round-and-launches-voice-and-video-survey-platform
+    date: Oct 06, 2021
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 13074
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/accc040e6e05d59906b58dd5cbcb069fe6d2cfc0.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

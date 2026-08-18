@@ -1,0 +1,66 @@
+slug: safebase
+name: SafeBase
+url: https://www.ycombinator.com/companies/safebase
+tagline: Trust Center platform that scales customer security reviews
+description: "Trust Center Platform\r\n\r\nSafeBase Trust Center enables Security teams to proactively share and automate access to security, compliance, and privacy information/ complete security questionnaires.\r\n"
+batch: S20
+batch_name: Summer 2020
+status: Acquired
+year_founded: 2020
+team_size: 60
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - SaaS
+  - Productivity
+  - Cybersecurity
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: Security, Identity & Access Infrastructure
+    confidence: 0.8
+    adjacent: Business Operations & Productivity Software > Legal, Compliance & Document Automation
+    rationale: SafeBase is a Trust Center platform that helps security teams proactively share security, compliance, and privacy information and automate security questionnaire responses. The buyer is a security team, and the product automates compliance evidence sharing as a security infrastructure primitive.
+tags: null
+links:
+  website: https://www.safebase.io
+  linkedin: https://www.linkedin.com/company/safebase/
+  twitter: null
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Al Yang
+    role: Founder
+    bio: 'Father of two - lives in the Bay - enjoys company building and golfing. Started SafeBase to help companies share their security and compliance posture and automate access to sensitive information -- a pain he dealt with in his last company (Medumo, acquired by Philips Health). '
+    twitter: null
+    linkedin: https://www.linkedin.com/in/alyang10/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/b7940a9cdf08f3d84c64caa8ff5c1e4c24485d17.jpg
+  - name: Adar Arnon
+    role: Founder
+    bio: |-
+      Former R&D group leader in an elite technology unit in the Intelligence Directorate of the IDF. Specialized in Cybersecurity and OS architecture. Graduated from the joint-degree MS/MBA program at Harvard.
+      I enjoy building stuff, and I enjoy breaking stuff even more. I've had years of varied experiences in the intersection of cybersecurity & web infrastructure, from designing secure networking protocols, to architecting operating system drivers, and managing a reverse-engineering team.
+    twitter: https://twitter.com/adararnon
+    linkedin: https://www.linkedin.com/in/adarnon/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/37a5c3a09564be609b8e785389afe8ddc3943608.jpg
+news:
+  - title: 'SafeBase + Drata: Redefining Trust and Compliance for the Enterprise'
+    url: https://safebase.io/blog/drata-acquires-safebase
+    date: Feb 11, 2025
+  - title: SafeBase taps AI to automate software security reviews | TechCrunch
+    url: https://techcrunch.com/2024/04/30/safebase-taps-ai-to-automate-software-security-reviews/
+    date: Apr 30, 2024
+  - title: SafeBase bags $18M Series A to speed up vendor security auditing process – TechCrunch
+    url: https://techcrunch.com/2022/03/10/safebase-bags-18m-series-a-to-speed-up-vendor-security-auditing-process/
+    date: Mar 10, 2022
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 22141
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/11ecc83b03cfcf5e3849e1ca5f104ded4d413551.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

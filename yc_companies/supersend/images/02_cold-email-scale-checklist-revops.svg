@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1200" height="630" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="svgtitle svgdesc">
+  <title id="svgtitle">Cold Email Scale Checklist for RevOps</title>
+  <desc id="svgdesc">SuperSend blog hero showing RevOps checklist and control plane for scaled cold email.</desc>
+  <defs>
+    <linearGradient id="bg_revops_checklist" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3D1A8C"/>
+      <stop offset="100%" stop-color="#1E0A50"/>
+    </linearGradient>
+    <linearGradient id="card_revops_checklist" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7F56D9" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#C4B5FD" stop-opacity="0.08"/>
+    </linearGradient>
+    <style type="text/css"><![CDATA[@import url('https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;800&display=swap');]]></style>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg_revops_checklist)"/>
+  <line x1="0" y1="0" x2="1200" y2="0" stroke="#7F56D9" stroke-width="3"/>
+  <line x1="0" y1="630" x2="1200" y2="630" stroke="#7F56D9" stroke-width="3" opacity="0.35"/>
+
+  <text x="72" y="70" font-family="Golos Text, Arial, sans-serif" font-size="30" font-weight="800" fill="#FFFFFF">SuperSend</text>
+  <rect x="72" y="118" width="118" height="28" rx="14" fill="#7F56D9" fill-opacity="0.2" stroke="#7F56D9" stroke-opacity="0.5"/>
+  <text x="131" y="137" font-family="Golos Text, Arial, sans-serif" font-size="12" font-weight="600" fill="#C4B5FD" text-anchor="middle" letter-spacing="1">REVOPS</text>
+
+  <text x="72" y="276" font-family="Golos Text, Arial, sans-serif" font-size="64" font-weight="800" fill="#FFFFFF" letter-spacing="-2">Cold Email Scale</text>
+  <text x="72" y="351" font-family="Golos Text, Arial, sans-serif" font-size="64" font-weight="800" fill="#FFFFFF" letter-spacing="-2">Checklist</text>
+  <line x1="72" y1="394" x2="344" y2="394" stroke="#7F56D9" stroke-width="2" opacity="0.7"/>
+  <text x="72" y="438" font-family="Golos Text, Arial, sans-serif" font-size="21" fill="#C4B5FD">Infrastructure, replies, CRM, suppressions,</text>
+  <text x="72" y="468" font-family="Golos Text, Arial, sans-serif" font-size="21" fill="#C4B5FD">API workflows, and reporting in one operating model.</text>
+  <text x="72" y="596" font-family="Golos Text, Arial, sans-serif" font-size="14" font-weight="500" fill="#6D4FA0">supersend.io</text>
+
+  <g transform="translate(640 116)">
+    <rect x="0" y="0" width="450" height="400" rx="30" fill="url(#card_revops_checklist)" stroke="#8B5CF6" stroke-opacity="0.45"/>
+    <rect x="44" y="58" width="214" height="276" rx="22" fill="#1E0A50" fill-opacity="0.8" stroke="#C4B5FD" stroke-opacity="0.5"/>
+    <text x="151" y="96" font-family="Golos Text, Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF" text-anchor="middle">Ops Checklist</text>
+
+    <g font-family="Golos Text, Arial, sans-serif" font-size="15" fill="#C4B5FD">
+      <path d="M72 130l10 10l19 -24" fill="none" stroke="#C4B5FD" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="116" y="137">sender capacity</text>
+      <path d="M72 178l10 10l19 -24" fill="none" stroke="#C4B5FD" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="116" y="185">placement signals</text>
+      <path d="M72 226l10 10l19 -24" fill="none" stroke="#C4B5FD" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="116" y="233">reply routing</text>
+      <path d="M72 274l10 10l19 -24" fill="none" stroke="#C4B5FD" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="116" y="281">CRM handoff</text>
+    </g>
+
+    <g>
+      <rect x="300" y="92" width="94" height="44" rx="14" fill="#7F56D9" fill-opacity="0.45" stroke="#C4B5FD" stroke-opacity="0.5"/>
+      <text x="347" y="120" font-family="Golos Text, Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">CRM</text>
+      <rect x="300" y="178" width="94" height="44" rx="14" fill="#7F56D9" fill-opacity="0.45" stroke="#C4B5FD" stroke-opacity="0.5"/>
+      <text x="347" y="206" font-family="Golos Text, Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">API</text>
+      <rect x="300" y="264" width="94" height="44" rx="14" fill="#7F56D9" fill-opacity="0.45" stroke="#C4B5FD" stroke-opacity="0.5"/>
+      <text x="347" y="292" font-family="Golos Text, Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">Reports</text>
+      <path d="M258 196h42M347 136v42M347 222v42" stroke="#C4B5FD" stroke-opacity="0.55" stroke-width="3" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>

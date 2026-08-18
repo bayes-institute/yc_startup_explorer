@@ -1,0 +1,58 @@
+slug: kestrel-ai
+name: Kestrel AI
+website: https://usekestrel.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://usekestrel.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://usekestrel.ai/blog/internal-developer-platform
+    route: /blog/internal-developer-platform
+    file: blog/internal-developer-platform.md
+    status: success
+    images_saved: 0
+  - url: https://docs.usekestrel.ai/workflows/setup-integrations
+    route: /workflows/setup-integrations
+    file: workflows/setup-integrations.md
+    status: success
+    images_saved: 0
+  - url: https://docs.usekestrel.ai/enterprise/security
+    route: /enterprise/security
+    file: enterprise/security.md
+    status: success
+    images_saved: 0
+  - url: https://platform.usekestrel.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://docs.usekestrel.ai/workflows/custom-integrations
+    route: /workflows/custom-integrations
+    file: workflows/custom-integrations.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://usekestrel.ai/bg-mountain.png
+    file: 01_bg-mountain.png
+  - url: https://usekestrel.ai/launch-hero-poster.jpg
+    file: 02_launch-hero-poster.jpg
+  - url: https://usekestrel.ai/avatar-alex-kim.png
+    file: 03_avatar-alex-kim.png
+  - url: https://usekestrel.ai/logo-cropped.svg
+    file: 04_logo-cropped.svg
+  - url: https://usekestrel.ai/logo-cropped.svg
+    file: 05_logo-cropped.svg
+  - url: https://usekestrel.ai/logo-cropped.svg
+    file: 06_logo-cropped.svg
+  - url: https://usekestrel.ai/logo-cropped.svg
+    file: 07_logo-cropped.svg
+  - url: https://usekestrel.ai/logo-cropped.svg
+    file: 08_logo-cropped.svg

@@ -1,0 +1,58 @@
+slug: observant-ai
+name: Observant AI
+website: https://www.observantai.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.observantai.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 7
+  - url: https://www.observantai.com/about-us
+    route: /about-us
+    file: about-us.md
+    status: success
+    images_saved: 1
+  - url: https://www.observantai.com/request-demo
+    route: /request-demo
+    file: request-demo.md
+    status: success
+    images_saved: 0
+  - url: https://www.observantai.com/driver-alerting
+    route: /driver-alerting
+    file: driver-alerting.md
+    status: success
+    images_saved: 0
+  - url: https://www.observantai.com/intercom
+    route: /intercom
+    file: intercom.md
+    status: success
+    images_saved: 0
+  - url: https://www.observantai.com/fleet-operations
+    route: /fleet-operations
+    file: fleet-operations.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/6503e8a73282a9a2dfa90948/652e80d9544dc49b397dfbfd_logo.svg
+    file: 01_652e80d9544dc49b397dfbfd_logo.svg
+  - url: https://cdn.prod.website-files.com/6503e8a73282a9a2dfa90948/652e822b78a1a7db80520433_linkedin1.svg
+    file: 02_652e822b78a1a7db80520433_linkedin1.svg
+  - url: https://cdn.prod.website-files.com/6503e8a73282a9a2dfa90948/652e612661d52dfa0be55304_mkz_941.jpg
+    file: 03_652e612661d52dfa0be55304_mkz_941.jpg
+  - url: https://cdn.prod.website-files.com/6503e8a73282a9a2dfa90948/6503e8a73282a9a2dfa90ad0_small%20portarit%2012.png
+    file: 05_6503e8a73282a9a2dfa90ad0_small_20por.png
+  - url: https://cdn.prod.website-files.com/6503e8a73282a9a2dfa90948/6503e8a73282a9a2dfa90ad0_small%20portarit%2012.png
+    file: 06_6503e8a73282a9a2dfa90ad0_small_20por.png
+  - url: https://cdn.prod.website-files.com/6503e8a73282a9a2dfa90948/651245aa377b2ace52e8c90d_logo_cruise.png
+    file: 07_651245aa377b2ace52e8c90d_logo_cruise.png
+  - url: https://cdn.prod.website-files.com/6503e8a73282a9a2dfa90948/652e76e2abee3e6c03bc2683_logo_audi.png
+    file: 08_652e76e2abee3e6c03bc2683_logo_audi.png
+  - url: https://cdn.prod.website-files.com/6503e8a73282a9a2dfa90948/652e80d9544dc49b397dfbfd_logo.svg
+    file: 08_652e80d9544dc49b397dfbfd_logo.svg

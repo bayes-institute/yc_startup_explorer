@@ -1,0 +1,42 @@
+slug: paragon
+name: Paragon
+website: http://useparagon.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: http://useparagon.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.useparagon.com/use-case/library
+    route: /use-case/library
+    file: use-case/library.md
+    status: success
+    images_saved: 0
+  - url: https://www.useparagon.com/use-case/data-ingestion
+    route: /use-case/data-ingestion
+    file: use-case/data-ingestion.md
+    status: success
+    images_saved: 0
+  - url: https://www.useparagon.com/use-case/bi-directional-sync
+    route: /use-case/bi-directional-sync
+    file: use-case/bi-directional-sync.md
+    status: success
+    images_saved: 0
+  - url: https://www.useparagon.com/use-case/automations-and-actions
+    route: /use-case/automations-and-actions
+    file: use-case/automations-and-actions.md
+    status: success
+    images_saved: 0
+  - url: https://www.useparagon.com/product-tour-landing
+    route: /product-tour-landing
+    file: product-tour-landing.md
+    status: success
+    images_saved: 0
+images: []

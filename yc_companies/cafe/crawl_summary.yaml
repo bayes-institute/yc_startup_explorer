@@ -1,0 +1,58 @@
+slug: cafe
+name: Café
+website: https://at.cafe
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://at.cafe
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://at.cafe/features/integrations#security-and-compliance
+    route: /features/integrations
+    file: features/integrations.md
+    status: success
+    images_saved: 0
+  - url: https://at.cafe/use-cases/increase-productivity
+    route: /use-cases/increase-productivity
+    file: use-cases/increase-productivity.md
+    status: success
+    images_saved: 0
+  - url: https://at.cafe/use-cases/build-social-cohesion
+    route: /use-cases/build-social-cohesion
+    file: use-cases/build-social-cohesion.md
+    status: success
+    images_saved: 0
+  - url: https://at.cafe/use-cases/boost-cross-collaboration
+    route: /use-cases/boost-cross-collaboration
+    file: use-cases/boost-cross-collaboration.md
+    status: success
+    images_saved: 0
+  - url: https://at.cafe/use-cases/retain-talent
+    route: /use-cases/retain-talent
+    file: use-cases/retain-talent.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/617a48750fc14d1f55cfef76/64c1404ca6aa863303f0898a_2.svg
+    file: 01_64c1404ca6aa863303f0898a_2.svg
+  - url: https://cdn.prod.website-files.com/617a48750fc14d1f55cfef76/636009be3a7b2ab956fbb31c_1%20-%20backgroud.webp
+    file: 02_636009be3a7b2ab956fbb31c_1_20-_20bac.webp
+  - url: https://cdn.prod.website-files.com/617a48750fc14d1f55cfef76/636009ee49028339d3390840_2%20-%20backgroud.webp
+    file: 03_636009ee49028339d3390840_2_20-_20bac.webp
+  - url: https://cdn.prod.website-files.com/617a48750fc14d1f55cfef76/66339f6cc5b5a141f5658b62_landing1%3A2.png
+    file: 04_66339f6cc5b5a141f5658b62_landing1_3A.png
+  - url: https://cdn.prod.website-files.com/617a48750fc14d1f55cfef76/63600958b9248cc865afc542_1.webp
+    file: 05_63600958b9248cc865afc542_1.webp
+  - url: https://cdn.prod.website-files.com/617a37a60fc14dbdd8cf9590/635f9e03ced5a04837e7065f_0%20-%20highlight.webp
+    file: 06_635f9e03ced5a04837e7065f_0_20-_20hig.webp
+  - url: https://cdn.prod.website-files.com/617a37a60fc14dbdd8cf9590/636035a20463617ff7b732ce_0%20-%20backgroud.webp
+    file: 07_636035a20463617ff7b732ce_0_20-_20bac.webp
+  - url: https://cdn.prod.website-files.com/617a48750fc14d1f55cfef76/6356c62e36525668bdce4afa_2%20-%20highlight.png
+    file: 08_6356c62e36525668bdce4afa_2_20-_20hig.png

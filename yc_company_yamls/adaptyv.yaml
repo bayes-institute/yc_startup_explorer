@@ -1,0 +1,58 @@
+slug: adaptyv
+name: Adaptyv
+url: https://www.ycombinator.com/companies/adaptyv
+tagline: We're building fully automated labs for protein engineering
+description: "Proteins are the most advanced nanotechnology we know of. At Adaptyv, we’re building a fully automated protein foundry to allow you to synthesize and test any protein you design.\r\n"
+batch: S21
+batch_name: Summer 2021
+status: Active
+year_founded: 2021
+team_size: 25
+location: Lausanne, Switzerland
+city: Lausanne
+country: CH
+industries:
+  - AI-powered Drug Discovery
+  - Synthetic Biology
+market_industries:
+  primary: Healthcare
+  secondary: null
+  segment:
+    l1: Life Sciences & Biotechnology
+    l2: Drug Discovery Platforms & Tools
+    l3: Lab Automation & Biomanufacturing
+    confidence: 0.9
+    adjacent: Life Sciences & Biotechnology > Drug Discovery Platforms & Tools > Proteomics, Synthetic Biology & Platform Reagents
+    rationale: Adaptyv builds fully automated protein foundries for synthesizing and testing protein designs; the taxonomy explicitly includes it in Lab Automation & Biomanufacturing. A secondary home in Proteomics & Platform Reagents reflects the protein engineering platform angle.
+tags: null
+links:
+  website: https://www.adaptyvbio.com/
+  linkedin: https://www.linkedin.com/company/adaptyvbio
+  twitter: https://twitter.com/adaptyvbio
+  facebook: null
+  crunchbase: null
+  github: https://github.com/adaptyvbio/
+founders:
+  - name: Julian Englert
+    role: Founder
+    bio: Protein Data Dealer @ Adaptyv
+    twitter: https://twitter.com/julian_englert
+    linkedin: https://linkedin.com/in/julian-englert
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/e8a4f1282dad7b914fbef6234e143280ce89781b.jpg
+  - name: Daniel Nakhaee-Zadeh Gutierrez
+    role: Founder
+    bio: I am passionate about engineering biology to positively impact society and the environment. I have been lucky enough to develop my experience over the years in the fields of immunoengineering, synthetic biology and computational biology in some of the best universities in the world (Harvard, University of Leeds, KAIST, EPFL). Now in charge of Operations at Adaptyv.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/danielnzg
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/74b1adbc6255ddc1a8372ae9f2961dae53e2144f.jpg
+news:
+  - title: Democratising The Science Of Protein Design With Adaptyv Bio
+    url: https://www.forbes.com/sites/davidprosser/2023/04/13/democratising-the-science-of-protein-design-with-adaptyv-bio/
+    date: Apr 13, 2023
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 24505
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/eab524ee6260ddc6c4e8438dbfde1921ccf736f5.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

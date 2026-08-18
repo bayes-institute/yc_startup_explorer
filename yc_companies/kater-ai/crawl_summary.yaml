@@ -1,0 +1,38 @@
+slug: kater-ai
+name: kater.ai
+website: https://www.kater.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 2
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.kater.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.kater.ai/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/66d8248aa9f88b0e385d331b/66d83cb263d6d8ff81382900_hero-arrow.webp
+    file: 01_66d83cb263d6d8ff81382900_hero-arrow.webp
+  - url: https://cdn.prod.website-files.com/66d8248aa9f88b0e385d331b/66f7e99b3967969f8cbadbe1_bubble-1.webp
+    file: 02_66f7e99b3967969f8cbadbe1_bubble-1.webp
+  - url: https://cdn.prod.website-files.com/66d8248aa9f88b0e385d331b/670da8659c8edafe859fc869_graph.webp
+    file: 03_670da8659c8edafe859fc869_graph.webp
+  - url: https://cdn.prod.website-files.com/66d8248aa9f88b0e385d331b/66f81c80daad5c56e62d6818_eclipse-4.svg
+    file: 04_66f81c80daad5c56e62d6818_eclipse-4.svg
+  - url: https://cdn.prod.website-files.com/66d8248aa9f88b0e385d331b/670da8ce4cb8f05b1584f06c_Playbook%20(1).webp
+    file: 05_670da8ce4cb8f05b1584f06c_Playbook_20.webp
+  - url: https://cdn.prod.website-files.com/66d8248aa9f88b0e385d331b/66e82ee94d4abc545a9e04c9_mesh-extension.svg
+    file: 06_66e82ee94d4abc545a9e04c9_mesh-extens.svg
+  - url: https://cdn.prod.website-files.com/66d8248aa9f88b0e385d331b/66f81c8121f12be128455d92_eclipse-5.svg
+    file: 07_66f81c8121f12be128455d92_eclipse-5.svg
+  - url: https://cdn.prod.website-files.com/66d8248aa9f88b0e385d331b/66f81c8001ff42e8f4204bad_eclipse-6.svg
+    file: 08_66f81c8001ff42e8f4204bad_eclipse-6.svg

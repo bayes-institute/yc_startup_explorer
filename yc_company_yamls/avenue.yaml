@@ -1,0 +1,61 @@
+slug: avenue
+name: Avenue
+url: https://www.ycombinator.com/companies/avenue
+tagline: Observability platform for operations teams
+description: "Avenue is a simple way for business teams to set up alerts from their database or data warehouse. Think Datadog / PagerDuty for operations teams.\r\n\r\nOperations teams create set-and-forget alerts on all their data, so they can be more proactive with their time (and monitor on more nuanced triggers than just what fits on their dashboard page).\r\n\r\nAvenue can improve response times to critical problems from several days to real-time by alerting directly on the data sources that customers already use."
+batch: W21
+batch_name: Winter 2021
+status: Acquired
+year_founded: 2020
+team_size: 8
+location: New York City, NY
+city: New York City
+country: US
+industries:
+  - Developer Tools
+  - SaaS
+  - Data Engineering
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Data Analytics & Intelligence Software
+    l2: Business Intelligence & Self-Service Analytics
+    confidence: 0.72
+    adjacent: Developer Platform & Infrastructure > Observability, Reliability & DevOps Operations
+    rationale: Avenue lets business/operations teams set up set-and-forget data alerts from databases and warehouses, described as 'Datadog/PagerDuty for operations teams' — primarily a data alerting and monitoring tool for business users.
+tags: null
+links:
+  website: https://avenue.app/
+  linkedin: https://www.linkedin.com/company/useavenue
+  twitter: https://twitter.com/useavenue
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Justin Bleuel
+    role: Co-Founder & CEO
+    bio: people-first
+    twitter: https://twitter.com/JustinBleuel
+    linkedin: https://www.linkedin.com/in/justin-bleuel-6a403431/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/b6892d79b519bddb893f9ad30da55b0de0ddec4e.jpg
+  - name: Jeff Barg
+    role: Founder
+    bio: |-
+      Co-founder & CTO of Avenue, an observability platform for operations teams. We let ops teams connect their data sources, define alerts, and respond proactively to important events. We are currently hiring software engineers to build the future of ops tooling.
+
+      Previously, I was a software engineer at Amazon working on the Alexa AI team. Along with my co-founder Justin, I also built and marketed several iOS apps when we were in high school, amassing 300k+ downloads.
+    twitter: https://twitter.com/jeffbarg/
+    linkedin: https://www.linkedin.com/in/jeffreybarg/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9cdac7cf0892d7c7c7edbbda6eb0be7f29a9aaef.jpg
+news:
+  - title: Operations observability platform Avenue launches with $4M – TechCrunch
+    url: https://techcrunch.com/2021/09/24/operations-observability-platform-avenue-launches-with-4m/amp/#click=https://t.co/mxHnZfqC6t
+    date: Sep 24, 2021
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 22771
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/e5f67e2ce27f5eb8afbeff838eb65ceab7f77903.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

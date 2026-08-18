@@ -1,0 +1,58 @@
+slug: luca-iq
+name: Luca IQ
+website: https://lucaiq.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://lucaiq.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://lucaiq.com/demo
+    route: /demo
+    file: demo.md
+    status: success
+    images_saved: 0
+  - url: https://lucaiq.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://lucaiq.com/developers
+    route: /developers
+    file: developers.md
+    status: success
+    images_saved: 0
+  - url: https://lucaiq.com/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://lucaiq.com/newsroom
+    route: /newsroom
+    file: newsroom.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://lucaiq.com/_astro/dev-teaser-bg.Chkw5Mkg_1eqnGE.webp
+    file: 01_dev-teaser-bg_Chkw5Mkg_1eqnGE.webp
+  - url: https://lucaiq.com/_astro/hiw-step-03.DPCQivRl_Z2x25EV.webp
+    file: 02_hiw-step-03_DPCQivRl_Z2x25EV.webp
+  - url: https://lucaiq.com/_astro/hiw-step-02.BsS795k4_Z14BC36.webp
+    file: 03_hiw-step-02_BsS795k4_Z14BC36.webp
+  - url: https://lucaiq.com/_astro/hiw-step-04.CaxVRulO_tWAcK.webp
+    file: 04_hiw-step-04_CaxVRulO_tWAcK.webp
+  - url: https://lucaiq.com/_astro/cta-bg.CfZmCuYH_1vRNqc.webp
+    file: 05_cta-bg_CfZmCuYH_1vRNqc.webp
+  - url: https://lucaiq.com/_astro/story-bg.BWc4grYa_1EEIUk.webp
+    file: 06_story-bg_BWc4grYa_1EEIUk.webp
+  - url: https://lucaiq.com/_astro/hiw-step-01.D6C_9p3U_ZHJAbc.webp
+    file: 07_hiw-step-01_D6C_9p3U_ZHJAbc.webp
+  - url: https://lucaiq.com/_astro/angelo-full.CiFEGisx_KYXCo.webp
+    file: 08_angelo-full_CiFEGisx_KYXCo.webp

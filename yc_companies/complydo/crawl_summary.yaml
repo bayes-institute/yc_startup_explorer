@@ -1,0 +1,59 @@
+slug: complydo
+name: ComplyDo
+website: https://www.complydo.io/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.complydo.io/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.complydo.io/product-compliance
+    route: /product-compliance
+    file: product-compliance.md
+    status: success
+    images_saved: 0
+  - url: https://www.complydo.io/about-us
+    route: /about-us
+    file: about-us.md
+    status: success
+    images_saved: 0
+  - url: https://www.complydo.io/security
+    route: /security
+    file: security.md
+    status: success
+    images_saved: 0
+  - url: https://www.complydo.io/book-a-demo
+    route: /book-a-demo
+    file: book-a-demo.md
+    status: success
+    images_saved: 0
+  - url: https://platform.complydo.io/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://cdn.prod.website-files.com/69f24810e38c6cb2a4865758/69f518935a33d792c4dd237a_Y_Combinator_logo.svg%20(1).png
+    file: 01_69f518935a33d792c4dd237a_Y_Combinato.png
+  - url: https://cdn.prod.website-files.com/69f24810e38c6cb2a4865758/6a00d3879b0432ccff6f7323_FIASP.svg
+    file: 02_6a00d3879b0432ccff6f7323_FIASP.svg
+  - url: https://cdn.prod.website-files.com/69f24810e38c6cb2a4865758/6a00d3872ec572ea9cd25c22_Festool.svg
+    file: 03_6a00d3872ec572ea9cd25c22_Festool.svg
+  - url: https://cdn.prod.website-files.com/69f24810e38c6cb2a4865758/69f4d314425ed1aee338a099_Adesso.svg
+    file: 04_69f4d314425ed1aee338a099_Adesso.svg
+  - url: https://cdn.prod.website-files.com/69f24810e38c6cb2a4865758/6a0f403d532f62fed2de148d_Blueheads.svg
+    file: 05_6a0f403d532f62fed2de148d_Blueheads.svg
+  - url: https://cdn.prod.website-files.com/69f24810e38c6cb2a4865758/69f4d3145ecd0a00dc577fab_Porsche%20Digital.svg
+    file: 06_69f4d3145ecd0a00dc577fab_Porsche_20D.svg
+  - url: https://cdn.prod.website-files.com/69f24810e38c6cb2a4865758/69f4d42a84e34e1b16153ad6_DORA.svg
+    file: 07_69f4d42a84e34e1b16153ad6_DORA.svg
+  - url: https://cdn.prod.website-files.com/69f24810e38c6cb2a4865758/69f4d42b53041391e162bb81_ISO27001.svg
+    file: 08_69f4d42b53041391e162bb81_ISO27001.svg

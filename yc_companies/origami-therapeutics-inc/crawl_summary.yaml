@@ -1,0 +1,58 @@
+slug: origami-therapeutics-inc
+name: Origami Therapeutics, Inc.
+website: http://origamitherapeutics.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://origamitherapeutics.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://origamitherapeutics.com/about-origami/
+    route: /about-origami/
+    file: about-origami.md
+    status: success
+    images_saved: 7
+  - url: https://origamitherapeutics.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://origamitherapeutics.com/protein-degradation/
+    route: /protein-degradation/
+    file: protein-degradation.md
+    status: success
+    images_saved: 0
+  - url: https://origamitherapeutics.com/our-technology/
+    route: /our-technology/
+    file: our-technology.md
+    status: success
+    images_saved: 0
+  - url: https://origamitherapeutics.com/oricision/
+    route: /oricision/
+    file: oricision.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://origamitherapeutics.com/wp-content/uploads/2021/08/brainicon.png
+    file: 01_brainicon.png
+  - url: https://origamitherapeutics.com/wp-content/uploads/2021/08/beth_Hoffman.jpg
+    file: 02_beth_Hoffman.jpg
+  - url: https://origamitherapeutics.com/wp-content/uploads/2021/08/Leslie_Schulze.jpg
+    file: 03_Leslie_Schulze.jpg
+  - url: https://origamitherapeutics.com/wp-content/uploads/2021/08/Lucia-Mokres.jpg
+    file: 04_Lucia-Mokres.jpg
+  - url: https://origamitherapeutics.com/wp-content/uploads/2021/08/steve-Finkbeiner.jpg
+    file: 05_steve-Finkbeiner.jpg
+  - url: https://origamitherapeutics.com/wp-content/uploads/2021/08/chris.jpg
+    file: 06_chris.jpg
+  - url: https://origamitherapeutics.com/wp-content/uploads/2021/08/Kalpana.jpg
+    file: 07_Kalpana.jpg
+  - url: https://origamitherapeutics.com/wp-content/uploads/2021/08/Martin.jpg
+    file: 08_Martin.jpg

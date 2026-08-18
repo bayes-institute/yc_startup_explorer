@@ -1,0 +1,32 @@
+slug: quantstruct
+name: Quantstruct
+website: https://quantstruct.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 3
+pages_failed: 1
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://quantstruct.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://quantstruct.com/app
+    route: /app
+    file: app.md
+    status: success
+    images_saved: 0
+  - url: https://quantstruct.com/backup
+    status: failed
+    error: |-
+      page.evaluate: TypeError: Cannot read properties of undefined (reading 'trim')
+          at eval (eval at 
+  - url: https://quantstruct.com/app/api
+    route: /app/api
+    file: app/api.md
+    status: success
+    images_saved: 0
+images: []

@@ -1,0 +1,58 @@
+slug: args
+name: args
+website: https://args.io/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://args.io/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://args.io/faq
+    route: /faq
+    file: faq.md
+    status: success
+    images_saved: 1
+  - url: https://args.io/weeks
+    route: /weeks
+    file: weeks.md
+    status: success
+    images_saved: 1
+  - url: https://args.io/designs
+    route: /designs
+    file: designs.md
+    status: success
+    images_saved: 1
+  - url: https://args.io/designs/how-gitdot-backend-evolved
+    route: /designs/how-gitdot-backend-evolved
+    file: designs/how-gitdot-backend-evolved.md
+    status: success
+    images_saved: 4
+  - url: https://args.io/releases
+    route: /releases
+    file: releases.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://args.io/gitdot-long-black.svg?dpl=dpl_8j4V8M2p57JWUDsxCwXb4jdA12so
+    file: 01_gitdot-long-black.svg
+  - url: https://args.io/gitdot-long-black.svg?dpl=dpl_8j4V8M2p57JWUDsxCwXb4jdA12so
+    file: 02_gitdot-long-black.svg
+  - url: https://args.io/gitdot-long-black.svg?dpl=dpl_8j4V8M2p57JWUDsxCwXb4jdA12so
+    file: 03_gitdot-long-black.svg
+  - url: https://args.io/gitdot-long-black.svg?dpl=dpl_8j4V8M2p57JWUDsxCwXb4jdA12so
+    file: 04_gitdot-long-black.svg
+  - url: https://args.io/blog/how-gitdot-backend-evolved-5.png
+    file: 05_how-gitdot-backend-evolved-5.png
+  - url: https://args.io/blog/how-gitdot-backend-evolved-4.png
+    file: 06_how-gitdot-backend-evolved-4.png
+  - url: https://args.io/blog/how-gitdot-backend-evolved-3.png
+    file: 07_how-gitdot-backend-evolved-3.png
+  - url: https://args.io/blog/how-gitdot-backend-evolved-2.png
+    file: 08_how-gitdot-backend-evolved-2.png

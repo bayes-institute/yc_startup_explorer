@@ -1,0 +1,62 @@
+slug: reactwise
+name: ReactWise
+url: https://www.ycombinator.com/companies/reactwise
+tagline: AI Co-Pilot for Chemical Process Optimization
+description: "Our Mission: \r\nWe aim to accelerate and automate chemical process development by equipping wet-lab chemists with the power of data-driven optimization and robotic execution of experiments.\r\n\r\n\r\nThe Problem: \r\nThe discovery of novel pharmaceuticals is one of our most important weapons in fighting disease. However, the drug development pipeline is often held up for many months during the design of chemical processes to manufacture these drugs at scale, delaying FDA trials and lengthening the time until drug launch. Designing chemical processes involves the identification of suitable parameters such as catalyst/temperature/solvent. Currently process development is often done via tedious trial-and-error experimentation (slow) or exhaustive screening (expensive and wasteful).\r\n\r\n\r\nOur Approach: \r\nIn our research, we have developed algorithms for chemical process optimization, which leverage transfer learning and Bayesian optimization. We validated the algorithms in the wet lab, showing an up to 95% reduction in required experiments and cost compared to exhaustive screening. We have made our approaches accessible to chemists through our user-friendly no-code software platform and to automated laboratory equipment with our API."
+batch: S24
+batch_name: Summer 2024
+status: Active
+year_founded: 2024
+team_size: 2
+location: London, United Kingdom
+city: London
+country: GB
+industries: null
+market_industries:
+  primary: AI
+  secondary: Manufacturing
+  segment:
+    l1: Vertical Intelligence
+    l2: Industrial & Natural World
+    l3: Materials & Scientific Engineering
+    confidence: 0.78
+    adjacent: Vertical Intelligence > Life Sciences > Labs, Trials & Biomanufacturing
+    rationale: ReactWise is an AI co-pilot for chemical process optimization that equips wet-lab chemists with tools to accelerate and automate chemical process development — chemistry and chemical engineering is Materials & Scientific Engineering, though the wet-lab context creates adjacency with life sciences labs.
+tags: null
+links:
+  website: https://www.reactwise.com/
+  linkedin: https://www.linkedin.com/company/reactwise
+  twitter: null
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Alexander Pomberger
+    role: Founder
+    bio: Alexander holds a PhD in chemical engineering, and has been working at the intersection of machine learning, chemistry and lab automation for the past 5 years. In his research, Alexander developed optimization algorithms to aid in designing manufacturing processes for novel pharmaceuticals. Alexander launched ReactWise to democratize access to AI in pharma & biotech with no-code software.
+    twitter: null
+    linkedin: https://linkedin.com/in/apomberger
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d21a6618db17a36ad9024344a3d2e52801c54a70.jpg
+  - name: Daniel Wigh
+    role: Founder
+    bio: Daniel holds a PhD in chemical engineering, and has been working at the intersection of machine learning and chemistry for the past 5 years. In his research, Daniel developed optimization algorithms to aid in designing manufacturing processes for novel pharmaceuticals. Daniel launched ReactWise to democratize access to AI in pharma & biotech with no-code software.
+    twitter: null
+    linkedin: https://linkedin.com/in/daniel-wigh
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a7d086cceac5cc6bc3cb990ffb9f2a6d3900ed4f.jpg
+news:
+  - title: YC-backed ReactWise is applying AI to speed up drug manufacturing | TechCrunch
+    url: https://techcrunch.com/2025/03/17/yc-backed-reactwise-is-applying-ai-to-speed-up-drug-manufacturing/
+    date: Mar 17, 2025
+  - title: ReactWise Raises $3.4M to Transform Big Pharma with AI and Self-driving Labs
+    url: https://www.reactwise.com/news/reactwise-raises-3-4m-to-transform-big-pharma-with-ai-and-self-driving-labs
+    date: Mar 17, 2025
+launches:
+  - title: ReactWise - AI co-pilot for wet lab chemistry
+    url: https://www.ycombinator.com/launches/L7A-reactwise-ai-co-pilot-for-wet-lab-chemistry
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 29732
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/426a30b70fda99424c435ff497b3865e72ad8b18.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

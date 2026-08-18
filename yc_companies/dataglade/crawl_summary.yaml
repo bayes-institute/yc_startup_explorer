@@ -1,0 +1,38 @@
+slug: dataglade
+name: Dataglade
+website: https://dataglade.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 5
+images_downloaded: 1
+skipped: null
+error: null
+pages:
+  - url: https://dataglade.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://app.dataglade.com/assets/AAPL
+    status: failed
+    error: "page.goto: Timeout 22000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://app.dataglade.com/asse"
+  - url: https://app.dataglade.com/live
+    status: failed
+    error: "page.goto: net::ERR_CONNECTION_TIMED_OUT at https://app.dataglade.com/live\nCall log:\n\e[2m  - navigat"
+  - url: https://app.dataglade.com/assets/AAPL/estimates
+    status: failed
+    error: |-
+      page.goto: net::ERR_CONNECTION_TIMED_OUT at https://app.dataglade.com/assets/AAPL/estimates
+      Call log
+  - url: https://app.dataglade.com/assets/AAPL/earnings
+    status: failed
+    error: |-
+      page.goto: net::ERR_CONNECTION_TIMED_OUT at https://app.dataglade.com/assets/AAPL/earnings
+      Call log:
+  - url: https://app.dataglade.com/ai
+    status: failed
+    error: "page.goto: net::ERR_CONNECTION_TIMED_OUT at https://app.dataglade.com/ai\nCall log:\n\e[2m  - navigatin"
+images:
+  - url: https://dataglade.com/images/logo/logoText.svg
+    file: 01_logoText.svg

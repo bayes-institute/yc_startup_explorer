@@ -1,0 +1,15 @@
+slug: scout-4
+name: Scout
+website: https://scoutforschools.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 0
+pages_failed: 1
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://scoutforschools.com/
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://scoutforschools.com/\","
+images: []

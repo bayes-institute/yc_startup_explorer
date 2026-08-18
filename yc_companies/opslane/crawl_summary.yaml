@@ -1,0 +1,42 @@
+slug: opslane
+name: Opslane
+website: https://opslane.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://opslane.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.opslane.com/#showcase
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.opslane.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://docs.opslane.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://docs.opslane.com/how-it-works
+    route: /how-it-works
+    file: how-it-works.md
+    status: success
+    images_saved: 0
+  - url: https://docs.opslane.com/integrations/github
+    route: /integrations/github
+    file: integrations/github.md
+    status: success
+    images_saved: 0
+images: []

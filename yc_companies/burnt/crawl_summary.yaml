@@ -1,0 +1,51 @@
+slug: burnt
+name: burnt
+website: https://getburnt.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 3
+skipped: null
+error: null
+pages:
+  - url: https://getburnt.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.getburnt.ai/product/sales-operations
+    route: /product/sales-operations
+    file: product/sales-operations.md
+    status: success
+    images_saved: 0
+  - url: https://www.getburnt.ai/product/procurement
+    route: /product/procurement
+    file: product/procurement.md
+    status: success
+    images_saved: 1
+  - url: https://www.getburnt.ai/product/credit-control
+    route: /product/credit-control
+    file: product/credit-control.md
+    status: success
+    images_saved: 2
+  - url: https://www.getburnt.ai/custom-solutions
+    route: /custom-solutions
+    file: custom-solutions.md
+    status: success
+    images_saved: 0
+  - url: https://www.getburnt.ai/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://cdn.prod.website-files.com/693acaccdd35e920fa3166f6/69554720d1f25eb9eca45eb4_1cfd2ccfb17b89108b09d4dce50bed3e_waitlist-form-bg.jpg
+    file: 01_69554720d1f25eb9eca45eb4_1cfd2ccfb17.jpg
+  - url: >-
+      https://cdn.prod.website-files.com/693acaccdd35e920fa3166f6/69554720d1f25eb9eca45eb4_1cfd2ccfb17b89108b09d4dce50bed3e_waitlist-form-bg.jpg
+    file: 02_69554720d1f25eb9eca45eb4_1cfd2ccfb17.jpg
+  - url: >-
+      https://cdn.prod.website-files.com/693acaccdd35e920fa3166f6/695547207d4a0e93da9d10f0_49d1cd901750e3600fbd162b994b991c_gradient-bg.jpg
+    file: 03_695547207d4a0e93da9d10f0_49d1cd90175.jpg

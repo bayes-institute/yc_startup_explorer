@@ -1,0 +1,28 @@
+slug: substrate
+name: Substrate
+website: https://www.substrate.cc/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 0
+images_downloaded: 5
+skipped: null
+error: null
+pages:
+  - url: https://www.substrate.cc/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 5
+images:
+  - url: https://cdn.prod.website-files.com/6943a12c7ff63aee4ba25b8b/6944589610adb84ab2e1c38a_logo.png
+    file: 01_6944589610adb84ab2e1c38a_logo.png
+  - url: https://cdn.prod.website-files.com/6943a12c7ff63aee4ba25b8b/69993550ad2eb0cdf0056bf5_heading_logo_horz.webp
+    file: 02_69993550ad2eb0cdf0056bf5_heading_log.webp
+  - url: >-
+      https://cdn.prod.website-files.com/6943a12c7ff63aee4ba25b8b/69af599ab767b98bc3505894_838681db13c5cbb95fc3dbec72c5b800_NG_Logo_1024x768.svg
+    file: 03_69af599ab767b98bc3505894_838681db13c.svg
+  - url: https://cdn.prod.website-files.com/6943a12c7ff63aee4ba25b8b/6999359a1e93a55a58795262_logo.webp
+    file: 04_6999359a1e93a55a58795262_logo.webp
+  - url: https://cdn.prod.website-files.com/6943a12c7ff63aee4ba25b8b/699935b6f11bef802efc8a4d_2178943.png
+    file: 05_699935b6f11bef802efc8a4d_2178943.png

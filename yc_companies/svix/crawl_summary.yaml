@@ -1,0 +1,33 @@
+slug: svix
+name: Svix
+website: https://www.svix.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.svix.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+images:
+  - url: https://www.svix.com/_next/static/media/resend-brand.3ynm53-3nzimt.svg?dpl=dpl_6kyJ7FryaZTBUv9gCFErvYrvrWn5
+    file: 01_resend-brand_3ynm53-3nzimt.svg
+  - url: https://www.svix.com/_next/static/media/resend-brand.3ynm53-3nzimt.svg?dpl=dpl_6kyJ7FryaZTBUv9gCFErvYrvrWn5
+    file: 02_resend-brand_3ynm53-3nzimt.svg
+  - url: https://www.svix.com/_next/static/media/replicate-brand.1zd9nakxkg1d-.svg?dpl=dpl_6kyJ7FryaZTBUv9gCFErvYrvrWn5
+    file: 03_replicate-brand_1zd9nakxkg1d-.svg
+  - url: https://www.svix.com/_next/static/media/replicate-brand.1zd9nakxkg1d-.svg?dpl=dpl_6kyJ7FryaZTBUv9gCFErvYrvrWn5
+    file: 04_replicate-brand_1zd9nakxkg1d-.svg
+  - url: https://www.svix.com/_next/static/media/replicate-brand.1zd9nakxkg1d-.svg?dpl=dpl_6kyJ7FryaZTBUv9gCFErvYrvrWn5
+    file: 05_replicate-brand_1zd9nakxkg1d-.svg
+  - url: https://www.svix.com/_next/static/media/replicate-brand.1zd9nakxkg1d-.svg?dpl=dpl_6kyJ7FryaZTBUv9gCFErvYrvrWn5
+    file: 06_replicate-brand_1zd9nakxkg1d-.svg
+  - url: https://www.svix.com/_next/static/media/reducto-brand.3l3kvf17095lc.svg?dpl=dpl_6kyJ7FryaZTBUv9gCFErvYrvrWn5
+    file: 07_reducto-brand_3l3kvf17095lc.svg
+  - url: https://www.svix.com/_next/static/media/guesty-brand.1i4h0ac311sy-.svg?dpl=dpl_6kyJ7FryaZTBUv9gCFErvYrvrWn5
+    file: 08_guesty-brand_1i4h0ac311sy-.svg

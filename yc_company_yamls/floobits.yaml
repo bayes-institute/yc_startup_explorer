@@ -1,0 +1,52 @@
+slug: floobits
+name: Floobits
+url: https://www.ycombinator.com/companies/floobits
+tagline: Real-time collaborative editing in the browser with support for…
+description: |-
+  Floobits lets you use native text editors to collaborate on code in real-time.
+
+  Floobits has 7,000 users signed up with eight hours a day on average per usage. The two co-founders Matt Kaniaris and Geoff Greer used to pair program together while at Rackspace, and after leaving, they realized that they wanted to build something that could help others do the same.
+
+  The service offers freemium pricing, where free accounts have up to five workspaces available. But to work privately, a paid account starting at $15 per month is required.
+batch: S13
+batch_name: Summer 2013
+status: Inactive
+year_founded: null
+team_size: 2
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Collaboration
+  - Remote
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: Build, Test & Developer Experience
+    confidence: 0.85
+    rationale: Floobits enables real-time collaborative code editing inside native text editors, sold to developer pairs or engineering teams that need live pair-programming over the network. It is a clear developer tooling product within the SDLC.
+tags: null
+links:
+  website: http://floobits.com
+  linkedin: null
+  twitter: null
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/floobits
+  github: null
+founders:
+  - name: Geoff Greer
+    role: Founder/CEO
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/geoffgreer
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/fab6b0d094c8df56cc9224402003a1d7acb743bd.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 535
+  small_logo_url: null
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

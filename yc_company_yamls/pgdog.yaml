@@ -1,0 +1,53 @@
+slug: pgdog
+name: PgDog
+url: https://www.ycombinator.com/companies/pgdog
+tagline: Scaling engine for PostgreSQL
+description: "PgDog is an application for sharding PostgreSQL. It understands SQL and can distribute queries automatically between databases. It's built for managed databases, like AWS RDS, and doesn't require any changes to application code or schema.\r\n\r\nIn addition to sharding, PgDog is a load balancer and pooler, so it can act as a replacement for PgBouncer, RDS Proxy, and other Postgres scaling products. It brings the simplicity and performance of HTTP load balancing to the database.\r\n\r\nBuilt from the experience of sharding Postgres at Instacart during peak growth in 2020, PgDog is the answer to the old question: does Postgres scale? It does now."
+batch: P25
+batch_name: Spring 2025
+status: Active
+year_founded: 2025
+team_size: 3
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Databases
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: Databases, Storage & Data Engineering Infrastructure
+    confidence: 0.93
+    rationale: PgDog is a PostgreSQL sharding engine, load balancer, and pooler that replaces PgBouncer and RDS Proxy — a pure database infrastructure product for backend engineering teams.
+tags: null
+links:
+  website: https://pgdog.dev
+  linkedin: https://www.linkedin.com/company/pgdog/
+  twitter: null
+  facebook: null
+  crunchbase: null
+  github: https://github.com/pgdogdev/pgdog
+founders:
+  - name: Lev Kokotov
+    role: Founder
+    bio: Second time technical founder, sharded Postgres at Instacart in 2020 during peak growth. Previously built PostgresML (AI + PostgreSQL = 🚀).
+    twitter: null
+    linkedin: https://linkedin.com/in/levkk
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/981db84827f7a8a66abe5b0836d254f245380246.jpg
+news: []
+launches:
+  - title: 'PgDog: Scaling PostgreSQL'
+    url: https://www.ycombinator.com/launches/NZE-pgdog-scaling-postgresql
+    date: null
+job_postings_count: 1
+meta:
+  company_id: 30448
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/e611bab66e36c7b14163abfaf0665e260a2ac3e2.png
+  primary_group_partner:
+    id: 678
+    full_name: Garry Tan
+    avatar_thumb_url: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/3e671fcf11664b0b9ec2a979cb97ce510f50b8e1.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAQC4NIECAG3CEPRIB%2F20260809%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20260809T071615Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjELf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJHMEUCIGtpCqn9WpmDzu9BJ8jEK%2FiY88Zyltfa%2Bay1McnC1nm1AiEAkEwJeoxsMUJ%2FnbInGREANdg%2Fsq0pckLGVGZwnEHwC3Mq7gMIgP%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgwwMDYyMDE4MTEwNzIiDKqEb1etZH5f%2Fw6whSrCA%2BAihWWOzwgUy0DDRaCeMAwFUIJ5J3PZ%2F2NTBhd2MNP5FvwLLCbjIZJQjuLAO7g%2B2KCySc9OLJJLLfFvZuHt2IdDdSEIvq3daY17jvmV4IVdP0P7zNWGIXntEd1L2cOqw66raY2btji%2FfLzDT9PgpZaKRvj8urR9fnB1zmZ3XqYBrHqgCh7TcEEYCmY5cPDsaFQP5vC0wtLlkRHmH5xhKsK%2Fu0KNn90VHRLTnfyIGzGjNcclD0Bpz%2F2Kj6lTG%2Bq%2BGG%2FVMopGwMM5RaZOk9p%2FH1tg28bDXF%2By5m3Yn0az%2FHOLRUmtP12Naq1oWvAP%2BcTko4k4ExHwgvK8E3xSeqBM2TNmmR0MBSxNHPzPNlAou08Suf4Y7toIwwyqYaOkp2LhCvweiTHeVg3BCeuR0sCdTfXrH0mrunuu0MTVL1CnQ2unG3ku9JT2uiPrODa%2FN%2BfEZ9bFFQddA%2F2AhceEhdAYTaY5s99mgIWuYDISXbUthXaCbV4O4fZXqEdVkI%2BD%2FfnQ8TifW%2BmPnh1%2B8fFGLW7LSYk4W69qZTcg0RVxzykJbnAHzl%2B%2B9fTcldCkiyZEuGt5uHguvGI1J%2F65EIufbhXcGqeiXDC1z%2BDTBjqlAefB18RhA%2FDCioyEBamT%2FHWUKh0O%2BXW6a2vJGESc0J2gY716k57wOxRiFTd%2FxoohFg%2FIakX3%2FTbgBAFy9j7Za5rVYZ6X%2FUFVqOyAjuPdez5D0wmjQPAJG4QdYiGxgE0FUtNbqHuqqd%2FkRFQsUUdw57KKgBM%2F7yaV8usyfK3loVvxEyMnlpmWi38ebOjYY%2F1%2FTnZg%2Bm%2B5BR0GudFeLIBCj1m19cR08Q%3D%3D&X-Amz-SignedHeaders=host&X-Amz-Signature=950fb70f5aef2ac41b500735711e261fc9766f39f8a67eba8615d4896de17829
+    url: https://www.ycombinator.com/people/garry-tan
+  scraped_at: '2026-08-09'

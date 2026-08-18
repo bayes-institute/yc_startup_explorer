@@ -1,0 +1,227 @@
+[
+  {
+    "slug": "wave",
+    "l1": "Banking & Accounts",
+    "l2": "Mobile Money & Agency Banking",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": "Payments & Money Movement > Merchant Acceptance & Payment Processing",
+    "rationale": "Wave is a mobile money app for Africa explicitly listed in the taxonomy examples for Mobile Money & Agency Banking. Its core product is enabling cash-in/cash-out financial services for the underbanked through mobile infrastructure."
+  },
+  {
+    "slug": "waza",
+    "l1": "Payments & Money Movement",
+    "l2": "Cross-Border Payments & Remittances",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": "Payments & Money Movement > Merchant Acceptance & Payment Processing",
+    "rationale": "Waza is a B2B cross-border payments platform for emerging markets, explicitly listed in the taxonomy examples for Cross-Border Payments & Remittances. Its primary function is moving money across currency and banking jurisdictions for businesses."
+  },
+  {
+    "slug": "weathercheck",
+    "l1": "Insurance",
+    "l2": "Insurtech Infrastructure & Claims",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Insurance > Consumer & Personal Lines Insurance",
+    "rationale": "WeatherCheck monitors properties for hail damage and provides this intelligence to insurance companies — a B2B data and infrastructure service that powers the insurance value chain without underwriting risk directly. The taxonomy white-spaces section cites WeatherCheck as a signal for climate and parametric insurance infrastructure."
+  },
+  {
+    "slug": "wefunder",
+    "l1": "Investing & Wealth Management",
+    "l2": "Alternative & Private Market Investing",
+    "l3": null,
+    "confidence": 0.93,
+    "adjacent": "Investing & Wealth Management > Retail Brokerage & Self-Directed Trading",
+    "rationale": "Wefunder is explicitly listed in the taxonomy examples for Alternative & Private Market Investing, providing retail investors access to pre-IPO startup equity through crowdfunding — a classic alternative, private-market investment platform."
+  },
+  {
+    "slug": "weltio",
+    "l1": "Investing & Wealth Management",
+    "l2": "Robo-Advisory & Managed Portfolios",
+    "l3": null,
+    "confidence": 0.76,
+    "adjacent": "Investing & Wealth Management > Retail Brokerage & Self-Directed Trading",
+    "rationale": "Weltio describes itself as a LatAm WealthTech with a robo-advisor and tailored portfolios giving users access to a USD brokerage account with local cash rails. The robo-advisor and managed-portfolio angle is the lead product, though the brokerage account component creates overlap with Retail Brokerage."
+  },
+  {
+    "slug": "wepay",
+    "l1": "Payments & Money Movement",
+    "l2": "Merchant Acceptance & Payment Processing",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "WePay is a payments platform for platform businesses, explicitly listed in the taxonomy examples for Merchant Acceptance & Payment Processing. It enables platform companies to accept and settle payments on behalf of their sellers."
+  },
+  {
+    "slug": "whirl",
+    "l1": "Payments & Money Movement",
+    "l2": "Merchant Acceptance & Payment Processing",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Whirl's biometric fingerprint payment terminal enables customers to pay at point of sale — a novel form of merchant payment acceptance. The product is fundamentally a checkout/POS solution within the merchant acceptance category."
+  },
+  {
+    "slug": "whiz",
+    "l1": "Banking & Accounts",
+    "l2": "Consumer Neobanks & Digital Banking",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Personal Finance & Tax > Personal Finance Management & Budgeting",
+    "rationale": "Whiz is an Indonesian savings and deposit product fully insured by Indonesia's Deposit Insurance Corporation (IDIC), with a promise that money earns more. This is fundamentally a digital banking/savings account product targeting Indonesian consumers."
+  },
+  {
+    "slug": "wibond",
+    "l1": "Lending & Credit",
+    "l2": "Consumer Lending & BNPL",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Wibond is 'Affirm for LATAM,' explicitly listed in the taxonomy examples for Consumer Lending & BNPL. Its core product is buy-now-pay-later and deferred-payment credit for Latin American consumers."
+  },
+  {
+    "slug": "winter",
+    "l1": "Crypto & Digital Assets",
+    "l2": "Web3 Financial Infrastructure & Security",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Payments & Money Movement > Merchant Acceptance & Payment Processing",
+    "rationale": "Winter enables credit card checkout for NFT purchases ('Stripe for NFT purchases'), providing payment infrastructure specifically for the crypto/NFT ecosystem. While payment-adjacent, the primary use case is enabling fiat-to-NFT transactions in a blockchain-native context, placing it in Web3 Financial Infrastructure."
+  },
+  {
+    "slug": "worldcover",
+    "l1": "Insurance",
+    "l2": "Consumer & Personal Lines Insurance",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Insurance > Insurtech Infrastructure & Claims",
+    "rationale": "WorldCover is explicitly listed in the taxonomy examples for Consumer & Personal Lines Insurance, providing crop insurance and parametric insurance products for farmers and individuals in emerging markets — a direct insurance distribution product."
+  },
+  {
+    "slug": "xendit",
+    "l1": "Payments & Money Movement",
+    "l2": "Merchant Acceptance & Payment Processing",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Xendit is explicitly listed in the taxonomy examples for Merchant Acceptance & Payment Processing, providing payment infrastructure (gateway, disbursements, cards) for Southeast Asian businesses — a Stripe-equivalent for the region."
+  },
+  {
+    "slug": "xfers",
+    "l1": "Payments & Money Movement",
+    "l2": "Merchant Acceptance & Payment Processing",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": "Payments & Money Movement > Cross-Border Payments & Remittances",
+    "rationale": "Xfers is a Singapore-based payment processing gateway enabling credit card processing and Internet banking transfers, aiming to unify banking networks across Southeast Asia. This is squarely merchant payment acceptance infrastructure."
+  },
+  {
+    "slug": "xpay",
+    "l1": "Payments & Money Movement",
+    "l2": "Merchant Acceptance & Payment Processing",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": "Business Finance & Treasury > Accounts Payable & Receivable Automation",
+    "rationale": "xPay handles international billing operations, sales tax compliance, and payment acceptance for SaaS businesses with overseas customers. While the billing and tax compliance components push toward Business Finance, the core value proposition is abstracting payment acceptance and compliance for international SaaS revenue — Merchant Acceptance is the better home."
+  },
+  {
+    "slug": "ybanq",
+    "l1": "Business Finance & Treasury",
+    "l2": "Accounts Payable & Receivable Automation",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": "Payments & Money Movement > Merchant Acceptance & Payment Processing",
+    "rationale": "yBANQ is explicitly listed in the taxonomy examples for Accounts Payable & Receivable Automation, building a Bill.com for India to simplify collections and AR/AP workflows for Indian businesses."
+  },
+  {
+    "slug": "yearend",
+    "l1": "Personal Finance & Tax",
+    "l2": "Tax Filing & Compliance",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Payroll, Benefits & Equity > Equity & Compensation Management",
+    "rationale": "yearend helps individuals optimize their equity compensation and taxes in real-time, falling squarely in Personal Finance > Tax Filing & Compliance. The equity angle creates overlap with Payroll/Equity, but the consumer-facing tax optimization is the primary use case."
+  },
+  {
+    "slug": "yenmo",
+    "l1": "Lending & Credit",
+    "l2": "Consumer Lending & BNPL",
+    "l3": null,
+    "confidence": 0.87,
+    "adjacent": "Lending & Credit > Real Estate & Mortgage Finance",
+    "rationale": "Yenmo offers secured consumer lending in India, where consumers borrow against assets. While 'secured' creates a slight connection to Real Estate & Mortgage Finance, the primary product is consumer credit in India, best classified as Consumer Lending."
+  },
+  {
+    "slug": "yotta",
+    "l1": "Banking & Accounts",
+    "l2": "Niche & Demographic-Specific Banking",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Banking & Accounts > Consumer Neobanks & Digital Banking",
+    "rationale": "Yotta is explicitly listed in the taxonomy examples for Niche & Demographic-Specific Banking, offering prize-linked savings accounts with above-average interest and lottery-style weekly draws — a differentiated savings product targeting a specific behavioral segment of savers."
+  },
+  {
+    "slug": "z1",
+    "l1": "Banking & Accounts",
+    "l2": "Niche & Demographic-Specific Banking",
+    "l3": null,
+    "confidence": 0.93,
+    "adjacent": "Banking & Accounts > Consumer Neobanks & Digital Banking",
+    "rationale": "Z1 is explicitly listed in the taxonomy examples for Niche & Demographic-Specific Banking, offering a digital bank for teenagers in LatAm with a connected prepaid card — a demographic-specific neobank product."
+  },
+  {
+    "slug": "zage",
+    "l1": "Payments & Money Movement",
+    "l2": "Merchant Acceptance & Payment Processing",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": "Banking & Accounts > Consumer Neobanks & Digital Banking",
+    "rationale": "Zage enables account-to-account bank payments at the point of sale with a rewards layer. 'Pay by bank' is an alternative payment rail for merchant acceptance — it replaces card networks with direct bank transfers, fitting Merchant Acceptance & Payment Processing."
+  },
+  {
+    "slug": "zeal",
+    "l1": "Payroll, Benefits & Equity",
+    "l2": "Payroll Processing & Compliance",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Zeal is explicitly listed in the taxonomy examples for Payroll Processing & Compliance, providing modern payroll infrastructure for companies. Its sole focus is calculating and disbursing wages in compliance with tax obligations."
+  },
+  {
+    "slug": "zerodev",
+    "l1": "Crypto & Digital Assets",
+    "l2": "Wallets & Self-Custody",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Crypto & Digital Assets > Web3 Financial Infrastructure & Security",
+    "rationale": "ZeroDev is explicitly listed in the taxonomy examples for Wallets & Self-Custody, providing account abstraction wallets as a service that let users hold and manage crypto assets with smart-contract-powered UX improvements over traditional wallets."
+  },
+  {
+    "slug": "ziina",
+    "l1": "Banking & Accounts",
+    "l2": "Niche & Demographic-Specific Banking",
+    "l3": null,
+    "confidence": 0.83,
+    "adjacent": "Payments & Money Movement > Merchant Acceptance & Payment Processing",
+    "rationale": "Ziina is explicitly listed in the taxonomy examples for Niche & Demographic-Specific Banking, offering a digital wallet for MENA — a demographic- and geography-specific financial account product targeting an underserved regional market."
+  },
+  {
+    "slug": "zinc-platform",
+    "l1": "Insurance",
+    "l2": "Insurtech Infrastructure & Claims",
+    "l3": null,
+    "confidence": 0.68,
+    "adjacent": "Insurance > Consumer & Personal Lines Insurance",
+    "rationale": "Zinc Platform builds software for mortgage lenders to digitize homeowners insurance procurement during mortgage origination — a B2B insurance distribution infrastructure play. Despite being listed as an example under Consumer Lines, the tagline 'Insurance Distribution Infrastructure' and its B2B SaaS model for lenders fits Insurtech Infrastructure better."
+  },
+  {
+    "slug": "zippi",
+    "l1": "Lending & Credit",
+    "l2": "SMB & Trade Finance",
+    "l3": null,
+    "confidence": 0.67,
+    "adjacent": "Payments & Money Movement > Merchant Acceptance & Payment Processing",
+    "rationale": "Zippi is described as a personal loans provider for self-employed people in LatAm, offering working capital through weekly invoice payments — despite the 'Payment Platform' tagline, the description confirms it is a lending product for micro and small business owners, fitting SMB & Trade Finance."
+  }
+]

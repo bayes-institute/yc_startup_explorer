@@ -1,0 +1,73 @@
+slug: lantern-2
+name: Lantern
+url: https://www.ycombinator.com/companies/lantern-2
+tagline: Postgres vector database extension to build AI applications
+description: "Lantern is the easiest way to build AI applications using Postgres.\r\n\r\nWe started Lantern because we believe AI is going to impact every single enterprise in every single industry. We want to allow every company to tap into their unstructured data to build better applications.\r\n\r\nWith Lantern Cloud, developers have access to everything they need to build an AI application: embedding generation, vector compression, vector search, efficient indexing, and more. All on top of the database they already know, Postgres, and using infrastructure that scales to billions.\r\n\r\nCheck out our code on Github: https://github.com/lanterndata/lantern"
+batch: W24
+batch_name: Winter 2024
+status: Inactive
+year_founded: 2023
+team_size: 3
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Artificial Intelligence
+  - B2B
+  - Open Source
+  - Enterprise
+  - Databases
+market_industries:
+  primary: AI
+  secondary: null
+  segment:
+    l1: Enabling AI
+    l2: Data & Context
+    l3: Retrieval, Memory & Knowledge
+    confidence: 0.92
+    adjacent: Enabling AI > Data & Context > Data Pipelines & Transformation
+    rationale: Lantern is a Postgres vector database extension that makes it easy to build AI applications using Postgres — developer infrastructure for embedding and vector search. This is vector database / retrieval infrastructure for AI application developers.
+tags: null
+links:
+  website: http://lantern.dev
+  linkedin: https://www.linkedin.com/company/98218505
+  twitter: https://twitter.com/lanterndb
+  facebook: null
+  crunchbase: null
+  github: http://github.com/lanterndata
+founders:
+  - name: Di Qi
+    role: Founder
+    bio: I'm working on Lantern. We're building the best platform to develop AI applications. Before Lantern, I worked at Y Combinator, on my own startups, and at Facebook. I studied computer science at Princeton, and grew up in Americus, Georgia.
+    twitter: https://twitter.com/diqitally
+    linkedin: https://www.linkedin.com/in/di-qi/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f8599f150bb5f7cff3f5a71233fc21979ae0fcd3.jpg
+  - name: Narek Galstyan
+    role: Founder
+    bio: |-
+      Now building the only database you'll need for your AI applications.
+
+      I was an early engineer at Timescale, a billion-dollar Postgres company, where I contributed core features.
+
+      I did my undergrad at Princeton, where I built a safe OS schedule in Rust for my thesis. More recently, I was a PhD Student at UC Berkeley working on distributed systems.
+    twitter: null
+    linkedin: https://linkedin.com/in/ngalstyan
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d4f84260559cbc42248a77a731aa7d3d3b1acb47.jpg
+news:
+  - title: YC’s latest Demo Day shows fascinating wagers on healthcare, chip design, AI and more | TechCrunch
+    url: https://techcrunch.com/2024/04/04/ycs-latest-demo-day-shows-fascinating-wagers-on-healthcare-chip-design-ai-and-more/
+    date: Apr 04, 2024
+launches:
+  - title: Lantern - Postgres vector database 🏮
+    url: https://www.ycombinator.com/launches/KZX-lantern-postgres-vector-database
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 29178
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/173b47e676be258f330e690587eca7beae572634.png
+  primary_group_partner:
+    id: 9999
+    full_name: Gustaf Alstromer
+    avatar_thumb_url: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/682809fc93449c44da6edefb364ed69210679c4b.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAQC4NIECAI5VU3DJ3%2F20260809%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20260809T070904Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjELf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJHMEUCIQDypq%2FSYuImTDN83EU68XtgZ7JwBS4GvEnHQNuhNjBSdgIgDcrAQhVeb%2FRU8SOki7H9MgBMcDRiMXi%2FED52X3l1Mpsq7gMIgP%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgwwMDYyMDE4MTEwNzIiDC3Co7d32xU2XFiZLSrCA99sljSKlZ1LM9Tk2ii3gczBJgC0OLRMJ2kdPyY0yBnKI1KCylWSScas5nDIzR1rvh06Aie6qW022xNrQzzQDknYMsQORh7dXB9kwspVxgf6VKrzbKNxTBlehZWpfRA0rhN2N8deWZjV6CUSKoDXh4%2FKSUbTzuenAWURFHReu%2FbNBfP7xZdNtJLbjweCgnZi9qhmzGKJkxAdWCNu%2FWzT27Hwk8z8ZkHQ0865MnwVbdxsC%2F4dLzEBhwPqkoEfTpuWoFBLjekz95aSorqNKaMKW8zDuUeaDcUc3iC%2F7TOQNLbWrrVNxyEAzw8txtu25q10vKQKqxrNR%2Bh85rJ%2BnNnFRUhKVBzef%2BxiGm3i6uRG5vq0gjkA8BRuaoVK9yDJ4XnQt2rcHA7DlPKcJ2ToJMw8tWjzFYwlzYHS0O6jr7T26Oks6qqobEI0FZgVwwTYvSYowwiUzBD7X7z215Te0JOEQrsBkM1%2BhVJ6ntI9Ek7s3b84LmQsqT4aUjlxWqHk23ShLGArG3997crMJou8iqWZ5jhiiuyf%2BL5hWFJXAmAXEgN6lKAtpagU%2BlT6QXw21XAg%2FW6San2zo%2BVyc8YH5jos8%2BG3FDC3xuDTBjqlAdz1i3wQEIoYZC6SinwW9Mzuacym4SKuk6K5%2FASpTjEKBYVH0Q%2FFE6U8Ln%2FbuZs2kYxjvFmU0YxgyvjFwLFnC%2F%2Bajwh4KqiFBOdKcIeQpscluIvAuR2Ol63wEFkeEoUz%2BpIWliMGwtfAuGggzbtlWM4J%2BpK8y1YHJSWFFpmUHmun2OaJJGTkboXA2bgzhfiPmUv9w%2FCVZJzFKA9brmZJ2pXrZoIo1A%3D%3D&X-Amz-SignedHeaders=host&X-Amz-Signature=73a3e901fe606c2650824c0125969b9e7817369621a2ee618121f3e55d8d874b
+    url: https://www.ycombinator.com/people/gustaf-alstromer
+  scraped_at: '2026-08-09'

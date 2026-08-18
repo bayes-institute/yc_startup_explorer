@@ -1,0 +1,58 @@
+slug: explorex
+name: Explorex
+website: https://explorex.co
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://explorex.co
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://explorex.co/solutions/production-planning
+    route: /solutions/production-planning
+    file: solutions/production-planning.md
+    status: success
+    images_saved: 8
+  - url: https://explorex.co/case-studies
+    route: /case-studies
+    file: case-studies.md
+    status: success
+    images_saved: 0
+  - url: https://explorex.co/solutions/bridge-os
+    route: /solutions/bridge-os
+    file: solutions/bridge-os.md
+    status: success
+    images_saved: 0
+  - url: https://explorex.co/solutions/kds
+    route: /solutions/kds
+    file: solutions/kds.md
+    status: success
+    images_saved: 0
+  - url: https://explorex.co/solutions/inventory
+    route: /solutions/inventory
+    file: solutions/inventory.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://explorex.co/assets/old-mill-GFfxV84Q.jpg
+    file: 01_old-mill-GFfxV84Q.jpg
+  - url: https://explorex.co/assets/old-mill-GFfxV84Q.jpg
+    file: 02_old-mill-GFfxV84Q.jpg
+  - url: https://explorex.co/assets/forty-six-ounces-D0zRAaf3.png
+    file: 03_forty-six-ounces-D0zRAaf3.png
+  - url: https://explorex.co/assets/forty-six-ounces-D0zRAaf3.png
+    file: 04_forty-six-ounces-D0zRAaf3.png
+  - url: https://explorex.co/assets/byg-brewski-Dn6ZkH91.jpeg
+    file: 05_byg-brewski-Dn6ZkH91.jpeg
+  - url: https://explorex.co/assets/byg-brewski-Dn6ZkH91.jpeg
+    file: 06_byg-brewski-Dn6ZkH91.jpeg
+  - url: https://explorex.co/assets/miso-sexy-BNjiWsT0.webp
+    file: 07_miso-sexy-BNjiWsT0.webp
+  - url: https://explorex.co/assets/chin-lung-DNLCEX8j.jpeg
+    file: 08_chin-lung-DNLCEX8j.jpeg

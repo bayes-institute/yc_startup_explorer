@@ -1,0 +1,58 @@
+slug: precip
+name: Precip
+website: https://precip.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://precip.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 4
+  - url: https://api-docs.precip.ai/overview
+    route: /overview
+    file: overview.md
+    status: success
+    images_saved: 0
+  - url: https://demo.precip.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://demo.precip.ai/our-precipitation-data
+    route: /our-precipitation-data
+    file: our-precipitation-data.md
+    status: success
+    images_saved: 0
+  - url: https://precip.ai/our-precipitation-data
+    route: /our-precipitation-data
+    file: our-precipitation-data.md
+    status: success
+    images_saved: 4
+  - url: https://api-docs.precip.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://precip.ai/images/features/compare.png
+    file: 01_compare.png
+  - url: https://precip.ai/images/features/chart.png
+    file: 02_chart.png
+  - url: https://precip.ai/images/features/alerts.png
+    file: 03_alerts.png
+  - url: https://precip.ai/images/features/new_locations.png
+    file: 04_new_locations.png
+  - url: https://precip.ai/images/data/mae.png
+    file: 05_mae.png
+  - url: https://precip.ai/images/data/csi.png
+    file: 06_csi.png
+  - url: https://precip.ai/images/compare/precip.png
+    file: 07_precip.png
+  - url: https://precip.ai/images/compare/era5-land.png
+    file: 08_era5-land.png

@@ -1,0 +1,36 @@
+slug: dalus
+name: Dalus
+website: https://dalus.io
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 3
+pages_failed: 3
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://dalus.io
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://dalus.io/features/version-control
+    route: /features/version-control
+    file: features/version-control.md
+    status: success
+    images_saved: 0
+  - url: https://dalus.io/features/test-cases
+    route: /features/test-cases
+    file: features/test-cases.md
+    status: success
+    images_saved: 0
+  - url: https://dalus.io/features/ai-copilot
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://dalus.io/features/ai-c"
+  - url: https://dalus.io/features/requirements-management
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://dalus.io/features/requ"
+  - url: https://dalus.io/features/system-architecture
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://dalus.io/features/syst"
+images: []

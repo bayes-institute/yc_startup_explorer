@@ -1,0 +1,58 @@
+slug: careerist
+name: Careerist
+website: http://careerist.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://careerist.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.careerist.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.careerist.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.careerist.com/ai-automation
+    route: /ai-automation
+    file: ai-automation.md
+    status: success
+    images_saved: 0
+  - url: https://www.careerist.com/ai-automation-engineer
+    route: /ai-automation-engineer
+    file: ai-automation-engineer.md
+    status: success
+    images_saved: 0
+  - url: https://www.careerist.com/bundle-ai
+    route: /bundle-ai
+    file: bundle-ai.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.careerist.com/public/website-assets/cportswwzzpsgwfhyvxhmphudestez.jpg
+    file: 01_cportswwzzpsgwfhyvxhmphudestez.jpg
+  - url: https://cdn.careerist.com/public/website-assets/cportswwzzpsgwfhyvxhmphudestez.jpg
+    file: 02_cportswwzzpsgwfhyvxhmphudestez.jpg
+  - url: https://cdn.careerist.com/uploads/landings/videoReviews/1764332069576/videoreviews-1764332069556.jpeg
+    file: 03_videoreviews-1764332069556.jpeg
+  - url: https://cdn.careerist.com/uploads/landings/videoReviews/1764331694918/videoreviews-1764331694870.jpeg
+    file: 04_videoreviews-1764331694870.jpeg
+  - url: https://cdn.careerist.com/public/website-assets/vifsveuyhednmeturwkycliqsumhzh.jpeg
+    file: 05_vifsveuyhednmeturwkycliqsumhzh.jpeg
+  - url: https://cdn.careerist.com/uploads/landings/videoReviews/1764331176237/videoreviews-1764331176209.jpeg
+    file: 06_videoreviews-1764331176209.jpeg
+  - url: https://cdn.careerist.com/uploads/landings/videoReviews/1764331378889/videoreviews-1764331378836.jpeg
+    file: 07_videoreviews-1764331378836.jpeg
+  - url: https://cdn.careerist.com/uploads/landings/videoReviews/1764332099263/videoreviews-1764332099227.jpeg
+    file: 08_videoreviews-1764332099227.jpeg

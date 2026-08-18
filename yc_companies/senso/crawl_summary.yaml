@@ -1,0 +1,42 @@
+slug: senso
+name: Senso
+website: http://www.senso.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: http://www.senso.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.senso.ai/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.senso.ai/faqs
+    route: /faqs
+    file: faqs.md
+    status: success
+    images_saved: 0
+  - url: https://www.senso.ai/faqs/how-will-ai-agents-change-the-way-brands-compete-for-customers
+    route: /faqs/how-will-ai-agents-change-the-way-brands-compete-for-customers
+    file: faqs/how-will-ai-agents-change-the-way-brands-compete-for-customers.md
+    status: success
+    images_saved: 0
+  - url: https://www.senso.ai/faqs/why-do-customers-trust-ai-shopping-agents-when-making-decisions
+    route: /faqs/why-do-customers-trust-ai-shopping-agents-when-making-decisions
+    file: faqs/why-do-customers-trust-ai-shopping-agents-when-making-decisions.md
+    status: success
+    images_saved: 0
+  - url: https://www.senso.ai/faqs/how-do-ai-overviews-affect-seo
+    route: /faqs/how-do-ai-overviews-affect-seo
+    file: faqs/how-do-ai-overviews-affect-seo.md
+    status: success
+    images_saved: 0
+images: []

@@ -1,0 +1,26 @@
+slug: mudafy
+name: Mudafy
+website: https://mudafy.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 2
+pages_failed: 0
+images_downloaded: 2
+skipped: null
+error: null
+pages:
+  - url: https://mudafy.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 2
+  - url: https://mudafy.com/carreras
+    route: /carreras
+    file: carreras.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/5ff9bee20e826a206b9705de/6256d8c4db761a468f2d85f8_logo.svg
+    file: 01_6256d8c4db761a468f2d85f8_logo.svg
+  - url: https://cdn.prod.website-files.com/5ff9bee20e826a206b9705de/6256d8c4db761adb8e2d8600_arrow.svg
+    file: 02_6256d8c4db761adb8e2d8600_arrow.svg

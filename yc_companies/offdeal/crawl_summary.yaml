@@ -1,0 +1,58 @@
+slug: offdeal
+name: OffDeal
+website: https://offdeal.io
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://offdeal.io
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://offdeal.io/about-us
+    route: /about-us
+    file: about-us.md
+    status: success
+    images_saved: 0
+  - url: https://offdeal.io/news/offdeal-series-a-funding-radical-ventures-2025
+    route: /news/offdeal-series-a-funding-radical-ventures-2025
+    file: news/offdeal-series-a-funding-radical-ventures-2025.md
+    status: success
+    images_saved: 0
+  - url: https://deals.offdeal.io/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://offdeal.io/industries/home-facility-services
+    route: /industries/home-facility-services
+    file: industries/home-facility-services.md
+    status: success
+    images_saved: 0
+  - url: https://offdeal.io/industries/business-services
+    route: /industries/business-services
+    file: industries/business-services.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://assets.offdeal.io/landing_hero_home_poster.webp
+    file: 01_landing_hero_home_poster.webp
+  - url: https://assets.offdeal.io/landing_animation_old_way_poster.png
+    file: 02_landing_animation_old_way_poster.png
+  - url: https://assets.offdeal.io/landing_animation_new_way_poster.png
+    file: 03_landing_animation_new_way_poster.png
+  - url: https://assets.offdeal.io/landing_cnbc_logo.png
+    file: 04_landing_cnbc_logo.png
+  - url: https://assets.offdeal.io/landing_cnbc_logo.png
+    file: 05_landing_cnbc_logo.png
+  - url: https://offdeal.io/landing_wsj_logo.svg
+    file: 06_landing_wsj_logo.svg
+  - url: https://offdeal.io/landing_wsj_logo.svg
+    file: 07_landing_wsj_logo.svg
+  - url: https://assets.offdeal.io/landing_ft_logo.svg
+    file: 08_landing_ft_logo.svg

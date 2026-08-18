@@ -1,0 +1,713 @@
+[
+  {
+    "slug": "readily",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Business Operations > Legal, Compliance & Risk",
+    "rationale": "Readily targets healthcare organizations specifically, automating compliance workflows that are unique to the healthcare sector (HIPAA, CMS, etc.). Although compliance tools can be horizontal, the healthcare-specific regulatory context and the 20 million healthcare professional target audience make this firmly vertical."
+  },
+  {
+    "slug": "reality-defender",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "AI Security, Safety & Governance",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Business Operations > Legal, Compliance & Risk",
+    "rationale": "Reality Defender is the market leader in deepfake detection, protecting enterprises and governments from AI-generated synthetic media — a core AI safety and governance product sold to AI builders and security teams."
+  },
+  {
+    "slug": "realpact",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Real Estate, Architecture & Property",
+    "confidence": 0.90,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "RealPact builds AI agents that handle the paperwork behind real estate transactions, serving real estate brokerages — a clear vertical real estate workflow product with no cross-industry applicability."
+  },
+  {
+    "slug": "reasonblocks",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.80,
+    "adjacent": "Enabling AI > Deploy & Control > Evaluation, Observability & FinOps",
+    "rationale": "ReasonBlocks is a runtime layer that corrects agent reasoning errors to make AI agents cheaper and more reliable — infrastructure sold directly to AI builders who orchestrate agents."
+  },
+  {
+    "slug": "rebolt",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Enterprise Agents & AI Coworkers",
+    "confidence": 0.52,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Rebolt bills itself as an AI-Powered Company OS that builds tailor-made AI software on top of existing systems to drive outcomes for enterprises; the closest fit is the enterprise AI coworker segment, though the build-for-you positioning also has enabling-layer characteristics."
+  },
+  {
+    "slug": "rebulk",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Manufacturing, Quality & Maintenance",
+    "confidence": 0.75,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Logistics, Supply Chain & Fleet",
+    "rationale": "Rebulk measures and monitors bulk inventory such as piles of feed, sand, and other industrial materials — a niche manufacturing/operations monitoring tool for physical production environments."
+  },
+  {
+    "slug": "recall-ai",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.80,
+    "adjacent": "Enabling AI > Build & Orchestrate > Voice & Speech Infrastructure",
+    "rationale": "Recall.ai is a developer API that provides recordings, transcripts, and metadata from meetings across multiple platforms — pure infrastructure sold to product teams building on top of meeting data, not an end-user application."
+  },
+  {
+    "slug": "reclaim-protocol",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Fraud, Identity & Financial Compliance",
+    "confidence": 0.58,
+    "adjacent": "Horizontal Work > Business Operations > Legal, Compliance & Risk",
+    "rationale": "Reclaim Protocol provides verifiable credential verification for education, employment, and retail loyalty — an identity and attestation infrastructure product most closely aligned with KYC/identity verification in regulated contexts, though its multi-domain scope makes classification borderline."
+  },
+  {
+    "slug": "recurrency",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Logistics, Supply Chain & Fleet",
+    "confidence": 0.68,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Recurrency is an ERP purpose-built for distributors, embedding AI into the specific workflows of wholesale distribution — a vertical product that loses most of its value outside that sector."
+  },
+  {
+    "slug": "redapto",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Enterprise Agents & AI Coworkers",
+    "confidence": 0.50,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Redapto is an Enterprise AI Transformation Platform with no public description; the tagline suggests it helps organizations adopt and operationalize AI, which most closely maps to broad enterprise AI deployment rather than a specific function or vertical."
+  },
+  {
+    "slug": "redbean",
+    "l1": "Personal AI",
+    "l2": "Create & Produce",
+    "l3": "Personal Creation & Productivity",
+    "confidence": 0.62,
+    "adjacent": "Vertical Intelligence > Media & Entertainment > Gaming & Sports Industry Tools",
+    "rationale": "Redbean is a consumer-facing tool to make games and stories with AI, classified as Entertainment & AI by YC; the primary user is an individual creating interactive content rather than a game-development studio."
+  },
+  {
+    "slug": "redbrick-ai",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Acquisition & Labeling",
+    "confidence": 0.88,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "RedBrick AI provides rapid medical image annotation tooling to accelerate AI adoption in radiology — a data-labeling platform sold to AI teams building medical AI models, not a clinical application itself."
+  },
+  {
+    "slug": "redouble-ai",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Enterprise Agents & AI Coworkers",
+    "confidence": 0.70,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Redouble AI built Silverlake, a Java-native multi-agentic AI operating system for enterprise that handles multiple business functions autonomously — a cross-functional enterprise AI coworker product."
+  },
+  {
+    "slug": "reduced-energy-microsystems",
+    "l1": "Enabling AI",
+    "l2": "Compute & Silicon",
+    "l3": "Edge & Specialized Compute",
+    "confidence": 0.92,
+    "adjacent": "Enabling AI > Compute & Silicon > AI Accelerators & Semiconductors",
+    "rationale": "Reduced Energy Microsystems builds the most power-efficient silicon for embedded deep learning and computer vision — a hardware company making AI accelerator chips for edge and resource-constrained environments."
+  },
+  {
+    "slug": "reducto",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Pipelines & Transformation",
+    "confidence": 0.75,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Reducto is the agentic document platform for AI teams building systems that automate document processing — it ingests and transforms documents as a data pipeline layer sold to AI engineers, not a business-function application."
+  },
+  {
+    "slug": "refactor",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Enterprise Agents & AI Coworkers",
+    "confidence": 0.55,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Refactor deploys secure and reliable AI agents inside large organizations across healthcare, retail, and logistics — a multi-vertical enterprise AI deployment firm best classified as providing enterprise AI coworkers, though its infrastructure-like deployment focus creates overlap with enabling AI."
+  },
+  {
+    "slug": "refinetrain-ai",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Pipelines & Transformation",
+    "confidence": 0.78,
+    "adjacent": "Enabling AI > Models & Training > Training, Fine-tuning & Optimization",
+    "rationale": "RefineTrain AI rewrites and optimises internal documentation for LLMs, creating AI-ready enterprise context — a data preparation and transformation product that feeds the AI stack rather than being an end-user application."
+  },
+  {
+    "slug": "reflex",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.75,
+    "adjacent": "Horizontal Work > Software Engineering & IT > Coding, Build & Documentation",
+    "rationale": "Reflex is an operating system for building mission-critical enterprise applications, providing the framework layer developers use to create AI-powered apps without starting from the model layer."
+  },
+  {
+    "slug": "reforged-labs",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Search, Research & Analytics",
+    "rationale": "Reforged Labs Boa is an AI creative intelligence agent that answers questions about which advertising creative to run, directly serving marketing and growth teams with campaign performance insights."
+  },
+  {
+    "slug": "reform",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Logistics, Supply Chain & Fleet",
+    "confidence": 0.90,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Reform automates freight operations from quote to cash without replacing existing systems — a logistics-native workflow automation product that would lose most of its value outside freight."
+  },
+  {
+    "slug": "regology",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Legal, Compliance & Risk",
+    "confidence": 0.85,
+    "adjacent": "Vertical Intelligence > Financial Services & Insurance > Fraud, Identity & Financial Compliance",
+    "rationale": "Regology is an AI-powered regulatory intelligence platform for compliance, legal, and risk teams — a horizontal compliance tool applicable across industries, not specific to one vertical."
+  },
+  {
+    "slug": "rehook-ai",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Revenue > Customer Support & Success",
+    "rationale": "Rehook.ai is an all-in-one promotion engine for running referral, loyalty, and incentive campaigns — a horizontal marketing tool applicable to any business managing user acquisition and retention programs."
+  },
+  {
+    "slug": "rejoy-health",
+    "l1": "Personal AI",
+    "l2": "Health & Wellbeing",
+    "l3": "Personal Health, Fitness & Wellness",
+    "confidence": 0.60,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "Rejoy Health delivers AI-powered healthcare information using LLMs to individuals seeking accurate medical knowledge — it functions as a consumer health information product rather than a clinician tool, though the healthcare information use case straddles both categories."
+  },
+  {
+    "slug": "rekursivai",
+    "l1": "Enabling AI",
+    "l2": "Models & Training",
+    "l3": "AI Research & Reasoning Systems",
+    "confidence": 0.72,
+    "adjacent": "Vertical Intelligence > Life Sciences > Drug Discovery & Biological R&D",
+    "rationale": "rekursiv.ai is scaling self-improving AI scientist teams to ideate, experiment, and discover new knowledge — a research-focused AI system advancing autonomous scientific cognition as its core product."
+  },
+  {
+    "slug": "relace",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.75,
+    "adjacent": "Horizontal Work > Software Engineering & IT > Coding, Build & Documentation",
+    "rationale": "Relace provides models and infrastructure co-optimized for deploying production-ready coding agents — infrastructure sold to AI builders, not an end-user coding tool."
+  },
+  {
+    "slug": "relari",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.72,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Relari builds infrastructure for trustworthy AI agents, with roots in LLM evaluation and testing — the trustworthy and infrastructure framing places it squarely in the evaluation and observability tier of the AI stack."
+  },
+  {
+    "slug": "relativity-space",
+    "l1": "Embodied AI",
+    "l2": "Defense & Space Autonomy",
+    "l3": "Defense, Aerospace & Space Systems",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Relativity Space is building launch vehicles for humanity's multiplanetary future using AI-driven 3D printing — a physical aerospace hardware company where AI autonomy and physical machines are inseparable from the value proposition."
+  },
+  {
+    "slug": "relling",
+    "l1": "Embodied AI",
+    "l2": "Industrial Autonomy",
+    "l3": "Industrial, Warehouse & Field Robots",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Relling is deploying robots for manufacturing — an embodied AI company whose core product is physical robots in industrial settings, per its tagline and YC-assigned Robotics industry tag."
+  },
+  {
+    "slug": "relvy-ai",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "DevOps, SRE & IT Operations",
+    "confidence": 0.88,
+    "adjacent": "Horizontal Work > Software Engineering & IT > Coding, Build & Documentation",
+    "rationale": "Relvy provides AI-powered debugging notebooks for incident response, helping software engineers investigate and resolve incidents — a clear SRE and on-call automation product."
+  },
+  {
+    "slug": "remade",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Content, Design & Media Production",
+    "confidence": 0.62,
+    "adjacent": "Personal AI > Create & Produce > Personal Creation & Productivity",
+    "rationale": "Remade is building an AI-native canvas for creative workflows; the professional creative workflows framing and the B2B canvas positioning places it in the horizontal creative production segment, though consumer use is plausible."
+  },
+  {
+    "slug": "remedy",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Remedy builds AI agents for pharmacies to streamline prescription refills and patient care workflows — a pharmacy-specific operational automation product with no cross-industry applicability."
+  },
+  {
+    "slug": "remy",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Remy automates insurance-related tasks for medical clinics, starting with benefit verification phone calls — revenue cycle and prior-authorization automation for healthcare practices."
+  },
+  {
+    "slug": "rentahuman",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.65,
+    "adjacent": "Enabling AI > Data & Context > Data Acquisition & Labeling",
+    "rationale": "RentAHuman is a marketplace for AI agents to hire humans — infrastructure that connects autonomous AI agents with human workers for tasks agents cannot complete, sitting in the agent orchestration and human-in-the-loop space."
+  },
+  {
+    "slug": "rentflow",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.65,
+    "adjacent": "Horizontal Work > Business Operations > Finance, Accounting & Procurement",
+    "rationale": "RentFlow provides cash-flow-aligned business rent financing — a financial product for SMBs that involves credit and payment structuring, placing it in the banking and lending segment rather than general business operations."
+  },
+  {
+    "slug": "repaint",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.65,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Repaint lets businesses build professional websites by chatting with AI — a website creation tool primarily used for marketing and online presence, though its AI-builder positioning also has enabling-layer characteristics."
+  },
+  {
+    "slug": "replicas",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.82,
+    "adjacent": "Enabling AI > Build & Orchestrate > Browser & Computer-Use Infrastructure",
+    "rationale": "Replicas runs coding agent harnesses (Claude Code, Codex) in the cloud, enabling developers to delegate coding tasks to agents — pure AI agent infrastructure for the developer audience."
+  },
+  {
+    "slug": "replicate",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Inference, Serving & MLOps",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Models & Training > Foundation & Domain Models",
+    "rationale": "Replicate is a platform to run machine learning models in the cloud, providing model hosting, serving infrastructure, and inference APIs — the canonical model deployment and serving platform."
+  },
+  {
+    "slug": "replika",
+    "l1": "Personal AI",
+    "l2": "Relate & Belong",
+    "l3": "Social, Companionship & Communication",
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Replika is the archetypal AI companion app — an AI friend designed for emotional support and social connection with individual consumers, with no B2B use case."
+  },
+  {
+    "slug": "replo",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Retail & E-commerce Operations",
+    "confidence": 0.68,
+    "adjacent": "Horizontal Work > Revenue > Marketing, Advertising & Growth",
+    "rationale": "Replo is building every component needed to facilitate commerce and enable anyone to sell anything — an e-commerce platform that while broad, is primarily focused on retail commerce operations."
+  },
+  {
+    "slug": "reprompt",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Pipelines & Transformation",
+    "confidence": 0.75,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Reprompt builds AI agents for mapping companies to gather, analyze, and enrich geographic data — a data enrichment pipeline product sold to B2B clients in the location and mapping space."
+  },
+  {
+    "slug": "rescript",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Legal, Compliance & Risk",
+    "confidence": 0.85,
+    "adjacent": "Vertical Intelligence > Public Sector > Government & Public Administration",
+    "rationale": "Rescript uses AI to make law transparent and actionable for legal and public policy teams — a legal intelligence tool applicable across industries wherever legal and regulatory work occurs."
+  },
+  {
+    "slug": "resident-boost",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Customer Support & Success",
+    "confidence": 0.65,
+    "adjacent": "Horizontal Work > Revenue > Sales & Prospecting",
+    "rationale": "Zuma (slug: resident-boost) helps businesses convert leads into sales in minutes using text messaging — primarily a lead conversion and customer communication tool bridging sales and support."
+  },
+  {
+    "slug": "resolve",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Construction & Field Operations",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Resolve accelerates construction by finding issues in 3D BIM models — a construction project management and quality-control tool with no applicability outside the built environment."
+  },
+  {
+    "slug": "resonance",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Resonance hyper-personalizes MarTech campaign content and automatically refreshes high-performing content — a marketing content optimization tool applicable across industries."
+  },
+  {
+    "slug": "respan",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Respan (formerly Keywords AI) is a unified control plane for tracing, evaluating, and gatewaying AI agent behavior — a canonical evaluation and observability product for AI systems in production."
+  },
+  {
+    "slug": "ressl-ai",
+    "l1": "Enabling AI",
+    "l2": "Models & Training",
+    "l3": "Training, Fine-tuning & Optimization",
+    "confidence": 0.68,
+    "adjacent": "Enabling AI > Deploy & Control > Evaluation, Observability & FinOps",
+    "rationale": "Ressl AI helps teams bridge from prototype to production by providing a platform to train, eval, and build autonomous agents — the training and evaluation focus places it in the model training and optimization tier, though eval also overlaps with observability."
+  },
+  {
+    "slug": "retailready",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Logistics, Supply Chain & Fleet",
+    "confidence": 0.82,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Retail & E-commerce Operations",
+    "rationale": "RetailReady automates retail supply chain compliance — the manual process of following retailer packaging and boxing instructions — a niche logistics compliance product specific to warehouse and supply chain operations."
+  },
+  {
+    "slug": "retape",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Retape is an AI operating system for debt settlement companies with agents handling the full debt settlement workflow — a financial services vertical product specific to debt resolution operations."
+  },
+  {
+    "slug": "retell-ai",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Voice & Speech Infrastructure",
+    "confidence": 0.88,
+    "adjacent": "Horizontal Work > Revenue > Customer Support & Success",
+    "rationale": "Retell AI is the leading platform for building and managing AI voice agents, serving as the infrastructure layer on which businesses build contact-center voice applications — sold to developers and businesses building voice experiences."
+  },
+  {
+    "slug": "reticular",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Drug Discovery & Biological R&D",
+    "confidence": 0.72,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "Reticular scales polygenic genomic AI for embryo selection — a genomics and computational biology product applied to IVF, most closely aligned with biological R&D, though the clinical application also places it near diagnostics."
+  },
+  {
+    "slug": "retrofit",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Retail & E-commerce Operations",
+    "confidence": 0.82,
+    "adjacent": "Personal AI > Manage Life > Personal Finance, Shopping & Home",
+    "rationale": "Retrofit is a vintage marketplace curated by AI — an AI-enhanced resale retail platform where the core value is merchandising and catalog curation for the secondhand commerce market."
+  },
+  {
+    "slug": "revamp",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.75,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Retail & E-commerce Operations",
+    "rationale": "Revamp provides AI-powered customer segmentation for eCommerce brands and agencies — a marketing analytics and segmentation tool where customer segmentation is a horizontal marketing capability, though the eCommerce focus adds some vertical character."
+  },
+  {
+    "slug": "reverie-labs",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Drug Discovery & Biological R&D",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Reverie Labs is engineering next-generation brain-penetrant cancer therapies — a biotech company using AI for therapeutic drug discovery, the canonical Life Sciences vertical."
+  },
+  {
+    "slug": "revery-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Media & Entertainment",
+    "l3": "Media, Creator & Entertainment Operations",
+    "confidence": 0.60,
+    "adjacent": "Personal AI > Create & Produce > Personal Creation & Productivity",
+    "rationale": "Revery AI is a fashion social platform with AI design tools and virtual dressing room technology for creators to showcase and monetize fashion work; the creator monetization and professional fashion angle aligns more with media and creator operations than personal creation, though the consumer social component creates overlap."
+  },
+  {
+    "slug": "revi",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Revi helps Investment Banks, PE firms, and Corporate Development teams source M&A deals — a capital markets deal-origination product firmly in the financial services vertical."
+  },
+  {
+    "slug": "revion",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Automotive & Mobility Services",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Revion is building the operating system for Automotive Retail, helping technicians and dealership staff — a purpose-built automotive dealer operations product."
+  },
+  {
+    "slug": "revl",
+    "l1": "Personal AI",
+    "l2": "Create & Produce",
+    "l3": "Personal Creation & Productivity",
+    "confidence": 0.60,
+    "adjacent": "Vertical Intelligence > Media & Entertainment > Media, Creator & Entertainment Operations",
+    "rationale": "Revl is a wearable action camera with AI-edited video souvenirs — primarily a consumer product experience where the AI video editing for personal memories is the core value proposition."
+  },
+  {
+    "slug": "revnu",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.70,
+    "adjacent": "Horizontal Work > Revenue > Marketing, Advertising & Growth",
+    "rationale": "Revnu is an AI growth team that runs the entire GTM operation while founders focus on building — a horizontal revenue automation product spanning sales and marketing, weighted toward sales given the GTM execution framing."
+  },
+  {
+    "slug": "revyl",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.72,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Revyl is a vertically integrated development platform for mobile teams — a developer tooling product for mobile app development, fitting the software engineering and coding tools segment."
+  },
+  {
+    "slug": "rewbi",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Energy, Climate & Utilities",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Rewbi uses AI to optimize grid-connected battery storage revenue by charging when electricity is cheap and discharging when it is expensive — a purpose-built energy grid optimization product."
+  },
+  {
+    "slug": "reworkd",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Pipelines & Transformation",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Reworkd uses multimodal LLM agents to extract web data at scale — a data extraction and pipeline product for AI teams needing structured data from the web."
+  },
+  {
+    "slug": "rex-fit",
+    "l1": "Personal AI",
+    "l2": "Health & Wellbeing",
+    "l3": "Personal Health, Fitness & Wellness",
+    "confidence": 0.72,
+    "adjacent": "Embodied AI > Consumer Robotics > Home & Consumer Robots",
+    "rationale": "Rex.Fit is a consumer AI wearable camera that automates nutrition tracking using computer vision — a personal health product where the primary value is individual health monitoring, though the physical wearable hardware creates some Embodied AI overlap."
+  },
+  {
+    "slug": "rex-inc",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Rex is an AI-native order-to-cash operations service that replaces people-heavy back-office finance operations with AI agents — a horizontal finance and operations automation product."
+  },
+  {
+    "slug": "rhizome-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Labs, Trials & Biomanufacturing",
+    "confidence": 0.75,
+    "adjacent": "Vertical Intelligence > Life Sciences > Drug Discovery & Biological R&D",
+    "rationale": "Rhizome AI is building an agent platform specifically for life sciences to accelerate the drug development process — the operational and process focus on office work reduction aligns more with lab and trial operations than with molecular discovery itself."
+  },
+  {
+    "slug": "ridecell",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Logistics, Supply Chain & Fleet",
+    "confidence": 0.82,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Automotive & Mobility Services",
+    "rationale": "Ridecell is the leading fleet intelligence platform bringing AI to auto-leasing and fleet finance operations — a fleet management product squarely in logistics and fleet intelligence."
+  },
+  {
+    "slug": "riften",
+    "l1": "Enabling AI",
+    "l2": "Models & Training",
+    "l3": "Training, Fine-tuning & Optimization",
+    "confidence": 0.78,
+    "adjacent": "Enabling AI > Data & Context > Data Pipelines & Transformation",
+    "rationale": "Riften builds earned intelligence — models derived from a company's own work and proprietary data — a fine-tuning and model customization product sold to enterprises wanting models adapted to their specific context."
+  },
+  {
+    "slug": "rima-ai",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Rima AI automates document and spreadsheet work for accountants with accuracy and cell-level audit trails — a purpose-built accounting workflow automation product for the finance function."
+  },
+  {
+    "slug": "rimba",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Manufacturing, Quality & Maintenance",
+    "confidence": 0.75,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Energy, Climate & Utilities",
+    "rationale": "Rimba integrates fragmented data from PDFs, IoT sensors, and equipment telemetry to streamline data capture to report creation for heavy industries — an industrial data operations product for manufacturing and industrial environments."
+  },
+  {
+    "slug": "rimward",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Energy, Climate & Utilities",
+    "confidence": 0.80,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Manufacturing, Quality & Maintenance",
+    "rationale": "Rimward provides low-false-positive intrusion detection for remote outdoor sites such as solar farms — a security and monitoring product purpose-built for energy infrastructure operations."
+  },
+  {
+    "slug": "rindler",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Browser & Computer-Use Infrastructure",
+    "confidence": 0.90,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Rindler turns any website into deterministic abstractions that AI agents can operate on — the canonical browser and web interface layer for AI agents navigating and interacting with websites."
+  },
+  {
+    "slug": "rinsed",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Restaurants, Hospitality & Travel",
+    "confidence": 0.60,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Retail & E-commerce Operations",
+    "rationale": "Rinsed is software to run car washes transitioning to monthly subscription models — a niche vertical SaaS for a specific service business; car washes as membership service businesses fit loosely under hospitality and service operations, though e-commerce subscription operations is also plausible."
+  },
+  {
+    "slug": "risely-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Education & Training",
+    "l3": "Institutional Learning & Teaching",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Risely AI builds AI agents that automate administrative work across college campuses, forming the operating system for universities to improve retention and staff productivity — an institutional education technology product."
+  },
+  {
+    "slug": "riskangle",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Insurance Distribution & Operations",
+    "confidence": 0.85,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Administration, RCM & Patient Access",
+    "rationale": "RiskAngle delivers fast AI summaries of unstructured medical records for insurance companies — a product purpose-built for the insurance industry's underwriting and claims review process."
+  },
+  {
+    "slug": "riskcube",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Insurance Distribution & Operations",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "RiskCube is an independent commercial insurance brokerage for AI, robotics, space, and defense startups — an insurance distribution product serving frontier tech companies."
+  },
+  {
+    "slug": "risklytics",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Insurance Distribution & Operations",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Risklytics is a commercial insurance brokerage for frontier tech companies in robotics, autonomy, and data centers — an insurance distribution and brokerage product for high-tech verticals."
+  },
+  {
+    "slug": "risotto",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "DevOps, SRE & IT Operations",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Risotto auto-solves IT support requests through Slack, managing software access grants, permission changes, and password resets — a core IT operations and helpdesk automation tool."
+  },
+  {
+    "slug": "ritivel",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Labs, Trials & Biomanufacturing",
+    "confidence": 0.85,
+    "adjacent": "Vertical Intelligence > Life Sciences > Drug Discovery & Biological R&D",
+    "rationale": "Ritivel is an AI-native workspace for regulatory and medical writing teams at life sciences companies — regulatory documentation is a core life sciences operations function covering submissions and trials."
+  },
+  {
+    "slug": "riverbank",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "AI Security, Safety & Governance",
+    "confidence": 0.85,
+    "adjacent": "Vertical Intelligence > Public Sector > Defense, Aerospace & Public Safety",
+    "rationale": "Riverbank is an ex-NSA/DoD team building AI-native red teaming and offensive security — AI security testing and adversarial evaluation, a core AI security and governance product for AI systems."
+  },
+  {
+    "slug": "rivet-design",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.75,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Content, Design & Media Production",
+    "rationale": "Rivet is a visual AI editor for product designers to make UI changes that ship directly as production code — it bridges design and engineering, most closely fitting coding and developer tools given the production code output."
+  }
+]

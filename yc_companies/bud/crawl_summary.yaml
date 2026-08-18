@@ -1,0 +1,32 @@
+slug: bud
+name: Bud
+website: https://bud.app/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 5
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://bud.app/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://bud.app/skills
+    status: failed
+    error: 'page.evaluate: Execution context was destroyed, most likely because of a navigation'
+  - url: https://bud.app/automations
+    status: failed
+    error: 'page.goto: Navigation to "https://bud.app/automations" is interrupted by another navigation to "http'
+  - url: https://bud.app/memory
+    status: failed
+    error: 'page.goto: Navigation to "https://bud.app/memory" is interrupted by another navigation to "https://b'
+  - url: https://bud.app/models
+    status: failed
+    error: 'page.goto: Navigation to "https://bud.app/models" is interrupted by another navigation to "https://b'
+  - url: https://bud.app/bud-101
+    status: failed
+    error: 'page.goto: Navigation to "https://bud.app/bud-101" is interrupted by another navigation to "https://'
+images: []

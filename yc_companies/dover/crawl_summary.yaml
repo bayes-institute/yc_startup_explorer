@@ -1,0 +1,58 @@
+slug: dover
+name: Dover
+website: https://dover.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://dover.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 7
+  - url: https://www.dover.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.dover.com/case-studies
+    route: /case-studies
+    file: case-studies.md
+    status: success
+    images_saved: 1
+  - url: https://www.dover.com/case-studies/archive-resale
+    route: /case-studies/archive-resale
+    file: case-studies/archive-resale.md
+    status: success
+    images_saved: 0
+  - url: https://www.dover.com/case-studies/corvus-robotics
+    route: /case-studies/corvus-robotics
+    file: case-studies/corvus-robotics.md
+    status: success
+    images_saved: 0
+  - url: https://www.dover.com/case-studies/coverforce
+    route: /case-studies/coverforce
+    file: case-studies/coverforce.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.dover.com/product/toolkit-sourcing.webp
+    file: 01_toolkit-sourcing.webp
+  - url: https://www.dover.com/product/toolkit-boards.webp
+    file: 02_toolkit-boards.webp
+  - url: https://www.dover.com/testimonials/peter.webp
+    file: 04_peter.webp
+  - url: https://www.dover.com/testimonials/matt.webp
+    file: 05_matt.webp
+  - url: https://www.dover.com/testimonials/sunny.webp
+    file: 06_sunny.webp
+  - url: https://www.dover.com/testimonials/vineet.webp
+    file: 07_vineet.webp
+  - url: https://www.dover.com/testimonials/darian.webp
+    file: 08_darian.webp
+  - url: https://www.dover.com/_astro/archive-resale.DtK3x_8A_Z26Gg8U.webp
+    file: 08_archive-resale_DtK3x_8A_Z26Gg8U.webp

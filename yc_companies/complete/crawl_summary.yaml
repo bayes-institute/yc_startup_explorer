@@ -1,0 +1,59 @@
+slug: complete
+name: Complete
+website: https://complete.so
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://complete.so
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.complete.so/integrations
+    route: /integrations
+    file: integrations.md
+    status: success
+    images_saved: 0
+  - url: https://www.complete.so/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.complete.so/customers
+    route: /customers
+    file: customers.md
+    status: success
+    images_saved: 0
+  - url: https://www.complete.so/request-demo
+    route: /request-demo
+    file: request-demo.md
+    status: success
+    images_saved: 0
+  - url: https://www.complete.so/security
+    route: /security
+    file: security.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/62e16ef1d63bf53422b973f4/685057a9d1f7b385d2797f90_Frame%201000002947.jpg
+    file: 01_685057a9d1f7b385d2797f90_Frame_20100.jpg
+  - url: https://cdn.prod.website-files.com/62e16ef1d63bf53422b973f4/68e31681914d80d53fbc9475_image%2016%20(2).png
+    file: 02_68e31681914d80d53fbc9475_image_2016_.png
+  - url: >-
+      https://cdn.prod.website-files.com/62e16ef1d63bf53422b973f4/68e58e0a3d305ec77ef02a51_9fa5802aba69ef9699ae581abdf5b241_Compybot%20Image.png
+    file: 03_68e58e0a3d305ec77ef02a51_9fa5802aba6.png
+  - url: https://cdn.prod.website-files.com/62e16ef1d63bf53422b973f4/62fda61c3094956fa28b4d1d_image%203%20(1).webp
+    file: 04_62fda61c3094956fa28b4d1d_image_203_2.webp
+  - url: https://cdn.prod.website-files.com/62e16ef1d63bf53422b973f4/62f3afb124b1d5abf1c49d9b_slack-imgs.webp
+    file: 05_62f3afb124b1d5abf1c49d9b_slack-imgs.webp
+  - url: https://cdn.prod.website-files.com/62e16ef1d63bf53422b973f4/6300001db4185186ae653782_complete-Logotype-color.svg
+    file: 06_6300001db4185186ae653782_complete-Lo.svg
+  - url: https://cdn.prod.website-files.com/62e16ef1d63bf53422b973f4/6300031fe2abc5abadb4943f_complete-Logotype-white.svg
+    file: 07_6300031fe2abc5abadb4943f_complete-Lo.svg
+  - url: https://cdn.prod.website-files.com/62e16ef1d63bf53422b973f4/653befd486ef8e298119592c_Ashby-Logo%201.png
+    file: 08_653befd486ef8e298119592c_Ashby-Logo_.png

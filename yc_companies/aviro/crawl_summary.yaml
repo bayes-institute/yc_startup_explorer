@@ -1,0 +1,42 @@
+slug: aviro
+name: Aviro
+website: https://www.aviro.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.aviro.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.aviro.ai/benchmarks
+    route: /benchmarks
+    file: benchmarks.md
+    status: success
+    images_saved: 0
+  - url: https://www.aviro.ai/writeups
+    status: failed
+    error: |-
+      page.evaluate: TypeError: Cannot read properties of undefined (reading 'trim')
+          at eval (eval at 
+  - url: https://www.aviro.ai/writeups/c4-ebla
+    route: /writeups/c4-ebla
+    file: writeups/c4-ebla.md
+    status: success
+    images_saved: 0
+  - url: https://www.aviro.ai/sla
+    route: /sla
+    file: sla.md
+    status: success
+    images_saved: 0
+  - url: https://www.aviro.ai/benchmarks/c4
+    route: /benchmarks/c4
+    file: benchmarks/c4.md
+    status: success
+    images_saved: 0
+images: []

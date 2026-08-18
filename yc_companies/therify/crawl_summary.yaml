@@ -1,0 +1,57 @@
+slug: therify
+name: Therify
+website: https://www.therify.co/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.therify.co/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.therify.co/platform/in-network-mental-health-platform
+    route: /platform/in-network-mental-health-platform
+    file: platform/in-network-mental-health-platform.md
+    status: success
+    images_saved: 0
+  - url: https://learn.therify.co/
+    status: failed
+    error: "page.goto: Timeout 22000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://learn.therify.co/\", wa"
+  - url: https://www.therify.co/resources/articles
+    route: /resources/articles
+    file: resources/articles.md
+    status: success
+    images_saved: 0
+  - url: https://www.therify.co/resources/webinars/allwebinars
+    route: /resources/webinars/allwebinars
+    file: resources/webinars/allwebinars.md
+    status: success
+    images_saved: 0
+  - url: https://matching.therify.co/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/63036fae7a2d87adca378a78/63093eb3c8ed3babbb122d38_providers.png
+    file: 01_63093eb3c8ed3babbb122d38_providers.png
+  - url: https://cdn.prod.website-files.com/63036fae7a2d87adca378a78/64e4045559df87be19547ca1_Website-Assets-2023-min.png
+    file: 02_64e4045559df87be19547ca1_Website-Ass.png
+  - url: https://cdn.prod.website-files.com/63036fae7a2d87adca378a78/66b65831aa4332c71593ce83_Well%20Being.webp
+    file: 03_66b65831aa4332c71593ce83_Well_20Bein.webp
+  - url: https://cdn.prod.website-files.com/63036fae7a2d87adca378a78/66b65d343e639f281cb347b6_Redeuce%20Costs.webp
+    file: 04_66b65d343e639f281cb347b6_Redeuce_20C.webp
+  - url: https://cdn.prod.website-files.com/63036fae7a2d87adca378a78/66b65833223db634cb1db2b6_Team%20Coaching.webp
+    file: 05_66b65833223db634cb1db2b6_Team_20Coac.webp
+  - url: >-
+      https://cdn.prod.website-files.com/63036fae7a2d87adca378a78/63922c7832daff12332bfb5f_Therify_Logo_FullColor_RGB_2022.svg
+    file: 06_63922c7832daff12332bfb5f_Therify_Log.svg
+  - url: https://cdn.prod.website-files.com/63036fae7a2d87adca378a78/64da2d2e966d7561712028b6_Indeed.svg
+    file: 07_64da2d2e966d7561712028b6_Indeed.svg
+  - url: https://cdn.prod.website-files.com/63036fae7a2d87adca378a78/64da2d2e966d7561712028b6_Indeed.svg
+    file: 08_64da2d2e966d7561712028b6_Indeed.svg

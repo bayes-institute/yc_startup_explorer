@@ -1,0 +1,58 @@
+slug: rex-inc
+name: Rex
+website: https://www.rex.inc
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.rex.inc
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.rex.inc/customers/synthesia
+    route: /customers/synthesia
+    file: customers/synthesia.md
+    status: success
+    images_saved: 0
+  - url: https://www.rex.inc/platform
+    route: /platform
+    file: platform.md
+    status: success
+    images_saved: 0
+  - url: https://www.rex.inc/customer-setup
+    route: /customer-setup
+    file: customer-setup.md
+    status: success
+    images_saved: 0
+  - url: https://www.rex.inc/customers
+    route: /customers
+    file: customers.md
+    status: success
+    images_saved: 0
+  - url: https://www.rex.inc/faq
+    route: /faq
+    file: faq.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.rex.inc/_next/static/media/hero-bg.2po-5gksqh7-3.webp?dpl=dpl_3bb797vGEZRfdUuYrpeiXLfwD6f4
+    file: 01_hero-bg_2po-5gksqh7-3.webp
+  - url: https://www.rex.inc/images/security-bg.svg?dpl=dpl_3bb797vGEZRfdUuYrpeiXLfwD6f4
+    file: 02_security-bg.svg
+  - url: https://www.rex.inc/images/security-bg.svg?dpl=dpl_3bb797vGEZRfdUuYrpeiXLfwD6f4
+    file: 03_security-bg.svg
+  - url: https://www.rex.inc/images/security-bg.svg?dpl=dpl_3bb797vGEZRfdUuYrpeiXLfwD6f4
+    file: 04_security-bg.svg
+  - url: https://www.rex.inc/images/partners/sap.svg?dpl=dpl_3bb797vGEZRfdUuYrpeiXLfwD6f4
+    file: 05_sap.svg
+  - url: https://www.rex.inc/images/partners/yc.svg?dpl=dpl_3bb797vGEZRfdUuYrpeiXLfwD6f4
+    file: 06_yc.svg
+  - url: https://www.rex.inc/customers/synthesia-logo-ink.svg?dpl=dpl_3bb797vGEZRfdUuYrpeiXLfwD6f4
+    file: 07_synthesia-logo-ink.svg
+  - url: https://www.rex.inc/customers/synthesia-logo-white.svg?dpl=dpl_3bb797vGEZRfdUuYrpeiXLfwD6f4
+    file: 08_synthesia-logo-white.svg

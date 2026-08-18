@@ -1,0 +1,56 @@
+slug: lemfi
+name: LemFi
+website: https://lemfi.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://lemfi.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://lemfi.com/en-ca/about
+    route: /en-ca/about
+    file: en-ca/about.md
+    status: success
+    images_saved: 0
+  - url: https://lemfi.com/en-ca/international-money-transfer
+    route: /en-ca/international-money-transfer
+    file: en-ca/international-money-transfer.md
+    status: success
+    images_saved: 6
+  - url: https://lemfi.com/en-ca/request-money
+    route: /en-ca/request-money
+    file: en-ca/request-money.md
+    status: success
+    images_saved: 0
+  - url: https://lemfi.com/en-ca/esim
+    route: /en-ca/esim
+    file: en-ca/esim.md
+    status: success
+    images_saved: 2
+  - url: https://blog.lemfi.com/
+    status: failed
+    error: "page.goto: Timeout 22000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://blog.lemfi.com/\", wait"
+images:
+  - url: https://lemfi.com/logos/mtn-mobile-money.png
+    file: 01_mtn-mobile-money.png
+  - url: https://lemfi.com/logos/mpesa.png
+    file: 02_mpesa.png
+  - url: https://lemfi.com/logos/industrial-bank-of-china.svg
+    file: 03_industrial-bank-of-china.svg
+  - url: https://lemfi.com/logos/china-construction-bank.svg
+    file: 04_china-construction-bank.svg
+  - url: https://lemfi.com/logos/ici-bank.svg
+    file: 05_ici-bank.svg
+  - url: https://lemfi.com/logos/sbi-bank.svg
+    file: 06_sbi-bank.svg
+  - url: https://asset.lemfi.com/images-staging/default/appid-74737568-esim-phone.webp?format=webp&quality=80
+    file: 07_appid-74737568-esim-phone.webp
+  - url: https://asset.lemfi.com/images-staging/default/appid-d29edbdc-esim-pakistan.png?format=webp&quality=80
+    file: 08_appid-d29edbdc-esim-pakistan.png

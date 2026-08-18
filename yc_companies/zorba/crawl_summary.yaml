@@ -1,0 +1,58 @@
+slug: zorba
+name: Zorba
+website: https://www.getzorba.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.getzorba.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 7
+  - url: https://www.getzorba.com/faq
+    route: /faq
+    file: faq.md
+    status: success
+    images_saved: 1
+  - url: https://www.getzorba.com/faq/how-can-i-submit-details-and-information-about-my-properties-to-you
+    route: /faq/how-can-i-submit-details-and-information-about-my-properties-to-you
+    file: faq/how-can-i-submit-details-and-information-about-my-properties-to-you.md
+    status: success
+    images_saved: 0
+  - url: https://www.getzorba.com/faq/how-quickly-can-you-close
+    route: /faq/how-quickly-can-you-close
+    file: faq/how-quickly-can-you-close.md
+    status: success
+    images_saved: 0
+  - url: https://www.getzorba.com/faq/how-are-you-structured
+    route: /faq/how-are-you-structured
+    file: faq/how-are-you-structured.md
+    status: success
+    images_saved: 0
+  - url: https://www.getzorba.com/faq/how-does-the-revenue-share-program-work
+    route: /faq/how-does-the-revenue-share-program-work
+    file: faq/how-does-the-revenue-share-program-work.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.getzorba.com/img/landing-pages/funds/fund-hero-visual.png
+    file: 01_fund-hero-visual.png
+  - url: https://www.getzorba.com/img/landing-pages/funds/phone-funds.png
+    file: 02_phone-funds.png
+  - url: https://www.getzorba.com/img/brand/zorba-logo-black.png
+    file: 03_zorba-logo-black.png
+  - url: https://www.getzorba.com/img/brand/zorba-logo-black.png
+    file: 04_zorba-logo-black.png
+  - url: https://www.getzorba.com/img/layout/footer/instagram.svg
+    file: 05_instagram.svg
+  - url: https://www.getzorba.com/img/layout/footer/linkedin.svg
+    file: 06_linkedin.svg
+  - url: https://www.getzorba.com/img/layout/footer/facebook.svg
+    file: 07_facebook.svg
+  - url: https://www.getzorba.com/img/brand/zorba-logo-black.png
+    file: 08_zorba-logo-black.png

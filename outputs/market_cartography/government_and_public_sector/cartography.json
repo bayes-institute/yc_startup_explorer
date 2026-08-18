@@ -1,0 +1,161 @@
+{
+  "industry": "Government & Public Sector",
+  "slug": "government_and_public_sector",
+  "company_count": 31,
+  "depth": "L1/L2",
+  "primary_axis": "Mission domain and buyer agency type — the government function being served determines the regulatory regime, procurement pathway, data moat, and competitive boundary far more sharply than any horizontal technology or product attribute.",
+  "candidate_axes": [
+    {
+      "axis": "Government Function / Mission Domain",
+      "structure": "Defense & national security → public safety & criminal justice → civilian government administration → democratic participation → access, rights & civil society",
+      "why_works": "Creates the sharpest competitive and regulatory boundaries: defense hardware companies (AICE, Albacore) operate under ITAR and sell to DoD through defense acquisition; civic SaaS companies (Just Appraised, Seneca Systems) sell via municipal RFP under entirely different procurement rules. Buyer personas, sales cycles, and data moats differ fundamentally across domains.",
+      "why_fails": "Some companies span multiple domains (Govly facilitates procurement across many government functions; SpruceID serves both government and enterprise); strict single-assignment requires a best-home rule."
+    },
+    {
+      "axis": "Buyer Identity (Who Pays)",
+      "structure": "Federal/DoD → state/local government → private sector with government exposure → individual citizens",
+      "why_works": "Cleanly separates DoD buyers from city/county governments from families of incarcerated people; useful for sales motion analysis.",
+      "why_fails": "Multiple companies serve the same buyer type for entirely different purposes (Onebrief, AICE, and Guardian RF all sell to DoD but compete in separate niches); buyer identity alone cannot distinguish competitive clusters."
+    },
+    {
+      "axis": "Hardware vs. Software (Technology Modality)",
+      "structure": "Physical platforms and sensors → software and data platforms",
+      "why_works": "Creates a clean macro-split between defense hardware startups (drones, radars) and GovTech SaaS; useful for capital intensity and manufacturing-moat analysis.",
+      "why_fails": "Oversimplified — a voting machine company and a police AI company are both 'software' but compete in completely unrelated markets; hardware label does not capture functional differentiation within defense."
+    },
+    {
+      "axis": "Government-Facing vs. Citizen-Facing",
+      "structure": "Internal government operations → citizen service delivery and access",
+      "why_works": "Separates tools purchased and operated by government from tools used by individuals interacting with the state.",
+      "why_fails": "Ignores the defense vs. civilian government distinction, which is far more consequential for competition; many products blur the line (Seneca Systems is bought by government to serve citizens)."
+    },
+    {
+      "axis": "Commercial vs. Mission / Nonprofit",
+      "structure": "For-profit ventures → nonprofit and mission-driven organizations",
+      "why_works": "Explains revenue model differences (grants, contracts, SaaS subscriptions) and organizational incentives.",
+      "why_fails": "Does not create real competitive boundaries; nonprofits and for-profits can operate in the same segment with overlapping products (Recidiviz and commercial criminal justice data vendors)."
+    }
+  ],
+  "taxonomy": [
+    {
+      "l1": "Defense & National Security",
+      "definition": "Companies building physical platforms, sensors, and command software for military, naval, and national security agencies. Products operate under defense acquisition regulations (ITAR, FAR defense supplements) with primary buyers in DoD, DHS, allied defense ministries, and prime contractors.",
+      "boundary_in": "Autonomous weapons systems, uncrewed aerial and underwater platforms, counter-drone technology, space domain awareness, soldier-worn systems, and military planning software.",
+      "boundary_out": "Law enforcement tech not procured through defense channels; general government IT; civilian applications that may use similar sensor technology.",
+      "children": [
+        {
+          "l2": "Autonomous Weapons & Uncrewed Platforms",
+          "definition": "Mass-producible, software-driven weapons and uncrewed vehicles — strike drones, loitering munitions, and long-range underwater platforms — designed for scalable attrition warfare. Companies: AICE, Albacore Inc., Tenet Industries."
+        },
+        {
+          "l2": "Threat Detection & Counter-UAS",
+          "definition": "Radar, RF, and kinetic systems that detect, track, identify, and defeat or neutralize adversarial drone threats at airfields, critical infrastructure, and forward operating positions. Companies: ApolloShield, Guardian RF, Milliray, Perseus Defense."
+        },
+        {
+          "l2": "Domain Awareness & Reconnaissance",
+          "definition": "Sensors and wearable systems that extend human perception — monitoring satellites in orbit and giving ground troops eyes-on-target from behind cover. Companies: HEO Robotics, Ravn."
+        },
+        {
+          "l2": "Military Operations Software",
+          "definition": "Collaborative planning and headquarters workflow software designed for the rigorous multi-stakeholder processes of military operations. Companies: Onebrief."
+        }
+      ]
+    },
+    {
+      "l1": "Public Safety & Criminal Justice",
+      "definition": "Technology serving law enforcement agencies, correctional systems, and criminal justice reform. Buyers include police departments, sheriffs, district attorneys, state departments of corrections, and justice-reform nonprofits. Regulated under civil liberties law, privacy statutes, and state criminal procedure rules.",
+      "boundary_in": "Police workflow AI, law enforcement video intelligence, criminal justice data infrastructure, and services for justice-impacted individuals.",
+      "boundary_out": "Military/defense systems (different procurement and regulatory path); general government IT not specific to public safety.",
+      "children": [
+        {
+          "l2": "Law Enforcement AI & Situational Awareness",
+          "definition": "AI tools that process body camera footage, live video feeds, and incident data to reduce officer paperwork burden and give security teams real-time threat intelligence. Companies: Abel Police, Protent."
+        },
+        {
+          "l2": "Criminal Justice Reform & Data",
+          "definition": "Open-source data platforms and consumer services that improve transparency, fairness, and human outcomes within the criminal justice system. Companies: Recidiviz."
+        }
+      ]
+    },
+    {
+      "l1": "Civilian Government Administration & Operations",
+      "definition": "Software platforms that help government agencies run internal operations, comply with regulations, manage constituent relationships, and make better decisions. Buyers are government IT, operations, finance, and department heads at federal, state, and local levels, procured through traditional eProcurement or cooperative purchasing vehicles.",
+      "boundary_in": "Procurement tools, workflow automation, department-specific admin platforms, government contracting marketplaces, digital identity infrastructure, and decision-support analytics.",
+      "boundary_out": "Defense systems; election and democratic participation technology; citizen-facing advocacy tools not bought by government.",
+      "children": [
+        {
+          "l2": "Procurement & Government Market Access",
+          "definition": "Platforms that streamline how government agencies issue RFPs and evaluate bids, and how contractors discover and pursue government opportunities. Companies: Bonfire, Govly."
+        },
+        {
+          "l2": "Workflow Automation & Records Compliance",
+          "definition": "AI agents and SaaS tools that automate government records management, FOIA request processing, and the workflows by which private entities respond to government legal demands. Companies: GovGuard, Kodex."
+        },
+        {
+          "l2": "Government Intelligence & Decision Support",
+          "definition": "Systems of record and collective intelligence platforms that track legislation, regulatory activity, and organizational signals to improve government affairs and executive decision-making. Companies: GovPredict, Inkling."
+        },
+        {
+          "l2": "Domain-Specific Local Government Software",
+          "definition": "Vertical SaaS platforms purpose-built for specific local government departments — tax assessment, housing data, and constituent service management — that replace legacy or manual workflows. Companies: Just Appraised, Tolemi, Seneca Systems."
+        },
+        {
+          "l2": "Government Digital Infrastructure & Security",
+          "definition": "Foundational infrastructure enabling governments to issue verifiable digital credentials and protect their applications against runtime attacks and fraud. Companies: SpruceID, RASPIRE."
+        }
+      ]
+    },
+    {
+      "l1": "Democratic Participation & Civic Engagement",
+      "definition": "Technology supporting democratic processes, voter mobilization, campaign organizing, and citizen-government deliberation. Buyers range from election administrators to political campaigns to municipal governments seeking citizen input.",
+      "boundary_in": "Voting machine hardware and software, online deliberation platforms, campaign organizing tools, and citizen sentiment measurement.",
+      "boundary_out": "Government internal operations; social services; defense.",
+      "children": [
+        {
+          "l2": "Campaign Technology & Organizing",
+          "definition": "Mobile-first platforms enabling political campaigns and advocacy organizations to conduct distributed organizing, peer-to-peer contact, and voter mobilization at scale. Companies: Impactive."
+        },
+        {
+          "l2": "Democratic Infrastructure",
+          "definition": "Core infrastructure for the democratic process itself — open-source voting machines and online platforms for legislative deliberation and participatory policy-making. Companies: DemocracyOS, VotingWorks."
+        },
+        {
+          "l2": "Citizen Sentiment & Feedback",
+          "definition": "Real-time polling and feedback systems that give cities and governments near-continuous measurement of how residents perceive government performance and service quality. Companies: Elucd."
+        }
+      ]
+    },
+    {
+      "l1": "Access, Rights & Civil Society",
+      "definition": "Organizations — often nonprofit or mission-driven — that help individuals access government systems, exercise legal rights, or overcome systemic barriers created by the state. The primary beneficiary is the individual rather than the government agency, even when government is a buyer or partner.",
+      "boundary_in": "Immigration self-help tools, prison communications services, survivor economic empowerment programs, and civil society decision-support technology.",
+      "boundary_out": "Tools primarily sold to and operated by government agencies; defense and law enforcement systems.",
+      "children": [
+        {
+          "l2": "Individual Access to Government Systems",
+          "definition": "Consumer platforms that help individuals navigate bureaucratic processes — citizenship applications and communication with incarcerated family members — at a fraction of the professional-fee cost. Companies: SimpleCitizen, Pigeonly."
+        },
+        {
+          "l2": "Civil Society & Social Empowerment",
+          "definition": "Nonprofit technology organizations that use software training and economic empowerment to help marginalized populations — specifically trafficking survivors — rebuild independence outside the systems that harmed them. Companies: AnnieCannons."
+        }
+      ]
+    }
+  ],
+  "crowded_areas": [
+    "Defense > Threat Detection & Counter-UAS: four companies (ApolloShield, Guardian RF, Milliray, Perseus Defense) all addressing the same drone threat problem with different sensor modalities and defeat mechanisms",
+    "Defense > Autonomous Weapons & Uncrewed Platforms: three companies (AICE, Albacore, Tenet Industries) building mass-producible uncrewed systems, creating direct competition on cost and production scale",
+    "Civilian Government Administration > Domain-Specific Local Government Software: three companies (Just Appraised, Tolemi, Seneca Systems) targeting local government departments with vertical SaaS, competing for fragmented municipal IT budgets"
+  ],
+  "white_spaces": [
+    "Public health IT and disease surveillance for health departments and CDC-equivalent agencies",
+    "K-12 and public education administration — no companies serving school districts or state education agencies",
+    "Transportation and infrastructure asset management for departments of transportation",
+    "Social services and benefits administration — no tools for Medicaid eligibility, SNAP, housing assistance, or welfare case management",
+    "Immigration enforcement and visa processing beyond citizen-side self-help",
+    "Public finance, budgeting, and fiscal transparency tools for government CFOs",
+    "Climate monitoring, environmental compliance, and sustainability reporting for government environmental agencies",
+    "Emergency management and disaster response coordination platforms"
+  ],
+  "market_synthesis": "The Government & Public Sector market bifurcates sharply between defense and national security tech — driven by modern autonomous-warfare realities — and civilian GovTech, which remains fragmented across procurement, administration, criminal justice, democratic participation, and citizen access. The counter-UAS and autonomous-platform niches have attracted the heaviest concentration of capital, reflecting urgent DoD demand, while civilian GovTech is broadly underserved relative to the scale of government operations, with entire domains like social services, public health, and transportation almost entirely absent from the corpus. The most structurally distinct segment is democratic participation infrastructure, which sits at the intersection of civic mission and commercial risk, with no clear path to scale and therefore the highest rate of nonprofit and acquired-company outcomes."
+}

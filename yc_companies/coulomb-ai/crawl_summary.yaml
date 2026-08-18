@@ -1,0 +1,58 @@
+slug: coulomb-ai
+name: Coulomb AI
+website: https://coulomb.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://coulomb.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 5
+  - url: https://coulomb.ai/BatteryObservabilityPlatform
+    route: /BatteryObservabilityPlatform
+    file: BatteryObservabilityPlatform.md
+    status: success
+    images_saved: 3
+  - url: https://coulomb.ai/BatteryHealthAssessment
+    route: /BatteryHealthAssessment
+    file: BatteryHealthAssessment.md
+    status: success
+    images_saved: 0
+  - url: https://coulomb.ai/JoinUs
+    route: /JoinUs
+    file: JoinUs.md
+    status: success
+    images_saved: 0
+  - url: https://coulomb.ai/JoinUs/LeadPlatformDeveloper
+    route: /JoinUs/LeadPlatformDeveloper
+    file: JoinUs/LeadPlatformDeveloper.md
+    status: success
+    images_saved: 0
+  - url: https://coulomb.ai/BatteryManufacturer
+    route: /BatteryManufacturer
+    file: BatteryManufacturer.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://coulomb.ai/_next/static/media/Globe.80cd092c.svg
+    file: 01_Globe_80cd092c.svg
+  - url: https://coulomb.ai/_next/static/media/UnifiedAnalytics.19ae6cd4.svg
+    file: 02_UnifiedAnalytics_19ae6cd4.svg
+  - url: https://coulomb.ai/_next/static/media/Performance.9edb8e4a.svg
+    file: 03_Performance_9edb8e4a.svg
+  - url: https://coulomb.ai/_next/static/media/Sustainability.45fa594e.svg
+    file: 04_Sustainability_45fa594e.svg
+  - url: https://coulomb.ai/_next/static/media/DottedLine.58f1c24f.svg
+    file: 05_DottedLine_58f1c24f.svg
+  - url: https://coulomb.ai/_next/static/media/StreamingBatteryData.07e1677b.svg
+    file: 06_StreamingBatteryData_07e1677b.svg
+  - url: https://coulomb.ai/_next/static/media/MLAnamoly.f3bac3f1.svg
+    file: 07_MLAnamoly_f3bac3f1.svg
+  - url: https://coulomb.ai/_next/static/media/PredictiveAnalytics.fb254289.svg
+    file: 08_PredictiveAnalytics_fb254289.svg

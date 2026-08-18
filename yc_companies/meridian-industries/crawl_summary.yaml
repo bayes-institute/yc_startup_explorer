@@ -1,0 +1,42 @@
+slug: meridian-industries
+name: Meridian Industries
+website: https://mora.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://mora.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://mora.com/solutions/use-case/product-analytics
+    route: /solutions/use-case/product-analytics
+    file: solutions/use-case/product-analytics.md
+    status: success
+    images_saved: 0
+  - url: https://mora.com/solutions/use-case/gtm-analytics
+    route: /solutions/use-case/gtm-analytics
+    file: solutions/use-case/gtm-analytics.md
+    status: success
+    images_saved: 0
+  - url: https://mora.com/solutions/use-case/revenue-ops
+    route: /solutions/use-case/revenue-ops
+    file: solutions/use-case/revenue-ops.md
+    status: success
+    images_saved: 0
+  - url: https://mora.com/solutions/use-case/executive-reporting
+    route: /solutions/use-case/executive-reporting
+    file: solutions/use-case/executive-reporting.md
+    status: success
+    images_saved: 0
+  - url: https://mora.com/customers
+    route: /customers
+    file: customers.md
+    status: success
+    images_saved: 0
+images: []

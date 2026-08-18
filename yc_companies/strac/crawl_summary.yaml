@@ -1,0 +1,57 @@
+slug: strac
+name: Strac
+website: https://www.strac.io/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.strac.io/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.strac.io/email-security-solutions
+    status: failed
+    error: "page.goto: Timeout 22000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.strac.io/email-sec"
+  - url: https://www.strac.io/enterprise-dlp
+    route: /enterprise-dlp
+    file: enterprise-dlp.md
+    status: success
+    images_saved: 0
+  - url: https://www.strac.io/integration/chatgpt-dlp
+    route: /integration/chatgpt-dlp
+    file: integration/chatgpt-dlp.md
+    status: success
+    images_saved: 0
+  - url: https://www.strac.io/data-security-posture-management-dspm
+    route: /data-security-posture-management-dspm
+    file: data-security-posture-management-dspm.md
+    status: success
+    images_saved: 0
+  - url: https://www.strac.io/integration/slack-dlp
+    route: /integration/slack-dlp
+    file: integration/slack-dlp.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://cdn.prod.website-files.com/61b258bb599d177e751d9288/61b258bb599d1721bc1d92ef_image-1-home-hero-dark-template.svg
+    file: 01_61b258bb599d1721bc1d92ef_image-1-hom.svg
+  - url: https://cdn.prod.website-files.com/61b258bb599d177e751d9288/653c4086c7456fcd911dd193_Strac%20Logo.webp
+    file: 02_653c4086c7456fcd911dd193_Strac_20Log.webp
+  - url: https://cdn.prod.website-files.com/61b258bb599d177e751d9288/61d52c606457f630e3e98dc7_yc.png
+    file: 03_61d52c606457f630e3e98dc7_yc.png
+  - url: https://cdn.prod.website-files.com/61b258bb599d177e751d9288/69ee6c0323482a5f635db8b7_strac-data-lineage.webp
+    file: 04_69ee6c0323482a5f635db8b7_strac-data-.webp
+  - url: https://cdn.prod.website-files.com/61b258bb599d177e751d9288/6a169f6d3787970fe6cdff2b_Strac-MCP-DLP.png
+    file: 05_6a169f6d3787970fe6cdff2b_Strac-MCP-D.png
+  - url: https://cdn.prod.website-files.com/61b258bb599d177e751d9288/64f6bb2a17294453f667ccd5_HomePage-DLP-Strac.webp
+    file: 06_64f6bb2a17294453f667ccd5_HomePage-DL.webp
+  - url: https://cdn.prod.website-files.com/61b258bb599d177e751d9288/698cfbfb30b7552b818f652d_Browser-DLP-Gen-AI%20(1).gif
+    file: 07_698cfbfb30b7552b818f652d_Browser-DLP.gif
+  - url: https://cdn.prod.website-files.com/61b258bb599d177e751d9288/61cfa810e3175c390d83b42e_Intercom.webp
+    file: 08_61cfa810e3175c390d83b42e_Intercom.webp

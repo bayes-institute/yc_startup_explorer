@@ -1,0 +1,42 @@
+slug: phase-biolabs
+name: Phase Biolabs
+website: https://www.phasebiolabs.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.phasebiolabs.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://phasebiolabs.com/about-us
+    route: /about-us
+    file: about-us.md
+    status: success
+    images_saved: 0
+  - url: https://phasebiolabs.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://phasebiolabs.com/technology
+    route: /technology
+    file: technology.md
+    status: success
+    images_saved: 0
+  - url: https://phasebiolabs.com/valorise
+    route: /valorise
+    file: valorise.md
+    status: success
+    images_saved: 0
+  - url: https://phasebiolabs.com/career
+    route: /career
+    file: career.md
+    status: success
+    images_saved: 0
+images: []

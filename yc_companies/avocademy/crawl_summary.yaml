@@ -1,0 +1,60 @@
+slug: avocademy
+name: Avocademy
+website: http://www.Avocademy.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://www.Avocademy.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://avocademy.com/pages/faqs
+    route: /pages/faqs
+    file: pages/faqs.md
+    status: success
+    images_saved: 0
+  - url: https://www.avocademy.com/pages/ux-design-ai-products
+    route: /pages/ux-design-ai-products
+    file: pages/ux-design-ai-products.md
+    status: success
+    images_saved: 0
+  - url: https://www.avocademy.com/products/ux-ui-design-career-accelerator
+    route: /products/ux-ui-design-career-accelerator
+    file: products/ux-ui-design-career-accelerator.md
+    status: success
+    images_saved: 0
+  - url: https://www.avocademy.com/pages/faqs
+    route: /pages/faqs
+    file: pages/faqs.md
+    status: success
+    images_saved: 0
+  - url: https://www.avocademy.com/products/offer-ux-ui-design-for-ai-products
+    route: /products/offer-ux-ui-design-for-ai-products
+    file: products/offer-ux-ui-design-for-ai-products.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.avocademy.com/cdn/shop/files/Photos_4d07d696-f512-4b95-8066-0dc52c09d414.png?v=1727292696
+    file: 01_Photos_4d07d696-f512-4b95-8066-0dc52.png
+  - url: https://www.avocademy.com/cdn/shop/files/Right_Column.png?v=1712871573&width=327
+    file: 02_Right_Column.png
+  - url: >-
+      https://www.avocademy.com/cdn/shop/files/image_hero_right_column_desktop_0d43963a-556d-4b75-8272-518c1ebe3505.png?height=722&v=1711669261
+    file: 03_image_hero_right_column_desktop_0d43.png
+  - url: https://www.avocademy.com/cdn/shop/files/forbs.png?height=105&v=1712857921
+    file: 04_forbs.png
+  - url: https://www.avocademy.com/cdn/shop/files/forbs.png?height=105&v=1712857921
+    file: 05_forbs.png
+  - url: https://www.avocademy.com/cdn/shop/files/Photos_b5f0f217-a4ec-4adf-bc87-ad95e5525e61.png?v=1725652180&width=327
+    file: 06_Photos_b5f0f217-a4ec-4adf-bc87-ad95e.png
+  - url: >-
+      https://www.avocademy.com/cdn/shop/files/Frame_427319182_1dbfbb4f-1c74-4dea-9d9b-de7e22cb3e29.png?v=1711560955&width=1000
+    file: 07_Frame_427319182_1dbfbb4f-1c74-4dea-9.png
+  - url: https://www.avocademy.com/cdn/shop/files/Best_Online_Bootcamp_Badge_2024_1.png?height=105&v=1729863357
+    file: 08_Best_Online_Bootcamp_Badge_2024_1.png

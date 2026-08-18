@@ -1,0 +1,58 @@
+slug: voker
+name: Voker
+website: https://voker.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://voker.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://voker.ai/product
+    route: /product
+    file: product.md
+    status: success
+    images_saved: 0
+  - url: https://docs.voker.ai/overview
+    route: /overview
+    file: overview.md
+    status: success
+    images_saved: 0
+  - url: https://docs.voker.ai/platform/analytics
+    route: /platform/analytics
+    file: platform/analytics.md
+    status: success
+    images_saved: 0
+  - url: https://docs.voker.ai/platform/summaries#person-summaries
+    route: /platform/summaries
+    file: platform/summaries.md
+    status: success
+    images_saved: 0
+  - url: https://docs.voker.ai/platform/smart-skills
+    route: /platform/smart-skills
+    file: platform/smart-skills.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/69d57891b4f6c4aff88c95ff/69f2939e296e4200cedec4a6_VOKER_HIRES-_98_small.jpg
+    file: 01_69f2939e296e4200cedec4a6_VOKER_HIRES.jpg
+  - url: https://cdn.prod.website-files.com/69d57891b4f6c4aff88c95ff/69f2939f14d27f36ac149ef9_VOKER_HIRES-_13_small.jpg
+    file: 02_69f2939f14d27f36ac149ef9_VOKER_HIRES.jpg
+  - url: https://cdn.prod.website-files.com/69d57891b4f6c4aff88c95ff/69f2939f14d27f36ac149ef9_VOKER_HIRES-_13_small.jpg
+    file: 03_69f2939f14d27f36ac149ef9_VOKER_HIRES.jpg
+  - url: https://cdn.prod.website-files.com/69d57891b4f6c4aff88c95ff/69f2939e1f847295446fec9f_VOKER_HIRES-_136_small.jpg
+    file: 04_69f2939e1f847295446fec9f_VOKER_HIRES.jpg
+  - url: https://cdn.prod.website-files.com/69d57891b4f6c4aff88c95ff/6a0ce580e8017ceb2d0a9c60_x.svg
+    file: 05_6a0ce580e8017ceb2d0a9c60_x.svg
+  - url: https://cdn.prod.website-files.com/69d57891b4f6c4aff88c95ff/69f2939e1f847295446fec9f_VOKER_HIRES-_136_small.jpg
+    file: 06_69f2939e1f847295446fec9f_VOKER_HIRES.jpg
+  - url: https://cdn.prod.website-files.com/69d57891b4f6c4aff88c95ff/69ea4bf7857d672aa38575db_Vector%20(1).svg
+    file: 07_69ea4bf7857d672aa38575db_Vector_20_1.svg
+  - url: https://cdn.prod.website-files.com/69d57891b4f6c4aff88c95ff/69d6cf197ba8b9d688657ed4_Checkmark.svg
+    file: 08_69d6cf197ba8b9d688657ed4_Checkmark.svg

@@ -1,0 +1,47 @@
+slug: cofactr
+name: Cofactr
+website: https://www.cofactr.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 7
+pages_failed: 0
+images_downloaded: 0
+error: null
+pages:
+  - url: https://www.cofactr.com/
+    route: /
+    file: index.md
+    status: success
+    images: 0
+  - url: https://blog.cofactr.com/case-studies/how-salient-motion-reduced-production-cycles-to-3-weeks-with-cofactr
+    route: /case-studies/how-salient-motion-reduced-production-cycles-to-3-weeks-with-cofactr
+    file: case-studies/how-salient-motion-reduced-production-cycles-to-3-weeks-with-cofactr.md
+    status: success
+    images: 0
+  - url: >-
+      https://www.cofactr.com/case-studies/how-salient-motion-reduced-their-production-cycles-to-3-weeks-with-cofactr#main
+    route: /case-studies/how-salient-motion-reduced-their-production-cycles-to-3-weeks-with-cofactr
+    file: case-studies/how-salient-motion-reduced-their-production-cycles-to-3-weeks-with-cofactr.md
+    status: success
+    images: 0
+  - url: https://www.cofactr.com/product-tours
+    route: /product-tours
+    file: product-tours.md
+    status: success
+    images: 0
+  - url: https://www.cofactr.com/case-studies/how-stoke-space-streamlined-component-logistics-with-cofactr
+    route: /case-studies/how-stoke-space-streamlined-component-logistics-with-cofactr
+    file: case-studies/how-stoke-space-streamlined-component-logistics-with-cofactr.md
+    status: success
+    images: 0
+  - url: https://blog.cofactr.com/case-studies/how-neros-technologies-scaled-their-hardware-operations-by-10x-with-cofactr
+    route: /case-studies/how-neros-technologies-scaled-their-hardware-operations-by-10x-with-cofactr
+    file: case-studies/how-neros-technologies-scaled-their-hardware-operations-by-10x-with-cofactr.md
+    status: success
+    images: 0
+  - url: https://www.cofactr.com/case-studies/how-diode-computers-connected-pcb-design-directly-to-sourcing-with-cofactr
+    route: /case-studies/how-diode-computers-connected-pcb-design-directly-to-sourcing-with-cofactr
+    file: case-studies/how-diode-computers-connected-pcb-design-directly-to-sourcing-with-cofactr.md
+    status: success
+    images: 0
+images: []

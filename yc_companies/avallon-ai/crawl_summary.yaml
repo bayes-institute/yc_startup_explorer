@@ -1,0 +1,42 @@
+slug: avallon-ai
+name: Avallon AI
+website: https://www.avallon.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.avallon.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.avallon.ai/security
+    route: /security
+    file: security.md
+    status: success
+    images_saved: 0
+  - url: https://www.avallon.ai/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.avallon.ai/athens-case-study
+    route: /athens-case-study
+    file: athens-case-study.md
+    status: success
+    images_saved: 0
+  - url: https://www.avallon.ai/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.avallon.ai/johnston-associates
+    route: /johnston-associates
+    file: johnston-associates.md
+    status: success
+    images_saved: 0
+images: []

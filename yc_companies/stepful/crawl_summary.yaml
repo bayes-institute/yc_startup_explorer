@@ -1,0 +1,61 @@
+slug: stepful
+name: Stepful
+website: https://www.stepful.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.stepful.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.stepful.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.stepful.com/faq
+    route: /faq
+    file: faq.md
+    status: success
+    images_saved: 0
+  - url: https://www.stepful.com/programs
+    route: /programs
+    file: programs.md
+    status: success
+    images_saved: 0
+  - url: https://www.stepful.com/medical-assistant
+    route: /medical-assistant
+    file: medical-assistant.md
+    status: success
+    images_saved: 0
+  - url: https://www.stepful.com/pharmacy-tech
+    route: /pharmacy-tech
+    file: pharmacy-tech.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/60fae2951956f7e83dd6018b/68d575c57aece082250b2a1b_DA%20image.webp
+    file: 01_68d575c57aece082250b2a1b_DA_20image.webp
+  - url: >-
+      https://cdn.prod.website-files.com/60fae2951956f7e83dd6018b/68bd39bed7a2b59d417f3610_LP%20Testing%20Frame%203%201.webp
+    file: 02_68bd39bed7a2b59d417f3610_LP_20Testin.webp
+  - url: >-
+      https://cdn.prod.website-files.com/60fae2951956f7e83dd6018b/68bd39bed7a2b59d417f3610_LP%20Testing%20Frame%203%201.webp
+    file: 03_68bd39bed7a2b59d417f3610_LP_20Testin.webp
+  - url: >-
+      https://cdn.prod.website-files.com/60fae2951956f7e83dd6018b/68bd39bed7a2b59d417f3610_LP%20Testing%20Frame%203%201.webp
+    file: 04_68bd39bed7a2b59d417f3610_LP_20Testin.webp
+  - url: https://cdn.prod.website-files.com/60fae2951956f7e83dd6018b/68cc00e1cd8d3e9b37f3ebfa_card%20(7).webp
+    file: 05_68cc00e1cd8d3e9b37f3ebfa_card_20_7_.webp
+  - url: https://cdn.prod.website-files.com/60fae2951956f7e83dd6018b/68cc0135b38962959c4b298c_card%20(8).webp
+    file: 06_68cc0135b38962959c4b298c_card_20_8_.webp
+  - url: https://cdn.prod.website-files.com/60fae2951956f7e83dd6018b/68f25987baa6aeb722649249_Kary_Vicioso%20(1).webp
+    file: 07_68f25987baa6aeb722649249_Kary_Vicios.webp
+  - url: https://cdn.prod.website-files.com/60fae2951956f7e83dd6018b/68f25987baa6aeb722649249_Kary_Vicioso%20(1).webp
+    file: 08_68f25987baa6aeb722649249_Kary_Vicios.webp

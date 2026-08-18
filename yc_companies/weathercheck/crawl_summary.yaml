@@ -1,0 +1,56 @@
+slug: weathercheck
+name: WeatherCheck
+website: https://www.weathercheck.co/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.weathercheck.co/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://weathercheck.co/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://weathercheck.co/visit/luckyrollers/
+    route: /visit/luckyrollers/
+    file: visit/luckyrollers.md
+    status: success
+    images_saved: 0
+  - url: https://weathercheck.co/visit/betpanda/
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://weathercheck.co/visit/"
+  - url: https://weathercheck.co/visit/coincasino-4/
+    route: /visit/coincasino-4/
+    file: visit/coincasino-4.md
+    status: success
+    images_saved: 0
+  - url: https://weathercheck.co/visit/cryptorino/
+    route: /visit/cryptorino/
+    file: visit/cryptorino.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://weathercheck.co/assets/01kypqwcjdh21t7dk8yhe626gz.svg
+    file: 01_01kypqwcjdh21t7dk8yhe626gz.svg
+  - url: https://weathercheck.co/assets/01kypqxpkbttt5jg34z0ka2764.svg
+    file: 02_01kypqxpkbttt5jg34z0ka2764.svg
+  - url: https://weathercheck.co/assets/01kyprehaazste7awby9cb5tv6.svg
+    file: 03_01kyprehaazste7awby9cb5tv6.svg
+  - url: https://weathercheck.co/assets/01kyprfjnp3nq5bpzej14yv0rh.svg
+    file: 04_01kyprfjnp3nq5bpzej14yv0rh.svg
+  - url: https://weathercheck.co/assets/01kyprhw5x7pcfdw43fs9mh0ak.svg
+    file: 05_01kyprhw5x7pcfdw43fs9mh0ak.svg
+  - url: https://weathercheck.co/assets/01kyprna773cqqfgybjfgyz9xf.svg
+    file: 06_01kyprna773cqqfgybjfgyz9xf.svg
+  - url: https://weathercheck.co/assets/01kyprve5sea0wkt4076k9w7jw.svg
+    file: 07_01kyprve5sea0wkt4076k9w7jw.svg
+  - url: https://weathercheck.co/assets/01kyprq2znkzn4ztxfxrj18xt4.svg
+    file: 08_01kyprq2znkzn4ztxfxrj18xt4.svg

@@ -1,0 +1,42 @@
+slug: harbera
+name: Harbera
+website: https://harbera.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://harbera.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://harbera.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://harbera.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://harbera.com/faq
+    route: /faq
+    file: faq.md
+    status: success
+    images_saved: 0
+  - url: https://harbera.com/fee-schedule-automation
+    route: /fee-schedule-automation
+    file: fee-schedule-automation.md
+    status: success
+    images_saved: 0
+  - url: https://harbera.com/credentialing
+    route: /credentialing
+    file: credentialing.md
+    status: success
+    images_saved: 0
+images: []

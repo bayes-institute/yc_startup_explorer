@@ -1,0 +1,63 @@
+slug: fazeshift
+name: Fazeshift
+website: https://www.fazeshift.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.fazeshift.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.fazeshift.com/product/integrations
+    route: /product/integrations
+    file: product/integrations.md
+    status: success
+    images_saved: 0
+  - url: https://www.fazeshift.com/product
+    route: /product
+    file: product.md
+    status: success
+    images_saved: 0
+  - url: https://www.fazeshift.com/product/cash-application
+    route: /product/cash-application
+    file: product/cash-application.md
+    status: success
+    images_saved: 0
+  - url: https://www.fazeshift.com/product/collections
+    route: /product/collections
+    file: product/collections.md
+    status: success
+    images_saved: 0
+  - url: https://www.fazeshift.com/product/contract-review
+    route: /product/contract-review
+    file: product/contract-review.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://cdn.prod.website-files.com/68cc460eb1ba24e13c40c3fc/68d308914aa16c4dc2835985_47305ccb0ce91a30c097c7ff60185cc6_cta-bg.webp
+    file: 01_68d308914aa16c4dc2835985_47305ccb0ce.webp
+  - url: >-
+      https://cdn.prod.website-files.com/68cc460eb1ba24e13c40c3fc/68d40d71b97668854f338e2b_4634c5ee10f643a96aa45368a71e62c3_ai-contract.webp
+    file: 02_68d40d71b97668854f338e2b_4634c5ee10f.webp
+  - url: https://cdn.prod.website-files.com/68cc460eb1ba24e13c40c3fc/68d410962d1a2fc53bdf974e_Group%202085661213.webp
+    file: 03_68d410962d1a2fc53bdf974e_Group_20208.webp
+  - url: >-
+      https://cdn.prod.website-files.com/68cc460eb1ba24e13c40c3fc/68d4122b18fff000211e9022_373cf6dae9dbec77f53469d92449e4cb_Onboarding.webp
+    file: 04_68d4122b18fff000211e9022_373cf6dae9d.webp
+  - url: >-
+      https://cdn.prod.website-files.com/68cc460eb1ba24e13c40c3fc/68d411e636bdcc05e757914b_f296cceda4bad9f60f2a50295cda2efd_payment.webp
+    file: 05_68d411e636bdcc05e757914b_f296cceda4b.webp
+  - url: >-
+      https://cdn.prod.website-files.com/68cc460eb1ba24e13c40c3fc/68d41199cd731402f1cda678_1cb477b7350232784fd6818315754f30_credit.webp
+    file: 06_68d41199cd731402f1cda678_1cb477b7350.webp
+  - url: https://cdn.prod.website-files.com/68cc460eb1ba24e13c40c3fc/68d33233bac42272442a5866_Frame%202147223502.webp
+    file: 07_68d33233bac42272442a5866_Frame_20214.webp
+  - url: https://cdn.prod.website-files.com/68cc460eb1ba24e13c40c3fc/68d33233bac42272442a5866_Frame%202147223502.webp
+    file: 08_68d33233bac42272442a5866_Frame_20214.webp

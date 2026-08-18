@@ -1,0 +1,21 @@
+slug: evolvere-biosciences
+name: Evolvere BioSciences
+website: https://www.evolverebiosciences.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 0
+images_downloaded: 2
+skipped: null
+error: null
+pages:
+  - url: https://www.evolverebiosciences.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 2
+images:
+  - url: https://evolverebiosciences.com/_assets/video/72a0384960879aedd7d4b97915fc187f.jpg
+    file: 01_72a0384960879aedd7d4b97915fc187f.jpg
+  - url: https://evolverebiosciences.com/_assets/media/28835943f6ae7b3a1a8c84d5e7eac0e9.png
+    file: 02_28835943f6ae7b3a1a8c84d5e7eac0e9.png

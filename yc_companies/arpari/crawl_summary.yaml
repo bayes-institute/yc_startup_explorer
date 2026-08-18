@@ -1,0 +1,59 @@
+slug: arpari
+name: Arpari
+website: https://www.arpari.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.arpari.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.arpari.com/use-case/cfo
+    route: /use-case/cfo
+    file: use-case/cfo.md
+    status: success
+    images_saved: 0
+  - url: https://www.arpari.com/use-case/controller
+    route: /use-case/controller
+    file: use-case/controller.md
+    status: success
+    images_saved: 0
+  - url: https://www.arpari.com/use-case/treasury-manager
+    route: /use-case/treasury-manager
+    file: use-case/treasury-manager.md
+    status: success
+    images_saved: 0
+  - url: https://www.arpari.com/use-case/fp-a
+    route: /use-case/fp-a
+    file: use-case/fp-a.md
+    status: success
+    images_saved: 0
+  - url: https://www.arpari.com/use-case/finance-ops
+    route: /use-case/finance-ops
+    file: use-case/finance-ops.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/65add6a49a9426589c2bfb6b/695f6bab6f842586d46f5e66_Frame%2026087635%20(1).png
+    file: 01_695f6bab6f842586d46f5e66_Frame_20260.png
+  - url: https://cdn.prod.website-files.com/65add6a49a9426589c2bfb6b/683696849a961da73469be88_grid%202.svg
+    file: 02_683696849a961da73469be88_grid_202.svg
+  - url: https://cdn.prod.website-files.com/65add6a49a9426589c2bfb6b/68368e162a16778c83ab12e8_ap-ar.png
+    file: 03_68368e162a16778c83ab12e8_ap-ar.png
+  - url: >-
+      https://cdn.prod.website-files.com/65add6a49a9426589c2bfb6b/68368e16aaf7b1d65091e6d9_Live%20Balances%20%26%20Transactions.png
+    file: 04_68368e16aaf7b1d65091e6d9_Live_20Bala.png
+  - url: https://cdn.prod.website-files.com/65add6a49a9426589c2bfb6b/68368e169d4c4cd9830e5290_Custom%20Reports.png
+    file: 05_68368e169d4c4cd9830e5290_Custom_20Re.png
+  - url: https://cdn.prod.website-files.com/65add6a49a9426589c2bfb6b/68368e16e90a8a3bfb3df862_Transaction%20Tagging.png
+    file: 06_68368e16e90a8a3bfb3df862_Transaction.png
+  - url: https://cdn.prod.website-files.com/65add6a49a9426589c2bfb6b/68368e16aaf7b1d65091e6bd_Payments.png
+    file: 07_68368e16aaf7b1d65091e6bd_Payments.png
+  - url: https://cdn.prod.website-files.com/65add6a49a9426589c2bfb6b/695f6991ad3f27ab8b324125_Custom%20Reports.png
+    file: 08_695f6991ad3f27ab8b324125_Custom_20Re.png

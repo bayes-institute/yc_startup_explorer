@@ -1,0 +1,61 @@
+slug: astranis
+name: Astranis
+website: http://www.astranis.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://www.astranis.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.astranis.com/blog/arcturus-usg-demo-ecaa0
+    route: /blog/arcturus-usg-demo-ecaa0
+    file: blog/arcturus-usg-demo-ecaa0.md
+    status: success
+    images_saved: 0
+  - url: >-
+      https://www.astranis.com/blog/astranis-unveils-new-product-vanguard-a-satellite-enabled-mobile-ad-hoc-network-manet-in-partnership-with-persistent-systems-kymeta-and-satcube
+    route: >-
+      /blog/astranis-unveils-new-product-vanguard-a-satellite-enabled-mobile-ad-hoc-network-manet-in-partnership-with-persistent-systems-kymeta-and-satcube
+    file: >-
+      blog/astranis-unveils-new-product-vanguard-a-satellite-enabled-mobile-ad-hoc-network-manet-in-partnership-with-persistent-systems-kymeta-and-satcube.md
+    status: success
+    images_saved: 0
+  - url: https://www.astranis.com/blog/r-gps-demo
+    route: /blog/r-gps-demo
+    file: blog/r-gps-demo.md
+    status: success
+    images_saved: 0
+  - url: https://www.astranis.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.astranis.com/spacecraft
+    route: /spacecraft
+    file: spacecraft.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/66d8f757eb129d1a1706d930/66e202cffb3ca3599af3c121_image%2028%20(1).png
+    file: 01_66e202cffb3ca3599af3c121_image_2028_.png
+  - url: https://cdn.prod.website-files.com/66d8f757eb129d1a1706d930/68af3d87674fb4bb3705ac07_Chunghwa_Telecom.png
+    file: 02_68af3d87674fb4bb3705ac07_Chunghwa_Te.png
+  - url: https://cdn.prod.website-files.com/66db71cbfa4aa686aab4dc62/69fabb8aaa644e2da3e63199_SERIESE%20copy.png
+    file: 03_69fabb8aaa644e2da3e63199_SERIESE_20c.png
+  - url: https://cdn.prod.website-files.com/66d8f757eb129d1a1706d930/672479ec7a30210d02842ccf_MANUFACTURING%20(1).png
+    file: 04_672479ec7a30210d02842ccf_MANUFACTURI.png
+  - url: https://cdn.prod.website-files.com/66d8f757eb129d1a1706d930/67248ad97ccf3de7aaf5916c_satfloor%20(1).jpg
+    file: 05_67248ad97ccf3de7aaf5916c_satfloor_20.jpg
+  - url: https://cdn.prod.website-files.com/66d8f757eb129d1a1706d930/66f0cb130b8189b7dca8a017_MANUFACTURING%20HOMEPAGE.jpg
+    file: 06_66f0cb130b8189b7dca8a017_MANUFACTURI.jpg
+  - url: https://cdn.prod.website-files.com/66d8f757eb129d1a1706d930/66f11272b3f2015fa62d47ff_SpaceForce%20SVG.svg
+    file: 07_66f11272b3f2015fa62d47ff_SpaceForce_.svg
+  - url: https://cdn.prod.website-files.com/66d8f757eb129d1a1706d930/66f9bdfc6b6fd608f72931d5_Astranis%20Logo%20Main.svg
+    file: 08_66f9bdfc6b6fd608f72931d5_Astranis_20.svg

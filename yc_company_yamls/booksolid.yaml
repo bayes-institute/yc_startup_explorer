@@ -1,0 +1,48 @@
+slug: booksolid
+name: BookSolid
+url: https://www.ycombinator.com/companies/booksolid
+tagline: BookSolid is the opentable for tour operators.
+description: null
+batch: W12
+batch_name: Winter 2012
+status: Inactive
+year_founded: null
+team_size: null
+location: null
+city: null
+country: null
+industries:
+  - Marketplace
+  - Travel
+market_industries:
+  primary: Commerce & Marketplaces
+  secondary: Hospitality & Travel
+  segment:
+    l1: Multi-Sided Marketplace Platforms
+    l2: Services, Experiences & Expert Marketplaces
+    confidence: 0.7
+    adjacent: Commerce Enablement Infrastructure > Storefront, Checkout & Commerce Experience Tools
+    rationale: OpenTable-style platform for tour operators; matches tour operators with customers but sparse description limits confidence.
+tags: null
+links:
+  website: http://booksolid.com
+  linkedin: null
+  twitter: null
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/booksolid
+  github: null
+founders:
+  - name: Travis Kiefer
+    role: Founder/CEO
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/kieftrav/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/434b8201afb417c10e8ff9ddf4ef7ad69fbc0558.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 23
+  small_logo_url: null
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

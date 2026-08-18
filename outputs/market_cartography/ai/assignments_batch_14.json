@@ -1,0 +1,722 @@
+[
+  {
+    "slug": "kenobi",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Revenue > Sales & Prospecting",
+    "rationale": "Kenobi personalizes marketing landing pages for each visitor based on ICP signals, installed via a single code snippet. The core value is conversion-rate optimization and personalized marketing — a clear marketing and growth workflow tool sold to B2B companies."
+  },
+  {
+    "slug": "kernal-biologics",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Drug Discovery & Biological R&D",
+    "confidence": 0.87,
+    "adjacent": "Vertical Intelligence > Life Sciences > Labs, Trials & Biomanufacturing",
+    "rationale": "Kernal Bio develops mRNA 2.0 immunotherapies using selective mRNA-LNP technology for cancer and autoimmune diseases — a biotech therapeutic discovery company whose primary product is a therapeutic pipeline, not software. This firmly belongs in Life Sciences drug discovery."
+  },
+  {
+    "slug": "kernel",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Browser & Computer-Use Infrastructure",
+    "confidence": 0.93,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "KERNEL is open-source infrastructure for AI agents to access the internet via managed headful browsers, with sub-150ms cold starts, stealth mode, session recording, and support for all computer-use frameworks. This is squarely browser and computer-use execution infrastructure sold to AI agent builders."
+  },
+  {
+    "slug": "kestral",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Search, Research & Analytics",
+    "confidence": 0.65,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Kestral analyzes customer feedback to identify what users want most, prioritizes tasks by leverage, and closes the loop — an AI-powered product analytics and decision-support tool. It sits in research and analytics but is borderline with general product operations tooling."
+  },
+  {
+    "slug": "kestrel-ai",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "DevOps, SRE & IT Operations",
+    "confidence": 0.88,
+    "adjacent": "Horizontal Work > Software Engineering & IT > Testing, Quality & App Security",
+    "rationale": "Kestrel AI automates platform engineering tasks — incident response, cloud provisioning, CI/CD, and developer requests — with 25+ integrations and natural-language-to-workflow execution. This is a clear DevOps and platform-engineering automation tool."
+  },
+  {
+    "slug": "kestroll",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "General Workflow & Back Office",
+    "confidence": 0.50,
+    "adjacent": null,
+    "rationale": "No tagline or description is available for Kestroll; it is classified only as 'Artificial Intelligence' by YC. Defaulting to General Workflow & Back Office as the most generic AI business-operations bucket pending additional information."
+  },
+  {
+    "slug": "keye",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.83,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Search, Research & Analytics",
+    "rationale": "Keye is AI software for private equity due diligence — instantly generating complex data packs from raw data rooms so investors can evaluate 10x more deals. The buyer is a PE investor and the workflow is investment underwriting, firmly in the financial services investing segment."
+  },
+  {
+    "slug": "keyframe-labs",
+    "l1": "Enabling AI",
+    "l2": "Models & Training",
+    "l3": "Foundation & Domain Models",
+    "confidence": 0.70,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Keyframe Labs builds human foundation models that power lifelike interactive avatars, sold to developers via API. The core commercial product is the model itself (a human-avatar foundation model), placing it in foundation models despite also offering SDK-like access."
+  },
+  {
+    "slug": "keystroke",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.83,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Keystroke is an all-in-one platform for building and deploying internal AI agents and workflows as TypeScript code, deployed into a shared web app — a developer-facing agent-building and orchestration platform for enterprise use cases."
+  },
+  {
+    "slug": "khoj",
+    "l1": "Personal AI",
+    "l2": "Assist & Discover",
+    "l3": "Personal Assistants & Search",
+    "confidence": 0.73,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Khoj is an open-source, consumer- and prosumer-oriented AI assistant (tagged as Consumer, AI Assistant, Productivity) that helps individuals with research and daily tasks. Despite the vague tagline, its YC classification as Consumer and open-source positioning align with Personal AI."
+  },
+  {
+    "slug": "khotan",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Logistics, Supply Chain & Fleet",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Khotan (formerly Pollinate) builds AI agents for supply chain workflows, replacing spreadsheet-and-inbox processes with an ontology-based agent platform. Supply chain AI with outcome-based delivery fits squarely in Logistics, Supply Chain & Fleet."
+  },
+  {
+    "slug": "kilvin",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "General Workflow & Back Office",
+    "confidence": 0.60,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Kilvin is an AI-native agency that delivers custom software for non-technical teams across any industry, positioning itself as a replacement for off-the-shelf SaaS. As an AI services firm building cross-functional workflow tools, General Workflow & Back Office is the best fit, though its agency model makes classification borderline."
+  },
+  {
+    "slug": "kimpton-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Search, Research & Analytics",
+    "rationale": "Kimpton AI is an AI-native research platform (IDE) for portfolio managers that commoditizes the investment research layer and accelerates the path to a trade. The buyer is a portfolio manager in investment management, placing it in the financial services investing segment."
+  },
+  {
+    "slug": "kinect",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Retail & E-commerce Operations",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Revenue > Sales & Prospecting",
+    "rationale": "Kinect builds AI agents for D2C brands that know the catalog and customers, adapting product pages and running conversations in real time to convert visitors. The focus on D2C catalog and merchandising intelligence places this in retail and e-commerce operations rather than generic sales."
+  },
+  {
+    "slug": "kino-ai",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Content, Design & Media Production",
+    "confidence": 0.72,
+    "adjacent": "Vertical Intelligence > Media & Entertainment > Media, Creator & Entertainment Operations",
+    "rationale": "Kino AI is a web-native AI media manager and video editor where footage, teams, and AI agents collaborate. It targets professional creative teams editing video — a content and media production tool, though the professional media angle gives it overlap with vertical media operations."
+  },
+  {
+    "slug": "kinter",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.88,
+    "adjacent": "Horizontal Work > Business Operations > Enterprise Agents & AI Coworkers",
+    "rationale": "Kinter deploys AI Accountants to execute the accounting close for finance teams at Amazon, Mastercard, and UPS — a clear AI-powered finance and accounting automation product sold to corporate finance functions."
+  },
+  {
+    "slug": "kips-health",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.85,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "Kips Health enables physical therapists to automatically collect Remote Therapeutic Monitoring (RTM) reimbursements with minimal effort. The core product is reimbursement automation for a healthcare practice — a revenue cycle and administrative tool for a clinical specialty."
+  },
+  {
+    "slug": "kirana-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Retail & E-commerce Operations",
+    "confidence": 0.83,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Kirana AI builds a full-stack AI store manager for physical grocery stores, starting with a product that monitors and manages in-store operations. Retail store management intelligence maps to Retail & E-commerce Operations."
+  },
+  {
+    "slug": "kita",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.85,
+    "adjacent": "Vertical Intelligence > Financial Services & Insurance > Fraud, Identity & Financial Compliance",
+    "rationale": "Kita automates credit assessment for lenders in emerging markets where financial documents substitute for banking APIs — a credit underwriting and lending intelligence platform targeting the financial services segment in underbanked regions."
+  },
+  {
+    "slug": "kite",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Content, Design & Media Production",
+    "confidence": 0.75,
+    "adjacent": "Horizontal Work > Revenue > Marketing, Advertising & Growth",
+    "rationale": "Kite is a screen recorder that transforms product demo recordings into Apple-commercial-quality videos with AI-enhanced cursor tracking and editing. This is a professional content and demo production tool, with overlap into marketing since demo videos are a sales/marketing asset."
+  },
+  {
+    "slug": "kivo-health",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Clinical Care, Diagnostics & Documentation",
+    "confidence": 0.75,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Administration, RCM & Patient Access",
+    "rationale": "Kivo Health provides AI-powered virtual care for seniors with chronic disease (starting with lung care), keeping patients out of the hospital and generating payer savings. The core value is clinical care delivery to patients, though it also has payor-contract overlap with administration."
+  },
+  {
+    "slug": "klaimee",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Insurance Distribution & Operations",
+    "confidence": 0.82,
+    "adjacent": "Enabling AI > Deploy & Control > AI Security, Safety & Governance",
+    "rationale": "Klaimee is the first liability insurance product specifically for AI agents, covering what traditional E&O and cyber policies exclude. It is an insurance product distributed to AI-deploying companies, placing it in insurance operations — albeit a novel AI-era specialty line."
+  },
+  {
+    "slug": "klarify",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.75,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "Klarify handles everything a therapist does outside therapy itself — clinical notes, treatment plans, insurance claims, and client acquisition. The blend of documentation and billing administration for therapists aligns with Administration, RCM & Patient Access, though clinical documentation gives it overlap with the clinical segment."
+  },
+  {
+    "slug": "klaus-ai",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.53,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Klaus AI deploys a personal OpenClaw (open-source AI assistant framework) instance on the cloud, connected to Slack in three minutes with pre-installed security and skills. The product is infrastructure for running AI assistant deployments, though limited information makes this genuinely uncertain."
+  },
+  {
+    "slug": "klavis-ai",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Acquisition & Labeling",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Data & Context > Synthetic & Multimodal Data",
+    "rationale": "Klavis AI provides high-quality coding and agentic tool-use data for frontier AI labs — specifically complex, long-horizon agentic data for training. This is a data acquisition and labeling product sold directly to model-building labs."
+  },
+  {
+    "slug": "knowlify",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Content, Design & Media Production",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Revenue > Marketing, Advertising & Growth",
+    "rationale": "Knowlify automates the creation of animated explainer videos from documents or prompts, replacing designers and animators. This is a professional content production tool, with some overlap into marketing since explainer videos are a key marketing asset."
+  },
+  {
+    "slug": "known-medicine",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Labs, Trials & Biomanufacturing",
+    "confidence": 0.72,
+    "adjacent": "Vertical Intelligence > Life Sciences > Drug Discovery & Biological R&D",
+    "rationale": "Known Medicine combines patient-specific 3D cell culture with AI to test drug candidates on micro-tumors, providing experimental efficacy and safety data to guide drug development. This is a lab-based experimental platform rather than pure computational discovery, placing it in Labs, Trials & Biomanufacturing."
+  },
+  {
+    "slug": "knowtex",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Clinical Care, Diagnostics & Documentation",
+    "confidence": 0.88,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Administration, RCM & Patient Access",
+    "rationale": "Knowtex uses AI and voice technology to automate clinical note-taking and charge capture for doctors, addressing EHR documentation burden. AI-powered medical scribe and documentation tools are the canonical example of Clinical Care, Diagnostics & Documentation."
+  },
+  {
+    "slug": "kobalt-labs",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Fraud, Identity & Financial Compliance",
+    "confidence": 0.82,
+    "adjacent": "Vertical Intelligence > Financial Services & Insurance > Banking, Lending, Payments & Investing",
+    "rationale": "Kobalt Labs automates risk and compliance operations for fintechs and banks — ingesting internal policies and third-party contracts to flag compliance issues. Risk and compliance automation for regulated financial institutions maps to Fraud, Identity & Financial Compliance."
+  },
+  {
+    "slug": "konta-com",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.78,
+    "adjacent": "Vertical Intelligence > Financial Services & Insurance > Banking, Lending, Payments & Investing",
+    "rationale": "Konta.com is a TurboTax-equivalent for small businesses in Mexico — a tax filing and accounting platform. While geography-specific, the product serves small-business finance and accounting workflows rather than a regulated financial institution, placing it in Horizontal Work finance tools."
+  },
+  {
+    "slug": "korrai",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Energy, Climate & Utilities",
+    "confidence": 0.57,
+    "adjacent": "Vertical Intelligence > Financial Services & Insurance > Insurance Distribution & Operations",
+    "rationale": "KorrAI's TRAIL platform provides AI-powered site risk assessment, geospatial analysis, and hazard identification for critical infrastructure and mining — physical industrial use cases. Commercial insurance is a secondary market served by the same data; the dominant workflow is infrastructure risk intelligence, closer to Industrial & Natural World."
+  },
+  {
+    "slug": "koyal",
+    "l1": "Vertical Intelligence",
+    "l2": "Media & Entertainment",
+    "l3": "Media, Creator & Entertainment Operations",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Content, Design & Media Production",
+    "rationale": "Koyal is an agentic AI filmmaking platform converting scripts or audio into personalized visual stories, with paid pilots at major music companies. The professional/B2B filmmaking and media production context and music-industry distribution tilt it toward Media & Entertainment operations rather than general content tooling."
+  },
+  {
+    "slug": "kraftful",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Search, Research & Analytics",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Kraftful is a copilot for product teams that analyzes user feedback at scale to surface insights — an AI-powered research and analytics tool helping product managers understand what users want. This is enterprise research and decision-support intelligence."
+  },
+  {
+    "slug": "kugelaudio",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Voice & Speech Infrastructure",
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "KugelAudio is an enterprise-ready on-premises TTS (text-to-speech) model supporting 30+ languages with low latency — exactly the definition of voice and speech infrastructure: TTS synthesis models sold to developers and enterprises building voice experiences."
+  },
+  {
+    "slug": "kular",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.90,
+    "adjacent": "Horizontal Work > Revenue > Marketing, Advertising & Growth",
+    "rationale": "Kular is an AI lead generator that runs outbound campaigns via email and LinkedIn for 1,000+ companies and charges only for results. This is a performance-based outbound sales and prospecting tool."
+  },
+  {
+    "slug": "kuli",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Search, Research & Analytics",
+    "rationale": "Kuli is an AI coworker for marketing teams at large consumer brands that monitors social media video at scale, learns brand context, and converts signals into actionable marketing intelligence. This is a marketing analytics and brand intelligence tool."
+  },
+  {
+    "slug": "kunduz",
+    "l1": "Personal AI",
+    "l2": "Learn & Advance",
+    "l3": "Learning, Tutoring & Career",
+    "confidence": 0.78,
+    "adjacent": "Vertical Intelligence > Education & Training > Institutional Learning & Teaching",
+    "rationale": "Kunduz provides instant answers to students preparing for university entrance tests via a mobile platform — a consumer-facing tutoring and test-prep app paid for by individual students. The direct-to-student, mobile-first model places it in Personal AI learning rather than institutional education."
+  },
+  {
+    "slug": "kura-ai",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Browser & Computer-Use Infrastructure",
+    "confidence": 0.92,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Kura AI achieves state-of-the-art results on the WebVoyager browser-agent benchmark, positioning itself as infrastructure for AI agents navigating the web. The product is browser-agent execution infrastructure for developers building web-navigating agents."
+  },
+  {
+    "slug": "kv-cash",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.52,
+    "adjacent": "Horizontal Work > Business Operations > Finance, Accounting & Procurement",
+    "rationale": "KV Cash is a blockchain where contracts can reason using deterministic AI and TypeScript — a novel execution environment layering AI onto smart contracts. It sits closest to AI App Builders & APIs as an AI-enabled developer platform, though this is genuinely borderline given the blockchain nature of the product."
+  },
+  {
+    "slug": "kyber",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Legal, Compliance & Risk",
+    "confidence": 0.75,
+    "adjacent": "Vertical Intelligence > Financial Services & Insurance > Insurance Distribution & Operations",
+    "rationale": "Kyber enables companies in regulated industries to draft, review, and send complex regulatory notices — a compliance document automation tool. The cross-industry regulated-compliance positioning places it in Legal, Compliance & Risk, though the insurance claim example suggests some vertical overlap."
+  },
+  {
+    "slug": "lab0",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "General Workflow & Back Office",
+    "confidence": 0.68,
+    "adjacent": "Horizontal Work > Software Engineering & IT > Coding, Build & Documentation",
+    "rationale": "Lab0 deploys AI Field Deployment Engineers (FDEs) to automate enterprise software implementation — integrating, configuring, and going-live with B2B SaaS in days rather than months. This is cross-functional workflow automation for enterprise software delivery, borderline with software engineering."
+  },
+  {
+    "slug": "labelflow",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Acquisition & Labeling",
+    "confidence": 0.88,
+    "adjacent": "Enabling AI > Data & Context > Retrieval, Memory & Knowledge",
+    "rationale": "LabelFlow is GitHub for visual data — providing labeling tools and a dataset marketplace for AI teams. Data labeling tooling and dataset management for visual AI is the definition of Data Acquisition & Labeling infrastructure."
+  },
+  {
+    "slug": "lago",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Revenue > Customer Support & Success",
+    "rationale": "Lago is an open-source, AI-native billing platform for SaaS companies that makes billing flexible and transparent. Billing infrastructure is a finance and accounting workflow tool, though it sits at the intersection of finance and revenue operations."
+  },
+  {
+    "slug": "lakonia",
+    "l1": "Vertical Intelligence",
+    "l2": "Public Sector",
+    "l3": "Defense, Aerospace & Public Safety",
+    "confidence": 0.88,
+    "adjacent": "Vertical Intelligence > Public Sector > Government & Public Administration",
+    "rationale": "Lakonia builds an AI command-and-control platform for law enforcement and military that transcribes radio communications, analyzes them, and synthesizes situational awareness for commanders in tactical environments. This is clearly defense and public safety AI."
+  },
+  {
+    "slug": "lamar-health",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.88,
+    "adjacent": "Vertical Intelligence > Life Sciences > Labs, Trials & Biomanufacturing",
+    "rationale": "Lamar Health automates the complex prior authorization and specialty drug paperwork workflows — a revenue cycle and patient access product for specialty pharmacy. Prior authorization automation is the canonical example of healthcare administration and RCM."
+  },
+  {
+    "slug": "lamb-labs",
+    "l1": "Enabling AI",
+    "l2": "Compute & Silicon",
+    "l3": "AI Accelerators & Semiconductors",
+    "confidence": 0.65,
+    "adjacent": "Enabling AI > Models & Training > Training, Fine-tuning & Optimization",
+    "rationale": "Lamb Labs builds custom silicon chips targeting 20,000+ tok/s for AI inference alongside a novel diffusion-based post-training technique for existing models. The custom chip development is the more differentiated and harder capability, placing it in Accelerators & Semiconductors, though its dual chip+model positioning makes this borderline."
+  },
+  {
+    "slug": "lambda-robotics",
+    "l1": "Embodied AI",
+    "l2": "Industrial Autonomy",
+    "l3": "Industrial, Warehouse & Field Robots",
+    "confidence": 0.80,
+    "adjacent": "Enabling AI > Compute & Silicon > Cloud, GPU & Distributed Compute",
+    "rationale": "Lambda Robotics builds and deploys robots specifically for AI data center infrastructure — physical robots serving the facilities that power frontier AI. The core product is physical robots deployed in industrial/infrastructure settings."
+  },
+  {
+    "slug": "lamin",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Labs, Trials & Biomanufacturing",
+    "confidence": 0.65,
+    "adjacent": "Enabling AI > Data & Context > Data Pipelines & Transformation",
+    "rationale": "Lamin is an open data lakehouse specifically for biology — combining lakehouse, lineage, feature store, and bio-registries into one API for biology datasets and models. Despite being developer infrastructure, the deep biology domain specificity (bio-registries, ontologies, biotech industry) places it in Life Sciences lab data rather than general AI data tooling."
+  },
+  {
+    "slug": "lamina-labs",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.68,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Content, Design & Media Production",
+    "rationale": "Lamina Labs provides near-real-time video generation infrastructure for LLMs — an API/infrastructure layer that developers use to add structured video generation to AI applications. The developer-facing infrastructure nature places it in AI App Builders & APIs."
+  },
+  {
+    "slug": "laminar",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Laminar is open-source observability for AI agents — tracing complex workflows, replaying and debugging agent runs, and detecting anomalies at scale. This is the canonical definition of LLM/agent observability and evaluation infrastructure."
+  },
+  {
+    "slug": "laminar-com",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "General Workflow & Back Office",
+    "confidence": 0.63,
+    "adjacent": "Horizontal Work > Software Engineering & IT > DevOps, SRE & IT Operations",
+    "rationale": "Laminar (the enterprise systems company) analyzes, builds, and governs enterprise business systems using Implementation Intelligence — a cross-functional enterprise delivery and governance platform. This sits in General Workflow & Back Office as cross-functional workflow and systems management."
+  },
+  {
+    "slug": "lance",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Restaurants, Hospitality & Travel",
+    "confidence": 0.88,
+    "adjacent": "Horizontal Work > Revenue > Customer Support & Success",
+    "rationale": "Lance deploys autonomous AI agents that answer calls, close sales, and run operations for hotel groups — specifically branded for hospitality with support for 50+ hotels. AI-native hotel operations automation belongs in Restaurants, Hospitality & Travel."
+  },
+  {
+    "slug": "lancedb",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Retrieval, Memory & Knowledge",
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "LanceDB is an open-source serverless vector database supporting billion-scale vector search for production generative AI applications. Vector databases are the core infrastructure of the Retrieval, Memory & Knowledge segment."
+  },
+  {
+    "slug": "landed-2",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "HR, Recruiting & Workforce",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Revenue > Sales & Prospecting",
+    "rationale": "Landed uses generative AI for frontline worker hiring — an AI-powered recruiting product targeting the high-volume, high-turnover frontline workforce segment. Generative AI for hiring and recruiting maps to HR, Recruiting & Workforce."
+  },
+  {
+    "slug": "landeed",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Real Estate, Architecture & Property",
+    "confidence": 0.85,
+    "adjacent": "Vertical Intelligence > Public Sector > Government & Public Administration",
+    "rationale": "Landeed is AI-native digital infrastructure for property intelligence, verification, and transactions in India — providing read/write rails transforming fragmented property and regulatory systems. Property intelligence and transaction infrastructure maps to Real Estate, Architecture & Property."
+  },
+  {
+    "slug": "lanesurf",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Logistics, Supply Chain & Fleet",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Lanesurf uses AI agents to book freight loads in 10 minutes by automating the negotiation process between shippers and carriers — a freight brokerage automation platform. This is a clear fit for Logistics, Supply Chain & Fleet."
+  },
+  {
+    "slug": "langdock",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Enterprise Agents & AI Coworkers",
+    "confidence": 0.65,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Langdock is a comprehensive AI platform for companies providing a chat interface for all employees plus tools to build custom AI-driven workflow automations. It is a finished enterprise AI workplace product rather than a developer SDK, aligning with Enterprise Agents & AI Coworkers, though it straddles the enabling/application boundary."
+  },
+  {
+    "slug": "langfuse",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Langfuse is an open-source LLM engineering platform providing traces, evals, prompt management, and metrics to debug and improve LLM applications across the full development lifecycle — the definitive product in LLM observability and evaluation."
+  },
+  {
+    "slug": "lantern",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Search, Research & Analytics",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Lantern (user behavior monitoring) autonomously monitors user behavior for product teams with no code or configuration required. This is a product analytics and business intelligence tool for product and operations teams — research and analytics for product decision-making."
+  },
+  {
+    "slug": "lantern-2",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Retrieval, Memory & Knowledge",
+    "confidence": 0.92,
+    "adjacent": "Enabling AI > Data & Context > Data Pipelines & Transformation",
+    "rationale": "Lantern is a Postgres vector database extension that makes it easy to build AI applications using Postgres — developer infrastructure for embedding and vector search. This is vector database / retrieval infrastructure for AI application developers."
+  },
+  {
+    "slug": "lapis",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Lapis builds, launches, and scales paid ad campaigns for DTC and SaaS businesses — AI agents that handle the full advertising lifecycle from ad copy to targeting to optimization. This is end-to-end paid advertising automation, the core of Marketing, Advertising & Growth."
+  },
+  {
+    "slug": "lariat-data",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Pipelines & Transformation",
+    "confidence": 0.68,
+    "adjacent": "Enabling AI > Deploy & Control > Evaluation, Observability & FinOps",
+    "rationale": "Lariat Data is a continuous data quality monitoring platform for data engineering teams that catches data bugs before downstream consumers see them. Data quality and monitoring for data pipelines fits Data Pipelines & Transformation, though the observability angle gives it some overlap with AI observability tools."
+  },
+  {
+    "slug": "lark",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Testing, Quality & App Security",
+    "confidence": 0.88,
+    "adjacent": "Horizontal Work > Software Engineering & IT > Coding, Build & Documentation",
+    "rationale": "Lark is the E2E testing layer for AI-driven development — letting teams write end-to-end tests in plain English and validate full product flows without fragile test code. This is AI-powered software QA and testing tooling."
+  },
+  {
+    "slug": "last-accounting-company",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.83,
+    "adjacent": "Horizontal Work > Business Operations > Enterprise Agents & AI Coworkers",
+    "rationale": "Last Accounting Company is an agent-native accounting firm that delivers traditional bookkeeping and tax services with AI agents doing the work. It sells accounting services (bookkeeping, tax filings) but powered entirely by AI agents — Finance, Accounting & Procurement is the right category for the business outcome delivered."
+  },
+  {
+    "slug": "latent",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.85,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "Latent builds medical language models to automate healthcare operations, with a flagship product streamlining prior authorizations for life-saving drugs by analyzing clinical and insurance data. Prior authorization and specialty drug access workflows are core healthcare administration and RCM use cases."
+  },
+  {
+    "slug": "latent-space",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "General Workflow & Back Office",
+    "confidence": 0.52,
+    "adjacent": "Personal AI > Assist & Discover > Personal Assistants & Search",
+    "rationale": "Latent Space has three products for emerging economies: an enterprise AI concierge (Halo AI), an online visa application (GoVisa), and a hyperlocal knowledge AI for Indonesian consumers (Supa). The portfolio is too diverse for a single clean classification; the largest apparent product (Halo AI enterprise concierge) tilts toward General Workflow & Back Office as the nearest common anchor."
+  },
+  {
+    "slug": "lato",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.80,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Search, Research & Analytics",
+    "rationale": "LATO is an agent-native research and simulation platform for investors that helps build investment conviction by deep-analyzing markets, competitors, and trajectories. The buyer is an investment professional and the workflow is investment research — a financial services investing tool."
+  },
+  {
+    "slug": "latted",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Content, Design & Media Production",
+    "confidence": 0.82,
+    "adjacent": "Vertical Intelligence > Media & Entertainment > Media, Creator & Entertainment Operations",
+    "rationale": "Latted is a unified editor for AI video projects — generating and editing professional AI video from multiple models in one workspace. This is a professional AI video content production tool for creators and businesses."
+  },
+  {
+    "slug": "lattice-health",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.65,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "Lattice Health monitors deployed medical imaging AI models for hospitals — tracking performance, drift, and agreement with radiologist reads across patient populations. While healthcare-specific, the core product is AI model monitoring and governance infrastructure for deployed models, placing it in Evaluation, Observability & FinOps. The medical domain specificity creates meaningful overlap with Clinical Care."
+  },
+  {
+    "slug": "lavo-life-sciences",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Drug Discovery & Biological R&D",
+    "confidence": 0.85,
+    "adjacent": "Vertical Intelligence > Life Sciences > Labs, Trials & Biomanufacturing",
+    "rationale": "Lavo Life Sciences runs AI-powered molecular simulations as substitutes for wet lab experiments in pre-clinical drug development, helping pharma companies guide experiments and de-risk drug candidates. Computational drug simulation is a drug discovery and biological R&D tool."
+  },
+  {
+    "slug": "layers",
+    "l1": "Personal AI",
+    "l2": "Health & Wellbeing",
+    "l3": "Personal Health, Fitness & Wellness",
+    "confidence": 0.82,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "Layers offers 30-minute appointments combining blood panels, DEXA scans, skin analysis, and other tests to quantify and improve how individuals look and feel, with a personal optimization roadmap. This is a consumer health optimization service — personal health and wellness."
+  },
+  {
+    "slug": "layerup",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.68,
+    "adjacent": "Vertical Intelligence > Financial Services & Insurance > Insurance Distribution & Operations",
+    "rationale": "Layerup builds an Agentic AI Operating System specifically for Financial Services and Insurance enterprises, orchestrating internal systems to deploy autonomous AI agents. The FS/Insurance focus and enterprise deployment make it a vertical AI platform for financial institutions; the broad FS scope (not just banking) creates some adjacency with Insurance."
+  },
+  {
+    "slug": "layup",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Customer Support & Success",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Software Engineering & IT > Coding, Build & Documentation",
+    "rationale": "Layup integrates a second cursor directly into product UIs to deliver real-time, adaptive user assistance — saving product and support teams time by guiding users through the product. This is a user onboarding and in-product support tool, aligning with Customer Support & Success."
+  },
+  {
+    "slug": "leadbay",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Leadbay qualifies leads for agentic workflows, helping companies like L'Oréal and Saint-Gobain triple their addressable market with better-qualified leads. This is a lead qualification and prospecting tool for B2B sales teams."
+  },
+  {
+    "slug": "leadgenius",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.88,
+    "adjacent": "Horizontal Work > Revenue > Marketing, Advertising & Growth",
+    "rationale": "LeadGenius provides custom B2B lead data at scale for sales and marketing teams using ongoing human expert research — account-based marketing and outbound lead generation. This is a data-driven sales prospecting and lead generation platform."
+  },
+  {
+    "slug": "leafpress",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Energy, Climate & Utilities",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Leafpress provides AI-native utility management for organizations — tracking and managing energy usage and utility costs. Energy management and utility intelligence is the core of the Energy, Climate & Utilities segment."
+  },
+  {
+    "slug": "leaping",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Testing, Quality & App Security",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Software Engineering & IT > Coding, Build & Documentation",
+    "rationale": "Leaping automates bug resolution for software companies — detecting when bad software ships and automatically resolving the bugs. This is AI-powered software quality and bug-fix automation, fitting Testing, Quality & App Security."
+  },
+  {
+    "slug": "leaping-ai",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Customer Support & Success",
+    "confidence": 0.70,
+    "adjacent": "Enabling AI > Build & Orchestrate > Voice & Speech Infrastructure",
+    "rationale": "Leaping AI deploys voice and texting AI agents for customer service, lead qualification, and appointment scheduling at mid-market and enterprise companies. The application-layer focus on business outcomes (customer service, scheduling) places it in Customer Support & Success rather than voice infrastructure, though the platform nature gives it adjacency with Voice & Speech Infrastructure."
+  },
+  {
+    "slug": "ledgerup",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.88,
+    "adjacent": "Horizontal Work > Revenue > Customer Support & Success",
+    "rationale": "LedgerUp is an AI billing teammate for B2B SaaS that parses contracts, issues invoices, and collects payments — transforming contract-based billing into a frictionless process. Billing and invoicing automation is a core finance and accounting workflow tool."
+  },
+  {
+    "slug": "leena-ai",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "HR, Recruiting & Workforce",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Business Operations > Enterprise Agents & AI Coworkers",
+    "rationale": "Leena AI builds a virtual assistant that answers employee questions across HR, IT, and Finance — reducing time HR/IT/Finance professionals spend on repetitive employee queries. The primary buyer is HR and the core use case is employee question resolution and ticket deflection."
+  }
+]

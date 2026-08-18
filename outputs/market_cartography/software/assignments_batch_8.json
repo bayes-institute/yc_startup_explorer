@@ -1,0 +1,722 @@
+[
+  {
+    "slug": "sketchdeck",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Marketing Automation, Email & Growth",
+    "l3": null,
+    "confidence": 0.67,
+    "adjacent": "Business Operations & Productivity Software > Collaboration, Productivity & Knowledge Management",
+    "rationale": "SketchDeck provides on-demand design work for marketing, sales, and communications, functioning as a creative production platform for marketing operations teams. Its output is customer-facing creative assets, aligning it with marketing and growth workflows rather than internal productivity."
+  },
+  {
+    "slug": "skyhook",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Cloud, Hosting & Deployment Infrastructure",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Skyhook delivers a Heroku-like PaaS experience on top of Kubernetes hosted on the customer's own cloud, directly targeting DevOps and platform engineering teams with deployment infrastructure."
+  },
+  {
+    "slug": "skysheet",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": "Data Analytics & Intelligence Software > Business Intelligence & Self-Service Analytics",
+    "rationale": "Skysheet is a browser-based spreadsheet aimed at general productivity and knowledge work. While spreadsheets can double as BI tools, the product positioning is squarely in the productivity/collaboration category."
+  },
+  {
+    "slug": "slapdash",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Slapdash is a universal command bar and app unifier that surfaces all cloud apps and documents in a single fast interface, aimed at improving knowledge-worker productivity across all tools and workflows."
+  },
+  {
+    "slug": "slauth-io",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Security, Identity & Access Infrastructure",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Slauth.io automatically generates and rightsizes IAM policies using pull requests and IaC integration, targeting DevOps and security teams managing cloud identity and access management as infrastructure."
+  },
+  {
+    "slug": "slite",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Slite is an AI-powered team knowledge base that automatically keeps documentation in sync with reality by connecting to team tools, serving knowledge workers who need a reliable company brain."
+  },
+  {
+    "slug": "smartcuts",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "No-Code, Low-Code & Internal Tools Platforms",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Business Operations & Productivity Software > Collaboration, Productivity & Knowledge Management",
+    "rationale": "Smartcuts is a no-code browser automation tool that records clicks and keystrokes to replay repetitive web actions, functioning like Excel macros for any website without requiring programming skills."
+  },
+  {
+    "slug": "smol-machines",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Cloud, Hosting & Deployment Infrastructure",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Developer Platform & Infrastructure > Build, Test & Developer Experience",
+    "rationale": "Smol machines enables developers to ship lightweight portable virtual machines bundled with software, solving environment consistency problems by packaging the runtime alongside the application."
+  },
+  {
+    "slug": "snapdocs",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Real Estate, Construction & Field Operations",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Snapdocs provides digital infrastructure and workflow tools specifically for real estate mortgage closing, connecting all parties in the transaction in a domain-native workflow native to the real estate sector."
+  },
+  {
+    "slug": "snaptrade",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Fintech & Financial Services Infrastructure",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "SnapTrade is a brokerage connectivity API that lets fintech apps access real-time account data and trading functionality from retail brokerage accounts, requiring financial services regulatory context and data assets."
+  },
+  {
+    "slug": "socialbrowse",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.50,
+    "adjacent": null,
+    "rationale": "SocialBrowse is a Firefox extension for sharing links among peers, functioning as a lightweight social/collaboration layer on top of browsing. Very limited information available; confidence is low."
+  },
+  {
+    "slug": "solidstage",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Cloud, Hosting & Deployment Infrastructure",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Developer Platform & Infrastructure > Observability, Reliability & DevOps Operations",
+    "rationale": "SolidStage offers sysadmin as a service, covering deploying, configuring, and monitoring services, which maps to cloud/DevOps operations support. The service spans both deployment and observability, but deployment management is the primary offering."
+  },
+  {
+    "slug": "sonatoria",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Marketing Automation, Email & Growth",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": null,
+    "rationale": "Sonatoria's tagline 'Helping Startups Grow Organically' strongly suggests SEO and organic marketing growth tooling for early-stage companies, placing it in the marketing automation and growth category."
+  },
+  {
+    "slug": "sorted",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "HR, People Operations & Workforce Management",
+    "l3": null,
+    "confidence": 0.68,
+    "adjacent": "Developer Platform & Infrastructure > Security, Identity & Access Infrastructure",
+    "rationale": "Sorted automates SaaS management for IT teams including onboarding/offboarding, compliance audits, and license tracking, overlapping with HR/people-ops workflows and IT access management."
+  },
+  {
+    "slug": "sourcedna",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Data Analytics & Intelligence Software > Product & Digital Analytics",
+    "rationale": "SourceDNA tracks SDK usage and code composition in iOS and Android apps using software similarity analysis, serving app developers and enterprises who need insight into code quality, origin, and third-party SDK adoption."
+  },
+  {
+    "slug": "speccheck",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Healthcare, Life Sciences & Regulated Industries",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "SpecCheck is an all-in-one platform for prescription eyewear ordering, billing, and communication between patients, eye doctors, and labs — a domain-native workflow specific to the optical healthcare sector."
+  },
+  {
+    "slug": "speedscale",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Speedscale captures real production traffic and replays it in Kubernetes test environments to validate code before deployment, sitting squarely in the automated testing and developer experience category."
+  },
+  {
+    "slug": "spenmo",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Finance, Accounting & Procurement Software",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Spenmo is a spend management platform covering bill payment, corporate cards, local and international transfers, and expense claims, targeting finance and operations teams managing payables."
+  },
+  {
+    "slug": "sphere-secure-workspace",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Security, Identity & Access Infrastructure",
+    "l3": null,
+    "confidence": 0.60,
+    "adjacent": "Business Operations & Productivity Software > Collaboration, Productivity & Knowledge Management",
+    "rationale": "Sphere Secure Workspace's name strongly implies a secured browsing or virtual workspace product, placing it in security infrastructure. Minimal description limits confidence."
+  },
+  {
+    "slug": "splashup",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Scientific, Media & Specialized Domain Software",
+    "l3": null,
+    "confidence": 0.62,
+    "adjacent": "Business Operations & Productivity Software > Collaboration, Productivity & Knowledge Management",
+    "rationale": "Splashup is an online image editor with layer effects, serving a specialized creative/media workflow. It fits best in the specialized media and creative tools category rather than general productivity."
+  },
+  {
+    "slug": "sqreen",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Security, Identity & Access Infrastructure",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Sqreen is an application security platform that uses in-app runtime analysis to protect APIs, microservices, and web applications from attacks, selling directly to engineering and security teams as infrastructure."
+  },
+  {
+    "slug": "stacker",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "No-Code, Low-Code & Internal Tools Platforms",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Stacker lets non-developers build internal apps and customer portals directly from spreadsheets, Airtable, or databases with no code required, fitting precisely in the no-code/low-code internal tools category."
+  },
+  {
+    "slug": "stackmachine",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Cloud, Hosting & Deployment Infrastructure",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Developer Platform & Infrastructure > Build, Test & Developer Experience",
+    "rationale": "StackMachine provides instant sandboxed server environments and full-stack developer environment understanding, targeting developers and DevOps teams who need on-demand isolated compute environments."
+  },
+  {
+    "slug": "stackq",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.50,
+    "adjacent": null,
+    "rationale": "No description or industry tags are available for Stackq (inactive, S09). Placed in the largest horizontal software category as a fallback with minimal confidence."
+  },
+  {
+    "slug": "stackshine",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "HR, People Operations & Workforce Management",
+    "l3": null,
+    "confidence": 0.67,
+    "adjacent": "Developer Platform & Infrastructure > Security, Identity & Access Infrastructure",
+    "rationale": "Stackshine automates IT operations including SaaS discovery, employee onboarding and offboarding, cost savings, and security compliance, overlapping most strongly with HR/people-ops and IT management workflows."
+  },
+  {
+    "slug": "stacksi",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Legal, Compliance & Document Automation",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": "Revenue & Customer Engagement Software > Sales Enablement, Coaching & Revenue Intelligence",
+    "rationale": "Stacksi automates the completion of enterprise security compliance questionnaires to help close deals faster, primarily serving a compliance automation function even though it has a secondary sales-acceleration benefit."
+  },
+  {
+    "slug": "stacksync",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Data Quality, Governance & Pipeline Operations",
+    "l3": null,
+    "confidence": 0.68,
+    "adjacent": "Developer Platform & Infrastructure > APIs, Integration & Communication Infrastructure",
+    "rationale": "Stacksync powers real-time bidirectional sync between CRMs and databases, ensuring data consistency and pipeline reliability — a data quality and pipeline operations problem rather than a pure API integration product."
+  },
+  {
+    "slug": "stackup",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Fintech & Financial Services Infrastructure",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Stackup provides a smart account platform for businesses to manage on-chain crypto operations, requiring blockchain/fintech-native infrastructure and addressing financial services use cases specific to digital asset management."
+  },
+  {
+    "slug": "station",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Station is a centralized team knowledge hub that aggregates apps, documents, notes, and messages through a browser extension, serving knowledge workers who need a unified interface for all team information."
+  },
+  {
+    "slug": "statuspage",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Observability, Reliability & DevOps Operations",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "StatusPage (acquired by Atlassian) is the canonical incident communication and status page tool, used by SRE and DevOps teams to communicate downtime and service health to users and stakeholders."
+  },
+  {
+    "slug": "statwing",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Business Intelligence & Self-Service Analytics",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Statwing is a web-based statistical analysis tool that presents results in plain English rather than arcane jargon, enabling business users to run statistical analysis without deep expertise in tools like SPSS or R."
+  },
+  {
+    "slug": "stellar-sleep",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Healthcare, Life Sciences & Regulated Industries",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Stellar Sleep is a digital health application treating chronic insomnia using psychology-based interventions, operating in the regulated digital therapeutics and consumer health segment of the healthcare industry."
+  },
+  {
+    "slug": "stitch-technologies",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.55,
+    "adjacent": null,
+    "rationale": "Stitch Technologies is tagged as Developer Tools and SaaS (W24, London) with minimal available description. Based on category tags and batch context, it most likely fits in the developer experience segment."
+  },
+  {
+    "slug": "storylane",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Sales Enablement, Coaching & Revenue Intelligence",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Storylane enables marketing and sales teams to create no-code interactive product demos that prospects can self-experience, directly accelerating the sales cycle and improving deal conversion rates."
+  },
+  {
+    "slug": "storyline",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "No-Code, Low-Code & Internal Tools Platforms",
+    "l3": null,
+    "confidence": 0.68,
+    "adjacent": "Developer Platform & Infrastructure > APIs, Integration & Communication Infrastructure",
+    "rationale": "Storyline is a no-code builder for creating Amazon Alexa Skills, enabling non-developers to build voice applications without coding. Its primary value is empowering non-technical users to create digital experiences."
+  },
+  {
+    "slug": "streak",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "CRM, Sales Intelligence & Deal Execution",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Streak is a CRM embedded directly in Gmail that tracks sales pipelines, partnerships, support, and hiring workflows, serving sales teams who prefer managing relationships within their email client."
+  },
+  {
+    "slug": "streamdal",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Data Quality, Governance & Pipeline Operations",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Developer Platform & Infrastructure > Databases, Storage & Data Engineering Infrastructure",
+    "rationale": "Streamdal is a data quality and playback platform for observing, repairing, and replaying data in streaming systems, targeting data engineering teams who need real-time data quality management in event pipelines."
+  },
+  {
+    "slug": "stypi",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Stypi is a real-time collaborative code editor used by engineering teams for remote coding interviews and pair programming, fitting squarely in the developer experience and collaborative development tooling category."
+  },
+  {
+    "slug": "submittable",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Government, Nonprofit & Social Impact",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Submittable is a dedicated social impact program management platform used by nonprofits, governments, and corporate philanthropy teams to launch, manage, and measure social impact programs at scale."
+  },
+  {
+    "slug": "subtrace",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Observability, Reliability & DevOps Operations",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Subtrace is a zero-code BPF-based network tracer that exposes all HTTP traffic across infrastructure in real time, giving DevOps and SRE teams full network observability without instrumentation."
+  },
+  {
+    "slug": "sunpia",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Cloud, Hosting & Deployment Infrastructure",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Sunpia lets developers migrate existing applications to serverless infrastructure via code annotations without rewrites, targeting DevOps teams seeking serverless cost and performance benefits on their cloud."
+  },
+  {
+    "slug": "sunsama",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Sunsama is a daily planning tool for knowledge workers that integrates tasks and calendar across tools, helping professionals time-block and execute focused daily plans — a pure productivity and knowledge work product."
+  },
+  {
+    "slug": "supabase",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Databases, Storage & Data Engineering Infrastructure",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Developer Platform & Infrastructure > Cloud, Hosting & Deployment Infrastructure",
+    "rationale": "Supabase is primarily a managed Postgres database platform with built-in auth, realtime, and storage, targeting backend engineers; its database and data infrastructure is the core product even though it bundles platform services."
+  },
+  {
+    "slug": "superapi",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "APIs, Integration & Communication Infrastructure",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "SuperAPI is a programmable API gateway that adds caching to fetch APIs without code changes, targeting developers who need to reduce API latency and backend load without rewriting their applications."
+  },
+  {
+    "slug": "supernova",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Supernova bridges design and engineering by converting design system definitions into production-ready code for any tech stack, serving design-engineering teams in the software build and developer experience workflow."
+  },
+  {
+    "slug": "supertokens",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Security, Identity & Access Infrastructure",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "SuperTokens is an open-source authentication platform that serves as a direct alternative to Auth0, AWS Cognito, and Firebase Auth, providing authentication infrastructure for developers building web and mobile applications."
+  },
+  {
+    "slug": "surge",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "APIs, Integration & Communication Infrastructure",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Surge is a developer-facing telephony API platform (Stripe for telephony) that handles carrier registration, SMS onboarding, and higher-level communication APIs, competing directly with Twilio in the communication infrastructure layer."
+  },
+  {
+    "slug": "svix",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "APIs, Integration & Communication Infrastructure",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Svix is an enterprise-grade webhooks-as-a-service platform that handles deliverability, retries, monitoring, and security for webhook events, fitting precisely in the developer-facing API and communication infrastructure category."
+  },
+  {
+    "slug": "swiftsku",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Hospitality, Food & Retail Operations",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "SwiftSku connects to convenience store POS systems to deliver remote management, predictive analytics, and reporting — a domain-native platform for the physical retail convenience store sector."
+  },
+  {
+    "slug": "swiftype",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": "Developer Platform & Infrastructure > APIs, Integration & Communication Infrastructure",
+    "rationale": "Swiftype provides enterprise, site, and app search that enables teams and customers to find information efficiently; while it offers developer APIs, the primary buyer is the enterprise knowledge management team."
+  },
+  {
+    "slug": "synthetic-society",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Product & Digital Analytics",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": null,
+    "rationale": "Synthetic Society creates synthetic AI-generated users to simulate real user behavior, serving product and research teams who need scalable user testing and product analytics without recruiting live participants."
+  },
+  {
+    "slug": "sytex",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Real Estate, Construction & Field Operations",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Sytex is a project management platform for field infrastructure construction starting with telecom networks, fitting in the field operations and construction management category used by companies like Telefonica and Claro."
+  },
+  {
+    "slug": "tagsafe",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Product & Digital Analytics",
+    "l3": null,
+    "confidence": 0.60,
+    "adjacent": "Developer Platform & Infrastructure > Build, Test & Developer Experience",
+    "rationale": "Tagsafe is tagged as SaaS, B2B, Analytics, and Automation; the name implies tag management or web analytics tracking, placing it in the product and digital analytics segment. Minimal description limits confidence."
+  },
+  {
+    "slug": "tailor",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Hospitality, Food & Retail Operations",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Business Operations & Productivity Software > Finance, Accounting & Procurement Software",
+    "rationale": "Tailor is a headless API-first ERP specifically designed for retail operations, providing composable infrastructure for fast-growing retail brands — a domain-specific workflow platform native to the retail sector."
+  },
+  {
+    "slug": "tallyhq",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Finance, Accounting & Procurement Software",
+    "l3": null,
+    "confidence": 0.52,
+    "adjacent": "Business Operations & Productivity Software > No-Code, Low-Code & Internal Tools Platforms",
+    "rationale": "Tally (W25) has no public description; the founder's background at Rippling (HR/payroll) and Compound (personal finance) suggests a finance or operations product. Confidence is very low given absence of product details."
+  },
+  {
+    "slug": "taloflow",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Finance, Accounting & Procurement Software",
+    "l3": null,
+    "confidence": 0.68,
+    "adjacent": "Business Operations & Productivity Software > Collaboration, Productivity & Knowledge Management",
+    "rationale": "Taloflow helps IT and software teams evaluate and select technology vendors, automating the procurement research process — a procurement and vendor management function within business operations."
+  },
+  {
+    "slug": "tandem",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Tandem is a virtual office platform for remote teams that shows presence, active apps, and enables one-click voice, screenshare, and video — a direct replacement for physical office co-presence in distributed team collaboration."
+  },
+  {
+    "slug": "tapzilla",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Marketing Automation, Email & Growth",
+    "l3": null,
+    "confidence": 0.52,
+    "adjacent": "Revenue & Customer Engagement Software > Events, Community & Lifecycle Engagement",
+    "rationale": "Tapzilla runs daily deals for paid iOS apps, connecting developers with users through promotional distribution; it functions as an app growth and marketing channel for mobile developers, though it is primarily consumer-facing."
+  },
+  {
+    "slug": "tarsal",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Data Quality, Governance & Pipeline Operations",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Developer Platform & Infrastructure > Databases, Storage & Data Engineering Infrastructure",
+    "rationale": "Tarsal is a data pipeline purpose-built for security teams to move data into security data lakes, bridging the modern data stack and security operations with pipeline infrastructure specific to security data."
+  },
+  {
+    "slug": "team-apart",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Team Apart is a real-time online group collaboration tool, fitting clearly in the collaboration and productivity category for knowledge workers who need shared workspaces."
+  },
+  {
+    "slug": "teamnote",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "TeamNote is a mobile enterprise communication platform (Slack for mobile workforces) that helps corporations improve productivity for their mobile-first employees through messaging and task management."
+  },
+  {
+    "slug": "techbiz",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Business Intelligence & Self-Service Analytics",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "TechBiz provides an app-first mobile BI/MIS solution for SMBs in India to track debtors, creditors, sales, and other business essentials from accounting data, competing on analytics accessibility for non-technical business users."
+  },
+  {
+    "slug": "teleport",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Security, Identity & Access Infrastructure",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Teleport is an infrastructure identity platform that unifies and secures access for humans, machines, and AI agents across servers, databases, and cloud resources, used by engineering and security teams as core identity infrastructure."
+  },
+  {
+    "slug": "telivy",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Legal, Compliance & Document Automation",
+    "l3": null,
+    "confidence": 0.62,
+    "adjacent": "Vertical & Industry-Specific Software > Fintech & Financial Services Infrastructure",
+    "rationale": "Telivy automates cyber security risk assessments and brokers cyber insurance, combining compliance workflow automation with insurance fintech; the risk assessment and compliance reporting function is the primary software product."
+  },
+  {
+    "slug": "templarbit",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Security, Identity & Access Infrastructure",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Templarbit is a developer-oriented security platform that protects applications and APIs from malicious activity using runtime analysis, sold to engineering teams as application security infrastructure."
+  },
+  {
+    "slug": "tenjin",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Marketing, Revenue & Attribution Analytics",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Tenjin is a mobile attribution and analytics provider for app developers and marketers that tracks ad spend, ad revenue, in-app purchases, retention, and user acquisition, competing directly in the mobile marketing measurement space."
+  },
+  {
+    "slug": "terark",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Databases, Storage & Data Engineering Infrastructure",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Terark built a novel storage engine for databases with superior compression and direct-search on compressed data, outperforming LevelDB and RocksDB — a pure database and storage infrastructure product for engineers."
+  },
+  {
+    "slug": "termius",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Developer Platform & Infrastructure > Observability, Reliability & DevOps Operations",
+    "rationale": "Termius is an SSH client with cloud sync and team collaboration features that allows DevOps teams to share server configurations and access remote machines, serving as a core developer productivity tool in the daily workflow."
+  },
+  {
+    "slug": "tesseral",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Security, Identity & Access Infrastructure",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Tesseral is an open-source identity management platform providing SAML SSO, SCIM provisioning, RBAC, API key management, and audit logs as drop-in infrastructure for B2B SaaS applications."
+  },
+  {
+    "slug": "testmunk",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Testmunk automates mobile app testing across a large pool of Android and iOS devices and OS versions, providing continuous device-coverage testing as part of the mobile software development lifecycle."
+  },
+  {
+    "slug": "testrigor",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "testRigor is an executable specifications engine that lets QA teams write test automation in plain English, reducing code maintenance overhead and enabling non-technical QA engineers to build automation 15x faster."
+  },
+  {
+    "slug": "tetrascience",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Healthcare, Life Sciences & Regulated Industries",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "TetraScience provides the only dedicated R&D data cloud for life sciences, harmonizing instrument data for pharma and biotech organizations to enable AI-driven drug discovery — deeply domain-native to regulated life sciences."
+  },
+  {
+    "slug": "text-blaze",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Text Blaze is a text expansion and template tool that lets users insert smart snippets anywhere on the web via keyboard shortcuts, directly improving knowledge worker productivity by eliminating repetitive typing."
+  },
+  {
+    "slug": "thinair",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Security, Identity & Access Infrastructure",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "ThinAir is a cloud-based data security platform that lets administrators and employees control sensitive data access, functioning as infrastructure-level data security for enterprise teams."
+  },
+  {
+    "slug": "thinkature",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.50,
+    "adjacent": null,
+    "rationale": "Thinkature (inactive, S06) has no available description; the name implies a thinking or ideation collaboration tool. Placed in collaboration with minimal confidence given the complete absence of product information."
+  },
+  {
+    "slug": "thunkable",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "No-Code, Low-Code & Internal Tools Platforms",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Thunkable is a no-code drag-and-drop platform for building powerful native mobile apps without writing code, descending from MIT's App Inventor and targeting non-developers who want to create mobile applications."
+  },
+  {
+    "slug": "ticket-stumbler",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Events, Community & Lifecycle Engagement",
+    "l3": null,
+    "confidence": 0.55,
+    "adjacent": null,
+    "rationale": "Ticket Stumbler is a secondary ticket market search engine that aggregates event ticket listings from brokers and exchanges, fitting loosely in the events category as a discovery layer for live event ticketing."
+  },
+  {
+    "slug": "tiny",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Real Estate, Construction & Field Operations",
+    "l3": null,
+    "confidence": 0.62,
+    "adjacent": "Business Operations & Productivity Software > Finance, Accounting & Procurement Software",
+    "rationale": "Tiny is an ERP system for factories with AI agents automating manufacturing workflows. The taxonomy lacks a dedicated manufacturing segment, so the closest vertical fit is field/industrial operations, though it imperfectly maps to this sector."
+  },
+  {
+    "slug": "tipe",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Developer Platform & Infrastructure > Cloud, Hosting & Deployment Infrastructure",
+    "rationale": "Tipe is an open-source headless CMS that allows dev teams to manage and publish dynamic content for their apps, serving as a content infrastructure tool in the developer build and deployment workflow."
+  },
+  {
+    "slug": "todesktop",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "ToDesktop is an all-in-one platform for building and releasing desktop apps that handles code signing, auto-updates, and native installers, saving engineering teams months of platform-specific distribution work."
+  }
+]

@@ -1,0 +1,60 @@
+slug: abbot
+name: Abbot
+url: https://www.ycombinator.com/companies/abbot
+tagline: Your Customer Success Co-Pilot
+description: 'Abbot helps customer-facing teams work with their customers in Slack. Abbot watches activity to make sure that customers get replies quickly. Once Abbot joins a room, it summarizes conversations, tags relevant topics, and even suggests next steps. Abbot''s Insights make it easy to see your team''s responsiveness at a glance. Want to automate common tasks? Abbot''s built-in Skills functionality (think: small bits of code we run for you) can be triggered by customer topics, on a schedule, in response to external webhooks, or directly from chat.'
+batch: S21
+batch_name: Summer 2021
+status: Inactive
+year_founded: 2020
+team_size: 5
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Developer Tools
+  - SaaS
+  - Customer Success
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Revenue & Customer Engagement Software
+    l2: Customer Support, Success & Onboarding
+    confidence: 0.85
+    adjacent: Business Operations & Productivity Software > Collaboration, Productivity & Knowledge Management
+    rationale: Abbot explicitly helps customer-facing teams monitor responsiveness, summarize customer conversations, and suggest next steps in Slack — core customer success functionality. It competes directly with customer success management tools.
+tags: null
+links:
+  website: https://ab.bot
+  linkedin: https://linkedin.com/company/a-serious-business-inc/
+  twitter: https://twitter.com/getAbbot
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/a-serious-business
+  github: null
+founders:
+  - name: Paul Nakata
+    role: Founder
+    bio: |-
+      Engineer turned Salesperson: 
+      Sales and Product at GitHub, Sales at Replicated, Customer Development at Instabase, Co-founder / CEO at Abbot
+    twitter: https://twitter.com/paulnakata
+    linkedin: https://www.linkedin.com/in/paulnakata/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/74eb16b4e05b8c9892a765d29d9a696ff1054c7f.jpg
+  - name: Phil Haack
+    role: Founder
+    bio: |-
+      Phil Haack is a co-founder and CTO of A Serious Business, Inc. building serious products for serious people. Very serious. We are the creators of Abbot, a friendly ChatOps platform that makes it easy to automate tasks from chat.
+
+      Prior to A Serious Business, Inc., Phil was an Engineering director at GitHub and a Senior Program Manager at Microsoft.
+    twitter: https://twitter.com/haacked
+    linkedin: https://www.linkedin.com/in/haacked/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/71001adb20e7d9b4e76489b5eda1e8e41727de50.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 24147
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/f3f99c8925fd18b1c6eef6d076545c620370ce6b.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

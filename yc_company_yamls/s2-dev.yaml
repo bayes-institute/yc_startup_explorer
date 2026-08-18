@@ -1,0 +1,69 @@
+slug: s2-dev
+name: s2.dev
+url: https://www.ycombinator.com/companies/s2-dev
+tagline: API for unlimited, durable, real-time streams
+description: "S2 is an API for durable streams. We make working with streaming data dead simple and reliable.\r\n\r\nThe more we worked on data systems, the more we felt like there was a missing building block. The seamless experience of object storage simply did not exist for durable streams – so we set out to fix that!\r\n\r\nS2 reimagines streams as an unlimited and access-controlled web resource. Like if Kafka and S3 had a baby.\r\n\r\n- Building agents? Use granular streams to persist context in real time, make workflows auditable, and coordinate between agents.\r\n\r\n- Publishing fast-moving data? Streams support high fanout and can be accessed directly over the internet, so they are a great fit for broadcasting real-time feeds.\r\n\r\n- Sandboxing? Emit to per-instance streams, and read history or live events just as easily.\r\n\r\n- Local-first and multiplayer experiences? Propagate updates reliably and efficiently.\r\n\r\nStop dealing with clusters, and start streaming."
+batch: F25
+batch_name: Fall 2025
+status: Active
+year_founded: 2024
+team_size: 5
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Developer Tools
+  - Open Source
+  - API
+  - Infrastructure
+  - Databases
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: Databases, Storage & Data Engineering Infrastructure
+    confidence: 0.85
+    rationale: S2 is an API for durable, unlimited real-time streams, providing a managed streaming data infrastructure building block for engineers. Streaming platforms are explicitly included in the Databases, Storage & Data Engineering Infrastructure segment.
+tags: null
+links:
+  website: https://s2.dev
+  linkedin: https://www.linkedin.com/company/streamstore/
+  twitter: https://x.com/s2_streamstore
+  facebook: null
+  crunchbase: null
+  github: https://github.com/s2-streamstore
+founders:
+  - name: Shikhar Bhushan
+    role: Co-founder and CEO
+    bio: Making streams plentiful and serverless. Hacked on retrieval systems at Etsy, a KV store at Facebook, and Kafka Connect at Confluent.
+    twitter: https://x.com/shikhrr
+    linkedin: https://linkedin.com/in/shikhrr
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/57590395516b13e3ef14efeeefecfc7409c09e62.jpg
+  - name: Stephen Balogh
+    role: Co-founder and CTO
+    bio: Loves Rust, and building systems that scale. Previously built novel infra for multi-modal product search at Etsy, and digital repository software at NYU
+    twitter: https://x.com/sgbalogh0
+    linkedin: https://www.linkedin.com/in/stephen-balogh-078a4995/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/23704db7d2ff94bf5b6f5b2309970e60225a41b3.jpg
+  - name: Dwarak Govind Parthiban
+    role: Co-founder
+    bio: Passionate about systems and AI. Worked on applied AI at Etsy, ML platform at Freshworks. Researched on language models at uOttawa and published at AAAI-21.
+    twitter: https://x.com/quettabitxyz
+    linkedin: https://www.linkedin.com/in/dwarakgovindparthiban/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c73b58fc810844a63f50f08508aa1362bb7d228d.jpg
+news: []
+launches:
+  - title: 's2.dev: Streams as a cloud storage primitive'
+    url: https://www.ycombinator.com/launches/OnP-s2-dev-streams-as-a-cloud-storage-primitive
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 30935
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/db49ec4c66c85d205171bbf2f1700ea1146f627c.png
+  primary_group_partner:
+    id: 5628
+    full_name: Nicolas Dessaigne
+    avatar_thumb_url: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2827f95ab4f63f6fc0195211105d03de01ff1381.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAQC4NIECAPGTSIRXZ%2F20260809%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20260809T071450Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjELf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJHMEUCICVz6un0Toqf3PXsLf3ycxGLUW3tzbofJbUQYQ%2BRcoRVAiEA0oUE1SsVjP04e69LY1FhkPayuTzq1zpmeK6GQPefp%2Bcq7gMIgP%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgwwMDYyMDE4MTEwNzIiDHor81MrfYOLbr1U0irCA3kehlRFqVuKAU0RmR8tDV0cj6%2FHfvByUjQq0r%2Brt33qvEWWH0GU1ZBphOUoNVWGF6h8xzJ0KnOadOfgzJNi27eAWD0uw9eUm9jVKxUhfMHde%2FA83llNmidcDiow2%2B8QgYFG50umgoRqUEvmSPKwz8bsqRx3f3ywThxYVY6TuyRZJgk0VFNAfOZSiodbxayKYF%2F7ydSfs7z8XWJtNfrvTD2O%2BIENIkIJ1FKm9Mz5g9nig92ke2P%2B%2Fn%2FXVOlgxegkoxFEdfq%2BUIHM49ZkIRTROyHQPAVFWFJY6%2Fvc%2Fk8frw2%2B8NHhXDmudgMe6zmuE2euiC9yaaM8i37U8fHQS8lbxdhbbYFqI8HRRhcBEa%2B5s7PUM%2F2%2F64ZL8Hcb6i6FnKWVDIO%2F4l07FzvGNS9NlTFnIR7Z0bUa5sq62PGLNjRWoo5LVhquHlJdzs838z5k8Cm%2FvfSgqK%2F7eb8xj3FmzDNQyBswp6RF3s2jRdqkAPgQd6suLilxUYCw8sxuZD5z4qi%2F8hyI2uqsJQGIPAn5bQ9KpjY%2FP10c0QRhAoCKRWctRgGaY%2BVZ7tvA3GR2NO2hTDeXIOjnlSePXC0lyQAaARc5dtwplzCEzeDTBjqlAXQpZBOEjmniR1H7HmmDXakTWsdlywgrZbQJ%2BzLArkH7BZviy6BIXNNL9%2BM6lYN4xFHfgWLhbK3ctYrtfEx%2FBpuUb9zJhBbmOOC1R7YyqwUv0xa4LRlmOjcvy1cG2gEab%2BEaNuTbe25uLm6DjTyHlQ0s4RS83658uey0OdpNtjk2dWWOydUveiYKHMcVNLMlXcWTnfghKO1RY5%2FMG0PW9BTLmWgv%2Bg%3D%3D&X-Amz-SignedHeaders=host&X-Amz-Signature=a71d4ce963d78838792491b718886b3df709e97986abd104f2e0c01768b84526
+    url: https://www.ycombinator.com/people/nicolas-dessaigne
+  scraped_at: '2026-08-09'

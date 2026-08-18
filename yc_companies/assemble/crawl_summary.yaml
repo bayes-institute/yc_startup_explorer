@@ -1,0 +1,58 @@
+slug: assemble
+name: Assemble
+website: https://www.assemble.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.assemble.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.assemble.ai/use-cases/order-to-cash-repair
+    route: /use-cases/order-to-cash-repair
+    file: use-cases/order-to-cash-repair.md
+    status: success
+    images_saved: 0
+  - url: https://www.assemble.ai/use-cases/workday-org-propagation
+    route: /use-cases/workday-org-propagation
+    file: use-cases/workday-org-propagation.md
+    status: success
+    images_saved: 0
+  - url: https://www.assemble.ai/use-cases/vendor-master-dedupe
+    route: /use-cases/vendor-master-dedupe
+    file: use-cases/vendor-master-dedupe.md
+    status: success
+    images_saved: 0
+  - url: https://www.assemble.ai/use-cases/startup-crm-migration
+    route: /use-cases/startup-crm-migration
+    file: use-cases/startup-crm-migration.md
+    status: success
+    images_saved: 0
+  - url: https://www.assemble.ai/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.assemble.ai/images/use-case-screen-order.png
+    file: 01_use-case-screen-order.png
+  - url: https://www.assemble.ai/images/use-case-screen-workday.png
+    file: 02_use-case-screen-workday.png
+  - url: https://www.assemble.ai/images/use-case-screen-dedupe.png
+    file: 03_use-case-screen-dedupe.png
+  - url: https://www.assemble.ai/images/use-case-screen-order.png
+    file: 04_use-case-screen-order.png
+  - url: https://www.assemble.ai/connectors/netsuite.svg
+    file: 05_netsuite.svg
+  - url: https://www.assemble.ai/connectors/salesforce.svg
+    file: 06_salesforce.svg
+  - url: https://www.assemble.ai/connectors/mulesoft.svg
+    file: 07_mulesoft.svg
+  - url: https://www.assemble.ai/connectors/servicenow.svg
+    file: 08_servicenow.svg

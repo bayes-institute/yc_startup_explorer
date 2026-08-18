@@ -1,0 +1,41 @@
+slug: elessar
+name: Elessar
+website: https://www.getelessar.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 3
+pages_failed: 0
+images_downloaded: 7
+skipped: null
+error: null
+pages:
+  - url: https://www.getelessar.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://app.getelessar.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://www.getelessar.com/template/instructions
+    route: /template/instructions
+    file: template/instructions.md
+    status: success
+    images_saved: 6
+images:
+  - url: https://app.getelessar.com/static/media/elessar-new-logo.764a33c3ccec643ad1d1.png
+    file: 01_elessar-new-logo_764a33c3ccec643ad1d.png
+  - url: https://cdn.prod.website-files.com/64379ecb5438ff8aa219a8fc/64379ecb5438ffc17719a998_Hero%20BG%20Image.webp
+    file: 02_64379ecb5438ffc17719a998_Hero_20BG_2.webp
+  - url: https://cdn.prod.website-files.com/64379ecb5438ff8aa219a8fc/6437a2ef3566667dd572091b_elessar-new-logo.png
+    file: 03_6437a2ef3566667dd572091b_elessar-new.png
+  - url: https://cdn.prod.website-files.com/64379ecb5438ff8aa219a8fc/64379ecb5438fff3bc19a9c2_Instructions%20Page.png
+    file: 04_64379ecb5438fff3bc19a9c2_Instruction.png
+  - url: https://cdn.prod.website-files.com/64379ecb5438ff8aa219a8fc/6437eb1bc5249238f8f7b01b_56763.png
+    file: 05_6437eb1bc5249238f8f7b01b_56763.png
+  - url: https://cdn.prod.website-files.com/64379ecb5438ff8aa219a8fc/6437a2ef3566667dd572091b_elessar-new-logo.png
+    file: 06_6437a2ef3566667dd572091b_elessar-new.png
+  - url: https://cdn.prod.website-files.com/64379ecb5438ff8aa219a8fc/6437a2ef3566667dd572091b_elessar-new-logo.png
+    file: 07_6437a2ef3566667dd572091b_elessar-new.png

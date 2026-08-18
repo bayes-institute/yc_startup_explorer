@@ -1,0 +1,59 @@
+slug: carrot-fertility
+name: Carrot Fertility
+website: https://www.get-carrot.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.get-carrot.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.get-carrot.com/fertility-benefit-solution/accessible-global-coverage
+    status: failed
+    error: |-
+      page.evaluate: TypeError: Cannot read properties of null (reading 'querySelectorAll')
+          at eval (e
+  - url: https://www.get-carrot.com/fertility-benefit-solution/outcomes
+    route: /fertility-benefit-solution/outcomes
+    file: fertility-benefit-solution/outcomes.md
+    status: success
+    images_saved: 0
+  - url: https://www.get-carrot.com/fertility-benefit-solution/carrot-rx
+    route: /fertility-benefit-solution/carrot-rx
+    file: fertility-benefit-solution/carrot-rx.md
+    status: success
+    images_saved: 0
+  - url: https://www.get-carrot.com/fertility-benefit-solution/carrot-card
+    route: /fertility-benefit-solution/carrot-card
+    file: fertility-benefit-solution/carrot-card.md
+    status: success
+    images_saved: 0
+  - url: https://www.get-carrot.com/fertility-benefit-solution/sprints
+    route: /fertility-benefit-solution/sprints
+    file: fertility-benefit-solution/sprints.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.cookielaw.org/logos/static/ot_company_logo.png
+    file: 01_ot_company_logo.png
+  - url: https://cdn.prod.website-files.com/6650c95fdb98b33f3843d2ce/6650c95fdb98b33f3843dcc1_10-CTA%20pattern-new.svg
+    file: 02_6650c95fdb98b33f3843dcc1_10-CTA_20pa.svg
+  - url: https://cdn.prod.website-files.com/6650c95fdb98b33f3843d2ce/665a1faf2fcee0931b6ccfbb_8-Chart1.webp
+    file: 03_665a1faf2fcee0931b6ccfbb_8-Chart1.webp
+  - url: https://cdn.cookielaw.org/logos/static/powered_by_logo.svg
+    file: 04_powered_by_logo.svg
+  - url: >-
+      https://cdn.prod.website-files.com/6650c95fdb98b33f3843d2ce/6650c95fdb98b33f3843d362_Carrot%20Logo_Wordmark_CarrotGrey.svg
+    file: 05_6650c95fdb98b33f3843d362_Carrot_20Lo.svg
+  - url: https://cdn.prod.website-files.com/6650c95fdb98b33f3843d2ce/6650c95fdb98b33f3843dcaf_8-Chart2-vertical.webp
+    file: 06_6650c95fdb98b33f3843dcaf_8-Chart2-ve.webp
+  - url: https://cdn.prod.website-files.com/6022af993a6b2191db3ed10c/628298b20ae0236682d4b87f_Play-24.svg
+    file: 07_628298b20ae0236682d4b87f_Play-24.svg
+  - url: https://cdn.prod.website-files.com/6650c95fdb98b33f3843d2ce/6650c95fdb98b33f3843dc75_arrow_transparent.svg
+    file: 08_6650c95fdb98b33f3843dc75_arrow_trans.svg

@@ -1,0 +1,38 @@
+slug: well-principled
+name: Well Principled
+website: https://wellprincipled.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 2
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://wellprincipled.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://wellprincipled.com/about/
+    route: /about/
+    file: about.md
+    status: success
+    images_saved: 8
+images:
+  - url: https://wellprincipled.com/images/headshot-ry.jpg
+    file: 01_headshot-ry.jpg
+  - url: https://wellprincipled.com/images/history/s-and-op-forecast.png
+    file: 02_s-and-op-forecast.png
+  - url: https://wellprincipled.com/images/history/bodysim-brand.png
+    file: 03_bodysim-brand.png
+  - url: https://wellprincipled.com/images/history/science-platform.png
+    file: 04_science-platform.png
+  - url: https://wellprincipled.com/images/headshot-joe-p-500.jpeg
+    file: 05_headshot-joe-p-500.jpeg
+  - url: https://wellprincipled.com/images/headshot-dwo.jpg
+    file: 06_headshot-dwo.jpg
+  - url: https://wellprincipled.com/images/headshot-amk-p-500.jpeg
+    file: 07_headshot-amk-p-500.jpeg
+  - url: https://wellprincipled.com/images/headshot-amk-p-500.jpeg
+    file: 08_headshot-amk-p-500.jpeg

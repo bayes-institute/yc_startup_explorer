@@ -1,0 +1,52 @@
+slug: darkgrade
+name: Darkgrade
+url: https://www.ycombinator.com/companies/darkgrade
+tagline: Let your camera understand the world
+description: We're building a protocol for large language models to directly interface with image sensors.
+batch: F24
+batch_name: Fall 2024
+status: Active
+year_founded: 2024
+team_size: 1
+location: Denver, CO
+city: Denver
+country: US
+industries:
+  - Consumer
+  - Social Media
+  - Video
+  - Media
+  - AI
+market_industries:
+  primary: AI
+  secondary: Media & Entertainment
+  segment:
+    l1: Enabling AI
+    l2: Build & Orchestrate
+    l3: AI App Builders & APIs
+    confidence: 0.63
+    adjacent: Enabling AI > Data & Context > Synthetic & Multimodal Data
+    rationale: Darkgrade builds a protocol for LLMs to directly interface with image sensors — an enabling-layer connectivity primitive for developers building vision AI applications. The data/context dimension is adjacent since the protocol is about grounding LLMs in real-time sensor data.
+tags: null
+links:
+  website: https://darkgrade.com
+  linkedin: null
+  twitter: null
+  facebook: null
+  crunchbase: null
+  github: https://github.com/darkgrade
+founders:
+  - name: Kevin Schaich
+    role: Founder, CEO
+    bio: Let your camera understand the world with Darkgrade
+    twitter: https://twitter.com/kevin_schaich
+    linkedin: https://www.linkedin.com/in/kevinschaich/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/e4a7f36cfe27ece4494690865ae375e99304778e.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 30032
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/cdfc2cbde82e44ba7028fcc0e806374a31e74349.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

@@ -1,0 +1,58 @@
+slug: assistant-ui
+name: assistant-ui
+website: https://assistant-ui.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://assistant-ui.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 4
+  - url: https://www.assistant-ui.com/showcase
+    route: /showcase
+    file: showcase.md
+    status: success
+    images_saved: 0
+  - url: https://www.assistant-ui.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.assistant-ui.com/demos/base
+    route: /demos/base
+    file: demos/base.md
+    status: success
+    images_saved: 0
+  - url: https://www.assistant-ui.com/llms.txt
+    route: /llms.txt
+    file: llms.txt.md
+    status: success
+    images_saved: 0
+  - url: https://www.assistant-ui.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 4
+images:
+  - url: https://www.assistant-ui.com/icons/cust/mastra.svg
+    file: 01_mastra.svg
+  - url: https://www.assistant-ui.com/icons/cust/browseruse.svg
+    file: 02_browseruse.svg
+  - url: https://www.assistant-ui.com/icons/cust/langchain.svg
+    file: 03_langchain.svg
+  - url: https://www.assistant-ui.com/icons/cust/stack.svg
+    file: 04_stack.svg
+  - url: https://www.assistant-ui.com/icons/cust/mastra.svg
+    file: 05_mastra.svg
+  - url: https://www.assistant-ui.com/icons/cust/browseruse.svg
+    file: 06_browseruse.svg
+  - url: https://www.assistant-ui.com/icons/cust/langchain.svg
+    file: 07_langchain.svg
+  - url: https://www.assistant-ui.com/icons/cust/stack.svg
+    file: 08_stack.svg

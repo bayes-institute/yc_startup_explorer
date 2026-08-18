@@ -1,0 +1,43 @@
+slug: astro-mechanica
+name: Astro Mechanica
+website: https://astromecha.co/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 2
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://astromecha.co/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 7
+  - url: https://www.astromecha.co/
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.astromecha.co/\", w"
+  - url: https://www.astromecha.co/news
+    route: /news
+    file: news.md
+    status: success
+    images_saved: 1
+images:
+  - url: https://cdn.prod.website-files.com/66fb05affba1ed0891e18c70/6a1dba4f2dc2e660077f1c16_MotorTrend%20(6.1.26).png
+    file: 01_6a1dba4f2dc2e660077f1c16_MotorTrend_.png
+  - url: https://cdn.prod.website-files.com/66fb05affba1ed0891e18c70/6a1db915ec9693447dcc4629_S3%20(5.9.26).png
+    file: 03_6a1db915ec9693447dcc4629_S3_20_5_9_2.png
+  - url: https://cdn.prod.website-files.com/66fb05affba1ed0891e18c70/6a1db915ec9693447dcc4629_S3%20(5.9.26).png
+    file: 04_6a1db915ec9693447dcc4629_S3_20_5_9_2.png
+  - url: >-
+      https://cdn.prod.website-files.com/668ebb99f10b691ef26d2d27/66c7ca18a4d3ff1c7443a570_am-clouds-distortion-desktop.webp
+    file: 05_66c7ca18a4d3ff1c7443a570_am-clouds-d.webp
+  - url: https://cdn.prod.website-files.com/668ebb99f10b691ef26d2d27/66bbca040261a4b084b10e34_am-stack-white.svg
+    file: 06_66bbca040261a4b084b10e34_am-stack-wh.svg
+  - url: https://cdn.prod.website-files.com/66fb05affba1ed0891e18c70/6a1dbb3a22c4d01877be3d96_Relentless%20(12.22.25).png
+    file: 07_6a1dbb3a22c4d01877be3d96_Relentless_.png
+  - url: >-
+      https://cdn.prod.website-files.com/668ebb99f10b691ef26d2d27/668ee42448b2822ce85a7639_Planet%20Pictures%20HD%20from%20Kal%20Visuals.webp
+    file: 08_668ee42448b2822ce85a7639_Planet_20Pi.webp
+  - url: https://cdn.prod.website-files.com/668ebb99f10b691ef26d2d27/672a6d96aa6ce4505339a11e_AstroGarage.webp
+    file: 08_672a6d96aa6ce4505339a11e_AstroGarage.webp

@@ -1,0 +1,36 @@
+slug: assembly-com
+name: Assembly
+website: https://www.assembly.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 3
+pages_failed: 3
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.assembly.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://assembly.com/platform
+    route: /platform
+    file: platform.md
+    status: success
+    images_saved: 0
+  - url: https://security.assembly.com/
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://security.assembly.com/"
+  - url: https://assembly.com/customers
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://assembly.com/customers"
+  - url: https://assembly.com/pricing
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://assembly.com/pricing\","
+  - url: https://assembly.com/book-demo
+    route: /book-demo
+    file: book-demo.md
+    status: success
+    images_saved: 0
+images: []

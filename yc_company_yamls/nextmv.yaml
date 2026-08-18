@@ -1,0 +1,71 @@
+slug: nextmv
+name: Nextmv
+url: https://www.ycombinator.com/companies/nextmv
+tagline: A DecisionOps platform that accelerates optimization AI teams
+description: 'Nextmv is a DecisionOps platform that accelerates optimization AI teams with tools for deployment, testing, CI/CD, collaboration, and management of decision models. With Nextmv, developers can create scalable, custom decision services complete with unique API endpoints and options to integrate with popular solvers and modeling solutions. '
+batch: W20
+batch_name: Winter 2020
+status: Acquired
+year_founded: 2019
+team_size: 22
+location: Philadelphia, PA
+city: Philadelphia
+country: US
+industries:
+  - Logistics
+  - Supply Chain
+  - AI
+market_industries:
+  primary: AI
+  secondary: Transportation & Logistics
+  segment:
+    l1: Enabling AI
+    l2: Deploy & Control
+    l3: Evaluation, Observability & FinOps
+    confidence: 0.73
+    adjacent: Enabling AI > Build & Orchestrate > AI App Builders & APIs
+    rationale: Nextmv is a DecisionOps platform offering deployment, testing, and observability tooling specifically for optimization AI—routing, scheduling, and other decision algorithms. The deployment/testing/observability focus places it in Evaluation, Observability & FinOps for AI systems.
+tags: null
+links:
+  website: https://nextmv.io
+  linkedin: https://www.linkedin.com/company/nextmv
+  twitter: https://twitter.com/getnextmv
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/nextmv
+  github: https://github.com/nextmv-io
+founders:
+  - name: Carolyn Mooney
+    role: Founder
+    bio: Systems engineer and analyst. Always interested in automating and optimizing decisions.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/carolyn-m-mooney/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d5c104498ec006b8ae75c31896ebc71106cab97c.jpg
+  - name: Ryan O'Neil
+    role: Co-Founder + CTO
+    bio: Optimization AI — Integer Programming, Constraint Programming, and Decision Diagrams. Cat and early music enthusiast. Founding nextmv.io. Prefers Go.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/ryanjoneil/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/62453691c41d21ea422180af123af0b11274477b.jpg
+news:
+  - title: 'The Nextmv AMPL integration: Accelerating decision model development with DecisionOps'
+    url: https://www.nextmv.io/blog/the-nextmv-ampl-integration-accelerating-decision-model-development-with-decisionops
+    date: Mar 19, 2024
+  - title: 'Nextmv Gurobi integration: Build, test, deploy decision models using Gurobi and DecisionOps'
+    url: https://www.nextmv.io/blog/nextmv-gurobi-integration-build-test-deploy-decision-models-using-gurobi-and-decisionops
+    date: Mar 07, 2024
+  - title: New decision apps, an open source decision model hub, and an individual plan
+    url: https://www.nextmv.io/blog/new-decision-apps-an-open-source-decision-model-hub-and-an-individual-plan
+    date: Feb 01, 2024
+  - title: 'Top 380+ startups in Logistics Optimization Software - Tracxn '
+    url: https://tracxn.com/d/trending-themes/startups-in-logistics-optimization-software/__jsMtP-8r4smK9wik3tF3mYL6aVnMV0UJXNLjHqxD6V8
+    date: Jan 09, 2024
+  - title: 'Nextmv Pyomo integration: Build, test, deploy Python-based decision models faster'
+    url: https://www.nextmv.io/blog/nextmv-pyomo-integration-build-test-deploy-python-based-optimization-models-faster
+    date: Dec 14, 2023
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 13122
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/2c2fa6d386ec21518429f968426d97c0be895365.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

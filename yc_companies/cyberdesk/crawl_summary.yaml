@@ -1,0 +1,58 @@
+slug: cyberdesk
+name: Cyberdesk
+website: https://www.cyberdesk.io
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.cyberdesk.io
+    route: /
+    file: index.md
+    status: success
+    images_saved: 6
+  - url: https://www.cyberdesk.io/security
+    route: /security
+    file: security.md
+    status: success
+    images_saved: 2
+  - url: https://docs.cyberdesk.io/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://docs.cyberdesk.io/workflow-prompting/prompting-overview
+    route: /workflow-prompting/prompting-overview
+    file: workflow-prompting/prompting-overview.md
+    status: success
+    images_saved: 0
+  - url: https://docs.cyberdesk.io/webhooks/slack-integration
+    route: /webhooks/slack-integration
+    file: webhooks/slack-integration.md
+    status: success
+    images_saved: 0
+  - url: https://docs.cyberdesk.io/webhooks/zapier-integration
+    route: /webhooks/zapier-integration
+    file: webhooks/zapier-integration.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.cyberdesk.io/runs-dashboard.png
+    file: 01_runs-dashboard.png
+  - url: https://www.cyberdesk.io/desktops-mobile-landing.png
+    file: 02_desktops-mobile-landing.png
+  - url: https://tailwindcss.com/plus-assets/img/component-images/bento-03-security.png
+    file: 03_bento-03-security.png
+  - url: https://tailwindcss.com/plus-assets/img/component-images/bento-03-performance.png
+    file: 04_bento-03-performance.png
+  - url: https://www.cyberdesk.io/hipaa-badge.png
+    file: 05_hipaa-badge.png
+  - url: https://www.cyberdesk.io/soc2-badge.webp
+    file: 06_soc2-badge.webp
+  - url: https://www.cyberdesk.io/hipaa-badge.png
+    file: 07_hipaa-badge.png
+  - url: https://www.cyberdesk.io/soc2-badge.webp
+    file: 08_soc2-badge.webp

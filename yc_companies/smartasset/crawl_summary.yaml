@@ -1,0 +1,53 @@
+slug: smartasset
+name: SmartAsset
+website: http://smartasset.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 2
+pages_failed: 4
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://smartasset.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://smartasset.com/retirement/social-security-calculator
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://smartasset.com/retirem"
+  - url: https://smartasset.com/life-insurance/how-much-life-insurance-do-i-need
+    route: /life-insurance/how-much-life-insurance-do-i-need
+    file: life-insurance/how-much-life-insurance-do-i-need.md
+    status: success
+    images_saved: 0
+  - url: https://smartasset.com/retirement/how-to-calculate-rmd
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://smartasset.com/retirem"
+  - url: https://smartasset.com/retirement/how-to-withdraw-from-401k
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://smartasset.com/retirem"
+  - url: https://smartasset.com/retirement/how-much-should-you-contribute-to-your-401k
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://smartasset.com/retirem"
+images:
+  - url: https://smartasset.com/wp-content/uploads/sites/2/2017/02/household-1.jpg
+    file: 01_household-1.jpg
+  - url: https://smartasset.com/wp-content/uploads/sites/2/2016/02/iStock-1159809871-1.jpg
+    file: 02_iStock-1159809871-1.jpg
+  - url: >-
+      https://smartasset.com/wp-content/uploads/sites/2/2021/06/young-businessman-at-home-office-talking-on-phone-picture-id670548868.jpg
+    file: 03_young-businessman-at-home-office-tal.jpg
+  - url: >-
+      https://smartasset.com/wp-content/uploads/sites/2/2023/12/woman-going-through-bills-looking-worried.jpg_s1024x1024wisk20cQCNVroSNRYaNLHlLH_szIa1uIBeT2_V5f4knpa2wUTA.jpg
+    file: 04_woman-going-through-bills-looking-wo.jpg
+  - url: https://smartasset.com/wp-content/uploads/sites/2/2024/05/iStock-1316483015-1.jpg
+    file: 05_iStock-1316483015-1.jpg
+  - url: >-
+      https://smartasset.com/wp-content/uploads/sites/2/2022/01/beautiful-home-available-for-rent-picture-id155700839.jpg
+    file: 06_beautiful-home-available-for-rent-pi.jpg
+  - url: https://smartasset.com/cds-images/shared/smrtsst_amp.png
+    file: 07_smrtsst_amp.png
+  - url: https://smartasset.com/cds-images/homepage/content-icons/content-icon-21.webp
+    file: 08_content-icon-21.webp

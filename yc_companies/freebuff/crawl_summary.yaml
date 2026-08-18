@@ -1,0 +1,58 @@
+slug: freebuff
+name: Freebuff
+website: https://freebuff.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://freebuff.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://freebuff.com/enterprise
+    route: /enterprise
+    file: enterprise.md
+    status: success
+    images_saved: 0
+  - url: https://freebuff.com/desktop
+    route: /desktop
+    file: desktop.md
+    status: success
+    images_saved: 0
+  - url: https://freebuff.com/cli
+    route: /cli
+    file: cli.md
+    status: success
+    images_saved: 0
+  - url: https://freebuff.com/web
+    route: /web
+    file: web.md
+    status: success
+    images_saved: 0
+  - url: https://freebuff.com/cloud
+    route: /cloud
+    file: cloud.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://freebuff.com/landing/demo-desktop.png
+    file: 01_demo-desktop.png
+  - url: https://freebuff.com/landing/sky-bg.webp
+    file: 02_sky-bg.webp
+  - url: https://freebuff.com/landing/hills-bg.webp
+    file: 03_hills-bg.webp
+  - url: https://freebuff.com/landing/hills-bg.webp
+    file: 04_hills-bg.webp
+  - url: https://freebuff.com/landing/demo-web.png
+    file: 05_demo-web.png
+  - url: https://freebuff.com/landing/bushes-fg.webp
+    file: 06_bushes-fg.webp
+  - url: https://freebuff.com/landing/bushes-fg.webp
+    file: 07_bushes-fg.webp
+  - url: https://freebuff.com/logo-icon.png
+    file: 08_logo-icon.png

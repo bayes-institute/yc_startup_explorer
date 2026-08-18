@@ -1,0 +1,22 @@
+slug: mundo-ai
+name: Mundo AI
+website: https://mundoai.world
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 2
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://mundoai.world
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://mundoai.world/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+images: []

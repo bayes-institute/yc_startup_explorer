@@ -1,0 +1,56 @@
+slug: bitstack
+name: Bitstack
+website: https://www.bitstack-app.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.bitstack-app.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 3
+  - url: https://www.bitstack-app.com/pricing
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.bitstack-app.com/p"
+  - url: https://www.bitstack-app.com/?r=0
+    route: /
+    file: index.md
+    status: success
+    images_saved: 3
+  - url: https://www.bitstack-app.com/arrondi
+    route: /arrondi
+    file: arrondi.md
+    status: success
+    images_saved: 2
+  - url: https://www.bitstack-app.com/carte
+    route: /carte
+    file: carte.md
+    status: success
+    images_saved: 0
+  - url: https://www.bitstack-app.com/business
+    route: /business
+    file: business.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/63ea3e6d2856ff83c7d77160/675055a8bbae0b4d3cb07dde_qr-code_bitstack.svg
+    file: 01_675055a8bbae0b4d3cb07dde_qr-code_bit.svg
+  - url: https://cdn.prod.website-files.com/63ea3e6d2856ff83c7d77160/66ec3144391b29c513a71aec_google_play_badge.svg
+    file: 02_66ec3144391b29c513a71aec_google_play.svg
+  - url: https://cdn.prod.website-files.com/63ea3e6d2856ff83c7d77160/66ec3136a0bdc78f50fff653_IOs_badges_FR.svg
+    file: 03_66ec3136a0bdc78f50fff653_IOs_badges_.svg
+  - url: https://cdn.prod.website-files.com/63ea3e6d2856ff83c7d77160/675055a8bbae0b4d3cb07dde_qr-code_bitstack.svg
+    file: 04_675055a8bbae0b4d3cb07dde_qr-code_bit.svg
+  - url: https://cdn.prod.website-files.com/63ea3e6d2856ff83c7d77160/66ec3144391b29c513a71aec_google_play_badge.svg
+    file: 05_66ec3144391b29c513a71aec_google_play.svg
+  - url: https://cdn.prod.website-files.com/63ea3e6d2856ff83c7d77160/66ec3136a0bdc78f50fff653_IOs_badges_FR.svg
+    file: 06_66ec3136a0bdc78f50fff653_IOs_badges_.svg
+  - url: https://cdn.prod.website-files.com/63ea3e6d2856ff83c7d77160/675055a8bbae0b4d3cb07dde_qr-code_bitstack.svg
+    file: 07_675055a8bbae0b4d3cb07dde_qr-code_bit.svg
+  - url: https://cdn.prod.website-files.com/63ea3e6d2856ff83c7d77160/66ec3144391b29c513a71aec_google_play_badge.svg
+    file: 08_66ec3144391b29c513a71aec_google_play.svg

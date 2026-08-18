@@ -1,0 +1,58 @@
+slug: pinnacle
+name: Pinnacle
+website: https://pinnacle.sh/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://pinnacle.sh/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 7
+  - url: https://www.pinnacle.sh/faq
+    status: failed
+    error: |-
+      page.evaluate: TypeError: Cannot read properties of undefined (reading 'trim')
+          at eval (eval at 
+  - url: https://www.pinnacle.sh/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.pinnacle.sh/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://www.pinnacle.sh/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://www.pinnacle.sh/blog/slothwise-case-study
+    route: /blog/slothwise-case-study
+    file: blog/slothwise-case-study.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.pinnacle.sh/sms.PNG
+    file: 01_sms.png
+  - url: https://www.pinnacle.sh/rcs_app.png
+    file: 02_rcs_app.png
+  - url: https://www.pinnacle.sh/purple.svg
+    file: 03_purple.svg
+  - url: https://www.pinnacle.sh/rcs2.PNG
+    file: 04_rcs2.png
+  - url: https://www.pinnacle.sh/logos/amazon.svg
+    file: 05_amazon.svg
+  - url: https://www.pinnacle.sh/logos/harvard.svg
+    file: 06_harvard.svg
+  - url: https://www.pinnacle.sh/logos/google.svg
+    file: 07_google.svg
+  - url: https://www.pinnacle.sh/sms.PNG
+    file: 08_sms.png

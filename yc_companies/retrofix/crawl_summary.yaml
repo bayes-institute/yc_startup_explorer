@@ -1,0 +1,48 @@
+slug: retrofix
+name: RetroFix
+website: https://www.retrofix.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 4
+pages_failed: 2
+images_downloaded: 5
+skipped: null
+error: null
+pages:
+  - url: https://www.retrofix.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.retrofix.ai/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.retrofix.ai/templates
+    route: /templates
+    file: templates.md
+    status: success
+    images_saved: 0
+  - url: https://www.retrofix.ai/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 5
+  - url: https://www.retrofix.ai/blog/stop-wasting-time-manual-price-checking-ai-solution
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.retrofix.ai/blog/s"
+  - url: https://www.retrofix.ai/blog/retrofix-exa-ultimate-ai-web-intelligence-platform
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.retrofix.ai/blog/r"
+images:
+  - url: https://www.retrofix.ai/retro-exa.png
+    file: 01_retro-exa.png
+  - url: https://www.retrofix.ai/retro-reducto.png
+    file: 02_retro-reducto.png
+  - url: https://www.retrofix.ai/blog-image-2.png
+    file: 03_blog-image-2.png
+  - url: https://www.retrofix.ai/blog-image-1.png
+    file: 04_blog-image-1.png
+  - url: https://www.retrofix.ai/blog-image-3.png
+    file: 05_blog-image-3.png

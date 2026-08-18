@@ -1,0 +1,42 @@
+slug: bitrig
+name: bitrig
+website: https://bitrig.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://bitrig.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://bitrig.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://bitrig.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://bitrig.com/remote
+    route: /remote
+    file: remote.md
+    status: success
+    images_saved: 0
+  - url: https://bitrig.com/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://bitrig.com/blog/app-showcase-urban-fieldwork
+    route: /blog/app-showcase-urban-fieldwork
+    file: blog/app-showcase-urban-fieldwork.md
+    status: success
+    images_saved: 0
+images: []

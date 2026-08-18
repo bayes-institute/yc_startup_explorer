@@ -1,0 +1,60 @@
+slug: munify
+name: Munify
+website: https://munify.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://munify.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.munify.ai/products/non-custodial-wallet
+    route: /products/non-custodial-wallet
+    file: products/non-custodial-wallet.md
+    status: success
+    images_saved: 0
+  - url: https://www.munify.ai/products/usdc-virtual-cards
+    route: /products/usdc-virtual-cards
+    file: products/usdc-virtual-cards.md
+    status: success
+    images_saved: 0
+  - url: https://www.munify.ai/products/send
+    route: /products/send
+    file: products/send.md
+    status: success
+    images_saved: 0
+  - url: https://www.munify.ai/products/receive
+    route: /products/receive
+    file: products/receive.md
+    status: success
+    images_saved: 0
+  - url: https://www.munify.ai/products/invoices
+    route: /products/invoices
+    file: products/invoices.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/67fe5304b99896d555ae8287/67fe67b33ba29b43fdd82ab4_Dots.png
+    file: 01_67fe67b33ba29b43fdd82ab4_Dots.png
+  - url: https://cdn.prod.website-files.com/67fe5304b99896d555ae8287/67fe67b33ba29b43fdd82ab4_Dots.png
+    file: 02_67fe67b33ba29b43fdd82ab4_Dots.png
+  - url: >-
+      https://cdn.prod.website-files.com/67fe5304b99896d555ae8287/67fedcf76c2f2c1ad575cb2b_5052f30b13a3d363da35c13f48c7c5d5_Cards-lottie-thumb.png
+    file: 03_67fedcf76c2f2c1ad575cb2b_5052f30b13a.png
+  - url: https://cdn.prod.website-files.com/67fe5304b99896d555ae8287/67fef2e5f11b9414a07352c3_Invoices-lottie-thumb.png
+    file: 04_67fef2e5f11b9414a07352c3_Invoices-lo.png
+  - url: https://cdn.prod.website-files.com/67fe5304b99896d555ae8287/67fe6f901f5eb8ce179af57d_Card%20%26%20Contact.png
+    file: 05_67fe6f901f5eb8ce179af57d_Card_20_26_.png
+  - url: https://cdn.prod.website-files.com/67fe5304b99896d555ae8287/67fe6a0a9c5c8e2f1ad5ec4c_Accounts.png
+    file: 06_67fe6a0a9c5c8e2f1ad5ec4c_Accounts.png
+  - url: https://cdn.prod.website-files.com/67fe5304b99896d555ae8287/67fecb2cebd655cac6e943f9_Accounts-lottie-thumb.png
+    file: 07_67fecb2cebd655cac6e943f9_Accounts-lo.png
+  - url: >-
+      https://cdn.prod.website-files.com/67fe5304b99896d555ae8287/67febbffa9c02b198f4130f8_0fcfdb84432dff34edea7859ff77c5a7_Dots-SM.png
+    file: 08_67febbffa9c02b198f4130f8_0fcfdb84432.png

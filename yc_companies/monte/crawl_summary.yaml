@@ -1,0 +1,43 @@
+slug: monte
+name: Monte
+website: https://trymonte.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 0
+images_downloaded: 3
+skipped: null
+error: null
+pages:
+  - url: https://trymonte.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://trymonte.ai/book-a-demo
+    route: /book-a-demo
+    file: book-a-demo.md
+    status: success
+    images_saved: 0
+  - url: https://trymonte.ai/blogs
+    route: /blogs
+    file: blogs.md
+    status: success
+    images_saved: 0
+  - url: https://trymonte.ai/blogs/the-case-for-smaller-models
+    route: /blogs/the-case-for-smaller-models
+    file: blogs/the-case-for-smaller-models.md
+    status: success
+    images_saved: 0
+  - url: https://trymonte.ai/blogs/process-level-rewards
+    route: /blogs/process-level-rewards
+    file: blogs/process-level-rewards.md
+    status: success
+    images_saved: 3
+images:
+  - url: https://trymonte.ai/figures/concept-dead-zone.svg
+    file: 01_concept-dead-zone.svg
+  - url: https://trymonte.ai/figures/concept-cancellation.svg
+    file: 02_concept-cancellation.svg
+  - url: https://trymonte.ai/figures/results-training.svg
+    file: 03_results-training.svg

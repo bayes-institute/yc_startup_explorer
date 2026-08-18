@@ -1,0 +1,65 @@
+slug: rickshaw
+name: Rickshaw
+url: https://www.ycombinator.com/companies/rickshaw
+tagline: Same day local delivery, via API. Currently operating in SF.
+description: |-
+  Rickshaw is a local delivery platform that partners with courier companies and delivers several goods, including laundry, gifts, office snacks, and meal subscriptions. It uses algorithms and mobile apps to dispatch, route, and track customer locations. The service is available from Monday to Friday from 7.00 a.m. to 10.00 p.m.
+
+  Rickshaw was launched by Divya Bhat and Gautam Jayaraman.
+batch: W14
+batch_name: Winter 2014
+status: Acquired
+year_founded: null
+team_size: 11
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Delivery
+  - Logistics
+  - API
+market_industries:
+  primary: Transportation & Logistics
+  secondary: Software
+  segment:
+    l1: E-commerce & Merchant Fulfillment
+    l2: Parcel Shipping, Last-Mile APIs & Delivery Orchestration
+    confidence: 0.8
+    adjacent: Consumer On-Demand Delivery / On-Demand Services & Regional Super Apps
+    rationale: Same-day local delivery API for merchants; last-mile delivery orchestration platform.
+tags: null
+links:
+  website: http://gorickshaw.com
+  linkedin: null
+  twitter: null
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/rickshaw
+  github: null
+founders:
+  - name: Divya Bhat
+    role: Founder/CEO
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/divyab/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c343ae0b4d44292eb2ed6a48a5bdb98f5a710889.jpg
+  - name: Gautam Jayaraman
+    role: Founder/CTO
+    bio: |-
+      I co-founded Onsite Pro (S21, formerly known as Greenwork), which is at the intersection of climate and construction.
+
+      In the recent past I've worked on marketplaces with SMBs and local workers (DoorDash, Rickshaw), and experimented with how the marketplace evolves when software/robotics are added in.
+
+      I also co-founded Rickshaw (W14) and Jamglue (S06).
+
+      Fun fact: since 2006, I've worked at five YC-backed companies, and zero non-YC-backed companies.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/gautamj/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/dbb8f42d3bd6fff3d42fc051d3b977c74745055c.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 617
+  small_logo_url: null
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

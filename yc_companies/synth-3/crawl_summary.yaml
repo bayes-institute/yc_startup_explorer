@@ -1,0 +1,42 @@
+slug: synth-3
+name: Synth
+website: https://www.usesynth.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.usesynth.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.usesynth.ai/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://docs.usesynth.ai/managed-research/intro
+    route: /managed-research/intro
+    file: managed-research/intro.md
+    status: success
+    images_saved: 0
+  - url: https://docs.usesynth.ai/sdk/overview
+    route: /sdk/overview
+    file: sdk/overview.md
+    status: success
+    images_saved: 0
+  - url: https://docs.usesynth.ai/stack/overview
+    route: /stack/overview
+    file: stack/overview.md
+    status: success
+    images_saved: 0
+  - url: https://www.usesynth.ai/stack
+    route: /stack
+    file: stack.md
+    status: success
+    images_saved: 0
+images: []

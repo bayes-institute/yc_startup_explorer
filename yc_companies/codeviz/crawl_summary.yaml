@@ -1,0 +1,44 @@
+slug: codeviz
+name: CodeViz
+website: https://www.codeviz.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 1
+skipped: null
+error: null
+pages:
+  - url: https://www.codeviz.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://www.codeviz.ai/use-cases/onboarding
+    route: /use-cases/onboarding
+    file: use-cases/onboarding.md
+    status: success
+    images_saved: 0
+  - url: https://www.codeviz.ai/use-cases/code-review
+    route: /use-cases/code-review
+    file: use-cases/code-review.md
+    status: success
+    images_saved: 0
+  - url: https://www.codeviz.ai/use-cases/collaboration
+    route: /use-cases/collaboration
+    file: use-cases/collaboration.md
+    status: success
+    images_saved: 0
+  - url: https://www.codeviz.ai/use-cases/documentation
+    route: /use-cases/documentation
+    file: use-cases/documentation.md
+    status: success
+    images_saved: 0
+  - url: https://www.codeviz.ai/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.codeviz.ai/hero-diffs-final/diff-1.svg
+    file: 01_diff-1.svg

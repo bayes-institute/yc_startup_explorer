@@ -1,0 +1,46 @@
+slug: cofactor-genomics
+name: Cofactor Genomics
+website: http://cofactorgenomics.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 2
+skipped: null
+error: null
+pages:
+  - url: http://cofactorgenomics.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://cofactorgenomics.com/our-story/
+    route: /our-story/
+    file: our-story.md
+    status: success
+    images_saved: 0
+  - url: https://cofactorgenomics.com/technology/
+    route: /technology/
+    file: technology.md
+    status: success
+    images_saved: 0
+  - url: https://cofactorgenomics.com/news/
+    route: /news/
+    file: news.md
+    status: success
+    images_saved: 1
+  - url: https://cofactorgenomics.com/category/news/featured-news/
+    route: /category/news/featured-news/
+    file: category/news/featured-news.md
+    status: success
+    images_saved: 1
+  - url: https://cofactorgenomics.com/publications/
+    route: /publications/
+    file: publications.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cofactorgenomics.com/wp-content/uploads/2022/12/businesswire_logo.png
+    file: 01_businesswire_logo.png
+  - url: https://cofactorgenomics.com/wp-content/uploads/2022/12/businesswire_logo.png
+    file: 02_businesswire_logo.png

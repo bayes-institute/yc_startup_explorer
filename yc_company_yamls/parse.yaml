@@ -1,0 +1,50 @@
+slug: parse
+name: Parse
+url: https://www.ycombinator.com/companies/parse
+tagline: Parse is the easiest way to build apps.
+description: |-
+  Parse offers cloud-based software developer kits that enable users to create apps for desktop, mobile, and embedded devices. Its product portfolio is comprised of Parse Core to save data in the cloud; make the app social; run custom app code in the Parse Cloud; schedule recurring tasks such as sending engagement emails, updating data, and long running computation; share data between platforms; and get a local datastore and Parse dashboard.
+
+  The company also provides Parse Push for creating, scheduling, and segmenting push notifications; and Parse Analytics to find and fix crashes, measure app usage, optimize push campaigns, track custom analytics, and measure growth analytics.
+
+  Parse is based in San Francisco, California. Currently, it operates as a subsidiary of Facebook.
+batch: S11
+batch_name: Summer 2011
+status: Acquired
+year_founded: null
+team_size: 11
+location: San Francisco
+city: San Francisco
+country: US
+industries: null
+market_industries:
+  primary: Consumer Services
+  secondary: null
+  segment:
+    l1: Professional Networks, Commerce & Lifestyle
+    l2: Personal Productivity & Organization Tools
+    confidence: 0.15
+    rationale: Parse is fundamentally B2B developer infrastructure (cloud SDKs, databases, push notifications). Taxonomy notes this miscategorization; best approximation maps to productivity tools since it manages developer data organization, though it does not belong in Consumer Services.
+tags: null
+links:
+  website: http://parse.com
+  linkedin: null
+  twitter: null
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/parse
+  github: null
+founders:
+  - name: Kevin Lacker
+    role: Founder/CTO
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/kevinlacker/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/fc799a3d977df59923ec01283d3cc88a000a8b50.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 127
+  small_logo_url: null
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

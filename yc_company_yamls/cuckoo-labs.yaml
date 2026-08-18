@@ -1,0 +1,66 @@
+slug: cuckoo-labs
+name: Cuckoo Labs
+url: https://www.ycombinator.com/companies/cuckoo-labs
+tagline: Real-time AI translator for global sales and marketing
+description: "Cuckoo is a real-time AI translator for global sales, marketing, and support. Companies like Snowflake and PagerDuty use Cuckoo in Zoom and in-person meetings for even the most technical discussions.\r\n\r\nCuckoo instantly learns the technical details of your conversation from your keywords and documents and interprets into over 20 languages—customized for your specific industry and organization. "
+batch: W25
+batch_name: Winter 2025
+status: Active
+year_founded: 2024
+team_size: 2
+location: Seoul, South Korea
+city: Seoul
+country: KR
+industries:
+  - Artificial Intelligence
+  - B2B
+  - Sales
+  - Marketing
+market_industries:
+  primary: AI
+  secondary: Professional Services
+  segment:
+    l1: Horizontal Work
+    l2: Knowledge & Creation
+    l3: Meetings, Documents & Collaboration
+    confidence: 0.72
+    adjacent: Horizontal Work > Revenue > Sales & Prospecting
+    rationale: Cuckoo is a real-time AI translator used in Zoom and in-person meetings for sales, marketing, and support discussions, making it primarily a meeting-enhancement tool. The sales-meeting use case gives Sales & Prospecting plausibility, but the product is a general meeting translation layer.
+tags: null
+links:
+  website: https://www.cuckoo.so/
+  linkedin: https://www.linkedin.com/company/cuckoo-labs
+  twitter: https://x.com/cuckoohq
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/cuckoo-27e2
+  github: null
+founders:
+  - name: Yong Hee Lee
+    role: Founder
+    bio: |-
+      Co-founder & CEO, GTM at Cuckoo, AI interpreter for global teams.
+
+      Before Cuckoo, I was the first GTM at two startups in Korea—one focused on online programming and the other on AI infrastructure—where I also led event marketing involving international speakers. I studied Electrical Engineering and Science & Technology Policy at KAIST.
+    twitter: https://x.com/harryyongheelee
+    linkedin: https://www.linkedin.com/in/harryyongheelee/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/80b33b10d36443c51caf05162c7a72eac1795fb6.jpg
+  - name: Gunwoo Kim
+    role: Founder
+    bio: |-
+      Co-founder & CTO at Cuckoo, real-time AI translator for global sales & marketing.
+
+      Before Cuckoo, I built South Korea's fastest-growing ride-hailing app at (1M users in 9 months), which was faster than Uber Korea. Studied CS at KAIST.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/gunwooterry/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4c817ad5393e2f8780e937a23f86f5b596e55f94.jpg
+news: []
+launches:
+  - title: 'Cuckoo: Real-time AI translator for global sales, marketing, and support'
+    url: https://www.ycombinator.com/launches/Mjg-cuckoo-real-time-ai-translator-for-global-sales-marketing-and-support
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 30252
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/b101bcbe3aa299f4c858e25eded7583252ab9ab6.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

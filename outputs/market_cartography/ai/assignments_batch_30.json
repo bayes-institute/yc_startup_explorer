@@ -1,0 +1,722 @@
+[
+  {
+    "slug": "typa",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.75,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Content, Design & Media Production",
+    "rationale": "Typa is a content engine that helps businesses build scalable inbound growth by capturing what resonates and making it repeatable. The emphasis on attention, momentum, and inbound growth positions it squarely in marketing and growth."
+  },
+  {
+    "slug": "type",
+    "l1": "Personal AI",
+    "l2": "Create & Produce",
+    "l3": "Personal Creation & Productivity",
+    "confidence": 0.80,
+    "adjacent": "Vertical Intelligence > Media & Entertainment > Media, Creator & Entertainment Operations",
+    "rationale": "Type is an AI-native storytelling studio for independent authors and creators helping craft books, novels, and screenplays — individual creative use rather than a professional business function."
+  },
+  {
+    "slug": "typedream",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.65,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Content, Design & Media Production",
+    "rationale": "Typedream is an AI website builder that turns ideas into ready-to-publish sites, primarily serving businesses and marketers. Website presence is a core marketing asset, though the design/creation angle creates overlap with content production."
+  },
+  {
+    "slug": "typeless",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.65,
+    "adjacent": "Horizontal Work > Revenue > Customer Support & Success",
+    "rationale": "TypeLess is an AI messaging API that generates context-aware responses for businesses, sold as infrastructure to developers integrating smart messaging. The API-first positioning puts it in the enabling layer, though end-users can be customer-facing teams."
+  },
+  {
+    "slug": "typewise",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Customer Support & Success",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Revenue > Sales & Prospecting",
+    "rationale": "Typewise is an AI-first customer service platform with orchestrated agents that resolve requests end-to-end, explicitly boosting customer service and sales productivity — a clear customer support and success play."
+  },
+  {
+    "slug": "uberduck",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Content, Design & Media Production",
+    "confidence": 0.72,
+    "adjacent": "Enabling AI > Build & Orchestrate > Voice & Speech Infrastructure",
+    "rationale": "Uberduck makes high-quality audiovisual content creation tools for brands, agencies, and musicians. While it includes audio generation infrastructure, the buyer is creative professionals needing production-grade content rather than AI developers."
+  },
+  {
+    "slug": "ubicloud",
+    "l1": "Enabling AI",
+    "l2": "Compute & Silicon",
+    "l3": "Cloud, GPU & Distributed Compute",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Ubicloud is an open-source cloud platform offering elastic compute, block storage, and virtual networking — a direct alternative to AWS for AI builders needing scalable cloud infrastructure."
+  },
+  {
+    "slug": "ultra",
+    "l1": "Embodied AI",
+    "l2": "Industrial Autonomy",
+    "l3": "Industrial, Warehouse & Field Robots",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Ultra builds practical, general-purpose robots for repetitive industrial tasks that are already deploying and generating ROI — physical autonomous machines for industrial environments."
+  },
+  {
+    "slug": "unbabel",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Customer Support & Success",
+    "confidence": 0.70,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Content, Design & Media Production",
+    "rationale": "Unbabel's Language Operations platform eliminates language barriers so businesses can deliver localized customer service globally. The primary use case is customer support across languages, though content localization is a secondary application."
+  },
+  {
+    "slug": "unbound",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "AI Security, Safety & Governance",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Unbound enables teams to use AI tools without fear of data leakage, classified under privacy and cybersecurity. This is squarely an AI security and governance product protecting AI workloads in production."
+  },
+  {
+    "slug": "undermind",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Search, Research & Analytics",
+    "confidence": 0.72,
+    "adjacent": "Vertical Intelligence > Life Sciences > Drug Discovery & Biological R&D",
+    "rationale": "Undermind is an AI agent for scientific research that handles extremely complex questions for experts like research scientists and doctors. While research-heavy, it is positioned as a cross-domain tool rather than a life-sciences-specific product."
+  },
+  {
+    "slug": "understood-care",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.80,
+    "adjacent": "Personal AI > Health & Wellbeing > Personal Health, Fitness & Wellness",
+    "rationale": "Understood Care provides AI-powered personal assistants for Medicare patients navigating the complex healthcare system. Patient advocacy and care navigation fit the Administration and Patient Access L3 within Healthcare Delivery."
+  },
+  {
+    "slug": "understudy-labs",
+    "l1": "Enabling AI",
+    "l2": "Models & Training",
+    "l3": "Training, Fine-tuning & Optimization",
+    "confidence": 0.75,
+    "adjacent": "Enabling AI > Deploy & Control > Evaluation, Observability & FinOps",
+    "rationale": "Understudy Labs is an open-source toolkit that captures traces and evaluates cheaper models against benchmarks to ship specialist model routes — a fine-tuning and model routing optimization play for AI builders."
+  },
+  {
+    "slug": "unfaze-ai",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Content, Design & Media Production",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Revenue > Marketing, Advertising & Growth",
+    "rationale": "Unfaze AI creates product images and short-form promotional videos for businesses, which is professional-grade visual content production typically used for marketing and e-commerce."
+  },
+  {
+    "slug": "unhaze",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Unhaze is a revenue optimization tool that finds the B2B leads sales teams are most likely to close right now — a direct sales prospecting and lead prioritization tool."
+  },
+  {
+    "slug": "unify",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Enterprise Agents & AI Coworkers",
+    "confidence": 0.75,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Unify positions itself as AI teammates that onboard like any employee and take tedious tasks off people's plates, with no prompting or jargon required — a broad-purpose AI digital coworker rather than a function-specific tool."
+  },
+  {
+    "slug": "unisson",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Customer Support & Success",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Unisson builds AI agents that automate B2B software implementation for technical customer success and implementation teams — the customer deployment lifecycle is a core customer success and success engineering function."
+  },
+  {
+    "slug": "units",
+    "l1": "Vertical Intelligence",
+    "l2": "Education & Training",
+    "l3": "Institutional Learning & Teaching",
+    "confidence": 0.80,
+    "adjacent": "Personal AI > Learn & Advance > Learning, Tutoring & Career",
+    "rationale": "Units enables ambitious students to earn accredited high school diploma credits in compressed timelines — this is institutional academic credit delivery, placing it in Institutional Learning & Teaching."
+  },
+  {
+    "slug": "univerbal",
+    "l1": "Personal AI",
+    "l2": "Learn & Advance",
+    "l3": "Learning, Tutoring & Career",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Univerbal is an AI-powered language learning app that helps individuals boost confidence through conversational practice — a consumer personal learning tool with no organizational buyer."
+  },
+  {
+    "slug": "unlayer",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Unlayer is infrastructure that helps companies embed AI-powered content creation (visual builders for email and page editors) into their own products without building from scratch — a classic enabling-layer SDK and API product."
+  },
+  {
+    "slug": "uno-wallet",
+    "l1": "Personal AI",
+    "l2": "Manage Life",
+    "l3": "Personal Finance, Shopping & Home",
+    "confidence": 0.72,
+    "adjacent": "Vertical Intelligence > Financial Services & Insurance > Banking, Lending, Payments & Investing",
+    "rationale": "Uno Wallet is a consumer AI mobile wallet designed to replace Apple Pay — it is directly sold to individual consumers for everyday payments, fitting Personal AI rather than institutional financial services."
+  },
+  {
+    "slug": "unsiloed-ai",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Pipelines & Transformation",
+    "confidence": 0.80,
+    "adjacent": "Enabling AI > Data & Context > Retrieval, Memory & Knowledge",
+    "rationale": "Unsiloed AI is an API for parsing multimodal unstructured data (documents, images, etc.) for AI teams, solving the data workflow bottleneck before AI models can consume information — a data pipeline and transformation tool."
+  },
+  {
+    "slug": "unsloth-ai",
+    "l1": "Enabling AI",
+    "l2": "Models & Training",
+    "l3": "Training, Fine-tuning & Optimization",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Unsloth AI provides open-source reinforcement learning and fine-tuning tooling for LLMs using custom kernels, enabling builders to create custom models faster — a textbook training and fine-tuning optimization platform."
+  },
+  {
+    "slug": "unsurvey",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Search, Research & Analytics",
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "unSurvey conducts AI-led market research interviews delivering instant insights without scheduling — market research and intelligence is a core use case within Search, Research & Analytics."
+  },
+  {
+    "slug": "unthread",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Customer Support & Success",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Unthread is an AI-powered helpdesk built natively in Slack that automates ticket creation and resolution — a clear customer support automation product."
+  },
+  {
+    "slug": "unusual",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.68,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Unusual helps brands market to AI agents as a new audience, helping go-to-market teams understand how AI forms opinions and makes decisions — this is an emerging marketing intelligence tool, though it borders enabling infrastructure for AI-to-AI interactions."
+  },
+  {
+    "slug": "upcodes",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Construction & Field Operations",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "UpCodes is an AI platform for code compliance used by architects, engineers, and construction professionals with a library of 6,000+ state and local codes — deeply specialized built-world compliance infrastructure."
+  },
+  {
+    "slug": "upfront",
+    "l1": "Personal AI",
+    "l2": "Manage Life",
+    "l3": "Personal Finance, Shopping & Home",
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Upfront is a personal AI assistant for homeowners managing home projects, connecting them with local businesses — a consumer-facing home management tool."
+  },
+  {
+    "slug": "uplane",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Uplane replaces marketing agencies by generating hundreds of ads with matching landing pages and steering ad spend across channels like Meta — a full-stack AI marketing and advertising platform."
+  },
+  {
+    "slug": "uplift-ai",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Voice & Speech Infrastructure",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Uplift AI builds voice models for regional languages (Urdu, Bengali, Greek, etc.) made available through APIs and SDKs for developers — a voice infrastructure product for AI builders, not an end-user application."
+  },
+  {
+    "slug": "upsolve-ai",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Search, Research & Analytics",
+    "confidence": 0.70,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Upsolve AI is an analytics platform for deploying governed, grounded data agents that know your business, helping data teams answer business questions. The value is analytics and decision support for data teams, though the agent deployment side edges toward enabling infrastructure."
+  },
+  {
+    "slug": "upstream",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Meetings, Documents & Collaboration",
+    "confidence": 0.80,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Upstream is an AI inbox designed for humans and agents that sorts noise, drafts replies in the user's voice, and follows up — an email and communication management tool."
+  },
+  {
+    "slug": "urbankisaan",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Agriculture & Food Systems",
+    "confidence": 0.72,
+    "adjacent": "Enabling AI > Models & Training > Foundation & Domain Models",
+    "rationale": "UrbanKisaan builds foundation models and autonomous physical chambers for plant biology, with plant biology as the core domain. Despite the model-building aspect, the application is agriculture — shipping new crops and farm biology advances."
+  },
+  {
+    "slug": "useforward",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Forward is an AI platform that connects commercial debt advisors with mandate-matching private credit funds — a specialized private credit and lending marketplace requiring deep financial services domain knowledge."
+  },
+  {
+    "slug": "uselemma",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Lemma is a production monitoring layer for long-running agents that catches silent semantic failures — a pure observability and evaluation product for AI systems in production."
+  },
+  {
+    "slug": "usenarrative",
+    "l1": "Vertical Intelligence",
+    "l2": "Media & Entertainment",
+    "l3": "Gaming & Sports Industry Tools",
+    "confidence": 0.80,
+    "adjacent": "Vertical Intelligence > Media & Entertainment > Media, Creator & Entertainment Operations",
+    "rationale": "Narrative automates creation and distribution of sports highlight videos for broadcasters, teams, and leagues — purpose-built for the professional sports production industry."
+  },
+  {
+    "slug": "useparrot",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Automotive & Mobility Services",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Parrot is an agentic OS specifically for auto repair shops, understanding the business so it can call, negotiate, and coordinate with real humans — deeply tailored to the automotive service industry."
+  },
+  {
+    "slug": "usereframe",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.70,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Manufacturing, Quality & Maintenance",
+    "rationale": "Reframe is an AI-native marketplace for hardware teams to procure COTS and custom manufactured components — hardware procurement is a procurement function, though the buyer is engineering/manufacturing teams."
+  },
+  {
+    "slug": "usergems",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "UserGems is an AI command center for go-to-market teams that surfaces high-intent buyer signals, tracks contact data, and powers outbound and ABM campaigns — core sales prospecting and intelligence."
+  },
+  {
+    "slug": "userlens",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Customer Support & Success",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Revenue > Sales & Prospecting",
+    "rationale": "Userlens builds AI agents that renew and expand six- and seven-figure enterprise software contracts for lean teams — renewal and expansion management sits at the intersection of customer success and account-based sales."
+  },
+  {
+    "slug": "usul",
+    "l1": "Vertical Intelligence",
+    "l2": "Public Sector",
+    "l3": "Government & Public Administration",
+    "confidence": 0.75,
+    "adjacent": "Horizontal Work > Revenue > Sales & Prospecting",
+    "rationale": "Usul monitors $8 trillion in annual government spending across 60+ nations and matches companies with opportunities — while it enables sales, the deep government procurement domain knowledge and sovereign compliance requirements put it in Public Sector."
+  },
+  {
+    "slug": "vaero",
+    "l1": "Personal AI",
+    "l2": "Create & Produce",
+    "l3": "Personal Creation & Productivity",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Content, Design & Media Production",
+    "rationale": "Vaero trains custom AI models on a user's own writing to produce human-sounding text — the personalization to individual writing style and the individual user as beneficiary suggest personal creative AI."
+  },
+  {
+    "slug": "vahan",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "HR, Recruiting & Workforce",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Vahan is an AI recruiter specifically for India's blue-collar workforce — a recruiting and workforce management tool that works across industries by matching workers to employers."
+  },
+  {
+    "slug": "valgo",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Insurance Distribution & Operations",
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Valgo is an insurance risk layer for physical AI and autonomous systems, helping insurers price autonomous machines where historical claims data does not yet exist — a specialized insurance underwriting and risk product."
+  },
+  {
+    "slug": "valuemate",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Real Estate, Architecture & Property",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "ValueMate automates real estate property appraisals using LiDAR and AI — a highly domain-specific built-world product requiring real estate regulatory and appraisal expertise."
+  },
+  {
+    "slug": "vango-ai",
+    "l1": "Enabling AI",
+    "l2": "Models & Training",
+    "l3": "Training, Fine-tuning & Optimization",
+    "confidence": 0.78,
+    "adjacent": "Enabling AI > Data & Context > Synthetic & Multimodal Data",
+    "rationale": "Vango AI is a development platform making it easier to improve generative visual AI models — it helps AI builders fine-tune and optimize visual models, sitting in the model improvement tooling layer."
+  },
+  {
+    "slug": "vantedgeai",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "VantedgeAI provides an agent marketplace for investors to scale investing workflows, screen deals, and gain an edge — purpose-built for the investment management domain."
+  },
+  {
+    "slug": "vantel",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Insurance Distribution & Operations",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Vantel is explicitly an AI OS for commercial insurance brokerages — a deeply vertical product for the insurance distribution channel."
+  },
+  {
+    "slug": "vapi",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Voice & Speech Infrastructure",
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Vapi is 'Voice AI for developers' — the canonical voice AI infrastructure platform enabling developers to build voice-powered applications."
+  },
+  {
+    "slug": "variance",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Fraud, Identity & Financial Compliance",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Variance builds AI agents for fraud review and investigations for Fortune 500s, marketplaces, and regulated financial services — a specialized fraud and identity compliance product for financial institutions."
+  },
+  {
+    "slug": "variant",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Content, Design & Media Production",
+    "confidence": 0.60,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Variant describes itself as 'creative intelligence' with developer tools and design tools categories. The design tooling angle suggests creative content production for professionals, though limited information creates genuine ambiguity."
+  },
+  {
+    "slug": "varos",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "General Workflow & Back Office",
+    "confidence": 0.75,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Search, Research & Analytics",
+    "rationale": "Varos AI deploys AI business analysts to gather requirements and optimize processes across functions — a cross-functional process discovery and optimization tool that does not fit a single back-office function."
+  },
+  {
+    "slug": "vathys",
+    "l1": "Enabling AI",
+    "l2": "Models & Training",
+    "l3": "Training, Fine-tuning & Optimization",
+    "confidence": 0.72,
+    "adjacent": "Enabling AI > Compute & Silicon > Cloud, GPU & Distributed Compute",
+    "rationale": "Vathys accelerates deep learning through software (having pivoted from hardware), developing ML acceleration solutions — a training and inference optimization tool for AI builders."
+  },
+  {
+    "slug": "vector",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Vector is a B2B advertising platform for the new internet that helps marketers drive pipeline with contact-level targeting, addressing poor B2B ad targeting — a marketing and advertising intelligence tool."
+  },
+  {
+    "slug": "vector-legal",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Legal, Compliance & Risk",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Vector Legal is an AI-native law firm and legal operating system for startups, combining experienced lawyers with custom-built AI for startup legal work — squarely in the legal and compliance function."
+  },
+  {
+    "slug": "vectorshift",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "VectorShift (this instance) is explicitly 'the AI operating system for private market investors' — capturing deal data, screening, and workflow automation specific to private equity and venture investing."
+  },
+  {
+    "slug": "vela",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "HR, Recruiting & Workforce",
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Vela is an AI Recruiting Coordinator for executive search that automates interview scheduling — a recruiting operations tool that handles the coordination overhead of talent acquisition."
+  },
+  {
+    "slug": "veles",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.80,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Veles is CPQ (configure, price, quote) software for humans and agents, enabling teams to handle custom pricing, ramp-ups, and billing terms — CPQ is a core sales deal-execution tool."
+  },
+  {
+    "slug": "velos",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "General Workflow & Back Office",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Velos automates complex, manual back-office tasks for non-technical operations teams using AI workers instead of overseas teams — a cross-functional back-office automation platform."
+  },
+  {
+    "slug": "velt",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.72,
+    "adjacent": "Enabling AI > Deploy & Control > AI Security, Safety & Governance",
+    "rationale": "Velt is an SDK for adding an agent and human governance layer to software products, enabling developers to embed review and approval workflows. It is developer infrastructure, with governance aspects placing it near AI Security & Governance."
+  },
+  {
+    "slug": "velum-labs",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Pipelines & Transformation",
+    "confidence": 0.82,
+    "adjacent": "Enabling AI > Deploy & Control > Evaluation, Observability & FinOps",
+    "rationale": "Velum Labs is the OS for data quality across a company's data stack, automatically monitoring and enforcing data quality — a data operations and transformation platform for AI-driven organizations."
+  },
+  {
+    "slug": "velvet",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Synthetic & Multimodal Data",
+    "confidence": 0.72,
+    "adjacent": "Enabling AI > Data & Context > Data Pipelines & Transformation",
+    "rationale": "Velvet is the 'multimodal data lab' with Data Engineering and Generative AI as its core industries — it creates and processes multimodal data for AI development, placing it in the Synthetic & Multimodal Data segment."
+  },
+  {
+    "slug": "vendo",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.65,
+    "adjacent": "Horizontal Work > Software Engineering & IT > Coding, Build & Documentation",
+    "rationale": "Vendo is a customization layer that lets users build their own features and micro-apps on top of a product — it is developer-facing infrastructure enabling extensibility, though it partially overlaps with no-code development tooling."
+  },
+  {
+    "slug": "vendora",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Retail & E-commerce Operations",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Vendora builds all-in-one software for the $1T grocery industry, serving grocery retailers — a deeply vertical retail operations platform for a specific commerce segment."
+  },
+  {
+    "slug": "vendr",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Vendr built an AI negotiation agent that helps companies stop overpaying for software using real contract data — SaaS procurement and spend management is a core finance and procurement function."
+  },
+  {
+    "slug": "venta-ai",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Venta AI is a GDPR-compliant AI sales colleague for European sales teams conducting targeted outreach — a sales automation and prospecting tool with a European compliance focus."
+  },
+  {
+    "slug": "ventura",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Manufacturing, Quality & Maintenance",
+    "confidence": 0.75,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Ventura builds AI workforce for distributors and manufacturers, automating quoting and order entry with ERP integration — directly serving industrial manufacturing and distribution workflows."
+  },
+  {
+    "slug": "venu-ai",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Revenue > Sales & Prospecting",
+    "rationale": "Venu AI automates conference production so companies can meet 100 qualified sales leads in person — primarily a marketing events and lead generation tool, though the conference format blurs into sales."
+  },
+  {
+    "slug": "vera-health",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Clinical Care, Diagnostics & Documentation",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Vera Health provides AI-powered clinical decision support for emergency physicians with up-to-date evidence-based answers — a clinical care and decision support tool deep in healthcare delivery."
+  },
+  {
+    "slug": "verata",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Verata combines relationship intelligence with private company data to help PE firms source proprietary deal targets — a specialized investment and deal-sourcing tool for private equity."
+  },
+  {
+    "slug": "verbiflow",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Verbiflow is outbound sequencing infrastructure for startups covering email, LinkedIn, and cold calls — a sales outreach and prospecting automation tool."
+  },
+  {
+    "slug": "verdant",
+    "l1": "Vertical Intelligence",
+    "l2": "Public Sector",
+    "l3": "Government & Public Administration",
+    "confidence": 0.88,
+    "adjacent": "Vertical Intelligence > Built World > Construction & Field Operations",
+    "rationale": "Verdant builds AI-native end-to-end permitting software for local governments — a public administration tool that digitizes and automates the civic permitting process."
+  },
+  {
+    "slug": "verdex",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Insurance Distribution & Operations",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Verdex is an AI insurance adjuster that uses satellite imagery to verify insurance claims, enabling immediate claim processing — a specialized insurance operations and claims product."
+  },
+  {
+    "slug": "verge-genomics",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Drug Discovery & Biological R&D",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Verge Genomics uses AI and human data to develop better drugs faster with an end-to-end technology-driven drug discovery and development platform — a pure life sciences drug discovery company."
+  },
+  {
+    "slug": "vergesense",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Real Estate, Architecture & Property",
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "VergeSense develops an AI-powered sensing device for facility management — building occupancy intelligence and space management for real estate and property operations."
+  },
+  {
+    "slug": "veria-labs",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Testing, Quality & App Security",
+    "confidence": 0.82,
+    "adjacent": "Enabling AI > Deploy & Control > AI Security, Safety & Governance",
+    "rationale": "Veria Labs conducts continuous AI pentesting to find and fix vulnerabilities, founded by competitive hacking team members — an application security and vulnerability testing product."
+  },
+  {
+    "slug": "veriff",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Fraud, Identity & Financial Compliance",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Veriff is a global AI-powered identity verification company helping organizations build trust through accurate identity checks — squarely in the fraud, identity, and compliance segment."
+  },
+  {
+    "slug": "verihubs",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Fraud, Identity & Financial Compliance",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Verihubs is an AI-powered deepfake detection and verification company serving 300+ companies including Fortune 500s — identity verification and deepfake defense is a fraud and compliance product."
+  },
+  {
+    "slug": "veritus",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Veritus is an omni-channel platform deploying AI voice agents for loan servicing and collections — a consumer lending operations product requiring deep knowledge of lending regulations and workflows."
+  },
+  {
+    "slug": "verne-robotics",
+    "l1": "Embodied AI",
+    "l2": "Industrial Autonomy",
+    "l3": "Industrial, Warehouse & Field Robots",
+    "confidence": 0.78,
+    "adjacent": "Embodied AI > Robotics Platforms > General Robotics & Enabling Hardware",
+    "rationale": "Verne Robotics builds AI models that teach robot arms new skills in hours for businesses automating back-office physical tasks — while they develop the AI models, the product is inseparable from the physical robot arm and its industrial deployment."
+  }
+]

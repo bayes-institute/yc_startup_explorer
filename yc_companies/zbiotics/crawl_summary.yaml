@@ -1,0 +1,58 @@
+slug: zbiotics
+name: ZBiotics
+website: https://zbiotics.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 3
+pages_failed: 3
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://zbiotics.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://zbiotics.com/products/zbiotics
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://zbiotics.com/products/"
+  - url: https://zbiotics.com/products/sugar-to-fiber
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://zbiotics.com/products/"
+  - url: https://zbiotics.com/products/zbiotics-bulk
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://zbiotics.com/products/"
+  - url: https://zbiotics.com/pages/faqs
+    route: /pages/faqs
+    file: pages/faqs.md
+    status: success
+    images_saved: 0
+  - url: https://zbiotics.com/pages/how-it-works
+    route: /pages/how-it-works
+    file: pages/how-it-works.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://zbiotics.com/cdn/shop/files/mission_desktop_27a3ef42-a4d7-485e-bc5e-786c54c2a605.webp?v=1755081094&width=1500
+    file: 01_mission_desktop_27a3ef42-a4d7-485e-b.webp
+  - url: >-
+      https://zbiotics.com/cdn/shop/files/mission_top_desktop_new_f61a78dd-9a3d-44d0-ba7d-5e5cea4a9c28.webp?v=1755081110&width=1500
+    file: 02_mission_top_desktop_new_f61a78dd-9a3.webp
+  - url: https://zbiotics.com/cdn/shop/files/Pre-Alcohol_TheScience_Illustrations_HomePage_Dark.png?v=1726593732&width=750
+    file: 03_Pre-Alcohol_TheScience_Illustrations.png
+  - url: https://zbiotics.com/cdn/shop/files/SugarToFiber_TheScience_Illustrations_HomePage_Dark.png?v=1726593732&width=750
+    file: 04_SugarToFiber_TheScience_Illustration.png
+  - url: >-
+      https://zbiotics.com/cdn/shop/files/preview_images/9795169ed775471daae5e121f783b537.thumbnail.0000000000_320x.jpg?v=1698787597
+    file: 05_9795169ed775471daae5e121f783b537_thu.jpg
+  - url: >-
+      https://zbiotics.com/cdn/shop/files/preview_images/75c1d1883d97457fafc3e385c8916d6f.thumbnail.0000000000_320x.jpg?v=1698787490
+    file: 06_75c1d1883d97457fafc3e385c8916d6f_thu.jpg
+  - url: >-
+      https://zbiotics.com/cdn/shop/files/preview_images/63a672c710664c26a547f506f6cefbcf.thumbnail.0000000000_320x-8_320x.webp?v=1771316661
+    file: 07_63a672c710664c26a547f506f6cefbcf_thu.webp
+  - url: >-
+      https://zbiotics.com/cdn/shop/files/preview_images/04ed24236c974e218da6e512931ed2b7.thumbnail.0000000_320x.jpg?v=1654249640
+    file: 08_04ed24236c974e218da6e512931ed2b7_thu.jpg

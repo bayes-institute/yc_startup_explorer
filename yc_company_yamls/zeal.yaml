@@ -1,0 +1,63 @@
+slug: zeal
+name: Zeal
+url: https://www.ycombinator.com/companies/zeal
+tagline: Modern payroll for modern work
+description: null
+batch: S19
+batch_name: Summer 2019
+status: Active
+year_founded: 2019
+team_size: 45
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Fintech
+  - SaaS
+  - B2B
+market_industries:
+  primary: Financial Services
+  secondary: Software
+  segment:
+    l1: Payroll, Benefits & Equity
+    l2: Payroll Processing & Compliance
+    confidence: 0.95
+    rationale: Zeal is explicitly listed in the taxonomy examples for Payroll Processing & Compliance, providing modern payroll infrastructure for companies. Its sole focus is calculating and disbursing wages in compliance with tax obligations.
+tags: null
+links:
+  website: https://www.zeal.com
+  linkedin: https://www.linkedin.com/company/40731414/
+  twitter: https://twitter.com/zealapi
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/puzzl
+  github: null
+founders:
+  - name: Pranab Krishnan
+    role: Founder
+    bio: Hi! I'm Pranab, founder & CTO of Zeal (formerly Puzzl)--YC S19. Our API helps platforms build/embed payroll. If you're interested in learning more about Zeal, please reach out <pranab@zeal.com>.
+    twitter: https://twitter.com/PranabKrishnan
+    linkedin: http://linkedin.com/in/pranab-krishnan
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d3dbaa42928c03c524ea223f6e8cd933f5ee4354.jpg
+  - name: Kirti Shenoy
+    role: Founder
+    bio: |-
+      Hi! I'm Kirti, co-founder & CEO of Zeal (YC S19): API-first platform to help companies build payroll products.
+
+      If you're interested in learning more about Zeal, please reach out <kirti@zeal.com>.
+    twitter: https://twitter.com/kirtishenoy
+    linkedin: https://www.linkedin.com/in/kirti-shenoy-9501a8145/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f1e500d8c68ee9a0e10ccfd29c4e8a395d95eff7.jpg
+news:
+  - title: Zeal | The modern payroll platform built for modern work
+    url: https://www.zeal.com/blog/the-modern-payroll-platform-built-for-modern-work
+    date: Oct 11, 2024
+  - title: Zeal banks $13M to offer employers a ‘build your own’ payroll product infrastructure – TechCrunch
+    url: https://techcrunch.com/2021/08/27/zeal-banks-13m-to-offer-employers-a-build-your-own-payroll-product-infrastructure/
+    date: Aug 27, 2021
+launches: []
+job_postings_count: 1
+meta:
+  company_id: 12575
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/cc757fab649eb099b338e2938bcebc7fd3fa0813.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

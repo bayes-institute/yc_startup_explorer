@@ -1,0 +1,56 @@
+slug: gotrade
+name: Gotrade
+website: https://www.heygotrade.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.heygotrade.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.heygotrade.com/en/us-stock/
+    route: /en/us-stock/
+    file: en/us-stock.md
+    status: success
+    images_saved: 0
+  - url: https://www.heygotrade.com/en/stock-screener/
+    route: /en/stock-screener/
+    file: en/stock-screener.md
+    status: success
+    images_saved: 0
+  - url: https://www.heygotrade.com/en/news/
+    route: /en/news/
+    file: en/news.md
+    status: success
+    images_saved: 0
+  - url: https://www.heygotrade.com/id/
+    route: /id/
+    file: id.md
+    status: success
+    images_saved: 0
+  - url: https://www.heygotrade.com/en/fee/
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.heygotrade.com/en/"
+images:
+  - url: https://www.heygotrade.com/static/8facd9c2dd185de8a8a37e0a73ef4629/046c4/sbux.webp
+    file: 01_sbux.webp
+  - url: https://www.heygotrade.com/static/039dd689e6dd8dcd8ec534b3bbfd0500/acdd4/qqq.webp
+    file: 02_qqq.webp
+  - url: https://www.heygotrade.com/static/618b2deb3ab3c8aeb49aeb59718a50ae/b3f57/nflx.webp
+    file: 03_nflx.webp
+  - url: https://www.heygotrade.com/static/824e2a2872416fa919d1a994be49cd5f/b3f57/aapl.webp
+    file: 04_aapl.webp
+  - url: https://www.heygotrade.com/static/2a930fb8205c4561b7688566102b3e65/b3f57/googl.webp
+    file: 05_googl.webp
+  - url: https://www.heygotrade.com/static/31fe4c36a25df835f635368141dbff98/b3f57/msft.webp
+    file: 06_msft.webp
+  - url: https://www.heygotrade.com/static/3ac3d609614e5d7ad3b7bbc07d9c552e/7402f/spot.webp
+    file: 07_spot.webp
+  - url: https://www.heygotrade.com/static/c9a9e7df8057b6746e1c54d586b4f628/7ac50/nvda.webp
+    file: 08_nvda.webp

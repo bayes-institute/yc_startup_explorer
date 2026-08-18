@@ -1,0 +1,53 @@
+slug: ben
+name: Ben
+url: https://www.ycombinator.com/companies/ben
+tagline: The easiest way to learn about, buy, and store cryptocurrency.
+description: "Ben aims to be a unified platform for learning about, buying, selling, and storing cryptocurrency.\r\n\r\nWith the hundreds of wallets and exchanges floating around in the blockchain ether, it’s easy for novices to get lost in the fray. Ben’s mobile app distinguishes itself from other wallet exchanges by integrating crypto education, using the platform to also deliver news about currencies and offer Q&As related to crypto investing."
+batch: W18
+batch_name: Winter 2018
+status: Inactive
+year_founded: null
+team_size: 2
+location: San Diego, CA
+city: San Diego
+country: US
+industries:
+  - Crypto / Web3
+market_industries:
+  primary: Financial Services
+  secondary: null
+  segment:
+    l1: Crypto & Digital Assets
+    l2: Wallets & Self-Custody
+    confidence: 0.75
+    adjacent: Crypto & Digital Assets > Crypto Exchanges & Trading Platforms
+    rationale: Ben integrates crypto education, buying/selling, and storage in one mobile app; the custody/storage function (wallet) anchors the product, though exchange features create overlap with Crypto Exchanges. Self-custody wallet is the primary value proposition.
+tags: null
+links:
+  website: https://ben.co
+  linkedin: null
+  twitter: https://twitter.com/getbendotco
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/ben
+  github: null
+founders:
+  - name: Miguel Kudry
+    role: Founder/CEO
+    bio: '0xef0265a157fe4d27d9eba922a8ed9086d0055d8f'
+    twitter: https://twitter.com/kudry
+    linkedin: https://www.linkedin.com/in/kudry/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/df0c2d66d8ecc73388c92a00436777570d75d71a.jpg
+  - name: Alex Sismanis
+    role: Founder/CTO
+    bio: Software Engineer, Full Stack, Cryptocurrency, Blockchain Developer
+    twitter: https://twitter.com/alexsismanis
+    linkedin: https://www.linkedin.com/in/alex-sismanis-5300b351/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/193f57911fc675cfb86f440c14e5bf71525e09b3.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 1855
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/950a7ff21b20446149a3abc8e1f1ea56dfb41d52.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

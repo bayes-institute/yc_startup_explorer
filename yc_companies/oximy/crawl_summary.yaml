@@ -1,0 +1,42 @@
+slug: oximy
+name: Oximy
+website: https://oximy.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://oximy.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.oximy.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.oximy.com/security
+    route: /security
+    file: security.md
+    status: success
+    images_saved: 0
+  - url: https://www.oximy.com/demo
+    route: /demo
+    file: demo.md
+    status: success
+    images_saved: 0
+  - url: https://www.oximy.com/faq
+    route: /faq
+    file: faq.md
+    status: success
+    images_saved: 0
+  - url: https://www.oximy.com/#main-content
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+images: []

@@ -1,0 +1,33 @@
+slug: hedgehog-2
+name: Hedgehog
+website: http://hedgehogfoods.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://hedgehogfoods.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+images:
+  - url: https://cdn.prod.website-files.com/6303c966cd800a945461984b/65444b42373979bdf3a5054b_hedgehog-mushrooms.webp
+    file: 01_65444b42373979bdf3a5054b_hedgehog-mu.webp
+  - url: https://cdn.prod.website-files.com/6303c966cd800a945461984b/6567ec6b463a46440c3269af_hedgehog-oyster.webp
+    file: 02_6567ec6b463a46440c3269af_hedgehog-oy.webp
+  - url: https://cdn.prod.website-files.com/6303c966cd800a945461984b/6567ed58ba2df055df30ab9c_hedgehog-pink-oyster.webp
+    file: 03_6567ed58ba2df055df30ab9c_hedgehog-pi.webp
+  - url: https://cdn.prod.website-files.com/6303c966cd800a945461984b/6567ec6b7c0dcf7ed60bcbd3_hedgehog-shiitake.webp
+    file: 04_6567ec6b7c0dcf7ed60bcbd3_hedgehog-sh.webp
+  - url: https://cdn.prod.website-files.com/6303c966cd800a945461984b/65591e4506244ca683ac4845_illo.webp
+    file: 05_65591e4506244ca683ac4845_illo.webp
+  - url: https://cdn.prod.website-files.com/6303c966cd800a945461984b/65593883557a0a7fd6a05e5f_illo2.webp
+    file: 06_65593883557a0a7fd6a05e5f_illo2.webp
+  - url: https://cdn.prod.website-files.com/6303c966cd800a945461984b/654fc1a10e45c29ed366dbc9_hedgehog-logo.webp
+    file: 07_654fc1a10e45c29ed366dbc9_hedgehog-lo.webp
+  - url: https://cdn.prod.website-files.com/6303c966cd800a945461984b/6521925b52a1d317f508aaf5_grown-in-tennessee.webp
+    file: 08_6521925b52a1d317f508aaf5_grown-in-te.webp

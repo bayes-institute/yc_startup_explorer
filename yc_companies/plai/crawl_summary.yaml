@@ -1,0 +1,60 @@
+slug: plai
+name: Plai
+website: https://www.plai.io/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.plai.io/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.plai.io/features
+    route: /features
+    file: features.md
+    status: success
+    images_saved: 0
+  - url: https://www.plai.io/features/meta-ads
+    route: /features/meta-ads
+    file: features/meta-ads.md
+    status: success
+    images_saved: 0
+  - url: https://www.plai.io/features/google-ads
+    route: /features/google-ads
+    file: features/google-ads.md
+    status: success
+    images_saved: 0
+  - url: https://www.plai.io/features/tiktok-posts
+    route: /features/tiktok-posts
+    file: features/tiktok-posts.md
+    status: success
+    images_saved: 0
+  - url: https://www.plai.io/features/ai-ugc-avatars
+    route: /features/ai-ugc-avatars
+    file: features/ai-ugc-avatars.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/6798ff28c64131df111e57cc/67995a3a91e94e6b56ab875d_unnamed.png
+    file: 01_67995a3a91e94e6b56ab875d_unnamed.png
+  - url: https://cdn.prod.website-files.com/6798ff28c64131df111e57cc/67995a3a91e94e6b56ab875d_unnamed.png
+    file: 02_67995a3a91e94e6b56ab875d_unnamed.png
+  - url: https://cdn.prod.website-files.com/6798ff28c64131df111e57cc/6850d0b204ad9d2cb4e6955f_brand%20context.gif
+    file: 03_6850d0b204ad9d2cb4e6955f_brand_20con.gif
+  - url: >-
+      https://cdn.prod.website-files.com/6798ff28c64131df111e57cc/6a0a80a74df1ee2c3c0b9a8e_Plai%20website%20Features%20Whitelabel%20(6).png
+    file: 04_6a0a80a74df1ee2c3c0b9a8e_Plai_20webs.png
+  - url: https://cdn.prod.website-files.com/6798ff28c64131df111e57cc/6a59a335accf8ee629dd01ac_plai%20chatgpt%20ads.svg
+    file: 05_6a59a335accf8ee629dd01ac_plai_20chat.svg
+  - url: https://cdn.prod.website-files.com/6798ff28c64131df111e57cc/69bab0d07768b892276146df_Plai%20Customers%20(2).svg
+    file: 06_69bab0d07768b892276146df_Plai_20Cust.svg
+  - url: https://cdn.prod.website-files.com/6798ff28c64131df111e57cc/69bab1d1969259f7cbbf99d1_Plai%20Customers%20(4).svg
+    file: 07_69bab1d1969259f7cbbf99d1_Plai_20Cust.svg
+  - url: >-
+      https://cdn.prod.website-files.com/6798ff28c64131df111e57cc/69babc1e6dd358634c9747d4_Plai%20Customers%20logos%20(4).svg
+    file: 08_69babc1e6dd358634c9747d4_Plai_20Cust.svg

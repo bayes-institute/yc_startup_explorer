@@ -1,0 +1,62 @@
+slug: stoic
+name: stoic.
+website: https://getstoic.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://getstoic.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.getstoic.com/features
+    route: /features
+    file: features.md
+    status: success
+    images_saved: 0
+  - url: https://www.getstoic.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.getstoic.com/blog-posts/why-stoics-journal-a-guide-to-self-reflection
+    route: /blog-posts/why-stoics-journal-a-guide-to-self-reflection
+    file: blog-posts/why-stoics-journal-a-guide-to-self-reflection.md
+    status: success
+    images_saved: 0
+  - url: https://www.getstoic.com/blog/why-stoics-journal-a-guide-to-self-reflection#how-to-start-your-stoic-journal
+    route: /blog/why-stoics-journal-a-guide-to-self-reflection
+    file: blog/why-stoics-journal-a-guide-to-self-reflection.md
+    status: success
+    images_saved: 0
+  - url: https://www.getstoic.com/blog/stoic-foundation-model-ai-features
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.getstoic.com/blog/"
+images:
+  - url: https://cdn.prod.website-files.com/66641a1aa7598439194a12b0/66641d7081cd94ecb550dc52_home-module-hero_img.webp
+    file: 01_66641d7081cd94ecb550dc52_home-module.webp
+  - url: https://cdn.prod.website-files.com/66641a1aa7598439194a12b0/66d71bc6cb625afef9fa03d0_phone.svg
+    file: 02_66d71bc6cb625afef9fa03d0_phone.svg
+  - url: >-
+      https://cdn.prod.website-files.com/66641a1aa7598439194a12b0/66d4dca48c8cdb3ef2f22a5f_644800783d664af30f93d1fc_98e151954629d9555659578223590f09-sticker.webp
+    file: 03_66d4dca48c8cdb3ef2f22a5f_644800783d6.webp
+  - url: >-
+      https://cdn.prod.website-files.com/66641a1aa7598439194a12b0/66d4dce863eae37a54aff83d_6448008c23f57dcb6fd0a19f_fa20630b0eae3f16b7902f1f594af820-sticker.webp
+    file: 04_66d4dce863eae37a54aff83d_6448008c23f.webp
+  - url: >-
+      https://cdn.prod.website-files.com/66641a1aa7598439194a12b0/66d4dfc4d1420e75f6f9eba5_651ffc6635c0b9ca477828fa_memoji10-p-500.webp
+    file: 05_66d4dfc4d1420e75f6f9eba5_651ffc6635c.webp
+  - url: >-
+      https://cdn.prod.website-files.com/66641a1aa7598439194a12b0/66d4dca48c8cdb3ef2f22a5f_644800783d664af30f93d1fc_98e151954629d9555659578223590f09-sticker.webp
+    file: 06_66d4dca48c8cdb3ef2f22a5f_644800783d6.webp
+  - url: >-
+      https://cdn.prod.website-files.com/66641a1aa7598439194a12b0/66d4dce863eae37a54aff83d_6448008c23f57dcb6fd0a19f_fa20630b0eae3f16b7902f1f594af820-sticker.webp
+    file: 07_66d4dce863eae37a54aff83d_6448008c23f.webp
+  - url: >-
+      https://cdn.prod.website-files.com/66641a1aa7598439194a12b0/66d4dfc4d1420e75f6f9eba5_651ffc6635c0b9ca477828fa_memoji10-p-500.webp
+    file: 08_66d4dfc4d1420e75f6f9eba5_651ffc6635c.webp

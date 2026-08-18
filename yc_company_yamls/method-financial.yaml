@@ -1,0 +1,70 @@
+slug: method-financial
+name: Method Financial
+url: https://www.ycombinator.com/companies/method-financial
+tagline: Financial connectivity API for consumer liabilities
+description: Method provides connectivity to consumer credit and liability accounts, enabling end-to-end refinance experiences, real-time account data access, and one-click checkout.
+batch: S19
+batch_name: Summer 2019
+status: Active
+year_founded: 2021
+team_size: 50
+location: Austin, TX
+city: Austin
+country: US
+industries:
+  - Fintech
+  - SaaS
+  - B2B
+market_industries:
+  primary: Software
+  secondary: Financial Services
+  segment:
+    l1: Vertical & Industry-Specific Software
+    l2: Fintech & Financial Services Infrastructure
+    confidence: 0.88
+    adjacent: Developer Platform & Infrastructure > APIs, Integration & Communication Infrastructure
+    rationale: Method Financial provides connectivity to consumer credit and liability accounts via API, requiring financial regulatory context and data assets native to financial services. While API-based, the domain moat (consumer liability data) puts it in fintech infrastructure.
+tags: null
+links:
+  website: https://methodfi.com
+  linkedin: https://www.linkedin.com/company/methodfi
+  twitter: https://twitter.com/MethodFinancial
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/method-financial
+  github: https://github.com/MethodFi
+founders:
+  - name: Jose Bethancourt
+    role: Founder
+    bio: Co-Founder & CEO @ Method. 2x Founder (1 exit!). Previously at Foreflight and Clover. Studied Computer Science and Business at UT Austin.
+    twitter: https://twitter.com/josebet1
+    linkedin: https://linkedin.com/in/josebethancourt
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ea1e12698689d91ca4b2a99a131508fab805281b.jpg
+  - name: Jesus Marco del Carmen
+    role: Founder
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/jmdelcarmen/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d6598509f3c73a03abc53053b2a38f579285da70.jpg
+news:
+  - title: Method is helping fintech companies like SoFi build repayment functionality into their apps | TechCrunch
+    url: https://techcrunch.com/2025/01/23/method-is-helping-fintech-companies-like-sofi-build-repayment-functionality-into-their-apps/
+    date: Jan 23, 2025
+  - title: Method Financial Expands Reach to 200k+ Americans Managing More than $22 Billion
+    url: https://www.bloomberg.com/press-releases/2023-07-18/method-financial-expands-reach-to-200k-americans-managing-more-than-22-billion-in-consumer-debt
+    date: Jul 18, 2023
+  - title: Embedded finance startup Method raises $16M
+    url: https://www.axios.com/pro/fintech-deals/2023/01/26/embedded-debt-repayment-method-16m
+    date: Jan 26, 2023
+  - title: Propelling the next decade of consumer finance | Method Financial
+    url: https://methodfi.com/blog/series-a
+    date: Jan 26, 2023
+  - title: Method raises $16M to power loan repayment, balance transfers and more across fintech apps • TechCrunch
+    url: https://techcrunch.com/2023/01/26/method-raises-16m-to-power-loan-repayment-balance-transfers-and-more-across-fintech-apps/
+    date: Jan 26, 2023
+launches: []
+job_postings_count: 9
+meta:
+  company_id: 12545
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/8fe82c6fb65a41c32500091074e518f40adc2538.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

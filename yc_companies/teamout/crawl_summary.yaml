@@ -1,0 +1,63 @@
+slug: teamout
+name: TeamOut
+website: https://www.teamout.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.teamout.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.teamout.com/meetings-procurement-platform
+    route: /meetings-procurement-platform
+    file: meetings-procurement-platform.md
+    status: success
+    images_saved: 0
+  - url: https://www.teamout.com/case-studies
+    route: /case-studies
+    file: case-studies.md
+    status: success
+    images_saved: 0
+  - url: >-
+      https://www.teamout.com/case-studies/dynatron-software-an-auto-software-company-taking-on-a-a-journey-in-the-birthplace-of-jazz
+    route: /case-studies/dynatron-software-an-auto-software-company-taking-on-a-a-journey-in-the-birthplace-of-jazz
+    file: case-studies/dynatron-software-an-auto-software-company-taking-on-a-a-journey-in-the-birthplace-of-jazz.md
+    status: success
+    images_saved: 0
+  - url: https://www.teamout.com/case-studies/women-deliver
+    route: /case-studies/women-deliver
+    file: case-studies/women-deliver.md
+    status: success
+    images_saved: 0
+  - url: https://www.teamout.com/case-studies/akoya
+    route: /case-studies/akoya
+    file: case-studies/akoya.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/61eb3f79cfe8dd88c03507ed/67d998f851e9673437150c6d_6%20(1).webp
+    file: 01_67d998f851e9673437150c6d_6_20_1_.webp
+  - url: https://cdn.prod.website-files.com/61eb3f79cfe8dd88c03507ed/67d9982b72a188dd46a7f63a_IMG_9482.webp
+    file: 02_67d9982b72a188dd46a7f63a_IMG_9482.webp
+  - url: >-
+      https://cdn.prod.website-files.com/61eb3f79cfe8dd88c03507ed/67d9982b579faa4e068e804c_how-to-organize-a-company-retreat.webp
+    file: 03_67d9982b579faa4e068e804c_how-to-orga.webp
+  - url: https://cdn.prod.website-files.com/61eb3f79cfe8dd88c03507ed/67d9982b4a1d0e3024ee8b18_Salese%20Kick%20Off.webp
+    file: 04_67d9982b4a1d0e3024ee8b18_Salese_20Ki.webp
+  - url: https://cdn.prod.website-files.com/61eb3f79cfe8dd88c03507ed/67ac626670f0afde8284b399_wcw3jz9yvvmjd0q64udh.webp
+    file: 05_67ac626670f0afde8284b399_wcw3jz9yvvm.webp
+  - url: >-
+      https://cdn.prod.website-files.com/61eb3f79cfe8dd4bf6350818/63dc1c578a7ef23af481ed9e_8d8320ce6d5ddaa78ae8f034d2cd6790_1.webp
+    file: 06_63dc1c578a7ef23af481ed9e_8d8320ce6d5.webp
+  - url: >-
+      https://cdn.prod.website-files.com/61eb3f79cfe8dd4bf6350818/63dc1c578a7ef23af481ed9e_8d8320ce6d5ddaa78ae8f034d2cd6790_1.webp
+    file: 07_63dc1c578a7ef23af481ed9e_8d8320ce6d5.webp
+  - url: >-
+      https://cdn.prod.website-files.com/61eb3f79cfe8dd4bf6350818/63dc1c578a7ef23af481ed9e_8d8320ce6d5ddaa78ae8f034d2cd6790_1.webp
+    file: 08_63dc1c578a7ef23af481ed9e_8d8320ce6d5.webp

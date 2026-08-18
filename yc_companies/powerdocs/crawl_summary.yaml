@@ -1,0 +1,50 @@
+slug: powerdocs
+name: Powerdocs
+website: https://powerdocs.so
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 3
+pages_failed: 0
+images_downloaded: 8
+error: null
+pages:
+  - url: https://powerdocs.so
+    route: /
+    file: index.md
+    status: success
+    images: 8
+  - url: https://www.powerdocs.so/#why
+    route: /
+    file: index.md
+    status: success
+    images: 0
+  - url: https://powerdocs.so/demo
+    route: /demo
+    file: demo.md
+    status: success
+    images: 0
+images:
+  - url: https://www.powerdocs.so/assets/wMdXHIPqID0NBQrCoXittZEUK8.png
+    file: 01_wMdXHIPqID0NBQrCoXittZEUK8.png
+    alt: Backed by Y Combinator
+  - url: https://www.powerdocs.so/assets/cdUbRX89wG18NQy8TuSxOGGOU.png
+    file: 02_cdUbRX89wG18NQy8TuSxOGGOU.png
+    alt: Powerdocs dashboard showing public tenders and AI matching
+  - url: https://www.powerdocs.so/assets/b2KmKj0TpurlspJoMIt9e0qEQ.svg
+    file: 03_b2KmKj0TpurlspJoMIt9e0qEQ.svg
+    alt: ''
+  - url: https://www.powerdocs.so/assets/wd5YYlDUbOwKYiw51ZRdkD3PY.svg
+    file: 04_wd5YYlDUbOwKYiw51ZRdkD3PY.svg
+    alt: ''
+  - url: https://www.powerdocs.so/assets/X3w2Kw2wAX6re3dXbtQ1zipWSU.svg
+    file: 05_X3w2Kw2wAX6re3dXbtQ1zipWSU.svg
+    alt: ''
+  - url: https://www.powerdocs.so/assets/87O6VnTNzHpJ3XMy54Y5IciUmTo.svg
+    file: 06_87O6VnTNzHpJ3XMy54Y5IciUmTo.svg
+    alt: ''
+  - url: https://www.powerdocs.so/assets/YsPozM0PAKBj01IkIAXRuUZHQ.svg
+    file: 07_YsPozM0PAKBj01IkIAXRuUZHQ.svg
+    alt: ''
+  - url: https://www.powerdocs.so/assets/b2KmKj0TpurlspJoMIt9e0qEQ.svg
+    file: 08_b2KmKj0TpurlspJoMIt9e0qEQ.svg
+    alt: ''

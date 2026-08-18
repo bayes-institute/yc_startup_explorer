@@ -1,0 +1,59 @@
+slug: usergems
+name: UserGems
+website: https://www.usergems.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.usergems.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.usergems.com/product/overview
+    route: /product/overview
+    file: product/overview.md
+    status: success
+    images_saved: 0
+  - url: https://www.usergems.com/solutions/customer-success
+    route: /solutions/customer-success
+    file: solutions/customer-success.md
+    status: success
+    images_saved: 0
+  - url: https://www.usergems.com/product/mcp
+    route: /product/mcp
+    file: product/mcp.md
+    status: success
+    images_saved: 0
+  - url: https://www.usergems.com/product/signals
+    route: /product/signals
+    file: product/signals.md
+    status: success
+    images_saved: 0
+  - url: https://www.usergems.com/product/ai-emails
+    route: /product/ai-emails
+    file: product/ai-emails.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/644c4b3029d4e7eb727426fb/69e7d8a30d178d1b658f336a_card-1.svg
+    file: 01_69e7d8a30d178d1b658f336a_card-1.svg
+  - url: https://cdn.prod.website-files.com/644c4b3029d4e7eb727426fb/69e7daa88ca4ddac2f41ab7f_card-2.svg
+    file: 02_69e7daa88ca4ddac2f41ab7f_card-2.svg
+  - url: https://cdn.prod.website-files.com/644c4b3029d4e7eb727426fb/69e7dab29bba4bf5afbea70b_card-3.svg
+    file: 03_69e7dab29bba4bf5afbea70b_card-3.svg
+  - url: >-
+      https://cdn.prod.website-files.com/644c4b3029d4e7eb727426fb/69ea41db7717cd35d2388e64_svgexport-1%20-%202026-04-23T085914.712.svg
+    file: 04_69ea41db7717cd35d2388e64_svgexport-1.svg
+  - url: https://cdn.prod.website-files.com/644c4b3029d4e7eb727426fb/673fd20e851c10e9ce5f1e3e_Usertesting%20logo-min.svg
+    file: 05_673fd20e851c10e9ce5f1e3e_Usertesting.svg
+  - url: https://cdn.prod.website-files.com/644c4b3029d4e7eb727426fb/673fd20ec9844dbfbc7077d5_mimecast%20logo-min.svg
+    file: 06_673fd20ec9844dbfbc7077d5_mimecast_20.svg
+  - url: https://cdn.prod.website-files.com/644c4b3029d4e7eb727426fb/673fd20ec9844dbfbc7077d5_mimecast%20logo-min.svg
+    file: 07_673fd20ec9844dbfbc7077d5_mimecast_20.svg
+  - url: https://cdn.prod.website-files.com/644c4b3029d4e7eb727426fb/673fd20ec9844dbfbc7077d5_mimecast%20logo-min.svg
+    file: 08_673fd20ec9844dbfbc7077d5_mimecast_20.svg

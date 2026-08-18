@@ -1,0 +1,58 @@
+slug: luthor
+name: Luthor
+website: https://luthor.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://luthor.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.luthor.ai/#platform
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.luthor.ai/demo
+    route: /demo
+    file: demo.md
+    status: success
+    images_saved: 0
+  - url: https://www.luthor.ai/solutions/marketing-teams
+    route: /solutions/marketing-teams
+    file: solutions/marketing-teams.md
+    status: success
+    images_saved: 0
+  - url: https://www.luthor.ai/solutions/financial-services
+    route: /solutions/financial-services
+    file: solutions/financial-services.md
+    status: success
+    images_saved: 0
+  - url: https://www.luthor.ai/solutions/banks-credit-unions
+    route: /solutions/banks-credit-unions
+    file: solutions/banks-credit-unions.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.luthor.ai/panel-bg.svg
+    file: 01_panel-bg.svg
+  - url: https://www.luthor.ai/pcm-encore-logo.jpg
+    file: 02_pcm-encore-logo.jpg
+  - url: https://www.luthor.ai/cta-bg.svg
+    file: 03_cta-bg.svg
+  - url: https://www.luthor.ai/barrett-financial-group-logo.png
+    file: 04_barrett-financial-group-logo.png
+  - url: https://www.luthor.ai/brandon-lawrence.webp
+    file: 05_brandon-lawrence.webp
+  - url: https://www.luthor.ai/brandon-lawrence.webp
+    file: 06_brandon-lawrence.webp
+  - url: https://www.luthor.ai/audit/hourglass.svg
+    file: 07_hourglass.svg
+  - url: https://www.luthor.ai/audit/bug.svg
+    file: 08_bug.svg

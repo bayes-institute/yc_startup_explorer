@@ -1,0 +1,42 @@
+slug: sagecare
+name: Sage Care
+website: https://sagecare.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://sagecare.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.sagecare.ai/integrations/sage-wellsky
+    route: /integrations/sage-wellsky
+    file: integrations/sage-wellsky.md
+    status: success
+    images_saved: 0
+  - url: https://www.sagecare.ai/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.sagecare.ai/integrations/sage-axiscare
+    route: /integrations/sage-axiscare
+    file: integrations/sage-axiscare.md
+    status: success
+    images_saved: 0
+  - url: https://www.sagecare.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://homecaregpt.sagecare.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+images: []

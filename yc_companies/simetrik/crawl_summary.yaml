@@ -1,0 +1,17 @@
+slug: simetrik
+name: Simetrik
+website: https://simetrik.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 0
+pages_failed: 1
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://simetrik.com
+    status: failed
+    error: |-
+      page.evaluate: TypeError: Cannot read properties of null (reading 'querySelectorAll')
+          at eval (e
+images: []

@@ -1,0 +1,73 @@
+slug: carrot-labs
+name: Carrot Labs
+url: https://www.ycombinator.com/companies/carrot-labs
+tagline: 'AI Cost Management: Track and attribute AI spend across every provider'
+description: "The problem: \r\nAI has quietly become one of the largest and fastest-growing line items for companies. Spend is scattered across a dozen provider consoles that each show one number at the end of the month and nothing about why it moved. There's no unified view, and no way to trace a dollar back to the customer, feature, team, or even the pull request that caused it.\r\n\r\nWhich customers are unprofitable once you subtract their AI costs? Which feature is quietly burning your Anthropic budget? Is this week's spike a runaway loop or real growth? How much did that AI-written PR actually cost to ship?\r\nToday teams reverse-engineer answers by exporting CSVs from each provider and stitching them together in a spreadsheet, and by the time they do, the money is already spent.\r\n\r\nWhat SuperPenguin does: SuperPenguin tracks AI spend across 14 providers (OpenAI, Anthropic, Google Gemini, Deepgram, ElevenLabs, AWS Bedrock, Azure, Modal, Cursor, OpenRouter, and more).\r\n\r\n* Zero-code setup: connect an API key and costs sync automatically with model-level breakdowns, trends, and forecasts\r\n* Per-request attribution: add two lines with our Python or TypeScript SDK to tag every AI call by customer, feature, team, or environment (or any other metadata).\r\n* AI coding cost per PR: connect Cursor to see engineering spend attributed to each pull request, repo, and developer, so you know what it actually costs to ship.\r\n* Alerts on budget thresholds and spend anomalies, delivered to Slack, email, or Discord.\r\n\r\nMost teams are set up in under five minutes. We help companies see where their AI money goes and whether it's worth it."
+batch: W26
+batch_name: Winter 2026
+status: Active
+year_founded: 2026
+team_size: 2
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - AIOps
+  - Artificial Intelligence
+  - FinOps
+  - B2B
+  - AI
+market_industries:
+  primary: AI
+  secondary: null
+  segment:
+    l1: Enabling AI
+    l2: Deploy & Control
+    l3: Evaluation, Observability & FinOps
+    confidence: 0.92
+    adjacent: Horizontal Work > Business Operations > Finance, Accounting & Procurement
+    rationale: Carrot Labs tracks and attributes AI spend across every provider, solving the FinOps problem for organizations with AI costs scattered across multiple provider consoles.
+tags: null
+links:
+  website: https://superpenguin.ai/
+  linkedin: https://www.linkedin.com/company/carrot-labs-ai/
+  twitter: https://x.com/carrotlabs__ai
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Christopher Acker
+    role: Founder
+    bio: |-
+      Carrot Labs Founder. 
+
+      Building the continuous learning platform for AI Agents
+
+      https://carrotlabs.cal.com/chris/20-min-meeting
+    twitter: null
+    linkedin: https://www.linkedin.com/in/christopher-acker-4711a3177/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f633a5168fb74667f84f441be1418cfd690860eb.jpg
+  - name: Yuta Baba
+    role: Founder
+    bio: |-
+      Co-Founder of Carrot Labs.
+
+      Previously Senior Data Scientist at Snowflake, where I was in charge of ML account-based bookings forecasts that shaped financial planning as the company scaled from $250M pre-IPO to $3.6B in revenue.
+    twitter: https://x.com/yuta__baba
+    linkedin: https://www.linkedin.com/in/yutababa/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/39f087e64dd3676f6e4b5be30a474291e4b0a441.jpg
+news: []
+launches:
+  - title: 'Carrot Labs: Custom models tuned to your tasks that never stop improving'
+    url: https://www.ycombinator.com/launches/PdG-carrot-labs-custom-models-tuned-to-your-tasks-that-never-stop-improving
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 31295
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/6c9d56ba5bab1fb6c9a7734a1a8aab7b6fbc48ed.png
+  primary_group_partner:
+    id: 23162
+    full_name: Brad Flora
+    avatar_thumb_url: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5e93bd414de377c1587bd7e52962c7ac08b98052.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAQC4NIECAFD7WTEAK%2F20260809%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20260809T071116Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjELf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJHMEUCIBVkyxvBxs4BAyXWMOfoVpGN%2B%2BXvas1WkN9BzELGFCuUAiEApsI0TW5g%2BO%2Fe82JxV0RdmIJv%2Byag2PVpySNhb4sXAD0q7gMIgP%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgwwMDYyMDE4MTEwNzIiDK1BNJtyXlhqv0R9wirCAxl9xHIXqwlCNgwirkPYBngm8nDslWRQhVlGLmQNM3ttf5BNzvVHYNUQq%2B8KZDd6fzebx4P8%2BoGegSbFVm5FGP%2Fk%2F36qZo3Twnhzd39b2JyKPZu19JCqKaIc4Rp%2F7k%2FOdWXPfJiaf1iR3vehFz8n0lKhM3Mx6mYyQeFPn3U9haVKZ9troa2XTPM6H28TCcNXy2gPcH4Dh3qW51dTeaER0tkU3KwxSrq9knQlPzj1od1X2olFSfO2bdRHYCR%2FzZiXiqKTK76Vxk7y5DBREFiB6DBfBZHwGZj6k7iBz42nrFPmp7mWjqv69BMLzYIssiXUxMnCkU8C30C7KxJlzTeb3Qjl0Rb4J5vIIZBwVAYvrS2jLntcJZRMHLPBCZnmMzUuzVvL3EVP5qUx%2FDyAVBOgyGxKd45EfJnQaUyCpq90c8HIMtNVGMmmoscBKLzT7SPkCVYih6qoabHME84GKLByrQtBX4Y9r669dHA1Y%2FsQbl5ogHJlfsO1Yk68BCDoBkXkd4kjdwYoEtCktzmkW6Y96e5382I%2BFmDc0OlOcZysNo%2BlcP3cZLq4J5KIct8VWMR3F05nexPF%2F9fw%2FR%2F2GGNTLTs6BjC3xuDTBjqlARIe8q6TX7h4Z6hcwPh%2Fs%2F5fhQVdTiL%2BMuBYXK4K3xxyGAlSysP8i2Hr7bIVHafhvV1wQ8xE4R3t9ue2uc%2FKDE4nGE7md6xCxkMTFRO9Axm1Fvcz2zCNYzObX8x43dutOugLSE6GOtByjLNvr9M0FC2CgIXNNieQ39VBmVegKLJNNFWtDpHTH6w%2Bx%2FFrrauTln7RsU161NdxttmqwfpA7azix42jcg%3D%3D&X-Amz-SignedHeaders=host&X-Amz-Signature=072fb144a22c95fcff5da9bf971acbf6c4eb6f513430273b7b954f9f8bcf74bf
+    url: https://www.ycombinator.com/people/brad-flora
+  scraped_at: '2026-08-09'

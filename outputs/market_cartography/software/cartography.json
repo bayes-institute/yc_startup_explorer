@@ -1,0 +1,202 @@
+{
+  "industry": "Software",
+  "slug": "software",
+  "company_count": 799,
+  "depth": "L1/L2",
+  "primary_axis": "Position in the software-economy value chain: whether the product is infrastructure other software is built on, insight derived from data, back-office operations, customer-facing revenue systems, or a domain-specific workflow native to one industry",
+  "candidate_axes": [
+    {
+      "axis": "Technical buyer vs. business buyer",
+      "structure": "Developer-facing tools vs. non-technical business-user-facing SaaS",
+      "why_works": "Captures very real distribution differences — developer tools sell PLG via GitHub stars and API docs; business SaaS sells through inside sales and procurement. Pricing, churn, and adoption mechanics differ sharply.",
+      "why_fails": "Many modern companies are 'devs building for business users' (e.g., Retool, Windmill). Data analytics spans both: data engineers and business analysts buy the same product. The binary is too coarse for a 799-company corpus."
+    },
+    {
+      "axis": "Horizontal vs. vertical (industry-generic vs. industry-specific)",
+      "structure": "Tools that work for any company vs. tools native to healthcare, real estate, cannabis, hospitality, etc.",
+      "why_works": "Reveals regulatory moats, sales channel differences (direct vs. channel partners), and customer concentration risk. Vertical SaaS commands higher ACVs and lower churn.",
+      "why_fails": "Does not differentiate within horizontal software, which is the majority of the corpus; all horizontal tools still compete within sub-markets that vary by buyer workflow. Vertical is a useful second axis, not the primary one."
+    },
+    {
+      "axis": "Infrastructure layer vs. application layer",
+      "structure": "Compute/storage/networking → platform services → SaaS applications",
+      "why_works": "Classic IT stack decomposition; well understood by investors and analysts. Separates companies whose product enables other software from companies whose product runs business workflows.",
+      "why_fails": "The 'platform' tier is very thick and ambiguous (Supabase is both database and app-builder). Many application-layer companies are also embedded in the infra stack for developers. Boundaries are constantly contested as vendors expand."
+    },
+    {
+      "axis": "Value-chain position — where in the software economy does this sit (chosen)",
+      "structure": "Platform & Infrastructure → Analytics & Intelligence → Business Operations → Revenue & GTM → Industry & Domain",
+      "why_works": "Organizes by competitive substitutability and buyer intent simultaneously. Companies in the same L1 directly compete; companies in different L1 segments rarely substitute for each other even if they share underlying technology. Reveals crowding, whitespace, and adjacent expansion vectors clearly.",
+      "why_fails": "Some multi-product companies span two segments (e.g., Amplitude is both product analytics and marketing analytics; Supabase is both database and backend-as-a-service). A 'best-home' rule is required."
+    },
+    {
+      "axis": "Workflow stage (Build → Ship → Operate → Analyze → Sell → Comply)",
+      "structure": "Six workflow stages each containing a cluster of companies",
+      "why_works": "Captures process order and product substitution within each workflow; useful for identifying where automation is expanding.",
+      "why_fails": "Same stage appears in every industry (every firm must 'analyze' and 'sell'); stage alone does not capture buyer identity, data moats, or regulatory boundaries that define real competition."
+    }
+  ],
+  "taxonomy": [
+    {
+      "l1": "Developer Platform & Infrastructure",
+      "definition": "Software that engineers and technical teams use to build, deploy, test, secure, and operate other software. The product's output enables other software to be created or run, not business outcomes directly.",
+      "boundary_in": "Developer tools, cloud platforms, databases, CI/CD, testing frameworks, security infrastructure, monitoring/observability, API platforms, authentication SDKs, notification infrastructure, runtime environments",
+      "boundary_out": "SaaS products bought by non-technical business users to automate business workflows; analytics products whose primary buyer is a business analyst rather than an engineer",
+      "children": [
+        {
+          "l2": "Build, Test & Developer Experience",
+          "definition": "Tools that sit in the software development lifecycle before deployment: code editors, CI/CD pipelines, build accelerators, automated testing, code review, and developer productivity tooling. The buyer is an individual developer or engineering lead."
+        },
+        {
+          "l2": "Cloud, Hosting & Deployment Infrastructure",
+          "definition": "Platforms that run and host applications in the cloud, including PaaS, serverless runtimes, container platforms, internal developer platforms, and environment management. The buyer is a DevOps or platform engineering team."
+        },
+        {
+          "l2": "Databases, Storage & Data Engineering Infrastructure",
+          "definition": "Data stores (SQL, NoSQL, time-series, vector), caches, streaming platforms, ETL engines, and data pipeline infrastructure primarily bought by data or backend engineers to power applications and data systems."
+        },
+        {
+          "l2": "Observability, Reliability & DevOps Operations",
+          "definition": "Monitoring, logging, alerting, tracing, profiling, incident management, and cloud cost visibility tools. Buyers are SRE, platform, or DevOps teams responsible for production uptime and performance."
+        },
+        {
+          "l2": "Security, Identity & Access Infrastructure",
+          "definition": "Authentication, authorization, secrets management, cloud security posture, application security, fraud detection APIs, and identity verification platforms sold to engineering or security teams as infrastructure primitives."
+        },
+        {
+          "l2": "APIs, Integration & Communication Infrastructure",
+          "definition": "API gateways, webhook delivery services, embedded integration platforms, transactional email/SMS/notification APIs, and blockchain node infrastructure. These are developer-facing infrastructure products where the output is a reliable data or message delivery capability."
+        }
+      ]
+    },
+    {
+      "l1": "Data Analytics & Intelligence Software",
+      "definition": "Software whose primary output is insight, measurement, or decision support derived from data. Buyers range from data engineers and analysts to product managers and business leaders, but the product competes on data depth, freshness, and analytical power rather than workflow automation.",
+      "boundary_in": "Product analytics, BI dashboards, marketing measurement, data visualization, A/B testing platforms, data quality tools, self-service analytics, revenue analytics",
+      "boundary_out": "Databases and ETL infrastructure (L1); AI models or LLM-native analytics platforms catalogued in the AI corpus; CRM or marketing tools where the analytics is secondary to the workflow automation",
+      "children": [
+        {
+          "l2": "Product & Digital Analytics",
+          "definition": "Platforms that track user behavior in digital products, support A/B testing and feature flagging, and provide product teams with conversion, retention, and engagement insight. Core buyers are product managers and growth teams."
+        },
+        {
+          "l2": "Business Intelligence & Self-Service Analytics",
+          "definition": "BI tools, dashboard builders, data exploration, and embedded analytics platforms that let business users query and visualize structured data without deep SQL or engineering involvement."
+        },
+        {
+          "l2": "Marketing, Revenue & Attribution Analytics",
+          "definition": "Platforms for marketing mix modeling, multi-touch attribution, customer data platforms (CDPs), and revenue forecasting that measure go-to-market efficiency. Primary buyers are marketing operations and revenue analytics teams."
+        },
+        {
+          "l2": "Data Quality, Governance & Pipeline Operations",
+          "definition": "Tools for data quality monitoring, schema management, metadata governance, two-way data sync, and operational data pipeline management. Buyers are data engineering teams managing data warehouse reliability."
+        }
+      ]
+    },
+    {
+      "l1": "Business Operations & Productivity Software",
+      "definition": "Horizontal cross-industry SaaS that automates or improves internal business functions — finance, HR, legal, procurement, collaboration, and knowledge management. The buyer is a non-engineering business team and the product replaces manual workflows or consolidates point tools.",
+      "boundary_in": "Accounting, AP/AR, payroll, HR/people ops, legal document automation, compliance management, team communication, document collaboration, productivity tools, no-code internal tools builders, workplace management",
+      "boundary_out": "Revenue-facing tools (sales, marketing, customer success) which belong in L4; industry-specific workflows that require domain-native compliance belong in L5; developer-facing tooling belongs in L1",
+      "children": [
+        {
+          "l2": "Finance, Accounting & Procurement Software",
+          "definition": "Bookkeeping, accounts payable/receivable, spend management, expense tracking, financial planning, and procurement automation for businesses of all sizes."
+        },
+        {
+          "l2": "HR, People Operations & Workforce Management",
+          "definition": "Payroll, benefits administration, employee onboarding/offboarding, performance management, scheduling, and workforce compliance tools for HR and operations teams."
+        },
+        {
+          "l2": "Legal, Compliance & Document Automation",
+          "definition": "Contract lifecycle management, e-signature, legal workflow automation, regulatory compliance tracking, and corporate governance tools for legal operations teams."
+        },
+        {
+          "l2": "Collaboration, Productivity & Knowledge Management",
+          "definition": "Team messaging, calendar management, meeting tools, document wikis, note-taking, time-tracking, and asynchronous collaboration platforms used by knowledge workers across all industries."
+        },
+        {
+          "l2": "No-Code, Low-Code & Internal Tools Platforms",
+          "definition": "Visual builders and no-code platforms that let non-developers build internal dashboards, custom applications, workflow automations, and operational tools without writing production code."
+        }
+      ]
+    },
+    {
+      "l1": "Revenue & Customer Engagement Software",
+      "definition": "Software that helps companies acquire, convert, engage, and retain customers. The buyer is a sales, marketing, customer success, or growth team. The product's value is measured in pipeline, conversion, retention, or customer lifetime value.",
+      "boundary_in": "CRM, sales intelligence, marketing automation, email marketing, SEO/growth tools, customer support platforms, customer success software, conversational intelligence, sales coaching, demo tools, events",
+      "boundary_out": "Communication infrastructure (email APIs, SMS APIs) belongs in L1 when the buyer is a developer; no-code workflow automation belongs in L3 unless it is explicitly customer-facing; analytics platforms whose output is insight rather than customer workflow automation belong in L2",
+      "children": [
+        {
+          "l2": "CRM, Sales Intelligence & Deal Execution",
+          "definition": "Customer relationship management systems, sales data and prospecting platforms, deal collaboration tools, digital sales rooms, and sales pipeline management for account executives and sales operations."
+        },
+        {
+          "l2": "Marketing Automation, Email & Growth",
+          "definition": "Marketing automation platforms, email marketing tools, lifecycle marketing, social media management, SEO/GEO optimization, advertising automation, and growth experimentation tools for marketers."
+        },
+        {
+          "l2": "Customer Support, Success & Onboarding",
+          "definition": "Help desk and ticketing platforms, customer success management, onboarding automation, in-app support, customer feedback collection, and voice-of-customer tools."
+        },
+        {
+          "l2": "Sales Enablement, Coaching & Revenue Intelligence",
+          "definition": "Conversation intelligence, sales coaching, real-time sales guidance, demo experience platforms, incentive compensation management, and revenue operations tools that improve the quality and efficiency of sales execution."
+        },
+        {
+          "l2": "Events, Community & Lifecycle Engagement",
+          "definition": "Virtual and hybrid event platforms, webinar tools, community management, and customer lifecycle engagement systems used by marketing and community teams to drive acquisition and retention."
+        }
+      ]
+    },
+    {
+      "l1": "Vertical & Industry-Specific Software",
+      "definition": "Software whose design, distribution, regulatory compliance, and data are native to a specific industry. These tools cannot easily be repositioned across industries because they encode domain knowledge, follow industry-specific regulations, or integrate with industry-native systems.",
+      "boundary_in": "Healthcare EHR and clinical operations, cannabis compliance and POS, restaurant and hospitality management, real estate and construction operations, legal matter management, government administration, scientific publishing, fintech-native infrastructure, nonprofit fundraising, field service management",
+      "boundary_out": "Horizontal tools that happen to have strong industry customers (e.g., general CRM used heavily by real estate agents); developer APIs that work across industries but happen to list fintech as primary use case; pure financial infrastructure like payment rails are in fintech sector",
+      "children": [
+        {
+          "l2": "Hospitality, Food & Retail Operations",
+          "definition": "Point-of-sale systems, restaurant management software, hospitality tech stacks, convenience store analytics, and retail operations platforms native to the physical commerce sector."
+        },
+        {
+          "l2": "Healthcare, Life Sciences & Regulated Industries",
+          "definition": "Clinical workflow software, electronic health records, HIPAA-compliant data platforms, laboratory information management, bioinformatics pipelines, and cannabis compliance and dispensary software."
+        },
+        {
+          "l2": "Real Estate, Construction & Field Operations",
+          "definition": "Property management, commercial real estate operations, construction project management, field inspection tools, and infrastructure project tracking software specific to the built environment."
+        },
+        {
+          "l2": "Fintech & Financial Services Infrastructure",
+          "definition": "Brokerage APIs, open banking platforms, hedge fund administration software, prediction market infrastructure, and other platforms whose regulatory context, licensing requirements, or data assets are native to financial services."
+        },
+        {
+          "l2": "Government, Nonprofit & Social Impact",
+          "definition": "Software for government operations, civic service delivery, nonprofit fundraising and volunteer management, political campaign fundraising, and social impact program management."
+        },
+        {
+          "l2": "Scientific, Media & Specialized Domain Software",
+          "definition": "Scientific figure creation, academic publishing, scientific compute platforms, video encoding, game/animation version control, production scheduling for film, and other specialized professional creative or R&D workflows."
+        }
+      ]
+    }
+  ],
+  "crowded_areas": [
+    "Developer Platform & Infrastructure > Build, Test & Developer Experience — CI/CD, testing, and dev tooling is extremely dense with many near-substitutes",
+    "Developer Platform & Infrastructure > Security, Identity & Access Infrastructure — authentication (Auth0 alternatives), secrets management, and cloud security all have multiple YC entries",
+    "Business Operations & Productivity Software > No-Code, Low-Code & Internal Tools Platforms — Retool, Windmill, Noloco, Stacker, weweb.io, Refine, Flowdash, RecordBook all compete directly",
+    "Revenue & Customer Engagement Software > Marketing Automation, Email & Growth — email sending APIs and lifecycle marketing are heavily congested",
+    "Revenue & Customer Engagement Software > Customer Support, Success & Onboarding — multiple YC companies compete directly with Zendesk/Intercom",
+    "Developer Platform & Infrastructure > APIs, Integration & Communication Infrastructure — webhook infrastructure, embedded integration, and notification APIs are saturated"
+  ],
+  "white_spaces": [
+    "Vertical & Industry-Specific Software > Scientific, Media & Specialized Domain Software — only a handful of companies serve scientific compute and media production workflows despite large market size",
+    "Data Analytics & Intelligence Software > Data Quality, Governance & Pipeline Operations — data quality and governance for non-technical operators is underrepresented relative to market need",
+    "Business Operations & Productivity Software > Legal, Compliance & Document Automation — contract lifecycle management for SMBs has limited YC coverage",
+    "Vertical & Industry-Specific Software > Government, Nonprofit & Social Impact — government technology and civic software are significantly underrepresented relative to government IT spending",
+    "Developer Platform & Infrastructure > Databases, Storage & Data Engineering Infrastructure > Time-series and specialized AI-native databases — growing demand with limited coverage",
+    "Revenue & Customer Engagement Software > Events, Community & Lifecycle Engagement — community platforms and in-person event software have sparse coverage"
+  ],
+  "market_synthesis": "The 799-company YC software corpus is fundamentally organized by the distance each product sits from end-user business workflows: developer infrastructure that enables other software sits furthest upstream, followed by data analytics that produces insight from that infrastructure, then horizontal operations software that runs business functions, then revenue tools that drive customer relationships, with industry-native software occupying a distinct lane defined by regulatory and domain moats. Developer Platform & Infrastructure is the single densest segment—reflecting YC's historical strength in technical founders—yet the No-Code/Internal Tools sub-market and Marketing/Email segments have also become intensely crowded. The most durable competitive positions in this corpus are in vertical software (cannabis compliance, hospitality tech, clinical data) where domain moats limit competition, and in infrastructure primitives (databases, auth, webhooks) where network effects and switching costs create lasting advantages. The clearest opportunity for the next generation of YC software companies lies in government technology, scientific workflow software, and data governance tooling, where demand is large and current coverage is thin."
+}

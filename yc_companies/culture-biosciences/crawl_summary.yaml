@@ -1,0 +1,45 @@
+slug: culture-biosciences
+name: Culture Biosciences
+website: https://culturebiosciences.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://culturebiosciences.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.culturebiosciences.com/resources/tag/case-study
+    route: /resources/tag/case-study
+    file: resources/tag/case-study.md
+    status: success
+    images_saved: 0
+  - url: https://www.culturebiosciences.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.culturebiosciences.com/request-demo?hsLang=en
+    route: /request-demo
+    file: request-demo.md
+    status: success
+    images_saved: 0
+  - url: https://www.culturebiosciences.com/resources/high-density-tff-perfusion-on-the-stratyx-250-platform?hsLang=en
+    route: /resources/high-density-tff-perfusion-on-the-stratyx-250-platform
+    file: resources/high-density-tff-perfusion-on-the-stratyx-250-platform.md
+    status: success
+    images_saved: 0
+  - url: >-
+      https://www.culturebiosciences.com/resources/milliporesigma-achieved-significant-increases-in-the-final-titers-for-multiple-chozn-r-cell-lines-using-culture-biosciences-cloud-bioreactor-platform
+    route: >-
+      /resources/milliporesigma-achieved-significant-increases-in-the-final-titers-for-multiple-chozn-r-cell-lines-using-culture-biosciences-cloud-bioreactor-platform
+    file: >-
+      resources/milliporesigma-achieved-significant-increases-in-the-final-titers-for-multiple-chozn-r-cell-lines-using-culture-biosciences-cloud-bioreactor-platform.md
+    status: success
+    images_saved: 0
+images: []

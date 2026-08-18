@@ -1,0 +1,56 @@
+slug: aspect-inc
+name: Aspect
+website: https://aspect.inc
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://aspect.inc
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://aspect.inc/use-cases/post-production
+    route: /use-cases/post-production
+    file: use-cases/post-production.md
+    status: success
+    images_saved: 0
+  - url: https://aspect.inc/use-cases
+    route: /use-cases
+    file: use-cases.md
+    status: success
+    images_saved: 0
+  - url: https://aspect.inc/features/instant-access
+    route: /features/instant-access
+    file: features/instant-access.md
+    status: success
+    images_saved: 0
+  - url: https://aspect.inc/features/share-and-present#permissions
+    route: /features/share-and-present
+    file: features/share-and-present.md
+    status: success
+    images_saved: 0
+  - url: https://aspect.inc/features/review-and-approve#sharing
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://aspect.inc/features/re"
+images:
+  - url: https://aspect.inc/images/full-logo-color.svg?dpl=dpl_4WBHzHWX6iGLCdyDXgqPA6sJuZ5e
+    file: 01_full-logo-color.svg
+  - url: https://aspect.inc/icons/we-transfer-logo.svg
+    file: 02_we-transfer-logo.svg
+  - url: https://aspect.inc/icons/suite-studios-logo.svg
+    file: 03_suite-studios-logo.svg
+  - url: https://aspect.inc/icons/media-shuttle-logo.svg
+    file: 04_media-shuttle-logo.svg
+  - url: https://aspect.inc/icons/LucidLink-logo.svg
+    file: 05_LucidLink-logo.svg
+  - url: https://aspect.inc/images/live-today.svg
+    file: 06_live-today.svg
+  - url: https://aspect.inc/images/divider.svg
+    file: 07_divider.svg
+  - url: https://aspect.inc/images/divider.svg
+    file: 08_divider.svg

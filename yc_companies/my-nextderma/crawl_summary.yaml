@@ -1,0 +1,58 @@
+slug: my-nextderma
+name: My NextDerma
+website: https://mynextderma.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://mynextderma.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://mynextderma.com/customer_authentication/redirect?locale=es&region_country=MX
+    route: /customer_authentication/redirect
+    file: customer_authentication/redirect.md
+    status: success
+    images_saved: 0
+  - url: https://mynextderma.com/products/cleanance-gel-400ml
+    route: /products/cleanance-gel-400ml
+    file: products/cleanance-gel-400ml.md
+    status: success
+    images_saved: 0
+  - url: https://mynextderma.com/products/sebium-gel-moussant-500-ml
+    route: /products/sebium-gel-moussant-500-ml
+    file: products/sebium-gel-moussant-500-ml.md
+    status: success
+    images_saved: 0
+  - url: https://mynextderma.com/products/atoderm-gel-ducha
+    route: /products/atoderm-gel-ducha
+    file: products/atoderm-gel-ducha.md
+    status: success
+    images_saved: 0
+  - url: https://mynextderma.com/products/eucerin-dermopure-exfoliante
+    route: /products/eucerin-dermopure-exfoliante
+    file: products/eucerin-dermopure-exfoliante.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://mynextderma.com/cdn/shop/files/2222.webp?v=1754080231&width=3840
+    file: 01_2222.webp
+  - url: https://mynextderma.com/cdn/shop/files/Dermatologo_cerca_de_mi.png?v=1675919775&width=3840
+    file: 02_Dermatologo_cerca_de_mi.png
+  - url: https://mynextderma.com/cdn/shop/files/El_texto_del_parrafo_32.png?v=1759207778&width=3200
+    file: 03_El_texto_del_parrafo_32.png
+  - url: https://mynextderma.com/cdn/shop/files/El_texto_del_parrafo_33.png?v=1759207778&width=3200
+    file: 04_El_texto_del_parrafo_33.png
+  - url: https://mynextderma.com/cdn/shop/files/El_texto_del_parrafo_34.png?v=1759207778&width=3200
+    file: 05_El_texto_del_parrafo_34.png
+  - url: https://mynextderma.com/cdn/shop/files/El_texto_del_parrafo_35.png?v=1759207778&width=3200
+    file: 06_El_texto_del_parrafo_35.png
+  - url: https://mynextderma.com/cdn/shop/files/SF_Pro_Display_Bold_42.png?v=1757035931&width=3200
+    file: 07_SF_Pro_Display_Bold_42.png
+  - url: https://mynextderma.com/cdn/shop/files/SF_Pro_Display_Bold_43.png?v=1757035946&width=3200
+    file: 08_SF_Pro_Display_Bold_43.png

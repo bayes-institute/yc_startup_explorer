@@ -1,0 +1,50 @@
+slug: cogram
+name: Cogram
+website: https://cogram.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 4
+skipped: null
+error: null
+pages:
+  - url: https://cogram.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 4
+  - url: https://cogram.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://cogram.com/security
+    route: /security
+    file: security.md
+    status: success
+    images_saved: 0
+  - url: https://cogram.com/get-demo
+    route: /get-demo
+    file: get-demo.md
+    status: success
+    images_saved: 0
+  - url: https://cogram.com/case-studies
+    route: /case-studies
+    file: case-studies.md
+    status: success
+    images_saved: 0
+  - url: https://cogram.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cogram.com/customer_logos/kirksey.svg
+    file: 01_kirksey.svg
+  - url: https://cogram.com/customer_logos/kirksey.svg
+    file: 02_kirksey.svg
+  - url: https://cogram.com/customer_logos/kirksey.svg
+    file: 03_kirksey.svg
+  - url: https://cogram.com/customer_logos/kirksey.svg
+    file: 04_kirksey.svg

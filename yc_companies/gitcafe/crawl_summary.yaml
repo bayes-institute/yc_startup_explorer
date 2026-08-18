@@ -1,0 +1,37 @@
+slug: gitcafe
+name: GitCafe
+website: https://git.cafe
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://git.cafe
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://git.cafe/versecafe/ashlar/pulls/1
+    route: /versecafe/ashlar/pulls/1
+    file: versecafe/ashlar/pulls/1.md
+    status: success
+    images_saved: 0
+  - url: https://git.cafe/root
+    route: /root
+    file: root.md
+    status: success
+    images_saved: 0
+  - url: https://git.cafe/versecafe
+    route: /versecafe
+    file: versecafe.md
+    status: success
+    images_saved: 0
+  - url: https://git.cafe/auth/recover
+    route: /auth/recover
+    file: auth/recover.md
+    status: success
+    images_saved: 0
+images: []

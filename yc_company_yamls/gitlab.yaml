@@ -1,0 +1,64 @@
+slug: gitlab
+name: GitLab
+url: https://www.ycombinator.com/companies/gitlab
+tagline: A complete DevOps platform delivered as a single application.
+description: "GitLab is the first single application for the entire DevOps lifecycle. Only GitLab enables Concurrent DevOps, unlocking organizations from the constraints of today’s toolchain. GitLab provides unmatched visibility, radical new levels of efficiency and comprehensive governance to significantly compress the time between planning a change and monitoring its effect. This makes the software lifecycle 200% faster, radically improving the speed of business.\r\n\r\nGitLab and Concurrent DevOps collapses cycle times by driving higher efficiency across all stages of the software development lifecycle. For the first time, Product, Development, QA, Security, and Operations teams can work concurrently in a single application. There’s no need to integrate and synchronize tools, or waste time waiting for handoffs. Everyone contributes to a single conversation, instead of managing multiple threads across disparate tools. And only GitLab gives teams complete visibility across the lifecycle with a single, trusted source of data to simplify troubleshooting and drive accountability. All activity is governed by consistent controls, making security and compliance first-class citizens instead of an afterthought.\r\n\r\nBuilt on Open Source, GitLab leverages the community contributions of thousands of developers and millions of users to continuously deliver new DevOps innovations. More than 100,000 organizations from startups to global enterprise organizations, including Ticketmaster, Jaguar Land Rover, NASDAQ, Dish Network and Comcast trust GitLab to deliver great software at new speeds."
+batch: W15
+batch_name: Winter 2015
+status: Public
+year_founded: 2012
+team_size: 2000
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Developer Tools
+  - DevSecOps
+  - Open Source
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: Build, Test & Developer Experience
+    confidence: 0.93
+    adjacent: Developer Platform & Infrastructure > Observability, Reliability & DevOps Operations
+    rationale: GitLab is a complete DevOps platform covering source code management, CI/CD, testing, security scanning, and deployment in a single application—the quintessential developer tooling and SDLC platform. The observability and operations features are secondary to the core SDLC build-and-ship workflow.
+tags: null
+links:
+  website: http://gitlab.com/
+  linkedin: https://www.linkedin.com/company/gitlab-com
+  twitter: https://twitter.com/gitlab
+  facebook: https://www.facebook.com/gitlab/
+  crunchbase: https://www.crunchbase.com/organization/gitlab-com
+  github: null
+founders:
+  - name: Sid Sijbrandij
+    role: Founder/CEO
+    bio: null
+    twitter: null
+    linkedin: http://nl.linkedin.com/in/sijbrandij
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/8c20310cddada8df8d941d23e622e8924e8f1658.jpg
+  - name: Dmytro Zaporozhets
+    role: Founder/CTO
+    bio: null
+    twitter: https://twitter.com/dzaporozhets
+    linkedin: https://www.linkedin.com/in/dzaporozhets
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/38d01aa63e1f80d279ecbf749ab64c6c5501e9ef.jpg
+news:
+  - title: GitLab raises $268 million at a $2.7 billion valuation | VentureBeat
+    url: https://venturebeat.com/business/gitlab-raises-268-million-at-a-2-7-billion-valuation/
+    date: Sep 17, 2019
+  - title: GitLab raises $20 million to grow its DevOps software business | VentureBeat
+    url: https://venturebeat.com/entrepreneur/gitlab-raises-20-million-to-propel-its-devops-software/
+    date: Oct 09, 2017
+  - title: Y Combinator-backed GitHub competitor GitLab raises $4M more from Khosla Ventures | VentureBeat
+    url: https://venturebeat.com/entrepreneur/y-combinator-backed-github-competitor-gitlab-raises-4m-more-from-khosla-ventures/
+    date: Sep 17, 2015
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 810
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/af0d32f65e9007b7edbde422787633e338fa9bff.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

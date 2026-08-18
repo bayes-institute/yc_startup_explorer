@@ -1,0 +1,65 @@
+slug: kilvin
+name: Kilvin
+url: https://www.ycombinator.com/companies/kilvin
+tagline: Custom software for non-technical teams.
+description: "Kilvin is an AI-native agency that builds custom software solutions for non-technical teams.\r\n\r\nWith AI, the future of software is democratized. Every team deserves tools built exactly for them, not off-the-shelf SaaS products they need to adapt to. Kilvin makes it a reality, delivering a private, secure workspace of custom applications, built around your workflows and ready in days, not months.\r\n\r\nNo engineers needed on your side. Just software that fits exactly how you work."
+batch: F24
+batch_name: Fall 2024
+status: Active
+year_founded: 2024
+team_size: 3
+location: New York City, NY
+city: New York City
+country: US
+industries:
+  - Developer Tools
+  - Productivity
+  - Data Engineering
+  - Automation
+  - AI
+market_industries:
+  primary: AI
+  secondary: null
+  segment:
+    l1: Horizontal Work
+    l2: Business Operations
+    l3: General Workflow & Back Office
+    confidence: 0.6
+    adjacent: Enabling AI > Build & Orchestrate > AI App Builders & APIs
+    rationale: Kilvin is an AI-native agency that delivers custom software for non-technical teams across any industry, positioning itself as a replacement for off-the-shelf SaaS. As an AI services firm building cross-functional workflow tools, General Workflow & Back Office is the best fit, though its agency model makes classification borderline.
+tags: null
+links:
+  website: https://www.kilvin.ai
+  linkedin: https://linkedin.com/company/kilvin-ai/
+  twitter: null
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/chorrie
+  github: null
+founders:
+  - name: Christopher Schlaepfer
+    role: Founder
+    bio: Co-Founder and CEO of BrowserBook. https://www.browserbook.com
+    twitter: null
+    linkedin: https://www.linkedin.com/in/cschlaep/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/392cd705c1908c02f96668e38871dd3f2234f243.jpg
+  - name: Jorrie Brettin
+    role: Founder
+    bio: |
+      Co-Founder and CTO of BrowserBook. https://www.browserbook.com
+    twitter: null
+    linkedin: https://www.linkedin.com/in/jorrie-brettin-349a6383/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c28014416ede57d2fe39326db64b2cc5ff2da234.jpg
+news: []
+launches:
+  - title: BrowserBook - The Browser Automation IDE
+    url: https://www.ycombinator.com/launches/P0B-browserbook-the-browser-automation-ide
+    date: null
+  - title: 'Chorrie: turn your SMEs into SWEs'
+    url: https://www.ycombinator.com/launches/MGK-chorrie-turn-your-smes-into-swes
+    date: null
+job_postings_count: 2
+meta:
+  company_id: 30101
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/32467b13d36c9fed6c944cbb62eed3f24594bf45.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

@@ -1,0 +1,58 @@
+slug: skyhook
+name: Skyhook
+website: https://skyhook.io
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://skyhook.io
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.skyhook.io/solutions/production-readiness
+    route: /solutions/production-readiness
+    file: solutions/production-readiness.md
+    status: success
+    images_saved: 0
+  - url: https://www.skyhook.io/platform
+    route: /platform
+    file: platform.md
+    status: success
+    images_saved: 0
+  - url: https://www.skyhook.io/platform/ai-ready
+    route: /platform/ai-ready
+    file: platform/ai-ready.md
+    status: success
+    images_saved: 0
+  - url: https://www.skyhook.io/platform/build
+    route: /platform/build
+    file: platform/build.md
+    status: success
+    images_saved: 0
+  - url: https://www.skyhook.io/platform/deploy
+    route: /platform/deploy
+    file: platform/deploy.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.skyhook.io/images/heroes/hero-illustration.svg
+    file: 01_hero-illustration.svg
+  - url: https://www.skyhook.io/images/skyhook-approach.svg
+    file: 02_skyhook-approach.svg
+  - url: https://www.skyhook.io/images/for-dev/Dev-image.svg
+    file: 03_Dev-image.svg
+  - url: https://www.skyhook.io/images/for-devops/devops-1.svg
+    file: 04_devops-1.svg
+  - url: https://www.skyhook.io/images/sdlc/build.svg
+    file: 05_build.svg
+  - url: https://www.skyhook.io/images/sdlc/build.svg
+    file: 06_build.svg
+  - url: https://www.skyhook.io/images/hero-illustration-mobile.svg
+    file: 07_hero-illustration-mobile.svg
+  - url: https://www.skyhook.io/images/logos/novia101.svg?dpl=dpl_GnpxJ3k6pVTNVvLe2ekPTMdFwkj7
+    file: 08_novia101.svg

@@ -1,0 +1,58 @@
+slug: wolfia
+name: Wolfia
+website: https://wolfia.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://wolfia.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://wolfia.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://wolfia.com/demo?ref=pricing
+    route: /demo
+    file: demo.md
+    status: success
+    images_saved: 0
+  - url: https://wolfia.com/case-studies/amplitude
+    route: /case-studies/amplitude
+    file: case-studies/amplitude.md
+    status: success
+    images_saved: 0
+  - url: https://wolfia.com/case-studies/handshake
+    route: /case-studies/handshake
+    file: case-studies/handshake.md
+    status: success
+    images_saved: 0
+  - url: https://wolfia.com/products/questionnaire-automation
+    route: /products/questionnaire-automation
+    file: products/questionnaire-automation.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://wolfia.com/images/logos/integrations/jira.svg?w=3840
+    file: 01_jira.svg
+  - url: https://wolfia.com/images/logos/integrations/jira.svg?w=3840
+    file: 02_jira.svg
+  - url: https://wolfia.com/images/logos/integrations/slack.png?w=3840
+    file: 03_slack.png
+  - url: https://wolfia.com/images/logos/integrations/slack.png?w=3840
+    file: 04_slack.png
+  - url: https://wolfia.com/images/logos/integrations/google-drive.png?w=3840
+    file: 05_google-drive.png
+  - url: https://wolfia.com/images/logos/integrations/google-drive.png?w=3840
+    file: 06_google-drive.png
+  - url: https://wolfia.com/images/logos/integrations/confluence.png?w=3840
+    file: 07_confluence.png
+  - url: https://wolfia.com/images/logos/integrations/confluence.png?w=3840
+    file: 08_confluence.png

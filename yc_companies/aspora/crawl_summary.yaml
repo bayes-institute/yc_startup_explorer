@@ -1,0 +1,58 @@
+slug: aspora
+name: Aspora
+website: https://aspora.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://aspora.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.aspora.com/about-us
+    route: /about-us
+    file: about-us.md
+    status: success
+    images_saved: 0
+  - url: https://www.aspora.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.aspora.com/nri-banking
+    route: /nri-banking
+    file: nri-banking.md
+    status: success
+    images_saved: 0
+  - url: https://www.aspora.com/live-currency-rates
+    route: /live-currency-rates
+    file: live-currency-rates.md
+    status: success
+    images_saved: 0
+  - url: https://www.aspora.com/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/67e56438a33452c19f7c13a1/67e66c282601079ae0d5f9cb_Coming-soon-img%20(1).jpg
+    file: 01_67e66c282601079ae0d5f9cb_Coming-soon.jpg
+  - url: https://cdn.prod.website-files.com/67e56438a33452c19f7c13a1/67f0d7a75a86a222293aafb0_dsafghfdsa.svg
+    file: 02_67f0d7a75a86a222293aafb0_dsafghfdsa.svg
+  - url: https://cdn.prod.website-files.com/67e56438a33452c19f7c13a1/67f0d7a75a86a222293aafb0_dsafghfdsa.svg
+    file: 03_67f0d7a75a86a222293aafb0_dsafghfdsa.svg
+  - url: https://cdn.prod.website-files.com/67e56438a33452c19f7c13a1/67e697c809af17d4490de30c_MEdia-logo-1.svg
+    file: 04_67e697c809af17d4490de30c_MEdia-logo-.svg
+  - url: https://cdn.prod.website-files.com/67e56438a33452c19f7c13a1/67e697c809af17d4490de30c_MEdia-logo-1.svg
+    file: 05_67e697c809af17d4490de30c_MEdia-logo-.svg
+  - url: https://cdn.prod.website-files.com/67e56438a33452c19f7c13a1/67e66dd795206369058ae65b_Gulf-news.svg
+    file: 06_67e66dd795206369058ae65b_Gulf-news.svg
+  - url: https://cdn.prod.website-files.com/67e56438a33452c19f7c13a1/67e66dd72754ae34aa2dac50_Yourstory.svg
+    file: 07_67e66dd72754ae34aa2dac50_Yourstory.svg
+  - url: https://cdn.prod.website-files.com/67e56438a33452c19f7c13a1/67e66dd7d33f23ccd885212e_Entrepreneur.svg
+    file: 08_67e66dd7d33f23ccd885212e_Entrepreneu.svg

@@ -1,0 +1,58 @@
+slug: golf
+name: Golf
+website: https://golf.dev/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://golf.dev/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.golf.dev/product/discover
+    route: /product/discover
+    file: product/discover.md
+    status: success
+    images_saved: 0
+  - url: https://www.golf.dev/product/enforce
+    route: /product/enforce
+    file: product/enforce.md
+    status: success
+    images_saved: 0
+  - url: https://www.golf.dev/product/audit
+    route: /product/audit
+    file: product/audit.md
+    status: success
+    images_saved: 0
+  - url: https://www.golf.dev/for-security
+    route: /for-security
+    file: for-security.md
+    status: success
+    images_saved: 0
+  - url: https://www.golf.dev/demo
+    route: /demo
+    file: demo.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/69a03b7b58968e58f476f61e/69a053ab87435ee538fe67e8_UI-mcpserver.svg
+    file: 01_69a053ab87435ee538fe67e8_UI-mcpserve.svg
+  - url: https://cdn.prod.website-files.com/69a03b7b58968e58f476f61e/69a87b93d536e7d35e57dcea_Mockup.svg
+    file: 02_69a87b93d536e7d35e57dcea_Mockup.svg
+  - url: https://cdn.prod.website-files.com/69a03b7b58968e58f476f61e/69a954ddc03e7ce8686c6865_ilus-2.webp
+    file: 03_69a954ddc03e7ce8686c6865_ilus-2.webp
+  - url: https://cdn.prod.website-files.com/69a03b7b58968e58f476f61e/69a87b923480cc6d7035aea3_Mockup-2.svg
+    file: 04_69a87b923480cc6d7035aea3_Mockup-2.svg
+  - url: https://cdn.prod.website-files.com/69a03b7b58968e58f476f61e/69a88d5ee08278f2669adbbd_Frame%201321317969.svg
+    file: 05_69a88d5ee08278f2669adbbd_Frame_20132.svg
+  - url: https://cdn.prod.website-files.com/69a03b7b58968e58f476f61e/69a5dce8709e7e7c6416de4f_Rectangle%205090.svg
+    file: 06_69a5dce8709e7e7c6416de4f_Rectangle_2.svg
+  - url: https://cdn.prod.website-files.com/69a03b7b58968e58f476f61e/69a2292bfd2ca9d51419200c_Vector-microsoft.webp
+    file: 07_69a2292bfd2ca9d51419200c_Vector-micr.webp
+  - url: https://cdn.prod.website-files.com/69a03b7b58968e58f476f61e/69a22911f1a2cdb28702b341_Vector-1.webp
+    file: 08_69a22911f1a2cdb28702b341_Vector-1.webp

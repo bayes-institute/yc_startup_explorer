@@ -1,0 +1,53 @@
+slug: netmaker
+name: Netmaker
+url: https://www.ycombinator.com/companies/netmaker
+tagline: Automated WireGuard networks for distributed systems and Kubernetes
+description: >-
+  Netmaker is an open source virtual networking platform based on WireGuard. With Netmaker, you can bridge, clouds, the
+  edge, IoT devices, and Kubernetes clusters. Netmaker provides the fastest possible virtual networks, with an average
+  speed 10x faster than standard alternatives. Think of Netmaker like your VPC for distributed systems.
+batch: W22
+batch_name: Winter 2022
+status: Active
+year_founded: 2021
+team_size: 7
+location: Austin, TX
+city: Austin
+country: US
+industries:
+  - DevSecOps
+  - Next-gen Network Security
+  - Open Source
+  - Kubernetes
+tags: null
+links:
+  website: https://netmaker.io
+  linkedin: https://www.linkedin.com/company/netmaker-inc/
+  twitter: https://twitter.com/netmaker_io
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/netmaker-yc-w22
+  github: https://github.com/gravitl
+founders:
+  - name: Alex Feiszli
+    role: Founder
+    bio: >-
+      Alex is the founder and CEO of Netmaker. Previously, Alex was a senior engineer at IBM, a consultant at Deloitte,
+      and contracted for Red Hat. Alex has worked with over 20 enterprise clients, implementing solutions for DevOps,
+      Kubernetes, and Multi-Cloud.
+    twitter: https://twitter.com/AFeiszli
+    linkedin: https://www.linkedin.com/in/feiszli
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c693da00e697d8d9fb7d39c8b4fd377fac75c0a7.jpg
+news:
+  - title: The cloud networking market is broken – Netmaker is trying to fix it | TechRadar
+    url: https://www.techradar.com/news/the-cloud-networking-market-is-broken-netmaker-is-trying-to-fix-it
+    date: Dec 02, 2022
+  - title: Netmaker connects servers spread across multiple locations with WireGuard • TechCrunch
+    url: https://techcrunch.com/2022/10/20/netmaker-connects-servers-spread-across-multiple-locations-with-wireguard/
+    date: Oct 20, 2022
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 26049
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/b3c3a99ff41b4e029c9cc8c8084119c4e97eb919.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

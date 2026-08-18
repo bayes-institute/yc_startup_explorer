@@ -1,0 +1,59 @@
+slug: markaz-technologies
+name: Markaz Technologies
+website: https://www.markaz.app
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.markaz.app
+    route: /
+    file: index.md
+    status: success
+    images_saved: 4
+  - url: https://www.markaz.app/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 4
+  - url: https://www.markaz.app/export-product-data
+    route: /export-product-data
+    file: export-product-data.md
+    status: success
+    images_saved: 0
+  - url: https://www.markaz.app/blog-post/how-to-start-dropshipping-in-pakistan-without-investment
+    route: /blog-post/how-to-start-dropshipping-in-pakistan-without-investment
+    file: blog-post/how-to-start-dropshipping-in-pakistan-without-investment.md
+    status: success
+    images_saved: 0
+  - url: https://www.markaz.app/ur/about
+    route: /ur/about
+    file: ur/about.md
+    status: success
+    images_saved: 0
+  - url: https://www.markaz.app/ur/export-product-data
+    route: /ur/export-product-data
+    file: ur/export-product-data.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://static.markaz.app/GenerativeMedia/china/images/china_753822745384.png
+    file: 01_china_753822745384.png
+  - url: https://static.markaz.app/appContentImages/955683754745/MainImageimage_1.webp
+    file: 02_MainImageimage_1.webp
+  - url: https://static.markaz.app/appContentImages/708885938325/MainImageimage_1.webp
+    file: 03_MainImageimage_1.webp
+  - url: https://static.markaz.app/appContentImages/969988668747/MainImageimage_1.webp
+    file: 04_MainImageimage_1.webp
+  - url: https://static.markaz.app/669a2a48b892998f6995adf8/66c342d6628b9b420f3f6177_IMG_20220819_203112.jpg
+    file: 05_66c342d6628b9b420f3f6177_IMG_2022081.jpg
+  - url: https://static.markaz.app/669a2a48b892998f6995adf8/66c342d6628b9b420f3f6134_20220509_173711.jpg
+    file: 06_66c342d6628b9b420f3f6134_20220509_17.jpg
+  - url: https://static.markaz.app/669a2a48b892998f6995adf8/66c3429f409b3d6424bb7931_jan-kohl-NIKDyh6iya0-unsplash.jpg
+    file: 07_66c3429f409b3d6424bb7931_jan-kohl-NI.jpg
+  - url: >-
+      https://static.markaz.app/669a2a48b892998f6995adf8/66c342d8628b9b420f3f628d_WhatsApp%20Image%202022-08-06%20at%2011.39.54%20PM.jpeg
+    file: 08_66c342d8628b9b420f3f628d_WhatsApp_20.jpeg

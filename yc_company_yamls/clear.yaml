@@ -1,0 +1,60 @@
+slug: clear
+name: Clear
+url: https://www.ycombinator.com/companies/clear
+tagline: The unbiased AI and data layer for skin health.
+description: "On the surface, Clear is a free mobile app where consumers track routines, products and selfies, get brand-agnostic recommendations, and learn from others in the community. Underneath, we’re building a vertically focused AI/data platform that helps consumers, clinicians, and brands understand what actually works, for whom, and why.\r\n\r\nThe skincare industry is worth over $200B globally, yet it still runs largely on guesswork: consumers waste money on trial-and-error, brands lack real-world evidence, and dermatologists have limited visibility into day-to-day product use and outcomes.\r\n\r\nClear is brand-agnostic, data-rich, and community-driven. Every routine log, product review, and progress update helps create a unique longitudinal dataset across skin concerns, routines, and outcomes - powering better decisions for users and better innovation for the wider industry.\r\n\r\nWe were the 2022 L’Oréal Beauty Tech for Good winners, have been recognised by Beiersdorf, and have been featured multiple times by Apple, including App of the Day and Best New Apps."
+batch: W21
+batch_name: Winter 2021
+status: Active
+year_founded: 2021
+team_size: 2
+location: London, United Kingdom
+city: London
+country: GB
+industries:
+  - Marketplace
+  - Consumer
+  - Digital Health
+  - Data Engineering
+market_industries:
+  primary: AI
+  secondary: Healthcare
+  segment:
+    l1: Personal AI
+    l2: Health & Wellbeing
+    l3: Personal Health, Fitness & Wellness
+    confidence: 0.72
+    adjacent: Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation
+    rationale: Clear is a consumer mobile app for tracking skincare routines, products, and selfies with AI recommendations, marketed directly to individual consumers. An underlying data platform for brands is secondary to the consumer-facing product.
+tags: null
+links:
+  website: https://getclearapp.com/
+  linkedin: https://www.linkedin.com/company/clear-app
+  twitter: https://twitter.com/getclearapp
+  facebook: https://www.facebook.com/getclearapp
+  crunchbase: https://www.crunchbase.com/organization/clear-6311
+  github: https://github.com/Haut-Technologies
+founders:
+  - name: Ahana Banerjee
+    role: Founder
+    bio: Skincare enthusiast and Imperial College London Physics grad
+    twitter: https://twitter.com/ahanabanana
+    linkedin: https://www.linkedin.com/in/ahana-banerjee/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/98df9114da002d6527c0153d444b6d77e665bd2b.jpg
+news:
+  - title: 'Meet Ahana Banerjee and Ben Richards: The Imperial Physics Students Who launched A Skincare Tracking App – Positive World'
+    url: https://positiveworldonline.com/2021/06/30/meet-ahana-banerjee-and-ben-richards-the-imperial-physics-students-who-launched-a-skincare-tracking-app/
+    date: Jun 30, 2021
+  - title: Imperial Physics students launch skincare tracking app | Imperial News | Imperial College London
+    url: https://www.imperial.ac.uk/news/223913/imperial-physics-students-launch-skincare-tracking/
+    date: Jun 29, 2021
+launches:
+  - title: 'Clear: Track and Share your Skincare'
+    url: https://www.ycombinator.com/launches/Nuc-clear-track-and-share-your-skincare
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 23550
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/04169b13bb38d8ba7da4e38bb6ab9eafa9c93938.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

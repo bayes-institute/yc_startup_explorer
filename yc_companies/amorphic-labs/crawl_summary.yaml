@@ -1,0 +1,32 @@
+slug: amorphic-labs
+name: Amorphic Labs
+website: https://www.amorphiclabs.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 2
+pages_failed: 0
+images_downloaded: 5
+skipped: null
+error: null
+pages:
+  - url: https://www.amorphiclabs.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 5
+  - url: https://studio.amorphiclabs.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.amorphiclabs.com/images/hero-forest-wide.png
+    file: 01_hero-forest-wide.png
+  - url: https://www.amorphiclabs.com/images/yc-backed-white.png
+    file: 02_yc-backed-white.png
+  - url: https://www.amorphiclabs.com/images/amorphic-logo-full-light.png
+    file: 03_amorphic-logo-full-light.png
+  - url: https://www.amorphiclabs.com/images/amorphic-logo-full.png
+    file: 04_amorphic-logo-full.png
+  - url: https://www.amorphiclabs.com/images/dither-fade.png
+    file: 05_dither-fade.png

@@ -1,0 +1,33 @@
+slug: people-ai
+name: People.ai
+website: https://people.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://people.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+images:
+  - url: https://cdn.prod.website-files.com/69aab19e3344fee750b87224/69aab19e3344fee750b8886f_AMD%20-%20Neutral.svg
+    file: 01_69aab19e3344fee750b8886f_AMD_20-_20N.svg
+  - url: https://cdn.prod.website-files.com/69aab19e3344fee750b87224/69aab19e3344fee750b888d8_OpenAI%20-%20Neutral.svg
+    file: 02_69aab19e3344fee750b888d8_OpenAI_20-_.svg
+  - url: https://cdn.prod.website-files.com/69aab19e3344fee750b87224/69aab19e3344fee750b88872_Red%20Hat%20-%20Base.svg
+    file: 03_69aab19e3344fee750b88872_Red_20Hat_2.svg
+  - url: https://cdn.prod.website-files.com/69aab19e3344fee750b87224/69d8f96ad78569c17ce28f76_Databricks%20-%20Neutral.svg
+    file: 04_69d8f96ad78569c17ce28f76_Databricks_.svg
+  - url: https://cdn.prod.website-files.com/69aab19e3344fee750b87224/69aab19e3344fee750b88917_Zscaler%20-%20Neutral.svg
+    file: 05_69aab19e3344fee750b88917_Zscaler_20-.svg
+  - url: https://cdn.prod.website-files.com/69aab19e3344fee750b87224/69aab19e3344fee750b88931_Elastic%20-%20Neutral.svg
+    file: 06_69aab19e3344fee750b88931_Elastic_20-.svg
+  - url: https://cdn.prod.website-files.com/69aab19e3344fee750b87224/69aab19e3344fee750b888f5_Cyberark%20-%20Neutral.svg
+    file: 07_69aab19e3344fee750b888f5_Cyberark_20.svg
+  - url: https://cdn.prod.website-files.com/69aab19e3344fee750b87224/69d8fd9cfa34b9b1a117cd7e_Cohesity%20Neutral.svg
+    file: 08_69d8fd9cfa34b9b1a117cd7e_Cohesity_20.svg

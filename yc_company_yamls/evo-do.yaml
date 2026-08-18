@@ -1,0 +1,61 @@
+slug: evo-do
+name: Evo.Do
+url: https://www.ycombinator.com/companies/evo-do
+tagline: QA Bots for Games
+description: null
+batch: W19
+batch_name: Winter 2019
+status: Inactive
+year_founded: null
+team_size: 2
+location: Tel Aviv-Yafo, Israel
+city: Tel Aviv-Yafo
+country: IL
+industries:
+  - Artificial Intelligence
+  - Gaming
+market_industries:
+  primary: AI
+  secondary: Media & Entertainment
+  segment:
+    l1: Vertical Intelligence
+    l2: Media & Entertainment
+    l3: Gaming & Sports Industry Tools
+    confidence: 0.88
+    adjacent: Horizontal Work > Software Engineering & IT > Testing, Quality & App Security
+    rationale: Evo.Do builds QA bots specifically for games, which is a game-development studio tool. Game QA has unique requirements (procedural content, non-deterministic AI behavior) that make it more specialized than generic software testing.
+tags: null
+links:
+  website: http://www.evo.do/
+  linkedin: null
+  twitter: null
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/evo-do
+  github: null
+founders:
+  - name: Michael Shalyt
+    role: Founder
+    bio: |-
+      2X co-founder and CEO of deep-tech startups.   
+      Coding since age 6.    
+      Background in cyber security, algorithms+ML, physics, taking technological ideas all the way to a product/feature that's actually useful :)   
+      MSc. in Quantum Computing.   
+
+      Currently leading an academic group using AI and large scale parallel computing for mathematical research at the Technion + designing game systems and economy for a game studio in California.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/michael-shalyt-26858853/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a5edbcc70b1b6a33b9828842b8c63249f2ea2c78.jpg
+  - name: Nataly Bendersky Shalem
+    role: Founder/CTO
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/natalycreates/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/444290a209c7f16af8efdb85ef79267411aa3e3b.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 12013
+  small_logo_url: null
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

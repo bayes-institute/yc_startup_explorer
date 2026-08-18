@@ -1,0 +1,58 @@
+slug: kaipod-learning
+name: KaiPod Learning
+website: http://www.kaipodlearning.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://www.kaipodlearning.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 6
+  - url: https://www.kaipodlearning.com/about/
+    route: /about/
+    file: about.md
+    status: success
+    images_saved: 2
+  - url: https://www.kaipodlearning.com/faq/
+    route: /faq/
+    file: faq.md
+    status: success
+    images_saved: 0
+  - url: https://www.kaipodlearning.com/#
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.kaipodlearning.com/find-a-microschool/
+    route: /find-a-microschool/
+    file: find-a-microschool.md
+    status: success
+    images_saved: 0
+  - url: https://www.kaipodlearning.com/how-do-microschools-work/
+    route: /how-do-microschools-work/
+    file: how-do-microschools-work.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.kaipodlearning.com/wp-content/uploads/2025/08/Thrive-hero-final-small.webp
+    file: 01_Thrive-hero-final-small.webp
+  - url: https://www.kaipodlearning.com/wp-content/uploads/2025/08/KaiPod-Learning-Microschools-small.webp
+    file: 02_KaiPod-Learning-Microschools-small.webp
+  - url: https://www.kaipodlearning.com/wp-content/uploads/2025/05/LP-Hero-Image.webp
+    file: 03_LP-Hero-Image.webp
+  - url: https://www.kaipodlearning.com/wp-content/uploads/2024/06/Thrive-CTA.svg
+    file: 04_Thrive-CTA.svg
+  - url: https://www.kaipodlearning.com/wp-content/uploads/2024/06/04-becomeamicroschoolfounder.svg
+    file: 05_04-becomeamicroschoolfounder.svg
+  - url: https://www.kaipodlearning.com/wp-content/uploads/2024/06/Thrive-newton.svg
+    file: 06_Thrive-newton.svg
+  - url: https://www.kaipodlearning.com/wp-content/uploads/2024/06/AriaandDad2021-09.jpg
+    file: 07_AriaandDad2021-09.jpg
+  - url: https://www.kaipodlearning.com/wp-content/uploads/2024/06/AriaandDad2021-09-1024x683.jpg
+    file: 08_AriaandDad2021-09-1024x683.jpg

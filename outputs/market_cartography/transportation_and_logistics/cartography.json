@@ -1,0 +1,204 @@
+{
+  "industry": "Transportation & Logistics",
+  "slug": "transportation_and_logistics",
+  "company_count": 155,
+  "depth": "L1/L2",
+  "primary_axis": "Buyer type and value-chain stage: who pays, what problem they are hiring the company to solve, and what regulatory or distribution channel they navigate — individual consumers seeking on-demand convenience, online merchants managing fulfillment, enterprise shippers orchestrating freight, fleet and carrier operators, or builders of next-generation transport infrastructure.",
+  "candidate_axes": [
+    {
+      "axis": "Mode of transport",
+      "structure": "Ground / Air / Sea / Space — organized by the physical medium in which goods or people move.",
+      "why_works": "Each mode has distinct regulations, infrastructure requirements, and incumbent operators. A maritime OS (Greywing) and a drone delivery startup (Flirtey) genuinely face different physics and regulators.",
+      "why_fails": "Most software and marketplace companies are mode-agnostic; a freight platform (Flexport) uses air, sea, and ground. Mode is an implementation detail, not a stable market boundary, and it makes multi-modal platforms unfairly hard to classify."
+    },
+    {
+      "axis": "Cargo type — what is being moved",
+      "structure": "People / Physical goods / Information and signals.",
+      "why_works": "Separates passenger transport (ride-hailing, transit) from cargo/freight clearly, which reflects genuinely different regulation, infrastructure, and business model.",
+      "why_fails": "The 'physical goods' bucket contains food delivery apps and international freight forwarders that have almost nothing in common beyond shipping atoms. The axis does not split consumer vs. enterprise, creating a bucket too broad to be useful."
+    },
+    {
+      "axis": "Buyer type and value-chain stage (chosen)",
+      "structure": "Consumer → Merchant/e-tailer → Enterprise shipper → Fleet/carrier operator → Infrastructure builder.",
+      "why_works": "Buyers define pricing power, sales motion, regulatory burden, data moats, and competitive substitutability. A trucking SaaS (Rose Rocket) and a food delivery app (Zepto) do not compete despite both touching physical delivery. This axis naturally generates bounded competitive clusters.",
+      "why_fails": "Emerging-market super-apps (Yassir, Yummy, QUIK) serve consumer, merchant, and driver simultaneously, requiring a best-home placement rule. Fully integrated operators (99minutos) span merchant and consumer simultaneously."
+    },
+    {
+      "axis": "Technology mode — software vs. marketplace vs. physical operations",
+      "structure": "Pure SaaS / Marketplace or network / Asset-lite operator / Asset-heavy operator.",
+      "why_works": "Explains unit economics, capital intensity, moat type, and exit paths. Investors use this lens frequently.",
+      "why_fails": "Nearly all modern logistics startups present as 'tech-enabled' operators, making this a spectrum rather than distinct categories. It is a financial overlay that does not reveal competitive boundaries — a SaaS TMS and an asset-light fulfillment network may serve the same buyer and effectively compete."
+    },
+    {
+      "axis": "Geographic market stage",
+      "structure": "Mature markets (digitizing incumbents) / Emerging markets (building from scratch).",
+      "why_works": "A large share of the corpus — LatAm, Africa, South and Southeast Asia — is building infrastructure that already exists in the US/EU, giving those companies a different competitive and regulatory environment.",
+      "why_fails": "Geography is a go-to-market decision, not a product category. A freight forwarder in Nigeria (SEND) and one in the US (Flexport) compete in the same category even though their market contexts differ enormously. Mixing geography with product type produces a map useful only for regional investment, not strategic analysis."
+    }
+  ],
+  "taxonomy": [
+    {
+      "l1": "Consumer On-Demand Delivery",
+      "definition": "Platforms and operators that deliver food, groceries, packages, or on-demand services directly to individual consumers, where the end consumer is the primary paying customer and the delivery experience is the core product.",
+      "boundary_in": "Food delivery apps, grocery and quick-commerce platforms, dark store operators, on-demand fuel delivery, consumer laundry and moving services, regional super-apps anchored in consumer delivery, peer-to-peer parcel services.",
+      "boundary_out": "Restaurant or merchant software where the restaurant (not the diner) is the buyer; B2B merchant fulfillment platforms; freight brokerages; any service where a business — not an individual — places the order.",
+      "children": [
+        {
+          "l2": "Food & Restaurant Delivery",
+          "definition": "Marketplaces and networks that connect consumers to restaurants and deliver prepared meals, competing primarily on selection, speed, and restaurant relationships.",
+          "companies": ["beU delivery", "BiteSight", "Caviar", "Chowdeck", "Lezzoo", "Racer", "Simmer", "SpoonRocket", "Unfurl", "Yummy", "Zoomer", "Byte"]
+        },
+        {
+          "l2": "Grocery, Quick Commerce & Dark Stores",
+          "definition": "Operators delivering groceries, convenience items, and household essentials in under 60 minutes, often from company-owned or -operated micro-fulfillment facilities.",
+          "companies": ["Breadfast", "Cache", "Calii", "Duffl", "Fancy", "Krave Mart", "QUIK", "Zepto"]
+        },
+        {
+          "l2": "On-Demand Services & Regional Super Apps",
+          "definition": "Platforms anchored in consumer delivery that expand into adjacent on-demand services (laundry, moving, fuel, flowers) or aggregate multiple on-demand verticals into a regional super-app.",
+          "companies": ["BloomThat", "Cleanly", "Envyl", "Feather", "Lugg", "mypetrolpump", "Yassir"]
+        }
+      ]
+    },
+    {
+      "l1": "E-commerce & Merchant Fulfillment",
+      "definition": "Technology and infrastructure that helps online merchants, brands, and retailers warehouse, pick-and-pack, ship, and deliver orders to their customers — with the merchant or retailer as the primary paying buyer.",
+      "boundary_in": "Third-party logistics (3PL) networks, e-commerce fulfillment software, parcel shipping APIs, restaurant and merchant online ordering tools, same-day delivery for retail, delivery orchestration platforms for businesses.",
+      "boundary_out": "Consumer-facing delivery apps (even if they use the same last-mile infrastructure); B2B commercial freight forwarding; general trucking TMS without a merchant focus.",
+      "children": [
+        {
+          "l2": "Fulfillment Networks & 3PL Technology",
+          "definition": "Companies that warehouse merchant inventory and operate or orchestrate the pick-pack-ship process across distributed fulfillment centers, often including last-mile delivery.",
+          "companies": ["99minutos", "clicOH", "Flowspace", "Flextock", "Fresh Factory", "Sirdab", "WareIQ"]
+        },
+        {
+          "l2": "Parcel Shipping, Last-Mile APIs & Delivery Orchestration",
+          "definition": "Software platforms, APIs, and networks that connect merchants to multiple carriers, optimize routing, and manage the post-purchase delivery experience.",
+          "companies": ["Bensen", "Bentocart", "chrt", "Curri", "EasyPost", "First", "Getcho", "Justo", "Nash", "Purple Plate", "Rickshaw", "Rider", "Shipmates", "Sycamore", "TyltGO"]
+        }
+      ]
+    },
+    {
+      "l1": "Commercial Freight & Supply Chain Intelligence",
+      "definition": "B2B platforms and tools that facilitate the movement of commercial cargo over long distances, orchestrate global supply chains, and provide intelligence — visibility, risk, procurement — to enterprise shippers, manufacturers, and distributors.",
+      "boundary_in": "Digital freight forwarders, cargo brokerages, cross-border logistics platforms, supply chain risk and procurement analytics, customs and compliance, agricultural and industrial commodity supply chains, cargo security.",
+      "boundary_out": "Consumer delivery; merchant parcel fulfillment; trucking TMS that focuses on fleet operations rather than shipper-side orchestration.",
+      "children": [
+        {
+          "l2": "Digital Freight Forwarding & Cargo Brokerage",
+          "definition": "Platforms that digitize the end-to-end process of moving commercial cargo — matching shippers to carriers, managing documentation, customs, and financing — displacing traditional freight forwarders and brokers.",
+          "companies": ["BlueCargo", "Flexport", "GoLorry", "Kamion", "Keychain Logistics", "Kobo360", "Nowports", "SEND", "Topship", "Trella", "Trade"]
+        },
+        {
+          "l2": "Supply Chain Visibility, Risk & Procurement Intelligence",
+          "definition": "Software that gives enterprise buyers, manufacturers, and importers visibility into their supply chains — including supplier discovery, risk scoring, compliance verification, inventory intelligence, and procurement optimization.",
+          "companies": ["Alima", "Alpas", "Cheetah", "Cofactr", "DGI Apparel", "Eden Farm", "Enveritas", "Factored Quality", "Indemni", "Kisan Network", "Odeko", "Reelables", "Response", "Shielded", "SourceBeacon", "Unstatiq"]
+        }
+      ]
+    },
+    {
+      "l1": "Fleet & Carrier Operations Technology",
+      "definition": "Software, data platforms, payments, and automation tools that help commercial fleet operators, independent truckers, warehouses, and delivery teams manage their day-to-day operations more efficiently.",
+      "boundary_in": "Transport management systems (TMS), fleet payments and fuel cards, driver compliance and payroll, telematics and GPS data infrastructure, warehouse scheduling and dock management, route optimization for fleet operators, warehouse robotics and inventory automation.",
+      "boundary_out": "Consumer delivery apps; freight brokerage platforms focused on the shipper side; new vehicle hardware development.",
+      "children": [
+        {
+          "l2": "Transport Management, Scheduling & Workforce Software",
+          "definition": "SaaS platforms that help carriers, logistics companies, and warehouse operators manage orders, routes, driver dispatch, compliance, and back-office functions.",
+          "companies": ["BiggerPicture", "Drivingforce", "Freterium", "Manifold", "ODWEN", "Rose Rocket", "Stownest", "Swapbox", "Symple", "Terusama", "Viaopt", "Vooma", "Yoshi Mobility", "Zeo Route Planner"]
+        },
+        {
+          "l2": "Fleet Payments, Telematics & Data Infrastructure",
+          "definition": "Financial services, IoT, and data infrastructure that capture real-time operational data from commercial vehicles and warehouses, enabling payments, compliance, and intelligence for fleet and logistics operators.",
+          "companies": ["AtoB", "Corvus Robotics", "Meter Feeder", "Switchboard", "Terminal", "Trackstar", "Transload"]
+        }
+      ]
+    },
+    {
+      "l1": "Next-Generation Transport Technologies",
+      "definition": "Companies developing or deploying novel vehicle hardware and enabling infrastructure — autonomous systems, drone delivery, electric and alternative propulsion vehicles, and associated software — to replace or augment existing transport modes.",
+      "boundary_in": "Autonomous trucking and delivery robot startups, drone and eVTOL delivery operators, electric cargo ships, electric micro-vehicles, EV charging infrastructure for fleets, HD mapping for autonomous vehicles, hybrid-electric truck conversions.",
+      "boundary_out": "Fleet management software for existing vehicle types; charging infrastructure for consumer EVs without fleet focus; urban mobility apps (which use conventional vehicles).",
+      "children": [
+        {
+          "l2": "Autonomous Ground Vehicles & Delivery Robots",
+          "definition": "Companies building self-driving trucks, ground delivery robots, or the software stack (mapping, perception, planning) required to enable them.",
+          "companies": ["Embark Trucks", "Faction", "Keychain Logistics", "lvl5", "Robby Technologies", "Starsky Robotics"]
+        },
+        {
+          "l2": "Drone & Aerial Delivery",
+          "definition": "Operators and infrastructure providers enabling commercial drone delivery, eVTOL cargo, and autonomous aerial logistics for medical, industrial, or consumer use cases.",
+          "companies": ["Airmada", "Avion", "Flirtey", "Hop Aero", "Pyka", "Talyn Air", "Volansi"]
+        },
+        {
+          "l2": "Electric, Hybrid & Alternative Propulsion Vehicles",
+          "definition": "Hardware companies building or converting commercial vehicles to electric or alternative power, and the EV charging infrastructure that supports commercial fleets.",
+          "companies": ["Boosted", "Curo", "Nimbus", "Open Motors", "Overflux", "REGENT", "Revoy", "Vanhawks", "Voltic"]
+        }
+      ]
+    },
+    {
+      "l1": "Urban Mobility & Passenger Transportation",
+      "definition": "Platforms, networks, and technology for moving people within cities and regions — including ride-hailing, shared transit, micro-mobility, city planning software, and passenger fare technology.",
+      "boundary_in": "Ride-hailing platforms, vanpool and commute services, shared scooter and bike networks, public transit apps and fare payment systems, city transportation planning software, parking management, airport shuttle APIs.",
+      "boundary_out": "Cargo and freight transport; consumer goods delivery (even if using the same last-mile vehicles); autonomous trucks (which carry goods, not people in commercial service).",
+      "children": [
+        {
+          "l2": "Ride-hailing, Commute & Shared Mobility Services",
+          "definition": "Platforms that connect passengers to drivers, vans, or planes for on-demand or scheduled travel, including ride-sharing for cars, vans, small aircraft, and employee commute programs.",
+          "companies": ["Chariot", "Fetch", "Flytenow", "MagicBus", "Paneau", "Pronto", "VanGo"]
+        },
+        {
+          "l2": "Micro-mobility",
+          "definition": "Shared and personal electric scooters, bikes, and lightweight vehicles for short urban trips.",
+          "companies": ["Skip", "Viacycle"]
+        },
+        {
+          "l2": "Transit Technology, City Planning & Parking",
+          "definition": "Software that helps cities design, operate, and improve public transit systems, and apps that help individuals navigate transit networks, pay fares, or manage parking.",
+          "companies": ["Embark", "Meter Feeder", "Remix", "Roverride", "SpotAngels", "Token Transit"]
+        }
+      ]
+    },
+    {
+      "l1": "Specialized Transport Sectors",
+      "definition": "Companies whose primary product is purpose-built for a specific high-complexity transport mode — commercial aviation, ocean maritime, or space logistics — each governed by distinct international regulatory regimes and dominated by specialized operators.",
+      "boundary_in": "Airlines and airline software, ocean shipping and maritime OS platforms, autonomous surface vessels for defense or shipping, space cargo and orbital logistics, airport ground transport APIs.",
+      "boundary_out": "General-purpose freight platforms that happen to use air or sea as one of several modes; passenger ride-hailing using conventional vehicles.",
+      "children": [
+        {
+          "l2": "Aviation & Air Travel Technology",
+          "definition": "Software optimizing airline revenue, capacity, and scheduling, or enabling private aviation marketplaces and airport ground transport connectivity.",
+          "companies": ["Flightcaster", "Shuttle Central", "Volantio"]
+        },
+        {
+          "l2": "Maritime & Ocean Freight Technology",
+          "definition": "Platforms providing operational intelligence, autonomous navigation, or electrification for commercial or defense maritime vessels.",
+          "companies": ["Greywing", "Shone", "Splash Inc.", "Voltic"]
+        },
+        {
+          "l2": "Space & Orbital Logistics",
+          "definition": "Companies developing cargo delivery systems for space, including orbital transfer vehicles, rocket cargo, and space-economy logistics infrastructure.",
+          "companies": ["Hop Aero", "SpaceRyde", "TransAstra Corporation"]
+        }
+      ]
+    }
+  ],
+  "crowded_areas": [
+    "Consumer food and grocery delivery in emerging markets (Africa, LatAm, India, Pakistan): beU delivery, Chowdeck, Zepto, Krave Mart, Calii, Breadfast, Byte — all competing to be the regional DoorDash or Rappi with very similar playbooks",
+    "Digital freight forwarding for Africa and LatAm: SEND, Topship, Kobo360 (Africa), Nowports, Flexport (LatAm) — crowded despite large market, many inactive or acquired",
+    "Autonomous trucking: Embark Trucks, Starsky Robotics, Faction — category flooded circa 2016–2022, most companies now inactive or acquired",
+    "E-commerce fulfillment networks in emerging markets: WareIQ, Flextock, clicOH, Fresh Factory — Amazon FBA competitors targeting markets Amazon does not serve well",
+    "Supply chain visibility and risk analytics: Shielded, Indemni, Reelables, Alpas, Enveritas — overlap in monitoring and intelligence products for enterprise buyers"
+  ],
+  "white_spaces": [
+    "Cold-chain and temperature-controlled logistics: only Fresh Factory and partially 99minutos address cold chain at scale; a significant gap given growing perishables e-commerce globally",
+    "Reverse logistics and returns management: no YC company in this corpus is dedicated to consumer or B2B returns, a structurally large and growing market",
+    "Intermodal freight connectivity: platforms that intelligently bridge truck-rail-sea-air handoffs are absent from the corpus beyond Flexport's broad mandate",
+    "Carbon accounting and decarbonization tooling for logistics: despite growing regulatory pressure (EU CSRD, SEC climate rules), no company here focuses primarily on logistics emissions tracking or carbon credit integration",
+    "Port and terminal operations digitization: container terminal scheduling, berth optimization, and port community systems are entirely absent",
+    "Cross-border e-commerce infrastructure for Southeast Asia and MENA: merchant-facing cross-border parcel management (duties, customs, last-mile) beyond individual country plays",
+    "Driver financial health and embedded insurance: AtoB covers fuel payments, but embedded income protection, health benefits, and micro-credit for gig drivers remain underserved"
+  ],
+  "market_synthesis": "The Transportation & Logistics corpus divides along a clear buyer-type axis into seven competitive clusters, but the distribution is uneven: consumer on-demand delivery (especially in emerging markets) and commercial freight digitization attracted the most capital and company formation, while fleet software and new vehicle technology saw high failure and consolidation rates. A persistent structural theme is geography-first expansion — roughly a third of the corpus is building 'Flexport for Africa,' 'Rappi for Pakistan,' or 'Amazon Fulfillment for India,' a pattern that reflects real infrastructure gaps but also compresses competitive moats once a single regional leader emerges. The most durable white spaces — cold chain, reverse logistics, port digitization, and decarbonization tooling — remain almost entirely unaddressed, suggesting the next wave of logistics innovation will be less about consumer convenience and more about the unglamorous but critical middle layers of global supply chains."
+}

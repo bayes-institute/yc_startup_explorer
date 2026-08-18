@@ -1,0 +1,58 @@
+slug: nori
+name: Nori
+website: https://nori.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://nori.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://nori.ai/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://nori.ai/health-mcp
+    route: /health-mcp
+    file: health-mcp.md
+    status: success
+    images_saved: 0
+  - url: https://nori.ai/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://nori.ai/blog/what-everyone-gets-wrong-about-consumer-health
+    route: /blog/what-everyone-gets-wrong-about-consumer-health
+    file: blog/what-everyone-gets-wrong-about-consumer-health.md
+    status: success
+    images_saved: 0
+  - url: https://status.nori.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://nori.ai/testimonial-jen-rhr.png
+    file: 01_testimonial-jen-rhr.png
+  - url: https://nori.ai/testimonial-steve-labs.png
+    file: 02_testimonial-steve-labs.png
+  - url: https://nori.ai/nori-wordmark-wave.png
+    file: 03_nori-wordmark-wave.png
+  - url: https://nori.ai/health-metrics-screenshot.png
+    file: 04_health-metrics-screenshot.png
+  - url: https://nori.ai/integrations/oura.png?v=2
+    file: 05_oura.png
+  - url: https://nori.ai/integrations/whoop.png?v=2
+    file: 06_whoop.png
+  - url: https://nori.ai/integrations/peloton.png?v=2
+    file: 07_peloton.png
+  - url: https://nori.ai/ads/imessage-mockup.png
+    file: 08_imessage-mockup.png

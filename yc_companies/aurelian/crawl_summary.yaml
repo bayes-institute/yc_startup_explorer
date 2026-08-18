@@ -1,0 +1,52 @@
+slug: aurelian
+name: Aurelian
+website: https://www.aurelian.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 5
+skipped: null
+error: null
+pages:
+  - url: https://www.aurelian.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.aurelian.com/solutions
+    route: /solutions
+    file: solutions.md
+    status: success
+    images_saved: 0
+  - url: https://www.aurelian.com/customers
+    route: /customers
+    file: customers.md
+    status: success
+    images_saved: 0
+  - url: https://www.aurelian.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 4
+  - url: https://www.aurelian.com/demo
+    route: /demo
+    file: demo.md
+    status: success
+    images_saved: 1
+  - url: https://www.aurelian.com/customer-success
+    route: /customer-success
+    file: customer-success.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.aurelian.com/api/media/file/Cate.jpg
+    file: 01_Cate.jpg
+  - url: https://www.aurelian.com/api/media/file/Sandra.jpg
+    file: 02_Sandra.jpg
+  - url: https://www.aurelian.com/api/media/file/Noah.jpg
+    file: 03_Noah.jpg
+  - url: https://www.aurelian.com/api/media/file/Frank.jpg
+    file: 04_Frank.jpg
+  - url: https://www.aurelian.com/api/media/file/aurelian_Logo_white.svg
+    file: 05_aurelian_Logo_white.svg

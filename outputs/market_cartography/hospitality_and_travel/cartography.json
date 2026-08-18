@@ -1,0 +1,134 @@
+{
+  "industry": "Hospitality & Travel",
+  "slug": "hospitality_and_travel",
+  "company_count": 51,
+  "depth": "L1/L2",
+  "primary_axis": "Hospitality domain — whether a company's core market is Travel & Accommodation or Restaurant & Food Service — with value-chain position (software/infrastructure, marketplace/discovery, direct operator, supply chain) as the secondary axis within each domain.",
+  "candidate_axes": [
+    {
+      "axis": "Hospitality domain (Travel vs. Restaurant)",
+      "structure": "Two broad sub-verticals — Travel & Accommodation, and Restaurant & Food Service — each further split by value-chain position.",
+      "why_works": "Companies in each domain face entirely different buyers, distribution channels, competitive sets, and regulatory environments. No company competes meaningfully across both domains. This axis creates non-overlapping clusters and is the strongest predictor of who the real competitors are.",
+      "why_fails": "A small number of companies blur the boundary — corporate retreat planning (Flok) involves both travel bookings and food/catering; Reebee covers retail flyers beyond restaurants. The line between accommodation-adjacent travel and pure hotel tech can also be fuzzy."
+    },
+    {
+      "axis": "Value-chain position (Infrastructure → Marketplace → Operator → Supply Chain)",
+      "structure": "Four layers applicable to both Travel and Restaurant: B2B enabling software, consumer or B2B marketplace/discovery, direct service operator, and supply-side or procurement.",
+      "why_works": "Captures the business model, defensibility, and margin structure of each company. A software-as-a-service restaurant platform and a ghost-kitchen operator both serve restaurants but have radically different economics and buyers.",
+      "why_fails": "Ignores the domain split entirely — a restaurant POS company and a hotel management platform are both 'software for operators' yet share zero competitive overlap, talent pools, or sales channels."
+    },
+    {
+      "axis": "Buyer type (B2B vs. B2C)",
+      "structure": "Business-facing (corporate travel management, restaurant software, catering programs) versus consumer-facing (booking sites, discovery apps, food delivery).",
+      "why_works": "Cleanly separates sales-motion and distribution, captures enterprise vs. consumer retention dynamics, and explains pricing and margin differences.",
+      "why_fails": "Too coarse for competitive mapping — corporate travel managers and restaurant operators are both B2B but share no competitive overlap; consumer travel booking and consumer food discovery similarly share no buyers or channels."
+    },
+    {
+      "axis": "Geographic market maturity (Developed vs. Emerging market)",
+      "structure": "US/Europe/global incumbents versus Africa/SE Asia/India-focused players building from the ground up.",
+      "why_works": "A meaningful cluster of restaurant and delivery operators (Chow Central, FoodCourt, MadEats, Pop Meals, Nino Foods, Vendease, Zingbus, Triply) compete in markets where base infrastructure is still being built, not just disrupted.",
+      "why_fails": "Geography is a market characteristic, not a structural boundary. The same product categories appear in both contexts; geography would belong as an annotation on companies rather than as the primary organizing axis."
+    },
+    {
+      "axis": "Workflow stage (Discovery → Booking/Ordering → Operations → Analytics)",
+      "structure": "Four workflow phases capturing where in the customer or operator journey value is created.",
+      "why_works": "Captures value-creation locus and integration opportunity — adjacent workflow stages often integrate or compete, making this useful for platform analysis.",
+      "why_fails": "The same workflow stage spans unrelated domains — restaurant analytics and travel analytics are not substitutes. Broad operators (ghost kitchens, travel agencies) span multiple stages simultaneously, obscuring their primary market position."
+    }
+  ],
+  "taxonomy": [
+    {
+      "l1": "Travel & Accommodation",
+      "definition": "Companies whose core product or service enables people to plan, discover, book, manage, or experience travel — including flights, accommodation, ground transport, and in-trip services.",
+      "boundary_in": "Consumer and B2B travel booking and search platforms; corporate travel management and expense optimization; short-term rental and hotel operations software; airports and in-trip service providers; travel data and booking APIs; surface and air transport operators.",
+      "boundary_out": "Restaurant operations software; food delivery; corporate catering. Accommodation operators that are primarily hospitality brands (hotels, Airbnb) rather than tech platforms are excluded unless they provide software to other operators.",
+      "children": [
+        {
+          "l2": "Travel Discovery & Booking",
+          "definition": "Consumer-facing and prosumer platforms for searching, discovering, comparing, and booking flights, hotels, vacation rentals, experiences, and ground transport — including niche category specialists.",
+          "boundary_in": "Flight and hotel aggregators; vacation rental marketplaces; travel guide and recommendation apps; niche booking tools (luxury suites, golf tee times, experiences); leisure travel search and metasearch.",
+          "boundary_out": "Corporate travel management (B2B travel booking with policy enforcement belongs in Corporate & Group Travel Management); accommodation property management software (belongs in Accommodation & Rental Platforms); in-trip concierge (belongs in Travel Infrastructure & In-Trip Services).",
+          "companies": ["hipmunk", "tab", "vaya", "tomoguides", "getgoing", "suiteness", "vaycayhero", "adventurous-co", "tee-time-tommy"]
+        },
+        {
+          "l2": "Corporate & Group Travel Management",
+          "definition": "B2B platforms that manage employee business travel, group bookings, events, retreats, and travel cost optimization — including policy enforcement, incentive management, and concierge-assisted planning.",
+          "boundary_in": "Corporate travel management companies (TMCs); group and study-abroad travel management; employee incentive and budget-setting tools for travel; company retreat and off-site planning platforms; group hotel room-block booking.",
+          "boundary_out": "Consumer booking tools without corporate policy controls; accommodation property management (belongs in Accommodation & Rental Platforms); airport fast-track services (belongs in Travel Infrastructure & In-Trip Services).",
+          "companies": ["flightfox", "nextravel", "rocketrip", "flok", "roomblocker"]
+        },
+        {
+          "l2": "Accommodation & Rental Platforms",
+          "definition": "Software platforms and marketplaces that help short-term rental operators, vacation rental managers, and hoteliers manage inventory, listings, guest communications, pricing, and distribution across online travel agencies.",
+          "boundary_in": "Property management systems (PMS) for vacation rentals and hotels; multi-channel listing management software; automated guest communication and operations tools; co-ownership and property management models where technology is the core product.",
+          "boundary_out": "Consumer-facing rental marketplace discovery (belongs in Travel Discovery & Booking unless the marketplace is operated by the software provider for its own operators); restaurant and F&B management software.",
+          "companies": ["guesty", "myvr", "stayflexi", "pursuit-2"]
+        },
+        {
+          "l2": "Travel Infrastructure & In-Trip Services",
+          "definition": "B2B APIs and data infrastructure that power third-party travel products, plus services and physical products consumed during the journey itself — airport facilitation, ground transport, and travel accessories.",
+          "boundary_in": "Travel booking and content APIs sold to other businesses; operating-system-level platforms for travel agency operations; airport fast-track, customs, and concierge services; intercity ground transport operators and aggregators; connected travel hardware (smart luggage).",
+          "boundary_out": "Consumer-facing booking interfaces (belongs in Travel Discovery & Booking); corporate travel management applications built on top of infrastructure APIs (belongs in Corporate & Group Travel Management).",
+          "companies": ["duffel", "triply", "bluesmart", "zingbus", "solve"]
+        }
+      ]
+    },
+    {
+      "l1": "Restaurant & Food Service",
+      "definition": "Companies whose core product or service enables the creation, operation, discovery, distribution, or supply of restaurant meals and food — spanning both B2B software/infrastructure for operators and direct consumer or workplace food delivery.",
+      "boundary_in": "Restaurant operations and POS software; delivery-only and cloud kitchen restaurant brands; corporate and office catering services; consumer restaurant discovery and review platforms; restaurant supply chain and procurement marketplaces; direct-to-consumer food/beverage products adjacent to the food service channel.",
+      "boundary_out": "Travel booking and accommodation; hotel operations software (unless also covering F&B specifically). Pure grocery retail or CPG companies with no foodservice connection are excluded.",
+      "children": [
+        {
+          "l2": "Restaurant Operations Software",
+          "definition": "B2B software, data, and API products that help restaurant operators start, run, staff, analyze, and grow their businesses — spanning ordering and automation, workforce management, analytics, marketing, and API integration.",
+          "boundary_in": "Full-stack restaurant operating systems; in-venue ordering and table-management tech; restaurant workforce and hiring software; restaurant analytics, data intelligence, and marketing platforms; API and middleware connecting restaurant tech stacks; customer-feedback and loyalty tools for restaurants.",
+          "boundary_out": "Companies that operate restaurants directly (belongs in Food Delivery Operators & Ghost Kitchens); corporate catering platforms (belongs in Corporate & Office Food); restaurant discovery apps for consumers (belongs in Restaurant Discovery & Consumer Platforms); supply procurement (belongs in Food Supply Chain & Consumer Products).",
+          "companies": ["atlas", "butter-systems", "presto", "ourmenu", "higherme", "frogmetrics", "instantq", "spice-data", "voosh", "zerostorefront", "mipos-dev"]
+        },
+        {
+          "l2": "Food Delivery Operators & Ghost Kitchens",
+          "definition": "Companies that directly own and operate delivery-native food brands, cloud kitchens, or asset-light franchise models — where technology enables operational efficiency but the company is itself the restaurant operator.",
+          "boundary_in": "Delivery-only (dark kitchen / ghost kitchen) restaurant brands; QSR chains using cloud kitchen formats; asset-light café or food franchise operators; virtual restaurant groups operating multiple brands from shared production facilities.",
+          "boundary_out": "Platforms that provide software or marketplaces to other restaurant operators (belongs in Restaurant Operations Software); corporate catering managed programs (belongs in Corporate & Office Food); consumer discovery apps that do not operate kitchens (belongs in Restaurant Discovery).",
+          "companies": ["chow-central-inc", "foodcourt", "hideout", "madeats", "nino-foods", "pop-meals", "wheelys-cafe"]
+        },
+        {
+          "l2": "Corporate & Office Food",
+          "definition": "B2B platforms and managed service providers that design, source, and deliver curated food programs for workplace environments — including corporate catering, office pantry stocking, and cafeteria management.",
+          "boundary_in": "Corporate catering ordering platforms connecting businesses to local restaurants; managed office food and cafeteria programs; office pantry and self-checkout food markets; employer-sponsored meal programs and benefits.",
+          "boundary_out": "Consumer food delivery apps without a corporate program layer; restaurant software (belongs in Restaurant Operations Software); ghost kitchen operators (belongs in Food Delivery Operators & Ghost Kitchens).",
+          "companies": ["goodybag", "yumbin", "zerocater", "zesty"]
+        },
+        {
+          "l2": "Restaurant Discovery & Consumer Platforms",
+          "definition": "Consumer-facing apps and platforms for discovering, reviewing, and locating restaurants and food deals — including review aggregators, map-based finders, and deal/flyer distribution platforms.",
+          "boundary_in": "Restaurant review and discovery mobile apps; local food deal and flyer distribution platforms; geo-aware restaurant recommendation services.",
+          "boundary_out": "Full food delivery and ordering platforms (those belong in Restaurant Operations Software if they serve operators, or Food Delivery if the company operates the kitchen); restaurant management software; corporate food programs.",
+          "companies": ["graffitigeo", "yumdots", "reebee"]
+        },
+        {
+          "l2": "Food Supply Chain & Consumer Food Products",
+          "definition": "B2B procurement marketplaces connecting restaurants to farms and manufacturers, plus direct-to-consumer food and beverage products that intersect with the food service channel.",
+          "boundary_in": "Restaurant-to-farm and restaurant-to-manufacturer procurement platforms; restaurant supply aggregators; direct-to-consumer meal kit or food product companies with a tech-enabled delivery or hardware component.",
+          "boundary_out": "Restaurant operations software for managing existing supply (belongs in Restaurant Operations Software); pure CPG brands without a foodservice or tech angle.",
+          "companies": ["vendease", "sudden-coffee", "tovala"]
+        }
+      ]
+    }
+  ],
+  "crowded_areas": [
+    "Restaurant Operations Software (11 companies) — the densest segment, spanning full-stack OS, ordering automation, analytics/data intelligence, HR, and API integration; meaningful intra-segment competition on analytics and ordering verticals",
+    "Travel Discovery & Booking (9 companies) — multiple overlapping consumer booking and discovery products, especially leisure and vacation rental search",
+    "Food Delivery Operators & Ghost Kitchens in Emerging Markets — 5 of 7 companies target Africa, SE Asia, or India, creating a dense cluster competing for the same geographic white space"
+  ],
+  "white_spaces": [
+    "Hotel revenue management and dynamic pricing technology — no YC company addresses RevPAR optimization or demand-based pricing for hoteliers",
+    "Travel insurance, financial protection, and embedded travel finance — no coverage despite strong distribution opportunity through booking platforms",
+    "Sustainable travel and carbon-conscious trip planning — eco-tourism, carbon offsetting, and responsible travel booking are entirely absent",
+    "Restaurant loyalty, CRM, and direct-to-consumer relationship management — only partial coverage through analytics tools; no dedicated loyalty or first-party data platform",
+    "Healthcare and medical travel — medical tourism, insurance-linked travel, and visa facilitation are unrepresented",
+    "Last-mile restaurant logistics and delivery infrastructure — companies here either build software for operators or operate kitchens, but none build the delivery-side logistics layer"
+  ],
+  "market_synthesis": "This corpus divides cleanly into two non-competing sub-markets — Travel & Accommodation and Restaurant & Food Service — making hospitality domain the decisive primary axis; companies across the two sides share no buyers, distribution channels, or competitive dynamics. Within Travel, the most mature cluster is consumer booking and discovery (crowded by 2010s-era metasearch), while the most defensible recent entrants are accommodation management platforms (Guesty, Stayflexi) that accumulate network effects through multi-channel inventory. Within Restaurant & Food Service, the corpus is pulled in two opposite directions: one toward software abstraction (data, APIs, automation powering existing operators) and the other toward full-stack vertical integration (ghost kitchens, cloud kitchens, delivery-native brands that bypass the software stack by owning everything). The clearest strategic tension in the corpus is between restaurant software companies trying to make traditional operators more efficient and ghost-kitchen operators who simply replace them."
+}

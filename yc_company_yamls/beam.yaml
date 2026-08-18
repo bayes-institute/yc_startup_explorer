@@ -1,0 +1,63 @@
+slug: beam
+name: Beam
+url: https://www.ycombinator.com/companies/beam
+tagline: AI-Native Cloud Platform
+description: Beam is cloud platform for AI inference, sandboxes, and agents.
+batch: W22
+batch_name: Winter 2022
+status: Active
+year_founded: 2021
+team_size: 5
+location: New York City, NY
+city: New York City
+country: US
+industries:
+  - Artificial Intelligence
+  - Developer Tools
+  - Open Source
+  - Cloud Computing
+market_industries:
+  primary: AI
+  secondary: null
+  segment:
+    l1: Enabling AI
+    l2: Compute & Silicon
+    l3: Cloud, GPU & Distributed Compute
+    confidence: 0.78
+    adjacent: Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration
+    rationale: Beam is a cloud platform providing AI inference, sandboxes, and agent workloads, serving as scalable compute infrastructure for AI developers. The emphasis on inference and disposable sandboxes positions it primarily as compute infrastructure, though agent-native features create overlap with orchestration.
+tags: null
+links:
+  website: https://beam.cloud
+  linkedin: https://www.linkedin.com/company/slai-labs
+  twitter: https://twitter.com/beam_cloud
+  facebook: null
+  crunchbase: null
+  github: https://github.com/beam-cloud/beta9
+founders:
+  - name: Eli Mernit
+    role: Founder
+    bio: 'Co-Founder of Beam. Former competitive cyclist and hackathon winner. '
+    twitter: https://x.com/elimernit
+    linkedin: https://linkedin.com/in/mernit
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6459889a48e1142153c6ec2db6ccf5a91e1c6b72.jpg
+  - name: Luke Lombardi
+    role: Founder
+    bio: Hardware/Software Engineer - like robotics and ML. Also an experienced prep cook.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/luke-lombardi-2165968b/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/42789eb07f7dd98db612cc43055f2e6da48308b3.jpg
+news:
+  - title: Slai makes intelligent choices around machine learning setups for developers – TechCrunch
+    url: https://techcrunch.com/2022/05/10/slai-seed-round/
+    date: May 10, 2022
+launches:
+  - title: Beam - Open Source Modal Alternative
+    url: https://www.ycombinator.com/launches/OuS-beam-open-source-modal-alternative
+    date: null
+job_postings_count: 4
+meta:
+  company_id: 25575
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/cf7324872fe6b37d7579334928f7018d2099483b.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

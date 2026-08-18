@@ -1,0 +1,58 @@
+slug: sytex
+name: Sytex
+website: https://www.sytex.io
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.sytex.io
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://sytex.io/#sx-usecases
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://sytex.io/post/telecom-rollout-automation-case
+    route: /post/telecom-rollout-automation-case
+    file: post/telecom-rollout-automation-case.md
+    status: success
+    images_saved: 0
+  - url: https://sytex.io/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://sytex.io/post/how-cursor-speeds-up-development-at-sytex
+    route: /post/how-cursor-speeds-up-development-at-sytex
+    file: post/how-cursor-speeds-up-development-at-sytex.md
+    status: success
+    images_saved: 0
+  - url: https://auth.sytex.io/en/
+    route: /en/
+    file: en.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://sytex.io/assets/usecases/audit.webp
+    file: 01_audit.webp
+  - url: https://sytex.io/assets/bundle/cf343b340f1dd7d0.webp
+    file: 02_cf343b340f1dd7d0.webp
+  - url: https://sytex.io/assets/bundle/4f01ac21d6a6d03c.webp
+    file: 03_4f01ac21d6a6d03c.webp
+  - url: https://sytex.io/assets/bundle/4f01ac21d6a6d03c.webp
+    file: 04_4f01ac21d6a6d03c.webp
+  - url: https://sytex.io/assets/bundle/0cf9401c9d199fb7.webp
+    file: 05_0cf9401c9d199fb7.webp
+  - url: https://sytex.io/assets/bundle/0cf9401c9d199fb7.webp
+    file: 06_0cf9401c9d199fb7.webp
+  - url: https://sytex.io/assets/bundle/ee69d2bf0a5f29da.webp
+    file: 07_ee69d2bf0a5f29da.webp
+  - url: https://sytex.io/assets/bundle/d34e078e9ad9057c.webp
+    file: 08_d34e078e9ad9057c.webp

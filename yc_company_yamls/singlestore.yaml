@@ -1,0 +1,66 @@
+slug: singlestore
+name: SingleStore
+url: https://www.ycombinator.com/companies/singlestore
+tagline: The cloud-native, operational database built for speed and scale.
+description: "MemSQL is The No-Limits DatabaseTM, powering modern applications and analytical systems with a cloud-native, massively scalable architecture for maximum ingest and query performance at the highest concurrency. MemSQL envisions a world where every business can make decisions in real-time and every experience is optimized through data. Global enterprises use the MemSQL distributed database to easily ingest, process, analyze, and act on data in order to thrive in today’s insight-driven economy. MemSQL is optimized to run on any public cloud or on-premises with commodity hardware. Visit www.memsql.com or follow us @memsql.\r\n\r\nHeadquartered in San Francisco, CA with offices in Seattle, WA and Portland OR, MemSQL has raised over $100M from top investors including GV, Accel Partners, and Khosla Ventures, among others. MemSQL is trusted by customers including Uber, Akamai, Dell EMC, Samsung, Comcast, Kellogg, and more.\r\n\r\nIf you want to work at a company that celebrates diversity, innovation, leadership, and creativity every day, check out our openings at https://www.memsql.com/careers/."
+batch: W11
+batch_name: Winter 2011
+status: Active
+year_founded: null
+team_size: 150
+location: San Francisco
+city: San Francisco
+country: US
+industries: null
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: Databases, Storage & Data Engineering Infrastructure
+    confidence: 0.95
+    rationale: SingleStore (formerly MemSQL) is a cloud-native operational database built for high ingest and query performance, bought by backend and data engineers to power modern applications and analytical systems. This is a canonical database infrastructure product.
+tags: null
+links:
+  website: https://www.singlestore.com
+  linkedin: null
+  twitter: https://twitter.com/memsql
+  facebook: https://www.facebook.com/memsql
+  crunchbase: https://www.crunchbase.com/organization/memsql
+  github: https://github.com/memsql
+founders:
+  - name: Eric Frenkiel
+    role: Founder/CEO
+    bio: null
+    twitter: null
+    linkedin: https://linkedin.com/in/ericfrenkiel
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/378c3507f870a2375b340b8bf15a15e31e090d2b.jpg
+  - name: Nikita Shamgunov
+    role: Founder/CTO
+    bio: |-
+      Partner at KV and Chairman at Singlestore. I founded Singlestore as CTO and took over as CEO in 2017. In this capacity I scaled the company from ~9 to ~40M ARR.  Singlestore is a YC11 company that's on the trajectory to go public in 2023. Previously was a senior engineer at Facebook on the infrastructure team and Microsoft on the SQL Server.
+
+      I'm interested in data, analytics, developer tools, AI, and blockchain technology. I have built an enterprise company, but investing much broader
+    twitter: https://twitter.com/nikitashamgunov
+    linkedin: https://www.linkedin.com/in/nikitashamgunov/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a481d7d2512e164f73f560078a6fe590aad3f0cc.jpg
+news:
+  - title: SingleStore details its latest integration with IBM to deliver faster AI analytics, simplify data - SiliconANGLE
+    url: https://siliconangle.com/2023/01/12/singlestore-teams-with-ibm-to-deliver-faster-ai-analytics-simplify-data-reinvent/
+    date: Jan 12, 2023
+  - title: SingleStore claims 100x speed boost for JSON queries – Blocks and Files
+    url: https://blocksandfiles.com/2022/12/15/json-queries-singlestore/
+    date: Dec 14, 2022
+  - title: SingleStore raises $30M more to bring its database tech to new customers • TechCrunch
+    url: https://techcrunch.com/2022/10/04/singlestore-raises-30m-more-to-brings-its-database-tech-to-new-customers/
+    date: Oct 04, 2022
+  - title: SingleStore raises additional cash to grow database business
+    url: https://techcrunch.com/2022/07/12/singlestore-raises-additional-40m-to-grow-its-database-business/
+    date: Jul 12, 2022
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 134
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/4c72efc7873353258c9e7e598b2787bb4764a7b6.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

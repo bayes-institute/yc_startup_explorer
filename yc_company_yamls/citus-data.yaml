@@ -1,0 +1,50 @@
+slug: citus-data
+name: Citus Data
+url: https://www.ycombinator.com/companies/citus-data
+tagline: Real-time. Big data. PostgreSQL
+description: "The amount of time businesses spend on their databases is altogether too much time. Citus is fixing this problem.\r\n\r\nCitus is worry-free Postgres. Built to scale out, Citus is an extension to Postgres that is available as open source, as enterprise software that can be run on-prem or on any cloud, and as a fully-managed database as a service. Whether you have a multi-tenant application that needs to scale out, or you need performance for your real-time analytics customers, with Citus, you can focus on your app—not your database.\r\n\r\nFounded in 2011, Citus Data is venture backed by Khosla Ventures and Data Collective. Citus is a Y Combinator alumnus and has offices in San Francisco’s SoMa district and Istanbul, Turkey.  \r\n\r\nAt Citus, we make it simple to scale out Postgres. \r\n\r\nCitus Data online: www.citusdata.com\r\nDocumentation: docs.citusdata.com\r\nGitHub: github.com/citusdata/citus"
+batch: S11
+batch_name: Summer 2011
+status: Acquired
+year_founded: null
+team_size: 45
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Open Source
+  - Big Data
+  - Databases
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: Databases, Storage & Data Engineering Infrastructure
+    confidence: 0.95
+    rationale: Citus Data provides a distributed PostgreSQL extension and managed database service for scaling multi-tenant applications and real-time analytics. This is a canonical database infrastructure product.
+tags: null
+links:
+  website: http://citusdata.com
+  linkedin: https://www.linkedin.com/company/5356039/
+  twitter: https://twitter.com/citusdata
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/citus-data
+  github: null
+founders:
+  - name: Sumedh Pathak
+    role: Founder/Engineer
+    bio: |-
+      Founder at Citus Data, Acquired by Microsoft.
+      https://blogs.microsoft.com/blog/2019/01/24/microsoft-acquires-citus-data-re-affirming-its-commitment-to-open-source-and-accelerating-azure-postgresql-performance-and-scale/
+    twitter: null
+    linkedin: null
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/98785e6cd9e8b6525b29457fe1f3333d63c20532.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 89
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/202e7e02db190c7ab3eef78d63f9fe5d31e43275.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

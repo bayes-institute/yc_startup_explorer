@@ -1,0 +1,66 @@
+slug: cognition-ip
+name: Cognition IP
+website: https://www.cognitionip.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.cognitionip.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.cognitionip.com/faq/
+    route: /faq/
+    file: faq.md
+    status: success
+    images_saved: 0
+  - url: https://www.cognitionip.com/story/
+    route: /story/
+    file: story.md
+    status: success
+    images_saved: 0
+  - url: https://www.cognitionip.com/case-studies
+    route: /case-studies
+    file: case-studies.md
+    status: success
+    images_saved: 0
+  - url: https://www.cognitionip.com/case-study/synvivia/
+    route: /case-study/synvivia/
+    file: case-study/synvivia.md
+    status: success
+    images_saved: 0
+  - url: https://www.cognitionip.com/case-study/rejuvenation-technologies/
+    route: /case-study/rejuvenation-technologies/
+    file: case-study/rejuvenation-technologies.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://cdn.shortpixel.ai/spai/q_lossy+ret_img+to_auto/www.cognitionip.com/wp-content/uploads/2023/10/schedule2.png
+    file: 01_schedule2.png
+  - url: >-
+      https://cdn.shortpixel.ai/spai/q_lossy+ret_img+to_auto/www.cognitionip.com/wp-content/uploads/2023/09/Rafael-Bustamante.jpg
+    file: 02_Rafael-Bustamante.jpg
+  - url: >-
+      https://cdn.shortpixel.ai/spai/q_lossy+ret_img+to_auto/www.cognitionip.com/wp-content/uploads/2023/09/Ed-Steakley.jpeg
+    file: 03_Ed-Steakley.jpeg
+  - url: >-
+      https://cdn.shortpixel.ai/spai/q_lossy+ret_img+to_auto/www.cognitionip.com/wp-content/uploads/2023/09/Saleh-Kaihani.jpeg
+    file: 04_Saleh-Kaihani.jpeg
+  - url: >-
+      https://cdn.shortpixel.ai/spai/q_lossy+ret_img+to_auto/www.cognitionip.com/wp-content/uploads/2023/09/Nashaat-T.-Nashed.jpg
+    file: 05_Nashaat-T_-Nashed.jpg
+  - url: >-
+      https://cdn.shortpixel.ai/spai/q_lossy+ret_img+to_auto/www.cognitionip.com/wp-content/uploads/2023/09/Justin-White.jpg
+    file: 06_Justin-White.jpg
+  - url: >-
+      https://cdn.shortpixel.ai/spai/q_lossy+ret_img+to_auto/www.cognitionip.com/wp-content/uploads/2023/09/Ellie-Krumpholz.jpeg
+    file: 07_Ellie-Krumpholz.jpeg
+  - url: >-
+      https://cdn.shortpixel.ai/spai/q_lossy+ret_img+to_auto/www.cognitionip.com/wp-content/uploads/2023/09/Andrew-Tjang.jpeg
+    file: 08_Andrew-Tjang.jpeg

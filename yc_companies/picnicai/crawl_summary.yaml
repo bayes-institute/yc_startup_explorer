@@ -1,0 +1,59 @@
+slug: picnicai
+name: PicnicAI
+website: https://picnic.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://picnic.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 2
+  - url: https://picnic.ai/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 4
+  - url: https://picnic.ai/vision
+    route: /vision
+    file: vision.md
+    status: success
+    images_saved: 0
+  - url: https://picnic.ai/news
+    route: /news
+    file: news.md
+    status: success
+    images_saved: 2
+  - url: https://picnic.ai/news-and-insights/why-im-leading-picnicai
+    route: /news-and-insights/why-im-leading-picnicai
+    file: news-and-insights/why-im-leading-picnicai.md
+    status: success
+    images_saved: 0
+  - url: https://picnic.ai/news-and-insights/stuart-altman-joins-picnichealth-as-chief-product-officer
+    route: /news-and-insights/stuart-altman-joins-picnichealth-as-chief-product-officer
+    file: news-and-insights/stuart-altman-joins-picnichealth-as-chief-product-officer.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/69c17705110930c64b89a64e/69cf123272642088f322d618_picnicai-logo.svg
+    file: 01_69cf123272642088f322d618_picnicai-lo.svg
+  - url: https://cdn.prod.website-files.com/69c17705110930c64b89a64e/69cf1232dca142bb053f52ff_picnicai-logo-light.svg
+    file: 02_69cf1232dca142bb053f52ff_picnicai-lo.svg
+  - url: https://cdn.prod.website-files.com/69c17705110930c64b89a64e/69c96802435d07eedd1e6b1a_BCapitalGroup.Bold_%201.svg
+    file: 03_69c96802435d07eedd1e6b1a_BCapitalGro.svg
+  - url: https://cdn.prod.website-files.com/69c17705110930c64b89a64e/69c96802435d07eedd1e6b1b_Amplify.svg
+    file: 04_69c96802435d07eedd1e6b1b_Amplify.svg
+  - url: https://cdn.prod.website-files.com/69c17705110930c64b89a64e/69c96802435d07eedd1e6b19_Y%20Combinator.svg
+    file: 05_69c96802435d07eedd1e6b19_Y_20Combina.svg
+  - url: https://cdn.prod.website-files.com/69c17705110930c64b89a64e/69c96802435d07eedd1e6b18_Felicis.svg
+    file: 06_69c96802435d07eedd1e6b18_Felicis.svg
+  - url: >-
+      https://cdn.prod.website-files.com/69c9697d0d7e68dff97a1c65/69e2874f83f0d69ead5a4851_687575462feca71b42f44611_PR_thumbnail.webp
+    file: 07_69e2874f83f0d69ead5a4851_687575462fe.webp
+  - url: https://cdn.prod.website-files.com/69c9697d0d7e68dff97a1c65/6a1f357799bf53e0a512b53a_Dan-pr-ai.webp
+    file: 08_6a1f357799bf53e0a512b53a_Dan-pr-ai.webp

@@ -1,0 +1,58 @@
+slug: alkera-ai
+name: Alkera AI
+website: https://alkera.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://alkera.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.alkera.ai/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.alkera.ai/security
+    route: /security
+    file: security.md
+    status: success
+    images_saved: 0
+  - url: https://www.alkera.ai/integrations
+    route: /integrations
+    file: integrations.md
+    status: success
+    images_saved: 0
+  - url: https://www.alkera.ai/#top
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://docs.alkera.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.alkera.ai/assets/investors/pareto_light-mode.jpg
+    file: 01_pareto_light-mode.jpg
+  - url: https://www.alkera.ai/assets/data/snowflake/snowflake-mark.svg
+    file: 02_snowflake-mark.svg
+  - url: https://www.alkera.ai/assets/data/snowflake/snowflake-mark.svg
+    file: 03_snowflake-mark.svg
+  - url: https://www.alkera.ai/assets/data/snowflake/snowflake-mark.svg
+    file: 04_snowflake-mark.svg
+  - url: https://www.alkera.ai/assets/data/snowflake/snowflake-mark.svg
+    file: 05_snowflake-mark.svg
+  - url: https://www.alkera.ai/assets/data/mysql/mysql-mark.svg
+    file: 06_mysql-mark.svg
+  - url: https://www.alkera.ai/assets/data/mysql/mysql-mark.svg
+    file: 07_mysql-mark.svg
+  - url: https://www.alkera.ai/assets/data/mysql/mysql-mark.svg
+    file: 08_mysql-mark.svg

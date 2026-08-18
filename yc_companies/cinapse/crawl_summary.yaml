@@ -1,0 +1,70 @@
+slug: cinapse
+name: Cinapse
+website: https://cinapse.io
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 7
+pages_failed: 0
+images_downloaded: 8
+error: null
+pages:
+  - url: https://cinapse.io
+    route: /
+    file: index.md
+    status: success
+    images: 8
+  - url: https://www.cinapse.io/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images: 0
+  - url: https://www.cinapse.io/pricing-faq#billing
+    route: /pricing-faq
+    file: pricing-faq.md
+    status: success
+    images: 0
+  - url: https://www.cinapse.io/about
+    route: /about
+    file: about.md
+    status: success
+    images: 0
+  - url: https://www.cinapse.io/book-demo
+    route: /book-demo
+    file: book-demo.md
+    status: success
+    images: 0
+  - url: https://www.cinapse.io/resources?1_category_equal=Case+study
+    route: /resources
+    file: resources.md
+    status: success
+    images: 0
+  - url: https://www.cinapse.io/resources/cinapse-case-study-hbos-euphoria-season-3
+    route: /resources/cinapse-case-study-hbos-euphoria-season-3
+    file: resources/cinapse-case-study-hbos-euphoria-season-3.md
+    status: success
+    images: 0
+images:
+  - url: https://cdn.prod.website-files.com/683460a42eed8e76f173ad99/68459c8620955d87bf839b3d_ic-menu.svg
+    file: 01_68459c8620955d87bf839b3d_ic-menu.svg
+    alt: ''
+  - url: https://cdn.prod.website-files.com/683460a42eed8e76f173ad99/68349371a95ee6cbed51e731_studio-logo-netflix.svg
+    file: 02_68349371a95ee6cbed51e731_studio-logo-net.svg
+    alt: ''
+  - url: https://cdn.prod.website-files.com/683460a42eed8e76f173ad99/6834937190a3b59937850f0f_studio-logo-disney.svg
+    file: 03_6834937190a3b59937850f0f_studio-logo-dis.svg
+    alt: ''
+  - url: https://cdn.prod.website-files.com/683460a42eed8e76f173ad99/683493714dacc1e40eb54cda_studio-logo-prime.svg
+    file: 04_683493714dacc1e40eb54cda_studio-logo-pri.svg
+    alt: ''
+  - url: https://cdn.prod.website-files.com/683460a42eed8e76f173ad99/683493729d68b7454569e6e4_studio-logo-apple.svg
+    file: 05_683493729d68b7454569e6e4_studio-logo-app.svg
+    alt: ''
+  - url: https://cdn.prod.website-files.com/683460a42eed8e76f173ad99/684fe0efee51d7164006cf7b_studio-logo-nbcu.svg
+    file: 06_684fe0efee51d7164006cf7b_studio-logo-nbc.svg
+    alt: ''
+  - url: https://cdn.prod.website-files.com/683460a42eed8e76f173ad99/684fe0efc0570d5508aa6201_studio-logo-paramount.svg
+    file: 07_684fe0efc0570d5508aa6201_studio-logo-par.svg
+    alt: ''
+  - url: https://cdn.prod.website-files.com/683460a42eed8e76f173ad99/684fe0ef18a2bad735f68b56_studio-logo-wbd.svg
+    file: 08_684fe0ef18a2bad735f68b56_studio-logo-wbd.svg
+    alt: ''

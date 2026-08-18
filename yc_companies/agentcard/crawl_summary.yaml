@@ -1,0 +1,58 @@
+slug: agentcard
+name: Agentcard
+website: https://agentcard.sh
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://agentcard.sh
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.agentcard.sh/#how
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://docs.agentcard.sh/companies/mcp/overview
+    route: /companies/mcp/overview
+    file: companies/mcp/overview.md
+    status: success
+    images_saved: 0
+  - url: https://www.agentcard.sh/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://docs.agentcard.sh/personal/mcp/overview
+    route: /personal/mcp/overview
+    file: personal/mcp/overview.md
+    status: success
+    images_saved: 0
+  - url: https://docs.agentcard.sh/companies/guides/connect-for-platforms
+    route: /companies/guides/connect-for-platforms
+    file: companies/guides/connect-for-platforms.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.agentcard.sh/assets/iphone-frame.png
+    file: 01_iphone-frame.png
+  - url: https://www.agentcard.sh/assets/hero-holdout-cut.png
+    file: 02_hero-holdout-cut.png
+  - url: https://www.agentcard.sh/assets/paywidget-v2.png
+    file: 03_paywidget-v2.png
+  - url: https://www.agentcard.sh/assets/agentcard-card-v2.png
+    file: 04_agentcard-card-v2.png
+  - url: https://www.agentcard.sh/assets/agentcard-card-v2.png
+    file: 05_agentcard-card-v2.png
+  - url: https://www.agentcard.sh/assets/braxter-cal-cover.jpg
+    file: 06_braxter-cal-cover.jpg
+  - url: https://www.agentcard.sh/assets/wallet-cards-boa.png
+    file: 07_wallet-cards-boa.png
+  - url: https://www.agentcard.sh/assets/addcard-top.png
+    file: 08_addcard-top.png

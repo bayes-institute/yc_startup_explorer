@@ -1,0 +1,42 @@
+slug: superagent
+name: Superagent
+website: https://superagent.sh/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://superagent.sh/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.superagent.sh/customer-stories/dotenvx
+    route: /customer-stories/dotenvx
+    file: customer-stories/dotenvx.md
+    status: success
+    images_saved: 0
+  - url: https://www.superagent.sh/customer-stories/capchase
+    route: /customer-stories/capchase
+    file: customer-stories/capchase.md
+    status: success
+    images_saved: 0
+  - url: https://www.superagent.sh/customer-stories
+    route: /customer-stories
+    file: customer-stories.md
+    status: success
+    images_saved: 0
+  - url: https://www.superagent.sh/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.superagent.sh/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+images: []

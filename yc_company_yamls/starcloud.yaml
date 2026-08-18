@@ -1,0 +1,89 @@
+slug: starcloud
+name: Starcloud
+url: https://www.ycombinator.com/companies/starcloud
+tagline: Data centers in space
+description: "Starcloud is building data centers in space, initially to provide GPU compute to other satellites, and later to address the rapidly growing demand for energy caused by the deployment of AI. Falling launch costs give Starcloud access to abundant energy, radiative cooling, and the ability to rapidly scale in space.\r\n\r\nIn November 2025, just 21 months after founding, Starcloud launched its first satellite, Starcloud-1 to space. This has an Nvidia H100, which is 100x more powerful GPU than has ever been operated in space before. With this, they became the first entity to train an LLM in space and the first to run a version of Gemini in space. Starcloud will soon also run high-powered inference on Capella SAR data on orbit for the first time. \r\n\r\nStarcloud is launching its second satellite in October 2026, which will have 100x the power generation of the first and generate more cash than it costs to build and launch. Starcloud expects that within 10 years, most new data centers will be being built in space for the energy.\r\n\r\nIn March 2026, Starcloud raised a $170M Series A led by Benchmark, becoming the fastest unicorn in YC history, just 17 months after demo day."
+batch: S24
+batch_name: Summer 2024
+status: Active
+year_founded: 2024
+team_size: 12
+location: Seattle, WA
+city: Seattle
+country: US
+industries:
+  - Hard Tech
+  - Satellites
+  - Climate
+  - Cloud Computing
+  - AI
+market_industries:
+  primary: AI
+  secondary: Manufacturing
+  segment:
+    l1: Enabling AI
+    l2: Compute & Silicon
+    l3: Cloud, GPU & Distributed Compute
+    confidence: 0.8
+    adjacent: Embodied AI > Defense & Space Autonomy > Defense, Aerospace & Space Systems
+    rationale: Starcloud builds data centers in space to provide GPU compute initially to other satellites — a novel compute infrastructure play in the enabling layer. The commercial product is distributed GPU compute, regardless of the orbital delivery mechanism.
+tags: null
+links:
+  website: https://www.starcloud.com/
+  linkedin: https://www.linkedin.com/company/starcloudinc
+  twitter: https://x.com/Starcloud_
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/starcloud
+  github: null
+founders:
+  - name: Philip Johnston
+    role: Founder/CEO
+    bio: Philip is a second-time founder who previously spent time at McKinsey & Co. working on satellite projects for national space agencies. Philip has an MPA in National Security & Technology from Harvard University, an MBA from Wharton, an MA in Applied Mathematics & Theoretical Physics from Columbia University, and is a CFA Charter holder.
+    twitter: https://x.com/philipjohnston
+    linkedin: https://www.linkedin.com/in/philipjohnst0n/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d3394d5d9bde1ea05b6e234ac597803afa51503a.jpg
+  - name: Ezra Feilden
+    role: Founder
+    bio: Ezra has a decade of experience with satellite design, specializing in deployable solar arrays and large deployable structures. Ezra comes from Airbus Defense & Space (SSTL) and Oxford Space Systems, where he worked on many missions, including NASA's Lunar Pathfinder. Ezra has a PhD in Materials Engineering from Imperial College London.
+    twitter: null
+    linkedin: https://linkedin.com/in/ezrafeilden
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/b6a499a75b563eb52dd9821819b834e5119c29eb.jpg
+  - name: Adi Oltean
+    role: Founder
+    bio: |-
+      I have a software and hardware background. As part of SpaceX and Microsoft I delivered key features in satellite networks, operating systems, cloud and machine learning infra. 
+
+      My focus areas at Starcloud include software, hardware and engineering design aspects of our satellite constellation. 
+    twitter: null
+    linkedin: https://www.linkedin.com/in/adioltean/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/8f6967e1c2ef4027c9198509b6ec69fb6aa3265b.jpg
+news:
+  - title: Starcloud raises $170M for space-based data centers, hits $1.1B valuation
+    url: https://www.geekwire.com/2026/orbital-ai-seattle-area-startup-starcloud-hits-1-1b-valuation-to-build-space-based-data-centers/
+    date: Mar 30, 2026
+  - title: Could data centres ever be built in orbit? Starcloud thinks so
+    url: https://www.economist.com/science-and-technology/2025/04/09/could-data-centres-ever-be-built-in-orbit
+    date: Apr 16, 2025
+  - title: Could data centres ever be built in orbit?
+    url: https://www.economist.com/science-and-technology/2025/04/09/could-data-centres-ever-be-built-in-orbit
+    date: Apr 09, 2025
+  - title: Newly renamed Starcloud raises $10M for space data centers
+    url: https://www.geekwire.com/2025/lumen-orbit-starcloud-10m-space-data-centers/
+    date: Feb 26, 2025
+  - title: The answer to tech’s clean energy problem? Put data centres in space
+    url: https://www.thetimes.com/business-money/companies/article/the-answer-to-techs-clean-energy-problem-put-data-centres-in-space-6pl9z5zbw
+    date: Feb 11, 2025
+launches:
+  - title: Starcloud🚀 Data Centers in Space
+    url: https://www.ycombinator.com/launches/LmD-starcloud-data-centers-in-space
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 29808
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/e9c9b9996bb500ee171134f1e1a0a83f5d48bec3.png
+  primary_group_partner:
+    id: 24083
+    full_name: Tom Blomfield
+    avatar_thumb_url: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9ab7bdb23ee93545fc44ab122a4e3a59baa2619c.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAQC4NIECAI5VU3DJ3%2F20260809%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20260809T070757Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjELf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJHMEUCIQDypq%2FSYuImTDN83EU68XtgZ7JwBS4GvEnHQNuhNjBSdgIgDcrAQhVeb%2FRU8SOki7H9MgBMcDRiMXi%2FED52X3l1Mpsq7gMIgP%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgwwMDYyMDE4MTEwNzIiDC3Co7d32xU2XFiZLSrCA99sljSKlZ1LM9Tk2ii3gczBJgC0OLRMJ2kdPyY0yBnKI1KCylWSScas5nDIzR1rvh06Aie6qW022xNrQzzQDknYMsQORh7dXB9kwspVxgf6VKrzbKNxTBlehZWpfRA0rhN2N8deWZjV6CUSKoDXh4%2FKSUbTzuenAWURFHReu%2FbNBfP7xZdNtJLbjweCgnZi9qhmzGKJkxAdWCNu%2FWzT27Hwk8z8ZkHQ0865MnwVbdxsC%2F4dLzEBhwPqkoEfTpuWoFBLjekz95aSorqNKaMKW8zDuUeaDcUc3iC%2F7TOQNLbWrrVNxyEAzw8txtu25q10vKQKqxrNR%2Bh85rJ%2BnNnFRUhKVBzef%2BxiGm3i6uRG5vq0gjkA8BRuaoVK9yDJ4XnQt2rcHA7DlPKcJ2ToJMw8tWjzFYwlzYHS0O6jr7T26Oks6qqobEI0FZgVwwTYvSYowwiUzBD7X7z215Te0JOEQrsBkM1%2BhVJ6ntI9Ek7s3b84LmQsqT4aUjlxWqHk23ShLGArG3997crMJou8iqWZ5jhiiuyf%2BL5hWFJXAmAXEgN6lKAtpagU%2BlT6QXw21XAg%2FW6San2zo%2BVyc8YH5jos8%2BG3FDC3xuDTBjqlAdz1i3wQEIoYZC6SinwW9Mzuacym4SKuk6K5%2FASpTjEKBYVH0Q%2FFE6U8Ln%2FbuZs2kYxjvFmU0YxgyvjFwLFnC%2F%2Bajwh4KqiFBOdKcIeQpscluIvAuR2Ol63wEFkeEoUz%2BpIWliMGwtfAuGggzbtlWM4J%2BpK8y1YHJSWFFpmUHmun2OaJJGTkboXA2bgzhfiPmUv9w%2FCVZJzFKA9brmZJ2pXrZoIo1A%3D%3D&X-Amz-SignedHeaders=host&X-Amz-Signature=3c2889bf2bab2b9ad1955b4e9181cd5212a6c90d9c8fd65873aa761f32db54b0
+    url: https://www.ycombinator.com/people/tom-blomfield
+  scraped_at: '2026-08-09'

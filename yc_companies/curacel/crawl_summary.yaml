@@ -1,0 +1,61 @@
+slug: curacel
+name: Curacel
+website: https://curacel.co
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://curacel.co
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.curacel.co/product-travel
+    route: /product-travel
+    file: product-travel.md
+    status: success
+    images_saved: 0
+  - url: https://www.curacel.co/product-auto
+    route: /product-auto
+    file: product-auto.md
+    status: success
+    images_saved: 0
+  - url: https://www.curacel.co/case-studies
+    route: /case-studies
+    file: case-studies.md
+    status: success
+    images_saved: 0
+  - url: >-
+      https://www.curacel.co/case-studies/empowering-dreams-sports-reels-integration-of-curacels-personal-accident-insurance-solutions
+    route: /case-studies/empowering-dreams-sports-reels-integration-of-curacels-personal-accident-insurance-solutions
+    file: case-studies/empowering-dreams-sports-reels-integration-of-curacels-personal-accident-insurance-solutions.md
+    status: success
+    images_saved: 0
+  - url: https://www.curacel.co/case-studies/financial-inclusion-advanclys-integration-of-curacels-insurance-solutions
+    route: /case-studies/financial-inclusion-advanclys-integration-of-curacels-insurance-solutions
+    file: case-studies/financial-inclusion-advanclys-integration-of-curacels-insurance-solutions.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/636cd89449397edf946d99a9/681a0091c3b4a992b89896a6_PCI.png
+    file: 01_681a0091c3b4a992b89896a6_PCI.png
+  - url: https://cdn.prod.website-files.com/636cd89449397edf946d99a9/681a0091c3b4a992b89896a6_PCI.png
+    file: 02_681a0091c3b4a992b89896a6_PCI.png
+  - url: https://cdn.prod.website-files.com/636cd89449397edf946d99a9/689f2f5cf74d4f0c428d51c1_Support%20AI.png
+    file: 03_689f2f5cf74d4f0c428d51c1_Support_20A.png
+  - url: >-
+      https://cdn.prod.website-files.com/636cd89449397edf946d99a9/6819f2246b6bcfe83e438c3a_290c67deb7f820f8d91b4ff4f552054a_image%20%282%29.png
+    file: 04_6819f2246b6bcfe83e438c3a_290c67deb7f.png
+  - url: https://cdn.prod.website-files.com/636cd89449397edf946d99a9/63750bd49cbcb66ef4a90343_Grow_header_image.svg
+    file: 05_63750bd49cbcb66ef4a90343_Grow_header.svg
+  - url: >-
+      https://cdn.prod.website-files.com/636cd89449397edf946d99a9/6819f16fc088fdf8000f65d2_6081c1147f514c87e2a0eb9e875c3e97_Cornerstone.png
+    file: 06_6819f16fc088fdf8000f65d2_6081c1147f5.png
+  - url: https://cdn.prod.website-files.com/636cd89449397edf946d99a9/680a2bc1105789b2cdbc566b_allianz.svg
+    file: 07_680a2bc1105789b2cdbc566b_allianz.svg
+  - url: https://cdn.prod.website-files.com/636cd89449397edf946d99a9/681a1728a94bed5bf6187ba6_AXA-qwe.png
+    file: 08_681a1728a94bed5bf6187ba6_AXA-qwe.png

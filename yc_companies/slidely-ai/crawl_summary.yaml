@@ -1,0 +1,46 @@
+slug: slidely-ai
+name: Slidely AI
+website: https://slidely.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 2
+skipped: null
+error: null
+pages:
+  - url: https://slidely.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://slidely.ai/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://trust.slidely.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://slidely.ai/roadmap
+    route: /roadmap
+    file: roadmap.md
+    status: success
+    images_saved: 0
+  - url: https://slidely.ai/create-presentation-with-ai
+    route: /create-presentation-with-ai
+    file: create-presentation-with-ai.md
+    status: success
+    images_saved: 2
+  - url: https://slidely.ai/edit-presentation-with-ai
+    route: /edit-presentation-with-ai
+    file: edit-presentation-with-ai.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://slidely.ai/landing-page/createppt-page/image-different-template-02.png
+    file: 01_image-different-template-02.png
+  - url: https://slidely.ai/landing-page/createppt-page/image-different-template-01.png
+    file: 02_image-different-template-01.png

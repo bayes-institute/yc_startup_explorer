@@ -1,0 +1,58 @@
+slug: egoist-machines
+name: Egoist Machines
+website: https://ego.ist/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://ego.ist/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://ego.ist/developer
+    route: /developer
+    file: developer.md
+    status: success
+    images_saved: 0
+  - url: https://ego.ist/notes
+    route: /notes
+    file: notes.md
+    status: success
+    images_saved: 0
+  - url: https://ego.ist/mcp
+    route: /mcp
+    file: mcp.md
+    status: success
+    images_saved: 0
+  - url: https://ego.ist/connect
+    route: /connect
+    file: connect.md
+    status: success
+    images_saved: 0
+  - url: https://ego.ist/connect/claude
+    route: /connect/claude
+    file: connect/claude.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://ego.ist/_next/static/media/logo-black.87b2845b.png
+    file: 01_logo-black_87b2845b.png
+  - url: https://ego.ist/assets/landing/iphone-frame.png
+    file: 02_iphone-frame.png
+  - url: https://ego.ist/assets/landing/iphone-frame.png
+    file: 03_iphone-frame.png
+  - url: https://ego.ist/assets/landing/feed-portrait.png
+    file: 04_feed-portrait.png
+  - url: https://ego.ist/assets/landing/feed-portrait.png
+    file: 05_feed-portrait.png
+  - url: https://ego.ist/assets/landing/passport-mark.svg
+    file: 06_passport-mark.svg
+  - url: https://ego.ist/assets/landing/passport-globe.svg
+    file: 07_passport-globe.svg
+  - url: https://ego.ist/assets/landing/passport-mark.svg
+    file: 08_passport-mark.svg

@@ -1,0 +1,58 @@
+slug: measured
+name: Measured
+website: https://trymeasured.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://trymeasured.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 2
+  - url: https://trymeasured.com/how-it-works
+    route: /how-it-works
+    file: how-it-works.md
+    status: success
+    images_saved: 2
+  - url: https://trymeasured.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 2
+  - url: https://trymeasured.com/medications
+    route: /medications
+    file: medications.md
+    status: success
+    images_saved: 2
+  - url: https://app.trymeasured.com/users/sign_in
+    route: /users/sign_in
+    file: users/sign_in.md
+    status: success
+    images_saved: 0
+  - url: https://quiz.trymeasured.com/?lp=home
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://trymeasured.com/logo.svg?dpl=dpl_7LSsXYNEZitCJM4okrn2e8eMfK7G
+    file: 01_logo.svg
+  - url: https://trymeasured.com/logo.svg?dpl=dpl_7LSsXYNEZitCJM4okrn2e8eMfK7G
+    file: 02_logo.svg
+  - url: https://trymeasured.com/logo.svg?dpl=dpl_7LSsXYNEZitCJM4okrn2e8eMfK7G
+    file: 03_logo.svg
+  - url: https://trymeasured.com/logo.svg?dpl=dpl_7LSsXYNEZitCJM4okrn2e8eMfK7G
+    file: 04_logo.svg
+  - url: https://trymeasured.com/logo.svg?dpl=dpl_7LSsXYNEZitCJM4okrn2e8eMfK7G
+    file: 05_logo.svg
+  - url: https://trymeasured.com/logo.svg?dpl=dpl_7LSsXYNEZitCJM4okrn2e8eMfK7G
+    file: 06_logo.svg
+  - url: https://trymeasured.com/logo.svg?dpl=dpl_7LSsXYNEZitCJM4okrn2e8eMfK7G
+    file: 07_logo.svg
+  - url: https://trymeasured.com/logo.svg?dpl=dpl_7LSsXYNEZitCJM4okrn2e8eMfK7G
+    file: 08_logo.svg

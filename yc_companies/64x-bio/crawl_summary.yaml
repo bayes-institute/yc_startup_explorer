@@ -1,0 +1,61 @@
+slug: 64x-bio
+name: 64x Bio
+website: http://www.64xbio.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://www.64xbio.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 3
+  - url: https://64xbio.com/productoverview
+    route: /productoverview
+    file: productoverview.md
+    status: success
+    images_saved: 1
+  - url: >-
+      https://64xbio.com/articles/64x-bio-launches-lv-apex-suite-expanding-its-cellmap-driven-vectorselect-platform-into-lentiviral-vector-production
+    route: >-
+      /articles/64x-bio-launches-lv-apex-suite-expanding-its-cellmap-driven-vectorselect-platform-into-lentiviral-vector-production
+    file: >-
+      articles/64x-bio-launches-lv-apex-suite-expanding-its-cellmap-driven-vectorselect-platform-into-lentiviral-vector-production.md
+    status: success
+    images_saved: 1
+  - url: https://64xbio.com/platform
+    route: /platform
+    file: platform.md
+    status: success
+    images_saved: 3
+  - url: https://64xbio.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://64xbio.com/aavapexsuite
+    route: /aavapexsuite
+    file: aavapexsuite.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/6810d12941b95c9ca365bf90/682107d9892bdafbfa724c29_Frame%201538233670.png
+    file: 01_682107d9892bdafbfa724c29_Frame_20153.png
+  - url: https://cdn.prod.website-files.com/6810d12941b95c9ca365bf90/6821088be86c2903b2b713b8_Frame%201538233671.png
+    file: 02_6821088be86c2903b2b713b8_Frame_20153.png
+  - url: https://cdn.prod.website-files.com/6810d12941b95c9ca365bf90/6820e1627ea854969e43ff83_64xbio-logo.svg
+    file: 03_6820e1627ea854969e43ff83_64xbio-logo.svg
+  - url: https://cdn.prod.website-files.com/6810d12941b95c9ca365bf90/6820e1627ea854969e43ff83_64xbio-logo.svg
+    file: 04_6820e1627ea854969e43ff83_64xbio-logo.svg
+  - url: https://cdn.prod.website-files.com/6810d12941b95c9ca365bf90/6820e1627ea854969e43ff83_64xbio-logo.svg
+    file: 05_6820e1627ea854969e43ff83_64xbio-logo.svg
+  - url: https://cdn.prod.website-files.com/6810d12941b95c9ca365bf90/684b08f197d1b8a546d7c757_Frame%201597884332%20(3).svg
+    file: 06_684b08f197d1b8a546d7c757_Frame_20159.svg
+  - url: https://cdn.prod.website-files.com/6810d12941b95c9ca365bf90/684b085f325be0f9a8fe9122_Frame%201597884332.svg
+    file: 07_684b085f325be0f9a8fe9122_Frame_20159.svg
+  - url: https://cdn.prod.website-files.com/6810d12941b95c9ca365bf90/684b08bb381e8692958661bf_Frame%201597884332%20(2).svg
+    file: 08_684b08bb381e8692958661bf_Frame_20159.svg

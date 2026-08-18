@@ -1,0 +1,58 @@
+slug: paladin
+name: Paladin
+website: http://paladindrones.io
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://paladindrones.io
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.paladindrones.io/products
+    route: /products
+    file: products.md
+    status: success
+    images_saved: 0
+  - url: https://www.paladindrones.io/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.paladindrones.io/faq
+    route: /faq
+    file: faq.md
+    status: success
+    images_saved: 0
+  - url: https://www.paladindrones.io/demo
+    route: /demo
+    file: demo.md
+    status: success
+    images_saved: 0
+  - url: https://www.paladindrones.io/article/community-questions-about-dfr
+    route: /article/community-questions-about-dfr
+    file: article/community-questions-about-dfr.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/6706fc5d906d4ca2f68887e5/6a56821dd49d90b8e14f16cf_DFR%20blog.png
+    file: 01_6a56821dd49d90b8e14f16cf_DFR_20blog.png
+  - url: https://cdn.prod.website-files.com/6704475e037f03d37c7ba3ca/69c2731689a9817bee786838_deployed-image.webp
+    file: 02_69c2731689a9817bee786838_deployed-im.webp
+  - url: https://cdn.prod.website-files.com/6704475e037f03d37c7ba3ca/69c2731689a9817bee7867ea_scale-image-three.webp
+    file: 03_69c2731689a9817bee7867ea_scale-image.webp
+  - url: https://cdn.prod.website-files.com/6704475e037f03d37c7ba3ca/69c2731689a9817bee786811_case-studies-image.webp
+    file: 04_69c2731689a9817bee786811_case-studie.webp
+  - url: https://cdn.prod.website-files.com/6704475e037f03d37c7ba3ca/69c2731689a9817bee78681c_case-studies-image.webp
+    file: 05_69c2731689a9817bee78681c_case-studie.webp
+  - url: https://cdn.prod.website-files.com/6704475e037f03d37c7ba3ca/69c2731689a9817bee786806_case-studies-image.webp
+    file: 06_69c2731689a9817bee786806_case-studie.webp
+  - url: https://cdn.prod.website-files.com/6704475e037f03d37c7ba3ca/69c2731689a9817bee786827_case-studies-image.webp
+    file: 07_69c2731689a9817bee786827_case-studie.webp
+  - url: https://cdn.prod.website-files.com/6704475e037f03d37c7ba3ca/69c2731689a9817bee7867fc_insights-card-image.webp
+    file: 08_69c2731689a9817bee7867fc_insights-ca.webp

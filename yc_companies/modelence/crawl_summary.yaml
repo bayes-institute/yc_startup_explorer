@@ -1,0 +1,56 @@
+slug: modelence
+name: Modelence
+website: https://modelence.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 7
+skipped: null
+error: null
+pages:
+  - url: https://modelence.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 7
+  - url: https://modelence.com/use-cases
+    route: /use-cases
+    file: use-cases.md
+    status: success
+    images_saved: 0
+  - url: https://modelence.com/use-cases/portfolio-platform
+    route: /use-cases/portfolio-platform
+    file: use-cases/portfolio-platform.md
+    status: success
+    images_saved: 0
+  - url: https://modelence.com/use-cases/mental-health-platform
+    route: /use-cases/mental-health-platform
+    file: use-cases/mental-health-platform.md
+    status: success
+    images_saved: 0
+  - url: https://modelence.com/use-cases/telemedicine-platform
+    route: /use-cases/telemedicine-platform
+    file: use-cases/telemedicine-platform.md
+    status: success
+    images_saved: 0
+  - url: https://modelence.com/use-cases/online-tutoring-platform
+    route: /use-cases/online-tutoring-platform
+    file: use-cases/online-tutoring-platform.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://modelence.com/customers/mongodb.svg
+    file: 01_mongodb.svg
+  - url: https://modelence.com/customers/step.svg
+    file: 02_step.svg
+  - url: https://modelence.com/customers/starvik.svg
+    file: 03_starvik.svg
+  - url: https://modelence.com/customers/formaimpact.svg
+    file: 04_formaimpact.svg
+  - url: https://modelence.com/customers/heolenn.svg
+    file: 05_heolenn.svg
+  - url: https://modelence.com/ycombinator.svg
+    file: 06_ycombinator.svg
+  - url: https://modelence.com/customers/seedradar.svg
+    file: 07_seedradar.svg

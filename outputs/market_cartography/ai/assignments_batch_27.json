@@ -1,0 +1,722 @@
+[
+  {
+    "slug": "squire-ai",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.90,
+    "adjacent": "Horizontal Work > Software Engineering & IT > Testing, Quality & App Security",
+    "rationale": "Squire is a developer tool that writes PR descriptions, reviews PRs, and implements code — squarely in AI-assisted coding and code review. The primary buyer is a software engineer, and the core value is developer productivity."
+  },
+  {
+    "slug": "stablebrowse",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Browser & Computer-Use Infrastructure",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "StableBrowse's launch title is 'Browser Layer For AI Agents', positioning it as infrastructure that lets AI agents browse the web and interact with online interfaces — the definition of browser & computer-use infrastructure. The buyer is an AI developer building on top of this layer."
+  },
+  {
+    "slug": "stably-ai-orca",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.90,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Orca is a terminal-based agent development environment designed for engineers running 10–100 coding agents in parallel — a pure agent orchestration framework sold to AI builders."
+  },
+  {
+    "slug": "stackai",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.80,
+    "adjacent": "Horizontal Work > Business Operations > Enterprise Agents & AI Coworkers",
+    "rationale": "StackAI is an enterprise platform for deploying custom AI agents and automations; its core value is enabling companies to build and deploy AI agents rather than delivering a specific business outcome, placing it in the enabling layer. It was acquired by Asana, but as a standalone it functioned as an AI app builder."
+  },
+  {
+    "slug": "staffbar",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.68,
+    "adjacent": "Horizontal Work > Business Operations > Finance, Accounting & Procurement",
+    "rationale": "Staffbar (Superwall) is a subscription paywall and monetization experimentation platform for mobile and web apps — primarily a growth/revenue tool that helps product teams optimize subscription conversion. The adjacent Finance bucket covers subscription management, but the primary motion is growth experimentation."
+  },
+  {
+    "slug": "stage",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Testing, Quality & App Security",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Software Engineering & IT > Coding, Build & Documentation",
+    "rationale": "Stage is a code review platform specifically designed to help engineers review AI-generated code — quality assurance for the software development lifecycle. Code review sits at the boundary of coding and testing; the emphasis on understanding and validating AI output tilts it toward testing/quality."
+  },
+  {
+    "slug": "stagewise",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.88,
+    "adjacent": "Horizontal Work > Software Engineering & IT > Coding, Build & Documentation",
+    "rationale": "Stagewise is an open-source agentic IDE — a developer workspace for creating and orchestrating coding agents. The direct customer is an AI/software developer building with agents, placing it in the enabling infrastructure layer for agent frameworks."
+  },
+  {
+    "slug": "stamp",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Meetings, Documents & Collaboration",
+    "confidence": 0.85,
+    "adjacent": "Personal AI > Assist & Discover > Personal Assistants & Search",
+    "rationale": "Stamp is an AI-native email and calendar management tool — an AI secretary for the inbox — which maps to the Meetings, Documents & Collaboration segment. Though it has a consumer feel, it targets knowledge workers managing professional communications."
+  },
+  {
+    "slug": "standard-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Retail & E-commerce Operations",
+    "confidence": 0.92,
+    "adjacent": "Embodied AI > Industrial Autonomy > Industrial, Warehouse & Field Robots",
+    "rationale": "Standard Cognition provides AI-powered autonomous checkout for retail stores — a vertical solution deeply integrated into in-store retail operations. The buyer is a retailer and the value is specific to the retail industry."
+  },
+  {
+    "slug": "standard-cyborg",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.72,
+    "adjacent": "Enabling AI > Data & Context > Synthetic & Multimodal Data",
+    "rationale": "Standard Cyborg provides a cloud platform for building, testing, and deploying computer vision/perception applications, serving as an enabling layer for developers creating perception-based products. The platform-as-a-service model targets AI builders rather than end-industry buyers."
+  },
+  {
+    "slug": "standard-machines",
+    "l1": "Enabling AI",
+    "l2": "Models & Training",
+    "l3": "Training, Fine-tuning & Optimization",
+    "confidence": 0.78,
+    "adjacent": "Enabling AI > Models & Training > AI Research & Reasoning Systems",
+    "rationale": "Standard Machines builds reinforcement learning environments specifically for training AI to design chips — tooling that sits in the training infrastructure layer. The buyer is an AI research or engineering team, not a chip manufacturer consuming end products."
+  },
+  {
+    "slug": "standard-signal",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.90,
+    "adjacent": "Enabling AI > Models & Training > AI Research & Reasoning Systems",
+    "rationale": "Standard Signal is an AI hedge fund where AI models research and execute trades end-to-end in commodities and capital markets — a domain-specific financial application deeply tied to trading operations and specialized financial data."
+  },
+  {
+    "slug": "standout",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "HR, Recruiting & Workforce",
+    "confidence": 0.88,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Standout is an agentic hiring marketplace where autonomous agents represent both talent and companies, assess candidates, and make introductions — a talent acquisition platform whose buyer is a recruiter or HR leader."
+  },
+  {
+    "slug": "star",
+    "l1": "Personal AI",
+    "l2": "Create & Produce",
+    "l3": "Personal Creation & Productivity",
+    "confidence": 0.72,
+    "adjacent": "Vertical Intelligence > Media & Entertainment > Gaming & Sports Industry Tools",
+    "rationale": "Star lets anyone make playable games with AI without coding — a consumer-facing creative tool for individual game creation. The 'no coding required' positioning targets individuals rather than game studios, placing it in personal creation."
+  },
+  {
+    "slug": "starcloud",
+    "l1": "Enabling AI",
+    "l2": "Compute & Silicon",
+    "l3": "Cloud, GPU & Distributed Compute",
+    "confidence": 0.80,
+    "adjacent": "Embodied AI > Defense & Space Autonomy > Defense, Aerospace & Space Systems",
+    "rationale": "Starcloud builds data centers in space to provide GPU compute initially to other satellites — a novel compute infrastructure play in the enabling layer. The commercial product is distributed GPU compute, regardless of the orbital delivery mechanism."
+  },
+  {
+    "slug": "stardex",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "HR, Recruiting & Workforce",
+    "confidence": 0.90,
+    "adjacent": "Horizontal Work > Revenue > Sales & Prospecting",
+    "rationale": "Stardex is an AI-native ATS and CRM built specifically for executive search and professional recruiting firms — a clear HR/recruiting tool for talent acquisition professionals."
+  },
+  {
+    "slug": "stardrift",
+    "l1": "Personal AI",
+    "l2": "Manage Life",
+    "l3": "Personal Finance, Shopping & Home",
+    "confidence": 0.78,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Restaurants, Hospitality & Travel",
+    "rationale": "Stardrift is a consumer AI travel planner helping individual users find and book flights, hotels, and activities — a personal lifestyle management tool paid for and used by individual travelers."
+  },
+  {
+    "slug": "starjar",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.90,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "Starjar automates inbound document processing for hospitals — specifically patient referrals and clinical communications — which is hospital administrative workflow automation requiring deep healthcare system integration."
+  },
+  {
+    "slug": "starling",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Clinical Care, Diagnostics & Documentation",
+    "confidence": 0.85,
+    "adjacent": "Personal AI > Health & Wellbeing > Personal Health, Fitness & Wellness",
+    "rationale": "Starling is a urine diagnostic remote patient monitoring platform — a clinical diagnostic tool that integrates into healthcare delivery workflows, with the primary buyer being healthcare providers rather than individual consumers."
+  },
+  {
+    "slug": "starsling",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "DevOps, SRE & IT Operations",
+    "confidence": 0.88,
+    "adjacent": "Horizontal Work > Software Engineering & IT > Testing, Quality & App Security",
+    "rationale": "Starsling provides self-driving CI with AI agents that continuously improve GitHub Actions pipelines for speed and cost — a DevOps/CI automation tool for engineering teams."
+  },
+  {
+    "slug": "status",
+    "l1": "Personal AI",
+    "l2": "Play & Experience",
+    "l3": "Games & Entertainment",
+    "confidence": 0.85,
+    "adjacent": "Personal AI > Relate & Belong > Social, Companionship & Communication",
+    "rationale": "Status is a consumer application letting users live in immersive fantasy worlds through a social media lens — an AI-powered entertainment/game experience for individual users with 3 million users."
+  },
+  {
+    "slug": "stellar",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "General Workflow & Back Office",
+    "confidence": 0.75,
+    "adjacent": "Horizontal Work > Business Operations > HR, Recruiting & Workforce",
+    "rationale": "Stellar is a goals management platform using GPT to help teams write and track SMART goals at every level — a cross-functional back-office productivity tool that does not map cleanly to a single function like HR or Finance."
+  },
+  {
+    "slug": "stellon-labs",
+    "l1": "Enabling AI",
+    "l2": "Models & Training",
+    "l3": "Foundation & Domain Models",
+    "confidence": 0.75,
+    "adjacent": "Enabling AI > Compute & Silicon > Edge & Specialized Compute",
+    "rationale": "Stellon Labs is an AI research lab building tiny frontier models designed to run on edge devices — their primary product is the models themselves, accessed as a commercial artifact. The edge deployment is the target environment but the model is the product."
+  },
+  {
+    "slug": "stewdio",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Content, Design & Media Production",
+    "confidence": 0.82,
+    "adjacent": "Personal AI > Create & Produce > Personal Creation & Productivity",
+    "rationale": "Stewdio is a collaborative platform for creative teams to use image and video generation models for professional work — targeting business creative teams rather than individual consumers, fitting Content, Design & Media Production."
+  },
+  {
+    "slug": "stillwind",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Materials & Scientific Engineering",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Software Engineering & IT > Coding, Build & Documentation",
+    "rationale": "Stillwind builds AI tools specifically for electrical engineers to assist with component selection and repetitive parts of the EE design process — a domain-specific tool requiring specialized engineering knowledge that would lose value outside the electrical engineering context."
+  },
+  {
+    "slug": "stilta",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Legal, Compliance & Risk",
+    "confidence": 0.88,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Stilta is agentic AI for intellectual property, starting with patent litigation — a legal AI product whose buyer is an IP attorney or legal team, fitting squarely in the Legal, Compliance & Risk segment."
+  },
+  {
+    "slug": "stoa",
+    "l1": "Enabling AI",
+    "l2": "Compute & Silicon",
+    "l3": "Cloud, GPU & Distributed Compute",
+    "confidence": 0.72,
+    "adjacent": "Enabling AI > Deploy & Control > Evaluation, Observability & FinOps",
+    "rationale": "Stoa provides a pricing and trading marketplace for AI hardware — infrastructure that facilitates access to compute capacity for AI teams. The market-making function for AI hardware sits closest to the compute infrastructure layer."
+  },
+  {
+    "slug": "stockline",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Logistics, Supply Chain & Fleet",
+    "confidence": 0.75,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Agriculture & Food Systems",
+    "rationale": "Stockline is an AI-native ERP for food wholesalers, automating repetitive tasks in food distribution operations — a vertical supply chain tool requiring deep knowledge of food wholesale workflows and logistics."
+  },
+  {
+    "slug": "storia-ai",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.88,
+    "adjacent": "Horizontal Work > Software Engineering & IT > Testing, Quality & App Security",
+    "rationale": "Storia AI is an AI copilot that knows a company's codebase and context — helping engineers read, understand, and work with existing code. This maps directly to coding and documentation tooling for software teams."
+  },
+  {
+    "slug": "stormy",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.88,
+    "adjacent": "Horizontal Work > Revenue > Sales & Prospecting",
+    "rationale": "Stormy is an AI-driven influencer marketing platform — streamlining influencer discovery, outreach, and campaign management — a clear marketing and growth tool for brand and marketing teams."
+  },
+  {
+    "slug": "strac",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "AI Security, Safety & Governance",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Software Engineering & IT > Testing, Quality & App Security",
+    "rationale": "Strac provides data discovery, DSPM, and DLP across SaaS, cloud, and Gen AI endpoints — an AI-specific data security and governance product whose buyer is a security or compliance team managing AI data exposure."
+  },
+  {
+    "slug": "strada",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Insurance Distribution & Operations",
+    "confidence": 0.90,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Strada deploys AI agents to automate insurance policy servicing and claims operations — a vertical AI product requiring deep insurance workflow knowledge, serving insurance carriers and operators."
+  },
+  {
+    "slug": "strand-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Drug Discovery & Biological R&D",
+    "confidence": 0.80,
+    "adjacent": "Enabling AI > Models & Training > Foundation & Domain Models",
+    "rationale": "Strand AI develops multimodal foundation models to generate missing bio-data about patients for pharmaceutical and biotech companies — directly advancing biological R&D with domain-specific models that would have little value outside life sciences."
+  },
+  {
+    "slug": "stratify",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.75,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Search, Research & Analytics",
+    "rationale": "Stratify is an AI-powered user researcher that discovers the 'why' behind customer decisions and preferences — primarily serving product, UX, and marketing teams to inform growth strategy. The marketing/growth use case is primary though research analytics is adjacent."
+  },
+  {
+    "slug": "stratum-industries",
+    "l1": "Vertical Intelligence",
+    "l2": "Public Sector",
+    "l3": "Government & Public Administration",
+    "confidence": 0.88,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Stratum builds AI agents that process government backlogs — permits, licenses, patent filings, drug approvals, and benefits — deeply embedded in government administrative workflows that require sovereign compliance."
+  },
+  {
+    "slug": "stratumai",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Materials & Scientific Engineering",
+    "confidence": 0.80,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Energy, Climate & Utilities",
+    "rationale": "StratumAI analyzes drillhole data to tell mining companies where to mine to maximize profits — a geoscience and mining intelligence tool requiring specialized geological knowledge and industry-specific data."
+  },
+  {
+    "slug": "stream",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Insurance Distribution & Operations",
+    "confidence": 0.92,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Stream's AI Claims Workbench automates insurance claims processing — a vertical product deeply embedded in insurance operations requiring insurance-specific workflow knowledge and regulatory understanding."
+  },
+  {
+    "slug": "streamable",
+    "l1": "Vertical Intelligence",
+    "l2": "Media & Entertainment",
+    "l3": "Media, Creator & Entertainment Operations",
+    "confidence": 0.70,
+    "adjacent": "Personal AI > Play & Experience > Games & Entertainment",
+    "rationale": "Streamable powers IRL (in-real-life) streaming operations for the biggest streamers — a media infrastructure tool for professional/semi-professional content creators, fitting the creator operations segment. The consumer entertainment angle is adjacent."
+  },
+  {
+    "slug": "strong-compute",
+    "l1": "Enabling AI",
+    "l2": "Compute & Silicon",
+    "l3": "Cloud, GPU & Distributed Compute",
+    "confidence": 0.92,
+    "adjacent": "Enabling AI > Deploy & Control > Inference, Serving & MLOps",
+    "rationale": "Strong Compute is a cloud computing platform priced by performance rather than consumption, delivering 10x–1000x faster compute for neural network training — a clear compute infrastructure provider for AI teams."
+  },
+  {
+    "slug": "struct",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Voice & Speech Infrastructure",
+    "confidence": 0.88,
+    "adjacent": "Horizontal Work > Revenue > Customer Support & Success",
+    "rationale": "Struct is a platform for building multi-lingual AI voice agents for any phone-based task — developer infrastructure for creating voice agents, not a vertical application itself. It competes with other voice agent platforms."
+  },
+  {
+    "slug": "struct-ai",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "DevOps, SRE & IT Operations",
+    "confidence": 0.88,
+    "adjacent": "Horizontal Work > Software Engineering & IT > Testing, Quality & App Security",
+    "rationale": "Struct-AI autonomously investigates production alerts and incidents using telemetry, code, and databases — an AI SRE/incident response tool that keeps production systems running, matching DevOps & IT Operations."
+  },
+  {
+    "slug": "structured-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Construction & Field Operations",
+    "confidence": 0.88,
+    "adjacent": "Vertical Intelligence > Built World > Real Estate, Architecture & Property",
+    "rationale": "Structured AI is an AI QA/QC platform for drawing packages, working with PDF and CAD drawings for architects and engineers — deeply embedded in construction documentation review workflows for the built world."
+  },
+  {
+    "slug": "structured-labs",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Content, Design & Media Production",
+    "confidence": 0.65,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Structured Labs (Waldium) is a platform for researching, writing, and publishing technical knowledge for both humans and AI agents — it sits at the intersection of content production and enabling infrastructure. The primary output is content/knowledge artifacts, leaning toward content production."
+  },
+  {
+    "slug": "studdy",
+    "l1": "Personal AI",
+    "l2": "Learn & Advance",
+    "l3": "Learning, Tutoring & Career",
+    "confidence": 0.88,
+    "adjacent": "Vertical Intelligence > Education & Training > Institutional Learning & Teaching",
+    "rationale": "Studdy is a personalized AI math tutor for every student — a consumer-facing learning application where the individual student is the primary beneficiary and user, fitting Personal AI over institutional B2B education."
+  },
+  {
+    "slug": "sublime-black",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Testing, Quality & App Security",
+    "confidence": 0.80,
+    "adjacent": "Horizontal Work > Software Engineering & IT > DevOps, SRE & IT Operations",
+    "rationale": "Sublime Black automates cybersecurity incident response using AI — a security operations tool targeting security teams across industries, fitting the App Security bucket within the Software Engineering & IT segment."
+  },
+  {
+    "slug": "sublingual",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "General Workflow & Back Office",
+    "confidence": 0.62,
+    "adjacent": "Horizontal Work > Software Engineering & IT > DevOps, SRE & IT Operations",
+    "rationale": "Sublingual is a daily productivity tracker desktop app helping teams stay focused on shipping — a general-purpose team productivity tool that doesn't fit a specific functional segment cleanly."
+  },
+  {
+    "slug": "subscriptionflow",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Revenue > Marketing, Advertising & Growth",
+    "rationale": "SubscriptionFlow is an AI-based subscription and revenue management platform for SMBs — primarily a financial operations tool for managing recurring revenue, billing, and subscription lifecycle management."
+  },
+  {
+    "slug": "subsets",
+    "l1": "Vertical Intelligence",
+    "l2": "Media & Entertainment",
+    "l3": "Media, Creator & Entertainment Operations",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Revenue > Customer Support & Success",
+    "rationale": "Subsets is an AI retention automation platform built specifically for consumer subscription media businesses — a vertical tool requiring understanding of subscription media churn patterns and lifecycle dynamics specific to that industry."
+  },
+  {
+    "slug": "substrate",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.92,
+    "adjacent": "Horizontal Work > Business Operations > Finance, Accounting & Procurement",
+    "rationale": "Substrate deploys AI agents to automate the click-work and data entry in hospital revenue cycle management — a healthcare-specific administrative AI deeply tied to medical billing workflows and healthcare payment systems."
+  },
+  {
+    "slug": "sudocode",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.88,
+    "adjacent": "Horizontal Work > Software Engineering & IT > Coding, Build & Documentation",
+    "rationale": "Sudocode orchestrates coding agents by automating context window management and agent logistics — enabling infrastructure for running multiple coding agents, sold to AI developers rather than as an end-user coding product."
+  },
+  {
+    "slug": "sully-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.75,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "Sully.ai deploys a team of autonomous AI agents to run entire hospital operations — primarily operational and administrative workflows (scheduling, billing, coordination) rather than direct clinical care. The breadth of hospital operations skews administrative."
+  },
+  {
+    "slug": "sunlight",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Business Operations > Finance, Accounting & Procurement",
+    "rationale": "Sunlight is the intelligence and execution layer for agentic B2B card payments — automating the process of moving B2B payment volume onto card with AI agents that determine routing and supplier adoption. This is a payments infrastructure play in financial services."
+  },
+  {
+    "slug": "supadock",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Logistics, Supply Chain & Fleet",
+    "confidence": 0.92,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Supadock builds AI workers for freight logistics operations — handling calls, documents, and signatures in the freight workflow — a vertical product requiring deep freight industry knowledge."
+  },
+  {
+    "slug": "supafax",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Meetings, Documents & Collaboration",
+    "confidence": 0.85,
+    "adjacent": "Personal AI > Assist & Discover > Personal Assistants & Search",
+    "rationale": "Supafax is an AI agent that lives in the inbox and proactively manages email and calendar — a professional productivity tool for knowledge workers, fitting the Meetings, Documents & Collaboration segment."
+  },
+  {
+    "slug": "superagent",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "AI Security, Safety & Governance",
+    "confidence": 0.88,
+    "adjacent": "Horizontal Work > Software Engineering & IT > Testing, Quality & App Security",
+    "rationale": "Superagent helps AI-native developers trust what they merge, control what their agents do, and demonstrate safety to users — an AI security and governance tool whose buyer is the AI developer team, squarely in the enabling layer."
+  },
+  {
+    "slug": "superb-ai",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Inference, Serving & MLOps",
+    "confidence": 0.70,
+    "adjacent": "Enabling AI > Data & Context > Data Acquisition & Labeling",
+    "rationale": "Superb AI is an end-to-end computer vision MLOps platform spanning data labeling, model training, and deployment — the MLOps label captures the full lifecycle, though the platform also has strong data labeling capabilities that make adjacent classification plausible."
+  },
+  {
+    "slug": "superbar",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.80,
+    "adjacent": "Horizontal Work > Revenue > Customer Support & Success",
+    "rationale": "Superbar instantly answers questions on a website and drives conversions 24/7 — a sales conversion tool functioning as an AI salesperson on the website, oriented toward lead conversion and revenue generation."
+  },
+  {
+    "slug": "supercontrast",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Content, Design & Media Production",
+    "confidence": 0.75,
+    "adjacent": "Personal AI > Create & Produce > Personal Creation & Productivity",
+    "rationale": "Supercontrast is an AI co-pilot for design, evolved from Gencraft (an AI art generator). The positioning as a professional design co-pilot targets business creative teams, placing it in B2B content/design production rather than personal creation."
+  },
+  {
+    "slug": "superglue",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.68,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Superglue learns how enterprise systems work from company knowledge and performs system connection, migration, and implementation — akin to AI-assisted integration engineering. The buyer is an IT/engineering team, though the scope of enterprise systems integration also touches back-office operations."
+  },
+  {
+    "slug": "superkalam",
+    "l1": "Personal AI",
+    "l2": "Learn & Advance",
+    "l3": "Learning, Tutoring & Career",
+    "confidence": 0.88,
+    "adjacent": "Vertical Intelligence > Education & Training > Institutional Learning & Teaching",
+    "rationale": "SuperKalam is an AI-powered personal mentor for test preparation — a consumer-facing learning application where individual students are the primary users and beneficiaries."
+  },
+  {
+    "slug": "superlog",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "DevOps, SRE & IT Operations",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Software Engineering & IT > Testing, Quality & App Security",
+    "rationale": "Superlog makes software self-healing by triaging and resolving the alert stream from tools like Sentry and Datadog — an AI-native incident response and reliability platform for SRE and DevOps teams."
+  },
+  {
+    "slug": "superorder",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Restaurants, Hospitality & Travel",
+    "confidence": 0.88,
+    "adjacent": "Horizontal Work > Revenue > Marketing, Advertising & Growth",
+    "rationale": "Superorder provides AI customer reputation and performance management for restaurant chains — a vertical product requiring restaurant operations knowledge, serving the restaurant industry's operational and loyalty needs."
+  },
+  {
+    "slug": "superpowered-ai",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Retrieval, Memory & Knowledge",
+    "confidence": 0.92,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Superpowered AI provides an API for Retrieval Augmented Generation — enabling developers to build production-ready LLM applications with external knowledge access. This is exactly the RAG pipeline and knowledge retrieval infrastructure described in the L3 definition."
+  },
+  {
+    "slug": "superset",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.88,
+    "adjacent": "Horizontal Work > Software Engineering & IT > Coding, Build & Documentation",
+    "rationale": "Superset is an open-source IDE that helps engineers run hundreds of coding agents in parallel — a platform for orchestrating AI coding agents at scale, squarely in agent frameworks and orchestration infrastructure."
+  },
+  {
+    "slug": "superside",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Content, Design & Media Production",
+    "confidence": 0.90,
+    "adjacent": "Vertical Intelligence > Media & Entertainment > Media, Creator & Entertainment Operations",
+    "rationale": "Superside is an AI-first creative partner for enterprise marketing and creative teams — a professional creative services and tooling platform helping enterprise buyers produce marketing content and design assets at scale."
+  },
+  {
+    "slug": "superunit",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "HR, Recruiting & Workforce",
+    "confidence": 0.80,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Superunit deploys AI voice and email agents to complete employment verifications for background check companies — a workforce/HR process automation tool specific to the hiring verification workflow."
+  },
+  {
+    "slug": "sureform",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Acquisition & Labeling",
+    "confidence": 0.88,
+    "adjacent": "Enabling AI > Data & Context > Synthetic & Multimodal Data",
+    "rationale": "Sureform collects high-quality real-world human data across diverse interactions and environments to advance multimodal and embodied AI — a data collection and acquisition company serving AI labs and model developers."
+  },
+  {
+    "slug": "surface-labs",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Revenue > Marketing, Advertising & Growth",
+    "rationale": "Surface Labs builds an AI-powered marketing ops platform that captures, qualifies, and converts inbound B2B leads through intelligent contact forms — primarily a lead capture and conversion tool for the sales funnel."
+  },
+  {
+    "slug": "sway-finance",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.85,
+    "adjacent": "Vertical Intelligence > Financial Services & Insurance > Banking, Lending, Payments & Investing",
+    "rationale": "Sway brings AI to the accounting industry with automated bookkeeping as its first product — a horizontal accounting automation tool targeting businesses across industries, not a bank or financial institution."
+  },
+  {
+    "slug": "swayable",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Search, Research & Analytics",
+    "rationale": "Swayable predicts consumer opinion and the impact of marketing content for brands and advocacy groups — a marketing intelligence and content effectiveness measurement platform for marketing teams."
+  },
+  {
+    "slug": "sweep",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Sweep is the best AI coding assistant and autocomplete for JetBrains IDEs — a developer productivity tool squarely in the coding and developer tooling segment."
+  },
+  {
+    "slug": "sweetspot",
+    "l1": "Vertical Intelligence",
+    "l2": "Public Sector",
+    "l3": "Government & Public Administration",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Revenue > Sales & Prospecting",
+    "rationale": "Sweetspot is an all-in-one government sales platform helping businesses find, manage, and respond to government contracts — deeply embedded in government procurement workflows and requiring knowledge of the government contracting domain."
+  },
+  {
+    "slug": "swerve",
+    "l1": "Personal AI",
+    "l2": "Play & Experience",
+    "l3": "Games & Entertainment",
+    "confidence": 0.82,
+    "adjacent": "Personal AI > Relate & Belong > Social, Companionship & Communication",
+    "rationale": "Swerve is a consumer AI character chat app that immerses users in rich stories and conversations — an entertainment experience for individual users, fitting the games and entertainment bucket over companionship given the immersive storytelling focus."
+  },
+  {
+    "slug": "swif-ai",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "AI Security, Safety & Governance",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Software Engineering & IT > Testing, Quality & App Security",
+    "rationale": "Swif.ai is a Security & Compliance UEM positioned as 'the guardrail for AI on every device' — managing device security and compliance for AI-heavy environments. The AI-specific framing and guardrail positioning places it in the enabling AI security layer."
+  },
+  {
+    "slug": "swipe-2",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.80,
+    "adjacent": "Vertical Intelligence > Financial Services & Insurance > Banking, Lending, Payments & Investing",
+    "rationale": "Swipe is a billing, payments, and invoicing app for small businesses in India — an SMB finance and accounting tool. The AI accountant framing reinforces the Finance & Accounting segment."
+  },
+  {
+    "slug": "sygaldry-technologies",
+    "l1": "Enabling AI",
+    "l2": "Compute & Silicon",
+    "l3": "AI Accelerators & Semiconductors",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Compute & Silicon > Cloud, GPU & Distributed Compute",
+    "rationale": "Sygaldry builds quantum-accelerated AI servers to speed up training and inference — hardware acceleration for AI workloads that qualifies as an AI accelerator product, though the quantum angle is novel within this segment."
+  },
+  {
+    "slug": "sylvian",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.78,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Sylvian helps companies build specialized AI agents — a platform or tooling layer for agent creation, serving AI developers and teams rather than being an end-user application itself."
+  },
+  {
+    "slug": "symphony",
+    "l1": "Vertical Intelligence",
+    "l2": "Education & Training",
+    "l3": "Workforce & Skills Training",
+    "confidence": 0.90,
+    "adjacent": "Vertical Intelligence > Education & Training > Institutional Learning & Teaching",
+    "rationale": "Symphony helps enterprises train customer-facing employees through interactive AI voice simulations of real-world scenarios — an employer-led workforce training tool specifically for professional skill development and practice."
+  },
+  {
+    "slug": "symplex",
+    "l1": "Enabling AI",
+    "l2": "Models & Training",
+    "l3": "AI Research & Reasoning Systems",
+    "confidence": 0.82,
+    "adjacent": "Enabling AI > Models & Training > Training, Fine-tuning & Optimization",
+    "rationale": "Symplex was an applied reinforcement learning research laboratory (acquired by Scale AI) — a research organization advancing RL methods as its core output, fitting the AI Research & Reasoning Systems segment."
+  },
+  {
+    "slug": "synapse-semiconductor",
+    "l1": "Enabling AI",
+    "l2": "Compute & Silicon",
+    "l3": "Edge & Specialized Compute",
+    "confidence": 0.90,
+    "adjacent": "Enabling AI > Compute & Silicon > AI Accelerators & Semiconductors",
+    "rationale": "Synapse Semiconductor collapses the edge AI vision hardware stack into one wafer — a semiconductor company building specialized hardware for on-device AI vision in resource-constrained environments, matching Edge & Specialized Compute."
+  }
+]

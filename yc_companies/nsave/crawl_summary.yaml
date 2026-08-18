@@ -1,0 +1,58 @@
+slug: nsave
+name: nsave
+website: https://www.nsave.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.nsave.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.nsave.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.nsave.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.nsave.com/en-bd/pricing
+    route: /en-bd/pricing
+    file: en-bd/pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.nsave.com/en-pk/pricing
+    route: /en-pk/pricing
+    file: en-pk/pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.nsave.com/en-eg/pricing
+    route: /en-eg/pricing
+    file: en-eg/pricing.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.nsave.com/images/accounts/hero.jpg
+    file: 01_hero.jpg
+  - url: https://www.nsave.com/images/accounts/receive.jpg
+    file: 02_receive.jpg
+  - url: https://www.nsave.com/images/accounts/transfer.jpg
+    file: 03_transfer.jpg
+  - url: https://www.nsave.com/images/accounts/convert.jpg
+    file: 04_convert.jpg
+  - url: https://www.nsave.com/images/shared/testimonial-remote-workers.jpg
+    file: 05_testimonial-remote-workers.jpg
+  - url: https://www.nsave.com/images/shared/testimonial-freelancers.jpg
+    file: 06_testimonial-freelancers.jpg
+  - url: https://www.nsave.com/images/shared/testimonial-travelers.jpg
+    file: 07_testimonial-travelers.jpg
+  - url: https://www.nsave.com/images/news/publications.png
+    file: 08_publications.png

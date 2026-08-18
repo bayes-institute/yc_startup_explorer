@@ -1,0 +1,58 @@
+slug: cumbuca
+name: Cumbuca
+website: https://www.cumbuca.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.cumbuca.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 6
+  - url: https://www.cumbuca.com/launchweek/
+    route: /launchweek/
+    file: launchweek.md
+    status: success
+    images_saved: 2
+  - url: https://www.cumbuca.com/escala/
+    route: /escala/
+    file: escala.md
+    status: success
+    images_saved: 0
+  - url: https://www.cumbuca.com/newsroom/
+    route: /newsroom/
+    file: newsroom.md
+    status: success
+    images_saved: 0
+  - url: https://www.cumbuca.com/en/
+    route: /en/
+    file: en.md
+    status: success
+    images_saved: 0
+  - url: https://www.cumbuca.com/ouvidoria/
+    route: /ouvidoria/
+    file: ouvidoria.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.cumbuca.com/assets/logos/pymnts-white.svg
+    file: 03_pymnts-white.svg
+  - url: https://www.cumbuca.com/assets/logos/pymnts-white.svg
+    file: 04_pymnts-white.svg
+  - url: https://www.cumbuca.com/assets/cumbuca-white.svg
+    file: 05_cumbuca-white.svg
+  - url: https://www.cumbuca.com/assets/logos/rbi-white.svg
+    file: 06_rbi-white.svg
+  - url: https://www.cumbuca.com/assets/logos/rbi-white.svg
+    file: 07_rbi-white.svg
+  - url: https://www.cumbuca.com/assets/logos/thepaypers-white.svg
+    file: 08_thepaypers-white.svg
+  - url: https://www.cumbuca.com/assets/logos/yc-white.svg
+    file: 07_yc-white.svg
+  - url: https://www.cumbuca.com/assets/logos/lsvp-white.svg
+    file: 08_lsvp-white.svg

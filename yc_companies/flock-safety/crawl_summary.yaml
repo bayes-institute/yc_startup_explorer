@@ -1,0 +1,59 @@
+slug: flock-safety
+name: Flock Safety
+website: http://www.flocksafety.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://www.flocksafety.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://www.flocksafety.com/use-case/event-security
+    route: /use-case/event-security
+    file: use-case/event-security.md
+    status: success
+    images_saved: 7
+  - url: https://www.flocksafety.com/use-case/parking-lot-security
+    route: /use-case/parking-lot-security
+    file: use-case/parking-lot-security.md
+    status: success
+    images_saved: 0
+  - url: https://www.flocksafety.com/products/mobile-security-trailer
+    route: /products/mobile-security-trailer
+    file: products/mobile-security-trailer.md
+    status: success
+    images_saved: 0
+  - url: https://www.flocksafety.com/products/flock-aerodome-drone-as-automated-security
+    route: /products/flock-aerodome-drone-as-automated-security
+    file: products/flock-aerodome-drone-as-automated-security.md
+    status: success
+    images_saved: 0
+  - url: https://www.flocksafety.com/ebooks/commercial-property-management-security-a-buyers-guide-use-cases
+    route: /ebooks/commercial-property-management-security-a-buyers-guide-use-cases
+    file: ebooks/commercial-property-management-security-a-buyers-guide-use-cases.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://cdn.prod.website-files.com/6821cc9ecc966b7f252b372e/6a5e46c69974fd831e5e2350_5p-most-wanted-family-reax-pkg_00.00.26.56.webp
+    file: 01_6a5e46c69974fd831e5e2350_5p-most-wan.webp
+  - url: https://cdn.prod.website-files.com/6821cc9ecc966b7f252b372e/6828a219a406b7094b775ecf_cs-highlight_bg.svg
+    file: 02_6828a219a406b7094b775ecf_cs-highligh.svg
+  - url: https://cdn.prod.website-files.com/6821cc9ecc966b7f252b372e/6827b897a8fb029691b30e71_cta-right.svg
+    file: 03_6827b897a8fb029691b30e71_cta-right.svg
+  - url: https://cdn.prod.website-files.com/6821cc9ecc966b7f252b372e/6827b89732136356cd88dfc4_cta-left.svg
+    file: 04_6827b89732136356cd88dfc4_cta-left.svg
+  - url: https://cdn.prod.website-files.com/6821cc9ecc966b7f252b372e/6829f139a2eed4580fd4c99f_uc_stat-bg_01.svg
+    file: 05_6829f139a2eed4580fd4c99f_uc_stat-bg_.svg
+  - url: https://cdn.prod.website-files.com/6821cc9ecc966b7f252b372e/6829f13837886b5d5be6cb32_uc_stat-bg_02.svg
+    file: 06_6829f13837886b5d5be6cb32_uc_stat-bg_.svg
+  - url: https://cdn.prod.website-files.com/6821cc9ecc966b7f252b372e/6829f13816de3744b0075a13_uc_stat-bg_03.svg
+    file: 07_6829f13816de3744b0075a13_uc_stat-bg_.svg
+  - url: https://cdn.prod.website-files.com/6821cc9ecc966b7f252b372e/6829f1ed292840b5a76dd7c7_uc_stat-bg-mob_01.svg
+    file: 08_6829f1ed292840b5a76dd7c7_uc_stat-bg-.svg

@@ -1,0 +1,62 @@
+slug: clinikally
+name: Clinikally
+website: https://www.clinikally.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.clinikally.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.clinikally.com/products/mintop-forte-2-solution?variant=43737711116535
+    route: /products/mintop-forte-2-solution
+    file: products/mintop-forte-2-solution.md
+    status: success
+    images_saved: 0
+  - url: https://www.clinikally.com/products/mintop-forte-10-solution?variant=43732435108087
+    route: /products/mintop-forte-10-solution
+    file: products/mintop-forte-10-solution.md
+    status: success
+    images_saved: 0
+  - url: https://www.clinikally.com/products/ipca-kera-fm-5-topical-solution?variant=43587278668023
+    route: /products/ipca-kera-fm-5-topical-solution
+    file: products/ipca-kera-fm-5-topical-solution.md
+    status: success
+    images_saved: 0
+  - url: https://www.clinikally.com/products/minokem-f-5-solution?variant=43771762999543
+    route: /products/minokem-f-5-solution
+    file: products/minokem-f-5-solution.md
+    status: success
+    images_saved: 0
+  - url: https://www.clinikally.com/products/tugain-solution-5?variant=43587318972663
+    route: /products/tugain-solution-5
+    file: products/tugain-solution-5.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://www.clinikally.com/cdn/shop/products/9.ProtectBarelyonFluidSunscreenSPF50_900_w_x675_h_-01_1.jpg?v=1669182165&width=3750
+    file: 01_9_ProtectBarelyonFluidSunscreenSPF50.jpg
+  - url: >-
+      https://www.clinikally.com/cdn/shop/products/9.ProtectBarelyonFluidSunscreenSPF50_900_w_x675_h_-03_1.jpg?v=1669188291&width=3750
+    file: 02_9_ProtectBarelyonFluidSunscreenSPF50.jpg
+  - url: https://www.clinikally.com/cdn/shop/products/unhide_RetiBrightNightCream-01.jpg?v=1669188220&width=3750
+    file: 03_unhide_RetiBrightNightCream-01.jpg
+  - url: https://www.clinikally.com/cdn/shop/products/unhide_RetiBrightNightCream-03.jpg?v=1669188288&width=3750
+    file: 04_unhide_RetiBrightNightCream-03.jpg
+  - url: >-
+      https://www.clinikally.com/cdn/shop/products/ScalpePlusExpertAntiDandruffShampoo_900_w_x675_h_-01.jpg?v=1669181259&width=3750
+    file: 05_ScalpePlusExpertAntiDandruffShampoo_.jpg
+  - url: >-
+      https://www.clinikally.com/cdn/shop/products/ScalpePlusExpertAntiDandruffShampoo_900_w_x675_h_-03.jpg?v=1669181272&width=3750
+    file: 06_ScalpePlusExpertAntiDandruffShampoo_.jpg
+  - url: https://www.clinikally.com/cdn/shop/products/BrilanteIntenseBrighteningSerum_03.jpg?v=1667050716&width=2667
+    file: 07_BrilanteIntenseBrighteningSerum_03.jpg
+  - url: https://www.clinikally.com/cdn/shop/products/BrilanteIntenseBrighteningSerum_02.jpg?v=1667050716&width=2667
+    file: 08_BrilanteIntenseBrighteningSerum_02.jpg

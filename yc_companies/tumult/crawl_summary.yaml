@@ -1,0 +1,58 @@
+slug: tumult
+name: Tumult
+website: https://tumult.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://tumult.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://tumult.com/hype/faq/
+    route: /hype/faq/
+    file: hype/faq.md
+    status: success
+    images_saved: 0
+  - url: https://tumult.com/whisk/faq/
+    route: /whisk/faq/
+    file: whisk/faq.md
+    status: success
+    images_saved: 0
+  - url: https://tumult.com/whisk/documentation/v2/app-security.html#app-sandboxing
+    route: /whisk/documentation/v2/app-security.html
+    file: whisk/documentation/v2/app-security.html.md
+    status: success
+    images_saved: 5
+  - url: https://tumult.com/whisk/documentation/v2/version-history.html
+    route: /whisk/documentation/v2/version-history.html
+    file: whisk/documentation/v2/version-history.html.md
+    status: success
+    images_saved: 0
+  - url: https://tumult.com/hype/
+    route: /hype/
+    file: hype.md
+    status: success
+    images_saved: 3
+images:
+  - url: https://tumult.com/whisk/documentation/v2/file-access-prefs.jpg
+    file: 01_file-access-prefs.jpg
+  - url: https://tumult.com/whisk/documentation/v2/sandbox-open-panel.jpg
+    file: 02_sandbox-open-panel.jpg
+  - url: https://tumult.com/whisk/documentation/v2/sandbox-prompt.jpg
+    file: 03_sandbox-prompt.jpg
+  - url: https://tumult.com/whisk/documentation/v2/gatekeeper.jpg
+    file: 04_gatekeeper.jpg
+  - url: https://tumult.com/whisk/documentation/v2/clear-file-access.jpg
+    file: 05_clear-file-access.jpg
+  - url: https://tumult.com/img/facebook-circleicon.svg
+    file: 06_facebook-circleicon.svg
+  - url: https://tumult.com/img/instagram-logo.svg
+    file: 07_instagram-logo.svg
+  - url: https://tumult.com/hype/img/youtube-subscribe.svg
+    file: 08_youtube-subscribe.svg

@@ -1,0 +1,58 @@
+slug: dojah-inc
+name: Dojah Inc
+website: https://www.dojah.io
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.dojah.io
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://dojah.io/use-cases/aml
+    route: /use-cases/aml
+    file: use-cases/aml.md
+    status: success
+    images_saved: 0
+  - url: https://dojah.io/use-cases/payment
+    route: /use-cases/payment
+    file: use-cases/payment.md
+    status: success
+    images_saved: 0
+  - url: https://dojah.io/use-cases/chargeback
+    route: /use-cases/chargeback
+    file: use-cases/chargeback.md
+    status: success
+    images_saved: 0
+  - url: https://dojah.io/all-products/government-id-verification
+    route: /all-products/government-id-verification
+    file: all-products/government-id-verification.md
+    status: success
+    images_saved: 0
+  - url: https://dojah.io/all-products/document-verification
+    route: /all-products/document-verification
+    file: all-products/document-verification.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://dojah.io/_next/static/media/otherHeroImage.31e5bd12.svg
+    file: 01_otherHeroImage_31e5bd12.svg
+  - url: https://dojah.io/_next/static/media/amlCheck.3b06d5a3.svg
+    file: 02_amlCheck_3b06d5a3.svg
+  - url: https://dojah.io/_next/static/media/govtCard.1973eeda.svg
+    file: 03_govtCard_1973eeda.svg
+  - url: https://dojah.io/_next/static/media/ipAddress.d4f301b9.svg
+    file: 04_ipAddress_d4f301b9.svg
+  - url: https://dojah.io/_next/static/media/zenith-logo.5947eb0b.svg
+    file: 05_zenith-logo_5947eb0b.svg
+  - url: https://dojah.io/_next/static/media/opay-logo.9530aab9.svg
+    file: 06_opay-logo_9530aab9.svg
+  - url: https://dojah.io/_next/static/media/mkobo-logo.1aa54565.svg
+    file: 07_mkobo-logo_1aa54565.svg
+  - url: https://dojah.io/_next/static/media/fcmb-logo.b4a0b2c1.svg
+    file: 08_fcmb-logo_b4a0b2c1.svg

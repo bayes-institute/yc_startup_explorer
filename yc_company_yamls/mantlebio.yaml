@@ -1,0 +1,61 @@
+slug: mantlebio
+name: MantleBio
+url: https://www.ycombinator.com/companies/mantlebio
+tagline: Transform scientific data into discoveries
+description: Mantle brings modern data engineering to the lab to help scientists turn insights into world-changing breakthroughs.
+batch: S23
+batch_name: Summer 2023
+status: Inactive
+year_founded: 2023
+team_size: 7
+location: null
+city: null
+country: null
+industries:
+  - SaaS
+  - Biotech
+  - Data Science
+market_industries:
+  primary: Software
+  secondary: Healthcare
+  segment:
+    l1: Vertical & Industry-Specific Software
+    l2: Healthcare, Life Sciences & Regulated Industries
+    confidence: 0.78
+    adjacent: Vertical & Industry-Specific Software > Scientific, Media & Specialized Domain Software
+    rationale: MantleBio brings modern data engineering to biological research labs to turn scientific insights into discoveries, serving life sciences researchers. It straddles Healthcare/Life Sciences and Scientific Software, but life sciences data pipelines map more naturally to the Healthcare, Life Sciences & Regulated Industries segment.
+tags: null
+links:
+  website: https://www.mantlebio.com
+  linkedin: https://www.linkedin.com/company/mantlebio/
+  twitter: https://twitter.com/mantlebio
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Emily Damato
+    role: Founder
+    bio: CEO and Co-Founder of MantleBio, modern data engineering for biotech. Previously developed software at GRAIL, Arsenal Bio, and The Broad Institute. MIT Computer Science and Biology. 10+ years at the intersection of computer science and life science.
+    twitter: https://twitter.com/damato_emily
+    linkedin: https://linkedin.com/in/emily-damato-36932523
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/78b9808f1e62aa083dd6d0e1a05e6d7d56f2169d.jpg
+  - name: Madeline Schade
+    role: Founder
+    bio: CTO and Co-Founder of MantleBio. Previously worked as a software engineer at Google, Arsenal Bio and GRAIL.
+    twitter: https://twitter.com/SchadeMadeline
+    linkedin: https://linkedin.com/in/madeline-schade
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/e8c503fd7daf298aa41440bb472880783bf8898c.jpg
+news: []
+launches:
+  - title: MantleBio - Helping scientists transform data into discoveries
+    url: https://www.ycombinator.com/launches/LRH-mantlebio-helping-scientists-transform-data-into-discoveries
+    date: null
+  - title: '🔬 MantleBio: Scaling data driven discovery for biotech'
+    url: https://www.ycombinator.com/launches/IyT-mantlebio-scaling-data-driven-discovery-for-biotech
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 28967
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/15716b62f7c6d475631f039d985c650683ee0837.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

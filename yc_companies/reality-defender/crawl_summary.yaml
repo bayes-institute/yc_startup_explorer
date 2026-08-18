@@ -1,0 +1,46 @@
+slug: reality-defender
+name: Reality Defender
+website: http://www.realitydefender.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 7
+pages_failed: 0
+images_downloaded: 0
+error: null
+pages:
+  - url: http://www.realitydefender.com
+    route: /
+    file: index.md
+    status: success
+    images: 0
+  - url: https://www.realitydefender.com/solutions/access-security-fraud-prevention
+    route: /solutions/access-security-fraud-prevention
+    file: solutions/access-security-fraud-prevention.md
+    status: success
+    images: 0
+  - url: https://www.realitydefender.com/solutions/enterprise
+    route: /solutions/enterprise
+    file: solutions/enterprise.md
+    status: success
+    images: 0
+  - url: https://www.realitydefender.com/solutions
+    route: /solutions
+    file: solutions.md
+    status: success
+    images: 0
+  - url: https://www.realitydefender.com/solutions/secure-video-conferencing
+    route: /solutions/secure-video-conferencing
+    file: solutions/secure-video-conferencing.md
+    status: success
+    images: 0
+  - url: https://www.realitydefender.com/solutions/brand-executive-protection
+    route: /solutions/brand-executive-protection
+    file: solutions/brand-executive-protection.md
+    status: success
+    images: 0
+  - url: https://www.realitydefender.com/solutions/finance
+    route: /solutions/finance
+    file: solutions/finance.md
+    status: success
+    images: 0
+images: []

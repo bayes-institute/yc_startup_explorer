@@ -1,0 +1,54 @@
+slug: grai
+name: Grai
+url: https://www.ycombinator.com/companies/grai
+tagline: Open source version control for metadata
+description: Grai is open source version control for metadata. We can determine how database changes will affect deployed machine learning models, apis, and dashboards because we understand how data relates across systems which don’t otherwise talk to each other.
+batch: S22
+batch_name: Summer 2022
+status: Inactive
+year_founded: 2021
+team_size: 3
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Developer Tools
+  - SaaS
+  - Analytics
+  - Open Source
+  - Data Engineering
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Data Analytics & Intelligence Software
+    l2: Data Quality, Governance & Pipeline Operations
+    confidence: 0.85
+    adjacent: Developer Platform & Infrastructure > Databases, Storage & Data Engineering Infrastructure
+    rationale: Grai is open-source version control for metadata, enabling data teams to understand cross-system data lineage so they can predict downstream impacts of database changes on ML models, APIs, and dashboards. This is data governance and pipeline quality tooling for data engineering teams.
+tags: null
+links:
+  website: https://www.grai.io
+  linkedin: https://www.linkedin.com/company/grai-io/
+  twitter: null
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/grai
+  github: https://github.com/grai-io
+founders:
+  - name: Ian Eaves
+    role: Founder
+    bio: Ian is a recovering ex-physicist turned machine learning engineer with experience building MLE teams everywhere from startups (Bellhops) to fortune 50 companies (Centene). An active open source contributor he's written software with over 11M downloads (Visions). Grai was born from the pain of working on distributed data particularly within enterprise settings.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/ieaves/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a0e6ffe7f84a454640193fd1395f3940c644a5db.jpg
+news: []
+launches:
+  - title: ✨ Grai - Open-source version control for metadata
+    url: https://www.ycombinator.com/launches/H8h-grai-open-source-version-control-for-metadata
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 27040
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/217dbf57c9649c7822bbee101a62b2d34a750a85.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

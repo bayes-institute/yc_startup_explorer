@@ -1,0 +1,60 @@
+slug: dropprint-genomics
+name: Dropprint Genomics
+url: https://www.ycombinator.com/companies/dropprint-genomics
+tagline: The better way to run single cell genomics
+description: "Who we are?\r\nWe write software that understands the activity of individual cells as opposed to all cells. This approach is novel because we are no longer looking at average signals and can be precise. It is like a police person trying to identify the speeding car, they won’t find it if they look at all the cars at once, rather they need to look at the speed of each individual car. This is the beauty of single cell genomics, we can now identify that speeding car.\r\n\r\nWhy now?\r\nThe biggest barrier for entry into the single cell genomics market are cost and data analysis. To that end, we have reduced the cost by 10-fold and built the computational infrastructure for scalability. Although single cell sequencing has only been around for about five years, we come from one of the top single cell genomics labs and were the first to process and analyze millions of immune cells. Thanks to our software solutions, we have been able to bring big data solutions to the immune system.\r\n\r\nWhere are we and where are we going?\r\nWe have generated a database of over 1 million immune cells spanning healthy, cancerous, and autoimmune immune cells and are growing through paid partnerships. Harnessing out database and ML software, we can take a data-centric approach for better target discovery. Fortunately, as our database continues to grow, our models will continue to learn for more precise, unbiased, and automated single cell genomics.\r\n\r\nThank you! "
+batch: W20
+batch_name: Winter 2020
+status: Acquired
+year_founded: null
+team_size: 2
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Genomics
+market_industries:
+  primary: Healthcare
+  secondary: null
+  segment:
+    l1: Life Sciences & Biotechnology
+    l2: Genomics, Gene Therapy & Cell Engineering
+    l3: Genomics Tools, Sequencing & Bioinformatics
+    confidence: 0.85
+    rationale: Software platform for single-cell genomics analysis; enables researchers to analyze individual cell activity.
+tags: null
+links:
+  website: http://dropprintgen.com/
+  linkedin: null
+  twitter: null
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Rachel Gate
+    role: Founder
+    bio: |
+      PhD bioinformatics (UCSF) | Cofounder of Dropprint Genomics (W20; acquired by Immunai) | Currently building out new businesses lines in biotech
+    twitter: null
+    linkedin: https://www.linkedin.com/in/rachelegate
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d598c1aad7bf7ba807d7502d22cc8969a74940e6.jpg
+  - name: Meena Subramaniam
+    role: Founder
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/meenasub/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/219705b7d5d4b4749a7bb6c2b826597fe48c2885.jpg
+  - name: Jimmie Ye
+    role: Founder
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/chun-jimmie-ye-33a7666b/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/503ab0516c0d1ea16f1a4d64746349bf610dbe17.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 13219
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/8a62183607b4b9bdab50ebbf69002d2bc70f53e2.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

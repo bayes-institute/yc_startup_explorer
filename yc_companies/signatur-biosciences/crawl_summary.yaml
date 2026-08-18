@@ -1,0 +1,66 @@
+slug: signatur-biosciences
+name: Signatur Biosciences
+website: https://www.signatur.bio/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.signatur.bio/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 6
+  - url: https://www.signatur.bio/cart
+    route: /cart
+    file: cart.md
+    status: success
+    images_saved: 0
+  - url: https://www.signatur.bio/technology
+    route: /technology
+    file: technology.md
+    status: success
+    images_saved: 2
+  - url: https://www.signatur.bio/team
+    route: /team
+    file: team.md
+    status: success
+    images_saved: 0
+  - url: https://www.signatur.bio/updates
+    route: /updates
+    file: updates.md
+    status: success
+    images_saved: 0
+  - url: https://www.signatur.bio/updates/Blog%20Post%20Title%20One-lnxl2
+    route: /updates/Blog%20Post%20Title%20One-lnxl2
+    file: updates/Blog%20Post%20Title%20One-lnxl2.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://images.squarespace-cdn.com/content/v1/629d2964307b747833657cb6/5589aea4-73d4-4d95-835e-48c114cedf1c/fondo-0.jpg
+    file: 01_fondo-0.jpg
+  - url: >-
+      https://images.squarespace-cdn.com/content/v1/629d2964307b747833657cb6/35f48371-ac17-4062-a49d-9ef1e3b9b611/fondo-1-hi.png
+    file: 02_fondo-1-hi.png
+  - url: >-
+      https://images.squarespace-cdn.com/content/v1/629d2964307b747833657cb6/ca0c587b-4934-4102-abb8-a6c881b1d910/iStock-1290561148.jpg
+    file: 05_iStock-1290561148.jpg
+  - url: >-
+      https://images.squarespace-cdn.com/content/v1/629d2964307b747833657cb6/db79947b-b9c1-4920-88cd-c215ec4dd74b/Plate+Preparation.jpg
+    file: 06_Plate_Preparation.jpg
+  - url: >-
+      https://images.squarespace-cdn.com/content/v1/629d2964307b747833657cb6/6b6d743c-266d-453c-bc35-b7e4ec7cd9b3/SBRI+ChatGPT+Image+Nov+10%2C+2025%2C+07_47_21+PM.png
+    file: 07_SBRI_ChatGPT_Image_Nov_10_2C_2025_2C.png
+  - url: >-
+      https://images.squarespace-cdn.com/content/v1/629d2964307b747833657cb6/1932fd1a-d206-49d9-b232-eef0882c245d/oxford.png
+    file: 08_oxford.png
+  - url: >-
+      https://images.squarespace-cdn.com/content/v1/629d2964307b747833657cb6/493533af-ea63-44af-9a14-bdaa3514fdba/fondo-5.png
+    file: 07_fondo-5.png
+  - url: >-
+      https://images.squarespace-cdn.com/content/v1/629d2964307b747833657cb6/ca8bb565-5581-4883-9802-86189ee2aab0/De-coding.jpg
+    file: 08_De-coding.jpg

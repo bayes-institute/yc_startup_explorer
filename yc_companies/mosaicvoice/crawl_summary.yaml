@@ -1,0 +1,58 @@
+slug: mosaicvoice
+name: MosaicVoice
+website: https://mosaicvoice.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://mosaicvoice.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.mosaicvoice.ai/security
+    route: /security
+    file: security.md
+    status: success
+    images_saved: 0
+  - url: https://www.mosaicvoice.ai/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.mosaicvoice.ai/demo
+    route: /demo
+    file: demo.md
+    status: success
+    images_saved: 0
+  - url: https://www.mosaicvoice.ai/blog/why-ai-makes-consistency-more-important-than-speed
+    route: /blog/why-ai-makes-consistency-more-important-than-speed
+    file: blog/why-ai-makes-consistency-more-important-than-speed.md
+    status: success
+    images_saved: 0
+  - url: https://www.mosaicvoice.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.mosaicvoice.ai/assets/testimonial-thumbnail-13d7dd70.png
+    file: 01_testimonial-thumbnail-13d7dd70.png
+  - url: https://www.mosaicvoice.ai/assets/relatecare-thumbnail-eadc3e11.png
+    file: 02_relatecare-thumbnail-eadc3e11.png
+  - url: https://www.mosaicvoice.ai/assets/customers/customer_2-f9e8eb0b.png
+    file: 03_customer_2-f9e8eb0b.png
+  - url: https://www.mosaicvoice.ai/assets/customers/customer_3-22078581.png
+    file: 04_customer_3-22078581.png
+  - url: https://www.mosaicvoice.ai/assets/customers/customer_4-3e699616.png
+    file: 05_customer_4-3e699616.png
+  - url: https://www.mosaicvoice.ai/assets/customers/customer_5-c5cc20aa.png
+    file: 06_customer_5-c5cc20aa.png
+  - url: https://www.mosaicvoice.ai/assets/customers/customer_6-44397439.png
+    file: 07_customer_6-44397439.png
+  - url: https://www.mosaicvoice.ai/assets/customers/customer_8-33a4f514.png
+    file: 08_customer_8-33a4f514.png

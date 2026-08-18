@@ -1,0 +1,50 @@
+slug: naborly
+name: Naborly
+url: https://www.ycombinator.com/companies/naborly
+tagline: A credit bureau for the renting generation.
+description: Naborly has reinvented how credit reports and scores work for the rental industry to help landlords know who they're renting to, while helping tenants build credit by just paying their rent.
+batch: W18
+batch_name: Winter 2018
+status: Acquired
+year_founded: 2016
+team_size: 25
+location: Toronto, Canada
+city: Toronto
+country: CA
+industries:
+  - Artificial Intelligence
+  - Fintech
+  - Real Estate
+market_industries:
+  primary: AI
+  secondary: Financial Services
+  segment:
+    l1: Vertical Intelligence
+    l2: Financial Services & Insurance
+    l3: Banking, Lending, Payments & Investing
+    confidence: 0.7
+    adjacent: Vertical Intelligence > Financial Services & Insurance > Fraud, Identity & Financial Compliance
+    rationale: Naborly has reinvented credit reporting and scoring for the rental market, serving landlords with tenant screening and helping renters build credit history; credit scoring is fundamentally a banking/lending product, though the identity verification component creates adjacency to Fraud, Identity & Financial Compliance.
+tags: null
+links:
+  website: https://naborly.com
+  linkedin: https://www.linkedin.com/company/naborly
+  twitter: https://twitter.com/naborly
+  facebook: https://www.facebook.com/naborly
+  crunchbase: https://www.crunchbase.com/organization/naborly
+  github: https://github.com/naborly
+founders:
+  - name: Dylan Lenz
+    role: Founder/CEO
+    bio: 'Dylan is a North American artist, entrepreneur, and venture capitalist. Beyond his art practice, Dylan is the Founder of Forestry Networks, and Managing Partner at Lenz Capital. Previously Dylan built and sold three software companies in the Finance, Real Estate, and Energy sectors including Naborly which he took to a 9-figure valuation prior to exit. '
+    twitter: https://twitter.com/dylanlenz
+    linkedin: https://ca.linkedin.com/in/dylanlenz
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/8cca25998c81be7f375df229c8506a0a98193ce8.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 1824
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/9f516caa1f20b2a80bf28606a9ba74d6a01704b2.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

@@ -1,0 +1,54 @@
+slug: blaxel
+name: Blaxel
+website: https://blaxel.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 4
+skipped: null
+error: null
+pages:
+  - url: https://blaxel.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://docs.blaxel.ai/Sandboxes/Overview#memory-and-filesystem
+    route: /Sandboxes/Overview
+    file: Sandboxes/Overview.md
+    status: success
+    images_saved: 4
+  - url: https://blaxel.ai/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://docs.blaxel.ai/Overview
+    route: /Overview
+    file: Overview.md
+    status: success
+    images_saved: 0
+  - url: https://docs.blaxel.ai/Tutorials/Overview
+    route: /Tutorials/Overview
+    file: Tutorials/Overview.md
+    status: success
+    images_saved: 0
+  - url: https://docs.blaxel.ai/Agent-drive/Overview
+    route: /Agent-drive/Overview
+    file: Agent-drive/Overview.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://mintcdn.com/blaxel/gz9f3VS4Gc515azY/img/general/sbx-lifecycle-light.webp?fit=max&auto=format&n=gz9f3VS4Gc515azY&q=85&s=eee91cb15d85ab40465c71cae61568c2
+    file: 01_sbx-lifecycle-light.webp
+  - url: >-
+      https://mintcdn.com/blaxel/gz9f3VS4Gc515azY/img/general/sbx-lifecycle-dark.webp?fit=max&auto=format&n=gz9f3VS4Gc515azY&q=85&s=67e587f03826a4792a84a355fc6371da
+    file: 02_sbx-lifecycle-dark.webp
+  - url: >-
+      https://mintcdn.com/blaxel/opPwRTewCbLy-pVp/Sandboxes/Overview/connect-web-terminal.webp?fit=max&auto=format&n=opPwRTewCbLy-pVp&q=85&s=7c041e4069f5b89f2e683b1a41a2c6e4
+    file: 03_connect-web-terminal.webp
+  - url: >-
+      https://mintcdn.com/blaxel/opPwRTewCbLy-pVp/Sandboxes/Overview/connect-terminal.webp?fit=max&auto=format&n=opPwRTewCbLy-pVp&q=85&s=fba98ffd2c325cc7679c786349c7f751
+    file: 04_connect-terminal.webp

@@ -1,0 +1,42 @@
+slug: insurf
+name: Insurf
+website: https://www.insurf.io
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.insurf.io
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.insurf.io/demo-live
+    route: /demo-live
+    file: demo-live.md
+    status: success
+    images_saved: 0
+  - url: https://www.insurf.io/demo
+    route: /demo
+    file: demo.md
+    status: success
+    images_saved: 0
+  - url: https://www.insurf.io/security
+    route: /security
+    file: security.md
+    status: success
+    images_saved: 0
+  - url: https://www.insurf.io/demo.mp4
+    route: /demo.mp4
+    file: demo.mp4.md
+    status: success
+    images_saved: 0
+  - url: https://www.insurf.io/.well-known/security.txt
+    route: /.well-known/security.txt
+    file: .well-known/security.txt.md
+    status: success
+    images_saved: 0
+images: []

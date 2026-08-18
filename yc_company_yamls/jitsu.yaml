@@ -1,0 +1,50 @@
+slug: jitsu
+name: Jitsu
+url: https://www.ycombinator.com/companies/jitsu
+tagline: Open-Source CDP (acquired by Helium Ventures)
+description: Jitsu is the fastest, most durable way to collect event data from every source - web, app, email, chatbot, CRM - into your data warehouse. 100% open-source. Purpose built, secure and ready in minutes.
+batch: S20
+batch_name: Summer 2020
+status: Acquired
+year_founded: 2020
+team_size: 4
+location: New York City, NY
+city: New York City
+country: US
+industries:
+  - SaaS
+  - B2B
+  - Open Source
+  - Data Engineering
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Data Analytics & Intelligence Software
+    l2: Marketing, Revenue & Attribution Analytics
+    confidence: 0.78
+    adjacent: Developer Platform & Infrastructure > APIs, Integration & Communication Infrastructure
+    rationale: Jitsu is an open-source Customer Data Platform that collects event data from web, app, email, and CRM sources into data warehouses. CDPs are explicitly listed in the Marketing, Revenue & Attribution Analytics boundary, though the event-collection API layer has developer infrastructure characteristics.
+tags: null
+links:
+  website: https://jitsu.com
+  linkedin: https://www.linkedin.com/company/jitsucom
+  twitter: https://twitter.com/jitsucom
+  facebook: null
+  crunchbase: null
+  github: https://github.com/jitsucom
+founders:
+  - name: Vladimir Klimontovich
+    role: Founder
+    bio: Vladimir is currently co-founder and CTO of Jitsu. Prior to Jitsu he was COO and co-founder of GetIntent, a high-performance AI-powered ad-tech platform.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/klimontovich/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/b5c7e9b487f69abfa26a171aab55030ace3ede75.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 19932
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/d2a6bc92874bce104c70f6971a040465116e2321.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

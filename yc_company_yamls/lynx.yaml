@@ -1,0 +1,62 @@
+slug: lynx
+name: Lynx
+url: https://www.ycombinator.com/companies/lynx
+tagline: AI platform for investigating and resolving engineering incidents
+description: Lynx is an AI platform that investigates and resolves engineering issues directly in your environment, from data anomalies to production outages. When incidents arise, Lynx will automatically gather information, pinpoint root causes, and execute solutions. Lynx makes incident resolution faster and more reliable, so teams can minimize downtime and focus on building.
+batch: W23
+batch_name: Winter 2023
+status: Inactive
+year_founded: 2023
+team_size: 5
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Artificial Intelligence
+  - Developer Tools
+  - DevOps
+  - AI Assistant
+market_industries:
+  primary: AI
+  secondary: null
+  segment:
+    l1: Horizontal Work
+    l2: Software Engineering & IT
+    l3: DevOps, SRE & IT Operations
+    confidence: 0.92
+    rationale: Lynx is an AI platform that investigates and resolves engineering incidents and production outages directly in the environment — a clear DevOps and SRE tool for incident response and operations reliability.
+tags: null
+links:
+  website: https://uselynx.ai
+  linkedin: null
+  twitter: null
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/codecomplete-ai
+  github: null
+founders:
+  - name: Max Lu
+    role: Founder
+    bio: Founder / CEO at Lynx
+    twitter: null
+    linkedin: https://www.linkedin.com/in/max-lu-a881b249/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/79ad3c95f1f37d0dff46a8d912bafb7a7a2f898f.jpg
+  - name: Lydia Ding
+    role: Founder
+    bio: Founder / COO at Lynx
+    twitter: null
+    linkedin: https://www.linkedin.com/in/lydia-ding/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/091567207db64e1702fa104875db11a631a42f51.jpg
+news: []
+launches:
+  - title: 'Lynx: AI Incident Resolution for Eng Teams'
+    url: https://www.ycombinator.com/launches/Mi3-lynx-ai-incident-resolution-for-eng-teams
+    date: null
+  - title: CodeComplete - GitHub Copilot for Enterprise
+    url: https://www.ycombinator.com/launches/Hxe-codecomplete-github-copilot-for-enterprise
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 27713
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/87bf8e05766a109cbdca1dfc5bfa3fa7f69f32d8.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

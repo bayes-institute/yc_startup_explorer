@@ -1,0 +1,58 @@
+slug: trelium
+name: Trelium
+website: https://www.trelium.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.trelium.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://www.trelium.com/use-cases
+    route: /use-cases
+    file: use-cases.md
+    status: success
+    images_saved: 2
+  - url: https://www.trelium.com/use-cases/sales
+    route: /use-cases/sales
+    file: use-cases/sales.md
+    status: success
+    images_saved: 4
+  - url: https://www.trelium.com/use-cases/operations
+    route: /use-cases/operations
+    file: use-cases/operations.md
+    status: success
+    images_saved: 0
+  - url: https://www.trelium.com/use-cases/logistics
+    route: /use-cases/logistics
+    file: use-cases/logistics.md
+    status: success
+    images_saved: 1
+  - url: https://www.trelium.com/use-cases/company-wide-intelligence
+    route: /use-cases/company-wide-intelligence
+    file: use-cases/company-wide-intelligence.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.trelium.com/agents/jae-3.png
+    file: 01_jae-3.png
+  - url: https://www.trelium.com/logos/brandmark-light.svg?dpl=dpl_DaLvasNFqAtQiX28KTtgidM4eF2r
+    file: 02_brandmark-light.svg
+  - url: https://www.trelium.com/logos/brandmark-light.svg?dpl=dpl_DaLvasNFqAtQiX28KTtgidM4eF2r
+    file: 03_brandmark-light.svg
+  - url: https://www.trelium.com/logos/salesforce-cloud.png?dpl=dpl_DaLvasNFqAtQiX28KTtgidM4eF2r
+    file: 04_salesforce-cloud.png
+  - url: https://www.trelium.com/logos/salesforce-cloud.png?dpl=dpl_DaLvasNFqAtQiX28KTtgidM4eF2r
+    file: 05_salesforce-cloud.png
+  - url: https://www.trelium.com/logos/printavo-transparent.png?dpl=dpl_DaLvasNFqAtQiX28KTtgidM4eF2r
+    file: 06_printavo-transparent.png
+  - url: https://www.trelium.com/logos/printavo-transparent.png?dpl=dpl_DaLvasNFqAtQiX28KTtgidM4eF2r
+    file: 07_printavo-transparent.png
+  - url: https://www.trelium.com/logos/salesforce-cloud.png?dpl=dpl_DaLvasNFqAtQiX28KTtgidM4eF2r
+    file: 08_salesforce-cloud.png

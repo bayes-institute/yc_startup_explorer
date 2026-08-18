@@ -1,0 +1,66 @@
+slug: bluumbio
+name: BLUUMBIO
+website: http://www.bluumbio.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://www.bluumbio.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 4
+  - url: https://www.bluumbio.com/story-1-1
+    route: /story-1-1
+    file: story-1-1.md
+    status: success
+    images_saved: 4
+  - url: https://www.bluumbio.com/cart
+    route: /cart
+    file: cart.md
+    status: success
+    images_saved: 0
+  - url: https://www.bluumbio.com/#page
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.bluumbio.com/new-page
+    route: /new-page
+    file: new-page.md
+    status: success
+    images_saved: 0
+  - url: https://www.bluumbio.com/store
+    route: /store
+    file: store.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://images.squarespace-cdn.com/content/v1/63d7f7403039dd190eb5ac75/d2d9d903-4fef-4ec2-a4eb-94cc5fcb101b/Untitled-1sArtboard+1.jpg
+    file: 01_Untitled-1sArtboard_1.jpg
+  - url: >-
+      https://images.squarespace-cdn.com/content/v1/63d7f7403039dd190eb5ac75/1b81a6e9-6947-4f02-8684-b1f966492398/edrick-krozendijk-25JxltstHSc-unsplash.jpg
+    file: 02_edrick-krozendijk-25JxltstHSc-unspla.jpg
+  - url: >-
+      https://images.squarespace-cdn.com/content/v1/63d7f7403039dd190eb5ac75/51aae457-fba0-4d78-ab9a-567f17469859/GettyImages-462556881.jpg
+    file: 03_GettyImages-462556881.jpg
+  - url: >-
+      https://images.squarespace-cdn.com/content/v1/63d7f7403039dd190eb5ac75/8dcb37c1-17f0-485a-a224-c539493afd25/GettyImavbrges-1180959579.jpg
+    file: 04_GettyImavbrges-1180959579.jpg
+  - url: >-
+      https://images.squarespace-cdn.com/content/v1/63d7f7403039dd190eb5ac75/f50112d8-d0c4-4d0a-a12c-87a9c0ba091c/BBG.jpg
+    file: 05_BBG.jpg
+  - url: >-
+      https://images.squarespace-cdn.com/content/v1/63d7f7403039dd190eb5ac75/3ab88f43-5962-4a4b-8e21-11c7a4d3c66c/BBG.jpg
+    file: 06_BBG.jpg
+  - url: >-
+      https://images.squarespace-cdn.com/content/v1/63d7f7403039dd190eb5ac75/0529cfba-9ed5-4667-b547-618f39ad10bb/Untitled-1sArtboard+1+copy.jpg
+    file: 07_Untitled-1sArtboard_1_copy.jpg
+  - url: >-
+      https://images.squarespace-cdn.com/content/v1/63d7f7403039dd190eb5ac75/ffb4608b-92da-44e9-8cea-f85d14eed978/rolands-varsbergs-s7fVceSaiiw-unsplash.jpg
+    file: 08_rolands-varsbergs-s7fVceSaiiw-unspla.jpg

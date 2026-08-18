@@ -1,0 +1,71 @@
+slug: framebase
+name: Framebase
+url: https://www.ycombinator.com/companies/framebase
+tagline: API for video.
+description: "Framebase is programmatic video.\r\n\r\nWriting applications which use video in a meaningful way is extremely difficult. And then there's the maintenance.\r\n\r\nFramebase makes video a first-class object. Instead of hiring a team to deal with transcoding configurations, device compatibility bugs, or CDN contracts, Framebase lets you add two lines of code to start treating videos as class instances.\r\n\r\nFramebase is a pivot of TapIn.tv, which is a Y Combinator S 2012 company."
+batch: S12
+batch_name: Summer 2012
+status: Inactive
+year_founded: null
+team_size: 2
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Video
+  - API
+market_industries:
+  primary: Software
+  secondary: Media & Entertainment
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: APIs, Integration & Communication Infrastructure
+    confidence: 0.8
+    adjacent: Vertical & Industry-Specific Software > Scientific, Media & Specialized Domain Software
+    rationale: Framebase is a video API that treats video as a first-class programmable object, letting developers embed video recording and delivery into applications with two lines of code. The developer-API framing and infrastructure primitive nature place it firmly in the API and communication infrastructure segment.
+tags: null
+links:
+  website: http://framebase.io
+  linkedin: null
+  twitter: null
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/framebase
+  github: null
+founders:
+  - name: Tyler Menezes
+    role: Founder
+    bio: |-
+      My full-time job is getting kids excited about coding in 50+ cities, through events like CodeDay. For fun, I also produce Ignite Seattle.
+
+      In a past life, I worked directly in technology, including publishing some papers at Microsoft Research Machine Learning and Applied Statistics, and running a YC and venture-backed startup similar to Periscope (before Periscope).
+
+      You can check out the mostly-accurate Wikipedia page for more info.
+    twitter: https://twitter.com/tylermenezes
+    linkedin: https://www.linkedin.com/in/tylermenezes
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1bc4f2f4184e52ec741f0aaeba650ec4062b4b5c.jpg
+  - name: Paul Cretu
+    role: Founder
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/paulcretu/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/0414d528cab8f6f3d5972309db035525856e4632.jpg
+  - name: Vu Tran
+    role: Founder
+    bio: null
+    twitter: null
+    linkedin: https://linkedin.com/in/vu0tran
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/59ff70b8b42a04a7678cda1923e90ddbb0f6e70d.jpg
+  - name: David Tyler
+    role: Founder
+    bio: null
+    twitter: null
+    linkedin: https://linkedin.com/in/david-tyler
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/70f4d2d31ad8ca169df9df2c16642d6e88ed1432.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 406
+  small_logo_url: null
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

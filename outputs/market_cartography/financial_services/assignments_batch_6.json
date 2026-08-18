@@ -1,0 +1,722 @@
+[
+  {
+    "slug": "sparkgift",
+    "l1": "Investing & Wealth Management",
+    "l2": "Retail Brokerage & Self-Directed Trading",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Investing & Wealth Management > Robo-Advisory & Managed Portfolios",
+    "rationale": "SparkGift enables retail investment by allowing users to give fractional shares of stocks and index funds as gifts, directly enabling access to public securities. The gifting wrapper is novel but the underlying product is retail brokerage access to equities and funds."
+  },
+  {
+    "slug": "spenny",
+    "l1": "Investing & Wealth Management",
+    "l2": "Robo-Advisory & Managed Portfolios",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Investing & Wealth Management > Retail Brokerage & Self-Directed Trading",
+    "rationale": "Spenny is the Acorns model for India, automatically rounding up digital transactions and investing spare change into a diversified portfolio. The automated, hands-off portfolio construction makes it a clear robo-advisory / micro-investing product."
+  },
+  {
+    "slug": "spotpay",
+    "l1": "Payments & Money Movement",
+    "l2": "Stablecoin & Alternative Payment Rails",
+    "l3": null,
+    "confidence": 0.68,
+    "adjacent": "Banking & Accounts > Consumer Neobanks & Digital Banking",
+    "rationale": "SpotPay self-describes as a stablecoin-powered global bank account, with stablecoin rails as the core settlement infrastructure for receiving, paying, and spending across borders. While the product surface resembles a neobank, the differentiating architecture is stablecoin-native settlement."
+  },
+  {
+    "slug": "spring-in-africa",
+    "l1": "Investing & Wealth Management",
+    "l2": "Alternative & Private Market Investing",
+    "l3": null,
+    "confidence": 0.55,
+    "adjacent": null,
+    "rationale": "Spring in Africa appears to be a venture/investment firm backing fintech innovation in emerging markets, placing it closest to alternative and private market investing. The description is extremely sparse, reducing confidence materially."
+  },
+  {
+    "slug": "sproutfi",
+    "l1": "Investing & Wealth Management",
+    "l2": "Retail Brokerage & Self-Directed Trading",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Sproutfi is a social investing platform giving LatAm retail investors fractional access to US stocks and ETFs with no minimums, directly following the Robinhood-for-emerging-markets playbook. Social features are secondary to the core brokerage product."
+  },
+  {
+    "slug": "stable",
+    "l1": "Business Finance & Treasury",
+    "l2": "Financial Planning & Analysis (FP&A)",
+    "l3": null,
+    "confidence": 0.50,
+    "adjacent": null,
+    "rationale": "Stable is a virtual mailbox and address service for businesses, primarily an operations tool with thin financial services relevance (address compliance for banks, IRS, payroll). It has no clean home in the financial services taxonomy and is assigned here only as the closest available bucket."
+  },
+  {
+    "slug": "stairs-financial",
+    "l1": "Lending & Credit",
+    "l2": "Real Estate & Mortgage Finance",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Personal Finance & Tax > Personal Finance Management & Budgeting",
+    "rationale": "Stairs helps first-time homebuyers identify affordable homes and connects them to government grants, loans, and mortgage-related tax breaks, placing it squarely in real estate and mortgage finance. The advisory/comparison layer means some overlap with personal finance."
+  },
+  {
+    "slug": "standard-treasury",
+    "l1": "Financial Infrastructure & Developer Tools",
+    "l2": "Banking-as-a-Service & Embedded Finance",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": "Financial Infrastructure & Developer Tools > Open Banking & Financial Data APIs",
+    "rationale": "Standard Treasury built white-labeled developer platforms and banking APIs for banks, enabling them to expose financial capabilities to third-party developers — the canonical BaaS model before the term existed. Acquired by Silicon Valley Bank for this infrastructure capability."
+  },
+  {
+    "slug": "stark-bank",
+    "l1": "Banking & Accounts",
+    "l2": "Business & SMB Neobanks",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": null,
+    "rationale": "STARK BANK is a challenger bank for enterprises, positioning itself as a digital-first business banking alternative. The limited description confirms a business banking focus rather than consumer."
+  },
+  {
+    "slug": "stilt",
+    "l1": "Financial Infrastructure & Developer Tools",
+    "l2": "Lending & Credit Infrastructure",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Banking & Accounts > Niche & Demographic-Specific Banking",
+    "rationale": "Stilt/Onbo evolved from an immigrant-focused lender into an API platform that abstracts licensing, compliance, underwriting, and loan management so fintechs can launch credit products without a bank sponsor — pure lending infrastructure. The infrastructure pivot defines the current product."
+  },
+  {
+    "slug": "stock-unlock",
+    "l1": "Personal Finance & Tax",
+    "l2": "Financial Education & Comparison",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Investing & Wealth Management > Retail Brokerage & Self-Directed Trading",
+    "rationale": "Stock Unlock is an investment education and analysis platform for retail investors, not a brokerage — it does not execute trades or hold assets. Its core value is financial literacy and stock analysis tools, aligning with Financial Education & Comparison."
+  },
+  {
+    "slug": "streak-2",
+    "l1": "Banking & Accounts",
+    "l2": "Niche & Demographic-Specific Banking",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Streak is a gamified neobanking platform specifically designed for teenagers in India, a textbook niche/demographic-specific neobank targeting a distinct age cohort with tailored product design."
+  },
+  {
+    "slug": "striga",
+    "l1": "Crypto & Digital Assets",
+    "l2": "Web3 Financial Infrastructure & Security",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": "Financial Infrastructure & Developer Tools > Banking-as-a-Service & Embedded Finance",
+    "rationale": "Striga provides compliance, regulatory, and infrastructure APIs specifically for crypto companies (crypto custody, trading, card issuing), making it crypto-native developer infrastructure rather than general BaaS. Its customer base is crypto-first fintechs and Web3 innovators."
+  },
+  {
+    "slug": "stripe",
+    "l1": "Payments & Money Movement",
+    "l2": "Merchant Acceptance & Payment Processing",
+    "l3": null,
+    "confidence": 0.98,
+    "adjacent": null,
+    "rationale": "Stripe is the defining company of the merchant payment processing category — the API-first gateway enabling businesses of all sizes to accept payments online. There is no ambiguity in this classification."
+  },
+  {
+    "slug": "sunset",
+    "l1": "Personal Finance & Tax",
+    "l2": "Personal Finance Management & Budgeting",
+    "l3": null,
+    "confidence": 0.55,
+    "adjacent": "Banking & Accounts > Consumer Neobanks & Digital Banking",
+    "rationale": "Sunset helps families track down and consolidate financial accounts (bank, retirement, investment) after a loved one's death, touching the probate/estate gap identified in the taxonomy's white spaces. It best fits as a personal finance management tool for a specific life event, though no L2 is a natural home."
+  },
+  {
+    "slug": "suplias",
+    "l1": "Lending & Credit",
+    "l2": "SMB & Trade Finance",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Suplias enables FMCG distributors in Africa to purchase inventory on credit via a mobile app, a direct trade finance and inventory financing product for SMB distributors. Revenue-sharing and supply chain credit are core to the SMB & Trade Finance bucket."
+  },
+  {
+    "slug": "surematics",
+    "l1": "Insurance",
+    "l2": "Commercial & Specialty Insurance",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Insurance > Insurtech Infrastructure & Claims",
+    "rationale": "Surematics helps commercial insurance brokers structure and collaborate on complex specialty insurance deals (including oil rigs and large commercial lines) online, placing it firmly in commercial and specialty insurance. The broker-productivity angle creates some overlap with Insurtech Infrastructure."
+  },
+  {
+    "slug": "suretynow",
+    "l1": "Insurance",
+    "l2": "Commercial & Specialty Insurance",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "SuretyNow digitizes the surety bond application and issuance process for businesses — surety bonds are a commercial insurance product required for regulatory compliance and are sold to business customers, making this a clear commercial and specialty insurance fit."
+  },
+  {
+    "slug": "swadesh",
+    "l1": "Banking & Accounts",
+    "l2": "Niche & Demographic-Specific Banking",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": "Payments & Money Movement > Cross-Border Payments & Remittances",
+    "rationale": "Swadesh offers a bundled financial onboarding package (FDIC checking, credit card, SIM) specifically for Indian expats migrating to the US, targeting a specific immigrant demographic — the canonical niche/demographic-specific banking model. Remittance savings are a secondary benefit."
+  },
+  {
+    "slug": "swipe-technologies",
+    "l1": "Business Finance & Treasury",
+    "l2": "Accounts Payable & Receivable Automation",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": "Payments & Money Movement > Merchant Acceptance & Payment Processing",
+    "rationale": "Swipe Technologies operates Float (a B2B payments platform) and Accounteer (cloud accounting), with the combined product automating business payment flows and bookkeeping. The tight integration of payments with AR/AP reconciliation makes Business Finance the better home over pure Payments."
+  },
+  {
+    "slug": "syntheticfi",
+    "l1": "Investing & Wealth Management",
+    "l2": "Alternative & Private Market Investing",
+    "l3": null,
+    "confidence": 0.62,
+    "adjacent": "Lending & Credit > Consumer Lending & BNPL",
+    "rationale": "SyntheticFi provides securities-backed lending (portfolio loans) for RIAs and HNWI clients — a liquidity product distributed through the wealth management channel to affluent investors. The product is technically lending but lives inside the investing/wealth management ecosystem, creating genuine borderline placement."
+  },
+  {
+    "slug": "tag",
+    "l1": "Banking & Accounts",
+    "l2": "Consumer Neobanks & Digital Banking",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "TAG is explicitly a Chime/Revolut/N26-style digital bank for the mass market in Pakistan, offering bank accounts, Visa debit cards, payroll, and savings — the textbook consumer neobank model applied to an underbanked market."
+  },
+  {
+    "slug": "tai",
+    "l1": "Investing & Wealth Management",
+    "l2": "Retail Brokerage & Self-Directed Trading",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Investing & Wealth Management > Robo-Advisory & Managed Portfolios",
+    "rationale": "TAI is a trading and portfolio management app for millennial investors, helping them trade and manage all their brokerage accounts from a single app with algorithmic insights. The emphasis on user-directed trading and ETF discovery sits between retail brokerage and robo-advisory."
+  },
+  {
+    "slug": "tank-payments",
+    "l1": "Business Finance & Treasury",
+    "l2": "Accounts Payable & Receivable Automation",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": "Banking & Accounts > Business & SMB Neobanks",
+    "rationale": "Tank Payments offers payables automation software for logistics businesses (making hundreds of trucking payments daily) plus a banking platform for trucking companies. The payables automation side is the primary differentiator, though the embedded banking component creates meaningful overlap."
+  },
+  {
+    "slug": "tash",
+    "l1": "Investing & Wealth Management",
+    "l2": "Alternative & Private Market Investing",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "tash builds professionally constructed portfolios of investment-grade sports and trading cards, giving investors exposure to collectibles as an alternative asset class — directly analogous to art and collectibles platforms cited in the Alternative & Private Market Investing definition."
+  },
+  {
+    "slug": "tesorio",
+    "l1": "Business Finance & Treasury",
+    "l2": "Accounts Payable & Receivable Automation",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Business Finance & Treasury > Treasury & Cash Management",
+    "rationale": "Tesorio is an AI-powered cash flow performance platform that helps finance teams manage, predict, and collect cash — with collections (AR) as the core workflow. The cash prediction layer creates some overlap with treasury and cash management."
+  },
+  {
+    "slug": "textpayme",
+    "l1": "Payments & Money Movement",
+    "l2": "Merchant Acceptance & Payment Processing",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": null,
+    "rationale": "TextPayMe was an SMS-based payment service enabling money transfers between individuals and payments to merchants via text messaging — a mobile payments product that predates smartphone apps. The merchant payments and P2P transfer functionality maps best to merchant acceptance and payment processing."
+  },
+  {
+    "slug": "the-new-money-company",
+    "l1": "Insurance",
+    "l2": "Commercial & Specialty Insurance",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": "Business Finance & Treasury > Accounts Payable & Receivable Automation",
+    "rationale": "The New Money Company protects business invoices with insurance against buyer non-payment — a trade credit insurance product for B2B sellers expanding into new markets. The insurance product that wraps the invoice collection risk places it in commercial specialty insurance."
+  },
+  {
+    "slug": "theya",
+    "l1": "Crypto & Digital Assets",
+    "l2": "Wallets & Self-Custody",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Theya is a Bitcoin self-custody app using multi-signature wallets on smartphones to make non-custodial Bitcoin storage simple and accessible — the core self-custody wallet product with no ambiguity."
+  },
+  {
+    "slug": "thndr",
+    "l1": "Investing & Wealth Management",
+    "l2": "Retail Brokerage & Self-Directed Trading",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Thndr is a retail investment platform for MENA individuals allowing them to invest in stocks, gold, and fixed income — a clear emerging-market retail brokerage play targeting previously inaccessible investment markets in the Middle East and North Africa."
+  },
+  {
+    "slug": "tienda-crypto",
+    "l1": "Crypto & Digital Assets",
+    "l2": "Crypto Exchanges & Trading Platforms",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": "Payments & Money Movement > Stablecoin & Alternative Payment Rails",
+    "rationale": "Tienda Crypto is a crypto exchange and payment API gateway for LatAm, helping users protect savings via crypto and providing payment rails. The exchange and asset-trading function is primary; the payment API is secondary, situating it in crypto exchanges with meaningful payment adjacency."
+  },
+  {
+    "slug": "tinker",
+    "l1": "Crypto & Digital Assets",
+    "l2": "Crypto Exchanges & Trading Platforms",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Tinker is a cryptocurrency electronic trading and market making firm, processing significant daily BTC/USD volumes and representing a material share of regulated exchange trading — a clear crypto trading and market-making platform."
+  },
+  {
+    "slug": "tipjoy",
+    "l1": "Payments & Money Movement",
+    "l2": "Merchant Acceptance & Payment Processing",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "Tipjoy was a social micropayments engine enabling merchants to sell digital content, charities to raise money, and individuals to pay each other — a multi-sided payments platform with merchant commerce at its core."
+  },
+  {
+    "slug": "titan",
+    "l1": "Investing & Wealth Management",
+    "l2": "Robo-Advisory & Managed Portfolios",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Titan is an award-winning wealth manager combining AI with human advisors to deliver institutional-grade portfolio management to retail investors at a fraction of traditional wealth manager costs — the defining robo-advisory/managed portfolio product with a human overlay."
+  },
+  {
+    "slug": "toku",
+    "l1": "Business Finance & Treasury",
+    "l2": "Accounts Payable & Receivable Automation",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Toku is an accounts receivable platform for Latin American enterprises, helping companies improve monthly revenue collection rates through payment method management, automated retries, and reminders — core AR automation targeting the LatAm enterprise market."
+  },
+  {
+    "slug": "tola",
+    "l1": "Business Finance & Treasury",
+    "l2": "Accounts Payable & Receivable Automation",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Payments & Money Movement > Merchant Acceptance & Payment Processing",
+    "rationale": "Tola is a tool for SMBs to pay bills and get paid, with a BNPL component for deferred payment on large bills — combining AP and AR automation in a single product. The bilateral pay/get-paid flow maps cleanly to AP/AR automation."
+  },
+  {
+    "slug": "touch-and-pay-technologies-limited",
+    "l1": "Payments & Money Movement",
+    "l2": "Merchant Acceptance & Payment Processing",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Banking & Accounts > Mobile Money & Agency Banking",
+    "rationale": "Touch and Pay processes cash-based microtransactions across Africa's informal sector (e.g., bus ride payments), digitizing point-of-sale payments in cash economies. The core product is transaction acceptance and processing, though the cash-economy angle overlaps with mobile money infrastructure."
+  },
+  {
+    "slug": "tpaga",
+    "l1": "Banking & Accounts",
+    "l2": "Mobile Money & Agency Banking",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Banking & Accounts > Consumer Neobanks & Digital Banking",
+    "rationale": "tpaga is a LatAm mobile wallet enabling consumers to receive, store, and send money via phone in Colombia — a mobile-first financial super-app serving populations with limited traditional banking access, closely matching the mobile money and digital wallet model."
+  },
+  {
+    "slug": "tranch",
+    "l1": "Business Finance & Treasury",
+    "l2": "Accounts Payable & Receivable Automation",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Lending & Credit > SMB & Trade Finance",
+    "rationale": "Tranch is an invoice-to-payments platform for enterprises, automating collection across multiple payment methods including Pay Later up to $1M. The core product is enterprise AR automation (get paid faster, multiple rails), with the Pay Later component creating adjacency to trade finance."
+  },
+  {
+    "slug": "tranqui-finanzas",
+    "l1": "Business Finance & Treasury",
+    "l2": "Accounts Payable & Receivable Automation",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": "Lending & Credit > Consumer Lending & BNPL",
+    "rationale": "Tranqui Finanzas is a digital-first debt collection company in LatAm using ML and analytics to personalize repayment plans — placing it in the cash collections / AR recovery space. Its consumer debt focus creates overlap with consumer lending and credit management."
+  },
+  {
+    "slug": "transfez",
+    "l1": "Business Finance & Treasury",
+    "l2": "Corporate Spend & Expense Management",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Banking & Accounts > Business & SMB Neobanks",
+    "rationale": "Transfez is described as 'Brex for small businesses in Indonesia,' directly positioning it as a corporate spend and expense management platform with corporate card and payment features for Indonesian SMBs."
+  },
+  {
+    "slug": "treasury-prime",
+    "l1": "Financial Infrastructure & Developer Tools",
+    "l2": "Banking-as-a-Service & Embedded Finance",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Treasury Prime is a textbook BaaS platform, connecting fintechs and enterprise companies to a marketplace of bank partners via APIs to launch embedded financial products (money transfer, card issuing, accounts). It is explicitly named in the taxonomy's own examples."
+  },
+  {
+    "slug": "trebol",
+    "l1": "Financial Infrastructure & Developer Tools",
+    "l2": "Identity, KYC/AML & Compliance",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Financial Infrastructure & Developer Tools > Lending & Credit Infrastructure",
+    "rationale": "Trébol provides document AI infrastructure for financial services compliance workflows (KYB, mortgage underwriting), automating weeks of manual document review. The KYB and compliance automation primary use case sits in Identity/KYC/AML, with mortgage document processing creating lending infrastructure adjacency."
+  },
+  {
+    "slug": "tremendous",
+    "l1": "Payments & Money Movement",
+    "l2": "Payout & Disbursement Infrastructure",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Tremendous is a payout platform used by 25k+ companies to send money and gift cards at scale for research compensation, marketing incentives, and employee recognition — a direct match for the Payout & Disbursement Infrastructure definition and examples."
+  },
+  {
+    "slug": "tributi",
+    "l1": "Personal Finance & Tax",
+    "l2": "Tax Filing & Compliance",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Tributi automates individual tax filing for consumers in LatAm (starting in Colombia), with curated financial services layered on the tax data — a clear personal tax compliance product with no ambiguity."
+  },
+  {
+    "slug": "trigger",
+    "l1": "Financial Infrastructure & Developer Tools",
+    "l2": "Banking-as-a-Service & Embedded Finance",
+    "l3": null,
+    "confidence": 0.50,
+    "adjacent": null,
+    "rationale": "Trigger was a mobile development platform (PhoneGap alternative) with no meaningful financial services product. It appears mismapped in the financial services corpus; the developer-tools bucket is the closest available home by analogy only."
+  },
+  {
+    "slug": "trigo",
+    "l1": "Financial Infrastructure & Developer Tools",
+    "l2": "Open Banking & Financial Data APIs",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": "Financial Infrastructure & Developer Tools > Identity, KYC/AML & Compliance",
+    "rationale": "Trigo is a Consumer Reporting Agency that aggregates rent payment history and delivers it via API to landlords and lenders for tenant and borrower verification — a data API product enabling financial decision-making, analogous to Plaid for rent data. The compliance/CRA angle creates overlap with Identity/KYC."
+  },
+  {
+    "slug": "trii",
+    "l1": "Investing & Wealth Management",
+    "l2": "Retail Brokerage & Self-Directed Trading",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "trii is a retail investing platform giving LatAm investors a local-experience brokerage with regulatory compliance across local markets — a clear emerging-market retail brokerage product with US stocks and ETFs accessible to LatAm investors."
+  },
+  {
+    "slug": "true-link",
+    "l1": "Personal Finance & Tax",
+    "l2": "Personal Finance Management & Budgeting",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Banking & Accounts > Niche & Demographic-Specific Banking",
+    "rationale": "True Link provides financial solutions for vulnerable elders, people with disabilities, and people in recovery and their caregivers — essentially personal financial management and protection products for high-need demographics. The banking/card products sit at the boundary with niche demographic banking."
+  },
+  {
+    "slug": "truebill",
+    "l1": "Personal Finance & Tax",
+    "l2": "Personal Finance Management & Budgeting",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Truebill (now Rocket Money) is a leading personal finance app aggregating spending, managing subscriptions, lowering bills, and automating savings — the canonical personal finance management and budgeting product. It is explicitly named in the taxonomy's own examples."
+  },
+  {
+    "slug": "truebiz",
+    "l1": "Financial Infrastructure & Developer Tools",
+    "l2": "Identity, KYC/AML & Compliance",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "TrueBiz is an instant business background check tool that helps financial service providers reduce manual review during business onboarding by surfacing 250+ data points — a direct KYB (know-your-business) compliance API product for financial institutions."
+  },
+  {
+    "slug": "truenorth",
+    "l1": "Business Finance & Treasury",
+    "l2": "Accounts Payable & Receivable Automation",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": "Payments & Money Movement > Merchant Acceptance & Payment Processing",
+    "rationale": "TrueNorth is a vertical software platform for trucking businesses featuring automated invoicing and instant payments as the financial spine of the product. While it covers broader business operations, the automated invoice-to-payment workflow is the financial differentiator."
+  },
+  {
+    "slug": "truora",
+    "l1": "Financial Infrastructure & Developer Tools",
+    "l2": "Identity, KYC/AML & Compliance",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Truora provides background check and fraud prevention APIs across six LatAm countries, serving fintechs and financial institutions for identity verification and continuous fraud monitoring — a clear KYC/AML and identity compliance infrastructure product."
+  },
+  {
+    "slug": "truss",
+    "l1": "Banking & Accounts",
+    "l2": "Business & SMB Neobanks",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": "Business Finance & Treasury > Accounts Payable & Receivable Automation",
+    "rationale": "Truss is an all-in-one banking and payment automation platform for construction businesses, combining checking, corporate cards, bill payments, and receivables. The banking account as the hub and vertical niche (construction) positions it as a business neobank, with strong AP/AR automation adjacency."
+  },
+  {
+    "slug": "trustegg",
+    "l1": "Investing & Wealth Management",
+    "l2": "Robo-Advisory & Managed Portfolios",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Banking & Accounts > Consumer Neobanks & Digital Banking",
+    "rationale": "TrustEgg enables parents to create trust fund accounts for children invested in Vanguard index funds, with social gifting functionality. The managed investment vehicle (trust fund auto-invested in diversified portfolios) is the core product, placing it in robo-advisory/managed portfolios."
+  },
+  {
+    "slug": "udhaar-app",
+    "l1": "Business Finance & Treasury",
+    "l2": "Accounts Payable & Receivable Automation",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": "Business Finance & Treasury > Financial Planning & Analysis (FP&A)",
+    "rationale": "Udhaar App (Khatabook for Pakistan) is a digital bookkeeping app for micro SMEs tracking store credit extended to customers and supplier obligations — essentially a simple AR/AP ledger digitizing the informal credit relationships of small shops."
+  },
+  {
+    "slug": "unicornly",
+    "l1": "Investing & Wealth Management",
+    "l2": "Alternative & Private Market Investing",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Unicornly is an angel investing platform helping angels collaborate to source, evaluate, mentor, and invest in startups — a private market investing platform for accredited investors funding early-stage companies."
+  },
+  {
+    "slug": "unifold",
+    "l1": "Crypto & Digital Assets",
+    "l2": "Web3 Financial Infrastructure & Security",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Payments & Money Movement > Stablecoin & Alternative Payment Rails",
+    "rationale": "Unifold is a developer-first API/SDK enabling apps to accept on-chain deposits across any chain and token — infrastructure for crypto deposit flows. The multi-chain deposit infrastructure is Web3 developer tooling, with meaningful overlap to stablecoin payment rails."
+  },
+  {
+    "slug": "universe",
+    "l1": "Payments & Money Movement",
+    "l2": "Merchant Acceptance & Payment Processing",
+    "l3": null,
+    "confidence": 0.50,
+    "adjacent": null,
+    "rationale": "Universe is a website builder app for iPhone/iPad enabling anyone to build sites and start selling online — essentially a non-financial product that appears mismapped in this corpus. The only financial services angle is enabling merchants to sell online, providing the weakest possible link to merchant acceptance."
+  },
+  {
+    "slug": "upbanx",
+    "l1": "Banking & Accounts",
+    "l2": "Business & SMB Neobanks",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Business Finance & Treasury > Corporate Spend & Expense Management",
+    "rationale": "UpBanx is 'Brex for D2C Brands and Content Creators in Indonesia,' offering a high-yield business account, financing, transaction management, and Web3 services. The business bank account is the product hub, positioning it as a business neobank with spend management adjacency."
+  },
+  {
+    "slug": "upequity",
+    "l1": "Lending & Credit",
+    "l2": "Real Estate & Mortgage Finance",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "UpEquity removes home purchase contingencies for buyers by providing bridge financing certainty — a real estate financing product that gives buyers negotiating power before they close on a mortgage. It is squarely in the real estate and mortgage finance bucket."
+  },
+  {
+    "slug": "upflow",
+    "l1": "Business Finance & Treasury",
+    "l2": "Accounts Payable & Receivable Automation",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Upflow is an AR and cash collection platform for B2B businesses, automating the order-to-cash process including collections, payments, and reconciliation — directly cited in the taxonomy examples and a clean match for the AR automation bucket."
+  },
+  {
+    "slug": "upfort",
+    "l1": "Insurance",
+    "l2": "Commercial & Specialty Insurance",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Insurance > Insurtech Infrastructure & Claims",
+    "rationale": "Upfort is a cyber security and insurance platform providing both turnkey security controls and comprehensive cyber insurance from leading insurers to businesses. The combined security + cyber insurance product is a commercial specialty insurance offering with some insurtech infrastructure characteristics."
+  },
+  {
+    "slug": "upsolve",
+    "l1": "Personal Finance & Tax",
+    "l2": "Personal Finance Management & Budgeting",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Personal Finance & Tax > Financial Education & Comparison",
+    "rationale": "Upsolve is a nonprofit helping low-income Americans file DIY bankruptcy and manage debt — a personal financial recovery tool combining education and debt management workflow. The debt management and financial health improvement mission aligns with personal finance management, with education adjacency."
+  },
+  {
+    "slug": "upwave",
+    "l1": "Business Finance & Treasury",
+    "l2": "Financial Planning & Analysis (FP&A)",
+    "l3": null,
+    "confidence": 0.50,
+    "adjacent": null,
+    "rationale": "Upwave is a brand marketing analytics platform for large advertisers measuring brand investment effectiveness — not a financial services company. It appears mismapped in this corpus; FP&A is the closest bucket given its analytics-for-business-performance framing, but confidence is minimal."
+  },
+  {
+    "slug": "valari",
+    "l1": "Financial Infrastructure & Developer Tools",
+    "l2": "Banking-as-a-Service & Embedded Finance",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Valari is an embedded finance platform for LatAm enabling any tech company to launch financial products and services via simple APIs — the BaaS and embedded finance model applied to the Mexican market. The product is financial infrastructure capability, not a consumer product."
+  },
+  {
+    "slug": "valence",
+    "l1": "Investing & Wealth Management",
+    "l2": "Prediction Markets & Derivatives",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Valence is a unified trading infrastructure platform for prediction markets, aggregating and executing contracts across Kalshi, Polymarket, and other venues with API and backtesting tools for systematic traders — purpose-built prediction markets infrastructure."
+  },
+  {
+    "slug": "valiu",
+    "l1": "Banking & Accounts",
+    "l2": "Consumer Neobanks & Digital Banking",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Payments & Money Movement > Stablecoin & Alternative Payment Rails",
+    "rationale": "Valiu provides USD-denominated mobile banking access for individuals and businesses in LatAm facing currency depreciation and hyperinflation — a digital banking product offering stable currency access. The stablecoin/USD rails used to achieve this create adjacency to stablecoin payment infrastructure."
+  },
+  {
+    "slug": "vaultpay",
+    "l1": "Banking & Accounts",
+    "l2": "Mobile Money & Agency Banking",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": "Banking & Accounts > Consumer Neobanks & Digital Banking",
+    "rationale": "VaultPay builds a digital banking platform for DRC smartphone users combined with the country's largest agent network — the combination of digital accounts and physical agent network in an underbanked African market matches Mobile Money & Agency Banking."
+  },
+  {
+    "slug": "vecindario",
+    "l1": "Lending & Credit",
+    "l2": "Real Estate & Mortgage Finance",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Vecindario enables real estate developers in LatAm to sell new properties and close mortgages online in a unified experience, making home buying and mortgage approval 6x faster. The mortgage closing and digitized real estate lending workflow is the core financial product."
+  },
+  {
+    "slug": "verak",
+    "l1": "Insurance",
+    "l2": "Commercial & Specialty Insurance",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Insurance > Consumer & Personal Lines Insurance",
+    "rationale": "Verak offered commercial insurance for MSMEs in India — covering shops, warehouses, and factories against natural and man-made perils. While the end users are small business owners, the product insures commercial properties, placing it in commercial and specialty insurance."
+  },
+  {
+    "slug": "verde",
+    "l1": "Lending & Credit",
+    "l2": "SMB & Trade Finance",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Verde is a digital lending platform offering fast loans to small and medium farmers in Brazil, with vertical software for ag loan advisors to originate and manage agricultural credit — a clear SMB and trade finance product for agricultural SMEs."
+  },
+  {
+    "slug": "versa",
+    "l1": "Payments & Money Movement",
+    "l2": "Merchant Acceptance & Payment Processing",
+    "l3": null,
+    "confidence": 0.68,
+    "adjacent": "Business Finance & Treasury > Accounts Payable & Receivable Automation",
+    "rationale": "Versa is a merchant-owned network for sending enriched purchase data and digital receipts to buyers, reducing chargebacks and automating receipt capture at point of sale. The merchant-side transaction data layer sits at the payments infrastructure and business finance border."
+  },
+  {
+    "slug": "verto",
+    "l1": "Payments & Money Movement",
+    "l2": "Cross-Border Payments & Remittances",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Verto is a cross-border payment platform for businesses, providing FX conversion, multi-currency accounts (49 currencies), and cross-border settlement particularly for African markets — a direct match for the B2B cross-border and FX settlement definition."
+  },
+  {
+    "slug": "vest",
+    "l1": "Investing & Wealth Management",
+    "l2": "Prediction Markets & Derivatives",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Investing & Wealth Management > Alternative & Private Market Investing",
+    "rationale": "Vest created Target Outcome Investments — options-based structured products that deliver defined return profiles with known risk parameters — managing $70B+ in derivatives-based investment products with a Cboe partnership. The structured derivatives products sit in the Prediction Markets & Derivatives bucket covering financial derivatives and options platforms."
+  },
+  {
+    "slug": "village-labs",
+    "l1": "Payroll, Benefits & Equity",
+    "l2": "Equity & Compensation Management",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Village Labs helps businesses set up and manage Employee Stock Ownership Plans (ESOPs) — a federal retirement plan giving employees equity stakes. ESOP setup, management, and administration is the canonical equity and compensation management use case."
+  },
+  {
+    "slug": "volopay",
+    "l1": "Business Finance & Treasury",
+    "l2": "Corporate Spend & Expense Management",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": "Banking & Accounts > Business & SMB Neobanks",
+    "rationale": "Volopay is 'Brex for South East Asia' — a spend management platform combining corporate cards, bill payments, multi-currency support, and accounting reconciliation for finance teams. Spend control is the primary value proposition, with banking-adjacent features secondary."
+  },
+  {
+    "slug": "vouch",
+    "l1": "Insurance",
+    "l2": "Commercial & Specialty Insurance",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Vouch is a technology-first business insurance company designed specifically for startups and growth-stage companies — offering commercial insurance (general liability, D&O, cyber, etc.) in a fast, digital-native way. It is explicitly named in the taxonomy's commercial insurance examples."
+  },
+  {
+    "slug": "wagetap",
+    "l1": "Lending & Credit",
+    "l2": "Earned Wage Access & Salary Finance",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Lending & Credit > Consumer Lending & BNPL",
+    "rationale": "Wagetap provides wage advances of up to $2,000 against next payday plus bill BNPL — the core earned wage access and salary advance product distributed directly to workers. The bill BNPL feature creates some consumer lending overlap."
+  },
+  {
+    "slug": "wallbit",
+    "l1": "Banking & Accounts",
+    "l2": "Niche & Demographic-Specific Banking",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Investing & Wealth Management > Retail Brokerage & Self-Directed Trading",
+    "rationale": "Wallbit is a neobank specifically designed for global remote workers, offering US bank accounts, debit cards, and investment accounts — a demographic-specific banking product where the account design and features are tailored for location-independent workers earning in foreign currencies."
+  }
+]

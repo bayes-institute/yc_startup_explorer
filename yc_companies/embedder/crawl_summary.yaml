@@ -1,0 +1,62 @@
+slug: embedder
+name: Embedder
+website: https://www.embedder.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 7
+skipped: null
+error: null
+pages:
+  - url: https://www.embedder.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://embedder.com/news/embedder-featured-in-electroniques
+    route: /news/embedder-featured-in-electroniques
+    file: news/embedder-featured-in-electroniques.md
+    status: success
+    images_saved: 1
+  - url: https://embedder.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://embedder.com/company
+    route: /company
+    file: company.md
+    status: success
+    images_saved: 0
+  - url: https://docs.embedder.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 3
+  - url: https://docs.embedder.com/integrations/vscode-extension
+    route: /integrations/vscode-extension
+    file: integrations/vscode-extension.md
+    status: success
+    images_saved: 3
+images:
+  - url: https://backend-service-prod.embedder.com/api/v1/news/media/e927904213a57944.png
+    file: 01_e927904213a57944.png
+  - url: >-
+      https://mintcdn.com/embedder/4y2q1agcuRz3fRND/images/select-project.png?fit=max&auto=format&n=4y2q1agcuRz3fRND&q=85&s=a9be00239cea81ce0616f63c85ec8a36
+    file: 02_select-project.png
+  - url: >-
+      https://mintcdn.com/embedder/ujO4-sDifSwa2qo6/images/select-platform.png?fit=max&auto=format&n=ujO4-sDifSwa2qo6&q=85&s=a6c3fc150ba41632be86d7a8f4b7f876
+    file: 03_select-platform.png
+  - url: >-
+      https://mintcdn.com/embedder/ujO4-sDifSwa2qo6/images/example-prompt.png?fit=max&auto=format&n=ujO4-sDifSwa2qo6&q=85&s=f358b48eeddddf8005de9f15963b30d0
+    file: 04_example-prompt.png
+  - url: >-
+      https://mintcdn.com/embedder/Xc4oKmhU_xfDiiaE/images/serial-console.png?fit=max&auto=format&n=Xc4oKmhU_xfDiiaE&q=85&s=7561b6fd1487f78f10e92cb3871ab664
+    file: 05_serial-console.png
+  - url: >-
+      https://mintcdn.com/embedder/Xc4oKmhU_xfDiiaE/images/vscode-extension-overview.png?fit=max&auto=format&n=Xc4oKmhU_xfDiiaE&q=85&s=65a12401a4d59ee00e1a0c854d8afc7e
+    file: 06_vscode-extension-overview.png
+  - url: >-
+      https://mintcdn.com/embedder/Xc4oKmhU_xfDiiaE/images/permission-request.png?fit=max&auto=format&n=Xc4oKmhU_xfDiiaE&q=85&s=89c90a2591bcf2e2e2bccd382e8f45b2
+    file: 07_permission-request.png

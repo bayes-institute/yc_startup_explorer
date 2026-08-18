@@ -1,0 +1,61 @@
+slug: micsi
+name: MICSI
+url: https://www.ycombinator.com/companies/micsi
+tagline: Higher resolution MRI with faster scan times.
+description: 'MICSI is introducing AI software that doubles resolution and halves scan time. This breakthrough enables imaging centers to significantly enhance their capacity and patient throughput, potentially saving countless lives and generating an additional $2 million of revenue per MRI scanner. Our initial offering serves as a stepping stone toward the company’s larger vision of transforming the MRI into a truly quantitative instrument that is capable of providing highly reproducible data for more accurate diagnoses and patient management. '
+batch: S23
+batch_name: Summer 2023
+status: Active
+year_founded: 2018
+team_size: 2
+location: New York City, NY
+city: New York City
+country: US
+industries:
+  - Computer Vision
+  - Medical Devices
+  - Healthcare
+market_industries:
+  primary: AI
+  secondary: Healthcare
+  segment:
+    l1: Vertical Intelligence
+    l2: Healthcare Delivery
+    l3: Clinical Care, Diagnostics & Documentation
+    confidence: 0.97
+    rationale: MICSI introduces AI software that doubles MRI resolution and halves scan time — a direct clinical medical imaging diagnostic tool for imaging centers.
+tags: null
+links:
+  website: https://www.micsi.co/
+  linkedin: https://www.linkedin.com/company/microstructure-imaging-inc/
+  twitter: null
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Gregory Lemberskiy
+    role: Founder
+    bio: Gregory Lemberskiy (CEO) co-founded MICSI with goal of bringing cutting edge image processing tools, that he encountered in the research setting into clinical practice. His PhD work (2019) focused on algorithm development for image enhancement and biophysical modeling of the MRI signal. His methods have been used to enable high-end quality on low field MRI systems through noise reduction (MICSI’s first product) and use MRI to characterize the physical properties of prostate glandular lumen.
+    twitter: null
+    linkedin: https://linkedin.com/in/gregory-lemberskiy
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/83bae6427877568348313403492a3c5c90b7ff0c.jpg
+  - name: Benjamin Ades-Aron
+    role: Founder
+    bio: I got my PhD in electrical engineering in 2022 from NYU, where I specialized in developing machine learning based computer vision algorithms for the visualization of MRI data. I specialize in developing software to process and route diffusion and functional MRI data, with a goal of improving image signal, reducing noise, and producing clinically viable diagnostic imaging biomarkers.
+    twitter: null
+    linkedin: https://linkedin.com/in/benjamin-aron-b0313349
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/894ba3227d1a30f75b7086a428e64dbf24f4a090.jpg
+news: []
+launches:
+  - title: 'MICSI-PET: Anatomical Positron Emission Tomography'
+    url: https://www.ycombinator.com/launches/P22-micsi-pet-anatomical-positron-emission-tomography
+    date: null
+  - title: MICSI (Microstructure Imaging)
+    url: https://www.ycombinator.com/launches/JB1-micsi-microstructure-imaging
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 28859
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/29d35560d45b90c5227b12877556942576e43627.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

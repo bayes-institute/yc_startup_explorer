@@ -1,0 +1,63 @@
+slug: flowspace
+name: Flowspace
+website: http://www.flow.space
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://www.flow.space
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://flow.space/case-studies/reel
+    route: /case-studies/reel
+    file: case-studies/reel.md
+    status: success
+    images_saved: 0
+  - url: https://flow.space/platform
+    route: /platform
+    file: platform.md
+    status: success
+    images_saved: 0
+  - url: https://flow.space/platform/warehouse-management-system
+    route: /platform/warehouse-management-system
+    file: platform/warehouse-management-system.md
+    status: success
+    images_saved: 0
+  - url: https://flow.space/platform/order-management
+    route: /platform/order-management
+    file: platform/order-management.md
+    status: success
+    images_saved: 0
+  - url: https://flow.space/platform/inventory-management
+    route: /platform/inventory-management
+    file: platform/inventory-management.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://cdn.prod.website-files.com/693ffee7043d92d4c010839e/694192b159dcf4e97ddca013_998dff8e6d810b631f8254083cf17362_DTC-ecommerce.webp
+    file: 01_694192b159dcf4e97ddca013_998dff8e6d8.webp
+  - url: >-
+      https://cdn.prod.website-files.com/693ffee7043d92d4c010839e/694192ac3aa068d8f760573c_87075e8b9cd2638fea81057d72d5a2d9_b2b-retail.webp
+    file: 02_694192ac3aa068d8f760573c_87075e8b9cd.webp
+  - url: >-
+      https://cdn.prod.website-files.com/693ffee7043d92d4c010839e/6941a5504c5a1ebcd7e5ec84_c2fbc863220306b0717e940aec41ad14_complete-oversight.webp
+    file: 03_6941a5504c5a1ebcd7e5ec84_c2fbc863220.webp
+  - url: >-
+      https://cdn.prod.website-files.com/693ffee7043d92d4c010839e/6941a54f6b7f64ed4af42675_d27d0e185af5a6f2bcc3e0ea78d16156_real-time-data.webp
+    file: 04_6941a54f6b7f64ed4af42675_d27d0e185af.webp
+  - url: >-
+      https://cdn.prod.website-files.com/693ffee7043d92d4c010839e/6941a5500e80a3cfc1ad6d87_5a2d82ee491374cae50ff8caa2e47e12_ready-to-integrate.webp
+    file: 05_6941a5500e80a3cfc1ad6d87_5a2d82ee491.webp
+  - url: https://cdn.prod.website-files.com/693ffee7043d92d4c010839e/6943f5ac609a794955d34cae_cta-bg.svg
+    file: 06_6943f5ac609a794955d34cae_cta-bg.svg
+  - url: https://cdn.prod.website-files.com/693ffee7043d92d4c01083bd/69444ca8282367ba174f90e2_reel.webp
+    file: 07_69444ca8282367ba174f90e2_reel.webp
+  - url: https://cdn.prod.website-files.com/693ffee7043d92d4c01083bd/698dc41864f386f6930cc5ee_comsetics-and-skincare.webp
+    file: 08_698dc41864f386f6930cc5ee_comsetics-a.webp

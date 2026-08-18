@@ -1,0 +1,69 @@
+slug: platypus
+name: Platypus
+url: https://www.ycombinator.com/companies/platypus
+tagline: The Distributed Data Operating System
+description: "For Business Operators: Connect & automate processes on top of any data, crazy fast.\r\n\r\nFor Engineering Teams: Connect any data, across any stack, in any format, crazy fast."
+batch: W21
+batch_name: Winter 2021
+status: Inactive
+year_founded: 2019
+team_size: 3
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - B2B
+  - Workflow Automation
+  - Data Engineering
+  - AI Assistant
+market_industries:
+  primary: AI
+  secondary: null
+  segment:
+    l1: Enabling AI
+    l2: Data & Context
+    l3: Data Pipelines & Transformation
+    confidence: 0.68
+    adjacent: Enabling AI > Build & Orchestrate > AI App Builders & APIs
+    rationale: Platypus describes itself as a distributed data operating system for connecting and automating processes on top of any data for business operators and engineering teams. The data connectivity and integration framing fits data pipelines, though the general workflow angle creates ambiguity.
+tags: null
+links:
+  website: https://www.getplatypus.com
+  linkedin: https://www.linkedin.com/company/getplatypus
+  twitter: null
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Pablo Ferrari
+    role: Founder
+    bio: |-
+      Eclectic Engineer.
+      Currently director of engineering and staff engineer at Together,ai
+
+      Former management consultant at Bain & Company and AI consultant for the big firms.
+
+      Co-founded the first credit scoring platform in Spain, Ibercheck, and the Spanish Shopify Tiendalista.
+
+      YC W21 with multiple pivots, among them Processlabs.ai for dev teams, and Platypus the first data engineer AI agent.
+    twitter: https://twitter.com/pabloferrari
+    linkedin: https://www.linkedin.com/in/pablo-ferrari/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4d1f9a616a4debc2c3fd2c6cc9a67674bf1e0bad.jpg
+  - name: Deepanshu Madan
+    role: Founder
+    bio: |
+      Entrepreneur, full-stack software engineer, and Product Manager for developer tools, and enterprise AI agent products.
+    twitter: null
+    linkedin: https://linkedin.com/in/deepanshumadan
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/b1962a1ffdcef6cf8ec0b97cf5b0430c3cfab51d.jpg
+news: []
+launches:
+  - title: 'Platypus: The distributed data operating system'
+    url: https://www.ycombinator.com/launches/KnD-platypus-the-distributed-data-operating-system
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 23041
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/fa8d744e8f842398dd0f47dc4ec6415a9bdaa423.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

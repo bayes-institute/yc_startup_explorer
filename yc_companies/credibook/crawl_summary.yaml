@@ -1,0 +1,70 @@
+slug: credibook
+name: CrediBook
+website: https://credibook.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 1
+images_downloaded: 8
+error: null
+pages:
+  - url: https://credibook.com/
+    route: /
+    file: index.md
+    status: success
+    images: 8
+  - url: https://credibook.com/faq
+    status: failed
+    error: |-
+      page.evaluate: TypeError: Cannot read properties of undefined (reading 'trim')
+          at eval (eval at 
+  - url: https://credibook.com/security-policy
+    route: /security-policy
+    file: security-policy.md
+    status: success
+    images: 0
+  - url: https://credibook.com/credibook
+    route: /credibook
+    file: credibook.md
+    status: success
+    images: 0
+  - url: https://credibook.com/career
+    route: /career
+    file: career.md
+    status: success
+    images: 0
+  - url: https://credibook.com/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images: 0
+  - url: https://credibook.com/blog/cara-mengelola-keuangan-usaha-barbershop-dengan-credibook
+    route: /blog/cara-mengelola-keuangan-usaha-barbershop-dengan-credibook
+    file: blog/cara-mengelola-keuangan-usaha-barbershop-dengan-credibook.md
+    status: success
+    images: 0
+images:
+  - url: https://credibook.com/images/jooalan/logo-jooalan-horiz-black.svg
+    file: 01_logo-jooalan-horiz-black.svg
+    alt: image-2
+  - url: https://credibook.com/images/home/inside-credibook/small-1.jpeg
+    file: 02_small-1.jpeg
+    alt: inside-credibook-small-1
+  - url: https://credibook.com/images/home/inside-credibook/small-2.jpeg
+    file: 03_small-2.jpeg
+    alt: inside-credibook-small-1
+  - url: https://credibook.com/images/home/inside-credibook/small-3.jpeg
+    file: 04_small-3.jpeg
+    alt: inside-credibook-small-1
+  - url: https://credibook.com/images/home/inside-credibook/small-4.jpeg
+    file: 05_small-4.jpeg
+    alt: inside-credibook-small-1
+  - url: https://credibook.com/images/home/inside-credibook/big-1.jpeg
+    file: 06_big-1.jpeg
+    alt: inside-credibook-big-1
+  - url: https://credibook.com/images/home/inside-credibook/big-2.jpeg
+    file: 07_big-2.jpeg
+    alt: inside-credibook-big-1
+  - url: https://credibook.com/images/home/inside-credibook/big-3.jpeg
+    file: 08_big-3.jpeg
+    alt: inside-credibook-big-1

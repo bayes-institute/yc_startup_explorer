@@ -1,0 +1,48 @@
+slug: quilt-data
+name: Quilt Data
+url: https://www.ycombinator.com/companies/quilt-data
+tagline: Quilt manages data like code so that companies can experiment faster
+description: We realized that S3 is kind of like "git for data" and have created services that make S3 function as a data hub for teams. Quilt consists of a Python Client, a web catalog for browsing and visualizing S3, and a CloudFormation backend for compute and identity management.
+batch: W16
+batch_name: Winter 2016
+status: Active
+year_founded: null
+team_size: 6
+location: Kihei, HI
+city: Kihei
+country: US
+industries:
+  - Analytics
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Data Analytics & Intelligence Software
+    l2: Data Quality, Governance & Pipeline Operations
+    confidence: 0.75
+    adjacent: Developer Platform & Infrastructure > Databases, Storage & Data Engineering Infrastructure
+    rationale: Quilt manages data like code on top of S3, providing a data hub with cataloging, versioning, and browsing for teams to experiment faster. This is squarely data governance and pipeline management tooling for data engineering teams.
+tags: null
+links:
+  website: https://quiltdata.com
+  linkedin: null
+  twitter: https://twitter.com/quiltdata
+  facebook: https://www.facebook.com/quiltdata
+  crunchbase: https://www.crunchbase.com/organization/quilt-data
+  github: https://github.com/quiltdata
+founders:
+  - name: Kevin Moore
+    role: Founder/CEO
+    bio: |
+      Kevin has a background in enterprise data processing, from processor and memory system architectures to in-memory database software and cloud architecture. Before co-founding Quilt Data, Kevin developed hardware-optimized software and scale-out in-memory database processing systems at Oracle and Sun Microsystems. Kevin earned a Ph.D. from the University of Wisconsin.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/kevinemoore
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7e3fb9eecd6c4905b856ae1b6736a2c204f53f57.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 1068
+  small_logo_url: null
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

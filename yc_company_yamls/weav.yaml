@@ -1,0 +1,67 @@
+slug: weav
+name: Weav
+url: https://www.ycombinator.com/companies/weav
+tagline: Weav is the universal API for commerce platforms
+description: Weav is building the digital infrastructure to connect small businesses with financial institutions.
+batch: W20
+batch_name: Winter 2020
+status: Acquired
+year_founded: 2020
+team_size: 9
+location: New York City, NY
+city: New York City
+country: US
+industries:
+  - Payments
+  - API
+market_industries:
+  primary: Software
+  secondary: Financial Services
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: APIs, Integration & Communication Infrastructure
+    confidence: 0.85
+    adjacent: Vertical & Industry-Specific Software > Fintech & Financial Services Infrastructure
+    rationale: Weav is a universal API for commerce platforms, abstracting away the complexity of connecting to multiple commerce and payments systems — a developer-facing integration API.
+tags: null
+links:
+  website: https://weav.co
+  linkedin: https://www.linkedin.com/company/weav-tech
+  twitter: https://twitter.com/WeavHQ
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Nadav Lidor
+    role: CEO and Founder
+    bio: |
+      Leading Brex Banking, a $100M ARR business unit, serving thousands of early-stage and growing companies. Previously founder & CEO of Weav, a fintech infrastructure company which was acquired by Brex.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/nadavlidor/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/369a4f4d05a273d59fcfe8cb3b2f7007804bc898.jpg
+  - name: Avikam Agur
+    role: Founder
+    bio: Co-Founder and VP-R&D of Weav, acquired by Brex
+    twitter: null
+    linkedin: https://www.linkedin.com/in/avikam-agur-0737363/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/39a1ae1c6b17b8c9747561902cbadcb9f9b7c51a.jpg
+  - name: Ambika Acharya
+    role: Founder
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/ambika-acharya/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6915f0f9843f7b0159a18d6fd0f55bb1464914bb.jpg
+news:
+  - title: Brex buys Weav, a universal API for commerce platforms, for $50M – TechCrunch
+    url: https://techcrunch.com/2021/08/17/brex-buys-weav-a-universal-api-for-commerce-platforms-for-50m/
+    date: Aug 17, 2021
+  - title: Weav raises $4.3M to knit together a universal API for commerce platforms – TechCrunch
+    url: https://techcrunch.com/2021/04/26/weav-raises-4-3m-to-knit-together-a-universal-api-for-commerce-platfofrms/
+    date: Apr 26, 2021
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 13157
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/fa11c74c12536a5831e39b0ca8b8b6b6bb0696a2.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

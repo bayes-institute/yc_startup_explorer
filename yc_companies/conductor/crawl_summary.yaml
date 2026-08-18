@@ -1,0 +1,56 @@
+slug: conductor
+name: Conductor
+website: https://conductor.build
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://conductor.build
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.conductor.build/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 8
+  - url: https://www.conductor.build/enterprise
+    route: /enterprise
+    file: enterprise.md
+    status: success
+    images_saved: 0
+  - url: https://www.conductor.build/
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.conductor.build/\","
+  - url: https://www.conductor.build/docs
+    route: /docs
+    file: docs.md
+    status: success
+    images_saved: 0
+  - url: https://www.conductor.build/join-us
+    route: /join-us
+    file: join-us.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.conductor.build/logos/vercel-light.svg
+    file: 01_vercel-light.svg
+  - url: https://www.conductor.build/logos/posthog-logomark.svg
+    file: 02_posthog-logomark.svg
+  - url: https://www.conductor.build/logos/linear.svg
+    file: 03_linear.svg
+  - url: https://www.conductor.build/logos/notion-wordmark.svg
+    file: 04_notion-wordmark.svg
+  - url: https://www.conductor.build/logos/ramp-wordmark.svg
+    file: 05_ramp-wordmark.svg
+  - url: https://www.conductor.build/logos/square-wordmark.svg
+    file: 06_square-wordmark.svg
+  - url: https://www.conductor.build/logos/posthog-wordmark.svg
+    file: 07_posthog-wordmark.svg
+  - url: https://www.conductor.build/logos/notion-wordmark-dark.svg
+    file: 08_notion-wordmark-dark.svg

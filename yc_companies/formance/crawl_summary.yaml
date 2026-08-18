@@ -1,0 +1,42 @@
+slug: formance
+name: Formance
+website: https://formance.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://formance.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.formance.com/platform/security
+    route: /platform/security
+    file: platform/security.md
+    status: success
+    images_saved: 0
+  - url: https://www.formance.com/blog/customer-story/liberis
+    route: /blog/customer-story/liberis
+    file: blog/customer-story/liberis.md
+    status: success
+    images_saved: 0
+  - url: https://www.formance.com/solutions/teams/product
+    route: /solutions/teams/product
+    file: solutions/teams/product.md
+    status: success
+    images_saved: 0
+  - url: https://www.formance.com/platform/enterprise
+    route: /platform/enterprise
+    file: platform/enterprise.md
+    status: success
+    images_saved: 0
+  - url: https://www.formance.com/blog/Customer-story
+    route: /blog/Customer-story
+    file: blog/Customer-story.md
+    status: success
+    images_saved: 0
+images: []

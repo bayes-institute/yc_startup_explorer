@@ -1,0 +1,722 @@
+[
+  {
+    "slug": "coinrule",
+    "l1": "Personal AI",
+    "l2": "Manage Life",
+    "l3": "Personal Finance, Shopping & Home",
+    "confidence": 0.72,
+    "adjacent": "Vertical Intelligence > Financial Services & Insurance > Banking, Lending, Payments & Investing",
+    "rationale": "Coinrule automates crypto and stock investments for individual users, with consumer-facing positioning ('Your Crypto and Stock Investments'). While it could attract professional traders, the self-service, rule-based approach targets retail investors managing personal portfolios."
+  },
+  {
+    "slug": "colab",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Manufacturing, Quality & Maintenance",
+    "confidence": 0.70,
+    "adjacent": "Horizontal Work > Software Engineering & IT > Coding, Build & Documentation",
+    "rationale": "CoLab's Design Engagement System enables hardware engineering teams to conduct AI-assisted design reviews, a workflow specific to product development and manufacturing organizations. The hardware-centric focus distinguishes it from software engineering tools."
+  },
+  {
+    "slug": "coldreach",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Coldreach monitors custom intent signals to identify ready-to-buy leads for sales teams, a clear fit for AI-powered lead generation and prospecting."
+  },
+  {
+    "slug": "collar",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Collar is a platform for AI-native private market investors, running pre-investment workflows including deal sourcing and pipeline management for venture and private equity funds — a finance-vertical product requiring investment domain knowledge."
+  },
+  {
+    "slug": "collectwise",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.88,
+    "adjacent": "Vertical Intelligence > Financial Services & Insurance > Fraud, Identity & Financial Compliance",
+    "rationale": "CollectWise automates consumer debt collection for collection agencies, debt buyers, and creditors — a regulated financial workflow requiring industry-specific compliance knowledge."
+  },
+  {
+    "slug": "coloop",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Search, Research & Analytics",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Revenue > Marketing, Advertising & Growth",
+    "rationale": "CoLoop provides an AI copilot for customer insights and strategy, giving workers immediate access to customer knowledge — a horizontal research and analytics use case applicable across industries."
+  },
+  {
+    "slug": "combinehealth",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "CombineHealth explicitly targets healthcare revenue cycle management with an AI workforce, a core administrative and billing workflow specific to health systems."
+  },
+  {
+    "slug": "combinely",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Combinely is an AI coworker for accountants handling tax, audit, and accounting workflows end-to-end — a clear fit for AI-powered finance and accounting operations."
+  },
+  {
+    "slug": "comena",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Manufacturing, Quality & Maintenance",
+    "confidence": 0.72,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Logistics, Supply Chain & Fleet",
+    "rationale": "Comena automates order entry specifically for industrial distributors and manufacturers, a workflow deeply embedded in industrial distribution operations requiring domain-specific system integrations."
+  },
+  {
+    "slug": "command-ai",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Customer Support & Success",
+    "confidence": 0.75,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Command AI provides an AI-powered user assistance platform that helps software visitors and customers navigate products — primarily a customer success and onboarding tool, though it has an SDK component that edges toward enabling infrastructure."
+  },
+  {
+    "slug": "commissary-club",
+    "l1": "Personal AI",
+    "l2": "Relate & Belong",
+    "l3": "Social, Companionship & Communication",
+    "confidence": 0.62,
+    "adjacent": "Personal AI > Learn & Advance > Learning, Tutoring & Career",
+    "rationale": "Commissary Club is an agentic community platform for people with criminal records, addressing employment, housing, and healthcare access needs. The community and social discovery framing fits Relate & Belong, though the employment and career focus creates overlap with Learn & Advance."
+  },
+  {
+    "slug": "commodityai",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.75,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Logistics, Supply Chain & Fleet",
+    "rationale": "CommodityAI builds AI agents for physical commodity traders, automating the operationally complex workflows of commodity trading operations — a financial markets vertical with specialized data and compliance requirements."
+  },
+  {
+    "slug": "community-phone-company",
+    "l1": "Personal AI",
+    "l2": "Health & Wellbeing",
+    "l3": "Personal Health, Fitness & Wellness",
+    "confidence": 0.70,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Administration, RCM & Patient Access",
+    "rationale": "Community Phone Company sells a consumer product that gives families peace of mind about aging parents through AI-powered check-in calls and health monitoring — primarily a consumer wellness product, though it borders healthcare services."
+  },
+  {
+    "slug": "compliant-llm",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "AI Security, Safety & Governance",
+    "confidence": 0.90,
+    "adjacent": "Horizontal Work > Business Operations > Legal, Compliance & Risk",
+    "rationale": "CompliantLLM detects data leaks into third-party GenAI tools by monitoring employee interactions, providing visibility and governance over AI usage — a core AI security and governance capability."
+  },
+  {
+    "slug": "complydo",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Legal, Compliance & Risk",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "ComplyDo is an enterprise compliance engine that makes GRC teams 10x more efficient by extracting requirements and managing compliance workflows — a clear horizontal compliance and risk management tool."
+  },
+  {
+    "slug": "compose-ai",
+    "l1": "Personal AI",
+    "l2": "Create & Produce",
+    "l3": "Personal Creation & Productivity",
+    "confidence": 0.75,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Meetings, Documents & Collaboration",
+    "rationale": "Compose.ai is a free Chrome extension with AI-powered autocomplete for writing everywhere — the free, individual-license model and consumer positioning place it in personal creation tools, though it is also used professionally."
+  },
+  {
+    "slug": "compra-rapida",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Retail & E-commerce Operations",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Compra Rápida provides one-click checkout and an AI sales assistant for LatAm e-commerce stores, directly targeting retail conversion and e-commerce operations for merchants."
+  },
+  {
+    "slug": "compresr",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Retrieval, Memory & Knowledge",
+    "confidence": 0.75,
+    "adjacent": "Enabling AI > Deploy & Control > Inference, Serving & MLOps",
+    "rationale": "Compresr provides an API that compresses LLM context without losing relevant information — a context management layer for AI agents and RAG pipelines, fitting within retrieval and memory infrastructure."
+  },
+  {
+    "slug": "computable",
+    "l1": "Enabling AI",
+    "l2": "Compute & Silicon",
+    "l3": "Cloud, GPU & Distributed Compute",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Computable offers a marketplace to buy, sell, and redeem GPU hours with instant liquidity — a compute marketplace for AI workloads."
+  },
+  {
+    "slug": "compyle",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Compyle is a collaborative coding agent that helps developers work on code iteratively — a direct fit for AI-assisted software development tooling."
+  },
+  {
+    "slug": "concord-materials",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Construction & Field Operations",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Business Operations > Finance, Accounting & Procurement",
+    "rationale": "Concord Materials automates procurement and finance specifically for construction companies, including a marketplace for bulk construction materials — a construction-vertical workflow tool."
+  },
+  {
+    "slug": "concourse",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Concourse builds AI agents for corporate finance teams to handle day-to-day financial operations, a clear fit for horizontal finance and accounting workflow automation."
+  },
+  {
+    "slug": "conductor",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.88,
+    "adjacent": "Horizontal Work > Software Engineering & IT > Coding, Build & Documentation",
+    "rationale": "Conductor runs teams of parallel coding agents in isolated workspaces on a developer's Mac — an agent orchestration platform for managing multiple AI coding agents simultaneously."
+  },
+  {
+    "slug": "conductor-quantum",
+    "l1": "Enabling AI",
+    "l2": "Models & Training",
+    "l3": "AI Research & Reasoning Systems",
+    "confidence": 0.68,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Materials & Scientific Engineering",
+    "rationale": "Conductor Quantum builds AI that operates quantum computers to make scientific discoveries, advancing AI-enabled computation at the frontier of research and reasoning — closer to AI research systems than to a deployed application."
+  },
+  {
+    "slug": "conduit",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Logistics, Supply Chain & Fleet",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Conduit is an operating system for shipping and receiving, systemizing loading dock and yard operations with real-time visibility — a logistics and supply chain workflow tool."
+  },
+  {
+    "slug": "conduit-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Restaurants, Hospitality & Travel",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Conduit (conduit-ai) is an AI agent platform purpose-built for hospitality operations, enabling operators to create and run on-brand agents for hospitality workflows."
+  },
+  {
+    "slug": "confident-ai",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Confident AI provides an all-in-one LLM evaluation, observability, red-teaming, and governance platform built by the creators of DeepEval — a canonical fit for AI quality and observability tooling."
+  },
+  {
+    "slug": "confido",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.75,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Retail & E-commerce Operations",
+    "rationale": "Confido provides financial automation and intelligence for CPG brands, helping them operate and scale more efficiently — primarily a finance automation tool, though it serves a specific vertical (CPG) which creates some adjacency with retail operations."
+  },
+  {
+    "slug": "confluence-labs",
+    "l1": "Enabling AI",
+    "l2": "Models & Training",
+    "l3": "AI Research & Reasoning Systems",
+    "confidence": 0.78,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Materials & Scientific Engineering",
+    "rationale": "Confluence Labs builds AI models that learn from experience in data-sparse domains (molecule design, physics), advancing model reasoning for scientific applications — fundamentally an AI research systems company."
+  },
+  {
+    "slug": "congruent",
+    "l1": "Embodied AI",
+    "l2": "Autonomous Mobility",
+    "l3": "Vehicles, Drones & Navigation",
+    "confidence": 0.88,
+    "adjacent": "Embodied AI > Robotics Platforms > General Robotics & Enabling Hardware",
+    "rationale": "Congruent builds AI-native radars specifically for self-driving cars, manufacturing physical sensing hardware integral to autonomous vehicle navigation systems."
+  },
+  {
+    "slug": "conifer",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Inference, Serving & MLOps",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Deploy & Control > Evaluation, Observability & FinOps",
+    "rationale": "Conifer is a local-first least-cost routing system that automatically routes AI requests to the cheapest available model — a production inference cost-optimization and serving infrastructure tool."
+  },
+  {
+    "slug": "conntour",
+    "l1": "Vertical Intelligence",
+    "l2": "Public Sector",
+    "l3": "Defense, Aerospace & Public Safety",
+    "confidence": 0.72,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Manufacturing, Quality & Maintenance",
+    "rationale": "Conntour enables organizations to query thousands of security cameras using natural language for surveillance and real-time alerts — a physical security monitoring tool primarily relevant to public safety and security operations."
+  },
+  {
+    "slug": "constant",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Constant builds institutional-grade AI analysts for the buy-side (hedge funds, asset managers), replicating analyst research workflows in the investment management vertical."
+  },
+  {
+    "slug": "constellation-space",
+    "l1": "Vertical Intelligence",
+    "l2": "Public Sector",
+    "l3": "Defense, Aerospace & Public Safety",
+    "confidence": 0.75,
+    "adjacent": "Embodied AI > Defense & Space Autonomy > Defense, Aerospace & Space Systems",
+    "rationale": "Constellation Space builds the autonomous infrastructure layer for operating mega-scale satellite networks — a specialized software product for the aerospace and space industry, fitting within Defense, Aerospace & Public Safety."
+  },
+  {
+    "slug": "constructable",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Construction & Field Operations",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Constructable is a modern alternative to Procore and Autodesk for mid-size general contractors managing the full lifecycle of commercial construction projects — a direct fit for construction operations."
+  },
+  {
+    "slug": "consus",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "AI Security, Safety & Governance",
+    "confidence": 0.78,
+    "adjacent": "Vertical Intelligence > Public Sector > Defense, Aerospace & Public Safety",
+    "rationale": "Consus provides an API that routes AI requests to secure, ITAR/CUI-compliant infrastructure for aerospace and defense companies — AI security and compliance infrastructure, though its exclusive defense focus creates strong adjacency with the public sector vertical."
+  },
+  {
+    "slug": "contextdev",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Retrieval, Memory & Knowledge",
+    "confidence": 0.82,
+    "adjacent": "Enabling AI > Build & Orchestrate > Browser & Computer-Use Infrastructure",
+    "rationale": "Context.dev gives AI agents structured real-time web data through a single API, providing the context layer that grounds agent responses in fresh web knowledge — core retrieval and context infrastructure for AI builders."
+  },
+  {
+    "slug": "contextfort",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "AI Security, Safety & Governance",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "ContextFort provides security teams visibility and controls over AI browser agents, detecting agent takeovers and recording actions — a dedicated AI agent security and governance tool."
+  },
+  {
+    "slug": "continue",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Continue is an open-source coding agent (acquired by Cursor) that assists developers with code generation and software development — a canonical coding AI tool."
+  },
+  {
+    "slug": "contour",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Build & Orchestrate > Voice & Speech Infrastructure",
+    "rationale": "Contour is an enterprise voice AI platform for healthcare logistics that automates high-volume, repetitive phone calls for provider networks, telemedicine companies, and labs — a healthcare administrative voice automation product."
+  },
+  {
+    "slug": "contraforce",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Testing, Quality & App Security",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Software Engineering & IT > DevOps, SRE & IT Operations",
+    "rationale": "ContraForce is a security delivery platform that automates security engineering and incident response for service providers — primarily a cybersecurity operations tool, sitting at the intersection of security and DevOps."
+  },
+  {
+    "slug": "contrario",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "HR, Recruiting & Workforce",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Contrario is an AI recruiting and hiring platform combining AI with expert recruiters to help companies build teams — a direct fit for HR and talent acquisition."
+  },
+  {
+    "slug": "conveo",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Search, Research & Analytics",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Revenue > Marketing, Advertising & Growth",
+    "rationale": "Conveo powers qualitative research end-to-end with AI-led interviews and instant video analysis, enabling confident business decisions from customer research — a horizontal research and analytics tool."
+  },
+  {
+    "slug": "convexia",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Labs, Trials & Biomanufacturing",
+    "confidence": 0.78,
+    "adjacent": "Vertical Intelligence > Life Sciences > Drug Discovery & Biological R&D",
+    "rationale": "Convexia is an AI-maximalist pharma platform that uses agents to source drugs, run clinical trials, and commercialize them — the clinical trials and operational execution focus fits Labs, Trials & Biomanufacturing, though drug sourcing overlaps with Drug Discovery."
+  },
+  {
+    "slug": "copper-health",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Clinical Care, Diagnostics & Documentation",
+    "confidence": 0.80,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Administration, RCM & Patient Access",
+    "rationale": "Copper Health is an AI-powered RTM (remote therapeutic monitoring) platform for physical therapy, providing patient engagement and clinical monitoring — a clinical care delivery tool."
+  },
+  {
+    "slug": "copperlane",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Copperlane provides agentic mortgage origination, using AI agents to verify documents and complete loan applications for mortgage lenders — a specialized lending workflow product."
+  },
+  {
+    "slug": "copycat",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Insurance Distribution & Operations",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "CopyCat builds AI specifically for commercial insurance brokers, automating CSR and sales tasks to save brokers significant time — a dedicated insurance distribution and operations product."
+  },
+  {
+    "slug": "cora",
+    "l1": "Personal AI",
+    "l2": "Health & Wellbeing",
+    "l3": "Personal Health, Fitness & Wellness",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Cora is a mobile AI fitness coaching app that uses health and wearable data to provide personalized training plans for individual consumers — a clear personal health and fitness product."
+  },
+  {
+    "slug": "corecare",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "CoreCare is an AI workflow platform for Post-Acute and Long-Term Care providers to achieve operational excellence — a healthcare administrative automation product focused on care delivery operations."
+  },
+  {
+    "slug": "corelayer",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "DevOps, SRE & IT Operations",
+    "confidence": 0.78,
+    "adjacent": "Enabling AI > Deploy & Control > Evaluation, Observability & FinOps",
+    "rationale": "Corelayer is an AI production engineer for regulated industries that continuously monitors alerts, logs, and infrastructure — a production operations and SRE automation tool, though it could also be framed as observability infrastructure."
+  },
+  {
+    "slug": "corgea",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Testing, Quality & App Security",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Corgea autonomously finds, validates, and fixes insecure code and vulnerable packages — a canonical AI application security and code quality tool."
+  },
+  {
+    "slug": "corgi-insurance",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Insurance Distribution & Operations",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Corgi Insurance is a full-stack insurance carrier that underwrites and issues policies directly for startups — an insurance operations company with AI-powered underwriting and issuance."
+  },
+  {
+    "slug": "corgi-labs",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Fraud, Identity & Financial Compliance",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Corgi Labs provides AI-powered fraud detection and dispute analytics for businesses, focusing on payment fraud prevention and monitoring — a financial fraud and compliance tool."
+  },
+  {
+    "slug": "coris",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Fraud, Identity & Financial Compliance",
+    "confidence": 0.88,
+    "adjacent": "Vertical Intelligence > Financial Services & Insurance > Banking, Lending, Payments & Investing",
+    "rationale": "Coris is an AI risk and operations platform for payment processors and banks, automating merchant onboarding, fraud monitoring, and compliance — a payments risk and financial compliance tool."
+  },
+  {
+    "slug": "cortex-ai",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Acquisition & Labeling",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Data & Context > Synthetic & Multimodal Data",
+    "rationale": "Cortex AI builds large-scale real-world robot and egocentric datasets for embodied AI training — a data acquisition and collection company providing training data for AI labs and robotics companies."
+  },
+  {
+    "slug": "corvera",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Pipelines & Transformation",
+    "confidence": 0.70,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Retail & E-commerce Operations",
+    "rationale": "Corvera is a context layer for AI-native CPG brands that makes unified brand data legible to AI tools via MCP — primarily data integration and pipeline infrastructure for enabling AI applications, though it serves a specific vertical."
+  },
+  {
+    "slug": "cosine",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Cosine is a fully agentic SWE (software engineering) AI that allows developers to work on all tickets asynchronously — a direct fit for AI-powered code development."
+  },
+  {
+    "slug": "cosmic",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Content, Design & Media Production",
+    "confidence": 0.75,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Meetings, Documents & Collaboration",
+    "rationale": "Cosmic is an AI-powered headless CMS with AI agents that write content, build features, and deploy — primarily a content infrastructure and production tool for teams, fitting Content, Design & Media Production."
+  },
+  {
+    "slug": "cotera",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Cotera is an AI agent platform that connects to data warehouses and APIs, enabling businesses to build and run agents with visual workflow tools — an agent building and orchestration platform."
+  },
+  {
+    "slug": "cotool",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Testing, Quality & App Security",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Software Engineering & IT > DevOps, SRE & IT Operations",
+    "rationale": "Cotool is an agentic security platform for SOC and security operations teams, eliminating alert fatigue and manual repetitive security work — a cybersecurity operations tool primarily serving security teams."
+  },
+  {
+    "slug": "coulomb-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Automotive & Mobility Services",
+    "confidence": 0.72,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Energy, Climate & Utilities",
+    "rationale": "Coulomb AI provides a battery observability platform specifically for electric vehicles, predicting battery state and improving EV range — an EV-specific automotive intelligence product, though battery monitoring also overlaps with energy systems."
+  },
+  {
+    "slug": "cova",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.80,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "Cova is an AI-native home care agency managing Medicaid and LTCI patients — a care delivery business operating at the intersection of patient access and home-based care administration."
+  },
+  {
+    "slug": "coval",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Coval provides simulation and evaluation for voice and chat AI agents, testing thousands of scenarios to help engineers launch dependable autonomous agents — a dedicated AI agent evaluation and quality platform."
+  },
+  {
+    "slug": "coverage-cat",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Insurance Distribution & Operations",
+    "confidence": 0.80,
+    "adjacent": "Personal AI > Manage Life > Personal Finance, Shopping & Home",
+    "rationale": "Coverage Cat is an AI-native insurance broker that fixes coverage limits and finds cheaper premiums for consumers — primarily an insurance distribution product, though its consumer-facing nature creates overlap with personal finance tools."
+  },
+  {
+    "slug": "cowlar",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Agriculture & Food Systems",
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Cowlar is a Fitbit for dairy cows, providing sensor data and AI-powered recommendations to dairy producers to optimize herd health and farm operations — a clear agricultural IoT and intelligence product."
+  },
+  {
+    "slug": "cozmo-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Insurance Distribution & Operations",
+    "confidence": 0.88,
+    "adjacent": "Vertical Intelligence > Built World > Construction & Field Operations",
+    "rationale": "Cozmo AI deploys end-to-end AI agents for property insurance claims, automating intake, crew coordination, and estimation for restoration franchisors and adjusters — a core insurance claims operations product."
+  },
+  {
+    "slug": "cpgscout",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Retail & E-commerce Operations",
+    "confidence": 0.80,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Search, Research & Analytics",
+    "rationale": "Scout provides AI insights for consumer products companies by ingesting retailer portal and syndicated data to inform sales teams — a retail intelligence tool serving CPG brands in the retail channel."
+  },
+  {
+    "slug": "craniometrix",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Clinical Care, Diagnostics & Documentation",
+    "confidence": 0.72,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Administration, RCM & Patient Access",
+    "rationale": "Craniometrix uses AI to help dementia patients age at home by providing non-clinical coaching and support to families — a healthcare delivery product at the intersection of clinical support and patient engagement."
+  },
+  {
+    "slug": "cranston-ai",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Cranston AI is AI tax prep and bookkeeping for CPA firms, with agents that prepare returns and handle accounting workflows — a clear fit for finance and accounting automation."
+  },
+  {
+    "slug": "craze",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Content, Design & Media Production",
+    "confidence": 0.80,
+    "adjacent": "Personal AI > Create & Produce > Personal Creation & Productivity",
+    "rationale": "Craze is an AI video agent that plans, edits, and produces videos from creative direction — primarily a professional-grade content production tool, though individual creators also use AI video makers."
+  },
+  {
+    "slug": "creativemode",
+    "l1": "Personal AI",
+    "l2": "Play & Experience",
+    "l3": "Games & Entertainment",
+    "confidence": 0.88,
+    "adjacent": "Vertical Intelligence > Media & Entertainment > Gaming & Sports Industry Tools",
+    "rationale": "CreativeMode is a consumer platform for creating Minecraft mods, turning every player into a creator — a consumer gaming and creative entertainment product, though its scale of adoption by the game community also touches professional game modding."
+  },
+  {
+    "slug": "creatorml",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.82,
+    "adjacent": "Vertical Intelligence > Media & Entertainment > Media, Creator & Entertainment Operations",
+    "rationale": "CreatorML builds a foundation model for human attention that predicts video virality for businesses scaling social media strategy — primarily a marketing analytics and growth tool, with some overlap in media/creator operations."
+  },
+  {
+    "slug": "credal-ai",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.78,
+    "adjacent": "Enabling AI > Deploy & Control > AI Security, Safety & Governance",
+    "rationale": "Credal.ai is a control plane for building, governing, and deploying enterprise AI agents and MCP servers with enterprise data and controls — primarily an agent orchestration platform, though the governance and control emphasis creates significant overlap with AI Security, Safety & Governance."
+  },
+  {
+    "slug": "crimson",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Legal, Compliance & Risk",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Crimson is the AI Associate for litigation lawyers, providing case intelligence that maps every argument, entity, and event — a dedicated legal AI tool for complex litigation."
+  },
+  {
+    "slug": "crmcopilot",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "crmCopilot gives Salesforce an AI upgrade for managing accounts, conversations, and follow-ups — a sales workflow automation tool built on top of CRM systems."
+  },
+  {
+    "slug": "crowdai",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.80,
+    "adjacent": "Enabling AI > Data & Context > Data Acquisition & Labeling",
+    "rationale": "CrowdAI is a no-code platform for vision AI that allows users of all technical abilities to train and deploy computer vision models — an AI application builder for vision use cases, enabling non-technical teams to build vision AI."
+  },
+  {
+    "slug": "cruise",
+    "l1": "Embodied AI",
+    "l2": "Autonomous Mobility",
+    "l3": "Vehicles, Drones & Navigation",
+    "confidence": 0.98,
+    "adjacent": null,
+    "rationale": "Cruise builds fully autonomous, all-electric self-driving car technology — the canonical embodied AI autonomous mobility product."
+  },
+  {
+    "slug": "crunched",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.80,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Search, Research & Analytics",
+    "rationale": "Crunched is an Excel AI analyst for power users in consulting, investment banking, and private equity — primarily a financial modeling and analysis tool serving finance professionals."
+  },
+  {
+    "slug": "ctgt",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "AI Security, Safety & Governance",
+    "confidence": 0.80,
+    "adjacent": "Enabling AI > Models & Training > AI Research & Reasoning Systems",
+    "rationale": "CTGT is an applied AI research lab solving the alignment and reliability bottleneck for enterprise AI deployments — a safety, governance, and reliability platform for frontier AI in production."
+  },
+  {
+    "slug": "cua",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Browser & Computer-Use Infrastructure",
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Cua provides cloud desktops for AI agents (Claude Code, Codex, etc.), enabling computer-use agents to operate software in sandboxed cloud environments — a canonical browser and computer-use infrastructure product."
+  }
+]

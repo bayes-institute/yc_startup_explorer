@@ -1,0 +1,62 @@
+slug: peoplebox
+name: Peoplebox.ai
+website: https://www.peoplebox.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.peoplebox.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.peoplebox.ai/peoplebox-product-tours/
+    route: /peoplebox-product-tours/
+    file: peoplebox-product-tours.md
+    status: success
+    images_saved: 0
+  - url: https://www.peoplebox.ai/case-studies/
+    route: /case-studies/
+    file: case-studies.md
+    status: success
+    images_saved: 0
+  - url: https://www.peoplebox.ai/blog/how-to-set-up-employee-pulse-surveys/
+    route: /blog/how-to-set-up-employee-pulse-surveys/
+    file: blog/how-to-set-up-employee-pulse-surveys.md
+    status: success
+    images_saved: 0
+  - url: https://www.peoplebox.ai/pricing/
+    route: /pricing/
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.peoplebox.ai/request-a-demo/
+    route: /request-a-demo/
+    file: request-a-demo.md
+    status: success
+    images_saved: 8
+images:
+  - url: https://www.peoplebox.ai/wp-content/uploads/2026/02/MeetingManagement_EasiestAdmin_Small-Business_EaseOfAdmin.svg
+    file: 01_MeetingManagement_EasiestAdmin_Small.svg
+  - url: >-
+      https://www.peoplebox.ai/wp-content/uploads/2026/02/ObjectivesandKeyResultsOKR_HighPerformer_Enterprise_Asia_HighPerformer.svg
+    file: 02_ObjectivesandKeyResultsOKR_HighPerfo.svg
+  - url: https://www.peoplebox.ai/wp-content/uploads/2026/02/MeetingManagement_MomentumLeader_Leader.svg
+    file: 03_MeetingManagement_MomentumLeader_Lea.svg
+  - url: >-
+      https://www.peoplebox.ai/wp-content/uploads/2026/02/PerformanceManagement_EasiestSetup_Small-Business_EaseOfSetup.svg
+    file: 04_PerformanceManagement_EasiestSetup_S.svg
+  - url: >-
+      https://www.peoplebox.ai/wp-content/uploads/2026/02/ObjectivesandKeyResultsOKR_FastestImplementation_Small-Business_GoLiveTime.svg
+    file: 05_ObjectivesandKeyResultsOKR_FastestIm.svg
+  - url: >-
+      https://www.peoplebox.ai/wp-content/uploads/2026/02/ObjectivesandKeyResultsOKR_BestMeetsRequirements_Small-Business_MeetsRequirements.svg
+    file: 06_ObjectivesandKeyResultsOKR_BestMeets.svg
+  - url: https://www.peoplebox.ai/wp-content/uploads/2026/02/ObjectivesandKeyResultsOKR_Leader_AsiaPacific_Leader-1.svg
+    file: 07_ObjectivesandKeyResultsOKR_Leader_As.svg
+  - url: https://www.peoplebox.ai/wp-content/uploads/2026/02/StrategicPlanningandExecution_Leader_AsiaPacific_Leader.svg
+    file: 08_StrategicPlanningandExecution_Leader.svg

@@ -1,0 +1,68 @@
+slug: dagworks-inc
+name: DAGWorks Inc.
+url: https://www.ycombinator.com/companies/dagworks-inc
+tagline: Open source tools & services for reliable AI Agents & AI Applications
+description: "We’re on a mission to enable everyone to build reliable AI agents & AI applications. We're fully open source, and provide a unique integrated development & observability experience for those building anything in the AI space. This is the first step towards laying the foundations for Composable AI Systems; all AI systems need observability and introspection to be first class for them to be reliable.\r\n\r\nHow? We're standardizing how people write python to express data, ML, LLM, & agent workflows/pipelines/applications with lightweight frameworks. So that no matter the author, it'll be easy to collaborate, connect, and importantly in one line integrate observability and datastore needs. This speeds up time to production and reduces TCO because code remains easy to maintain and your data flywheel stays manageable. So you can increase the top line & bottom line of your business by delivering on AI that is reliable.\r\n\r\nWe've got two open source projects:\r\n- one focused on AI applications, called Burr (https://github.com/dagworks-inc/burr).\r\n- one focused on AI pipelines/workflows, called Hamilton (https://github.com/dagworks-inc/hamilton) see https://www.tryhamilton.dev\r\n\r\nBoth Hamilton & Burr come with self-hostable UIs (+ enterprise & SaaS offerings). With a one-line code change, you get versioning, lineage / tracing, cataloging, and observability out of the box with Hamilton. With Burr you get tracing, observability and persistence in a single line addition.\r\n"
+batch: W23
+batch_name: Winter 2023
+status: Acquired
+year_founded: 2022
+team_size: 2
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - AIOps
+  - Artificial Intelligence
+  - Developer Tools
+  - Generative AI
+  - Open Source
+market_industries:
+  primary: AI
+  secondary: null
+  segment:
+    l1: Enabling AI
+    l2: Build & Orchestrate
+    l3: Agent Frameworks & Orchestration
+    confidence: 0.82
+    adjacent: Enabling AI > Deploy & Control > Evaluation, Observability & FinOps
+    rationale: DAGWorks provides open-source tools and services for building reliable AI agents and applications with an integrated development and observability experience, serving AI builders constructing agent systems.
+tags: null
+links:
+  website: https://www.dagworks.io/
+  linkedin: https://www.linkedin.com/company/dagworks-inc/
+  twitter: https://twitter.com/dagworks
+  facebook: null
+  crunchbase: null
+  github: https://github.com/dagworks-inc/
+founders:
+  - name: Stefan Krawczyk
+    role: Founder
+    bio: |-
+      A hands-on leader and Silicon Valley veteran, Stefan has spent the last 15 years working on data and machine learning systems at companies like Stitch Fix, Idibon, Nextdoor, and LinkedIn.
+
+      Before DAGWorks Inc., Stefan led the Model Lifecycle team at Stitch Fix, where its mission was to streamline the model productionization process for over 100+ data scientists. That's when he co-created https://github.com/dagworks-inc/hamilton, which he's excited to continue driving today with DAGWorks Inc.
+    twitter: https://twitter.com/stefkrawczyk
+    linkedin: https://www.linkedin.com/in/skrawczyk/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4846a217a87b816cef9b43c93ac9fb4bf3cdcdf6.jpg
+  - name: Elijah ben Izzy
+    role: Founder
+    bio: Elijah has spent his career building tools for Data Scientists, Quantitative-minded engineers, and AI researchers. Prior to founding DAGWorks, Inc., Elijah built out Stitch Fix's machine learning platform, which was used and loved by over 100 data scientists. A core component of this was Hamilton (https://github.com/dagworks-inc/hamilton), an open-source framework for managing dataflows that DAGWorks's is now driving forward.
+    twitter: https://twitter.com/elijahbenizzy
+    linkedin: https://linkedin.com/in/elijahbenizzy
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/376e0e11a4f37bad6d7e27c6baa103a0376f6dc0.jpg
+news: []
+launches:
+  - title: 'DAGWorks: Avoid Machine Learning Pipeline horror stories 😱'
+    url: https://www.ycombinator.com/launches/IB2-dagworks-avoid-machine-learning-pipeline-horror-stories
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 28081
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/94a18b5c0cc3a340150d731fa97acee3a6a56ebd.png
+  primary_group_partner:
+    id: 5628
+    full_name: Nicolas Dessaigne
+    avatar_thumb_url: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2827f95ab4f63f6fc0195211105d03de01ff1381.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAQC4NIECAFD7WTEAK%2F20260809%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20260809T070738Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjELf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJHMEUCIBVkyxvBxs4BAyXWMOfoVpGN%2B%2BXvas1WkN9BzELGFCuUAiEApsI0TW5g%2BO%2Fe82JxV0RdmIJv%2Byag2PVpySNhb4sXAD0q7gMIgP%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgwwMDYyMDE4MTEwNzIiDK1BNJtyXlhqv0R9wirCAxl9xHIXqwlCNgwirkPYBngm8nDslWRQhVlGLmQNM3ttf5BNzvVHYNUQq%2B8KZDd6fzebx4P8%2BoGegSbFVm5FGP%2Fk%2F36qZo3Twnhzd39b2JyKPZu19JCqKaIc4Rp%2F7k%2FOdWXPfJiaf1iR3vehFz8n0lKhM3Mx6mYyQeFPn3U9haVKZ9troa2XTPM6H28TCcNXy2gPcH4Dh3qW51dTeaER0tkU3KwxSrq9knQlPzj1od1X2olFSfO2bdRHYCR%2FzZiXiqKTK76Vxk7y5DBREFiB6DBfBZHwGZj6k7iBz42nrFPmp7mWjqv69BMLzYIssiXUxMnCkU8C30C7KxJlzTeb3Qjl0Rb4J5vIIZBwVAYvrS2jLntcJZRMHLPBCZnmMzUuzVvL3EVP5qUx%2FDyAVBOgyGxKd45EfJnQaUyCpq90c8HIMtNVGMmmoscBKLzT7SPkCVYih6qoabHME84GKLByrQtBX4Y9r669dHA1Y%2FsQbl5ogHJlfsO1Yk68BCDoBkXkd4kjdwYoEtCktzmkW6Y96e5382I%2BFmDc0OlOcZysNo%2BlcP3cZLq4J5KIct8VWMR3F05nexPF%2F9fw%2FR%2F2GGNTLTs6BjC3xuDTBjqlARIe8q6TX7h4Z6hcwPh%2Fs%2F5fhQVdTiL%2BMuBYXK4K3xxyGAlSysP8i2Hr7bIVHafhvV1wQ8xE4R3t9ue2uc%2FKDE4nGE7md6xCxkMTFRO9Axm1Fvcz2zCNYzObX8x43dutOugLSE6GOtByjLNvr9M0FC2CgIXNNieQ39VBmVegKLJNNFWtDpHTH6w%2Bx%2FFrrauTln7RsU161NdxttmqwfpA7azix42jcg%3D%3D&X-Amz-SignedHeaders=host&X-Amz-Signature=9089dd3ac74f41059b86a8c95a6e0cbb8dc7f2413a22e3c89e75af86afc2a3cb
+    url: https://www.ycombinator.com/people/nicolas-dessaigne
+  scraped_at: '2026-08-09'

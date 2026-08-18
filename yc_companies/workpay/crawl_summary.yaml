@@ -1,0 +1,58 @@
+slug: workpay
+name: Workpay
+website: https://myworkpay.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://myworkpay.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.myworkpay.com/features/best-employer-of-record
+    route: /features/best-employer-of-record
+    file: features/best-employer-of-record.md
+    status: success
+    images_saved: 0
+  - url: https://www.myworkpay.com/features/financial-services
+    route: /features/financial-services
+    file: features/financial-services.md
+    status: success
+    images_saved: 0
+  - url: https://www.myworkpay.com/features/outsourced-payroll
+    route: /features/outsourced-payroll
+    file: features/outsourced-payroll.md
+    status: success
+    images_saved: 0
+  - url: https://www.myworkpay.com/features/human-resource
+    route: /features/human-resource
+    file: features/human-resource.md
+    status: success
+    images_saved: 0
+  - url: https://www.myworkpay.com/features/expense-tracking
+    route: /features/expense-tracking
+    file: features/expense-tracking.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/6127aba2d82aad1ff1b27831/69d4c54c75dac91d9e2d9d90_1748888412195.jpg
+    file: 01_69d4c54c75dac91d9e2d9d90_17488884121.jpg
+  - url: https://cdn.prod.website-files.com/6127aba2d82aad1ff1b27831/613372a4facf3370f9b79cca_HR%20and%20payroll.svg
+    file: 02_613372a4facf3370f9b79cca_HR_20and_20.svg
+  - url: https://cdn.prod.website-files.com/6127aba2d82aad1ff1b27831/69ce6df2a320a9190ec8acc0_images%20(37).png
+    file: 03_69ce6df2a320a9190ec8acc0_images_20_3.png
+  - url: https://cdn.prod.website-files.com/6127aba2d82aad1ff1b27831/69ce6dcaa379b62bc1dedcc4_greenwheelsafrica_logo.jpg
+    file: 04_69ce6dcaa379b62bc1dedcc4_greenwheels.jpg
+  - url: https://cdn.prod.website-files.com/6127aba2d82aad1ff1b27831/612cf14884da1e68ce3cfd38_Dot%20Pattern%202.svg
+    file: 05_612cf14884da1e68ce3cfd38_Dot_20Patte.svg
+  - url: https://cdn.prod.website-files.com/6127aba2d82aad1ff1b27831/612cf14884da1e68ce3cfd38_Dot%20Pattern%202.svg
+    file: 06_612cf14884da1e68ce3cfd38_Dot_20Patte.svg
+  - url: https://cdn.prod.website-files.com/6127aba2d82aad1ff1b27831/612cf14884da1e68ce3cfd38_Dot%20Pattern%202.svg
+    file: 07_612cf14884da1e68ce3cfd38_Dot_20Patte.svg
+  - url: https://cdn.prod.website-files.com/6127aba2d82aad1ff1b27831/612cf14884da1e68ce3cfd38_Dot%20Pattern%202.svg
+    file: 08_612cf14884da1e68ce3cfd38_Dot_20Patte.svg

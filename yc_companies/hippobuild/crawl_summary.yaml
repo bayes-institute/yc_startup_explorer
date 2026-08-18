@@ -1,0 +1,82 @@
+slug: hippobuild
+name: HippoBuild
+website: https://hippo.build
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 7
+pages_failed: 0
+images_downloaded: 8
+error: null
+pages:
+  - url: https://hippo.build
+    route: /
+    file: index.md
+    status: success
+    images: 8
+  - url: https://hippo.build/faqs/
+    route: /faqs/
+    file: faqs.md
+    status: success
+    images: 0
+  - url: https://hippo.build/nosotros/
+    route: /nosotros/
+    file: nosotros.md
+    status: success
+    images: 0
+  - url: https://hippo.build/plataforma-para-constructoras/
+    route: /plataforma-para-constructoras/
+    file: plataforma-para-constructoras.md
+    status: success
+    images: 0
+  - url: https://hippo.build/catalogo-de-materiales/
+    route: /catalogo-de-materiales/
+    file: catalogo-de-materiales.md
+    status: success
+    images: 0
+  - url: https://hippo.build/blog/
+    route: /blog/
+    file: blog.md
+    status: success
+    images: 0
+  - url: https://app.hippo.build/
+    route: /
+    file: index.md
+    status: success
+    images: 0
+images:
+  - url: https://hippo.build/wp-content/plugins/wp-whatsapp/assets/img/whatsapp_logo.svg
+    file: 01_whatsapp_logo.svg
+    alt: img
+  - url: https://hippo.build/wp-content/uploads/2024/01/otis.svg
+    file: 02_otis.svg
+    alt: >-
+      Compra materiales de construcción al por mayor,Materiales de construcción,Materiales al por mayor,Distribuidor
+      mayoriasta,Una plataforma digital
+  - url: https://hippo.build/wp-content/uploads/2024/01/pavco.svg
+    file: 03_pavco.svg
+    alt: >-
+      Compra materiales de construcción al por mayor,Materiales de construcción,Materiales al por mayor,Distribuidor
+      mayoriasta,Una plataforma digital
+  - url: https://hippo.build/wp-content/uploads/2024/01/tubosa.svg
+    file: 04_tubosa.svg
+    alt: >-
+      Compra materiales de construcción al por mayor,Materiales de construcción,Materiales al por mayor,Distribuidor
+      mayoriasta,Una plataforma digital
+  - url: https://hippo.build/wp-content/uploads/2024/01/tul.svg
+    file: 05_tul.svg
+    alt: >-
+      Compra materiales de construcción al por mayor,Materiales de construcción,Materiales al por mayor,Distribuidor
+      mayoriasta,Una plataforma digital
+  - url: https://hippo.build/wp-content/uploads/2024/01/cemex.svg
+    file: 06_cemex.svg
+    alt: >-
+      Compra materiales de construcción al por mayor,Materiales de construcción,Materiales al por mayor,Distribuidor
+      mayoriasta,Una plataforma digital
+  - url: https://hippo.build/wp-content/uploads/2024/01/logos-eternit-2021-02-removebg-preview-e1688490417537.svg
+    file: 07_logos-eternit-2021-02-removebg-preview-e.svg
+    alt: >-
+      Compra materiales de construcción al por mayor,Materiales de construcción,Materiales al por mayor,Distribuidor
+      mayoriasta,Una plataforma digital
+  - url: https://hippo.build/wp-content/uploads/2024/08/diaco-1.png
+    file: 08_diaco-1.png
+    alt: Logo de Gerdau diaco

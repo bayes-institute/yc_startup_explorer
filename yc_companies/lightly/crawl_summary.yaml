@@ -1,0 +1,56 @@
+slug: lightly
+name: Lightly
+website: https://lightly.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://lightly.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://lightly.ai/product-updates/epickitchens-100-in-lightlystudio
+    route: /product-updates/epickitchens-100-in-lightlystudio
+    file: product-updates/epickitchens-100-in-lightlystudio.md
+    status: success
+    images_saved: 0
+  - url: https://lightly.ai/product-updates
+    status: failed
+    error: "page.goto: Timeout 22000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://lightly.ai/product-upd"
+  - url: https://lightly.ai/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://lightly.ai/case-studies
+    route: /case-studies
+    file: case-studies.md
+    status: success
+    images_saved: 0
+  - url: https://lightly.ai/demo-old
+    route: /demo-old
+    file: demo-old.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/62cd5ce03261cba217188442/684b585dd80176ab86ef7266_BG%20Big%201.webp
+    file: 01_684b585dd80176ab86ef7266_BG_20Big_20.webp
+  - url: https://cdn.prod.website-files.com/62cd5ce03261cba217188442/698f09240e42a91db7ce9ffb_Group%201000007585%20(2).webp
+    file: 02_698f09240e42a91db7ce9ffb_Group_20100.webp
+  - url: https://cdn.prod.website-files.com/62cd5ce03261cba217188442/698f09240e42a91db7ce9ffb_Group%201000007585%20(2).webp
+    file: 03_698f09240e42a91db7ce9ffb_Group_20100.webp
+  - url: https://cdn.prod.website-files.com/62cd5ce03261cba217188442/698f09240e42a91db7ce9ffb_Group%201000007585%20(2).webp
+    file: 04_698f09240e42a91db7ce9ffb_Group_20100.webp
+  - url: https://cdn.prod.website-files.com/62cd5ce03261cba217188442/68481563f046addf6d108964_I1.webp
+    file: 05_68481563f046addf6d108964_I1.webp
+  - url: https://cdn.prod.website-files.com/62cd5ce03261cba217188442/68481563f046addf6d108964_I1.webp
+    file: 06_68481563f046addf6d108964_I1.webp
+  - url: https://cdn.prod.website-files.com/62cd5ce03261cba217188442/68481563f046addf6d108964_I1.webp
+    file: 07_68481563f046addf6d108964_I1.webp
+  - url: https://cdn.prod.website-files.com/62cd5ce03261cba217188442/68481563f046addf6d108964_I1.webp
+    file: 08_68481563f046addf6d108964_I1.webp

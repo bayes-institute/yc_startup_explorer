@@ -1,0 +1,58 @@
+slug: educato
+name: Educato
+website: https://www.educato.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.educato.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.educato.com/blog/posts/what-1-228-mock-exam-scores-reveal-about-educato-users-and-online-exam-prep
+    route: /blog/posts/what-1-228-mock-exam-scores-reveal-about-educato-users-and-online-exam-prep
+    file: blog/posts/what-1-228-mock-exam-scores-reveal-about-educato-users-and-online-exam-prep.md
+    status: success
+    images_saved: 0
+  - url: https://www.educato.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.educato.com/about/oana-stoica
+    route: /about/oana-stoica
+    file: about/oana-stoica.md
+    status: success
+    images_saved: 0
+  - url: https://www.educato.com/about/codrut-lemeni
+    route: /about/codrut-lemeni
+    file: about/codrut-lemeni.md
+    status: success
+    images_saved: 0
+  - url: https://www.educato.com/about/felix-gabler
+    route: /about/felix-gabler
+    file: about/felix-gabler.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.educato.com/_landing/cambridge.DRjF7fTl.svg
+    file: 01_cambridge_DRjF7fTl.svg
+  - url: https://www.educato.com/_landing/cambridge.DRjF7fTl.svg
+    file: 02_cambridge_DRjF7fTl.svg
+  - url: https://www.educato.com/_landing/stanford.DM9PwMW2.svg
+    file: 03_stanford_DM9PwMW2.svg
+  - url: https://www.educato.com/_landing/stanford.DM9PwMW2.svg
+    file: 04_stanford_DM9PwMW2.svg
+  - url: https://www.educato.com/_landing/oxford.DowHQKlw.svg
+    file: 05_oxford_DowHQKlw.svg
+  - url: https://www.educato.com/_landing/oxford.DowHQKlw.svg
+    file: 06_oxford_DowHQKlw.svg
+  - url: https://www.educato.com/_landing/harvard.BjpooQm4.svg
+    file: 07_harvard_BjpooQm4.svg
+  - url: https://www.educato.com/_landing/harvard.BjpooQm4.svg
+    file: 08_harvard_BjpooQm4.svg

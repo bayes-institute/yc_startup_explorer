@@ -1,0 +1,56 @@
+slug: socratix-ai
+name: Socratix AI
+website: https://getsocratix.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 7
+skipped: null
+error: null
+pages:
+  - url: https://getsocratix.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://getsocratix.ai/blog/case-study/first-community-bank-trust
+    route: /blog/case-study/first-community-bank-trust
+    file: blog/case-study/first-community-bank-trust.md
+    status: success
+    images_saved: 0
+  - url: https://getsocratix.ai/blog/case-study/supercom
+    route: /blog/case-study/supercom
+    file: blog/case-study/supercom.md
+    status: success
+    images_saved: 1
+  - url: https://getsocratix.ai/blog/case-study/atob
+    route: /blog/case-study/atob
+    file: blog/case-study/atob.md
+    status: success
+    images_saved: 1
+  - url: https://getsocratix.ai/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 5
+  - url: https://trust.getsocratix.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://getsocratix.ai/assets/logos/press/super.svg
+    file: 01_super.svg
+  - url: https://getsocratix.ai/assets/logos/press/atob.svg
+    file: 02_atob.svg
+  - url: https://getsocratix.ai/assets/logos/newVer/icba.svg
+    file: 03_icba.svg
+  - url: https://getsocratix.ai/full-logo.svg
+    file: 04_full-logo.svg
+  - url: https://getsocratix.ai/assets/logos/press/super.svg
+    file: 05_super.svg
+  - url: https://getsocratix.ai/assets/logos/press/super.svg
+    file: 07_super.svg
+  - url: https://getsocratix.ai/assets/logos/press/atob.svg
+    file: 08_atob.svg

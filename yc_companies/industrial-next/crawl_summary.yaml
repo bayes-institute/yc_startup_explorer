@@ -1,0 +1,29 @@
+slug: industrial-next
+name: Industrial Next
+website: https://www.industrialnext.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 2
+images_downloaded: 3
+skipped: null
+error: null
+pages:
+  - url: https://www.industrialnext.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 3
+  - url: https://industrialnext.ai/
+    status: failed
+    error: "page.goto: Timeout 22000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://industrialnext.ai/\", w"
+  - url: https://industrialnext.ai/team
+    status: failed
+    error: "page.goto: Timeout 22000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://industrialnext.ai/team"
+images:
+  - url: https://industrialnext.ai/images/compal-logo.svg
+    file: 02_compal-logo.svg
+  - url: https://industrialnext.ai/images/yc-logo.svg
+    file: 03_yc-logo.svg
+  - url: https://industrialnext.ai/images/khosla-logo.svg
+    file: 04_khosla-logo.svg

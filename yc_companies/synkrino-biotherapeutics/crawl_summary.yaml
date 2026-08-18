@@ -1,0 +1,15 @@
+slug: synkrino-biotherapeutics
+name: Synkrino Biotherapeutics
+website: http://www.synkrino.bio
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 0
+pages_failed: 1
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: http://www.synkrino.bio
+    status: failed
+    error: "page.goto: net::ERR_SSL_PROTOCOL_ERROR at http://www.synkrino.bio/\nCall log:\n\e[2m  - navigating to \""
+images: []

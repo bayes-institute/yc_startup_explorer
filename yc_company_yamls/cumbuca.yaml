@@ -1,0 +1,55 @@
+slug: cumbuca
+name: Cumbuca
+url: https://www.ycombinator.com/companies/cumbuca
+tagline: Bare-metal access to Brazil's Open Finance and Pix systems
+description: "Cumbuca is an infratech bank for developers to build financial products with direct Central Bank connectivity. Instead of working around unreliable middleware, you get bare-metal access to Pix, payment initiation, and data APIs under our license, so you ship products faster and we handle the compliance. There's no vendor lock-in, and your service will never be disrupted by us. \r\n"
+batch: S21
+batch_name: Summer 2021
+status: Active
+year_founded: 2021
+team_size: 5
+location: São Paulo, Brazil
+city: São Paulo
+country: BR
+industries:
+  - Fintech
+  - B2B
+  - API
+  - Infrastructure
+market_industries:
+  primary: Software
+  secondary: Financial Services
+  segment:
+    l1: Vertical & Industry-Specific Software
+    l2: Fintech & Financial Services Infrastructure
+    confidence: 0.9
+    adjacent: Developer Platform & Infrastructure > APIs, Integration & Communication Infrastructure
+    rationale: Cumbuca provides direct Central Bank connectivity for Brazilian Open Finance and Pix systems under a financial license, encoding deep regulatory and compliance requirements native to financial services infrastructure. It is an infratech bank for developers rather than a horizontal API.
+tags: null
+links:
+  website: https://www.cumbuca.com
+  linkedin: https://www.linkedin.com/company/appcumbuca
+  twitter: https://twitter.com/appcumbuca
+  facebook: https://www.facebook.com/appcumbuca
+  crunchbase: https://www.crunchbase.com/organization/comadre
+  github: https://github.com/appcumbuca
+founders:
+  - name: Daniel Ruhman
+    role: Founder
+    bio: |-
+      Self taught developer, released first iPhone app when 14y - currently 23y. Dropped out of Computer Engineering degree in Brazil after brief time doing Cog Sci @ UC Berkeley to become an entrepreneur focused on improving the lives of Brazil's lower income population, and have been working with low income households and gig economy workers for the past 2.5 years.
+      I’m a huge enthusiast on all things human behavior, gig economy, fintech, and above all in ways to unlock LATAM full potential.
+    twitter: null
+    linkedin: http://linkedin.com/in/daniel-ruhman-0b739353
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/fcc3abc1228d6b693f4a49ff8febab0358a86f11.jpg
+news: []
+launches:
+  - title: 'Cumbuca: The first proxy for the Brazilian regulated ecosystem'
+    url: https://www.ycombinator.com/launches/Oxa-cumbuca-the-first-proxy-for-the-brazilian-regulated-ecosystem
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 24485
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/77e60a49b6259a7c45a281590f221925fc32c563.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

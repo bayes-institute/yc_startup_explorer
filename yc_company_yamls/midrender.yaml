@@ -1,0 +1,61 @@
+slug: midrender
+name: Midrender
+url: https://www.ycombinator.com/companies/midrender
+tagline: Turn product features into launch videos
+description: Midrender is a visual editor for creating motion graphics, powered by AI. Point the agent at your codebase, it reads your code, understands the feature, and creates an animated walkthrough you can ship. A full timeline and design editor lets you fine-tune every detail.
+batch: S23
+batch_name: Summer 2023
+status: Active
+year_founded: 2023
+team_size: 1
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Design
+  - Design Tools
+  - Video
+  - Marketing
+  - AI
+market_industries:
+  primary: AI
+  secondary: Media & Entertainment
+  segment:
+    l1: Horizontal Work
+    l2: Knowledge & Creation
+    l3: Content, Design & Media Production
+    confidence: 0.82
+    adjacent: Horizontal Work > Revenue > Marketing, Advertising & Growth
+    rationale: Midrender is a visual editor for creating motion graphics and product launch videos powered by AI — a professional content production tool for marketing teams.
+tags: null
+links:
+  website: https://midrender.com
+  linkedin: https://www.linkedin.com/company/haven-ml
+  twitter: https://twitter.com/redotvideo
+  facebook: null
+  crunchbase: null
+  github: https://github.com/redotvideo
+founders:
+  - name: Konstantin Hohr
+    role: Founder
+    bio: Konstantin is the founder of Revideo. Previously, he studied computer science at RWTH Aachen while simultaneously working as a software engineer at Jodel, where he built content moderation and abuse detection systems. At DynamoAI (W22), he spearheaded development on vertical federated learning based products.
+    twitter: https://x.com/hkonsti_
+    linkedin: https://linkedin.com/in/konsti-h
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2460ec366c0cb31c35af99c68b748be0c790cbb3.jpg
+news: []
+launches:
+  - title: Revideo - Create videos with code
+    url: https://www.ycombinator.com/launches/Kq1-revideo-create-videos-with-code
+    date: null
+  - title: 'Haven: Fine-tune and run open source LLMs super fast ⚡'
+    url: https://www.ycombinator.com/launches/Jtt-haven-fine-tune-and-run-open-source-llms-super-fast
+    date: null
+  - title: "🔮\_Haven -\_Run LLMs on Your Own Cloud"
+    url: https://www.ycombinator.com/launches/JAy-haven-run-llms-on-your-own-cloud
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 28930
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/ae8f20158b0233edf45f926bd2ba47a325fa7fd6.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

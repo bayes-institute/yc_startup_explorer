@@ -1,0 +1,59 @@
+slug: gauss
+name: Gauss
+website: https://gauss.money
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://gauss.money
+    route: /
+    file: index.md
+    status: success
+    images_saved: 7
+  - url: https://gauss.money/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 1
+  - url: https://gauss.money/how-to-boost-credit-score-in-30-days
+    route: /how-to-boost-credit-score-in-30-days
+    file: how-to-boost-credit-score-in-30-days.md
+    status: success
+    images_saved: 0
+  - url: https://gauss.money/how-to-get-the-best-auto-loan-quotes
+    route: /how-to-get-the-best-auto-loan-quotes
+    file: how-to-get-the-best-auto-loan-quotes.md
+    status: success
+    images_saved: 0
+  - url: https://gauss.money/how-to-get-an-apartment
+    route: /how-to-get-an-apartment
+    file: how-to-get-an-apartment.md
+    status: success
+    images_saved: 0
+  - url: https://gauss.money/how-to-build-credit-fast
+    route: /how-to-build-credit-fast
+    file: how-to-build-credit-fast.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://static.tildacdn.one/tild6165-3931-4338-b930-643866363937/gauss2.png
+    file: 02_gauss2.png
+  - url: >-
+      https://optim.tildacdn.one/tild6537-3130-4966-b661-623738373835/-/resize/140x/-/format/webp/Group_823424676_5.png.webp
+    file: 03_Group_823424676_5_png.webp
+  - url: https://optim.tildacdn.one/tild3737-6233-4337-b839-353963646230/-/resize/169x/-/format/webp/equifax.png.webp
+    file: 04_equifax_png.webp
+  - url: https://optim.tildacdn.one/tild3930-3163-4461-b961-303930313739/-/resize/169x/-/format/webp/exp.png.webp
+    file: 05_exp_png.webp
+  - url: https://optim.tildacdn.one/tild3133-6634-4735-b239-656530373732/-/resize/169x/-/format/webp/next.png.webp
+    file: 06_next_png.webp
+  - url: https://optim.tildacdn.one/tild3339-6231-4162-a531-316230363862/-/resize/169x/-/format/webp/plaid.png.webp
+    file: 07_plaid_png.webp
+  - url: https://optim.tildacdn.one/tild3438-3937-4639-b262-613361343236/-/resize/169x/-/format/webp/yc.png.webp
+    file: 08_yc_png.webp
+  - url: https://thb.tildacdn.one/tild3661-3365-4630-a462-393663363230/-/empty/new_short_url_qr_cod.png
+    file: 08_new_short_url_qr_cod.png

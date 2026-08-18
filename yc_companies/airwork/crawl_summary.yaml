@@ -1,0 +1,62 @@
+slug: airwork
+name: Airwork
+website: https://www.airworkhq.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.airworkhq.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 7
+  - url: https://www.airworkhq.com/about-us
+    route: /about-us
+    file: about-us.md
+    status: success
+    images_saved: 1
+  - url: https://www.airworkhq.com/worker-faq
+    route: /worker-faq
+    file: worker-faq.md
+    status: success
+    images_saved: 0
+  - url: https://www.airworkhq.com/company-faq
+    route: /company-faq
+    file: company-faq.md
+    status: success
+    images_saved: 0
+  - url: https://www.airworkhq.com/workers
+    route: /workers
+    file: workers.md
+    status: success
+    images_saved: 0
+  - url: https://www.airworkhq.com/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/62d3127c482ac9a3bd0ddeb1/6572920ace00c458034b9581_managerhero.png
+    file: 01_6572920ace00c458034b9581_managerhero.png
+  - url: https://cdn.prod.website-files.com/62d3127c482ac9a3bd0ddeb1/63abb8692e85b39229b8fc85_1517474069215.jpeg
+    file: 02_63abb8692e85b39229b8fc85_15174740692.jpeg
+  - url: https://cdn.prod.website-files.com/62d3127c482ac9a3bd0ddeb1/63abb8692e85b39229b8fc85_1517474069215.jpeg
+    file: 03_63abb8692e85b39229b8fc85_15174740692.jpeg
+  - url: >-
+      https://cdn.prod.website-files.com/62d3127c482ac9a3bd0ddeb1/63dd88d490cf339e8d941ec2_Screen%20Shot%202023-02-03%20at%205.20.53%20PM.png
+    file: 05_63dd88d490cf339e8d941ec2_Screen_20Sh.png
+  - url: >-
+      https://cdn.prod.website-files.com/62d3127c482ac9a3bd0ddeb1/6601894f187a2599c5d5acb7_Screenshot%202024-03-20%20at%2011.03.04%E2%80%AFAM.png
+    file: 06_6601894f187a2599c5d5acb7_Screenshot_.png
+  - url: >-
+      https://cdn.prod.website-files.com/62d3127c482ac9a3bd0ddeb1/6504a6463cd9a2c6ebfcef35_Toronto_Pearson_Toronto_Pearson_first_Canadian_airport_to_launch_1.jpeg
+    file: 07_6504a6463cd9a2c6ebfcef35_Toronto_Pea.jpeg
+  - url: https://cdn.prod.website-files.com/62d3127c482ac9a3bd0ddeb1/62d3127c482ac950da0ddf64_Small%20swirl.svg
+    file: 08_62d3127c482ac950da0ddf64_Small_20swi.svg
+  - url: >-
+      https://cdn.prod.website-files.com/62d3127c482ac9a3bd0ddeb1/62feb99199df201f7e62f915_adrian-sulyok-c_4eaGRDSVU-unsplash.jpg
+    file: 08_62feb99199df201f7e62f915_adrian-suly.jpg

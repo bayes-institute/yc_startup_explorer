@@ -1,0 +1,73 @@
+slug: redouble-ai
+name: Redouble AI
+url: https://www.ycombinator.com/companies/redouble-ai
+tagline: Java-native multi-agentic AI operating system for enterprise
+description: "At Redouble AI we have developed Silverlake, a Java-native agentic AI operating system for enterprise. While other AI solutions force enterprise stakeholders to embrace unfamiliar concepts in an unfamiliar language, we do the opposite: we slot agentic AI right into the enterprise comfort zone - by mapping all agentic concepts onto established enterprise primitives in their own language, their own security model, their own infrastructure. It’s like moving from Bitcoin to Stablecoin, just for agentic AI. \r\n\r\nWhen we did YC we realized there was no framework or platform that gave us as enterprise and workflow automation veterans what we needed to build truly secure, reliable, and scalable agentic solutions for mission-critical workflows. That’s why we spent the past 18 months building Silverlake from the ground up. \r\n\r\nWe empower the 12 million Java engineers worldwide to write and deploy their own AI, securely, at scale. They define an agent in a few lines of code, and our platform does everything else, from orchestration to permission control, from auditability to rate limiting, from long-running agents to autonomous coordinated networks that perform the work of entire departments. \r\n\r\nSilverlake has been developed with design partners across biopharma, insurance and financial services. For example, our agentic workflows write submission-ready Clinical Study Reports that are hundreds of pages long, analyze entire datarooms full of financial and operational data for private equity investors, and automate claims processing for a large insurance player. \r\n\r\nWe are backed by Y Combinator, Exponential, Transpose Platform, Tiny VC, and the Oxford Seed Fund and advised by Java inventor James Gosling and automation guru Professor Christian Terwiesch. "
+batch: S24
+batch_name: Summer 2024
+status: Active
+year_founded: 2024
+team_size: 3
+location: New York City, NY
+city: New York City
+country: US
+industries:
+  - Artificial Intelligence
+  - Generative AI
+  - B2B
+  - Workflow Automation
+  - Enterprise
+market_industries:
+  primary: AI
+  secondary: null
+  segment:
+    l1: Horizontal Work
+    l2: Business Operations
+    l3: Enterprise Agents & AI Coworkers
+    confidence: 0.7
+    adjacent: Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration
+    rationale: Redouble AI built Silverlake, a Java-native multi-agentic AI operating system for enterprise that handles multiple business functions autonomously — a cross-functional enterprise AI coworker product.
+tags: null
+links:
+  website: https://redouble.ai/
+  linkedin: https://www.linkedin.com/company/redouble-ai
+  twitter: null
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Martin Bittner
+    role: Founder/CEO
+    bio: 'Martin Bittner is a serial entrepreneur in AI and automation for complex enterprise workflows. Before co-founding Redouble AI, he was the CEO of Arctoris, a successful pharma workflow automation company which he co-founded and led from inception to scale. In terms of background, Martin obtained his MD from the University of Freiburg in Germany, his DPhil in Oncology as a Rhodes scholar at the University of Oxford, and his MBA from The Wharton School. '
+    twitter: null
+    linkedin: 'https://www.linkedin.com/in/marbit/ '
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1b47562b3f5573a152567d5c0da70d75bb8820d5.jpg
+  - name: Andrey Santrosyan
+    role: Founder
+    bio: Andrey has spent 25 years in data and software engineering across Novartis and several startups. Specializing in devising and executing holistic data and software strategies, he led the development of over 120 software, data and AI applications, contributing to the successful market introduction of seven pharmaceutical products
+    twitter: null
+    linkedin: https://linkedin.com/in/santrosyan
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/71112602568ae03373f9ba977e85b328a8e6a13c.jpg
+news:
+  - title: 'The Workflow Control Plane: Why Identity Isn''t Enough for Zero Trust Agentic Systems'
+    url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6714738
+    date: May 11, 2026
+  - title: 'The Golden Five: Non-Negotiable Security Rules For Your Agentic AI'
+    url: https://www.forbes.com/councils/forbestechcouncil/2026/04/24/the-golden-five-non-negotiable-security-rules-for-your-agentic-ai/
+    date: Apr 23, 2026
+  - title: Why GenAI Pilots Often Fail To Scale To Production
+    url: https://www.forbes.com/councils/forbestechcouncil/2025/12/29/why-genai-pilots-often-fail-to-scale-to-production/
+    date: Dec 28, 2025
+  - title: Five Learnings To Successfully Move AI From Pilot To Production
+    url: https://www.forbes.com/councils/forbestechcouncil/2025/10/23/five-learnings-to-successfully-move-ai-from-pilot-to-production/
+    date: Oct 22, 2025
+launches:
+  - title: 'Silverlake: The Java-native agentic AI operating system for enterprise'
+    url: https://www.ycombinator.com/launches/QPU-silverlake-the-java-native-agentic-ai-operating-system-for-enterprise
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 29740
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/20753f897b891239d8d377fd61dc4c2f58e6523d.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

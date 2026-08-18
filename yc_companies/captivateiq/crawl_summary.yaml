@@ -1,0 +1,59 @@
+slug: captivateiq
+name: CaptivateIQ
+website: https://www.captivateiq.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.captivateiq.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.captivateiq.com/product-tour-general-overview
+    route: /product-tour-general-overview
+    file: product-tour-general-overview.md
+    status: success
+    images_saved: 0
+  - url: https://www.captivateiq.com/why-captivateiq
+    route: /why-captivateiq
+    file: why-captivateiq.md
+    status: success
+    images_saved: 0
+  - url: https://www.captivateiq.com/all-integrations
+    route: /all-integrations
+    file: all-integrations.md
+    status: success
+    images_saved: 0
+  - url: https://www.captivateiq.com/enterprise-workflow-automation
+    route: /enterprise-workflow-automation
+    file: enterprise-workflow-automation.md
+    status: success
+    images_saved: 0
+  - url: https://www.captivateiq.com/enterprise
+    route: /enterprise
+    file: enterprise.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/5e20acf46e0215232a00fa2f/6a51191b95207a5cedd14352_Figure1.png
+    file: 01_6a51191b95207a5cedd14352_Figure1.png
+  - url: >-
+      https://cdn.prod.website-files.com/5e20acf46e0215232a00fa2f/6895093fcd422de04a5cc7a9_95ee80894ee19990c67a2d6fc090ccc3_lights.webp
+    file: 02_6895093fcd422de04a5cc7a9_95ee80894ee.webp
+  - url: https://cdn.prod.website-files.com/5e20acf46e0215232a00fa2f/68961a6a8cd496cf162628e0_Color%20Stripe%20Teal.webp
+    file: 03_68961a6a8cd496cf162628e0_Color_20Str.webp
+  - url: https://cdn.prod.website-files.com/5e20acf46e0215232a00fa2f/68961a6ac81672ab29f4560b_Color%20Stripe%20Green.webp
+    file: 04_68961a6ac81672ab29f4560b_Color_20Str.webp
+  - url: https://cdn.prod.website-files.com/5e20acf46e0215232a00fa2f/68961a6a6feff9cbdffbe4f2_Color%20Stripe%20Peach.webp
+    file: 05_68961a6a6feff9cbdffbe4f2_Color_20Str.webp
+  - url: https://cdn.prod.website-files.com/5e20acf46e0215232a00fa2f/673401a92eb4711a38de5f55_Gong%20logo.svg
+    file: 06_673401a92eb4711a38de5f55_Gong_20logo.svg
+  - url: https://cdn.prod.website-files.com/5e20acf46e0215232a00fa2f/6733ffb52eb4711a38dc8a54_Tock%20logo.svg
+    file: 07_6733ffb52eb4711a38dc8a54_Tock_20logo.svg
+  - url: https://cdn.prod.website-files.com/5e20acf46e0215232a00fa2f/6733ff2a088fd362e7e531f1_Stifel%20Logo.svg
+    file: 08_6733ff2a088fd362e7e531f1_Stifel_20Lo.svg

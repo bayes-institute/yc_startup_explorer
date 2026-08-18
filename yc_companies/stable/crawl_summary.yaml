@@ -1,0 +1,63 @@
+slug: stable
+name: Stable
+website: https://useStable.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://useStable.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.usestable.com/use-cases/enterprise-virtual-mailbox-solutions
+    route: /use-cases/enterprise-virtual-mailbox-solutions
+    file: use-cases/enterprise-virtual-mailbox-solutions.md
+    status: success
+    images_saved: 0
+  - url: https://www.usestable.com/products/automations-integrations
+    route: /products/automations-integrations
+    file: products/automations-integrations.md
+    status: success
+    images_saved: 0
+  - url: https://www.usestable.com/use-cases/virtual-mailbox-for-startups
+    route: /use-cases/virtual-mailbox-for-startups
+    file: use-cases/virtual-mailbox-for-startups.md
+    status: success
+    images_saved: 0
+  - url: https://www.usestable.com/use-cases/small-business-virtual-address-mailbox
+    route: /use-cases/small-business-virtual-address-mailbox
+    file: use-cases/small-business-virtual-address-mailbox.md
+    status: success
+    images_saved: 0
+  - url: https://www.usestable.com/use-cases/property-management
+    route: /use-cases/property-management
+    file: use-cases/property-management.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://cdn.prod.website-files.com/683724b855d7326ae4ae6d81/68fbaaa29c42973fa38fc514_stable-header-img-laptop-stable.webp
+    file: 01_68fbaaa29c42973fa38fc514_stable-head.webp
+  - url: >-
+      https://cdn.prod.website-files.com/683724b855d7326ae4ae6d81/68fa4886c2494c102ee0642a_hand-phone-product-virtual-address.webp
+    file: 02_68fa4886c2494c102ee0642a_hand-phone-.webp
+  - url: >-
+      https://cdn.prod.website-files.com/683724b855d7326ae4ae6d81/6a1dd20542721fdc08836c92_stable-home-ui-product-no-shad.png
+    file: 03_6a1dd20542721fdc08836c92_stable-home.png
+  - url: >-
+      https://cdn.prod.website-files.com/683724b855d7326ae4ae6d81/68fb9fedb0ae29c7003a8f78_UI-Overlay-transform-feature-02-automations-drive-2x.webp
+    file: 04_68fb9fedb0ae29c7003a8f78_UI-Overlay-.webp
+  - url: https://cdn.prod.website-files.com/683724b855d7326ae4ae6d81/69bc1daee62286664cd67661_home-feature-ui-3col-01.webp
+    file: 05_69bc1daee62286664cd67661_home-featur.webp
+  - url: https://cdn.prod.website-files.com/683724b855d7326ae4ae6d81/69bc1dc5dca864829887e3c7_home-feature-ui-3col-03.webp
+    file: 06_69bc1dc5dca864829887e3c7_home-featur.webp
+  - url: https://cdn.prod.website-files.com/683724b855d7326ae4ae6d81/68fa4acf10109d045c97a975_friction-bg-img-01-smb.webp
+    file: 07_68fa4acf10109d045c97a975_friction-bg.webp
+  - url: >-
+      https://cdn.prod.website-files.com/683724b855d7326ae4ae6d81/68fa4acf230e1e834e1f8a5d_friction-bg-img-02-startups.webp
+    file: 08_68fa4acf230e1e834e1f8a5d_friction-bg.webp

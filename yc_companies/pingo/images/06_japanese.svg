@@ -1,0 +1,14 @@
+<svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Japanese flag">
+  <defs>
+    <clipPath id="flag-clip"><circle cx="24" cy="24" r="24"/></clipPath>
+    <linearGradient id="flag-gloss" x1="24" y1="0" x2="24" y2="48" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#flag-clip)">
+    <circle cx="24" cy="24" r="24" fill="#F5F2EC"/>
+    <circle cx="24" cy="24" r="10.4347" fill="#D80027"/>
+  </g>
+  <circle cx="24" cy="24" r="24" fill="url(#flag-gloss)" style="mix-blend-mode:plus-lighter"/>
+</svg>

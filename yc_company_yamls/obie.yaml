@@ -1,0 +1,57 @@
+slug: obie
+name: Obie
+url: https://www.ycombinator.com/companies/obie
+tagline: Moving Investment Property Insurance Forward
+description: Since 2017, Obie has simplified real estate investment insurance for landlords, property managers, agents, and investors across the U.S. With expert-backed coverage, intuitive tools, and embedded technology, Obie delivers fast, reliable insurance solutions designed to fit how real estate professionals work today. With $60 billion in coverage secured and $39 million in funding, Obie is redefining what insurance can do—for the people building the future of real estate
+batch: S19
+batch_name: Summer 2019
+status: Acquired
+year_founded: 2018
+team_size: 120
+location: Chicago, IL
+city: Chicago
+country: US
+industries:
+  - Real Estate
+  - Insurance
+market_industries:
+  primary: Financial Services
+  secondary: Real Estate & Construction
+  segment:
+    l1: Insurance
+    l2: Commercial & Specialty Insurance
+    confidence: 0.75
+    adjacent: Insurance > Consumer & Personal Lines Insurance
+    rationale: Obie focuses on real estate investment property insurance for landlords, property managers, agents, and investors — insurance tied to investment assets rather than personal homes, placing it closer to commercial/specialty. The landlord coverage type exists in a gray zone between personal and commercial lines.
+tags: null
+links:
+  website: http://www.ObieInsurance.com
+  linkedin: https://www.linkedin.com/joinobie
+  twitter: https://twitter.com/obieinsurance
+  facebook: https://www.facebook.com/ObieInsurance
+  crunchbase: null
+  github: null
+founders:
+  - name: Aaron Letzeiser
+    role: Founder
+    bio: null
+    twitter: https://www.twitter.com/letzeiser
+    linkedin: https://www.linkedin.com/in/letzeiser
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/0a63f391884d87084c0ddf890d0f9eec7c45514a.jpg
+  - name: Ryan Letzeiser
+    role: Founder
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/ryanletzeiser
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/388cc4c98f03beaada3723e0ed87b2a1b55a628b.jpg
+news:
+  - title: Landlord-focused insurtech Obie lands $25.5M led by Battery Ventures | TechCrunch
+    url: https://techcrunch.com/2023/05/17/landlord-focused-insurtech-obie-lands-25-5m-led-by-battery-ventures/
+    date: May 17, 2023
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 12600
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/b45e6343dd5f000514214ea81404e73e513ae9ba.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

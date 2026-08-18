@@ -1,0 +1,61 @@
+slug: zenbox
+name: Zenbox
+url: https://www.ycombinator.com/companies/zenbox
+tagline: Brings dozens of SaaS's (Mailchimp, Stripe, Shopify, Salesforce,…
+description: Zenbox is a browser extension that connects all of your SaaS services.Open an email, and Zenbox pulls in your customer information from dozens of services right into the sidebar.
+batch: S11
+batch_name: Summer 2011
+status: Inactive
+year_founded: null
+team_size: 2
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - SaaS
+  - Productivity
+  - Email
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: APIs, Integration & Communication Infrastructure
+    confidence: 0.78
+    adjacent: Business Operations & Productivity Software > No-Code, Low-Code & Internal Tools Platforms
+    rationale: Zenbox integrates multiple SaaS tools (Mailchimp, Stripe, Shopify, Salesforce) into unified workflows, functioning as an integration middleware platform.
+tags: null
+links:
+  website: http://zenboxapp.com
+  linkedin: null
+  twitter: null
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/zenbox
+  github: null
+founders:
+  - name: Sean Grove
+    role: Founder/CEO
+    bio: |-
+      Sean Grove builds systems that turn human intent into reliable software. At OpenAI he spent years in post‑training and alignment reasoning, helping develop model‑spec infrastructure and deliberative‑alignment techniques. He founded OneGraph (acquired by Netlify), was Principal Architect at Netlify, and now builds Linzumi.
+
+      Sean enjoys writing about himself in the third person. Sean hungry. Sean work hard.
+    twitter: https://x.com/sgrove
+    linkedin: https://www.linkedin.com/in/segrove/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/191f665e0d237b1ec833317705481175705c4b40.jpg
+  - name: Kev Zettler
+    role: Founder
+    bio: |-
+      Product engineer. Published Technical Author. Strong management and leadership background. Full stack javascript engineer. Experienced with all stages of the development life cycle for dynamic web projects. Cryptocurrency, Game Dev.
+
+      Skils: Full stack Javascript, Node.js, React, React Native, Redux 3D, WebGL, Three.js, HTML5, CSS, MVC, PostgreSQL, SQL, MySQL, Redis, Websockets, Real-time, socket.io, Git. Ansible. Docker. AWS, Digital Ocean, Technical Writer, blockchain, cryptocurrency 
+    twitter: https://twitter.com/kevzettler
+    linkedin: https://www.linkedin.com/in/kev-zettler-10b34316/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9949ad95d9fc7c4251bac3cf014e7df0adff88f5.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 95
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/44083b67fef2161f2a65963962a2e9aa86f80e50.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

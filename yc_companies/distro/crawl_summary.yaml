@@ -1,0 +1,42 @@
+slug: distro
+name: Distro
+website: https://distro.app
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://distro.app
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://distro.app/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://platform.distro.app/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://distro.app/case-studies-testimonials
+    route: /case-studies-testimonials
+    file: case-studies-testimonials.md
+    status: success
+    images_saved: 0
+  - url: https://distro.app/enterprise-distributor-case-study
+    route: /enterprise-distributor-case-study
+    file: enterprise-distributor-case-study.md
+    status: success
+    images_saved: 0
+  - url: https://distro.app/implementation-and-pricing
+    route: /implementation-and-pricing
+    file: implementation-and-pricing.md
+    status: success
+    images_saved: 0
+images: []

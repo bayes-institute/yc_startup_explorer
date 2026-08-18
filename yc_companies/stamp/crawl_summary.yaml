@@ -1,0 +1,58 @@
+slug: stamp
+name: Stamp
+website: https://www.stampmail.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.stampmail.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 4
+  - url: https://www.stampmail.ai/features
+    route: /features
+    file: features.md
+    status: success
+    images_saved: 2
+  - url: https://www.stampmail.ai/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 2
+  - url: https://www.stampmail.ai/auth?plan=price_1R3BcOKVzYf28J4ZmPXhdpY9
+    route: /auth
+    file: auth.md
+    status: success
+    images_saved: 0
+  - url: https://www.stampmail.ai/auth?plan=price_1R3BcJKVzYf28J4ZIuCkGyIV
+    route: /auth
+    file: auth.md
+    status: success
+    images_saved: 0
+  - url: https://www.stampmail.ai/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.stampmail.ai/_next/static/media/stamp-full-950.8388102a.svg
+    file: 01_stamp-full-950_8388102a.svg
+  - url: https://www.stampmail.ai/_next/static/media/app_store_badge.a2e763b8.svg
+    file: 02_app_store_badge_a2e763b8.svg
+  - url: https://www.stampmail.ai/_next/static/media/play_store_badge.03054e48.svg
+    file: 03_play_store_badge_03054e48.svg
+  - url: https://www.stampmail.ai/_next/static/media/stamp-full-blue.fe9a54e1.svg
+    file: 04_stamp-full-blue_fe9a54e1.svg
+  - url: https://www.stampmail.ai/_next/static/media/stamp-full-950.8388102a.svg
+    file: 05_stamp-full-950_8388102a.svg
+  - url: https://www.stampmail.ai/_next/static/media/stamp-full-blue.fe9a54e1.svg
+    file: 06_stamp-full-blue_fe9a54e1.svg
+  - url: https://www.stampmail.ai/_next/static/media/stamp-full-950.8388102a.svg
+    file: 07_stamp-full-950_8388102a.svg
+  - url: https://www.stampmail.ai/_next/static/media/stamp-full-blue.fe9a54e1.svg
+    file: 08_stamp-full-blue_fe9a54e1.svg

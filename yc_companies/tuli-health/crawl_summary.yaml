@@ -1,0 +1,61 @@
+slug: tuli-health
+name: Tuli Health
+website: https://tuli.health
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://tuli.health
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.tuli.health/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.tuli.health/phlebotomy-network
+    route: /phlebotomy-network
+    file: phlebotomy-network.md
+    status: success
+    images_saved: 0
+  - url: https://www.tuli.health/end-to-end
+    route: /end-to-end
+    file: end-to-end.md
+    status: success
+    images_saved: 0
+  - url: https://www.tuli.health/phlebotomy-training
+    route: /phlebotomy-training
+    file: phlebotomy-training.md
+    status: success
+    images_saved: 0
+  - url: https://www.tuli.health/informed-consent
+    route: /informed-consent
+    file: informed-consent.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/64e49a7ce0188b245ddfb1e1/669e281940364d4ca49f2e11_Placeholder%20Image.webp
+    file: 01_669e281940364d4ca49f2e11_Placeholder.webp
+  - url: >-
+      https://cdn.prod.website-files.com/64e49a7ce0188b245ddfb1e1/669f6670cf6561e17f4aaf73_We%20make%20blood%20testing%E2%80%A8hassle%E2%80%93free.webp
+    file: 02_669f6670cf6561e17f4aaf73_We_20make_2.webp
+  - url: >-
+      https://cdn.prod.website-files.com/64e49a7ce0188b245ddfb1e1/669a7be6a2bc19e0d2ac0c5b_image_homepage%2001%20(2).webp
+    file: 03_669a7be6a2bc19e0d2ac0c5b_image_homep.webp
+  - url: >-
+      https://cdn.prod.website-files.com/64e49a7ce0188b245ddfb1e1/669e280fd66d95c420942e5c_Placeholder%20Image%20(4).webp
+    file: 04_669e280fd66d95c420942e5c_Placeholder.webp
+  - url: https://cdn.prod.website-files.com/64e49a7ce0188b245ddfb1e1/669a741f0eecb7e06cfdfe1c_foto_shapes%20copy.webp
+    file: 05_669a741f0eecb7e06cfdfe1c_foto_shapes.webp
+  - url: https://cdn.prod.website-files.com/64e49a7ce0188b245ddfb1e1/669a3493d5faf988f664ea1d_Rectangle%2024.png
+    file: 06_669a3493d5faf988f664ea1d_Rectangle_2.png
+  - url: https://cdn.prod.website-files.com/64e49a7ce0188b245ddfb1e1/669a741ffe061709c3a96658_Vector.webp
+    file: 07_669a741ffe061709c3a96658_Vector.webp
+  - url: https://cdn.prod.website-files.com/64e49a7ce0188b245ddfb1e1/669a741f1ae3749de2c3e9de_foto_shapes.webp
+    file: 08_669a741f1ae3749de2c3e9de_foto_shapes.webp

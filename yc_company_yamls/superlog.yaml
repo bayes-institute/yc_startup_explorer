@@ -1,0 +1,71 @@
+slug: superlog
+name: Superlog
+url: https://www.ycombinator.com/companies/superlog
+tagline: Make software self-healing
+description: "Sentry and Datadog dump a stream of alerts. Most are duplicates, most lack context, and you still have to solve the issue yourself.\r\n\r\nSuperlog is AI-native observability that's meant not to be opened. A wizard scans your repo and installs proper OpenTelemetry instrumentation, then runs daily to keep up as you ship new code. When something breaks, Superlog groups the errors into a single incident, investigates with full context (logs, traces, recent deploys, past Slack threads), and posts one mergeable PR in Slack. You merge it, ignore it, or open it as a Claude Code session and modify it.\r\n\r\nTelemetry is vendor-neutral, so you keep every log, trace, and metric we install, even if you leave."
+batch: P26
+batch_name: Spring 2026
+status: Active
+year_founded: 2026
+team_size: 2
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Artificial Intelligence
+  - Developer Tools
+  - Open Source
+  - Kubernetes
+  - Enterprise Software
+market_industries:
+  primary: AI
+  secondary: null
+  segment:
+    l1: Horizontal Work
+    l2: Software Engineering & IT
+    l3: DevOps, SRE & IT Operations
+    confidence: 0.85
+    adjacent: Horizontal Work > Software Engineering & IT > Testing, Quality & App Security
+    rationale: Superlog makes software self-healing by triaging and resolving the alert stream from tools like Sentry and Datadog — an AI-native incident response and reliability platform for SRE and DevOps teams.
+tags: null
+links:
+  website: https://superlog.sh/
+  linkedin: https://www.linkedin.com/company/superlogyc
+  twitter: https://x.com/superlogyc
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Nicolò Magnante
+    role: Founder
+    bio: |-
+      ex-BCG, math olympiad winner, scaled two startups to millions in ARR. now working to make the world bug-free.  
+
+      life goals:
+      1 - build a Decacorn
+      2 - lead Italy to top 5 global GDP 
+      3 - win an Oscar
+    twitter: https://x.com/nicolomagnante
+    linkedin: https://www.linkedin.com/in/nicol%C3%B2-magnante/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/b8bcc3506b03fd18553c21a745fb1ca58549dc3d.jpg
+  - name: Arseniy Shishaev
+    role: Co-Founder and CTO
+    bio: Co-founder and CTO of Superlog, previously co-founder & CTO at Bluco (top 40 startup in France in 2025). CS @ École 42 Paris '22, built data pipelines and tooling at Datadog. National olympiad winner in high school, electronics and hardware nerd, coding interview prep & first aid volunteer.
+    twitter: https://x.com/arseniyswish
+    linkedin: https://linkedin.com/in/arseniy-shishaev
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/dbbe5e3ee648431c9ed6c3b18cb41e7bfc059958.jpg
+news: []
+launches:
+  - title: 'Superlog: The self-installing observability tool that fixes your bugs'
+    url: https://www.ycombinator.com/launches/QKt-superlog-the-self-installing-observability-tool-that-fixes-your-bugs
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 31380
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/96347d910b359b8008029da5fa69b30000efd6d0.png
+  primary_group_partner:
+    id: 11216
+    full_name: David Lieb
+    avatar_thumb_url: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6e415a060218fc99589322800cec5173b48ce926.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAQC4NIECAHPQS6WIA%2F20260809%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20260809T071211Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjELf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJHMEUCIQDckyYWGxEgoTzYR1nSK0wTDX%2B%2F02RwblySFfnU4EsjtQIgUbbRfoCM%2FX%2FSnLmJie%2FPnPzG94n6w%2FVh7c9e1uIi2Scq7gMIgP%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgwwMDYyMDE4MTEwNzIiDGRhhkDUo%2F9fPmtkDyrCA0KKhsNwA%2BjqiC%2FhV%2B%2B%2F9h1yk1GOXYxp%2FS%2FrVFLatuFPlCl3JsqBffFpZVh3sA3Dda4rkSb6VTYmyb6Y72fxt1Xq5aI72lLtNRVIsYGTE%2BOUbFvXKXRKpJ2d8L0h2njOKZEEeUONZEDhPQwVozmwbyPLxCXPisnQ%2BpFUcJINuN1FZWhbGGe90Qa%2F8RsFlFsTIrXRKDFMzK4pBYOElNZ%2BEygU0pd5ose4twgdgyvWswjKsyMjmmuLh50cNKCY8%2Bq%2Fdzzk6jJVJgr%2BcnxIiUFMU6kCpIYIghg136DKIjJxQUrgiq0i1OqwRY4nGHlqgYUWRUFsS2dyXESLCuZSJf9VvJSU%2FZux9jxpilgmOeRbgaSDWv0VRnPOlVNZblKLYppXNcLHCqKz0DtEOuZE%2BzGveUU%2FF1jL%2BSyRUp0Vxu2rFfpGt2ed3MpScSw%2BjrkBXFdZ5sml%2FVdo%2Fvn%2BlCPVvrBoeJQghY7I0rDmNQlUtjOLZ0GF8MBXIBYqNHVM0RcjnC3oA%2BDs9%2F9QTwaFL0mhu9%2BduJDk%2BBqdTW5Lx%2FAoFs12HBAJ71Fe0cGzKiP1ibNpvB%2BJQAesUqyEGM1aslqr1l%2BsnHbU2DC9zuDTBjqlAT9k3ds9WQrjNXgEEGWGk2oh6Aa8EmElAnnRCglfV9axWqma5g%2FgdBDl6dhIEhutX0KfxrgWsGgdbFNZv4xQleK6rATDJ44AYb7GGKIRp6Lcx%2BMddcnxlFUDUaZ1DHAvvgTmVqIZ3bx04CZtGHTko15uaUm2fflVIHzNWY7hwDkh4LGLqkV2aGYw4464kiHjHP8q5j2pJ9YTiV%2BML%2FgFAlSv%2BCVErA%3D%3D&X-Amz-SignedHeaders=host&X-Amz-Signature=61802ecafeee25c665fe8b7ae8bf763e15da54b0d1d8374c24eb4880ee5c3548
+    url: https://www.ycombinator.com/people/david-lieb
+  scraped_at: '2026-08-09'

@@ -1,0 +1,61 @@
+slug: juxta
+name: Juxta
+website: https://juxta.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://juxta.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.juxta.com/blog/juxta-showcases-universal-positioning-at-geo-week-2026
+    route: /blog/juxta-showcases-universal-positioning-at-geo-week-2026
+    file: blog/juxta-showcases-universal-positioning-at-geo-week-2026.md
+    status: success
+    images_saved: 0
+  - url: https://www.juxta.com/demo
+    route: /demo
+    file: demo.md
+    status: success
+    images_saved: 0
+  - url: https://www.juxta.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.juxta.com/products/software-sdk
+    route: /products/software-sdk
+    file: products/software-sdk.md
+    status: success
+    images_saved: 0
+  - url: https://www.juxta.com/products/asset-tags
+    route: /products/asset-tags
+    file: products/asset-tags.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://cdn.prod.website-files.com/69f3441934d3f7a01ee31eed/6a0c67d71a783b621722d6f2_Background_Software%20SDK-1.png
+    file: 01_6a0c67d71a783b621722d6f2_Background_.png
+  - url: >-
+      https://cdn.prod.website-files.com/69f3441934d3f7a01ee31eed/6a0c67c7416eb623b312b67d_Background_Asset%20Tags%20(1).png
+    file: 02_6a0c67c7416eb623b312b67d_Background_.png
+  - url: https://cdn.prod.website-files.com/69f3441934d3f7a01ee31eed/6a0c67890a44b6227115be41_Background_Defence%20(1).png
+    file: 03_6a0c67890a44b6227115be41_Background_.png
+  - url: >-
+      https://cdn.prod.website-files.com/69f3441934d3f7a01ee31eed/6a0c67934716bf12fc62547c_Background_Logistics%20%26%20Robotics.png
+    file: 04_6a0c67934716bf12fc62547c_Background_.png
+  - url: https://cdn.prod.website-files.com/69f3441934d3f7a01ee31eed/6a0c679b3e586d14dcb83ce4_Background_Healthcare.png
+    file: 05_6a0c679b3e586d14dcb83ce4_Background_.png
+  - url: https://cdn.prod.website-files.com/69f3441934d3f7a01ee31eed/6a06f67f3a0405ceb480b0f6_Card%20Bg.svg
+    file: 06_6a06f67f3a0405ceb480b0f6_Card_20Bg.svg
+  - url: https://cdn.prod.website-files.com/69f3441934d3f7a01ee31eed/6a06dab155bcb5c1137cd530_Card%20Bg.svg
+    file: 07_6a06dab155bcb5c1137cd530_Card_20Bg.svg
+  - url: https://cdn.prod.website-files.com/69f3441934d3f7a01ee31eed/6a06f1ed097e612a96868dee_Card-2.svg
+    file: 08_6a06f1ed097e612a96868dee_Card-2.svg

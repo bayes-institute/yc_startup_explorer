@@ -1,0 +1,56 @@
+slug: blee
+name: Blee
+website: https://www.blee.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.blee.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.blee.com/products/content-reviews
+    route: /products/content-reviews
+    file: products/content-reviews.md
+    status: success
+    images_saved: 0
+  - url: https://www.blee.com/products/content-monitoring
+    route: /products/content-monitoring
+    file: products/content-monitoring.md
+    status: success
+    images_saved: 0
+  - url: https://www.blee.com/about-us
+    route: /about-us
+    file: about-us.md
+    status: success
+    images_saved: 0
+  - url: https://www.blee.com/security
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.blee.com/security\""
+  - url: https://www.blee.com/resources/case-studies
+    route: /resources/case-studies
+    file: resources/case-studies.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/69cd0eacd313bf980b0cc750/69fb4c64ae573fe0644f8f82_home-hero-desktop.png
+    file: 01_69fb4c64ae573fe0644f8f82_home-hero-d.png
+  - url: https://cdn.prod.website-files.com/69cd0eacd313bf980b0cc750/6a01c328b0aded6bd1ece433_home-hero-mobile%201.png
+    file: 02_6a01c328b0aded6bd1ece433_home-hero-m.png
+  - url: https://cdn.prod.website-files.com/69cd0eacd313bf980b0cc756/69d3c0eefe5d6a15d1882273_marqeta-logo.svg
+    file: 03_69d3c0eefe5d6a15d1882273_marqeta-log.svg
+  - url: https://cdn.prod.website-files.com/69cd0eacd313bf980b0cc756/69d4b7eb21d6f3bdc857b099_betterment.svg
+    file: 04_69d4b7eb21d6f3bdc857b099_betterment.svg
+  - url: https://cdn.prod.website-files.com/69cd0eacd313bf980b0cc756/6a0c2bcbcf8f21ab1abde289_Rocket_Mortgage_2025.svg
+    file: 05_6a0c2bcbcf8f21ab1abde289_Rocket_Mort.svg
+  - url: https://cdn.prod.website-files.com/69cd0eacd313bf980b0cc756/6a0ed61807bd7c5e02bca202_greenlight%20logo%201.svg
+    file: 06_6a0ed61807bd7c5e02bca202_greenlight_.svg
+  - url: https://cdn.prod.website-files.com/69cd0eacd313bf980b0cc756/69d3c0eefe5d6a15d1882273_marqeta-logo.svg
+    file: 07_69d3c0eefe5d6a15d1882273_marqeta-log.svg
+  - url: https://cdn.prod.website-files.com/69cd0eacd313bf980b0cc756/69d4b7eb21d6f3bdc857b099_betterment.svg
+    file: 08_69d4b7eb21d6f3bdc857b099_betterment.svg

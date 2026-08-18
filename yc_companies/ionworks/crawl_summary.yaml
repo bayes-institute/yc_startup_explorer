@@ -1,0 +1,42 @@
+slug: ionworks
+name: Ionworks
+website: https://ionworks.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://ionworks.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://ionworks.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://ionworks.com/solutions/simulation-os
+    route: /solutions/simulation-os
+    file: solutions/simulation-os.md
+    status: success
+    images_saved: 0
+  - url: https://ionworks.com/blog/why-batteries-break-traditional-simulation-workflows
+    route: /blog/why-batteries-break-traditional-simulation-workflows
+    file: blog/why-batteries-break-traditional-simulation-workflows.md
+    status: success
+    images_saved: 0
+  - url: https://ionworks.com/solutions/pybamm-for-battery-teams
+    route: /solutions/pybamm-for-battery-teams
+    file: solutions/pybamm-for-battery-teams.md
+    status: success
+    images_saved: 0
+  - url: https://ionworks.com/solutions/measure
+    route: /solutions/measure
+    file: solutions/measure.md
+    status: success
+    images_saved: 0
+images: []

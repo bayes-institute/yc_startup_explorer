@@ -1,0 +1,37 @@
+slug: meticulate
+name: Meticulate
+website: https://meticulate.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://meticulate.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://meticulate.ai/case-study/case-study-threekit
+    route: /case-study/case-study-threekit
+    file: case-study/case-study-threekit.md
+    status: success
+    images_saved: 0
+  - url: https://meticulate.ai/case-study/case-study-veryfi
+    route: /case-study/case-study-veryfi
+    file: case-study/case-study-veryfi.md
+    status: success
+    images_saved: 0
+  - url: https://meticulate.ai/case-study/case-study-aetos
+    route: /case-study/case-study-aetos
+    file: case-study/case-study-aetos.md
+    status: success
+    images_saved: 0
+  - url: https://app.meticulate.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+images: []

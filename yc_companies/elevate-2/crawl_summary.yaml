@@ -1,0 +1,56 @@
+slug: elevate-2
+name: Elevate
+website: https://www.useelevate.dev/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.useelevate.dev/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://useelevate.dev/use-cases
+    route: /use-cases
+    file: use-cases.md
+    status: success
+    images_saved: 0
+  - url: https://useelevate.dev/platform
+    route: /platform
+    file: platform.md
+    status: success
+    images_saved: 0
+  - url: https://useelevate.dev/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://useelevate.dev/industries
+    route: /industries
+    file: industries.md
+    status: success
+    images_saved: 0
+  - url: https://app.useelevate.dev/
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://app.useelevate.dev/\", "
+images:
+  - url: https://useelevate.dev/assets/lgp_logo.png
+    file: 01_lgp_logo.png
+  - url: https://useelevate.dev/assets/lgp_logo.png
+    file: 02_lgp_logo.png
+  - url: https://useelevate.dev/assets/northrim_logo.webp
+    file: 03_northrim_logo.webp
+  - url: https://useelevate.dev/assets/northrim_logo.webp
+    file: 04_northrim_logo.webp
+  - url: https://useelevate.dev/assets/elevate_raw_site_logo_black.png
+    file: 05_elevate_raw_site_logo_black.png
+  - url: https://useelevate.dev/assets/bessemer_logo.jpg
+    file: 06_bessemer_logo.jpg
+  - url: https://useelevate.dev/assets/bessemer_logo.jpg
+    file: 07_bessemer_logo.jpg
+  - url: https://useelevate.dev/assets/certus.png
+    file: 08_certus.png

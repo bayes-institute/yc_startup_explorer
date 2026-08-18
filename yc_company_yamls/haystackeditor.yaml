@@ -1,0 +1,67 @@
+slug: haystackeditor
+name: Haystack
+url: https://www.ycombinator.com/companies/haystackeditor
+tagline: The agent-native control layer for code changes
+description: "Haystack helps engineering teams manage the growing volume of AI-generated pull requests.\r\n\r\nCoding agents make it much easier to produce code, but they also create a new problem: teams now have more changes to review, many of them larger, more frequent, and harder to trust at a glance.\r\n\r\nHaystack sits on top of GitHub and acts as the control layer for AI-generated code changes. For every pull request, it looks at the codebase, the diff, the agent trace, the author’s intent, and any verification evidence like tests, logs, commands, or screenshots.\r\n\r\nThen Haystack decides what should happen next: whether the change can move forward, needs fixes, or should be reviewed by a human.\r\n\r\nTeams use Haystack to keep code moving without turning review into rubber-stamping. It helps them merge more code, focus human attention on the changes that actually need judgment, and maintain quality as AI-generated work becomes a bigger part of development."
+batch: S24
+batch_name: Summer 2024
+status: Active
+year_founded: 2024
+team_size: 2
+location: New York City, NY
+city: New York City
+country: US
+industries:
+  - Developer Tools
+  - B2B
+  - Productivity
+  - AI
+market_industries:
+  primary: AI
+  secondary: null
+  segment:
+    l1: Horizontal Work
+    l2: Software Engineering & IT
+    l3: Testing, Quality & App Security
+    confidence: 0.78
+    adjacent: Horizontal Work > Software Engineering & IT > Coding, Build & Documentation
+    rationale: Haystack is the agent-native control layer for managing the growing volume of AI-generated pull requests — a code quality and review management tool for engineering teams dealing with AI-generated code.
+tags: null
+links:
+  website: https://tryhaystack.dev/
+  linkedin: https://www.linkedin.com/company/104745614
+  twitter: https://x.com/AkshaySubr42403
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Jake Yatvitskiy
+    role: Founder
+    bio: Cofounder of Haystack Software. Experienced with AI and Cloud technologies. Previously worked in the High-Performance Computing division at AWS and received a Master's Degree in Machine Learning from Columbia University
+    twitter: null
+    linkedin: https://www.linkedin.com/in/jake-yatvitskiy/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f833acc97764c214609c48402678478634c1e8b4.jpg
+  - name: Akshay Subramaniam
+    role: Founder
+    bio: |-
+      Co-founder of Haystack Software. Enjoys building emulators, video games, and productivity software. 
+
+      Previously was a software engineer at Figma, where I led the multi-edit launch and helped launch Find and Replace, accessibility in FigJam, and more!
+    twitter: null
+    linkedin: https://www.linkedin.com/in/akshay-s-152126139/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/472b417ade90b938dedd2e61598178f0fd4ab91c.jpg
+news: []
+launches:
+  - title: 'Haystack Editor: An AI-powered code editor built on top of a digital canvas'
+    url: https://www.ycombinator.com/launches/LeM-haystack-editor-an-ai-powered-code-editor-built-on-top-of-a-digital-canvas
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 29797
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/bd48721d6c682c48e30cb675f7793656d5a02a9f.png
+  primary_group_partner:
+    id: 11216
+    full_name: David Lieb
+    avatar_thumb_url: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6e415a060218fc99589322800cec5173b48ce926.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAQC4NIECAJGOPYSBJ%2F20260809%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20260809T070759Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjELf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJGMEQCIHj0sE8CBKaX7pFnJy4bFAQrn0B%2FXB9T2JR6EGkH7dUnAiArECnnARUFwwxGL5HKYwxYRZI2DYyDgIalZ0VXjyHneiruAwiA%2F%2F%2F%2F%2F%2F%2F%2F%2F%2F8BEAAaDDAwNjIwMTgxMTA3MiIMRiKRC7eoG2BcCkemKsIDMshW1dwn3I4UqRcwYYyxsh9n0hY1MnhvYo8aWzunlqczf%2Bvy3yX5OO9IDDlAVNNkAo3XruIBMtS7JFDzasBocQhNeVM3VH97DyhgHM8mhOAUSRZOETg77BNDDWkkpkwz26nTI6mws5ssohiarlQHrTFMdHV4c0l%2FwvlJVNn9HOItCDoZ4fHadyBvUNOKkfoaCZqEaABpQbOTa7CyKd4uPIbmf6HhhqqSSHeKdqzXuZW5H7u%2FYeOp6hH2rTj%2FnVayiTzXuwF6HQJHS44mPoaw63LPVyz1O0jd3aRhtXa4%2F4F%2B7btsAJeTZ8tV8sFXMticEQq%2F1nUMjz9DGzjckQv16HJwiXsYHSMWzoNpdZQT1I1oh751%2B3SZ5aMaRmAlInadoQLtGFRwI0QPOQ9zmVLxPgiqDsxXYq1xPODlczUHIrY2tPtEnwpo46QuAJsSdX%2BFdjAgyvjDGQGaJPhw8v1ociHeXMigJHgVjo4k2KgGQ%2B3YIFWPDIQqagtzNxCHlzQQtwAmg%2Bdjh2s6Q1EefUI5pgbgEsWwgmWMs2a1B12ocmABs0R3zBwBma4tXEtuZyC0TECRgp9NBh4yWTIIYnlCrHv%2FMLfG4NMGOqYBxw36U20vwSzW%2B2UOGjwJ32d5sBbbbNW10VUD%2BFRW1PEWLv65Dz%2F7dXf7CtmhNh6cBsKvIr1%2FBQBI54QrX3ITKHaRAa7MiG1kUA0%2Brx%2FQSm4Vfy8jmjY8q8uBveC8AsLozq%2BSRJv2TTAxoO%2BHruyN56qR1BPcJLB9zTbxZyTidMgWOoteTgWNmUZe1nN%2FdQMZ%2BA9L4s442WU%2F3RkDShsagsLOQSB8CA%3D%3D&X-Amz-SignedHeaders=host&X-Amz-Signature=342f2babd946d54fd453e199eab4cce2cd86b6437821652d8aad5e10aba92cdb
+    url: https://www.ycombinator.com/people/david-lieb
+  scraped_at: '2026-08-09'

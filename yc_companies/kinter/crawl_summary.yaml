@@ -1,0 +1,59 @@
+slug: kinter
+name: Kinter
+website: https://kinter.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://kinter.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://kinter.ai/product/how-it-works
+    route: /product/how-it-works
+    file: product/how-it-works.md
+    status: success
+    images_saved: 0
+  - url: https://kinter.ai/product/integrations
+    route: /product/integrations
+    file: product/integrations.md
+    status: success
+    images_saved: 0
+  - url: https://kinter.ai/product/security
+    route: /product/security
+    file: product/security.md
+    status: success
+    images_saved: 0
+  - url: https://kinter.ai/product/prepaid-expenses
+    route: /product/prepaid-expenses
+    file: product/prepaid-expenses.md
+    status: success
+    images_saved: 0
+  - url: https://kinter.ai/product/accruals
+    route: /product/accruals
+    file: product/accruals.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/697709874848f6d970635e79/698f3cb6ca161d1ab871a09c_concept.svg
+    file: 01_698f3cb6ca161d1ab871a09c_concept.svg
+  - url: https://cdn.prod.website-files.com/697709874848f6d970635e79/699713ac71a5cb097c2f8dd3_data--2.svg
+    file: 02_699713ac71a5cb097c2f8dd3_data--2.svg
+  - url: https://cdn.prod.website-files.com/697709874848f6d970635e79/699713ac81d51e41ee20e355_money.svg
+    file: 03_699713ac81d51e41ee20e355_money.svg
+  - url: >-
+      https://cdn.prod.website-files.com/697709874848f6d970635e79/699713ac8fa0745f7b8de6e6_ibm--data-product-exchange.svg
+    file: 04_699713ac8fa0745f7b8de6e6_ibm--data-p.svg
+  - url: https://cdn.prod.website-files.com/697709874848f6d970635e79/699713ac600e8ae9329f6cb4_flow--data.svg
+    file: 05_699713ac600e8ae9329f6cb4_flow--data.svg
+  - url: https://cdn.prod.website-files.com/697709874848f6d970635e79/699713acb8f3a4904997ca68_cross-tab.svg
+    file: 06_699713acb8f3a4904997ca68_cross-tab.svg
+  - url: https://cdn.prod.website-files.com/697709874848f6d970635e79/699713ac5fac364205ace728_data-share.svg
+    file: 07_699713ac5fac364205ace728_data-share.svg
+  - url: https://cdn.prod.website-files.com/697709874848f6d970635e79/699713ac0adcd3d07af2be28_blog.svg
+    file: 08_699713ac0adcd3d07af2be28_blog.svg

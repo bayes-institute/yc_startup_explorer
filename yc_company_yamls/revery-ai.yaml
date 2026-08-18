@@ -1,0 +1,78 @@
+slug: revery-ai
+name: Revery AI
+url: https://www.ycombinator.com/companies/revery-ai
+tagline: Tiktok for fashion - where designers show their work + build traction
+description: "We are building the TikTok for fashion — a platform for creators to showcase their works, gain traction and build their brands. \r\n\r\n### Reverie is powered by two pieces of core technology:\r\n- An AI-enhanced design tool for creators to turn their design ideas into e-commerce quality product images very efficiently.\r\n- An AI-powered Virtual Dressing Room to create professional fashion photography directly from product images. Both fashion creators and other users can easily style outfits on different models.\r\n\r\nWith our core tech, we are building an active community of fashion creators (designers, stylists, influencers, bloggers, artists, casting directors, etc..) who produce original designs and engaging content around the published pieces. The social media platform will provide a streamlined path for fashion creators to experiment with their ideas and build traction. \r\n\r\nWe want to eventually become the default choice for anyone who wants to launch their fashion label, and have the future Off-White, Balenciaga, Rick Oven, etc. originate from Reverie. Our team combines deep expertise in technology (AI Phds) and the fashion industry (Community builder). Our Virtual Dressing room is live with top retailers (such as Neiman Marcus) and has ~1M ARR. We are backed by YCombinator, TSVC, Cabra VC, and other amazing angels with retail experience and connections. Join us to reshape the fashion industry!"
+batch: S21
+batch_name: Summer 2021
+status: Inactive
+year_founded: 2020
+team_size: 5
+location: Emeryville, CA
+city: Emeryville
+country: US
+industries:
+  - Artificial Intelligence
+  - Generative AI
+  - Social
+  - E-commerce
+  - Creator Economy
+market_industries:
+  primary: AI
+  secondary: Commerce & Marketplaces
+  segment:
+    l1: Vertical Intelligence
+    l2: Media & Entertainment
+    l3: Media, Creator & Entertainment Operations
+    confidence: 0.6
+    adjacent: Personal AI > Create & Produce > Personal Creation & Productivity
+    rationale: Revery AI is a fashion social platform with AI design tools and virtual dressing room technology for creators to showcase and monetize fashion work; the creator monetization and professional fashion angle aligns more with media and creator operations than personal creation, though the consumer social component creates overlap.
+tags: null
+links:
+  website: https://revery.ai
+  linkedin: https://www.linkedin.com/company/revery-ai/
+  twitter: https://twitter.com/reverie_ai
+  facebook: https://www.facebook.com/103889808465761/posts/103891628465579/?d=n&substory_index=0
+  crunchbase: https://www.crunchbase.com/organization/revery-ai
+  github: null
+founders:
+  - name: Kedan Li
+    role: Founder
+    bio: |+
+      Co-founder Revery AI
+      CS PhD at UIUC, focused on scalable image-based virtual try-on
+      Researcher at Pinterest
+      Software Engineer at Fitbit
+
+      I've has been exploring different fashion AI applications since the beginning of my Ph.D. I spent the last 2 years developing scalable ways of generating images of people wearing selected outfits with high fidelity which later became the MVP of Revery's virtual dressing room.
+
+
+    twitter: https://twitter.com/kedan_li
+    linkedin: https://www.linkedin.com/in/kedanli/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/22b16a2876d9293d6c039d79d81cb58882a04257.jpg
+  - name: Min Jin Chong
+    role: Founder
+    bio: Min Jin Chong is the CSO of Revery AI. He is currently a Ph.D. in Computer Vision at the University of Illinois at Urbana-Champaign. He is interested in image generation and manipulation.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/min-jin-chong-ab566212a/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/062e90bcb57fc2cfcc79c49418b7e854fbb72950.jpg
+  - name: Jeffrey Zhang
+    role: Founder
+    bio: Jeffrey is the COO of Revery AI and is a PhD candidate in AI and computer vision. He is currently leading the development of the world’s first scalable virtual try-on technology. He is an expert in fashion AI with more than 5 years of experience in the domain and has written other AI publications ranging from fully automated pipelines for diagnosing heart diseases to methods that allow AI models to constantly learn new tasks.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/jeffrey-zhang-5a8030aa/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/b416cfded371ad687873a3b757bfb76bb0c4e7ea.jpg
+news:
+  - title: Giving Virtual Dressing Rooms a Makeover with Computer Vision | NVIDIA Developer Blog
+    url: https://developer.nvidia.com/blog/giving-virtual-dressing-rooms-a-makeover-with-computer-vision/
+    date: Aug 27, 2021
+  - title: Virtual dressing room startup Revery.ai applying computer vision to the fashion industry – TechCrunch
+    url: https://techcrunch.com/2021/08/23/virtual-dressing-room-startup-revery-ai-applying-computer-vision-to-the-fashion-industry/
+    date: Aug 23, 2021
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 24556
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/8c68ee72bd5c4a9c174f54d28949fe5d5b2e74f2.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

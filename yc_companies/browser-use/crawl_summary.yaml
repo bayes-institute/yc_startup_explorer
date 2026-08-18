@@ -1,0 +1,58 @@
+slug: browser-use
+name: Browser Use
+website: https://browser-use.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://browser-use.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://browser-use.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://browser-use.com/security/soc2
+    route: /security/soc2
+    file: security/soc2.md
+    status: success
+    images_saved: 0
+  - url: https://docs.browser-use.com/cloud/api-v2-overview
+    route: /cloud/api-v2-overview
+    file: cloud/api-v2-overview.md
+    status: success
+    images_saved: 0
+  - url: https://docs.browser-use.com/cloud/api-v4-overview
+    route: /cloud/api-v4-overview
+    file: cloud/api-v4-overview.md
+    status: success
+    images_saved: 0
+  - url: https://browser-use.com/stealth-browsers
+    route: /stealth-browsers
+    file: stealth-browsers.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://browser-use.com/logo-white.svg
+    file: 01_logo-white.svg
+  - url: https://browser-use.com/logo-grey.svg
+    file: 02_logo-grey.svg
+  - url: https://browser-use.com/company-logos/airbnb.svg
+    file: 03_airbnb.svg
+  - url: https://browser-use.com/company-logos/amazon.svg
+    file: 04_amazon.svg
+  - url: https://browser-use.com/company-logos/anthropic.svg
+    file: 05_anthropic.svg
+  - url: https://browser-use.com/company-logos/apple.svg
+    file: 06_apple.svg
+  - url: https://browser-use.com/company-logos/Datadog_idgCeU7PkE_0.svg
+    file: 07_Datadog_idgCeU7PkE_0.svg
+  - url: https://browser-use.com/company-logos/deepmind.svg
+    file: 08_deepmind.svg

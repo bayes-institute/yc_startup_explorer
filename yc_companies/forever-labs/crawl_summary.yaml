@@ -1,0 +1,44 @@
+slug: forever-labs
+name: Forever Labs
+website: https://foreverlabs.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 1
+skipped: null
+error: null
+pages:
+  - url: https://foreverlabs.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.foreverlabs.com/onboard?utm_source=website&utm_medium=pricing&utm_content=annual_plan
+    route: /onboard
+    file: onboard.md
+    status: success
+    images_saved: 1
+  - url: https://www.foreverlabs.com/tags/body-contouring
+    route: /tags/body-contouring
+    file: tags/body-contouring.md
+    status: success
+    images_saved: 0
+  - url: https://www.foreverlabs.com/faqs
+    route: /faqs
+    file: faqs.md
+    status: success
+    images_saved: 0
+  - url: https://www.foreverlabs.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.foreverlabs.com/services
+    route: /services
+    file: services.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.foreverlabs.com/fl_logo_color.svg?dpl=dpl_ELQvdWfdB7cqhjSMcRc9Gyhid7s6
+    file: 01_fl_logo_color.svg

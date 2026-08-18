@@ -1,0 +1,42 @@
+slug: doe
+name: Doe
+website: https://doe.so/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://doe.so/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://doe.so/use-cases
+    route: /use-cases
+    file: use-cases.md
+    status: success
+    images_saved: 0
+  - url: https://doe.so/use-cases/customer-success
+    route: /use-cases/customer-success
+    file: use-cases/customer-success.md
+    status: success
+    images_saved: 0
+  - url: https://doe.so/use-cases/competitor-customer-finder
+    route: /use-cases/competitor-customer-finder
+    file: use-cases/competitor-customer-finder.md
+    status: success
+    images_saved: 0
+  - url: https://doe.so/use-cases/customer-expansion-finder
+    route: /use-cases/customer-expansion-finder
+    file: use-cases/customer-expansion-finder.md
+    status: success
+    images_saved: 0
+  - url: https://doe.so/use-cases/feature-adoption-tracker
+    route: /use-cases/feature-adoption-tracker
+    file: use-cases/feature-adoption-tracker.md
+    status: success
+    images_saved: 0
+images: []

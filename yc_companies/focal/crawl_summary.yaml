@@ -1,0 +1,64 @@
+slug: focal
+name: Focal
+website: https://focalml.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://focalml.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://focalml.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://focalml.com/faqs
+    route: /faqs
+    file: faqs.md
+    status: success
+    images_saved: 0
+  - url: https://focalml.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://focalml.com/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 8
+  - url: https://focalml.com/blog/how-to-create-ai-asmr-lava-cubes-mukbang-videos-that-feel-hyper-real-and-satisfying/
+    route: /blog/how-to-create-ai-asmr-lava-cubes-mukbang-videos-that-feel-hyper-real-and-satisfying/
+    file: blog/how-to-create-ai-asmr-lava-cubes-mukbang-videos-that-feel-hyper-real-and-satisfying.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://focalml.com/blog/content/images/size/w960/2026/02/blog-hero-15.3-How-to-Create-AI-ASMR-Lava-Mukbang-Videos-That-Feel-Satisfying-1.webp
+    file: 01_blog-hero-15_3-How-to-Create-AI-ASMR.webp
+  - url: https://focalml.com/blog/content/images/size/w960/2026/02/blog-hero-14.5-AI-Chicken-Banana-Dance-Videos.webp
+    file: 02_blog-hero-14_5-AI-Chicken-Banana-Dan.webp
+  - url: >-
+      https://focalml.com/blog/content/images/size/w960/2026/02/blog-hero-14.2-How-to-Make-an-AI-Baby-Dancing-Video-That-Looks-Real.webp
+    file: 03_blog-hero-14_2-How-to-Make-an-AI-Bab.webp
+  - url: >-
+      https://focalml.com/blog/content/images/size/w960/2026/02/blog-hero-15.2-Which-Bed-Are-You-Sleeping-In--How-to-Create-Viral-AI-Bed-Choice-Videos.webp
+    file: 04_blog-hero-15_2-Which-Bed-Are-You-Sle.webp
+  - url: >-
+      https://focalml.com/blog/content/images/size/w960/2026/02/blog-hero-15.1-How-to-Turn-Anime-Characters-into-Realistic-Human-Portraits.webp
+    file: 05_blog-hero-15_1-How-to-Turn-Anime-Cha.webp
+  - url: https://focalml.com/blog/content/images/size/w960/2026/02/blog-hero-14.4-How-to-Create-AI-Pet-Slime-Videos-1.webp
+    file: 06_blog-hero-14_4-How-to-Create-AI-Pet-.webp
+  - url: >-
+      https://focalml.com/blog/content/images/size/w960/2026/02/blog-hero-14.3-How-to-Create-AI-Slime-Fruit-ASMR-Videos.webp
+    file: 07_blog-hero-14_3-How-to-Create-AI-Slim.webp
+  - url: >-
+      https://focalml.com/blog/content/images/size/w960/2026/02/blog-hero-14.1-How-to-Make-AI-Fruits-Reacting-to-their-Own-Taste.webp
+    file: 08_blog-hero-14_1-How-to-Make-AI-Fruits.webp

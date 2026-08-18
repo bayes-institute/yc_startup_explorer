@@ -1,0 +1,41 @@
+slug: sero
+name: Sero
+website: https://www.sero.so
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 2
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.sero.so
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.sero.so/demo
+    route: /demo
+    file: demo.md
+    status: success
+    images_saved: 0
+  - url: https://security.sero.so/
+    status: failed
+    error: "page.goto: Timeout 22000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://security.sero.so/\", wa"
+images:
+  - url: https://www.sero.so/hero.png
+    file: 01_hero.png
+  - url: https://www.sero.so/reba.png
+    file: 02_reba.png
+  - url: https://www.sero.so/benepass.png
+    file: 03_benepass.png
+  - url: https://www.sero.so/benepass.png
+    file: 04_benepass.png
+  - url: https://www.sero.so/onetrack.png
+    file: 05_onetrack.png
+  - url: https://www.sero.so/sero-logo.svg
+    file: 06_sero-logo.svg
+  - url: https://www.sero.so/sero-logo.svg
+    file: 07_sero-logo.svg
+  - url: https://www.sero.so/sero-logo.svg
+    file: 08_sero-logo.svg

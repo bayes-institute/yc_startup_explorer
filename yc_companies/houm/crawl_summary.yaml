@@ -1,0 +1,46 @@
+slug: houm
+name: Houm
+website: https://houm.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 2
+skipped: null
+error: null
+pages:
+  - url: https://houm.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://houm.com/catchAll
+    route: /catchAll
+    file: catchAll.md
+    status: success
+    images_saved: 0
+  - url: https://houm.com/cl
+    route: /cl
+    file: cl.md
+    status: success
+    images_saved: 1
+  - url: https://houm.com/cl/propietario/arriendo
+    route: /cl/propietario/arriendo
+    file: cl/propietario/arriendo.md
+    status: success
+    images_saved: 0
+  - url: https://houm.com/mx
+    route: /mx
+    file: mx.md
+    status: success
+    images_saved: 1
+  - url: https://houm.com/mx/propietario/arriendo
+    route: /mx/propietario/arriendo
+    file: mx/propietario/arriendo.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://houm.com/static/images/new-homepage/card-confortability-bg.png
+    file: 01_card-confortability-bg.png
+  - url: https://houm.com/static/images/new-homepage/card-confortability-bg.png
+    file: 02_card-confortability-bg.png

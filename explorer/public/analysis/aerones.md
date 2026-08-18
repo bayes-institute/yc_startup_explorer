@@ -1,0 +1,19 @@
+# Aerones — VC Analyst Investment Memo
+
+**YC Batch:** Winter 2018 | **Location:** Riga, Latvia | **Category:** Robotics / Drones / Climate
+**Team:** 250 | **Founded:** 2015 | **Website:** aerones.com
+**Data Confidence:** High — website crawled with detailed service descriptions; substantial news coverage (TechCrunch, Electrek); 39M in funding documented
+
+---
+
+## Industry Reality and Underlying Pain
+
+The global wind energy fleet now exceeds 2 million individual wind turbines, with approximately 900 gigawatts of installed capacity globally and rapid growth underway as governments worldwide accelerate renewable energy targets. Each wind turbine requires regular maintenance — typically annual inspection, periodic leading edge repair, cleaning, and lightning protection system testing — but the maintenance of wind turbine blades presents a genuinely dangerous and technically challenging problem. Turbine blades can reach heights of 100 to 180 meters at the blade tip, with rotors spanning 150 to 200 meters in diameter on the largest offshore turbines. Traditional inspection and maintenance requires human technicians to either rappel from the nacelle (rope access work) or use rope-assisted hanging platforms, working at extreme heights in often harsh weather conditions (offshore environments, high winds, cold temperatures). Worker safety incidents are not rare: falls, dropped tools, and helicopter transport accidents are all documented causes of injury and death in the wind turbine maintenance industry.
+
+Beyond safety, the economics of traditional wind turbine maintenance are poor. A rope-access inspection of a single turbine takes 2 to 4 days of human technician time, and a leading edge repair can take 3 to 7 days. With hundreds or thousands of turbines in a single wind park, maintenance campaigns can take months, leaving damaged blades in service and degrading the aerodynamic performance of the turbine. Aerodynamic degradation from blade erosion (leading edge erosion is particularly severe in offshore environments) reduces energy output by 2 to 10 percent per turbine — at utility scale, this represents billions of dollars of lost electricity production annually. The operator's incentive to repair blades faster and more frequently is clear, but the logistics and cost of traditional human-based maintenance constrain how much can be done.
+
+## Why This Problem Deserves a Company Now
+
+The robotics enabling conditions for autonomous wind turbine maintenance have converged over 2015 to 2023 in a way that makes the problem tractable. High-torque, weather-resistant robotic systems with computer vision capabilities and reliable mechanical systems for attaching to vertical surfaces have become buildable by hardware startups with manageable capital. The simultaneous growth of the wind energy fleet — generating a large and growing customer base with urgent maintenance needs — creates market pull that makes the investment in specialized robotics R&D commercially justifiable.
+
+Aerones' founding in 2015 was ahead of the major robotics enabling conditions but their W18 batch time represented a period when robotic manipulator costs, computer vision, and edge computing had reached a point where reliable wind turbine servicing robots were buildable. The subsequent fundraising (9 million dollars in April 2022, 39 million dollars in December 2022) and growth to 250 employees and customers representing 50 percent of global wind power capacity (NextEra, GE, Vestas, Enel, Siemens Gamesa) validates the market and the product. The TIME recognition as a top Greentech company further establishes brand credibility in the sector.

@@ -1,0 +1,28 @@
+slug: rev1
+name: REV1
+website: https://rev1.so
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 2
+pages_failed: 0
+images_downloaded: 3
+skipped: null
+error: null
+pages:
+  - url: https://rev1.so
+    route: /
+    file: index.md
+    status: success
+    images_saved: 3
+  - url: https://rev1.so/demo
+    route: /demo
+    file: demo.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/6a35b0d0182c4ab9021267f6/6a35b0d0182c4ab9021268a4_pattern-integrations.svg
+    file: 01_6a35b0d0182c4ab9021268a4_pattern-int.svg
+  - url: https://cdn.prod.website-files.com/6a35b0d0182c4ab9021267f6/6a35b0d0182c4ab9021268a3_security.png
+    file: 02_6a35b0d0182c4ab9021268a3_security.png
+  - url: https://cdn.prod.website-files.com/6a35b0d0182c4ab9021267f6/6a35b0d0182c4ab902126886_Y-Combinator-logo.svg
+    file: 03_6a35b0d0182c4ab902126886_Y-Combinato.svg

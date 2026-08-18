@@ -1,0 +1,64 @@
+slug: cloudant
+name: Cloudant
+url: https://www.ycombinator.com/companies/cloudant
+tagline: NoSQL Database-aaS.  Acquired by IBM in 2014.  Now IBM Cloud Data…
+description: |-
+  Cloudant's distributed database-as-a-service (DBaaS) allows developers of fast-growing web and mobile apps to focus on building and improving their products, instead of worrying about scaling and managing their databases on their own.
+
+  We manage and distribute your data globally so you can grow more users, build more app features, and sleep more knowing we're keeping the servers up and humming.
+
+  Cloudant was founded in Cambridge, Massachusetts in 2008 by three MIT physicists who at the time were moving multi-petabyte data sets around from the Large Hadron Collider. Frustrated by the available tools for managing and analyzing Big Data in their research, the founders built a distributed, fault-tolerant, globally scalable data layer on top of Apache CouchDB.
+
+  The service has grown since then. The team now manages and serves mobile and web app data on behalf of thousands of developers and hundreds of customers to their users around the world. In 2014, the company was acquired by a global enterprise software & hardware vendor.
+batch: S08
+batch_name: Summer 2008
+status: Acquired
+year_founded: null
+team_size: 51
+location: Boston
+city: Boston
+country: US
+industries: null
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: Databases, Storage & Data Engineering Infrastructure
+    confidence: 0.95
+    rationale: Cloudant is a distributed NoSQL database-as-a-service enabling developers to scale web and mobile apps without managing databases. This is a canonical managed database infrastructure product.
+tags: null
+links:
+  website: http://cloudant.com
+  linkedin: null
+  twitter: null
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/cloudant
+  github: null
+founders:
+  - name: Michael Miller
+    role: Founder/Chief Scientist
+    bio: 'Recovering particle physicist and distributed systems developer.  CoFounder (Cloudant, acquired by IBM), CoFounder Liquid 2 Ventures.  Father of two sets of twins and bluewater sailor.  I love to invest in hard tech, infrastructure and developer tooling.  '
+    twitter: null
+    linkedin: https://www.linkedin.com/in/mlmilleratmit
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/dc0fc81b4fd8bae719a8d52acc3d44b1780a904a.jpg
+  - name: Alan Hoffman
+    role: Founder/Director of Product
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/alanmhoffman
+    avatar: /avatars/thumb/missing.png
+  - name: Adam Kocoloski
+    role: Founder/CTO
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/kocolosk
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f293926798545a784f02e3db4fad2b18083fb2bb.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 284
+  small_logo_url: null
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

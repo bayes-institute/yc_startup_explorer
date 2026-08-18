@@ -1,0 +1,983 @@
+[
+  {
+    "slug": "maple-materials",
+    "l1": "Advanced Manufacturing Technology",
+    "l2": "Advanced Materials & Specialty Science",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Manufacturing Intelligence & Software > Industrial Data & Connectivity",
+    "rationale": "Develops CO2-to-graphite electrolysis process for battery-grade anode material. Core manufacturing innovation in advanced materials, though deployable as industrial process tech."
+  },
+  {
+    "slug": "mezli",
+    "l1": "Consumer & Peripheral Hardware",
+    "l2": "Miscellaneous & Unrelated",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Robotics & Autonomous Systems > Industrial, Agricultural & Specialty Robots",
+    "rationale": "Autonomous restaurants using containerized robotic food preparation. While it involves robotics, primarily a food/service business, not manufacturing-core."
+  },
+  {
+    "slug": "mighty-buildings",
+    "l1": "Advanced Manufacturing Technology",
+    "l2": "Additive Manufacturing & 3D Printing",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Robotics & Autonomous Systems > Industrial, Agricultural & Specialty Robots",
+    "rationale": "3D-prints sustainable homes using robotics and automation. Core manufacturing innovation in additive methods applied to construction."
+  },
+  {
+    "slug": "mirabelle",
+    "l1": "Robotics & Autonomous Systems",
+    "l2": "Humanoid & Home Robots",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Consumer & Peripheral Hardware > Consumer Hardware & Wearables",
+    "rationale": "Personal robot chef for home use. General-purpose humanoid platform designed for household task automation."
+  },
+  {
+    "slug": "mobius-materials",
+    "l1": "Supply Chain & Manufacturing Services",
+    "l2": "Parts Sourcing & Procurement Platforms",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Manufacturing Intelligence & Software > Industrial Data & Connectivity",
+    "rationale": "Spot market for electronic components and semiconductors. Procurement broker matching buyers to suppliers of discrete components."
+  },
+  {
+    "slug": "mobot",
+    "l1": "Manufacturing Intelligence & Software",
+    "l2": "Test, Verification & Compliance",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Robotics & Autonomous Systems > Robotics Platform & Enabling Infrastructure",
+    "rationale": "QA-as-a-service using mechanical robots to automate mobile device testing. Bridges physical test automation with verification workflows."
+  },
+  {
+    "slug": "mobydish",
+    "l1": "Consumer & Peripheral Hardware",
+    "l2": "Miscellaneous & Unrelated",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Tech-enabled catering service platform. Not a manufacturing company; primarily a logistics and service business."
+  },
+  {
+    "slug": "modern",
+    "l1": "Consumer & Peripheral Hardware",
+    "l2": "Miscellaneous & Unrelated",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "IT asset management and procurement platform. Software-only business serving enterprises, unrelated to manufacturing hardware or processes."
+  },
+  {
+    "slug": "morphle-labs",
+    "l1": "Advanced Manufacturing Technology",
+    "l2": "Life Sciences & Medical Device Manufacturing",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Robotics & Autonomous Systems > Industrial, Agricultural & Specialty Robots",
+    "rationale": "Robotic microscopes and automation for cancer diagnostics. FDA-regulated medical device manufacturing with robotic assembly/inspection."
+  },
+  {
+    "slug": "multiply-labs",
+    "l1": "Advanced Manufacturing Technology",
+    "l2": "Life Sciences & Medical Device Manufacturing",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": "Robotics & Autonomous Systems > Industrial, Agricultural & Specialty Robots",
+    "rationale": "Cloud-controlled robotic systems for individualized pharmaceutical manufacturing. Core hardware manufacturing in pharma production, deploying robots at customer facilities."
+  },
+  {
+    "slug": "nebullam-dba-clayton-farms",
+    "l1": "Robotics & Autonomous Systems",
+    "l2": "Industrial, Agricultural & Specialty Robots",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": "Advanced Manufacturing Technology > Advanced Materials & Specialty Science",
+    "rationale": "Vertical farms inside restaurants with automation. Agricultural robotics applied to hydroponic food production, though tagline emphasizes food rather than manufacturing capability."
+  },
+  {
+    "slug": "nine-fives",
+    "l1": "Advanced Manufacturing Technology",
+    "l2": "Electronics & Semiconductor Manufacturing",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Manufacturing Intelligence & Software > Test, Verification & Compliance",
+    "rationale": "RF test equipment for spacecraft, drones, and wireless systems. Hardware manufacturing of mission-critical test instrumentation."
+  },
+  {
+    "slug": "nomic-bio",
+    "l1": "Advanced Manufacturing Technology",
+    "l2": "Life Sciences & Medical Device Manufacturing",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Next-generation immunoassay platform (nELISA) for protein profiling. Diagnostic instruments for life science research manufacturing."
+  },
+  {
+    "slug": "noril1",
+    "l1": "Robotics & Autonomous Systems",
+    "l2": "Humanoid & Home Robots",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": "Consumer & Peripheral Hardware > Consumer Hardware & Wearables",
+    "rationale": "Affordable general-purpose home robot (NORI L3) for household chores. Humanoid robot platform with vision-guided task learning."
+  },
+  {
+    "slug": "north",
+    "l1": "Consumer & Peripheral Hardware",
+    "l2": "Consumer Hardware & Wearables",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Manufacturing Intelligence & Software > Engineering Design & Simulation Tools",
+    "rationale": "Wearable gesture-recognition armband (Myo). Consumer electronics with biosignal sensing, acquired by Google."
+  },
+  {
+    "slug": "nox-metals",
+    "l1": "Advanced Manufacturing Technology",
+    "l2": "Precision Fabrication & Metalworking",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Supply Chain & Manufacturing Services > Parts Sourcing & Procurement Platforms",
+    "rationale": "AI-powered metals supplier operating automated factories for material processing. Metal service center with proprietary robotics and software."
+  },
+  {
+    "slug": "null-labs",
+    "l1": "Defense & Security Hardware",
+    "l2": "ISR, Sensing & Electronic Systems",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Robotics & Autonomous Systems > Robotics Platform & Enabling Infrastructure",
+    "rationale": "Simulation infrastructure for training and validating autonomous defense systems. Platform enabling autonomous system development and testing."
+  },
+  {
+    "slug": "octopart",
+    "l1": "Supply Chain & Manufacturing Services",
+    "l2": "Parts Sourcing & Procurement Platforms",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Manufacturing Intelligence & Software > Industrial Data & Connectivity",
+    "rationale": "Search engine for electronic components. Procurement marketplace reducing friction in component sourcing for engineers and manufacturers."
+  },
+  {
+    "slug": "odys-aviation",
+    "l1": "Aerospace & Space Systems",
+    "l2": "Manned & Cargo Aircraft",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Aerospace & Space Systems > High-Altitude & Stratospheric Platforms",
+    "rationale": "VTOL aircraft for major airlines cutting travel time. Next-generation piloted aircraft with electric propulsion, civil aviation certification path."
+  },
+  {
+    "slug": "olympian-motors",
+    "l1": "Consumer & Peripheral Hardware",
+    "l2": "Automotive Services & Adjacent Platforms",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": "Advanced Manufacturing Technology > Precision Fabrication & Metalworking",
+    "rationale": "Modular electric vehicle manufacturing. While involved in vehicle production, operates in consumer vehicle market rather than manufacturing infrastructure."
+  },
+  {
+    "slug": "one-robot",
+    "l1": "Robotics & Autonomous Systems",
+    "l2": "Robotics Platform & Enabling Infrastructure",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Manufacturing Intelligence & Software > Engineering Design & Simulation Tools",
+    "rationale": "World models for robot simulation, training, and evaluation. Infrastructure platform for robotics teams to develop policies without hardware bottlenecks."
+  },
+  {
+    "slug": "orbital-operations",
+    "l1": "Aerospace & Space Systems",
+    "l2": "Space Infrastructure & Ground Systems",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Aerospace & Space Systems > Launch Vehicles & Orbital Access",
+    "rationale": "High-thrust reusable space vehicle for satellite defense. In-space propulsion and orbital operations, leveraging aerospace propulsion expertise."
+  },
+  {
+    "slug": "origami-robotics",
+    "l1": "Robotics & Autonomous Systems",
+    "l2": "Robotics Platform & Enabling Infrastructure",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Manufacturing Intelligence & Software > Engineering Design & Simulation Tools",
+    "rationale": "High-DOF robotic hand for real-world manipulation data collection and deployment. Hardware platform with training data pipeline for robot learning."
+  },
+  {
+    "slug": "ornadyne",
+    "l1": "Defense & Security Hardware",
+    "l2": "ISR, Sensing & Electronic Systems",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Robotics & Autonomous Systems > Commercial Drones & UAVs",
+    "rationale": "Flapping-wing surveillance drones disguised as birds. Military ISR platform addressing covert reconnaissance and counter-detection."
+  },
+  {
+    "slug": "pakible",
+    "l1": "Supply Chain & Manufacturing Services",
+    "l2": "Contract Manufacturing & Managed Production Services",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Manufacturing Intelligence & Software > Factory Operations & Production Monitoring",
+    "rationale": "Design-to-manufacturing platform for custom packaging. Software-enabled packaging manufacturing service reducing lead times and costs."
+  },
+  {
+    "slug": "palitronica-inc",
+    "l1": "Defense & Security Hardware",
+    "l2": "ISR, Sensing & Electronic Systems",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Manufacturing Intelligence & Software > Factory Operations & Production Monitoring",
+    "rationale": "Side-channel detection for cyber attacks on critical infrastructure. Cybersecurity hardware for OT/industrial control systems."
+  },
+  {
+    "slug": "partcl",
+    "l1": "Manufacturing Intelligence & Software",
+    "l2": "Engineering Design & Simulation Tools",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Advanced Manufacturing Technology > Electronics & Semiconductor Manufacturing",
+    "rationale": "GPU-accelerated chip design automation platform. Physics-informed EDA tools enabling faster chip design iterations."
+  },
+  {
+    "slug": "pashi",
+    "l1": "Manufacturing Intelligence & Software",
+    "l2": "Factory Operations & Production Monitoring",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Robotics & Autonomous Systems > Robotics Platform & Enabling Infrastructure",
+    "rationale": "Software to operate and optimize production lines. Factory operations visibility and optimization platform."
+  },
+  {
+    "slug": "passerine-aircraft",
+    "l1": "Aerospace & Space Systems",
+    "l2": "Commercial Drones & UAVs",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": "Aerospace & Space Systems > High-Altitude & Stratospheric Platforms",
+    "rationale": "Electric-powered aircraft with jumping launch mechanism. Novel aircraft form factor; boundaries between drone and aircraft unclear."
+  },
+  {
+    "slug": "pave-robotics",
+    "l1": "Robotics & Autonomous Systems",
+    "l2": "Industrial, Agricultural & Specialty Robots",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Autonomous robots for pavement crack sealing. Specialty robotics for road maintenance and infrastructure repair."
+  },
+  {
+    "slug": "pax-markets",
+    "l1": "Consumer & Peripheral Hardware",
+    "l2": "Miscellaneous & Unrelated",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Crypto exchange with in-silicon HFT technology. Financial technology platform, unrelated to physical manufacturing."
+  },
+  {
+    "slug": "pearl",
+    "l1": "Consumer & Peripheral Hardware",
+    "l2": "Consumer Hardware & Wearables",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Robotics & Autonomous Systems > Industrial, Agricultural & Specialty Robots",
+    "rationale": "Automated office coffee and tea dispenser. Consumer appliance with brewing automation but primarily a service offering."
+  },
+  {
+    "slug": "penta-medical",
+    "l1": "Advanced Manufacturing Technology",
+    "l2": "Life Sciences & Medical Device Manufacturing",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Consumer & Peripheral Hardware > Consumer Hardware & Wearables",
+    "rationale": "Smart wearable hardware for injury recovery monitoring. Medical device with sensors for athletic injury management."
+  },
+  {
+    "slug": "per-vices",
+    "l1": "Advanced Manufacturing Technology",
+    "l2": "Electronics & Semiconductor Manufacturing",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Manufacturing Intelligence & Software > Test, Verification & Compliance",
+    "rationale": "Mission-critical software-defined radio products. Hardware manufacturing of RF/SDR systems for defense and wireless applications."
+  },
+  {
+    "slug": "petcube",
+    "l1": "Consumer & Peripheral Hardware",
+    "l2": "Consumer Hardware & Wearables",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Interactive pet monitoring camera. Consumer IoT hardware product for home pet observation."
+  },
+  {
+    "slug": "pocket",
+    "l1": "Consumer & Peripheral Hardware",
+    "l2": "Consumer Hardware & Wearables",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Premium AI voice recorder hardware. Consumer electronics with hardware + software integration for audio note-taking."
+  },
+  {
+    "slug": "portal-entryways",
+    "l1": "Consumer & Peripheral Hardware",
+    "l2": "Miscellaneous & Unrelated",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": "Advanced Manufacturing Technology > Precision Fabrication & Metalworking",
+    "rationale": "Upgrades disabled-accessible doors. Specialty hardware product for accessibility, not core manufacturing."
+  },
+  {
+    "slug": "protonet",
+    "l1": "Consumer & Peripheral Hardware",
+    "l2": "Miscellaneous & Unrelated",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "Personal computing device for small business. Consumer hardware product unrelated to manufacturing processes."
+  },
+  {
+    "slug": "prototypingio",
+    "l1": "Advanced Manufacturing Technology",
+    "l2": "Precision Fabrication & Metalworking",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Manufacturing Intelligence & Software > Factory Operations & Production Monitoring",
+    "rationale": "AI-driven autonomous manufacturing system for mechanical parts. Analyzes CAD designs and automates production workflows with DFM automation."
+  },
+  {
+    "slug": "provenmetal",
+    "l1": "Advanced Manufacturing Technology",
+    "l2": "Electronics & Semiconductor Manufacturing",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Supply Chain & Manufacturing Services > Contract Manufacturing & Managed Production Services",
+    "rationale": "Fast-turn domestic PCB manufacturing. Automates procurement and assembly bottlenecks to deliver circuit boards domestically."
+  },
+  {
+    "slug": "proxy",
+    "l1": "Consumer & Peripheral Hardware",
+    "l2": "Consumer Hardware & Wearables",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Smart ring digital wallet. Consumer wearable hardware for payments and identity, acquired by Oura."
+  },
+  {
+    "slug": "quindar",
+    "l1": "Aerospace & Space Systems",
+    "l2": "Space Infrastructure & Ground Systems",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Manufacturing Intelligence & Software > Factory Operations & Production Monitoring",
+    "rationale": "Web platform for satellite constellation operations and analysis. Mission operations software enabling autonomous satellite fleet management."
+  },
+  {
+    "slug": "radical",
+    "l1": "Aerospace & Space Systems",
+    "l2": "High-Altitude & Stratospheric Platforms",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Aerospace & Space Systems > Satellite Systems & Constellations",
+    "rationale": "Autonomous stratospheric platforms for persistent airborne infrastructure. High-altitude aircraft providing satellite-like services without orbital mechanics."
+  },
+  {
+    "slug": "reditus-space",
+    "l1": "Aerospace & Space Systems",
+    "l2": "Satellite Systems & Constellations",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Aerospace & Space Systems > Space Infrastructure & Ground Systems",
+    "rationale": "Reusable satellites for zero-g manufacturing and hypersonic development. Orbital vehicle designed for reentry and zero-gravity manufacturing applications."
+  },
+  {
+    "slug": "reebeez",
+    "l1": "Aerospace & Space Systems",
+    "l2": "Launch Vehicles & Orbital Access",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": "Robotics & Autonomous Systems > Commercial Drones & UAVs",
+    "rationale": "Thermoelectrophotovoltaic microengines for UAVs. Propulsion systems for aerial vehicles, though targeting smaller drones than traditional aerospace."
+  },
+  {
+    "slug": "rev1",
+    "l1": "Manufacturing Intelligence & Software",
+    "l2": "Engineering Design & Simulation Tools",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "AI tool converting 3D designs to 2D manufacturing drawings. Automation of mechanical engineering drawing generation for manufacturing."
+  },
+  {
+    "slug": "revise-robotics",
+    "l1": "Robotics & Autonomous Systems",
+    "l2": "Logistics, Service & Maintenance Robots",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Manufacturing Intelligence & Software > Factory Operations & Production Monitoring",
+    "rationale": "Robotic system for e-waste refurbishment assessment and processing. Automated testing, wiping, photography, and resale of electronics."
+  },
+  {
+    "slug": "revolve-surgical",
+    "l1": "Advanced Manufacturing Technology",
+    "l2": "Life Sciences & Medical Device Manufacturing",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Robotics & Autonomous Systems > Industrial, Agricultural & Specialty Robots",
+    "rationale": "Surgical robotics for operating room automation. Medical device manufacturing for minimally invasive surgical platforms."
+  },
+  {
+    "slug": "rightnow",
+    "l1": "Consumer & Peripheral Hardware",
+    "l2": "Miscellaneous & Unrelated",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Manufacturing Intelligence & Software > Industrial Data & Connectivity",
+    "rationale": "GPU infrastructure platform for AI model deployment. Software-only infrastructure service, tangentially related to hardware only through deployment target."
+  },
+  {
+    "slug": "rmfg",
+    "l1": "Advanced Manufacturing Technology",
+    "l2": "Precision Fabrication & Metalworking",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Supply Chain & Manufacturing Services > Contract Manufacturing & Managed Production Services",
+    "rationale": "Software-defined factories producing precision metal assemblies. Vertically integrated manufacturing with AI agents optimizing facility operations."
+  },
+  {
+    "slug": "robodock",
+    "l1": "Robotics & Autonomous Systems",
+    "l2": "Logistics, Service & Maintenance Robots",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Robotics & Autonomous Systems > Industrial, Agricultural & Specialty Robots",
+    "rationale": "Automated depot operations robots for EV and autonomous fleets. Robots performing maintenance and servicing at fleet depots."
+  },
+  {
+    "slug": "robotire",
+    "l1": "Robotics & Autonomous Systems",
+    "l2": "Logistics, Service & Maintenance Robots",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Consumer & Peripheral Hardware > Automotive Services & Adjacent Platforms",
+    "rationale": "Robotic vehicle maintenance automation focusing on tire service. Manufacturing-level automation applied to fleet servicing operations."
+  },
+  {
+    "slug": "roin-technologies",
+    "l1": "Robotics & Autonomous Systems",
+    "l2": "Industrial, Agricultural & Specialty Robots",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Autonomous robots for concrete floor construction. Specialty robotics for heavy construction task automation, improving labor productivity."
+  },
+  {
+    "slug": "salem-robotics-inc",
+    "l1": "Robotics & Autonomous Systems",
+    "l2": "Industrial, Agricultural & Specialty Robots",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Defense & Security Hardware > ISR, Sensing & Electronic Systems",
+    "rationale": "Robots for hazardous environment inspections (nuclear). Specialty robotics for high-risk industrial environments with autonomous mission planning."
+  },
+  {
+    "slug": "sculpt",
+    "l1": "Manufacturing Intelligence & Software",
+    "l2": "Factory Operations & Production Monitoring",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Manufacturing Intelligence & Software > Engineering Design & Simulation Tools",
+    "rationale": "Automated should-cost analysis converting manufacturing drawings to costing quotations. AI-driven manufacturing estimation for precision shops."
+  },
+  {
+    "slug": "seaflight-technologies",
+    "l1": "Aerospace & Space Systems",
+    "l2": "Manned & Cargo Aircraft",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Robotics & Autonomous Systems > Commercial Drones & UAVs",
+    "rationale": "Aerodynamic flow control for electrified aircraft. Large cargo drone with 30% range/payload improvement through flow control innovation."
+  },
+  {
+    "slug": "senic",
+    "l1": "Consumer & Peripheral Hardware",
+    "l2": "Consumer Hardware & Wearables",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Wireless smart home control devices. Consumer electronics for home automation control and simplification."
+  },
+  {
+    "slug": "shift-labs",
+    "l1": "Advanced Manufacturing Technology",
+    "l2": "Life Sciences & Medical Device Manufacturing",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Affordable medical devices for home and emerging markets. FDA-regulated medical device manufacturing emphasizing simplicity and affordability."
+  },
+  {
+    "slug": "shinkei-systems",
+    "l1": "Robotics & Autonomous Systems",
+    "l2": "Industrial, Agricultural & Specialty Robots",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Advanced Manufacturing Technology > Life Sciences & Medical Device Manufacturing",
+    "rationale": "Robotic fish processing automation. Specialty agricultural/food processing robotics automating skilled artisanal techniques at scale."
+  },
+  {
+    "slug": "silver",
+    "l1": "Advanced Manufacturing Technology",
+    "l2": "Life Sciences & Medical Device Manufacturing",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Advanced Manufacturing Technology > Advanced Materials & Specialty Science",
+    "rationale": "Miniaturized Raman spectroscope for consumer toxin detection. Diagnostic instrument hardware with proprietary nanoparticle substrates."
+  },
+  {
+    "slug": "singularity",
+    "l1": "Defense & Security Hardware",
+    "l2": "Counter-UAS & Integrated Air Defense",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Defense & Security Hardware > ISR, Sensing & Electronic Systems",
+    "rationale": "Counter-weapon systems for defense. Military-primary hardware serving government defense customers."
+  },
+  {
+    "slug": "sinovia-technologies",
+    "l1": "Advanced Manufacturing Technology",
+    "l2": "Electronics & Semiconductor Manufacturing",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Advanced Manufacturing Technology > Advanced Materials & Specialty Science",
+    "rationale": "Flexible printed OLED displays using newspaper printing methods. Novel electronics manufacturing process enabling custom display shapes and applications."
+  },
+  {
+    "slug": "siphox-health",
+    "l1": "Advanced Manufacturing Technology",
+    "l2": "Life Sciences & Medical Device Manufacturing",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Consumer & Peripheral Hardware > Consumer Hardware & Wearables",
+    "rationale": "Wearable health monitoring with silicon photonic chips. Medical device miniaturizing laboratory instruments into wearable form factor."
+  },
+  {
+    "slug": "skyscrape",
+    "l1": "Advanced Manufacturing Technology",
+    "l2": "Advanced Materials & Specialty Science",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Temperature-responsive insulation fabrics. Novel material engineering for smart textiles with passive shape-changing behavior."
+  },
+  {
+    "slug": "smartsite",
+    "l1": "Manufacturing Intelligence & Software",
+    "l2": "Factory Operations & Production Monitoring",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": "Robotics & Autonomous Systems > Industrial, Agricultural & Specialty Robots",
+    "rationale": "Construction site worker health and safety monitoring device. Industrial IoT for workplace safety compliance, broader than manufacturing scope."
+  },
+  {
+    "slug": "somatic",
+    "l1": "Robotics & Autonomous Systems",
+    "l2": "Logistics, Service & Maintenance Robots",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Bathroom cleaning robots for office buildings. Service robotics for facility maintenance automation in commercial spaces."
+  },
+  {
+    "slug": "soundboks",
+    "l1": "Consumer & Peripheral Hardware",
+    "l2": "Consumer Hardware & Wearables",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Battery-powered speaker hardware. Consumer electronics product sold direct-to-consumer."
+  },
+  {
+    "slug": "sourcify",
+    "l1": "Supply Chain & Manufacturing Services",
+    "l2": "Contract Manufacturing & Managed Production Services",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Supply Chain & Manufacturing Services > Parts Sourcing & Procurement Platforms",
+    "rationale": "Platform helping brands source and manufacture products in Asia. Contract manufacturing platform connecting brands with factories and managing supply chain."
+  },
+  {
+    "slug": "spaceium-inc",
+    "l1": "Aerospace & Space Systems",
+    "l2": "Space Infrastructure & Ground Systems",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Aerospace & Space Systems > Satellite Systems & Constellations",
+    "rationale": "Automated in-space refueling and spacecraft repair stations. Space infrastructure enabling zero-g manufacturing and satellite operations."
+  },
+  {
+    "slug": "spotless-materials",
+    "l1": "Advanced Manufacturing Technology",
+    "l2": "Advanced Materials & Specialty Science",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "PFAS-free repellent surface coatings. Specialty chemical materials addressing fouling in medical, diagnostic, and automotive applications."
+  },
+  {
+    "slug": "srtx",
+    "l1": "Advanced Manufacturing Technology",
+    "l2": "Advanced Materials & Specialty Science",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Consumer & Peripheral Hardware > Consumer Hardware & Wearables",
+    "rationale": "High-strength polymers and software for textile manufacturing. Novel materials and software enabling stronger, more durable textiles."
+  },
+  {
+    "slug": "steinmetz",
+    "l1": "Advanced Manufacturing Technology",
+    "l2": "Electronics & Semiconductor Manufacturing",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Manufacturing Intelligence & Software > Engineering Design & Simulation Tools",
+    "rationale": "Next-generation power electronics manufacturing. OEM producing lighter, cheaper, more efficient power electronics at scale."
+  },
+  {
+    "slug": "stoke-space",
+    "l1": "Aerospace & Space Systems",
+    "l2": "Launch Vehicles & Orbital Access",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": "Aerospace & Space Systems > Space Infrastructure & Ground Systems",
+    "rationale": "100% reusable rocket (Nova) for affordable orbital access. Launch vehicle manufacturer enabling dynamic space operations and cost reduction."
+  },
+  {
+    "slug": "strideq",
+    "l1": "Consumer & Peripheral Hardware",
+    "l2": "Miscellaneous & Unrelated",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Automated phone ordering system for restaurants. Software-only business serving food service, unrelated to manufacturing."
+  },
+  {
+    "slug": "surtr-defense-systems",
+    "l1": "Defense & Security Hardware",
+    "l2": "Counter-UAS & Integrated Air Defense",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Defense & Security Hardware > ISR, Sensing & Electronic Systems",
+    "rationale": "Operating system (ParallaxOS) for counter-UAS hardware integration. Software platform unifying sensor data for drone defense systems."
+  },
+  {
+    "slug": "swish",
+    "l1": "Consumer & Peripheral Hardware",
+    "l2": "Miscellaneous & Unrelated",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Kickstarter-like marketplace for physical products. Software platform for crowdfunding, not manufacturing itself."
+  },
+  {
+    "slug": "synnax",
+    "l1": "Manufacturing Intelligence & Software",
+    "l2": "Test, Verification & Compliance",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Manufacturing Intelligence & Software > Factory Operations & Production Monitoring",
+    "rationale": "Unified hardware control and data processing platform for hardware evaluation. Combines LabVIEW, data storage, and observability for component/process testing."
+  },
+  {
+    "slug": "synphony",
+    "l1": "Robotics & Autonomous Systems",
+    "l2": "Industrial, Agricultural & Specialty Robots",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Manufacturing Intelligence & Software > Factory Operations & Production Monitoring",
+    "rationale": "Strawberry picking robots with farm management software. Agricultural robotics with data analytics and autonomous operation capabilities."
+  },
+  {
+    "slug": "synthetic-minds",
+    "l1": "Consumer & Peripheral Hardware",
+    "l2": "Miscellaneous & Unrelated",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Screen recording to desktop automation tool using program synthesis. Software-only automation tool, unrelated to manufacturing."
+  },
+  {
+    "slug": "taobotics",
+    "l1": "Robotics & Autonomous Systems",
+    "l2": "Logistics, Service & Maintenance Robots",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Autonomous robots for retail environments. Service robotics for retail inventory, stocking, and floor management."
+  },
+  {
+    "slug": "teabot",
+    "l1": "Robotics & Autonomous Systems",
+    "l2": "Humanoid & Home Robots",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Robotics & Autonomous Systems > Logistics, Service & Maintenance Robots",
+    "rationale": "Tea-making robot for offices. Service robot automating beverage preparation in corporate spaces."
+  },
+  {
+    "slug": "teleo",
+    "l1": "Robotics & Autonomous Systems",
+    "l2": "Industrial, Agricultural & Specialty Robots",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Robotics & Autonomous Systems > Logistics, Service & Maintenance Robots",
+    "rationale": "Supervised autonomous heavy equipment conversion. Retrofit kit converting construction equipment to remote-operated autonomous machines."
+  },
+  {
+    "slug": "tesseract",
+    "l1": "Aerospace & Space Systems",
+    "l2": "Space Infrastructure & Ground Systems",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Aerospace & Space Systems > Satellite Systems & Constellations",
+    "rationale": "Propulsion thrusters for in-space applications. Satellite propulsion hardware for orbit control and long-duration missions."
+  },
+  {
+    "slug": "therecraft",
+    "l1": "Robotics & Autonomous Systems",
+    "l2": "Logistics, Service & Maintenance Robots",
+    "l3": null,
+    "confidence": 0.60,
+    "adjacent": "Robotics & Autonomous Systems > Industrial, Agricultural & Specialty Robots",
+    "rationale": "Unclear description suggests robotics or service automation. Assigned to service robotics as best estimate without full details."
+  },
+  {
+    "slug": "theseus",
+    "l1": "Defense & Security Hardware",
+    "l2": "ISR, Sensing & Electronic Systems",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Robotics & Autonomous Systems > Commercial Drones & UAVs",
+    "rationale": "Visual navigation software for GPS-denied drone operations. Military-relevant sensing and navigation hardware for autonomous systems."
+  },
+  {
+    "slug": "tornyol",
+    "l1": "Robotics & Autonomous Systems",
+    "l2": "Commercial Drones & UAVs",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Micro-drones for mosquito killing. Commercial autonomous aerial systems with specialized targeting and control electronics."
+  },
+  {
+    "slug": "turion-space",
+    "l1": "Aerospace & Space Systems",
+    "l2": "Satellite Systems & Constellations",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Aerospace & Space Systems > Space Infrastructure & Ground Systems",
+    "rationale": "Spacecraft for orbital operations and imaging. Multi-use in-space vehicle for satellite movement and space domain awareness."
+  },
+  {
+    "slug": "ukama",
+    "l1": "Manufacturing Intelligence & Software",
+    "l2": "Industrial Data & Connectivity",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": "Manufacturing Intelligence & Software > Factory Operations & Production Monitoring",
+    "rationale": "Infrastructure for building cellular networks. Connectivity platform enabling distributed telecom networks."
+  },
+  {
+    "slug": "ultrasonium",
+    "l1": "Advanced Manufacturing Technology",
+    "l2": "Precision Fabrication & Metalworking",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": "Advanced Manufacturing Technology > Electronics & Semiconductor Manufacturing",
+    "rationale": "Novel manufacturing method for complex metal parts 15x faster and 75% cheaper. Advanced precision fabrication technology for aerospace, robotics, and satellites."
+  },
+  {
+    "slug": "upverter",
+    "l1": "Manufacturing Intelligence & Software",
+    "l2": "Engineering Design & Simulation Tools",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Collaborative hardware design and development platform. Cloud-based EDA tool enabling distributed hardware engineering teams."
+  },
+  {
+    "slug": "vassar-robotics",
+    "l1": "Robotics & Autonomous Systems",
+    "l2": "Humanoid & Home Robots",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Robotics & Autonomous Systems > Robotics Platform & Enabling Infrastructure",
+    "rationale": "Open-source semi-humanoid developer kit with real-home teleop data flywheel. Robot platform and training data infrastructure for home autonomy."
+  },
+  {
+    "slug": "vastrm",
+    "l1": "Consumer & Peripheral Hardware",
+    "l2": "Consumer Hardware & Wearables",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Mass-customized active apparel with home try-on. DTC fashion/apparel product focusing on fit customization."
+  },
+  {
+    "slug": "vedabio",
+    "l1": "Advanced Manufacturing Technology",
+    "l2": "Life Sciences & Medical Device Manufacturing",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "CRISPR-powered diagnostic platform with rapid results. Life sciences instrumentation for syndromic diagnostics."
+  },
+  {
+    "slug": "velontra",
+    "l1": "Aerospace & Space Systems",
+    "l2": "Launch Vehicles & Orbital Access",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Aerospace & Space Systems > Manned & Cargo Aircraft",
+    "rationale": "Hypersonic space plane with air-breathing propulsion. Horizontal takeoff launch vehicle achieving superior fuel efficiency through novel propulsion."
+  },
+  {
+    "slug": "vendra",
+    "l1": "Supply Chain & Manufacturing Services",
+    "l2": "Parts Sourcing & Procurement Platforms",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Supply Chain & Manufacturing Services > Contract Manufacturing & Managed Production Services",
+    "rationale": "Custom parts manufacturing broker for America. Procurement platform routing RFQs to qualified US suppliers for ITAR-controlled aerospace/defense components."
+  },
+  {
+    "slug": "venostent",
+    "l1": "Advanced Manufacturing Technology",
+    "l2": "Life Sciences & Medical Device Manufacturing",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Absorbable vascular wrap for surgical applications. Medical device manufacturing for vascular surgery."
+  },
+  {
+    "slug": "volta-labs-inc",
+    "l1": "Advanced Manufacturing Technology",
+    "l2": "Life Sciences & Medical Device Manufacturing",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Manufacturing Intelligence & Software > Engineering Design & Simulation Tools",
+    "rationale": "Digital fluidics platform for genomics sample preparation. Life sciences instrumentation and platform for bioanalysis automation."
+  },
+  {
+    "slug": "voltair",
+    "l1": "Robotics & Autonomous Systems",
+    "l2": "Commercial Drones & UAVs",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Aerospace & Space Systems > Satellite Systems & Constellations",
+    "rationale": "Globally distributed autonomous drones for earth observation. Commercial drone network for infrastructure inspection and environmental monitoring."
+  },
+  {
+    "slug": "voodoo-manufacturing",
+    "l1": "Advanced Manufacturing Technology",
+    "l2": "Additive Manufacturing & 3D Printing",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Supply Chain & Manufacturing Services > Contract Manufacturing & Managed Production Services",
+    "rationale": "Robotic 3D printing factory operated as-a-service. On-demand additive manufacturing services at scale with 250+ printers."
+  },
+  {
+    "slug": "wardstone",
+    "l1": "Defense & Security Hardware",
+    "l2": "Strike & Autonomous Offensive Systems",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Defense & Security Hardware > Counter-UAS & Integrated Air Defense",
+    "rationale": "Modular low-cost interceptor platform for air defense. Military weapons system for air and missile defense applications."
+  },
+  {
+    "slug": "waypoint-transit",
+    "l1": "Consumer & Peripheral Hardware",
+    "l2": "Miscellaneous & Unrelated",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Manufacturing Intelligence & Software > Factory Operations & Production Monitoring",
+    "rationale": "AI city planner for civil infrastructure. Urban planning software tool, unrelated to manufacturing hardware."
+  },
+  {
+    "slug": "weave-robotics",
+    "l1": "Robotics & Autonomous Systems",
+    "l2": "Humanoid & Home Robots",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Personal robot (Isaac) for home tidying and laundry. General-purpose humanoid robot designed for household task automation."
+  },
+  {
+    "slug": "whereoscope",
+    "l1": "Consumer & Peripheral Hardware",
+    "l2": "Miscellaneous & Unrelated",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Location tracking app for parental monitoring. Software service, unrelated to manufacturing."
+  },
+  {
+    "slug": "wyvern",
+    "l1": "Aerospace & Space Systems",
+    "l2": "Satellite Systems & Constellations",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "High-resolution hyperspectral satellite imagery at low cost. Earth observation satellite company with proprietary optical technology."
+  },
+  {
+    "slug": "yourmechanic",
+    "l1": "Consumer & Peripheral Hardware",
+    "l2": "Automotive Services & Adjacent Platforms",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Mobile mechanics service platform. On-demand car repair service, not manufacturing-related."
+  },
+  {
+    "slug": "zelos-cloud",
+    "l1": "Manufacturing Intelligence & Software",
+    "l2": "Test, Verification & Compliance",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Manufacturing Intelligence & Software > Factory Operations & Production Monitoring",
+    "rationale": "Data platform for mission-critical systems observation and control. Unified platform for data collection, processing, and visualization across hardware ecosystems."
+  },
+  {
+    "slug": "zendar",
+    "l1": "Advanced Manufacturing Technology",
+    "l2": "Electronics & Semiconductor Manufacturing",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Defense & Security Hardware > ISR, Sensing & Electronic Systems",
+    "rationale": "High-definition radar hardware for autonomous vehicles. Sensor hardware manufacturing for self-driving vehicle perception."
+  },
+  {
+    "slug": "zephyr-fusion",
+    "l1": "Aerospace & Space Systems",
+    "l2": "Space Infrastructure & Ground Systems",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "In-orbit fusion power source for space industry. Megawatt-class space infrastructure enabling manufacturing and long-duration orbital operations."
+  },
+  {
+    "slug": "zymbly",
+    "l1": "Manufacturing Intelligence & Software",
+    "l2": "Factory Operations & Production Monitoring",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "Admin automation for aircraft mechanics. Workflow automation for maintenance and repair documentation in aviation maintenance operations."
+  }
+]

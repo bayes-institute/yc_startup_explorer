@@ -1,0 +1,42 @@
+slug: morphik
+name: Morphik
+website: https://morphik.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://morphik.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.morphik.ai/#story
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://dev.morphik.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://dev.morphik.ai/solutions/automotive
+    route: /solutions/automotive
+    file: solutions/automotive.md
+    status: success
+    images_saved: 0
+  - url: https://dev.morphik.ai/solutions/banking-finance
+    route: /solutions/banking-finance
+    file: solutions/banking-finance.md
+    status: success
+    images_saved: 0
+  - url: https://dev.morphik.ai/solutions/consulting
+    route: /solutions/consulting
+    file: solutions/consulting.md
+    status: success
+    images_saved: 0
+images: []

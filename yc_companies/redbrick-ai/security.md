@@ -1,0 +1,10 @@
+# RedBrick AI: Foundation of Healthcare AI
+
+**URL:** https://www.redbrickai.com/security
+**Description:** Total control over your image data, no exceptions.
+
+---
+
+When you visit web sites, they may store or retrieve data in your web browser. This storage is often necessary for basic functionality of the web site or the storage may be used for the purposes of marketing, analytics, and personalization of the web site such as storing your preferences.
+
+By Clicking on "Accept", you agree to the storing of cookies on your device to enhance site navigation, analyze site usage, and assist in our marketing efforts.

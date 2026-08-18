@@ -1,0 +1,57 @@
+slug: munily
+name: Munily
+website: https://munily.com/#/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 5
+skipped: null
+error: null
+pages:
+  - url: https://munily.com/#/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://munily.com/residenciales/
+    route: /residenciales/
+    file: residenciales.md
+    status: success
+    images_saved: 1
+  - url: https://munily.com/comerciales-e-industriales/
+    route: /comerciales-e-industriales/
+    file: comerciales-e-industriales.md
+    status: success
+    images_saved: 1
+  - url: https://munily.com/macro-comunidades/
+    route: /macro-comunidades/
+    file: macro-comunidades.md
+    status: success
+    images_saved: 1
+  - url: https://munily.com/constructoras/
+    route: /constructoras/
+    file: constructoras.md
+    status: success
+    images_saved: 1
+  - url: https://munily.com/clubes/
+    route: /clubes/
+    file: clubes.md
+    status: success
+    images_saved: 1
+images:
+  - url: >-
+      https://cdn-ildonej.nitrocdn.com/qwnxyWZvXFyUAWwZEDZKTfQaLTCFJbjB/assets/images/optimized/rev-247ea3f/munily.com/wp-content/uploads/2025/04/Admin_2.png
+    file: 01_Admin_2.png
+  - url: >-
+      https://cdn-ildonej.nitrocdn.com/qwnxyWZvXFyUAWwZEDZKTfQaLTCFJbjB/assets/images/optimized/rev-247ea3f/munily.com/wp-content/uploads/2025/06/Gif-Maia2.gif
+    file: 02_Gif-Maia2.gif
+  - url: >-
+      https://cdn-ildonej.nitrocdn.com/qwnxyWZvXFyUAWwZEDZKTfQaLTCFJbjB/assets/images/optimized/rev-247ea3f/munily.com/wp-content/uploads/elementor/thumbs/DASHBOARD-ADMIN-r7t0io9ec4457ukrqz8kwemevxj50rgw7ke7ddoqic.png
+    file: 03_DASHBOARD-ADMIN-r7t0io9ec4457ukrqz8k.png
+  - url: >-
+      https://cdn-ildonej.nitrocdn.com/qwnxyWZvXFyUAWwZEDZKTfQaLTCFJbjB/assets/images/optimized/rev-247ea3f/munily.com/wp-content/uploads/2025/06/Constructoras.png
+    file: 04_Constructoras.png
+  - url: >-
+      https://cdn-ildonej.nitrocdn.com/qwnxyWZvXFyUAWwZEDZKTfQaLTCFJbjB/assets/images/optimized/rev-247ea3f/munily.com/wp-content/uploads/2025/06/Gif-Maia2.gif
+    file: 05_Gif-Maia2.gif

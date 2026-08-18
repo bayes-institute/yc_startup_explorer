@@ -1,0 +1,50 @@
+slug: remi
+name: Remi
+website: https://www.remihq.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 7
+pages_failed: 0
+images_downloaded: 1
+error: null
+pages:
+  - url: https://www.remihq.com
+    route: /
+    file: index.md
+    status: success
+    images: 1
+  - url: https://www.remihq.com/guaranteed-price
+    route: /guaranteed-price
+    file: guaranteed-price.md
+    status: success
+    images: 0
+  - url: https://www.remihq.com/faq
+    route: /faq
+    file: faq.md
+    status: success
+    images: 0
+  - url: https://www.remihq.com/faq/how-do-i-get-a-quote-from-remi
+    route: /faq/how-do-i-get-a-quote-from-remi
+    file: faq/how-do-i-get-a-quote-from-remi.md
+    status: success
+    images: 0
+  - url: https://www.remihq.com/faq/how-much-does-a-roof-replacement-cost
+    route: /faq/how-much-does-a-roof-replacement-cost
+    file: faq/how-much-does-a-roof-replacement-cost.md
+    status: success
+    images: 0
+  - url: https://www.remihq.com/faq/how-do-i-replace-my-roof-when-i-have-solar-panels
+    route: /faq/how-do-i-replace-my-roof-when-i-have-solar-panels
+    file: faq/how-do-i-replace-my-roof-when-i-have-solar-panels.md
+    status: success
+    images: 0
+  - url: https://www.remihq.com/faq/how-long-does-roof-replacement-take
+    route: /faq/how-long-does-roof-replacement-take
+    file: faq/how-long-does-roof-replacement-take.md
+    status: success
+    images: 0
+images:
+  - url: >-
+      https://image.mux.com/x8esiK4rJ7RSwG012wzpQFr00dKqKaJJQBNKsZ8TZtkBg/thumbnail.webp?width=750&height=1334&fit_mode=smartcrop&time=1
+    file: 01_thumbnail.webp
+    alt: ''

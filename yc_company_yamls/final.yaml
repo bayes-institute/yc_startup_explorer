@@ -1,0 +1,48 @@
+slug: final
+name: Final
+url: https://www.ycombinator.com/companies/final
+tagline: A credit card that drastically reduces payment fraud and gives…
+description: "At Final, we are re-building the credit card from the ground up. \r\n\r\nFinal is issuing a credit card that gives consumers total control over their merchant relationships, transparency in their spending, and piece of mind across all payment experiences. Rather than a single, 16-digit card number, Final generates multiple card numbers and manages them automatically.\r\n\r\nIt works everywhere you buy; online, and offline, and integrates with digital wallets like Google Wallet and ApplePay with zero updates to the payment infrastructure. Bottom line - with Final, you’ll never lose access to your spending ability from a breach, fraud, cancelled or stolen card ever again."
+batch: W15
+batch_name: Winter 2015
+status: Acquired
+year_founded: null
+team_size: 11
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Payments
+  - Security
+market_industries:
+  primary: Financial Services
+  secondary: Software
+  segment:
+    l1: Lending & Credit
+    l2: Consumer Lending & BNPL
+    confidence: 0.68
+    adjacent: Payments & Money Movement > Merchant Acceptance & Payment Processing
+    rationale: Final is a credit card that generates multiple virtual card numbers to reduce payment fraud and give consumers control over merchant relationships. The underlying product is a credit card (a lending instrument), though the primary differentiation is payment security.
+tags: null
+links:
+  website: http://getfinal.com
+  linkedin: null
+  twitter: null
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/final
+  github: null
+founders:
+  - name: Matt Rothstein
+    role: Founder/CTO
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/marothstein
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ea57d822aab0ddf8cdf46ce0aded1745d7de95f6.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 743
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/a9f9365e5ac7dcefbab5bfab9129637279050427.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

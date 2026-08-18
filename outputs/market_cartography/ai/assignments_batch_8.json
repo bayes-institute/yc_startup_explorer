@@ -1,0 +1,722 @@
+[
+  {
+    "slug": "digibuild",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Construction & Field Operations",
+    "confidence": 0.88,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Logistics, Supply Chain & Fleet",
+    "rationale": "DigiBuild uses LLMs to procure and manage building materials for large construction companies, directly targeting the construction supply chain. The product tracks materials from supplier to jobsite, a core construction field operations workflow."
+  },
+  {
+    "slug": "digipals",
+    "l1": "Personal AI",
+    "l2": "Relate & Belong",
+    "l3": "Social, Companionship & Communication",
+    "confidence": 0.82,
+    "adjacent": "Personal AI > Assist & Discover > Personal Assistants & Search",
+    "rationale": "Digipals is an AI-native social OS for improving personal friend relationships, using ambient AI agents that draw on location, calendar, and other social context. The product is consumer-facing and explicitly about mediating interpersonal connection."
+  },
+  {
+    "slug": "digitalcarbon",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.65,
+    "adjacent": "Vertical Intelligence > Media & Entertainment > Media, Creator & Entertainment Operations",
+    "rationale": "DigitalCarbon provides a technology platform that transforms images and videos into interactive 3D environments at high frame rates, targeting developers building immersive experiences. Founded by ex-AssemblyAI engineers, the primary value proposition is a rendering/3D generation API rather than an end-use application."
+  },
+  {
+    "slug": "dili",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Construction & Field Operations",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Business Operations > Legal, Compliance & Risk",
+    "rationale": "Dili automates labor compliance (prevailing wage, apprenticeship) for construction, energy, and infrastructure projects, having helped customers secure over $1B in federal funding. While spanning several physical industries, construction is named first and the compliance workflow is tied to built-world project funding requirements."
+  },
+  {
+    "slug": "diligencesquared-inc",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Search, Research & Analytics",
+    "rationale": "DiligenceSquared delivers AI-powered market due diligence for private equity investment decisions, automating what McKinsey charges $500K–$1M to produce. The primary buyer is a PE fund during deal evaluation, placing this squarely in financial services investment workflows."
+  },
+  {
+    "slug": "diligent",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Fraud, Identity & Financial Compliance",
+    "confidence": 0.88,
+    "adjacent": "Vertical Intelligence > Financial Services & Insurance > Banking, Lending, Payments & Investing",
+    "rationale": "Diligent automates AML compliance and customer due diligence (KYC, document review, false-positive remediation) specifically for fintech and bank risk teams. The core workflow — CDD and AML compliance — maps precisely to the Fraud, Identity & Financial Compliance segment."
+  },
+  {
+    "slug": "dimely",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Business Operations > Legal, Compliance & Risk",
+    "rationale": "Dimely helps accounting teams automate order management and contract review by extracting data from Order Forms, MSAs, and POs and syncing to finance systems like NetSuite and Stripe. The buyer is the finance/accounting function and the value is billing and accounts-receivable automation."
+  },
+  {
+    "slug": "diode-computers-inc",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Materials & Scientific Engineering",
+    "confidence": 0.72,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Manufacturing, Quality & Maintenance",
+    "rationale": "Diode Computers automates circuit board (PCB) design, a specialized electronics engineering workflow serving hardware companies. PCB design is firmly in the electronics/semiconductor engineering domain that Materials & Scientific Engineering covers, though manufacturing adjacency is notable."
+  },
+  {
+    "slug": "dioptra",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Legal, Compliance & Risk",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Dioptra automates contract review and negotiation for founders and in-house counsel, building and automating contract negotiation playbooks with AI. The buyer is a legal function and the core workflow is contract work."
+  },
+  {
+    "slug": "directed-edge",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Retail & E-commerce Operations",
+    "confidence": 0.80,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Directed Edge delivers Amazon-style product recommendation APIs to e-commerce sites, directly supporting merchandising and conversion workflows. While it is delivered as an API, the value proposition is retail intelligence rather than a general-purpose developer tool."
+  },
+  {
+    "slug": "discovered-materials",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Materials & Scientific Engineering",
+    "confidence": 0.92,
+    "adjacent": "Enabling AI > Models & Training > AI Research & Reasoning Systems",
+    "rationale": "Discovered Materials uses AI agents to discover new materials for the semiconductor industry, compressing a 10+ year lab process to months. The work is squarely in materials discovery for semiconductors, exactly the definition of this segment."
+  },
+  {
+    "slug": "disputeninja",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Business Operations > Finance, Accounting & Procurement",
+    "rationale": "DisputeNinja automates chargeback disputes and revenue recovery for software and AI startups, addressing a payments operations workflow. Chargebacks are a payments/financial-services process, though the buyer is a tech company finance team."
+  },
+  {
+    "slug": "distro",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Retail & E-commerce Operations",
+    "confidence": 0.70,
+    "adjacent": "Horizontal Work > Revenue > Sales & Prospecting",
+    "rationale": "Distro is an AI sales platform purpose-built for counter staff and inside sales at industrial wholesale distributors (HVAC/R, plumbing, electrical). The deep industry specificity to wholesale distribution channels makes this a vertical product rather than generic sales tooling."
+  },
+  {
+    "slug": "dock",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Enterprise Agents & AI Coworkers",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Dock is a multiplayer agent workspace where teams of specialized, proactive agents handle the work of entire departments autonomously. This matches the Enterprise Agents & AI Coworkers definition of broad-purpose AI digital workers designed for multiple enterprise functions."
+  },
+  {
+    "slug": "docket",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Testing, Quality & App Security",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Docket lets engineering teams write end-to-end web tests in plain English and automatically keeps them up to date using real user sessions. This is AI-powered software QA, directly matching the Testing, Quality & App Security segment."
+  },
+  {
+    "slug": "docsum",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Legal, Compliance & Risk",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Business Operations > Finance, Accounting & Procurement",
+    "rationale": "Docsum is a contract intelligence platform for legal and finance teams, extracting renewal dates, obligations, and other key data from contracts into a searchable database with playbook-powered redlining. The primary buyer is the legal function."
+  },
+  {
+    "slug": "docucharm",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "General Workflow & Back Office",
+    "confidence": 0.65,
+    "adjacent": "Horizontal Work > Business Operations > Finance, Accounting & Procurement",
+    "rationale": "Docucharm automates paperwork by turning documents into structured data, a cross-functional document automation workflow. With no further description available, General Workflow & Back Office is the best fit for generic document-to-data automation."
+  },
+  {
+    "slug": "docura-health",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.72,
+    "adjacent": "Vertical Intelligence > Financial Services & Insurance > Insurance Distribution & Operations",
+    "rationale": "Docura Health automates medical record review, chronologies, and report drafting for workers' compensation cases, serving claim adjusters, insurers, and legal teams. The medical record and clinical documentation component ties it to healthcare administration, though insurance claims is a strong secondary axis."
+  },
+  {
+    "slug": "dodo",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Dodo's multi-agent system autonomously handles scheduling, refills, intake, and follow-ups for clinics, integrating directly with clinic systems. This is precisely the patient access and administrative communications workflow for healthcare delivery."
+  },
+  {
+    "slug": "doe",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Enterprise Agents & AI Coworkers",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Doe is an agent workspace where AI agents autonomously handle connected tools and workflows across business functions. The pitch — agents doing your work across connected systems — aligns with Enterprise Agents & AI Coworkers more than a single back-office function."
+  },
+  {
+    "slug": "dollyglot",
+    "l1": "Personal AI",
+    "l2": "Relate & Belong",
+    "l3": "Social, Companionship & Communication",
+    "confidence": 0.80,
+    "adjacent": "Personal AI > Play & Experience > Games & Entertainment",
+    "rationale": "Dollyglot is described as 'Character.AI with real-time video avatars,' turning a photo and voice into a real-time interactive video persona. The core product is AI-powered virtual companionship and social interaction for individual consumers."
+  },
+  {
+    "slug": "domu-technology-inc",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.82,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Administration, RCM & Patient Access",
+    "rationale": "Domu automates debt-collection calls, texts, and emails for financial services and healthcare. Debt collection is a core banking and lending operations workflow, making Financial Services the primary vertical, though healthcare collections is a secondary channel."
+  },
+  {
+    "slug": "donkey",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Logistics, Supply Chain & Fleet",
+    "confidence": 0.78,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Retail & E-commerce Operations",
+    "rationale": "Donkey is an AI-native trading company buying direct from Chinese factories and delivering to US importers, operating as an AI-powered supply chain intermediary. This is a logistics and supply chain business at its core."
+  },
+  {
+    "slug": "double-coding-copilot",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Double is an AI coding copilot engineered for performance, explicitly positioning against GitHub Copilot's limitations. This is a direct fit for AI code generation and developer copilot tooling."
+  },
+  {
+    "slug": "doublezero",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.88,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Doublezero is a platform for developers to build, operate, and monetize fully autonomous agents, providing all infrastructure needed for autonomous agent lifecycle management. The buyer is an AI builder, and the product is agent orchestration infrastructure."
+  },
+  {
+    "slug": "downlink",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Inference, Serving & MLOps",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Deploy & Control > Evaluation, Observability & FinOps",
+    "rationale": "Downlink makes LLMs 3x faster by boosting rate limits, slashing latency, and continuously improving AI in production. This is inference optimization and serving infrastructure for AI developers."
+  },
+  {
+    "slug": "downtobid",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Construction & Field Operations",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Downtobid uses AI to automatically identify scopes of work from construction plans and find qualified local subcontractors for GCs. This is a core construction estimating and subcontractor management workflow."
+  },
+  {
+    "slug": "draft-the-record",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Legal, Compliance & Risk",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Draft The Record provides AI for litigation, starting with deposition drafting to democratize access to the justice system. The buyer is a legal professional and the core workflow is litigation support."
+  },
+  {
+    "slug": "draftaid",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Manufacturing, Quality & Maintenance",
+    "confidence": 0.78,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Materials & Scientific Engineering",
+    "rationale": "DraftAid is the world's first generative AI for CAD manufacturing drawings, converting 3D models into 2D engineering drawings — a core manufacturing documentation workflow. The product is used by hardware and manufacturing companies."
+  },
+  {
+    "slug": "drafted",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Real Estate, Architecture & Property",
+    "confidence": 0.88,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Content, Design & Media Production",
+    "rationale": "Drafted builds multimodal generative models for residential architecture and spatial design, enabling instant home design. The product targets architectural design, squarely in the Real Estate, Architecture & Property segment."
+  },
+  {
+    "slug": "draftwise",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Legal, Compliance & Risk",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Draftwise is contract and negotiation AI built specifically for lawyers, streamlining drafting, review, and negotiation. This is the archetypal legal AI product fitting Legal, Compliance & Risk."
+  },
+  {
+    "slug": "dragoneye",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.82,
+    "adjacent": "Enabling AI > Data & Context > Synthetic & Multimodal Data",
+    "rationale": "Dragoneye helps developers build custom video detection models in under five minutes, providing a self-serve model-building API for video AI. The buyer is a developer and the product is infrastructure for building custom AI capabilities."
+  },
+  {
+    "slug": "dream3d",
+    "l1": "Vertical Intelligence",
+    "l2": "Media & Entertainment",
+    "l3": "Gaming & Sports Industry Tools",
+    "confidence": 0.60,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Dream3D builds generative models to simulate and emulate worlds, real and imagined, which aligns most closely with world-building for gaming and interactive entertainment. The confidence is lower given the vague description and possible platform/API positioning."
+  },
+  {
+    "slug": "dreamrp",
+    "l1": "Vertical Intelligence",
+    "l2": "Media & Entertainment",
+    "l3": "Media, Creator & Entertainment Operations",
+    "confidence": 0.80,
+    "adjacent": "Personal AI > Play & Experience > Games & Entertainment",
+    "rationale": "DreamRP builds tech and platforms for human creators and the entertainment industry, explicitly betting on people rather than pure technology to improve AI entertainment. The buyer is a professional creator or entertainment company."
+  },
+  {
+    "slug": "dreamworld",
+    "l1": "Personal AI",
+    "l2": "Play & Experience",
+    "l3": "Games & Entertainment",
+    "confidence": 0.85,
+    "adjacent": "Vertical Intelligence > Media & Entertainment > Gaming & Sports Industry Tools",
+    "rationale": "DreamWorld is a next-gen Minecraft with generative AI building — a consumer game platform for 3D user-generated content. The product is a consumer entertainment experience, not a tool for professional game studios."
+  },
+  {
+    "slug": "drillbit",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Construction & Field Operations",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Drillbit automates all office work for residential contractors using AI receptionists and scheduling tools, directly serving the construction industry's operational back-office needs."
+  },
+  {
+    "slug": "dropbase",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Dropbase is a prompt-based app builder that empowers developers to create custom back-office software faster. The buyer is a developer building internal tools, and the product is an AI-powered application-building environment."
+  },
+  {
+    "slug": "drymerge",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "DryMerge creates AI agents that constantly monitor emails, calendar, and calls to automatically update CRMs for sales teams. CRM enrichment and deal tracking are core sales operations workflows."
+  },
+  {
+    "slug": "duckie",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Customer Support & Success",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Duckie lets customer support teams build and deploy their own AI support agents in minutes. The buyer is a customer support team and the workflow is helpdesk automation."
+  },
+  {
+    "slug": "dynamo-ai",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "AI Security, Safety & Governance",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Dynamo AI provides end-to-end privacy, security, and compliance solutions to prepare organizations for emerging AI regulations. This is AI governance and compliance infrastructure for enterprise AI deployments."
+  },
+  {
+    "slug": "dyspatch",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Content, Design & Media Production",
+    "rationale": "Dyspatch is an AI-powered communications platform for building and managing transactional and marketing emails at scale, on brand and guaranteed to work. Email production is a core marketing function."
+  },
+  {
+    "slug": "earth-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Materials & Scientific Engineering",
+    "confidence": 0.68,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Energy, Climate & Utilities",
+    "rationale": "EARTH AI is a predictive explorer and driller for critical metal deposits, using AI to discover new mineral reserves critical to semiconductors and clean energy. Critical metal discovery sits at the intersection of materials science and natural resource extraction."
+  },
+  {
+    "slug": "easyplan",
+    "l1": "Personal AI",
+    "l2": "Manage Life",
+    "l3": "Personal Finance, Shopping & Home",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Easyplan is an AI-driven investment app for beginner investors in India, cross between Betterment and a robo-advisor. The buyer is an individual consumer managing personal finances."
+  },
+  {
+    "slug": "echo",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Echo is a founder-led sales co-pilot for B2B startups, helping founders know exactly what to say during sales calls to win business. This is real-time sales coaching and deal execution tooling."
+  },
+  {
+    "slug": "ecliptor",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.62,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Ecliptor's YC industry tags are AI, B2B, and Sales, and the tagline references AI and Embeddings. With no product description available, the sales-focused industry tag is the strongest signal for classification."
+  },
+  {
+    "slug": "ecsa",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Logistics, Supply Chain & Fleet",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "ECSA's AI Agent runs the entire international trade operation including customs processes with governments, making it a specialized logistics and trade compliance automation platform."
+  },
+  {
+    "slug": "ed1th",
+    "l1": "Personal AI",
+    "l2": "Assist & Discover",
+    "l3": "Personal Assistants & Search",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "ED1TH is a personal AI HUD in a pair of glasses that reads email, runs calendar, and handles daily tasks — a wearable general-purpose personal assistant for individual consumers."
+  },
+  {
+    "slug": "eden-2",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Clinical Care, Diagnostics & Documentation",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Eden develops AI to deliver accurate and timely medical imaging diagnostics for all of humanity. Medical imaging AI is the archetypal clinical diagnostics workflow."
+  },
+  {
+    "slug": "edexia",
+    "l1": "Vertical Intelligence",
+    "l2": "Education & Training",
+    "l3": "Institutional Learning & Teaching",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Edexia is an AI Teacher Assistant for grading essays that can be trained and controlled by the teacher. The buyer is a teacher/institution and the workflow is assessment within institutional learning."
+  },
+  {
+    "slug": "edgetrace",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Manufacturing, Quality & Maintenance",
+    "confidence": 0.60,
+    "adjacent": "Vertical Intelligence > Public Sector > Defense, Aerospace & Public Safety",
+    "rationale": "EdgeTrace unifies camera networks into a single intelligence platform for visual search and action. Camera network AI most commonly serves industrial facility monitoring and visual inspection, though physical security/public safety is a strong secondary application."
+  },
+  {
+    "slug": "educato",
+    "l1": "Vertical Intelligence",
+    "l2": "Education & Training",
+    "l3": "Institutional Learning & Teaching",
+    "confidence": 0.85,
+    "adjacent": "Personal AI > Learn & Advance > Learning, Tutoring & Career",
+    "rationale": "Educato builds worldwide exam-prep platforms using AI, targeting structured exam preparation markets. While students are end-users, the platform model is institutional and global, fitting Institutional Learning & Teaching."
+  },
+  {
+    "slug": "edviro",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Energy, Climate & Utilities",
+    "confidence": 0.82,
+    "adjacent": "Vertical Intelligence > Built World > Real Estate, Architecture & Property",
+    "rationale": "Edviro uses energy world models to help facilities managers at large buildings save on energy bills, fixing energy waste proactively. Energy optimization for buildings falls in Energy, Climate & Utilities."
+  },
+  {
+    "slug": "edwin",
+    "l1": "Personal AI",
+    "l2": "Learn & Advance",
+    "l3": "Learning, Tutoring & Career",
+    "confidence": 0.78,
+    "adjacent": "Vertical Intelligence > Education & Training > Institutional Learning & Teaching",
+    "rationale": "Edwin is a virtual English tutor combining adaptive learning and NLU for individual language learners. The consumer tutoring model targets individuals improving their English skills personally."
+  },
+  {
+    "slug": "efference",
+    "l1": "Embodied AI",
+    "l2": "Robotics Platforms",
+    "l3": "General Robotics & Enabling Hardware",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Efference's YC launch is titled 'Helping robots see like humans do,' with industries tagged as Robotics and Computer Vision. This is robot perception enabling technology — foundational hardware/software for robotic vision systems."
+  },
+  {
+    "slug": "effigov",
+    "l1": "Vertical Intelligence",
+    "l2": "Public Sector",
+    "l3": "Government & Public Administration",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "EffiGov is building an AI OS for local governments, starting with AI call operators that answer citizen inquiries. The buyer is a government agency and the product handles civic services."
+  },
+  {
+    "slug": "eggnog",
+    "l1": "Personal AI",
+    "l2": "Play & Experience",
+    "l3": "Games & Entertainment",
+    "confidence": 0.75,
+    "adjacent": "Personal AI > Create & Produce > Personal Creation & Productivity",
+    "rationale": "Eggnog builds AI video apps designed to bring joy to friends and lovers, with Taffy as their flagship app. The products are consumer entertainment experiences built for personal enjoyment."
+  },
+  {
+    "slug": "ego",
+    "l1": "Enabling AI",
+    "l2": "Models & Training",
+    "l3": "AI Research & Reasoning Systems",
+    "confidence": 0.72,
+    "adjacent": "Enabling AI > Models & Training > Foundation & Domain Models",
+    "rationale": "Ego is an AI applied research lab training a novel end-to-end model to make AI feel more human, starting with voice. The primary output is research advancing synthetic sapience — a model-level research and development product."
+  },
+  {
+    "slug": "egoist-machines",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Retrieval, Memory & Knowledge",
+    "confidence": 0.65,
+    "adjacent": "Personal AI > Assist & Discover > Personal Assistants & Search",
+    "rationale": "Egoist Machines builds AI Passport, a personal memory layer that enables any AI app to personalize based on user preferences. This is a cross-app memory and retrieval infrastructure layer, though its consumer-ownership model creates tension with Personal AI."
+  },
+  {
+    "slug": "eigenpal",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "General Workflow & Back Office",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Business Operations > Finance, Accounting & Procurement",
+    "rationale": "EigenPal automates document processing workflows (KYC docs, invoices, claims, shipping documents) for enterprises across multiple document types and functions. The cross-functional document automation scope fits General Workflow & Back Office."
+  },
+  {
+    "slug": "ekpa",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.75,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Ekpa builds autonomous research agents for trading, targeting capital markets investment workflows. Trading research automation places this in the investing segment of financial services."
+  },
+  {
+    "slug": "elayne",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Business Operations > Legal, Compliance & Risk",
+    "rationale": "Elayne builds the modern estate settlement platform, covering verified discovery through asset distribution in a $250B+ annual market. Estate settlement is a financial services workflow involving asset management and distribution."
+  },
+  {
+    "slug": "elessar",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Elessar boosts engineering productivity by integrating with existing development ecosystems to auto-generate documentation, answer codebase questions, and support code changes. This is AI-powered developer productivity tooling."
+  },
+  {
+    "slug": "elevate-2",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.70,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Elevate automates AI data integrations for PE-backed roll-ups, helping consolidated companies unify financial and operational data. The financial consolidation and reporting for roll-ups is fundamentally a finance and accounting workflow."
+  },
+  {
+    "slug": "elip-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.80,
+    "adjacent": "Vertical Intelligence > Financial Services & Insurance > Fraud, Identity & Financial Compliance",
+    "rationale": "Elip AI (formerly Tejas AI) provides AI-powered risk decisioning for BFSI (Banking, Financial Services, Insurance), as confirmed by its YC launch. Risk decisioning for credit and lending underwriting is a core banking workflow."
+  },
+  {
+    "slug": "ellipsis",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.75,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Ellipsis is a cloud platform for engineering teams to deploy fleets of coding agents that complete tasks autonomously. The buyer is an engineering team and the primary value is software development acceleration, though it operates at the agent orchestration layer."
+  },
+  {
+    "slug": "ello",
+    "l1": "Personal AI",
+    "l2": "Learn & Advance",
+    "l3": "Learning, Tutoring & Career",
+    "confidence": 0.78,
+    "adjacent": "Vertical Intelligence > Education & Training > Institutional Learning & Teaching",
+    "rationale": "Ello is building the world's first 1:1 AI teacher, indicating a highly personalized individual tutoring product. The 1:1 model targets individual learners rather than institutional deployment."
+  },
+  {
+    "slug": "eloquent-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.82,
+    "adjacent": "Vertical Intelligence > Financial Services & Insurance > Insurance Distribution & Operations",
+    "rationale": "Eloquent AI automates complex, regulated operations in financial services with no APIs or engineering required, positioning as 'The AI Operator for Financial Services.' The broad financial services operations focus is best captured by Banking, Lending, Payments & Investing."
+  },
+  {
+    "slug": "elyos-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Construction & Field Operations",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Revenue > Customer Support & Success",
+    "rationale": "Elyos AI provides fully autonomous AI customer service agents built specifically for trades and field services businesses (HVAC, plumbing, electrical contractors). The industry specificity to trades/field services places this in Construction & Field Operations."
+  },
+  {
+    "slug": "elyra",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Restaurants, Hospitality & Travel",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Elyra is an AI reservation system for restaurants that handles incoming phone calls to capture the 40% of calls currently missed. This is a restaurant-specific operations tool."
+  },
+  {
+    "slug": "elythea",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Clinical Care, Diagnostics & Documentation",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Elythea uses ML to predict and prevent pregnancy complications, enabling earlier intervention to reduce the 80%+ preventable maternal mortalities. This is clinical AI for predictive diagnostics in maternal healthcare."
+  },
+  {
+    "slug": "embedder",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.78,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Manufacturing, Quality & Maintenance",
+    "rationale": "Embedder is a hardware-aware AI agent for embedded software development that reads datasheets and schematics to write firmware. While specialized to embedded systems, the buyer is a software/hardware engineer and the workflow is code generation and development."
+  },
+  {
+    "slug": "ember",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Ember is rebuilding the back office of healthcare finance through AI-powered revenue cycle management (RCM), promising a 16% increase in net revenue. RCM is the definitive Administration, RCM & Patient Access workflow."
+  },
+  {
+    "slug": "embrace",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "DevOps, SRE & IT Operations",
+    "confidence": 0.75,
+    "adjacent": "Enabling AI > Deploy & Control > Evaluation, Observability & FinOps",
+    "rationale": "Embrace provides modern user-focused observability for mobile apps built on OpenTelemetry, helping engineering teams understand app performance in production. Mobile app observability straddles DevOps/SRE operations and AI observability infrastructure."
+  },
+  {
+    "slug": "emdash",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Software Engineering & IT > Coding, Build & Documentation",
+    "rationale": "Emdash is an open-source agentic development environment that enables engineering teams to develop software faster using AI agents. The agent-first IDE concept places this at the intersection of agent frameworks and developer tooling."
+  },
+  {
+    "slug": "emerge-tools",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Software Engineering & IT > DevOps, SRE & IT Operations",
+    "rationale": "Emerge Tools is a suite of developer tools designed to supercharge mobile apps and the teams that build them, covering performance and build optimization. Developer tooling for mobile teams fits Coding, Build & Documentation."
+  },
+  {
+    "slug": "emergent",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Software Engineering & IT > Coding, Build & Documentation",
+    "rationale": "Emergent builds autonomous coding agents that replace traditional software development by generating complete, monetizable apps from ideas. The positioning as an AI app builder/generator places it in the AI App Builders & APIs enabling layer."
+  },
+  {
+    "slug": "emobi",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Energy, Climate & Utilities",
+    "confidence": 0.80,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Automotive & Mobility Services",
+    "rationale": "Emobi provides unified legal, financial, and technical infrastructure for secure and automated EV charging, enabling seamless EV charging operations. EV charging infrastructure is an energy utilities workflow."
+  },
+  {
+    "slug": "empirical-health",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Clinical Care, Diagnostics & Documentation",
+    "confidence": 0.80,
+    "adjacent": "Personal AI > Health & Wellbeing > Personal Health, Fitness & Wellness",
+    "rationale": "Empirical Health is the first AI-native heart disease prevention platform, targeting the leading cause of death with early intervention. The clinical focus on cardiovascular risk identification places this in clinical diagnostics, though the consumer prevention angle creates some tension."
+  },
+  {
+    "slug": "enable-us",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.80,
+    "adjacent": "Horizontal Work > Revenue > Customer Support & Success",
+    "rationale": "Enable Us provides Digital Sales Rooms, an all-in-one workspace for B2B Sales, Marketing, and Customer-facing teams to collaborate on deals. Digital sales rooms are a core sales enablement and deal execution tool."
+  },
+  {
+    "slug": "encord",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Acquisition & Labeling",
+    "confidence": 0.88,
+    "adjacent": "Enabling AI > Data & Context > Data Pipelines & Transformation",
+    "rationale": "Encord is the data layer for physical AI, helping AI teams turn messy real-world data into AI-ready datasets through annotation and data management. Data labeling and preparation infrastructure for AI builders is the core of Data Acquisition & Labeling."
+  }
+]

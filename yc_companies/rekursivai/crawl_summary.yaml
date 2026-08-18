@@ -1,0 +1,48 @@
+slug: rekursivai
+name: rekursiv.ai
+website: https://rekursiv.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 3
+skipped: null
+error: null
+pages:
+  - url: https://rekursiv.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 2
+  - url: https://rekursiv.ai/blog/
+    route: /blog/
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://rekursiv.ai/join/
+    route: /join/
+    file: join.md
+    status: success
+    images_saved: 0
+  - url: https://rekursiv.ai/blog/an-ai-team-invented-an-algorithm-i-wouldnt-have/
+    route: /blog/an-ai-team-invented-an-algorithm-i-wouldnt-have/
+    file: blog/an-ai-team-invented-an-algorithm-i-wouldnt-have.md
+    status: success
+    images_saved: 1
+  - url: https://rekursiv.ai/blog/pushing-limits-arc-agi/
+    route: /blog/pushing-limits-arc-agi/
+    file: blog/pushing-limits-arc-agi.md
+    status: success
+    images_saved: 0
+  - url: https://rekursiv.ai/blog/100-percent-accuracy-on-sudoku/
+    route: /blog/100-percent-accuracy-on-sudoku/
+    file: blog/100-percent-accuracy-on-sudoku.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://rekursiv.ai/assets/rekursiv-site-2/img/510724b169a62d80.jpg
+    file: 01_510724b169a62d80.jpg
+  - url: https://rekursiv.ai/assets/rekursiv-site-2/img/77e0552713e6a692.jpg
+    file: 02_77e0552713e6a692.jpg
+  - url: https://rekursiv.ai/assets/rekursiv-site-2/img/b2d93f3a07806049.png
+    file: 03_b2d93f3a07806049.png

@@ -1,0 +1,70 @@
+slug: mono-2
+name: Mono
+website: https://mono.la
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 7
+pages_failed: 0
+images_downloaded: 8
+error: null
+pages:
+  - url: https://mono.la
+    route: /
+    file: index.md
+    status: success
+    images: 8
+  - url: https://www.mono.la/productos/payins/
+    route: /productos/payins/
+    file: productos/payins.md
+    status: success
+    images: 0
+  - url: https://www.mono.la/productos/payouts/
+    route: /productos/payouts/
+    file: productos/payouts.md
+    status: success
+    images: 0
+  - url: https://www.mono.la/productos/pagar-con-bre-b/
+    route: /productos/pagar-con-bre-b/
+    file: productos/pagar-con-bre-b.md
+    status: success
+    images: 0
+  - url: https://www.mono.la/productos/billetera-digital/
+    route: /productos/billetera-digital/
+    file: productos/billetera-digital.md
+    status: success
+    images: 0
+  - url: https://www.mono.la/productos/tarjetas/
+    route: /productos/tarjetas/
+    file: productos/tarjetas.md
+    status: success
+    images: 0
+  - url: https://www.mono.la/
+    route: /
+    file: index.md
+    status: success
+    images: 0
+images:
+  - url: https://www.mono.la/assets/logos/wingo.png
+    file: 01_wingo.png
+    alt: Wingo
+  - url: https://www.mono.la/assets/logos/dropi.png
+    file: 02_dropi.png
+    alt: Dropi
+  - url: https://www.mono.la/assets/logos/petromil.png
+    file: 03_petromil.png
+    alt: Petromil
+  - url: https://www.mono.la/assets/logos/guama.png
+    file: 04_guama.png
+    alt: Guama
+  - url: https://www.mono.la/assets/logos/d24.png
+    file: 05_d24.png
+    alt: D24
+  - url: https://www.mono.la/assets/logo-mono-white.svg
+    file: 06_logo-mono-white.svg
+    alt: Mono
+  - url: https://www.mono.la/assets/logos/dropi.png
+    file: 07_dropi.png
+    alt: Dropi
+  - url: https://www.mono.la/assets/logos/petromil.png
+    file: 08_petromil.png
+    alt: Petromil

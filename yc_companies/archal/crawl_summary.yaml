@@ -1,0 +1,42 @@
+slug: archal
+name: Archal
+website: https://www.archal.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.archal.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://archal.ai/product
+    route: /product
+    file: product.md
+    status: success
+    images_saved: 0
+  - url: https://docs.archal.ai/services/customerio
+    route: /services/customerio
+    file: services/customerio.md
+    status: success
+    images_saved: 0
+  - url: https://docs.archal.ai/environments/customerio#content-area
+    route: /environments/customerio
+    file: environments/customerio.md
+    status: success
+    images_saved: 0
+  - url: https://docs.archal.ai/sandboxes/overview
+    route: /sandboxes/overview
+    file: sandboxes/overview.md
+    status: success
+    images_saved: 0
+  - url: https://docs.archal.ai/environments/overview
+    route: /environments/overview
+    file: environments/overview.md
+    status: success
+    images_saved: 0
+images: []

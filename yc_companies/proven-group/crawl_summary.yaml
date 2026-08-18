@@ -1,0 +1,66 @@
+slug: proven-group
+name: Proven Group
+website: https://www.provenskincare.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.provenskincare.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.provenskincare.com/collections/all-skincare-products/
+    route: /collections/all-skincare-products/
+    file: collections/all-skincare-products.md
+    status: success
+    images_saved: 0
+  - url: https://www.provenskincare.com/products/pillow-case/
+    route: /products/pillow-case/
+    file: products/pillow-case.md
+    status: success
+    images_saved: 0
+  - url: https://www.provenskincare.com/why-proven/
+    route: /why-proven/
+    file: why-proven.md
+    status: success
+    images_saved: 0
+  - url: https://www.provenskincare.com/faqs/
+    route: /faqs/
+    file: faqs.md
+    status: success
+    images_saved: 0
+  - url: https://www.provenskincare.com/products/vitamin-c-radiance-serum/
+    route: /products/vitamin-c-radiance-serum/
+    file: products/vitamin-c-radiance-serum.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://cdn.sanity.io/images/3aeha8hg/production/7694e56791c8e841b9d9364d4a67e8619528f0c4-1308x2259.jpg?w=960&fm=webp&q=80
+    file: 01_7694e56791c8e841b9d9364d4a67e8619528.jpg
+  - url: >-
+      https://cdn.sanity.io/images/3aeha8hg/production/a15ee06202f577e9b5a047a43a2569d78ee07571-1100x1468.png?w=800&fm=webp&q=80
+    file: 02_a15ee06202f577e9b5a047a43a2569d78ee0.png
+  - url: >-
+      https://cdn.sanity.io/images/3aeha8hg/production/cb35d40ac2abcb88733b45114d100c9e741586f3-1101x828.jpg?w=600&fm=webp&q=80
+    file: 03_cb35d40ac2abcb88733b45114d100c9e7415.jpg
+  - url: >-
+      https://cdn.sanity.io/images/3aeha8hg/production/a26746f7a933b2612aa4e59c596c1592cdce4b0f-1101x828.jpg?w=600&fm=webp&q=80
+    file: 04_a26746f7a933b2612aa4e59c596c1592cdce.jpg
+  - url: >-
+      https://cdn.sanity.io/images/3aeha8hg/production/84b2457cba2b86cfb7ac34e9717cc6b7f5dec3b6-1101x828.jpg?w=600&fm=webp&q=80
+    file: 05_84b2457cba2b86cfb7ac34e9717cc6b7f5de.jpg
+  - url: >-
+      https://cdn.sanity.io/images/3aeha8hg/production/c1ae4aa21b6ac62b960a841c973f454b0819feec-1137x636.jpg?w=700&fm=webp&q=80
+    file: 06_c1ae4aa21b6ac62b960a841c973f454b0819.jpg
+  - url: >-
+      https://cdn.sanity.io/images/3aeha8hg/production/9d0c7dbe5663fe5049bbf2a138e20cb586ae49d4-1137x636.jpg?w=700&fm=webp&q=80
+    file: 07_9d0c7dbe5663fe5049bbf2a138e20cb586ae.jpg
+  - url: >-
+      https://cdn.sanity.io/images/3aeha8hg/production/62452c25429d8e26048d6db7c9369b15db205d8e-1137x636.jpg?w=700&fm=webp&q=80
+    file: 08_62452c25429d8e26048d6db7c9369b15db20.jpg

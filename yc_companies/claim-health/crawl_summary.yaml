@@ -1,0 +1,62 @@
+slug: claim-health
+name: Claim Health
+website: https://www.claimhealth.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.claimhealth.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.claimhealth.com/about-us
+    route: /about-us
+    file: about-us.md
+    status: success
+    images_saved: 0
+  - url: https://www.claimhealth.com/case-studies
+    route: /case-studies
+    file: case-studies.md
+    status: success
+    images_saved: 0
+  - url: https://claimhealth.com/#platform-intelligence
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.claimhealth.com/blog/announcing-our-4-4m-seed-round
+    route: /blog/announcing-our-4-4m-seed-round
+    file: blog/announcing-our-4-4m-seed-round.md
+    status: success
+    images_saved: 0
+  - url: https://www.claimhealth.com/blog-articles
+    route: /blog-articles
+    file: blog-articles.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/690ace383804325bb9316fd9/690cd0309acedb57f806da34_lightbeam-base.png
+    file: 01_690cd0309acedb57f806da34_lightbeam-b.png
+  - url: >-
+      https://cdn.prod.website-files.com/690ace383804325bb9316fd9/690d14fd3a1da807eb3f912f_2738b5cb6b3cf6b42dabb0ef6ef4ba32_checklist-spotlight%20%281%29.png
+    file: 02_690d14fd3a1da807eb3f912f_2738b5cb6b3.png
+  - url: >-
+      https://cdn.prod.website-files.com/690ace383804325bb9316fd9/6922295cf109d737418470fa_c1d2d20df49c332de2492ca15ebd2922_sticky-1%20%281%29.png
+    file: 03_6922295cf109d737418470fa_c1d2d20df49.png
+  - url: >-
+      https://cdn.prod.website-files.com/690ace383804325bb9316fd9/690ccb9030face327a95e448_0f5575c8d274b112318f2c6cd517dcc2_hero-spotlight-1%20%281%29.png
+    file: 04_690ccb9030face327a95e448_0f5575c8d27.png
+  - url: >-
+      https://cdn.prod.website-files.com/690ace383804325bb9316fd9/690ccb9088c52c0526200ac0_ea997c07cfadfc7494df8ac7cf911d51_hero-spotlight-2%20%281%29.png
+    file: 05_690ccb9088c52c0526200ac0_ea997c07cfa.png
+  - url: https://cdn.prod.website-files.com/690ace383804325bb9316fd9/695e78b461852044aacd7385_nav-logo.svg
+    file: 06_695e78b461852044aacd7385_nav-logo.svg
+  - url: https://cdn.prod.website-files.com/690ace383804325bb9316fd9/695e78b461852044aacd7385_nav-logo.svg
+    file: 07_695e78b461852044aacd7385_nav-logo.svg
+  - url: https://cdn.prod.website-files.com/690ace383804325bb9316fd9/6940557a3cb8377f5ff95b38_full-logo-dark.png
+    file: 08_6940557a3cb8377f5ff95b38_full-logo-d.png

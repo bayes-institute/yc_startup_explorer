@@ -1,0 +1,160 @@
+{
+  "industry": "Commerce & Marketplaces",
+  "slug": "commerce_and_marketplaces",
+  "company_count": 339,
+  "depth": "L1/L2",
+  "primary_axis": "Structural role in the commerce value chain — whether a company IS the marketplace platform connecting buyers and sellers (liquidity moat), ENABLES merchants to transact (tools/SaaS/infrastructure moat), IS itself the merchant brand selling its own products (DTC/brand moat), or IS a delivery-first platform owning last-mile fulfillment to consumers (logistics/density moat).",
+  "candidate_axes": [
+    {
+      "axis": "Buyer Type (B2C vs B2B)",
+      "structure": "Two major clusters — consumer-facing and business-facing — each with sub-segments by vertical and product type",
+      "why_works": "Captures real operational differences: CAC, sales cycles, average order values, payment terms, and regulatory exposure differ substantially between serving consumers and serving businesses",
+      "why_fails": "Misses the structural diversity within each buyer type. A DoorDash (B2C delivery) and a Gainful (B2C DTC brand) share a buyer segment but compete in entirely different arenas with different moats, capital models, and competitive sets"
+    },
+    {
+      "axis": "Transaction Type (Physical Goods vs Digital vs Service vs Space)",
+      "structure": "Four branches based on what is exchanged: physical products, digital assets/content, professional services, access to physical spaces",
+      "why_works": "Captures what is being transacted, which determines fulfillment complexity, regulatory burden, and quality-assurance mechanisms",
+      "why_fails": "Cuts across the marketplace vs infrastructure divide — Faire (B2B physical goods marketplace) and ShipBob (physical goods logistics infrastructure) share a branch despite having completely different competitive dynamics, buyer relationships, and moats"
+    },
+    {
+      "axis": "Role in Commerce Value Chain (chosen)",
+      "structure": "Marketplace platforms → Commerce enablement infrastructure → DTC brands/retail → On-demand delivery commerce",
+      "why_works": "Best reveals competitive moats, unit economics, capital requirements, and substitutability. Faire and Tajir are real competitors; Faire and Shogun are not. DoorDash and Instacart compete; DoorDash and ShipBob do not. This axis makes those competitive boundaries visible",
+      "why_fails": "Some companies span roles: Cratejoy is both subscription marketplace and SaaS infrastructure; Faire has both marketplace and embedded-finance components; Shef operates both a marketplace and delivery logistics. A best-home rule is required for edge cases"
+    },
+    {
+      "axis": "Geographic Market Maturity (Developed vs Emerging Markets)",
+      "structure": "US/EU developed markets versus LatAm/Africa/South Asia/SE Asia emerging markets, each with distinct infrastructure, regulatory, and payment contexts",
+      "why_works": "Emerging market players face genuinely different challenges: informal distribution channels, underbanked merchants, cash-dominant payments, trust deficits, and logistics gaps that create very different product requirements",
+      "why_fails": "A horizontal cut that doesn't reveal competitive dynamics — Faire (US) and Tajir (Pakistan) are both B2B wholesale marketplaces with comparable structural strategies, while Faire (US) and Coinbase (US) share geography but are unrelated competitors"
+    },
+    {
+      "axis": "Commerce Stage (Discovery → Purchase → Fulfillment → Retention)",
+      "structure": "Linear pipeline organizing companies by which stage of the buyer journey they optimize",
+      "why_works": "Useful for understanding where in the funnel a company creates value and for mapping partner ecosystems; works well for investors building thesis maps around specific bottlenecks",
+      "why_fails": "Most companies span multiple stages — Shopify covers all four — and the axis collapses the structural distinction between a marketplace (owns the transaction venue) and an infrastructure provider (enables someone else's transaction); fundamentally misrepresents competitive boundaries"
+    }
+  ],
+  "taxonomy": [
+    {
+      "l1": "Multi-Sided Marketplace Platforms",
+      "definition": "Two-sided or multi-sided platforms that match independent buyers and sellers, typically without owning the traded inventory or providing the service themselves. The primary moat is liquidity — density of supply and demand within a category or geography. Revenue model is typically a take rate on gross merchandise value or a SaaS subscription layered on top of matching.",
+      "boundary_in": "Platforms where third-party supply meets third-party demand: Airbnb (hosts + guests), Faire (brands + retailers), GOAT (sellers + buyers), Instawork (businesses + hourly workers), OpenSea (NFT creators + collectors)",
+      "boundary_out": "ShipBob (logistics infrastructure, not matching), DoorDash (owns the delivery brand and fleet rather than matching independent couriers to consumers in a transparent marketplace), Burrow (owns inventory and brand), Shogun (builds tools for merchants, never touches transactions between third parties)",
+      "children": [
+        {
+          "l2": "Consumer Goods, Resale & Collectibles Marketplaces",
+          "definition": "C2C, P2P, or curated B2C platforms enabling consumers to discover, buy, and sell new or secondhand physical goods, collectibles, digital assets, and specialty products. Authenticity verification, trust mechanisms, and curation are the primary differentiation levers. Includes livestream commerce platforms where the live format is the marketplace discovery layer.",
+          "examples": ["GOAT Group", "Curtsy", "Flip", "Queenly", "Jamble", "AptDeco", "Whatnot", "Courtyard.io", "Pure", "Misprint", "Miniswap", "Covetly", "Mage", "Nasdisc", "Lollipuff", "Fat Llama", "Dressd", "Style Lend", "Move Loot", "GiveAway", "Lovd", "Cardpool", "Fobo", "Greentoe", "Goldbelly", "Foodoro", "Underground Cellar", "Backpack", "OpenSea", "Creative Market", "Layer By Layer", "UpLabs", "Chirply", "Instapainting", "Popcuts", "Audm", "Buttercoin", "Meesho", "Super", "Gobillion", "Markaz Technologies", "Vendah", "Tendo", "Shoptiques", "WANTD", "Whatnot", "Aisle50"]
+        },
+        {
+          "l2": "B2B Wholesale & Trade Marketplaces",
+          "definition": "Platforms connecting manufacturers, distributors, or brands to business buyers such as independent retailers, restaurants, pharmacies, hospitals, or other commercial operators. Primary value is price transparency, supplier discovery, and reducing procurement friction for small and mid-size businesses. Often layered with trade credit, logistics, or data analytics as defensible expansions.",
+          "examples": ["Faire", "Airgoods", "Attain", "Borong", "CrediBook", "Gonddo", "Miggos", "Peeba", "Proglix", "Remedial Health", "Tajir", "WaystoCap", "Vetcove", "Quartzy", "Asseta", "Machine26", "Garage", "Fabricly", "Bulletin", "Chari", "farmtheory", "MarcoPolo", "Infiuss Health", "Nabis", "Haywheel", "Shadeform", "boitas.com", "PartnerHQ"]
+        },
+        {
+          "l2": "Services, Experiences & Expert Marketplaces",
+          "definition": "Platforms matching consumers or businesses with service providers, skilled professionals, or experiential offerings — from home services and beauty to tutoring, event experiences, photography, and expert mentorship. Trust, vetting, and scheduling are core product features; the service provider is the supply side of the platform.",
+          "examples": ["Homejoy", "Exec", "Lawn Love", "Snappr", "Soomgo", "StyleBee", "CarDash", "Mecho Autotech", "Instawork", "HOKALI", "CocuSocial", "Let's Do This", "Vayable", "yhangry", "Mentorcam", "Foreword", "Tutorspree", "Videopixie", "Shoobs", "Bus.com", "WayUp", "Ladder", "Yardbook", "Shef", "Ever Loved", "Tastemaker", "StyleUp", "Halolife", "BackerKit", "Experiment", "Tilt", "Pools", "Curious Fictions", "PartnerStack", "Substack"]
+        },
+        {
+          "l2": "Real Estate, Space & Mobility Marketplaces",
+          "definition": "Platforms transacting access to physical spaces, accommodations, commercial properties, workspaces, or vehicle usage. Supply side is property owners, landlords, fleet operators, or drivers; demand side is travelers, tenants, businesses, or commuters. Regulatory complexity (zoning, licensing, insurance) and geographic density are the defining constraints.",
+          "examples": ["Airbnb", "PadMapper", "RentHop", "Kopa", "Houm", "Commery", "Deskimo", "TeamOut", "Venuetastic", "RealCrowd", "Open Listings", "Ancana", "Mudafy", "Drivezy", "WheelStreet", "Kovi", "FlightCar", "Ridejoy", "Rome", "Roomstorm", "Monthli", "Statiq", "Avo"]
+        }
+      ]
+    },
+    {
+      "l1": "Commerce Enablement Infrastructure",
+      "definition": "Software, SaaS platforms, APIs, and operational tools that help merchants, brands, and e-commerce operators build, run, and grow their businesses. These companies never own inventory or transact directly with end consumers on behalf of third parties; they sell capability to the merchants who do. Moats are built through platform lock-in, data network effects, or integration depth.",
+      "boundary_in": "Shogun (storefront builder for merchants), ShipBob (fulfillment infrastructure for DTC brands), Postscript (SMS marketing for e-commerce merchants), Zinc (commerce API), Synder (e-commerce accounting), Aleph Solutions (marketplace management software for brands)",
+      "boundary_out": "Faire (IS the marketplace, not just tooling for it), DoorDash (IS the delivery service, not infrastructure that enables other delivery services), Burrow (IS the brand and merchant, not a tool for other merchants)",
+      "children": [
+        {
+          "l2": "Storefront, Checkout & Commerce Experience Tools",
+          "definition": "Products that help merchants build and optimize the front-end commerce experience: website and mobile storefronts, page builders, checkout flows, catalog management, AR/VR try-on, voice search, and composable commerce APIs. Shopify ecosystem adjacency is the canonical competitive context.",
+          "examples": ["Alokai", "Shogun", "Cartpanda", "Cococart", "Bikry", "Preki", "Cuanto", "Namaste Business", "Nextstore", "Strikingly", "Arrow", "Encarte/Canopy", "Two Tap", "Moltin", "Ekho", "Tough Commerce", "AgendaPro", "Easol", "Beetailer", "Customily", "Avametric", "Drapr", "Depict", "Mindori", "Viddy"]
+        },
+        {
+          "l2": "Marketing, Engagement & Customer Retention",
+          "definition": "Tools that help merchants attract, convert, and retain customers: SMS and email marketing, subscription management, referral and loyalty programs, personalization engines, social commerce integrations, gamification, and post-purchase engagement. Revenue per customer and repeat purchase rates are the primary KPIs.",
+          "examples": ["Postscript", "Talkable", "Awtomic", "Skio", "Cratejoy", "Dealyze", "flexEngage", "Suggestr", "Shopular", "Bizzy", "Custora", "Zaymo", "Signals", "Hiptype", "Cartcam", "Boostable", "PlayAbly", "GoSats", "SureBright", "Inporia", "Looklive"]
+        },
+        {
+          "l2": "Fulfillment, Logistics & Store Operations",
+          "definition": "Infrastructure for executing the physical or operational side of commerce: order management, third-party fulfillment, last-mile logistics aggregation, inventory optimization, returns management, point-of-sale systems, and retail operating software. The primary buyers are merchants and retailers who need to move goods reliably and cost-effectively.",
+          "examples": ["ShipBob", "Estoca", "SkydropX", "Shipper", "Blink", "BufferBox", "Lumi", "Sendbox", "REVER", "autone", "Vori", "FlexWash", "CraftOS", "Margin", "OpenWrench", "Firsthand", "Inokyo", "Selfycart", "Branch8", "Omnidock", "Vendoo", "Zentail", "Aleph Solutions", "Auctomatic"]
+        },
+        {
+          "l2": "Payments, Financing & Merchant Analytics",
+          "definition": "Financial infrastructure and data tools for commerce operators: embedded payments APIs, merchant banking, revenue-based financing for inventory or marketing, supply chain finance, working capital advances, e-commerce accounting, and multi-channel analytics. The moat is integration depth with commerce platforms and proprietary underwriting data.",
+          "examples": ["Ruby Card", "Synder", "Balanced", "Creizer", "Float", "Flowbo", "Apurata", "Zinc", "Suger", "Moonshot Brands", "PartnerStack", "Zidisha", "Sitenna"]
+        }
+      ]
+    },
+    {
+      "l1": "Direct-to-Consumer Brands & Vertical Retail",
+      "definition": "Companies that design, produce, or source their own products and sell them directly to end consumers, typically owning the brand, controlling the inventory, and managing the full customer relationship. Moats are built on brand equity, product differentiation, proprietary manufacturing, and owned customer data. Unlike marketplaces, these companies ARE the merchant — they compete with other brands, not with the platforms they sell on.",
+      "boundary_in": "Burrow (owns the sofa brand and inventory), Gainful (formulates and sells personalized protein), The Flex Company (manufactures and sells menstrual discs), FLOWER CO. (licensed cannabis retailer), Leon & George (plants DTC retailer)",
+      "boundary_out": "Faire (connects brands to retailers — it is the platform, not the brand), Instacart (does not own the groceries), Meesho (enables resellers — does not own inventory), ShipBob (enables brands' logistics, does not sell products directly to consumers)",
+      "children": [
+        {
+          "l2": "Lifestyle, Fashion & Home Brands",
+          "definition": "DTC companies selling physical lifestyle products — apparel, footwear, accessories, furniture, home goods, and personal care — directly to consumers, bypassing wholesale retail. Competitive differentiation relies on brand identity, design quality, and customer experience.",
+          "examples": ["Burrow", "Adla", "And Comfort", "Hype and Vice", "Markhor", "VIDA & Co.", "Binks", "Leon & George", "Gemnote", "Level Frames", "SockSoho", "The Essential", "Teespring"]
+        },
+        {
+          "l2": "Food, Beverage & Wellness Brands",
+          "definition": "DTC brands and subscription services in consumables: personalized nutrition, specialty beverages, organic food, meal kits, supplements, and wellness products delivered directly to consumers. Subscription models and repeat purchase cycles are the dominant commercial structure.",
+          "examples": ["Gobble", "Gainful", "The Flex Company", "Flaviar", "Craft Coffee", "Bottomless", "Locale", "Taali Inc.", "Swadesi Way", "Mylk Guys", "Labdoor", "Alltruists", "Gainful"]
+        },
+        {
+          "l2": "Specialty Vertical Retail",
+          "definition": "Online retailers that act as curated destination stores for a specific consumer vertical — cannabis, pet care, beauty, sporting goods, circular electronics, or regulated consumables — rather than selling a proprietary brand. The differentiation is curation, vertical expertise, and often regulatory compliance within a niche category.",
+          "examples": ["FLOWER CO.", "BoardCave", "Soteri Skin", "Laika", "FitHub", "Chaldal", "FastFarma", "Circular", "Upgraded", "Lumoid", "Nabis", "AnyList", "Camlist", "Perfekto", "Storyworth"]
+        }
+      ]
+    },
+    {
+      "l1": "On-Demand Delivery Commerce",
+      "definition": "Consumer-facing platforms that own the end-to-end commerce experience — brand, ordering interface, and last-mile fulfillment — for speed-sensitive delivery, typically same-day or sub-hour. The competitive moat is logistics network density and geographic coverage rather than marketplace liquidity or brand equity. These platforms are distinct from pure marketplaces because the speed of fulfillment, not the matching mechanism, is the primary value proposition.",
+      "boundary_in": "DoorDash (owns the delivery brand, app, and Dasher network), Instacart (grocery delivery platform), Chaldal (owns grocery assortment and delivery fleet in Bangladesh), Orchata (q-commerce LatAm with owned dark stores)",
+      "boundary_out": "ShipBob (B2B fulfillment infrastructure for merchants, not consumer-facing delivery), Faire (marketplace matching — delivery is handled by the brand, not Faire), Snappr (on-demand photography matching — the booking is the value, not sub-hour dispatch)",
+      "children": [
+        {
+          "l2": "Food & Restaurant Delivery",
+          "definition": "Platforms aggregating restaurant supply and delivering prepared food to consumers on-demand, typically within 30-60 minutes. Also includes order-ahead and table-side ordering platforms that digitize the restaurant-consumer transaction. Competitive dynamics center on restaurant network breadth, delivery fleet efficiency, and consumer app engagement.",
+          "examples": ["DoorDash", "Heyfood", "Snackpass", "OrderAhead", "Taste", "Explorex", "Orderli", "Tablevibe", "Todos Comemos", "Gobble"]
+        },
+        {
+          "l2": "Grocery, Q-Commerce & Daily Essentials",
+          "definition": "Platforms delivering groceries, pharmacy, and everyday essentials to consumers' doors, typically within 20 minutes to next-day. Business models range from dark-store-based q-commerce (sub-hour) to scheduled subscription delivery. Geographic density, assortment depth, and shrink management are the key operational levers.",
+          "examples": ["Instacart", "Chaldal", "Orchata", "Trela", "Membo", "Supr Daily", "Perfekto", "In Stock", "FastFarma", "Bakool", "FitHub", "Mylk Guys"]
+        },
+        {
+          "l2": "On-Demand Local Service Dispatch",
+          "definition": "Platforms that dispatch vetted service professionals to a consumer's home or location on-demand or same-day: cleaning, lawn care, auto service, beauty services, and vehicle maintenance. The platform manages quality, pricing, and logistics of dispatch; competitive moat is professional supply density and standardized service quality in local markets.",
+          "examples": ["Homejoy", "Exec", "Lawn Love", "CarDash", "StyleBee", "Mecho Autotech", "FlightCar"]
+        }
+      ]
+    }
+  ],
+  "crowded_areas": [
+    "B2B Wholesale & Trade Marketplaces > Emerging Market Digitization: Borong, Peeba, CrediBook, Gonddo, Miggos, Chari, Tajir, Remedial Health, WaystoCap all digitize informal retail distribution in LatAm, Africa, and SE Asia with nearly identical go-to-market playbooks",
+    "Commerce Enablement > Storefront & Checkout for SMBs in Emerging Markets: Cococart, Bikry, Preki, Cuanto, Namaste Business, Take App, Yezza, Vendy all build 'Shopify for WhatsApp/mobile-first' in overlapping geographies",
+    "Consumer Goods Marketplaces > Secondhand Fashion & Resale: Curtsy, Queenly, Jamble, Lollipuff, Style Lend, Dressd, The Mercer Club compete in peer-to-peer fashion resale and rental with limited differentiation",
+    "Consumer Goods Marketplaces > Collectibles & Specialty Resale: GOAT Group, Flip, Covetly, Courtyard.io, Pure, Misprint, Miniswap, Mage all build authenticated collectibles marketplaces in adjacent niches (sneakers, trading cards, Warhammer, coins)",
+    "On-Demand Delivery > Food Delivery in Emerging Markets: DoorDash, Heyfood (Africa), Orchata (LATAM), Trela (Brazil), Supr Daily (India) represent parallel bets on food delivery market development in non-US geographies",
+    "Commerce Enablement > Marketing & Retention Tools for Shopify Merchants: Postscript, Skio, Awtomic, Talkable, Cratejoy, Suggestr, Signals, Zaymo all build on top of the Shopify ecosystem with overlapping SMS, subscription, and personalization features"
+  ],
+  "white_spaces": [
+    "Enterprise & Mid-Market Procurement Automation: No meaningful YC presence in digitizing corporate procurement beyond the SMB B2B wholesale tier; Coupa, Ariba, and Jaggaer dominate a massive underserved market",
+    "Regulated Professional Services Marketplaces: Legal services, accounting, and financial advisory matchmaking (beyond basic referral plays) represent a high-trust, high-value marketplace category with minimal portfolio representation",
+    "Circular Economy Infrastructure: Beyond individual resale marketplaces, no companies building the refurbishment, grading, recommerce, or extended-producer-responsibility infrastructure that underpins a mature secondhand economy",
+    "Agricultural & Food Supply Chain Marketplaces: Only farmtheory (ugly produce India) represents farm-to-business matching; the global fresh produce supply chain ($1T+) is nearly absent from the portfolio",
+    "Industrial & Manufacturing Input Marketplaces: Proglix (steel, Indonesia) and Asseta (industrial equipment, US) are isolated; the vast majority of industrial commodity procurement (chemicals, metals, plastics, energy) remains unaddressed",
+    "B2B Cross-Border Trade Finance & Compliance: Only WaystoCap touches African cross-border trade; no portfolio company systematically addresses import/export compliance, letter-of-credit automation, or customs digitization at scale"
+  ],
+  "market_synthesis": "The YC Commerce & Marketplaces portfolio reveals a market bifurcated between platform-building (marketplaces and infrastructure) and merchant-building (DTC brands and delivery services), with the heaviest portfolio concentration in three zones: B2B wholesale digitization in emerging markets (where informal trade is being formalized), e-commerce infrastructure for SMBs seeking Shopify-equivalent tools with local payment and logistics integrations, and authenticated specialty consumer marketplaces (collectibles, secondhand fashion, artisan food) that solve high-trust transactions. The portfolio reflects two distinct investment waves — early bets on marketplace liquidity plays in Western markets (Airbnb, DoorDash, Instacart, GOAT) followed by an expansive wave of geographically distributed emerging-market clones and Shopify-enablement tools, with the latter wave producing conspicuous crowding and limited differentiation within individual sub-segments. The most significant white spaces are upstream of the consumer: enterprise procurement automation, regulated professional service marketplaces, circular economy infrastructure, and the agricultural and industrial supply chains that underpin physical commerce at scale — categories where the trust, compliance, and workflow complexity have historically deterred venture-backed startups but represent the next frontier as foundational commerce infrastructure matures."
+}

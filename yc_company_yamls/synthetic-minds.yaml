@@ -1,0 +1,53 @@
+slug: synthetic-minds
+name: Warpdrive by Synthetic Minds
+url: https://www.ycombinator.com/companies/synthetic-minds
+tagline: From screen recordings to desktop automations using program synthesis
+description: What if you could turn your screen recording into an unattended automation, or on-screen guides for your coworkers? That is exactly what we allow you to do. We take the recording, run a compiler to analyze it, synthesize a program from that analysis, and create an automation or guide within seconds.
+batch: S18
+batch_name: Summer 2018
+status: Inactive
+year_founded: 2018
+team_size: 7
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Hard Tech
+  - Robotic Process Automation
+market_industries:
+  primary: Manufacturing
+  secondary: null
+  segment:
+    l1: Consumer & Peripheral Hardware
+    l2: Miscellaneous & Unrelated
+    confidence: 0.8
+    rationale: Screen recording to desktop automation tool using program synthesis. Software-only automation tool, unrelated to manufacturing.
+tags: null
+links:
+  website: http://warpdrive.co
+  linkedin: null
+  twitter: https://twitter.com/_syntheticminds
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/synthetic-minds
+  github: null
+founders:
+  - name: Saurabh Srivastava
+    role: Founder
+    bio: |-
+      Work on building code capabilities for Nemotron at NVIDIA. Primarily focus is on pre-training, evals and data; some post-training.
+
+      Previously:
+      * Head of Code Research @ Essential AI (Ashish Vaswani's co)
+      * YC W15 and S18: Code synthesis applied to bio and desktop automations respectively.
+      * PhD / Postdoc: Code synthesis using theorem provers.
+    twitter: https://x.com/_saurabh
+    linkedin: https://www.linkedin.com/in/saurabh-sriv/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/372a965319497524c71bec098dca39064071239f.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 1873
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/a8bc972f9200404d5b7bdf30cf4fd37ff60f4653.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

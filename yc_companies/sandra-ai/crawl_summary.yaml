@@ -1,0 +1,44 @@
+slug: sandra-ai
+name: Sandra AI
+website: https://www.sandra-ai.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 1
+skipped: null
+error: null
+pages:
+  - url: https://www.sandra-ai.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.sandra-ai.com/products/call-management
+    route: /products/call-management
+    file: products/call-management.md
+    status: success
+    images_saved: 0
+  - url: https://www.sandra-ai.com/products/conversational-sms
+    route: /products/conversational-sms
+    file: products/conversational-sms.md
+    status: success
+    images_saved: 0
+  - url: https://www.sandra-ai.com/products/ai-chatbot
+    route: /products/ai-chatbot
+    file: products/ai-chatbot.md
+    status: success
+    images_saved: 0
+  - url: https://www.sandra-ai.com/company
+    route: /company
+    file: company.md
+    status: success
+    images_saved: 1
+  - url: https://www.sandra-ai.com/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.sandra-ai.com/assets/images/our_cofounders.png
+    file: 01_our_cofounders.png

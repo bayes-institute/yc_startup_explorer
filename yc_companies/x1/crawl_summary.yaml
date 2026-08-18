@@ -1,0 +1,44 @@
+slug: x1
+name: x1
+website: https://x1.new/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 1
+skipped: null
+error: null
+pages:
+  - url: https://x1.new/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://x1.new/product
+    route: /product
+    file: product.md
+    status: success
+    images_saved: 0
+  - url: https://x1.new/how-it-works
+    route: /how-it-works
+    file: how-it-works.md
+    status: success
+    images_saved: 0
+  - url: https://x1.new/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://x1.new/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://x1.new/examples
+    route: /examples
+    file: examples.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://x1.new/hero/hero-static-bg.webp?dpl=dpl_3wgxy74xE4XvkUvqcd68fDQwfBiQ
+    file: 01_hero-static-bg.webp

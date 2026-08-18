@@ -1,0 +1,60 @@
+slug: upfort
+name: Upfort
+website: https://www.upfort.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.upfort.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.upfort.com/shield-platform
+    route: /shield-platform
+    file: shield-platform.md
+    status: success
+    images_saved: 0
+  - url: https://www.upfort.com/security-training
+    route: /security-training
+    file: security-training.md
+    status: success
+    images_saved: 0
+  - url: https://www.upfort.com/why-upfort
+    route: /why-upfort
+    file: why-upfort.md
+    status: success
+    images_saved: 0
+  - url: https://www.upfort.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.upfort.com/blog-articles/interactive-cybersecurity-checklist-for-small-businesses
+    route: /blog-articles/interactive-cybersecurity-checklist-for-small-businesses
+    file: blog-articles/interactive-cybersecurity-checklist-for-small-businesses.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/64dba0e62c92201d77a244b2/64dccebeeb48dafb563b4359_Insure_min.png
+    file: 01_64dccebeeb48dafb563b4359_Insure_min.png
+  - url: https://cdn.prod.website-files.com/64dba0e62c92201d77a244b2/64dccebed90fcc2fc6c27dc2_hero%20illustration_min.png
+    file: 02_64dccebed90fcc2fc6c27dc2_hero_20illu.png
+  - url: https://cdn.prod.website-files.com/64dba0e62c92201d77a244b2/64dccecce001ba2cfd2502ae_protect%20inbox_min.png
+    file: 03_64dccecce001ba2cfd2502ae_protect_20i.png
+  - url: >-
+      https://cdn.prod.website-files.com/64dba0e62c92201d77a244b2/68239b1750614b58e1a3c611_Cyber%20Insurance%20SME%20Initiative%20of%20the%20Year%20(Colour)%20(1).png
+    file: 04_68239b1750614b58e1a3c611_Cyber_20Ins.png
+  - url: >-
+      https://cdn.prod.website-files.com/64dba0e62c92201d77a244b2/68239b1750614b58e1a3c611_Cyber%20Insurance%20SME%20Initiative%20of%20the%20Year%20(Colour)%20(1).png
+    file: 05_68239b1750614b58e1a3c611_Cyber_20Ins.png
+  - url: https://cdn.prod.website-files.com/64dba0e62c92201d77a244b2/64dcce17f16b12e12e568c3b_arrow_protect_inbox.svg
+    file: 06_64dcce17f16b12e12e568c3b_arrow_prote.svg
+  - url: https://cdn.prod.website-files.com/64dba0e62c92201d77a244b2/6824ed1366a040f157ad542c_NYCC.png
+    file: 07_6824ed1366a040f157ad542c_NYCC.png
+  - url: https://cdn.prod.website-files.com/64dba0e62c92201d77a244b2/6824ed1366a040f157ad542c_NYCC.png
+    file: 08_6824ed1366a040f157ad542c_NYCC.png

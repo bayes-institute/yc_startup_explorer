@@ -1,0 +1,58 @@
+slug: classdojo
+name: ClassDojo
+website: http://www.classdojo.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://www.classdojo.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.classdojo.com/districts/solutions/?utm_source=newnav
+    route: /districts/solutions/
+    file: districts/solutions.md
+    status: success
+    images_saved: 0
+  - url: https://www.classdojo.com/districts/customer-stories/?utm_source=newnav
+    route: /districts/customer-stories/
+    file: districts/customer-stories.md
+    status: success
+    images_saved: 0
+  - url: https://www.classdojo.com/about/
+    route: /about/
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.classdojo.com/districts/solutions/communication/
+    route: /districts/solutions/communication/
+    file: districts/solutions/communication.md
+    status: success
+    images_saved: 0
+  - url: https://www.classdojo.com/districts/solutions/family-engagement/
+    route: /districts/solutions/family-engagement/
+    file: districts/solutions/family-engagement.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://static.classdojo.com/img-optimized/img/page_home/features-2022/feature3_optimized.png
+    file: 01_feature3_optimized.png
+  - url: https://static.classdojo.com/img-optimized/img/page_home/features-2022/feature4_optimized.png
+    file: 02_feature4_optimized.png
+  - url: https://static.classdojo.com/img-optimized/img/page_home/features-2022/feature2_optimized.png
+    file: 03_feature2_optimized.png
+  - url: https://static.classdojo.com/img-optimized/img/page_home/features-2022/feature5_optimized.png
+    file: 04_feature5_optimized.png
+  - url: https://static.classdojo.com/img-optimized/img/page_home/features-2022/feature1_optimized.png
+    file: 05_feature1_optimized.png
+  - url: https://static.classdojo.com/uploads/41185225-b2ac-4533-85d5-8cc4c25d93dc.png
+    file: 06_41185225-b2ac-4533-85d5-8cc4c25d93dc.png
+  - url: https://static.classdojo.com/img-optimized/img/page_home/carousel-2022/home_community_11_optimized.jpg
+    file: 07_home_community_11_optimized.jpg
+  - url: https://static.classdojo.com/img-optimized/img/page_home/carousel-2022/home_community_24_optimized.jpg
+    file: 08_home_community_24_optimized.jpg

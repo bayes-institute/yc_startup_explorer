@@ -1,0 +1,31 @@
+slug: item
+name: item
+website: https://item.app
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 0
+images_downloaded: 7
+skipped: null
+error: null
+pages:
+  - url: https://item.app
+    route: /
+    file: index.md
+    status: success
+    images_saved: 7
+images:
+  - url: https://item.app/_assets/v11/32a9fd388e6a2c27aff1c2c5d92eefd4499c1aee.png
+    file: 01_32a9fd388e6a2c27aff1c2c5d92eefd4499c.png
+  - url: https://item.app/_assets/v11/8ce329ecd11889792f4743aaad7499740a0c80b5.png
+    file: 02_8ce329ecd11889792f4743aaad7499740a0c.png
+  - url: https://item.app/_assets/v11/0ea55bc0a3360af66a0a57fef4e5009ffee57b1b.png
+    file: 03_0ea55bc0a3360af66a0a57fef4e5009ffee5.png
+  - url: https://item.app/_assets/v11/0ae326111611e4b32eb83f531adfe220b4d6f279.png
+    file: 04_0ae326111611e4b32eb83f531adfe220b4d6.png
+  - url: https://item.app/_assets/v11/e44f508f755cbd2832636c2aa1bf69a9a358636c.png
+    file: 05_e44f508f755cbd2832636c2aa1bf69a9a358.png
+  - url: https://item.app/_assets/v11/8ff3b90f46f77f5fbdfe04eb93d2e2b7342a2c35.png
+    file: 06_8ff3b90f46f77f5fbdfe04eb93d2e2b7342a.png
+  - url: https://item.app/_assets/v11/9c56461d7c7a068aaaad02c6af0f99033a2880e0.png
+    file: 08_9c56461d7c7a068aaaad02c6af0f99033a28.png

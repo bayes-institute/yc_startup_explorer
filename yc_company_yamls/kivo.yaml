@@ -1,0 +1,54 @@
+slug: kivo
+name: Kivo
+url: https://www.ycombinator.com/companies/kivo
+tagline: Git for Documents
+description: The easiest way to work with someone else on a document. Kivo is a plugin that makes it incredibly easy to edit a document with other people. It allows you to share edits and store versions of a document without ever leaving your editing application - eg. PowerPoint.
+batch: S13
+batch_name: Summer 2013
+status: Inactive
+year_founded: null
+team_size: 2
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Developer Tools
+  - Productivity
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Business Operations & Productivity Software
+    l2: Collaboration, Productivity & Knowledge Management
+    confidence: 0.72
+    adjacent: Developer Platform & Infrastructure > Build, Test & Developer Experience
+    rationale: Kivo is described as 'Git for Documents,' enabling easy co-editing of documents as a plugin. Its primary frame is collaborative document editing for knowledge workers, though the Git analogy suggests developer-adjacent inspiration.
+tags: null
+links:
+  website: http://kivo.com
+  linkedin: null
+  twitter: null
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/kivo
+  github: null
+founders:
+  - name: Leo Anthias
+    role: Founder/CTO
+    bio: null
+    twitter: null
+    linkedin: https://linkedin.com/in/leo-anthias-91666827
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/bd1bf30b139d1382ab5c92a49847303a1bc99c9b.jpg
+  - name: Niluka Satharasinghe
+    role: Founder
+    bio: null
+    twitter: null
+    linkedin: null
+    avatar: /avatars/thumb/missing.png
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 565
+  small_logo_url: null
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

@@ -1,0 +1,19 @@
+slug: levro
+name: Levro
+website: https://www.levro.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 0
+images_downloaded: 1
+skipped: null
+error: null
+pages:
+  - url: https://www.levro.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+images:
+  - url: https://cdn.prod.website-files.com/644a834f2040ea6c30573a10/664cc33f84121378dcd5ea4a_levroIcon.svg
+    file: 01_664cc33f84121378dcd5ea4a_levroIcon.svg

@@ -1,0 +1,61 @@
+slug: pulse-3
+name: Pulse
+website: https://www.runpulse.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.runpulse.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.runpulse.com/security
+    route: /security
+    file: security.md
+    status: success
+    images_saved: 0
+  - url: https://www.runpulse.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://platform.runpulse.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.runpulse.com/blog/why-financial-spreading-is-still-a-manual-job
+    route: /blog/why-financial-spreading-is-still-a-manual-job
+    file: blog/why-financial-spreading-is-still-a-manual-job.md
+    status: success
+    images_saved: 0
+  - url: https://www.runpulse.com/industry/finance
+    route: /industry/finance
+    file: industry/finance.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/68ff46c99346a36ccb102ad6/69175ea8a1e6e2ba8ea5a779_5.svg
+    file: 01_69175ea8a1e6e2ba8ea5a779_5.svg
+  - url: https://cdn.prod.website-files.com/68ff46c99346a36ccb102ad6/69175ea8a7bd1fe1ab8d29c5_4.svg
+    file: 02_69175ea8a7bd1fe1ab8d29c5_4.svg
+  - url: https://cdn.prod.website-files.com/68ff46c99346a36ccb102ad6/69175ea82700cac04ef2da9d_2.svg
+    file: 03_69175ea82700cac04ef2da9d_2.svg
+  - url: https://cdn.prod.website-files.com/68ff46c99346a36ccb102ad6/69175ea82004bfc2c0a1392a_1.svg
+    file: 04_69175ea82004bfc2c0a1392a_1.svg
+  - url: https://cdn.prod.website-files.com/68ff46c99346a36ccb102ad6/691d838e84b257d10d880e8b_3.svg
+    file: 05_691d838e84b257d10d880e8b_3.svg
+  - url: >-
+      https://cdn.prod.website-files.com/68ff46c99346a36ccb102ad6/69175ea784dbe8e722b03e6a_3c0b0a9ab2f851f2517c16952759acdc_blank.svg
+    file: 06_69175ea784dbe8e722b03e6a_3c0b0a9ab2f.svg
+  - url: >-
+      https://cdn.prod.website-files.com/68ff46c99346a36ccb102ad6/69175ea784dbe8e722b03e6a_3c0b0a9ab2f851f2517c16952759acdc_blank.svg
+    file: 07_69175ea784dbe8e722b03e6a_3c0b0a9ab2f.svg
+  - url: >-
+      https://cdn.prod.website-files.com/68ff46c99346a36ccb102ad6/69175ea784dbe8e722b03e6a_3c0b0a9ab2f851f2517c16952759acdc_blank.svg
+    file: 08_69175ea784dbe8e722b03e6a_3c0b0a9ab2f.svg

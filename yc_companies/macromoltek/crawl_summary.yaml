@@ -1,0 +1,28 @@
+slug: macromoltek
+name: Macromoltek
+website: https://www.macromoltek.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 0
+images_downloaded: 4
+skipped: null
+error: null
+pages:
+  - url: https://www.macromoltek.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 4
+images:
+  - url: >-
+      https://www.macromoltek.com/hs-fs/hubfs/Women_In_Bio_2%20(2).jpg?width=1909&height=1958&name=Women_In_Bio_2%20(2).jpg
+    file: 01_Women_In_Bio_2_20_2_.jpg
+  - url: >-
+      https://www.macromoltek.com/hs-fs/hubfs/Women_In_Bio_5_crop.jpg?width=2880&height=2928&name=Women_In_Bio_5_crop.jpg
+    file: 02_Women_In_Bio_5_crop.jpg
+  - url: >-
+      https://www.macromoltek.com/hs-fs/hubfs/Close%20up%20image%20of%20human%20hand%20holding%20test%20tube.%20Science%20concept.jpeg?width=1000&height=600&name=Close%20up%20image%20of%20human%20hand%20holding%20test%20tube.%20Science%20concept.jpeg
+    file: 03_Close_20up_20image_20of_20human_20ha.jpeg
+  - url: https://www.macromoltek.com/hs-fs/hubfs/rotatingMolecule.gif?width=361&height=500&name=rotatingMolecule.gif
+    file: 04_rotatingMolecule.gif

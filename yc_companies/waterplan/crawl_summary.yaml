@@ -1,0 +1,42 @@
+slug: waterplan
+name: Waterplan
+website: http://waterplan.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: http://waterplan.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.waterplan.com/solutions/water-risk
+    route: /solutions/water-risk
+    file: solutions/water-risk.md
+    status: success
+    images_saved: 0
+  - url: https://www.waterplan.com/solutions/water-stewardship
+    route: /solutions/water-stewardship
+    file: solutions/water-stewardship.md
+    status: success
+    images_saved: 0
+  - url: https://www.waterplan.com/solutions/ai-metering
+    route: /solutions/ai-metering
+    file: solutions/ai-metering.md
+    status: success
+    images_saved: 0
+  - url: https://www.waterplan.com/solutions/carbon
+    route: /solutions/carbon
+    file: solutions/carbon.md
+    status: success
+    images_saved: 0
+  - url: https://www.waterplan.com/blog/how-ai-is-revolutionizing-corporate-water-sustainability
+    route: /blog/how-ai-is-revolutionizing-corporate-water-sustainability
+    file: blog/how-ai-is-revolutionizing-corporate-water-sustainability.md
+    status: success
+    images_saved: 0
+images: []

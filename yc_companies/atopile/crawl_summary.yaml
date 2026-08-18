@@ -1,0 +1,58 @@
+slug: atopile
+name: atopile
+website: http://atopile.io
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://atopile.io
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://app.atopile.io/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://atopile.io/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://atopile.io/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 4
+  - url: https://atopile.io/blog/how-to-win-at-hardware-testing
+    route: /blog/how-to-win-at-hardware-testing
+    file: blog/how-to-win-at-hardware-testing.md
+    status: success
+    images_saved: 2
+  - url: https://atopile.io/blog/images/how-to-win-at-hardware-testing/01-6395d871-db10-4d03-b8d0-d574f40b583d.png
+    route: /blog/images/how-to-win-at-hardware-testing/01-6395d871-db10-4d03-b8d0-d574f40b583d.png
+    file: blog/images/how-to-win-at-hardware-testing/01-6395d871-db10-4d03-b8d0-d574f40b583d.png.md
+    status: success
+    images_saved: 1
+images:
+  - url: https://atopile.io/ato_logo_256x256.png
+    file: 01_ato_logo_256x256.png
+  - url: https://atopile.io/blog/images/atopile-v16/website-screenshot.png
+    file: 02_website-screenshot.png
+  - url: https://atopile.io/blog/images/getting-started-with-adbms6830/01-459020f9-2f9e-410d-83b8-83ff2b105691.webp
+    file: 03_01-459020f9-2f9e-410d-83b8-83ff2b105.webp
+  - url: https://atopile.io/blog/images/how-to-win-at-hardware-testing/01-6395d871-db10-4d03-b8d0-d574f40b583d.png
+    file: 04_01-6395d871-db10-4d03-b8d0-d574f40b5.png
+  - url: https://atopile.io/ato_logo_256x256.png
+    file: 05_ato_logo_256x256.png
+  - url: https://atopile.io/blog/images/how-to-win-at-hardware-testing/01-6395d871-db10-4d03-b8d0-d574f40b583d.png
+    file: 06_01-6395d871-db10-4d03-b8d0-d574f40b5.png
+  - url: https://atopile.io/blog/images/how-to-win-at-hardware-testing/02-4889efe3-9afe-401a-ac37-dec53d4ca451.png
+    file: 07_02-4889efe3-9afe-401a-ac37-dec53d4ca.png
+  - url: https://atopile.io/blog/images/how-to-win-at-hardware-testing/01-6395d871-db10-4d03-b8d0-d574f40b583d.png
+    file: 08_01-6395d871-db10-4d03-b8d0-d574f40b5.png

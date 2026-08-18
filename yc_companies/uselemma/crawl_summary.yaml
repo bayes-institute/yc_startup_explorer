@@ -1,0 +1,54 @@
+slug: uselemma
+name: Lemma
+website: https://www.uselemma.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 6
+skipped: null
+error: null
+pages:
+  - url: https://www.uselemma.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 6
+  - url: https://platform.uselemma.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://docs.uselemma.ai/integrations/vercel-ai
+    route: /integrations/vercel-ai
+    file: integrations/vercel-ai.md
+    status: success
+    images_saved: 0
+  - url: https://docs.uselemma.ai/integrations/openai-agents
+    route: /integrations/openai-agents
+    file: integrations/openai-agents.md
+    status: success
+    images_saved: 0
+  - url: https://docs.uselemma.ai/integrations/langgraph
+    route: /integrations/langgraph
+    file: integrations/langgraph.md
+    status: success
+    images_saved: 0
+  - url: https://platform.uselemma.ai/forgot-password
+    route: /forgot-password
+    file: forgot-password.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.uselemma.ai/demo/slack-avatar-cole.png
+    file: 01_slack-avatar-cole.png
+  - url: https://www.uselemma.ai/demo/slack-avatar-cole.png
+    file: 02_slack-avatar-cole.png
+  - url: https://www.uselemma.ai/brand/lemma-avatar-square-purple.svg
+    file: 03_lemma-avatar-square-purple.svg
+  - url: https://www.uselemma.ai/brand/lemma-avatar-square-purple.svg
+    file: 04_lemma-avatar-square-purple.svg
+  - url: https://www.uselemma.ai/brand/lemma-avatar-square-purple.svg
+    file: 05_lemma-avatar-square-purple.svg
+  - url: https://www.uselemma.ai/brand/lemma-avatar-square-purple.svg
+    file: 06_lemma-avatar-square-purple.svg

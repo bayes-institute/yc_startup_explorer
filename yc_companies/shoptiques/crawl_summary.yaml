@@ -1,0 +1,60 @@
+slug: shoptiques
+name: Shoptiques
+website: http://shoptiques.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://shoptiques.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://shoptiques.com/customer_authentication/redirect?locale=en&region_country=US
+    route: /customer_authentication/redirect
+    file: customer_authentication/redirect.md
+    status: success
+    images_saved: 0
+  - url: https://shoptiques.com/collections/featured-brand-do-be
+    route: /collections/featured-brand-do-be
+    file: collections/featured-brand-do-be.md
+    status: success
+    images_saved: 0
+  - url: https://shoptiques.com/pages/about-us
+    route: /pages/about-us
+    file: pages/about-us.md
+    status: success
+    images_saved: 0
+  - url: https://shoptiques.com/products/shoptiques-gift-card
+    route: /products/shoptiques-gift-card
+    file: products/shoptiques-gift-card.md
+    status: success
+    images_saved: 0
+  - url: >-
+      https://shoptiques.com/products/ocean-mist-and-sea-salt-liquid-soap?attributionToken=ChM0MjY3OTcyMTY3Njg5NTI2MzY3EAIaI290aGVycy15b3Vfb3RoZXJzLXlvdV8xNzY0OTQ3NzkwMjExIhNvdGhlcnMteW91LW1heS1saWtlKAA6JKny0RKy8dESjPLREvfx0RKP8tES-vHRErTx0RKt8tES2PLREkILCLi54dMGENfKoCE
+    route: /products/ocean-mist-and-sea-salt-liquid-soap
+    file: products/ocean-mist-and-sea-salt-liquid-soap.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://shoptiques.com/cdn/shop/files/dress_edit.png?v=1774986132&width=792
+    file: 01_dress_edit.png
+  - url: https://shoptiques.com/cdn/shop/files/new_arrivals_7b0125f0-7cb4-45a8-9479-4b86a52937f1.png?v=1774985954&width=792
+    file: 02_new_arrivals_7b0125f0-7cb4-45a8-9479.png
+  - url: https://shoptiques.com/cdn/shop/files/hero_1_a83268b2-d481-47f1-ad97-8cbea7c66d9a.png?v=1774985707&width=2048
+    file: 03_hero_1_a83268b2-d481-47f1-ad97-8cbea.png
+  - url: https://shoptiques.com/cdn/shop/files/hero_2_c0a6f451-7267-4529-9b47-1c94b934f793.png?v=1774985812&width=2048
+    file: 04_hero_2_c0a6f451-7267-4529-9b47-1c94b.png
+  - url: >-
+      https://shoptiques.com/cdn/shop/files/matching_sets_8e49249c-fc94-4301-8720-763d15fa3fc1.png?v=1774986011&width=532
+    file: 05_matching_sets_8e49249c-fc94-4301-872.png
+  - url: https://shoptiques.com/cdn/shop/files/tops_02458877-982e-4cc1-99b4-0271f005170f.png?v=1774986039&width=532
+    file: 06_tops_02458877-982e-4cc1-99b4-0271f00.png
+  - url: https://shoptiques.com/cdn/shop/files/dresses_59597fbf-5307-4c7f-8aa8-6a639443df11.png?v=1774986119&width=532
+    file: 07_dresses_59597fbf-5307-4c7f-8aa8-6a63.png
+  - url: https://shoptiques.com/cdn/shop/files/brunch.png?v=1774986199&width=532
+    file: 08_brunch.png

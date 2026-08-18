@@ -1,0 +1,41 @@
+slug: tuesday-labs
+name: Tuesday Labs
+website: https://www.tuesdaylabs.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 3
+pages_failed: 0
+images_downloaded: 7
+skipped: null
+error: null
+pages:
+  - url: https://www.tuesdaylabs.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 3
+  - url: https://tuesdaylabs.com/#main-content
+    route: /
+    file: index.md
+    status: success
+    images_saved: 3
+  - url: https://tuesdaylabs.com/company
+    route: /company
+    file: company.md
+    status: success
+    images_saved: 1
+images:
+  - url: https://tuesdaylabs.com/images/wordmark.svg
+    file: 01_wordmark.svg
+  - url: https://tuesdaylabs.com/images/wordmark.svg
+    file: 02_wordmark.svg
+  - url: https://tuesdaylabs.com/images/wordmark.svg
+    file: 03_wordmark.svg
+  - url: https://tuesdaylabs.com/images/wordmark.svg
+    file: 04_wordmark.svg
+  - url: https://tuesdaylabs.com/images/wordmark.svg
+    file: 05_wordmark.svg
+  - url: https://tuesdaylabs.com/images/wordmark.svg
+    file: 06_wordmark.svg
+  - url: https://tuesdaylabs.com/images/wordmark.svg
+    file: 07_wordmark.svg

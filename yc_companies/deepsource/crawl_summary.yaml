@@ -1,0 +1,58 @@
+slug: deepsource
+name: DeepSource
+website: https://deepsource.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://deepsource.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://deepsource.com/platform/iac-security
+    route: /platform/iac-security
+    file: platform/iac-security.md
+    status: success
+    images_saved: 0
+  - url: https://deepsource.com/product-demo
+    route: /product-demo
+    file: product-demo.md
+    status: success
+    images_saved: 0
+  - url: https://deepsource.com/customers
+    route: /customers
+    file: customers.md
+    status: success
+    images_saved: 0
+  - url: https://deepsource.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://deepsource.com/platform/sast
+    route: /platform/sast
+    file: platform/sast.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://deepsource.com/img/illustration/pr-dashboard.svg
+    file: 01_pr-dashboard.svg
+  - url: https://deepsource.com/_nuxt/ordaos.C7M1bmVQ.png
+    file: 02_ordaos_C7M1bmVQ.png
+  - url: https://deepsource.com/_nuxt/ordaos.C7M1bmVQ.png
+    file: 03_ordaos_C7M1bmVQ.png
+  - url: https://deepsource.com/_nuxt/ancestry.BBs6eTLz.svg
+    file: 04_ancestry_BBs6eTLz.svg
+  - url: https://deepsource.com/_nuxt/ancestry.BBs6eTLz.svg
+    file: 05_ancestry_BBs6eTLz.svg
+  - url: https://deepsource.com/img/customer/ancestry.svg
+    file: 06_ancestry.svg
+  - url: https://deepsource.com/_nuxt/redcloud.CQT16YSK.png
+    file: 07_redcloud_CQT16YSK.png
+  - url: https://deepsource.com/_nuxt/redcloud.CQT16YSK.png
+    file: 08_redcloud_CQT16YSK.png

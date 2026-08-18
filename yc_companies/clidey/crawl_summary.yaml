@@ -1,0 +1,45 @@
+slug: clidey
+name: Clidey
+website: https://clidey.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://clidey.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://blog.clidey.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://blog.clidey.com/how-whodb-completed-the-database-experience-for-a-security-platform/
+    route: /how-whodb-completed-the-database-experience-for-a-security-platform/
+    file: how-whodb-completed-the-database-experience-for-a-security-platform.md
+    status: success
+    images_saved: 0
+  - url: https://blog.clidey.com/about/
+    route: /about/
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://blog.clidey.com/what-sovereign-ai-actually-requires-and-why-most-companies-dont-have-it/
+    route: /what-sovereign-ai-actually-requires-and-why-most-companies-dont-have-it/
+    file: what-sovereign-ai-actually-requires-and-why-most-companies-dont-have-it.md
+    status: success
+    images_saved: 0
+  - url: >-
+      https://blog.clidey.com/inventory-planning-in-retail-how-one-premium-retail-brand-turned-manual-inventory-planning-into-a-15-minute-process/
+    route: >-
+      /inventory-planning-in-retail-how-one-premium-retail-brand-turned-manual-inventory-planning-into-a-15-minute-process/
+    file: >-
+      inventory-planning-in-retail-how-one-premium-retail-brand-turned-manual-inventory-planning-into-a-15-minute-process.md
+    status: success
+    images_saved: 0
+images: []

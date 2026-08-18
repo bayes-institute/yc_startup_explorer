@@ -1,0 +1,64 @@
+slug: fuse
+name: Fuse
+url: https://www.ycombinator.com/companies/fuse
+tagline: Unified API for financial data aggregators.
+description: "Fuse provides single API that integrates with multiple bank connection vendors, such as Plaid, MX, Teller, Finicity and Yodlee. Users can easily search for and select their bank via a drop-in component in your app, and then the most reliable bank connection vendor for that bank will be displayed. Fuse also provides a consistent data model for all bank integrations and handles the necessary data transformations and API quirks for you.\r\n\r\nBy using Fuse, companies can improve the reliability of bank connections, reduce disconnections, and support more banks. "
+batch: W19
+batch_name: Winter 2019
+status: Inactive
+year_founded: null
+team_size: 7
+location: New York City, NY
+city: New York City
+country: US
+industries:
+  - Fintech
+  - SaaS
+  - B2B
+market_industries:
+  primary: Software
+  secondary: Financial Services
+  segment:
+    l1: Vertical & Industry-Specific Software
+    l2: Fintech & Financial Services Infrastructure
+    confidence: 0.83
+    adjacent: Developer Platform & Infrastructure > APIs, Integration & Communication Infrastructure
+    rationale: Fuse provides a unified API abstracting over multiple bank-connectivity vendors (Plaid, MX, Teller, Finicity, Yodlee), with a drop-in component and reliability routing—infrastructure whose data assets and regulatory context are native to financial services. The adjacent is the developer API infrastructure category given its pure API delivery model.
+tags: null
+links:
+  website: https://www.letsfuse.com/
+  linkedin: https://www.linkedin.com/company/ysplit
+  twitter: null
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/ysplit
+  github: null
+founders:
+  - name: Boateng Opoku-Yeboah
+    role: Founder
+    bio: Aerospace engineer building control and verification systems for AI agents.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/byeboah/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/03c1d90878366c571d632cd141453498d89c9c62.jpg
+  - name: Landon Vago-Hughes
+    role: Founder
+    bio: fintech builder.
+    twitter: https://twitter.com/landon_vh
+    linkedin: https://www.linkedin.com/in/landon-vago-hughes/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/561713baedac833b069f3fce38a35deab6cf2404.jpg
+  - name: Tunde Alao
+    role: Founder
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/tundealao/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4f51b3f06bda819618b818f5a2ac7b97343f61e8.jpg
+news: []
+launches:
+  - title: 'Fuse: Maximize coverage & conversions for financial account connections'
+    url: https://www.ycombinator.com/launches/IWj-fuse-maximize-coverage-conversions-for-financial-account-connections
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 12073
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/c50b6b3d32852a4b7f08b0e113b65fd5a0c29dcf.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

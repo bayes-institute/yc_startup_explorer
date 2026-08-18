@@ -1,0 +1,51 @@
+slug: scratch-data
+name: Scratch Data
+url: https://www.ycombinator.com/companies/scratch-data
+tagline: Analytics for builders. Record and query billions of datapoints with…
+description: 'ScratchDB is a platform that automates all aspects of managing an analytical database: server configuration, data ingestion, queries, replication, and sharding. We are built on top of Clickhouse with a developer experience that you''ll love.'
+batch: S21
+batch_name: Summer 2021
+status: Inactive
+year_founded: 2021
+team_size: 1
+location: New York City, NY
+city: New York City
+country: US
+industries:
+  - Developer Tools
+  - SaaS
+  - B2B
+  - Analytics
+  - Databases
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: Databases, Storage & Data Engineering Infrastructure
+    confidence: 0.8
+    adjacent: Data Analytics & Intelligence Software > Data Quality, Governance & Pipeline Operations
+    rationale: ScratchDB automates all aspects of managing an analytical database (Clickhouse-based) including ingestion, queries, replication, and sharding, serving as managed analytical database infrastructure for engineering teams.
+tags: null
+links:
+  website: https://www.scratchdata.com
+  linkedin: null
+  twitter: null
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Len Boyette
+    role: Founder
+    bio: Len was an early Okta engineer, who founded Okta's developer experience team. He built a platform to power hundreds of Okta integrations and maintained open-source projects which have over a billion installs.
+    twitter: https://twitter.com/kevlened
+    linkedin: https://www.linkedin.com/in/lenb/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d51ac2e2d555498ebe6b8cc1c681bdec6e3eb223.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 24304
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/da76e9943d4f25da898d4584a50149b4f8feff25.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

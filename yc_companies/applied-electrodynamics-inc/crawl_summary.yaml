@@ -1,0 +1,33 @@
+slug: applied-electrodynamics-inc
+name: Applied Electrodynamics, Inc.
+website: https://www.ae-dyn.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.ae-dyn.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+images:
+  - url: https://www.ae-dyn.com/scanner/hiddenelements_outside.webp
+    file: 01_hiddenelements_outside.webp
+  - url: https://www.ae-dyn.com/scanner/leak_outside.webp
+    file: 02_leak_outside.webp
+  - url: https://www.ae-dyn.com/scanner/quality_2_outside.webp
+    file: 03_quality_2_outside.webp
+  - url: https://www.ae-dyn.com/scanner/security_1_outside.webp
+    file: 04_security_1_outside.webp
+  - url: https://www.ae-dyn.com/scanner/hiddenelements_inside.webp
+    file: 05_hiddenelements_inside.webp
+  - url: https://www.ae-dyn.com/scanner/leak_inside.webp
+    file: 06_leak_inside.webp
+  - url: https://www.ae-dyn.com/scanner/quality_2_inside.webp
+    file: 07_quality_2_inside.webp
+  - url: https://www.ae-dyn.com/scanner/security_1_inside.webp
+    file: 08_security_1_inside.webp

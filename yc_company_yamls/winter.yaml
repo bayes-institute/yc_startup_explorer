@@ -1,0 +1,56 @@
+slug: winter
+name: Winter
+url: https://www.ycombinator.com/companies/winter
+tagline: Credit card checkout for NFTs
+description: Stripe for NFT purchases. Easily buy/sell NFTs with a credit card.
+batch: W22
+batch_name: Winter 2022
+status: Acquired
+year_founded: 2021
+team_size: 3
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Crypto / Web3
+market_industries:
+  primary: Financial Services
+  secondary: null
+  segment:
+    l1: Crypto & Digital Assets
+    l2: Web3 Financial Infrastructure & Security
+    confidence: 0.72
+    adjacent: Payments & Money Movement > Merchant Acceptance & Payment Processing
+    rationale: Winter enables credit card checkout for NFT purchases ('Stripe for NFT purchases'), providing payment infrastructure specifically for the crypto/NFT ecosystem. While payment-adjacent, the primary use case is enabling fiat-to-NFT transactions in a blockchain-native context, placing it in Web3 Financial Infrastructure.
+tags: null
+links:
+  website: null
+  linkedin: null
+  twitter: null
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Michael Luo
+    role: Founder
+    bio: |-
+      ex-Facebook product manager, ex-Zillow software engineer. I love building useful products!
+
+      I sometimes like to also go outside and touch grass. 
+    twitter: https://twitter.com/AzianMike
+    linkedin: https://www.linkedin.com/in/michael-luo-43091730/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/da82e60c6e987e0a7e97e2de5eb044e93ab55cf8.jpg
+  - name: Laila Chima
+    role: Founder
+    bio: 'Hi friends, I was a CTO at Winter but I''m a life coach now :) '
+    twitter: https://twitter.com/lailachima
+    linkedin: https://www.linkedin.com/in/laila-chima-6b19b478/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/00d60e44739a3188309a67f3a84d9eb931005ee6.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 25972
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/f0ad1507cae27eda3680a1c53fd9295528bd4fb0.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

@@ -1,0 +1,59 @@
+slug: lineleap
+name: LineLeap
+website: https://www.lineleap.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.lineleap.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.lineleap.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.lineleap.com/platform
+    route: /platform
+    file: platform.md
+    status: success
+    images_saved: 0
+  - url: https://events.lineleap.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.lineleap.com/venues
+    route: /venues
+    file: venues.md
+    status: success
+    images_saved: 0
+  - url: https://www.lineleap.com/brands
+    route: /brands
+    file: brands.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://cdn.prod.website-files.com/671f98decbe1b0be26dcd313/6a4fe38b01e24ab7133f0b67_non%20angled%20phone%20hero.png
+    file: 01_6a4fe38b01e24ab7133f0b67_non_20angle.png
+  - url: https://cdn.prod.website-files.com/672c2a375ed9da06565bf236/6732c167c144f16c338ee128_Home%20Hero%20Img%20(1)-.webp
+    file: 02_6732c167c144f16c338ee128_Home_20Hero.webp
+  - url: https://cdn.prod.website-files.com/671f98decbe1b0be26dcd313/6a4ff1cafdb59241474d6374_lineskip%20card.png
+    file: 03_6a4ff1cafdb59241474d6374_lineskip_20.png
+  - url: https://cdn.prod.website-files.com/671f98decbe1b0be26dcd313/6a4ff1ca6798b52ff7083a1a_drink%20card.png
+    file: 04_6a4ff1ca6798b52ff7083a1a_drink_20car.png
+  - url: https://cdn.prod.website-files.com/671f98decbe1b0be26dcd313/6a4ff1ca1ab1f2f7d7c1998f_cover%20card.png
+    file: 05_6a4ff1ca1ab1f2f7d7c1998f_cover_20car.png
+  - url: https://cdn.prod.website-files.com/671f98decbe1b0be26dcd313/6732c969320e0e24e4f7353e_Ellipse%207%20(1).webp
+    file: 06_6732c969320e0e24e4f7353e_Ellipse_207.webp
+  - url: https://cdn.prod.website-files.com/671f98decbe1b0be26dcd313/6732c7a3a418eb94b64bbd86_Ellipse%207.webp
+    file: 07_6732c7a3a418eb94b64bbd86_Ellipse_207.webp
+  - url: https://cdn.prod.website-files.com/671f98decbe1b0be26dcd313/6736f61400aef85775fe6b28_elipse239.webp
+    file: 08_6736f61400aef85775fe6b28_elipse239.webp

@@ -1,0 +1,33 @@
+slug: dex
+name: Dex
+website: https://getdex.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://getdex.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+images:
+  - url: https://getdex.com/assets/home-hero-bg-9DtIRM4j.jpg
+    file: 01_home-hero-bg-9DtIRM4j.jpg
+  - url: https://getdex.com/assets/home-screenshot-FykG2Htl.png
+    file: 02_home-screenshot-FykG2Htl.png
+  - url: https://getdex.com/assets/support-blob-BccW-xz3.png
+    file: 03_support-blob-BccW-xz3.png
+  - url: https://getdex.com/assets/browser-extension-card-CtABK6mW.png
+    file: 04_browser-extension-card-CtABK6mW.png
+  - url: https://getdex.com/assets/mobile-app-CngXZmGI.png
+    file: 05_mobile-app-CngXZmGI.png
+  - url: https://getdex.com/assets/mckinsey-BdicHoBd.svg
+    file: 06_mckinsey-BdicHoBd.svg
+  - url: https://getdex.com/assets/mckinsey-BdicHoBd.svg
+    file: 07_mckinsey-BdicHoBd.svg
+  - url: https://getdex.com/assets/mckinsey-BdicHoBd.svg
+    file: 08_mckinsey-BdicHoBd.svg

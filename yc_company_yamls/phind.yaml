@@ -1,0 +1,63 @@
+slug: phind
+name: Phind
+url: https://www.ycombinator.com/companies/phind
+tagline: AI search engine
+description: Phind is an AI search engine. It uses multi-step reasoning to find the best answer for your question and generative UI to present it in the most beautiful and interactive way.
+batch: S22
+batch_name: Summer 2022
+status: Inactive
+year_founded: 2022
+team_size: 4
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Generative AI
+  - Search
+  - AI
+  - AI Assistant
+market_industries:
+  primary: AI
+  secondary: null
+  segment:
+    l1: Horizontal Work
+    l2: Software Engineering & IT
+    l3: Coding, Build & Documentation
+    confidence: 0.75
+    adjacent: Personal AI > Assist & Discover > Personal Assistants & Search
+    rationale: Phind is an AI search engine that uses multi-step reasoning to answer questions, primarily used by developers for coding assistance. Its developer-focused positioning and code-oriented search places it in the software engineering tools segment.
+tags: null
+links:
+  website: https://phind.com
+  linkedin: https://www.linkedin.com/company/phindsearch
+  twitter: https://twitter.com/phindsearch
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Michael Royzen
+    role: Founder
+    bio: |-
+      Founder & CEO at Standard Signal (YC P26), building the first hedge fund where AI runs everything from research to the actual trade execution end-to-end.
+      Previously co-founder & CEO at Phind (YC S22), where I built the first AI search engine and trained LLMs that beat GPT-4 on HumanEval (2024) and had the #1-ranked open-source coding model on Hugging Face for 6 months in 2023.
+      UT Austin Turing Scholar '22
+      Previously an undergrad NLP researcher, as well as ML at Lyft, Cloudflare, and Microsoft.
+    twitter: https://twitter.com/michaelroyzen
+    linkedin: https://www.linkedin.com/in/michaelroyzen/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/706f8f788e198ff32880b7ca40d15459d1f60a6e.jpg
+  - name: Justin Wei
+    role: Founder
+    bio: |-
+      UT Austin Turing Scholar '22
+      Previously founder at Phind.com
+    twitter: null
+    linkedin: https://www.linkedin.com/in/justinawei/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a72df97582d39522da4f3340edcc02a577a2b421.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 26808
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/8151bfb74b7fe2072291d1efc343fcf50f977bec.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

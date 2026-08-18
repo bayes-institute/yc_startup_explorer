@@ -1,0 +1,59 @@
+slug: amplitude
+name: Amplitude
+website: https://amplitude.com
+status: Public
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://amplitude.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 6
+  - url: https://amplitude.com/solutions/product
+    route: /solutions/product
+    file: solutions/product.md
+    status: success
+    images_saved: 2
+  - url: https://amplitude.com/resources/product-benchmark-report?siteLocation=homepage_featured_resources
+    route: /resources/product-benchmark-report
+    file: resources/product-benchmark-report.md
+    status: success
+    images_saved: 0
+  - url: >-
+      https://amplitude.com/resources/forrester-wave-digital-analytics-solutions?siteLocation=homepage_featured_resources
+    route: /resources/forrester-wave-digital-analytics-solutions
+    file: resources/forrester-wave-digital-analytics-solutions.md
+    status: success
+    images_saved: 0
+  - url: https://amplitude.com/solutions/product.md
+    route: /solutions/product.md
+    file: solutions/product.md.md
+    status: success
+    images_saved: 0
+  - url: https://amplitude.com/ja-jp/solutions/product
+    route: /ja-jp/solutions/product
+    file: ja-jp/solutions/product.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.sanity.io/images/l5rq9j6r/production/2d3d026e1facfd30be1e0bf186896f5e20a89e64-94x94.svg
+    file: 01_2d3d026e1facfd30be1e0bf186896f5e20a8.svg
+  - url: https://cdn.sanity.io/images/l5rq9j6r/production/62158cbe239da6f80ed2fa5133e2dbb106a1b56d-120x24.svg
+    file: 02_62158cbe239da6f80ed2fa5133e2dbb106a1.svg
+  - url: https://cdn.sanity.io/images/l5rq9j6r/production/582a2e15a9644d4d3304b4894baa6961b94aac35-110x41.svg
+    file: 03_582a2e15a9644d4d3304b4894baa6961b94a.svg
+  - url: https://cdn.sanity.io/images/l5rq9j6r/production/1d047598428e03bd86bb7c752382ffc172d76169-100x38.svg
+    file: 04_1d047598428e03bd86bb7c752382ffc172d7.svg
+  - url: https://cdn.sanity.io/images/l5rq9j6r/production/09e2283969170dd9ddbd3731c33e968d1e1ea6c8-114x30.svg
+    file: 05_09e2283969170dd9ddbd3731c33e968d1e1e.svg
+  - url: https://cdn.sanity.io/images/l5rq9j6r/production/49246be8b0b85cc357ff882f20fe0cd7e0f19dad-71x14.svg
+    file: 06_49246be8b0b85cc357ff882f20fe0cd7e0f1.svg
+  - url: https://cdn.sanity.io/images/l5rq9j6r/production/43b1afa2998d469c6575b42377d81076d232677d-1412x235.svg
+    file: 07_43b1afa2998d469c6575b42377d81076d232.svg
+  - url: https://cdn.sanity.io/images/l5rq9j6r/production/aca253af94d35d400d5b5ec6fbba88ad4a7c6dc1-187x24.svg
+    file: 08_aca253af94d35d400d5b5ec6fbba88ad4a7c.svg

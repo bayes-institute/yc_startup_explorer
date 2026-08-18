@@ -1,0 +1,67 @@
+slug: flotype
+name: Flotype
+url: https://www.ycombinator.com/companies/flotype
+tagline: Third generation of web apps.
+description: |-
+  Flotype Inc. is a venture-backed company building a suite of enterprise technology for real-time messaging. Flotype takes a unique approach by building developer-friendly technologies focused on ease-of-use and simplicity, while still exceeding enterprise-grade performance expectations.
+
+  Flotype licenses enterprise-grade middleware, Bridge, to customers ranging from social web and software enterprises to financial and fleet management groups.
+
+  Other offerings include NowJS, a free, open-source framework, for developers seeking real-time interactivity on Node.js and JavaScript browsers. NowCluster is available for companies seeking scalability and reliability for NowJS applications.
+
+  Established in 2010 and based in Berkeley, California, Flotype is venture-backed by Andreessen Horowitz, Ignition Partners, InterWest Partners, and Salesforce.com.
+batch: W11
+batch_name: Winter 2011
+status: Inactive
+year_founded: null
+team_size: 2
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - SaaS
+  - API
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: APIs, Integration & Communication Infrastructure
+    confidence: 0.77
+    adjacent: Developer Platform & Infrastructure > Cloud, Hosting & Deployment Infrastructure
+    rationale: Flotype builds enterprise-grade real-time messaging middleware (Bridge, NowJS) for developers and enterprises needing high-performance event streaming across social, financial, and fleet management use cases. The product is developer-facing communication infrastructure, though the overlap with cloud/runtime is moderate.
+tags: null
+links:
+  website: https://flotype.com
+  linkedin: null
+  twitter: null
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/flotype
+  github: null
+founders:
+  - name: Darshan Shankar
+    role: Founder/CEO
+    bio: null
+    twitter: https://twitter.com/dshankar
+    linkedin: https://www.linkedin.com/in/darshanshankar
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/38c3d6380fad3942f494e1753a4b71ee50310a51.jpg
+  - name: Sridatta Thatipamala
+    role: Founder
+    bio: null
+    twitter: null
+    linkedin: https://linkedin.com/in/sridattathatipamala
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/52093da1879d9f93168b06ac39788e5498977a50.jpg
+  - name: Eric Zhang
+    role: Founder
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/ericmzh/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a902385f6f5e00676394e449e086330d105a1f91.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 157
+  small_logo_url: null
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

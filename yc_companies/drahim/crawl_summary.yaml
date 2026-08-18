@@ -1,0 +1,40 @@
+slug: drahim
+name: Drahim 💰
+website: https://drahim.sa
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://drahim.sa
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://blog.drahim.sa/
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://blog.drahim.sa/\", wait"
+  - url: https://drahim.sa/business/
+    route: /business/
+    file: business.md
+    status: success
+    images_saved: 0
+  - url: https://drahim.sa/open-banking
+    route: /open-banking
+    file: open-banking.md
+    status: success
+    images_saved: 0
+  - url: https://drahim.sa/portfolios/balanced
+    route: /portfolios/balanced
+    file: portfolios/balanced.md
+    status: success
+    images_saved: 0
+  - url: https://drahim.sa/portfolios/safe
+    route: /portfolios/safe
+    file: portfolios/safe.md
+    status: success
+    images_saved: 0
+images: []

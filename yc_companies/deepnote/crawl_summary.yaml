@@ -1,0 +1,56 @@
+slug: deepnote
+name: Deepnote
+website: https://www.deepnote.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.deepnote.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://deepnote.com/customers
+    route: /customers
+    file: customers.md
+    status: success
+    images_saved: 0
+  - url: https://deepnote.com/customers/floryn
+    route: /customers/floryn
+    file: customers/floryn.md
+    status: success
+    images_saved: 0
+  - url: https://deepnote.com/customers/vantai
+    route: /customers/vantai
+    file: customers/vantai.md
+    status: success
+    images_saved: 0
+  - url: https://deepnote.com/customers/omicvision
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://deepnote.com/customers"
+  - url: https://deepnote.com/customers/homa
+    route: /customers/homa
+    file: customers/homa.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://deepnote.com/_next/static/media/illustration-collaboration-1.ede7b8e7.png
+    file: 01_illustration-collaboration-1_ede7b8e.png
+  - url: https://deepnote.com/_next/static/media/illustration-collaboration-2.5c94f9f9.png
+    file: 02_illustration-collaboration-2_5c94f9f.png
+  - url: https://deepnote.com/_next/static/media/illustration-collaboration-3.ebdb92d5.png
+    file: 03_illustration-collaboration-3_ebdb92d.png
+  - url: https://deepnote.com/_next/static/media/illustration-app-dashboard.be70d0f5.webp
+    file: 04_illustration-app-dashboard_be70d0f5.webp
+  - url: https://deepnote.com/_next/static/media/section-background.20d75879.svg
+    file: 05_section-background_20d75879.svg
+  - url: https://deepnote.com/_next/static/media/illustration-deploy.54fe1dba.png
+    file: 06_illustration-deploy_54fe1dba.png
+  - url: https://deepnote.com/_next/static/media/illustration-machines.d16152a2.png
+    file: 07_illustration-machines_d16152a2.png
+  - url: https://deepnote.com/_next/static/media/illustration-visualizations.67871727.png
+    file: 08_illustration-visualizations_67871727.png

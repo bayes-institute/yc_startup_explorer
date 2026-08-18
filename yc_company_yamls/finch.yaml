@@ -1,0 +1,74 @@
+slug: finch
+name: Finch
+url: https://www.ycombinator.com/companies/finch
+tagline: Finch is the Employment Data Platform
+description: Finch is the API to access employment data systems. We allow admins to connect their company in a compliant and secure manner to trusted applications. Finch integrates across data providers enabling developers to access a previously closed system and are at the source of truth for employee data and money flow. Our API powers use cases across insurance, benefits, tax, finance, and HR applications.
+batch: S20
+batch_name: Summer 2020
+status: Active
+year_founded: 2020
+team_size: 73
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Fintech
+  - HR Tech
+  - API
+market_industries:
+  primary: Software
+  secondary: Financial Services
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: APIs, Integration & Communication Infrastructure
+    confidence: 0.78
+    adjacent: Business Operations & Productivity Software > HR, People Operations & Workforce Management
+    rationale: Finch is a unified API for developers to access employment data systems (HRIS, payroll) in a compliant and standardized way, enabling third-party apps in insurance, benefits, and tax to consume HR data. While it serves HR use cases, the primary buyer is an engineering team building on top of employment data, placing it squarely in developer API infrastructure.
+tags: null
+links:
+  website: https://tryfinch.com
+  linkedin: https://www.linkedin.com/company/finchapi/
+  twitter: https://twitter.com/tryfinch
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Jeremy Zhang
+    role: Founder
+    bio: CEO/Co-founder of Finch
+    twitter: https://twitter.com/jerzzhang
+    linkedin: https://www.linkedin.com/in/jeremyziyuzhang/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6bbf1d068a4008a9ad100348c80f0ab50394b6a2.jpg
+  - name: Ansel Parikh
+    role: Founder
+    bio: Co-founder at Finch, previously a VC at Bond and Kleiner Perkins
+    twitter: null
+    linkedin: https://www.linkedin.com/in/ansel-parikh/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/659cf7e7916354f98ad0d4703bfda4231d185077.jpg
+news:
+  - title: Finch, a unified API for employment systems, announces new funding | VentureBeat
+    url: https://venturebeat.com/data-infrastructure/finch-intuit-ventures-funding/
+    date: Jun 07, 2023
+  - title: Announcing Finch’s $40M Series B
+    url: https://blog.tryfinch.com/announcing-finchs-40m-series-b/
+    date: Feb 22, 2023
+  - title: 'Finch: HR API Infrastructure Startup Raises $40 Million Series B'
+    url: https://www.businessinsider.com/finch-hr-api-infrastructure-startup-raises-40-million-series-b-2023-2
+    date: Feb 22, 2023
+  - title: Employee data API startup Finch raises $40M - SiliconANGLE
+    url: https://siliconangle.com/2023/02/22/employee-data-api-startup-finch-raises-40m/
+    date: Feb 22, 2023
+  - title: Finch lands $40M to connect disparate HR systems with a single API | TechCrunch
+    url: https://techcrunch.com/2023/02/22/finch-lands-40m-to-connect-disparate-hr-systems-with-a-single-api/
+    date: Feb 22, 2023
+launches: []
+job_postings_count: 6
+meta:
+  company_id: 22272
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/204c5a234c0f203a89d58c1407d93894d494118d.png
+  primary_group_partner:
+    id: 23162
+    full_name: Brad Flora
+    avatar_thumb_url: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5e93bd414de377c1587bd7e52962c7ac08b98052.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAQC4NIECAOX6GUJ3K%2F20260809%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20260809T071048Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjELf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJHMEUCIAxi8A3RCXXUyPnzQq%2FuFMN0Gdto0Bem4tnS04GYFOS2AiEAnmWTseXRLkuwUMK7dM7fWvGyPg17RRVx%2BjUHCjQIK6wq7gMIgP%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgwwMDYyMDE4MTEwNzIiDMQax5mpsDSmZ8G0LCrCA6x%2FnG4y%2B4IgRTnUXxEfnUH8dOPuz4biKMXX%2FJAYWGDgMtN0lWX8GSUwsVj1QZEKcFydYKH%2F2YXInSR%2BDi04u1NKLRjw%2BEByAIj8X2FOjSeyySGKetJAoGqfMm6kaxLxfPUueKy8X672SuICh%2FZtx5J%2Bv1QoN5Szuq8D%2BiKjClSZ17839V6G2R9FunL%2BKfUkrHdKgPPnRvcKWIfyS%2FDa8h1A8ZgBar3s0yKF%2B29J7c8q%2B%2ByXpUT%2FEwdBt5nbDGIey9QNCtoVPfNBFAHcfclyUzKahtLdyp4RIsA%2Ba%2BknKVEEThylwLMTPjCpQAsbPp9Y%2BjP98Om2kZRCtM%2FqNO4RN9W%2BzWZ5eatc8R8DJFdOGx6vKpGezJ2WLOLR90ddEYoKdrvz64gtxtndRWEReDLLEH8OkF6lY84RLpe6srS3XCZviiFVaEvwe1IL75cy4xkzmiHBqvgEu3guFn1%2FNoNqhHLhh8oGk%2BeX%2B7L3cAfeoPYi%2FtHWpUFYvyQZPI6YwNB8Cu7MZ5sCwUijAe5YItCzUGCPGxYFTZClXB9R%2BbCxvrFvVbUomi2ZyeZ60glhIU%2B8%2B7Dcb3SdczX0T3lABezOc5CpujC4xuDTBjqlAYH1ZW400PSe1LGCChR%2Fi%2BNHsTzGuSsAnsvJ0xw9qHkE%2FcttgfkZKBjf9tk09VL%2FXcQiC62n%2B%2F8TND%2BgtjDTOiQicgHWZ1vHA52pP6aTxmk41w8JWsT4CzGoB6Ns%2BpPrVroCcA8KNyE1nPki%2FGIfc1Bh2NIQ4ACwtblSP4VsQYjRbhs%2FRSLcCKYa4ZZqowzRecUWLOxnbU%2FslB972k1CTfBpjCLddg%3D%3D&X-Amz-SignedHeaders=host&X-Amz-Signature=f74ec42dae535de6e8942bcc32b1f1616f76f7f40644d33c81b3e305685461bf
+    url: https://www.ycombinator.com/people/brad-flora
+  scraped_at: '2026-08-09'

@@ -1,0 +1,61 @@
+slug: vizly
+name: Vizly
+url: https://www.ycombinator.com/companies/vizly
+tagline: Data to insights in seconds
+description: "Vizly helps you get the most out of your data by turning it into actionable insights in seconds. Whether you're a researcher, professor, data analyst, or business leader, Vizly's AI capabilities enable you to visualize, analyze, and interpret your data effortlessly.\r\n\r\nFor example, Vizly can automatically generate interactive visualizations, perform detailed statistical analyses, and offer predictive insights, making your data analysis workflow seamless.\r\n\r\nBefore Vizly, Ali built out people-based AI recommendations at Apple and Sami built mission-critical data visualization systems at NASA's Jet Propulsion Laboratory."
+batch: S23
+batch_name: Summer 2023
+status: Inactive
+year_founded: 2023
+team_size: 2
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Artificial Intelligence
+  - Privacy
+  - Data Science
+  - Data Visualization
+  - AI
+market_industries:
+  primary: AI
+  secondary: null
+  segment:
+    l1: Horizontal Work
+    l2: Knowledge & Creation
+    l3: Search, Research & Analytics
+    confidence: 0.82
+    adjacent: Horizontal Work > Business Operations > Finance, Accounting & Procurement
+    rationale: Vizly transforms data into insights in seconds, serving business analysts and knowledge workers across industries who need rapid intelligence from datasets — a classic business analytics use case.
+tags: null
+links:
+  website: https://vizly.fyi
+  linkedin: https://www.linkedin.com/company/squaredtechnologiesinc/
+  twitter: https://twitter.com/vizlyhq
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/vizly
+  github: null
+founders:
+  - name: Ali Shobeiri
+    role: Founder
+    bio: 'I was previously a Machine Learning Engineer at Apple owning people based recommendations across devices. Before that, I was a ML Research Intern at Unity and a Software Engineer at Microsoft. '
+    twitter: https://twitter.com/Ali_Shobeiri
+    linkedin: https://linkedin.com/in/ali-shobeiri
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f3b1d98183acd018ae32e0841391237a80219434.jpg
+  - name: Sami Sahnoune
+    role: Founder
+    bio: Before Vizly, Sami built mission-critical data systems at NASA's Jet Propulsion Laboratory, architected widely-used data visualization libraries at Splunk, and worked at Plotly, a leading data visualization company with over 500 million open-source downloads. His work has consistently pushed the boundaries of data visualization and analysis, benefiting thousands of users worldwide.
+    twitter: null
+    linkedin: https://linkedin.com/in/samisahnoune
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2bb513e0ff0b55132c5db0962ac5fcd9ccac7e6c.jpg
+news: []
+launches:
+  - title: Vizly – Chat with your data
+    url: https://www.ycombinator.com/launches/JNS-vizly-chat-with-your-data
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 28931
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/ba0d44f6e33397a7932f4616c99d34e64aaaa42c.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

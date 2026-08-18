@@ -1,0 +1,65 @@
+slug: vessel
+name: Vessel
+url: https://www.ycombinator.com/companies/vessel
+tagline: Developer-first, native integration platform for GTM tools
+description: "Vessel is the developer-first, native integration platform for GTM tools. We make it easy for developers to integrate with your customer’s CRMs, Sales Engagement, Marketing Automation, Chat, Dialers, and more. Integrate in different ways customized for your use cases: \r\n\r\n- Speed: Use our Unified APIs to roll out many integrations quickly through a common data model and unified interface.\r\n- Depth: Use our actions API to build deeper integrations when working with entities custom to each app.\r\n- Ease: Use ETL to let us handle pulling and pushing customer data to your DB\r\n- Extensible: Support any integrations through our open-source integrations library\r\n\r\nBreadth and depth, make your integrations limitless."
+batch: W22
+batch_name: Winter 2022
+status: Inactive
+year_founded: 2022
+team_size: 5
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Sales
+  - API
+  - Marketing
+  - Customer Support
+  - CRM
+market_industries:
+  primary: Professional Services
+  secondary: null
+  segment:
+    l1: Sales, Marketing & Revenue Operations
+    l2: CRM, Sales Execution & Pipeline Management
+    confidence: 0.75
+    adjacent: Sales, Marketing & Revenue Operations > Lead Intelligence & Outbound Engagement
+    rationale: Vessel is a developer-first integration platform for GTM tools (CRM, sales engagement, marketing automation). Acts as infrastructure enabling sales and marketing workflows.
+tags: null
+links:
+  website: https://vessel.dev
+  linkedin: https://www.linkedin.com/company/vesselapi
+  twitter: https://twitter.com/vesselapi
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/vessel-7897
+  github: null
+founders:
+  - name: Avery Yip
+    role: Founder
+    bio: Avery Yip is the co-founder of Vessel. Avery previously worked at Productiv as a backend/infra engineer in the SaaS management space. When he started at Productiv, it was Series A with less than 10 customers and he helped grow it to Series C with over 100 customers. He earned a degree in Computer Science & Data Science from UC Berkeley.
+    twitter: null
+    linkedin: http://linkedin.com/in/averyyip
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/0adda0b3a568d308dd61e334a4e46a8835ee8065.jpg
+  - name: Zachary Kirby
+    role: Founder
+    bio: |-
+      Career Experience: Productiv (Series C) - FE Developer, Gusto - KP Engineering Fellow, FaceBook/Meta - FE engineering Intern
+
+      || Entrepreneurial Experience: KP Fellow, Accel Scholar, Glynn Capital Investment Fellow, Cal Hacks Executive Director
+
+      || Collegiate Experience: UC Berkeley - Computer Science
+    twitter: https://twitter.com/zkirby2020
+    linkedin: https://www.linkedin.com/in/zkirby/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/1cd7e438a3c24f37c503c5bea095dd0bdd8d1644.jpg
+news: []
+launches:
+  - title: 'Vessel: Easily integrate with your customer’s CRM'
+    url: https://www.ycombinator.com/launches/Gq5-vessel-easily-integrate-with-your-customer-s-crm
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 25912
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/c41da58de5c2dc6a94cc622e5a9fd55538d62d3a.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

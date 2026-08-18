@@ -1,0 +1,66 @@
+slug: codecanary
+name: CodeCanary
+url: https://www.ycombinator.com/companies/codecanary
+tagline: Find and fix bugs with AI
+description: CodeCanary explores your product like a user, looking for bugs, mistakes, and UX issues. When it finds something, it creates a PR with a fix.
+batch: S22
+batch_name: Summer 2022
+status: Active
+year_founded: 2022
+team_size: 2
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - SaaS
+  - B2B
+  - Web Development
+  - AI
+market_industries:
+  primary: AI
+  secondary: null
+  segment:
+    l1: Horizontal Work
+    l2: Software Engineering & IT
+    l3: Testing, Quality & App Security
+    confidence: 0.88
+    rationale: CodeCanary explores products like a user to find bugs, mistakes, and UX issues, then creates PRs with fixes — an AI-powered automated QA and bug detection product.
+tags: null
+links:
+  website: https://www.codecanary.ai
+  linkedin: https://www.linkedin.com/company/code-canary/
+  twitter: null
+  facebook: null
+  crunchbase: null
+  github: https://github.com/codecanary-ai
+founders:
+  - name: Michael Egan
+    role: Founder
+    bio: |
+      Co-founder of CodeCanary, AI QA to find bugs in your product
+    twitter: null
+    linkedin: https://www.linkedin.com/in/michael-egan-4941a4145/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/de1f5ca9527b98ffd46f3831e344b731c5337b55.jpg
+  - name: Brendan Ashworth
+    role: Founder
+    bio: 'Brendan studied physics + AI at MIT (''22). Previously: Software @ IBM, Minio, Node.js core team.'
+    twitter: https://twitter.com/normconstant
+    linkedin: https://www.linkedin.com/in/brendanashworth/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/8f2b36903c21cccc6596ffebc13cc0dfc1a6b12f.jpg
+news: []
+launches:
+  - title: CodeCanary 🐤 Your AI Product Engineer
+    url: https://www.ycombinator.com/launches/PnH-codecanary-your-ai-product-engineer
+    date: null
+  - title: Mundi 🗺️ The Open Source GIS Built for AI
+    url: https://www.ycombinator.com/launches/Nnf-mundi-the-open-source-gis-built-for-ai
+    date: null
+  - title: Bunting Labs 🐦 No-code geospatial data pipelines
+    url: https://www.ycombinator.com/launches/H6n-bunting-labs-no-code-geospatial-data-pipelines
+    date: null
+job_postings_count: 2
+meta:
+  company_id: 26712
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/936fc756bb90a52a74ebf1328770458b263316df.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

@@ -1,0 +1,65 @@
+slug: vedabio
+name: VedaBio
+website: https://www.vedabio.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.vedabio.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.vedabio.com/about-us
+    route: /about-us
+    file: about-us.md
+    status: success
+    images_saved: 0
+  - url: >-
+      https://www.vedabio.com/post/vedabio-expands-crispr-based-molecular-detection-platform-with-mammoth-biosciences-technology
+    route: /post/vedabio-expands-crispr-based-molecular-detection-platform-with-mammoth-biosciences-technology
+    file: post/vedabio-expands-crispr-based-molecular-detection-platform-with-mammoth-biosciences-technology.md
+    status: success
+    images_saved: 0
+  - url: https://www.vedabio.com/technology
+    route: /technology
+    file: technology.md
+    status: success
+    images_saved: 0
+  - url: >-
+      https://www.vedabio.com/post/vedabio-announces-strategic-agreement-with-siemens-healthineers-and-series-a-extension-totaling-up-to-25-million
+    route: >-
+      /post/vedabio-announces-strategic-agreement-with-siemens-healthineers-and-series-a-extension-totaling-up-to-25-million
+    file: >-
+      post/vedabio-announces-strategic-agreement-with-siemens-healthineers-and-series-a-extension-totaling-up-to-25-million.md
+    status: success
+    images_saved: 0
+  - url: https://www.vedabio.com/post/vedabio-appoints-rachel-jones-as-chief-commercial-officer
+    route: /post/vedabio-appoints-rachel-jones-as-chief-commercial-officer
+    file: post/vedabio-appoints-rachel-jones-as-chief-commercial-officer.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/65fe06b998ab5f81e1a49c45/662855b823c0fd87e670a7ab_radial-circle.svg
+    file: 01_662855b823c0fd87e670a7ab_radial-circ.svg
+  - url: https://cdn.prod.website-files.com/65fe09dabb94ab0bf75a6e5a/662ad388570799302c2dca84_Blog%20Image%2002.webp
+    file: 02_662ad388570799302c2dca84_Blog_20Imag.webp
+  - url: https://cdn.prod.website-files.com/65fe06b998ab5f81e1a49c45/6614852fbb053f9d2f9e9d94_Section%2001%20-%20Header.svg
+    file: 03_6614852fbb053f9d2f9e9d94_Section_200.svg
+  - url: >-
+      https://cdn.prod.website-files.com/65fe09dabb94ab0bf75a6e5a/67be68cdcf1347a60e1fcbaa_Blog%20Post%20-%20Randy%20Board.jpg
+    file: 04_67be68cdcf1347a60e1fcbaa_Blog_20Post.jpg
+  - url: >-
+      https://cdn.prod.website-files.com/65fe09dabb94ab0bf75a6e5a/6669d2a5ebe10eb9a984ff63_Patrick%20Hsu%20Treatment.webp
+    file: 05_6669d2a5ebe10eb9a984ff63_Patrick_20H.webp
+  - url: https://cdn.prod.website-files.com/65fe09dabb94ab0bf75a6e5a/67be664ed1a0a78bc1148f4e_Rachel%20Jones%2001.jpg
+    file: 06_67be664ed1a0a78bc1148f4e_Rachel_20Jo.jpg
+  - url: >-
+      https://cdn.prod.website-files.com/65fe09dabb94ab0bf75a6e5a/66d87629a674df5b46e86854_G%20Brett%20Robb%20Intro%20Thumbnail.jpg
+    file: 07_66d87629a674df5b46e86854_G_20Brett_2.jpg
+  - url: https://cdn.prod.website-files.com/65fe09dabb94ab0bf75a6e5a/68b9d46b8c90c5db084091af_Title%20Slide.webp
+    file: 08_68b9d46b8c90c5db084091af_Title_20Sli.webp

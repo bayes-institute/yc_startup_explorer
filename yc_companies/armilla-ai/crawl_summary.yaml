@@ -1,0 +1,60 @@
+slug: armilla-ai
+name: Armilla AI
+website: http://www.armilla.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://www.armilla.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://www.armilla.ai/security-policy
+    route: /security-policy
+    file: security-policy.md
+    status: success
+    images_saved: 4
+  - url: https://www.armilla.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://www.armilla.ai/ai-insurance
+    route: /ai-insurance
+    file: ai-insurance.md
+    status: success
+    images_saved: 1
+  - url: https://www.armilla.ai/assessments
+    route: /assessments
+    file: assessments.md
+    status: success
+    images_saved: 1
+  - url: https://www.armilla.ai/brokers
+    route: /brokers
+    file: brokers.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/65e5abd0163fcddf24e77e07/69459ece33f396341023ada2_Client_%20MKIII.png
+    file: 01_69459ece33f396341023ada2_Client__20M.png
+  - url: https://cdn.prod.website-files.com/65e15cf052fdefda5f7d51c3/65e18c0f21c0aa06fe3c43a2_logo.svg
+    file: 02_65e18c0f21c0aa06fe3c43a2_logo.svg
+  - url: https://cdn.prod.website-files.com/65e15cf052fdefda5f7d51c3/65e18c0f52279a596196bc68_logo-lite.svg
+    file: 03_65e18c0f52279a596196bc68_logo-lite.svg
+  - url: https://cdn.prod.website-files.com/65e15cf052fdefda5f7d51c3/65e18c0f21c0aa06fe3c43a2_logo.svg
+    file: 04_65e18c0f21c0aa06fe3c43a2_logo.svg
+  - url: >-
+      https://cdn.prod.website-files.com/65e15cf052fdefda5f7d51c3/6978eaa02094a1b23621c7e0_New_FDO_FundingLine_horizontal_BIL-EN.png
+    file: 05_6978eaa02094a1b23621c7e0_New_FDO_Fun.png
+  - url: https://cdn.prod.website-files.com/65e5abd0163fcddf24e77e07/69459ece33f396341023ada2_Client_%20MKIII.png
+    file: 06_69459ece33f396341023ada2_Client__20M.png
+  - url: https://cdn.prod.website-files.com/65e5abd0163fcddf24e77e07/69459ece33f396341023ada2_Client_%20MKIII.png
+    file: 07_69459ece33f396341023ada2_Client__20M.png
+  - url: >-
+      https://cdn.prod.website-files.com/65e5abd0163fcddf24e77e07/66aa64343a852e3f4b8076e6_669586a51df0d2c031799080_Joseph%2520Tianshi.jpeg
+    file: 08_66aa64343a852e3f4b8076e6_669586a51df.jpeg

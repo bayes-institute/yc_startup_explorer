@@ -1,0 +1,60 @@
+slug: ambition
+name: Ambition
+website: https://ambition.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://ambition.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://ambition.com/product/integrations
+    route: /product/integrations
+    file: product/integrations.md
+    status: success
+    images_saved: 0
+  - url: https://ambition.com/product/integrations/microsoft-dynamics
+    route: /product/integrations/microsoft-dynamics
+    file: product/integrations/microsoft-dynamics.md
+    status: success
+    images_saved: 0
+  - url: https://ambition.com/product/integrations/domo
+    route: /product/integrations/domo
+    file: product/integrations/domo.md
+    status: success
+    images_saved: 0
+  - url: https://ambition.com/product/integrations/hubspot
+    route: /product/integrations/hubspot
+    file: product/integrations/hubspot.md
+    status: success
+    images_saved: 0
+  - url: https://ambition.com/product/integrations/laboredge
+    route: /product/integrations/laboredge
+    file: product/integrations/laboredge.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/69898e563b7bb8b3fcfe9b5d/69a069ac61b8472902d36614_dallas-mavericks-seeklogo.svg
+    file: 01_69a069ac61b8472902d36614_dallas-mave.svg
+  - url: https://cdn.prod.website-files.com/69898e563b7bb8b3fcfe9b5d/69a069ac61b8472902d36614_dallas-mavericks-seeklogo.svg
+    file: 02_69a069ac61b8472902d36614_dallas-mave.svg
+  - url: >-
+      https://cdn.prod.website-files.com/69898e563b7bb8b3fcfe9b5d/699e1863d86a2693ffa241b7_memphis-grizzlies-seeklogo.svg
+    file: 03_699e1863d86a2693ffa241b7_memphis-gri.svg
+  - url: >-
+      https://cdn.prod.website-files.com/69898e563b7bb8b3fcfe9b5d/699e1863d86a2693ffa241b7_memphis-grizzlies-seeklogo.svg
+    file: 04_699e1863d86a2693ffa241b7_memphis-gri.svg
+  - url: https://cdn.prod.website-files.com/6984499d58b4a2c470a1db24/69d3ba756119345f06fed444_Component%203%20(2).webp
+    file: 05_69d3ba756119345f06fed444_Component_2.webp
+  - url: https://cdn.prod.website-files.com/6984499d58b4a2c470a1db24/69d3ba756119345f06fed444_Component%203%20(2).webp
+    file: 06_69d3ba756119345f06fed444_Component_2.webp
+  - url: https://cdn.prod.website-files.com/69898e563b7bb8b3fcfe9b5d/699e17e909d574ed811bc066_t-mobile-seeklogo.svg
+    file: 07_699e17e909d574ed811bc066_t-mobile-se.svg
+  - url: https://cdn.prod.website-files.com/69898e563b7bb8b3fcfe9b5d/699e17e909d574ed811bc066_t-mobile-seeklogo.svg
+    file: 08_699e17e909d574ed811bc066_t-mobile-se.svg

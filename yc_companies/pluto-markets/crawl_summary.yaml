@@ -1,0 +1,42 @@
+slug: pluto-markets
+name: Pluto.markets
+website: http://pluto.markets/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: http://pluto.markets/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://pluto.markets/blog/collections-fremtidens-etf-alternativ
+    route: /blog/collections-fremtidens-etf-alternativ
+    file: blog/collections-fremtidens-etf-alternativ.md
+    status: success
+    images_saved: 0
+  - url: https://pluto.markets/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://pluto.markets/virksomhedsdepot
+    route: /virksomhedsdepot
+    file: virksomhedsdepot.md
+    status: success
+    images_saved: 0
+  - url: https://pluto.markets/aktier
+    route: /aktier
+    file: aktier.md
+    status: success
+    images_saved: 0
+  - url: https://pluto.markets/collections
+    route: /collections
+    file: collections.md
+    status: success
+    images_saved: 0
+images: []

@@ -1,0 +1,42 @@
+slug: finto-de
+name: Finto
+website: https://www.gofinto.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.gofinto.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.gofinto.com/about-us
+    route: /about-us
+    file: about-us.md
+    status: success
+    images_saved: 0
+  - url: https://www.gofinto.com/request-demo
+    route: /request-demo
+    file: request-demo.md
+    status: success
+    images_saved: 0
+  - url: https://www.gofinto.com/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://www.gofinto.com/blog/ai-based-invoice-processing-how-an-ai-agent-understands-and-books-invoices
+    route: /blog/ai-based-invoice-processing-how-an-ai-agent-understands-and-books-invoices
+    file: blog/ai-based-invoice-processing-how-an-ai-agent-understands-and-books-invoices.md
+    status: success
+    images_saved: 0
+  - url: https://www.gofinto.com/imprint
+    route: /imprint
+    file: imprint.md
+    status: success
+    images_saved: 0
+images: []

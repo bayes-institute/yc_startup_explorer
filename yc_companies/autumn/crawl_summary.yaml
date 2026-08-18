@@ -1,0 +1,48 @@
+slug: autumn
+name: Autumn
+website: https://useautumn.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 3
+skipped: null
+error: null
+pages:
+  - url: https://useautumn.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 3
+  - url: https://docs.useautumn.com/welcome
+    route: /welcome
+    file: welcome.md
+    status: success
+    images_saved: 0
+  - url: https://docs.useautumn.com/documentation/customers/edge-cases
+    route: /documentation/customers/edge-cases
+    file: documentation/customers/edge-cases.md
+    status: success
+    images_saved: 0
+  - url: https://docs.useautumn.com/documentation/customers/feature-entities
+    route: /documentation/customers/feature-entities
+    file: documentation/customers/feature-entities.md
+    status: success
+    images_saved: 0
+  - url: https://docs.useautumn.com/documentation/modelling-pricing/recurring
+    route: /documentation/modelling-pricing/recurring
+    file: documentation/modelling-pricing/recurring.md
+    status: success
+    images_saved: 0
+  - url: https://docs.useautumn.com/documentation/modelling-pricing/plan-variants
+    route: /documentation/modelling-pricing/plan-variants
+    file: documentation/modelling-pricing/plan-variants.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://useautumn.com/images/hero/autumn_mobile.svg?dpl=dpl_6DARd6iprYvprvcnNAWTVT1oKdo2
+    file: 01_autumn_mobile.svg
+  - url: https://useautumn.com/images/navbar/autumnlogo.svg?dpl=dpl_6DARd6iprYvprvcnNAWTVT1oKdo2
+    file: 02_autumnlogo.svg
+  - url: https://useautumn.com/images/logos/poke.com.svg
+    file: 03_poke_com.svg

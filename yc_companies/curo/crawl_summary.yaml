@@ -1,0 +1,27 @@
+slug: curo
+name: Curo
+website: https://www.curocharging.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 3
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.curocharging.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.curocharging.com/for-fleets
+    route: /for-fleets
+    file: for-fleets.md
+    status: success
+    images_saved: 0
+  - url: https://www.curocharging.com/for-site-hosts
+    route: /for-site-hosts
+    file: for-site-hosts.md
+    status: success
+    images_saved: 0
+images: []

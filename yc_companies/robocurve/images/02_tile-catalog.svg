@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="420" viewBox="0 0 420 420" role="img" aria-label="World Evals logo — a grid of teal tiles culminating in the brand dot">
+  <!-- World Evals "Tile catalog": 3x3 rounded tiles ramping mint to deep teal,
+       the top-right tile swapped for the curve's bold dot. Tiles do
+       quarter-turn spins at iid-looking random times (rounded squares are
+       4-fold symmetric, so each lands where it started); the frontier dot
+       pulses on its own clock. CSS animations run even when the SVG is
+       embedded via <img>; disabled under prefers-reduced-motion. -->
+  <style>
+    .t {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: tc-spin 4.6s cubic-bezier(0.34, 1.4, 0.5, 1) infinite;
+    }
+    .dot {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: tc-pulse 5.9s ease-in-out -2.5s infinite;
+    }
+    /* iid-looking spins, in pure CSS: each tile is its own oscillator with a
+       co-prime-ish period, started mid-cycle via a negative delay. The eight
+       incommensurate periods never re-align, so which tile spins next reads
+       as an independent random draw — no wave, no repeating sequence. */
+    .d0 { animation-delay: -0.7s; animation-duration: 4.1s; }
+    .d1 { animation-delay: -2.9s; animation-duration: 5.3s; }
+    .d2 { animation-delay: -1.6s; animation-duration: 4.7s; }
+    .d3 { animation-delay: -4.2s; animation-duration: 6.1s; }
+    .d4 { animation-delay: -0.3s; animation-duration: 4.3s; }
+    .d5 { animation-delay: -3.5s; animation-duration: 5.7s; }
+    .d6 { animation-delay: -2.1s; animation-duration: 3.9s; }
+    .d7 { animation-delay: -1.2s; animation-duration: 5.1s; }
+    @keyframes tc-spin {
+      0%   { transform: rotate(0deg); }
+      13%  { transform: rotate(90deg); }
+      100% { transform: rotate(90deg); }
+    }
+    @keyframes tc-pulse {
+      0%, 38%  { transform: scale(1); }
+      45%      { transform: scale(1.14); }
+      52%, 100%{ transform: scale(1); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .t, .dot { animation: none; }
+    }
+  </style>
+  <!-- transparent background: the page supplies the cream field -->
+  <!-- bottom row (lightest, the ramp starts here) -->
+  <rect class="t d0" x="48"  y="276" width="96" height="96" rx="24" fill="#c2e3df"/>
+  <rect class="t d1" x="162" y="276" width="96" height="96" rx="24" fill="#abdbce"/>
+  <rect class="t d2" x="276" y="276" width="96" height="96" rx="24" fill="#94d2bd"/>
+  <!-- middle row -->
+  <rect class="t d3" x="48"  y="162" width="96" height="96" rx="24" fill="#6fc0b1"/>
+  <rect class="t d4" x="162" y="162" width="96" height="96" rx="24" fill="#4fb3a6"/>
+  <rect class="t d5" x="276" y="162" width="96" height="96" rx="24" fill="#2da49e"/>
+  <!-- top row, ending in the frontier dot -->
+  <rect class="t d6" x="48"  y="48"  width="96" height="96" rx="24" fill="#0a9396"/>
+  <rect class="t d7" x="162" y="48"  width="96" height="96" rx="24" fill="#067585"/>
+  <circle class="dot" cx="324" cy="96" r="48" fill="#005f73"/>
+</svg>

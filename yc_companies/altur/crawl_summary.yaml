@@ -1,0 +1,56 @@
+slug: altur
+name: Altur
+website: https://altur.io
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://altur.io
+    route: /
+    file: index.md
+    status: success
+    images_saved: 7
+  - url: https://compliance.altur.io/
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://compliance.altur.io/\","
+  - url: https://www.altur.io/en/blog
+    route: /en/blog
+    file: en/blog.md
+    status: success
+    images_saved: 1
+  - url: https://www.altur.io/en/blog/how-r2-cut-collections-costs-70-percent
+    route: /en/blog/how-r2-cut-collections-costs-70-percent
+    file: en/blog/how-r2-cut-collections-costs-70-percent.md
+    status: success
+    images_saved: 0
+  - url: https://docs.altur.io/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://docs.altur.io/en/documentation/introduction#key-features-and-components
+    route: /en/documentation/introduction
+    file: en/documentation/introduction.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.altur.io/svg/logo-iso.svg
+    file: 01_logo-iso.svg
+  - url: https://www.altur.io/svg/logo-iso.svg
+    file: 02_logo-iso.svg
+  - url: https://www.altur.io/svg/logo-iso.svg
+    file: 03_logo-iso.svg
+  - url: https://www.altur.io/svg/r2.svg
+    file: 04_r2.svg
+  - url: https://www.altur.io/svg/logo.svg
+    file: 05_logo.svg
+  - url: https://www.altur.io/svg/logo.svg
+    file: 06_logo.svg
+  - url: https://www.altur.io/svg/albo.svg
+    file: 07_albo.svg
+  - url: https://www.altur.io/svg/logo.svg
+    file: 08_logo.svg

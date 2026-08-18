@@ -1,0 +1,58 @@
+slug: jarmin
+name: Jarmin
+website: https://jarmin.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://jarmin.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 5
+  - url: https://www.jarmin.ai/#how-it-works
+    route: /
+    file: index.md
+    status: success
+    images_saved: 3
+  - url: https://www.jarmin.ai/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.jarmin.ai/roles/ml-engineer
+    route: /roles/ml-engineer
+    file: roles/ml-engineer.md
+    status: success
+    images_saved: 0
+  - url: https://www.jarmin.ai/roles/financial-analyst
+    route: /roles/financial-analyst
+    file: roles/financial-analyst.md
+    status: success
+    images_saved: 0
+  - url: https://www.jarmin.ai/roles/compliance-analyst
+    route: /roles/compliance-analyst
+    file: roles/compliance-analyst.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.jarmin.ai/logos/lockheed_martin_logo.svg
+    file: 01_lockheed_martin_logo.svg
+  - url: https://www.jarmin.ai/logos/meta_logo.svg
+    file: 02_meta_logo.svg
+  - url: https://www.jarmin.ai/logos/aws-logo.png
+    file: 03_aws-logo.png
+  - url: https://www.jarmin.ai/logos/jp-chase.png
+    file: 04_jp-chase.png
+  - url: https://www.jarmin.ai/logos/apple_logo.svg
+    file: 05_apple_logo.svg
+  - url: https://www.jarmin.ai/logos/lockheed_martin_logo.svg
+    file: 06_lockheed_martin_logo.svg
+  - url: https://www.jarmin.ai/logos/meta_logo.svg
+    file: 07_meta_logo.svg
+  - url: https://www.jarmin.ai/logos/aws-logo.png
+    file: 08_aws-logo.png

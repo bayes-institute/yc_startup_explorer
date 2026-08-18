@@ -1,0 +1,59 @@
+slug: repacket
+name: Repacket
+website: https://repacket.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://repacket.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 6
+  - url: https://www.repacket.com/for/enterprise
+    route: /for/enterprise
+    file: for/enterprise.md
+    status: success
+    images_saved: 2
+  - url: https://www.repacket.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.repacket.com/demo
+    route: /demo
+    file: demo.md
+    status: success
+    images_saved: 0
+  - url: https://www.repacket.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.repacket.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/6793e21cbf750f00f470df62/6793f08f6399608010e2e32d_repacket.svg
+    file: 01_6793f08f6399608010e2e32d_repacket.svg
+  - url: https://cdn.prod.website-files.com/6793e21cbf750f00f470df62/6793f08f6399608010e2e32d_repacket.svg
+    file: 02_6793f08f6399608010e2e32d_repacket.svg
+  - url: >-
+      https://cdn.prod.website-files.com/6793e21cbf750f00f470df62/679e2fba027134b18f601e64_Screenshot%202025-02-01%20at%209.29.07%E2%80%AFAM.png
+    file: 03_679e2fba027134b18f601e64_Screenshot_.png
+  - url: https://cdn.prod.website-files.com/6793e21cbf750f00f470df62/6793e21dbf750f00f470dfc1_placeholder-image.svg
+    file: 04_6793e21dbf750f00f470dfc1_placeholder.svg
+  - url: https://cdn.prod.website-files.com/6793e21cbf750f00f470df62/6793e21dbf750f00f470dfc1_placeholder-image.svg
+    file: 05_6793e21dbf750f00f470dfc1_placeholder.svg
+  - url: https://cdn.prod.website-files.com/6793e21cbf750f00f470df62/6793e21dbf750f00f470dfc1_placeholder-image.svg
+    file: 06_6793e21dbf750f00f470dfc1_placeholder.svg
+  - url: https://cdn.prod.website-files.com/6793e21cbf750f00f470df62/67a92f3cb5f5590dfe7d7bc4_enterprise%20(3).png
+    file: 07_67a92f3cb5f5590dfe7d7bc4_enterprise_.png
+  - url: https://cdn.prod.website-files.com/6793e21cbf750f00f470df62/67a93427f06313e8cbc51221_cost%20reduction%20(1).png
+    file: 08_67a93427f06313e8cbc51221_cost_20redu.png

@@ -1,0 +1,42 @@
+slug: solidroad
+name: Solidroad
+website: https://solidroad.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://solidroad.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://solidroad.com/products/platform
+    route: /products/platform
+    file: products/platform.md
+    status: success
+    images_saved: 0
+  - url: https://solidroad.com/products/security
+    route: /products/security
+    file: products/security.md
+    status: success
+    images_saved: 0
+  - url: https://solidroad.com/demo
+    route: /demo
+    file: demo.md
+    status: success
+    images_saved: 0
+  - url: https://solidroad.com/customers/activecampaign
+    route: /customers/activecampaign
+    file: customers/activecampaign.md
+    status: success
+    images_saved: 0
+  - url: https://solidroad.com/customers
+    route: /customers
+    file: customers.md
+    status: success
+    images_saved: 0
+images: []

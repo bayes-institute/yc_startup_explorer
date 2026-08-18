@@ -1,0 +1,56 @@
+slug: zapier
+name: Zapier
+website: http://zapier.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://zapier.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://zapier.com/developer-platform/integrations
+    route: /developer-platform/integrations
+    file: developer-platform/integrations.md
+    status: success
+    images_saved: 0
+  - url: https://zapier.com/de/developer-platform/integrations
+    route: /de/developer-platform/integrations
+    file: de/developer-platform/integrations.md
+    status: success
+    images_saved: 0
+  - url: https://zapier.com/es/developer-platform/integrations
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://zapier.com/es/develope"
+  - url: https://zapier.com/fr/developer-platform/integrations
+    route: /fr/developer-platform/integrations
+    file: fr/developer-platform/integrations.md
+    status: success
+    images_saved: 0
+  - url: https://zapier.com/ja/developer-platform/integrations
+    route: /ja/developer-platform/integrations
+    file: ja/developer-platform/integrations.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://images.ctfassets.net/27w7hkots21d/7gu3rUoGqUZtEoQModuM55/c46bc09bdc342953e86fe361159fa7ba/mastercard.svg
+    file: 01_mastercard.svg
+  - url: https://images.ctfassets.net/27w7hkots21d/7gu3rUoGqUZtEoQModuM55/c46bc09bdc342953e86fe361159fa7ba/mastercard.svg
+    file: 02_mastercard.svg
+  - url: https://images.ctfassets.net/27w7hkots21d/6i9ZYWQeszBwNy4d3Igtcp/8cc577742dbc9fb66dcff912bcb8b396/dropbox.svg
+    file: 03_dropbox.svg
+  - url: https://images.ctfassets.net/27w7hkots21d/6i9ZYWQeszBwNy4d3Igtcp/8cc577742dbc9fb66dcff912bcb8b396/dropbox.svg
+    file: 04_dropbox.svg
+  - url: https://images.ctfassets.net/27w7hkots21d/6cHWnB6kxBiwIGb1NXYTJL/1bc386e0070fe5fd1aae71c246817ff5/shopify.svg
+    file: 05_shopify.svg
+  - url: https://images.ctfassets.net/27w7hkots21d/6cHWnB6kxBiwIGb1NXYTJL/1bc386e0070fe5fd1aae71c246817ff5/shopify.svg
+    file: 06_shopify.svg
+  - url: https://images.ctfassets.net/27w7hkots21d/6ZlxD9fT2IJougjMW0u6QD/eb30b804d61575988e8b9acd4743742c/cursor.svg
+    file: 07_cursor.svg
+  - url: https://images.ctfassets.net/27w7hkots21d/6ZlxD9fT2IJougjMW0u6QD/eb30b804d61575988e8b9acd4743742c/cursor.svg
+    file: 08_cursor.svg

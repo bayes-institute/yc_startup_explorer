@@ -1,0 +1,58 @@
+slug: shipbob
+name: ShipBob
+website: http://shipbob.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://shipbob.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.shipbob.com/product/
+    route: /product/
+    file: product.md
+    status: success
+    images_saved: 0
+  - url: https://www.shipbob.com/product/wms/
+    route: /product/wms/
+    file: product/wms.md
+    status: success
+    images_saved: 0
+  - url: https://www.shipbob.com/product/powered-by/
+    route: /product/powered-by/
+    file: product/powered-by.md
+    status: success
+    images_saved: 0
+  - url: https://www.shipbob.com/product/ai/
+    route: /product/ai/
+    file: product/ai.md
+    status: success
+    images_saved: 0
+  - url: https://www.shipbob.com/product/outsourced-fulfillment/
+    route: /product/outsourced-fulfillment/
+    file: product/outsourced-fulfillment.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.shipbob.com/wp-content/uploads/2025/01/51b534faafb58f487d6ee21745fa0189.png?w=1280px
+    file: 01_51b534faafb58f487d6ee21745fa0189.png
+  - url: https://www.shipbob.com/wp-content/uploads/2024/05/ae0168cea02b2138502219f0cef49135.png?w=1280px
+    file: 02_ae0168cea02b2138502219f0cef49135.png
+  - url: https://www.shipbob.com/wp-content/uploads/2024/05/883097f05ff2256dc7f6c485e28a6a59.png?w=1280px
+    file: 03_883097f05ff2256dc7f6c485e28a6a59.png
+  - url: https://www.shipbob.com/wp-content/uploads/2025/10/b3018365eccf3d53a93cc33cda41b32c.png?w=1280px
+    file: 04_b3018365eccf3d53a93cc33cda41b32c.png
+  - url: https://www.shipbob.com/wp-content/uploads/2026/01/107a49b54cf6076872585d3d90d21ba6.png?w=1280px
+    file: 05_107a49b54cf6076872585d3d90d21ba6.png
+  - url: https://www.shipbob.com/wp-content/uploads/2026/01/107a49b54cf6076872585d3d90d21ba6.png?w=1280px
+    file: 06_107a49b54cf6076872585d3d90d21ba6.png
+  - url: https://www.shipbob.com/wp-content/uploads/2022/04/Chamberlain_Coffee_Logo.png?w=1280px
+    file: 07_Chamberlain_Coffee_Logo.png
+  - url: https://www.shipbob.com/wp-content/uploads/2025/03/6b9d6393009bf958b7f446c0e0538448-e1742835455805.png?w=1280px
+    file: 08_6b9d6393009bf958b7f446c0e0538448-e17.png

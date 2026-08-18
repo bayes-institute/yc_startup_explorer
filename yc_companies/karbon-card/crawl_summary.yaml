@@ -1,0 +1,60 @@
+slug: karbon-card
+name: Karbon Card
+website: https://www.karboncard.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.karboncard.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.karboncard.com/feature
+    route: /feature
+    file: feature.md
+    status: success
+    images_saved: 0
+  - url: https://www.karboncard.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.karboncard.com/blog/platform-tax-statements-upwork-india
+    route: /blog/platform-tax-statements-upwork-india
+    file: blog/platform-tax-statements-upwork-india.md
+    status: success
+    images_saved: 0
+  - url: https://www.karboncard.com/accept-international-payments-india
+    route: /accept-international-payments-india
+    file: accept-international-payments-india.md
+    status: success
+    images_saved: 0
+  - url: https://www.karboncard.com/outward-remittance-india
+    route: /outward-remittance-india
+    file: outward-remittance-india.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/670ceff4b2fa1be44c3929a5/680f6ef499b70cb8ce90b272_Karbon%20AiA%20Asset-01.webp
+    file: 01_680f6ef499b70cb8ce90b272_Karbon_20Ai.webp
+  - url: https://cdn.prod.website-files.com/670ceff4b2fa1be44c3929a5/67936f1eab8fdd86f27b9e5c_Karbon%20Card%20Logo%201.svg
+    file: 02_67936f1eab8fdd86f27b9e5c_Karbon_20Ca.svg
+  - url: https://cdn.prod.website-files.com/670ceff4b2fa1be44c3929a5/6876142c0e6ee405de91b3a3_Logo_of_IDFC_First_Bank.svg
+    file: 03_6876142c0e6ee405de91b3a3_Logo_of_IDF.svg
+  - url: https://cdn.prod.website-files.com/62434fa732124a0fb112aab4/62434fa732124a91e612aae8_quote-mark.svg
+    file: 04_62434fa732124a91e612aae8_quote-mark.svg
+  - url: https://cdn.prod.website-files.com/62434fa732124a0fb112aab4/62434fa732124a91e612aae8_quote-mark.svg
+    file: 05_62434fa732124a91e612aae8_quote-mark.svg
+  - url: https://cdn.prod.website-files.com/62434fa732124a0fb112aab4/62434fa732124a91e612aae8_quote-mark.svg
+    file: 06_62434fa732124a91e612aae8_quote-mark.svg
+  - url: >-
+      https://cdn.prod.website-files.com/6732ede3c32a0faadbd4a3e8/6993c742374677851fa61c58_w-8ben-indian-freelancers-guide.png
+    file: 07_6993c742374677851fa61c58_w-8ben-indi.png
+  - url: >-
+      https://cdn.prod.website-files.com/6732ede3c32a0faadbd4a3e8/6993b931c7c44da3b78bb498_platform-tax-statements-upwork-india.png
+    file: 08_6993b931c7c44da3b78bb498_platform-ta.png

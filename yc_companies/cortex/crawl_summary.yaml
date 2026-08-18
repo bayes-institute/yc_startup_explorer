@@ -1,0 +1,58 @@
+slug: cortex
+name: Cortex
+website: https://cortex.io/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://cortex.io/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.cortex.io/solutions/platform-teams
+    route: /solutions/platform-teams
+    file: solutions/platform-teams.md
+    status: success
+    images_saved: 0
+  - url: https://www.cortex.io/solutions/production-readiness
+    route: /solutions/production-readiness
+    file: solutions/production-readiness.md
+    status: success
+    images_saved: 0
+  - url: https://www.cortex.io/podcasts/why-production-readiness-at-xero-starts-with-the-customer
+    route: /podcasts/why-production-readiness-at-xero-starts-with-the-customer
+    file: podcasts/why-production-readiness-at-xero-starts-with-the-customer.md
+    status: success
+    images_saved: 0
+  - url: https://www.cortex.io/posts/how-to-create-a-great-production-readiness-checklist
+    route: /posts/how-to-create-a-great-production-readiness-checklist
+    file: posts/how-to-create-a-great-production-readiness-checklist.md
+    status: success
+    images_saved: 0
+  - url: https://www.cortex.io/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.cortex.io/_next/static/media/sides-white-blocks_left.6e78bccd.svg
+    file: 01_sides-white-blocks_left_6e78bccd.svg
+  - url: https://www.cortex.io/_next/static/media/sides-white-blocks_right.7d46b2b8.svg
+    file: 02_sides-white-blocks_right_7d46b2b8.svg
+  - url: https://www.cortex.io/_next/static/media/hover-shine.615d06fc.svg
+    file: 03_hover-shine_615d06fc.svg
+  - url: https://www.cortex.io/_next/static/media/hover-shine.615d06fc.svg
+    file: 04_hover-shine_615d06fc.svg
+  - url: https://www.cortex.io/_next/static/media/hover-shine.615d06fc.svg
+    file: 05_hover-shine_615d06fc.svg
+  - url: https://www.cortex.io/_next/static/media/timeline-asset-2.6ca4409f.svg
+    file: 06_timeline-asset-2_6ca4409f.svg
+  - url: https://www.cortex.io/_next/static/media/metric-hover.b816c0d6.svg
+    file: 07_metric-hover_b816c0d6.svg
+  - url: https://www.cortex.io/_next/static/media/metric-hover.b816c0d6.svg
+    file: 08_metric-hover_b816c0d6.svg

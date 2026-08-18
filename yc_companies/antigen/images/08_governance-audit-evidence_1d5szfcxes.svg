@@ -1,0 +1,73 @@
+<svg width="590" height="210" viewBox="0 0 590 210" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g transform="translate(115 30) scale(.75)">
+  <!-- Exposed edges of historical records stop at the current ledger -->
+  <g stroke="#271812" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <path d="M150 50V14H46v128h36" stroke-opacity=".16" stroke-width="1.1" stroke-dasharray="1.5 4"/>
+    <path d="M162 50V26H58v128h24" stroke-opacity=".22" stroke-width="1.3"/>
+    <path d="M174 50V38H70v128h12" stroke-opacity=".28" stroke-width="1.3"/>
+    <rect x="82" y="50" width="104" height="128" stroke-opacity=".4" stroke-width="1.3"/>
+  </g>
+
+  <!-- Append-only event rows -->
+  <g stroke="#271812" stroke-opacity=".34" stroke-width="1.3">
+    <rect x="96" y="71" width="6" height="6"/>
+    <rect x="96" y="93" width="6" height="6"/>
+    <rect x="96" y="137" width="6" height="6"/>
+    <rect x="96" y="159" width="6" height="6"/>
+  </g>
+  <g stroke="#271812" stroke-opacity=".3" stroke-width="1.3" stroke-linecap="round">
+    <path d="M110 74h62"/>
+    <path d="M110 96h62"/>
+    <path d="M110 140h62"/>
+    <path d="M110 162h62"/>
+  </g>
+  <rect x="96" y="115" width="6" height="6" fill="#E45912"/>
+  <path d="M110 118h62" stroke="#E45912" stroke-width="1.5" stroke-linecap="round"/>
+
+  <!-- Ledger rows converge into one event stream -->
+  <g stroke="#271812" stroke-opacity=".3" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M186 74h16l22 22v14"/>
+    <path d="M186 96h20l18 18"/>
+    <path d="M186 140h20l18-18"/>
+    <path d="M186 162h16l22-22v-14"/>
+  </g>
+  <path d="M186 118h174" stroke="#E45912" stroke-width="1.5" stroke-linecap="round"/>
+
+  <!-- Directional packets on the stream -->
+  <g fill="#E45912">
+    <path d="m254 114 4 4-4 4-4-4z"/>
+    <path d="m292 114 4 4-4 4-4-4z"/>
+    <path d="m330 114 4 4-4 4-4-4z"/>
+  </g>
+
+  <!-- The stream fans out to connected SIEM destinations -->
+  <g stroke="#271812" stroke-opacity=".16" stroke-width="1.1" stroke-dasharray="1.5 4" stroke-linecap="round">
+    <path d="M360 24v78"/>
+    <path d="M360 134v42"/>
+    <path d="M420 22v30"/>
+    <path d="M420 84v22"/>
+    <path d="M420 138v12"/>
+    <path d="M420 184v8"/>
+  </g>
+  <g stroke="#271812" stroke-opacity=".3" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M360 118h8l28-49h9"/>
+    <path d="M360 118h45"/>
+    <path d="M360 118h8l28 49h9"/>
+  </g>
+  <path d="M360 118h45" stroke="#E45912" stroke-width="1.5" stroke-linecap="round"/>
+
+  <!-- Abstract connected-system cards; product logos appear below the diagram -->
+  <g stroke="#271812" stroke-opacity=".4" stroke-width="1.3">
+    <rect x="405" y="58" width="30" height="22" rx="2"/>
+    <rect x="405" y="156" width="30" height="22" rx="2"/>
+  </g>
+  <rect x="405" y="107" width="30" height="22" rx="2" stroke="#E45912" stroke-width="1.5"/>
+  <g stroke="#271812" stroke-opacity=".3" stroke-width="1.3" stroke-linecap="round">
+    <path d="M413 66h14M413 72h9"/>
+    <path d="M413 164h10M413 170h14"/>
+  </g>
+  <g stroke="#E45912" stroke-width="1.5" stroke-linecap="round">
+    <path d="M413 115h14M413 121h10"/>
+  </g>
+  </g>
+</svg>

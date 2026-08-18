@@ -1,0 +1,722 @@
+[
+  {
+    "slug": "magnaplay",
+    "l1": "Vertical Intelligence",
+    "l2": "Media & Entertainment",
+    "l3": "Gaming & Sports Industry Tools",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Content, Design & Media Production",
+    "rationale": "MagnaPlay is a SaaS platform specifically for translating video games, a workflow unique to the games industry. Translation tooling for game studios belongs in the gaming vertical rather than general content production."
+  },
+  {
+    "slug": "magnetic",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Magnetic is an AI tax preparer for CPA firms, scanning client documents including K-1s and Schedule Cs — a core accounting/tax workflow sold to professional accounting firms."
+  },
+  {
+    "slug": "magnitude",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.68,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Magnitude removes the friction of setting up local AI models for coding, targeting developers who want to use local LLMs in their coding workflow. While it touches enabling-layer concerns (model runtimes), the end product is a coding acceleration tool for developers."
+  },
+  {
+    "slug": "maia",
+    "l1": "Personal AI",
+    "l2": "Relate & Belong",
+    "l3": "Social, Companionship & Communication",
+    "confidence": 0.88,
+    "adjacent": "Personal AI > Health & Wellbeing > Personal Health, Fitness & Wellness",
+    "rationale": "Maia is a consumer-facing AI relationship app offering daily activities and advice trained by relationship experts to help couples connect — a direct social/companionship personal AI product."
+  },
+  {
+    "slug": "maingen",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Synthetic & Multimodal Data",
+    "confidence": 0.75,
+    "adjacent": "Enabling AI > Models & Training > Training, Fine-tuning & Optimization",
+    "rationale": "Maingen builds RL (reinforcement learning) environments for industrial operations so that frontier AI labs can train their models — the core product is training data/environments for AI builders, fitting the synthetic/simulation data category."
+  },
+  {
+    "slug": "maitai",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.72,
+    "adjacent": "Enabling AI > Models & Training > Training, Fine-tuning & Optimization",
+    "rationale": "Maitai autocorrects faulty model output in real-time and automatically improves AI reliability in production — an observability/quality control layer for deployed AI applications."
+  },
+  {
+    "slug": "maitian-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Retail & E-commerce Operations",
+    "confidence": 0.78,
+    "adjacent": "Embodied AI > Industrial Autonomy > Industrial, Warehouse & Field Robots",
+    "rationale": "Maitian AI builds computer-vision-powered grab-and-go retail stores (Amazon Go-style), automating the checkout and retail experience — a retail operations product, though the physical kiosk gives it an embodied AI adjacent flavor."
+  },
+  {
+    "slug": "maive",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Construction & Field Operations",
+    "confidence": 0.70,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Maive is an AI automation platform for home-services contractors — a field-service operations tool for the built world. Home services contracting (HVAC, plumbing, etc.) is classified under Built World field operations."
+  },
+  {
+    "slug": "makeasite",
+    "l1": "Personal AI",
+    "l2": "Create & Produce",
+    "l3": "Personal Creation & Productivity",
+    "confidence": 0.62,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Makeasite is a prompt-to-website tool framed for individual users to create and share websites — more of a personal creation tool than a developer platform, though the boundary with no-code AI app builders is thin."
+  },
+  {
+    "slug": "malloc-inc",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Testing, Quality & App Security",
+    "confidence": 0.65,
+    "adjacent": "Enabling AI > Deploy & Control > AI Security, Safety & Governance",
+    "rationale": "Malloc monitors and prevents unauthorized data recording/transmission from mobile devices — a mobile cybersecurity product aimed at enterprise device security, sitting in the application security domain."
+  },
+  {
+    "slug": "manaflow",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.75,
+    "adjacent": "Horizontal Work > Software Engineering & IT > Coding, Build & Documentation",
+    "rationale": "Manaflow is an open-source applied AI lab building developer tools (including the cmux terminal multiplexer), targeting AI application builders — an enabling-layer dev tooling company."
+  },
+  {
+    "slug": "mandel-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Manufacturing, Quality & Maintenance",
+    "confidence": 0.70,
+    "adjacent": "Horizontal Work > Business Operations > Finance, Accounting & Procurement",
+    "rationale": "Mandel AI is an AI supply chain coordinator specifically for manufacturing procurement teams, automating supplier emails and spreadsheet workflows — deeply embedded in industrial operations rather than generic procurement."
+  },
+  {
+    "slug": "mango-health",
+    "l1": "Personal AI",
+    "l2": "Health & Wellbeing",
+    "l3": "Personal Health, Fitness & Wellness",
+    "confidence": 0.65,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "Mango Health describes itself as an 'AI Guide for OCD' for a consumer/patient audience, framed as personal therapy support rather than a clinical decision-support tool sold to providers — making it Personal AI health."
+  },
+  {
+    "slug": "mango-medical-inc",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Clinical Care, Diagnostics & Documentation",
+    "confidence": 0.93,
+    "adjacent": null,
+    "rationale": "Mango Medical builds agentic surgical planning AI for orthopedic surgery, delivering surgeon-ready plans — a direct clinical decision-support tool for orthopedic surgeons."
+  },
+  {
+    "slug": "mangodesk",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Synthetic & Multimodal Data",
+    "confidence": 0.72,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Mangodesk builds production-grade RL (reinforcement learning) environments to help AI models learn real-world workflows — the core product is simulation/environment data for training AI agents."
+  },
+  {
+    "slug": "manicule",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.62,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Manicule does 'AgentRel' — getting companies discovered and used by AI agents through developer documentation and technical content — essentially a new form of marketing/growth for the agentic AI era, bought by companies wanting AI agent distribution."
+  },
+  {
+    "slug": "manifold-freight",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Logistics, Supply Chain & Fleet",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Manifold Freight aggregates spot freight opportunities for Carriers, Brokers, and Shippers — a logistics marketplace for freight procurement that is squarely within supply chain operations."
+  },
+  {
+    "slug": "manufact",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.88,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Manufact is a cloud platform for deploying MCP servers and building Claude/ChatGPT plugin apps — infrastructure specifically for the MCP ecosystem and AI agent connectors."
+  },
+  {
+    "slug": "marblism",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Enterprise Agents & AI Coworkers",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Revenue > Sales & Prospecting",
+    "rationale": "Marblism provides AI employees that handle multiple business tasks (sales emails, social media, ads, inbox management) autonomously — a broad-purpose AI coworker rather than a single-function sales or marketing tool."
+  },
+  {
+    "slug": "marengo",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Real Estate, Architecture & Property",
+    "confidence": 0.70,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Manufacturing, Quality & Maintenance",
+    "rationale": "Marengo automates engineering design for data centers — an architectural/structural design tool for a specific building type, placing it in the Built World design segment."
+  },
+  {
+    "slug": "marft",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.80,
+    "adjacent": "Enabling AI > Models & Training > Foundation & Domain Models",
+    "rationale": "Marft creates embeddable ML models delivered via web/API to application developers — an enabling-layer API/SDK product for developers building AI-powered applications."
+  },
+  {
+    "slug": "markit",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Logistics, Supply Chain & Fleet",
+    "confidence": 0.70,
+    "adjacent": "Horizontal Work > Business Operations > Legal, Compliance & Risk",
+    "rationale": "MarkIt builds AI agents for trade compliance (tariff classification, customs workflows) operating within freight broker and importer workflows — a logistics/trade vertical tool, though compliance is a close second."
+  },
+  {
+    "slug": "markov",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Acquisition & Labeling",
+    "confidence": 0.90,
+    "adjacent": "Enabling AI > Data & Context > Synthetic & Multimodal Data",
+    "rationale": "Markov sources high-quality tasks and data specifically to train computer-use AI models — a data sourcing and labeling company for the AI training pipeline."
+  },
+  {
+    "slug": "marqvision",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Legal, Compliance & Risk",
+    "confidence": 0.78,
+    "adjacent": "Vertical Intelligence > Media & Entertainment > Media, Creator & Entertainment Operations",
+    "rationale": "MarqVision is IP operating software for brands and content companies — protecting trademarks, copyrights, and intellectual property rights — a legal/compliance function applicable across industries."
+  },
+  {
+    "slug": "marr-labs",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Customer Support & Success",
+    "confidence": 0.65,
+    "adjacent": "Enabling AI > Build & Orchestrate > Voice & Speech Infrastructure",
+    "rationale": "Marr Labs builds AI voice agents for phone-based jobs including call center sales and support — primarily sold as a customer-facing voice agent service to businesses, sitting in customer support automation rather than voice infrastructure."
+  },
+  {
+    "slug": "mars-auto",
+    "l1": "Embodied AI",
+    "l2": "Autonomous Mobility",
+    "l3": "Vehicles, Drones & Navigation",
+    "confidence": 0.97,
+    "adjacent": null,
+    "rationale": "Mars Auto builds autonomous trucks for fully automated long-haul freight shipping — a pure autonomous vehicle hardware-software company."
+  },
+  {
+    "slug": "martini",
+    "l1": "Vertical Intelligence",
+    "l2": "Media & Entertainment",
+    "l3": "Media, Creator & Entertainment Operations",
+    "confidence": 0.75,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Content, Design & Media Production",
+    "rationale": "Martini is a collaborative AI-native platform for professional filmmaking in the generative media era — purpose-built for the film and media production industry, though the line to general content production is close."
+  },
+  {
+    "slug": "mashgin",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Retail & E-commerce Operations",
+    "confidence": 0.68,
+    "adjacent": "Embodied AI > Industrial Autonomy > Industrial, Warehouse & Field Robots",
+    "rationale": "Mashgin creates computer-vision self-checkout kiosks for retail settings — a physical retail automation product. While it has embodied AI characteristics, its primary value is retail checkout operations, so the retail vertical is the best home."
+  },
+  {
+    "slug": "mastra",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.97,
+    "adjacent": null,
+    "rationale": "Mastra is a JavaScript framework for building AI agents — a canonical agent framework and orchestration product for developers."
+  },
+  {
+    "slug": "mathos",
+    "l1": "Personal AI",
+    "l2": "Learn & Advance",
+    "l3": "Learning, Tutoring & Career",
+    "confidence": 0.80,
+    "adjacent": "Vertical Intelligence > Education & Training > Institutional Learning & Teaching",
+    "rationale": "Mathos (MathGPTPro) is a consumer AI math problem solver that enables academic performance for individual students — a personal tutoring tool, though it also serves classroom settings."
+  },
+  {
+    "slug": "matterport",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Real Estate, Architecture & Property",
+    "confidence": 0.75,
+    "adjacent": "Vertical Intelligence > Built World > Construction & Field Operations",
+    "rationale": "Matterport creates 3D digital twins of physical spaces, with primary adoption in real estate for property tours, architectural documentation, and building intelligence — squarely in the Built World property segment."
+  },
+  {
+    "slug": "maven",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Voice & Speech Infrastructure",
+    "confidence": 0.80,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Maven provides a payments API specifically enabling AI voice agents to collect payments over the phone — infrastructure tooling for the voice agent developer ecosystem."
+  },
+  {
+    "slug": "maven-bio",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Labs, Trials & Biomanufacturing",
+    "confidence": 0.68,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Search, Research & Analytics",
+    "rationale": "Maven Bio is a market intelligence platform for life sciences professionals to research clinical trials, competitive landscape, and treatment data — a life-sciences-specific intelligence tool, though the research analytics function is horizontally adjacent."
+  },
+  {
+    "slug": "maxi",
+    "l1": "Personal AI",
+    "l2": "Manage Life",
+    "l3": "Personal Finance, Shopping & Home",
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Maxi is an iMessage-based AI agent for personal finances connecting to individual accounts — a clear personal finance management tool for consumers."
+  },
+  {
+    "slug": "maximal",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Logistics, Supply Chain & Fleet",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Maximal builds autonomous systems for truckload freight planning with context-aware algorithms for load optimization — a precision logistics planning tool for the freight industry."
+  },
+  {
+    "slug": "may-mobility",
+    "l1": "Embodied AI",
+    "l2": "Autonomous Mobility",
+    "l3": "Vehicles, Drones & Navigation",
+    "confidence": 0.97,
+    "adjacent": null,
+    "rationale": "May Mobility is a leader in autonomous vehicle technology with 300,000+ autonomous miles deployed — a full-stack AV company with hardware and software inseparable from its value proposition."
+  },
+  {
+    "slug": "maya-labs",
+    "l1": "Enabling AI",
+    "l2": "Models & Training",
+    "l3": "AI Research & Reasoning Systems",
+    "confidence": 0.80,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Maya Labs is an applied research lab building self-programming machines — advancing AI reasoning and autonomous cognition as the core product output, fitting the AI research and reasoning systems category."
+  },
+  {
+    "slug": "mayflower",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "HR, Recruiting & Workforce",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Business Operations > Legal, Compliance & Risk",
+    "rationale": "Mayflower automates HR immigration screening, eligibility checks, and compliance — an HR workflow plug-in addressing the intersection of workforce management and immigration compliance."
+  },
+  {
+    "slug": "maywood",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.68,
+    "adjacent": "Horizontal Work > Business Operations > Enterprise Agents & AI Coworkers",
+    "rationale": "Maywood is described as 'finance-compliant' and works across network, pipeline, and active projects for financial professionals — the finance-compliance requirement and financial sector orientation place it in financial services vertical AI."
+  },
+  {
+    "slug": "mbodi-ai",
+    "l1": "Embodied AI",
+    "l2": "Industrial Autonomy",
+    "l3": "Industrial, Warehouse & Field Robots",
+    "confidence": 0.90,
+    "adjacent": "Embodied AI > Robotics Platforms > General Robotics & Enabling Hardware",
+    "rationale": "Mbodi AI builds industrial robots that learn new skills through natural language and operate reliably in production — physical robotic systems for industrial automation."
+  },
+  {
+    "slug": "mdalgorithms-inc",
+    "l1": "Personal AI",
+    "l2": "Health & Wellbeing",
+    "l3": "Personal Health, Fitness & Wellness",
+    "confidence": 0.70,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "MDalgorithms 'democratizes dermatology' with AI-powered consumer solutions for skin and hair conditions — framed as consumer health access rather than clinical software sold to providers."
+  },
+  {
+    "slug": "mdhub",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.82,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "mdhub is an AI-native operating system for behavioral health clinics combining AI workers with EHR and CRM — primarily clinic operations (scheduling, patient management, billing) rather than clinical decision support."
+  },
+  {
+    "slug": "mecha-health",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Clinical Care, Diagnostics & Documentation",
+    "confidence": 0.97,
+    "adjacent": null,
+    "rationale": "Mecha Health builds foundation models to automate x-ray analysis for radiologists — a core medical imaging diagnostics AI product."
+  },
+  {
+    "slug": "medicare-vox-fka-fair-square",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Insurance Distribution & Operations",
+    "confidence": 0.88,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Administration, RCM & Patient Access",
+    "rationale": "Medicare Vox builds an AI health insurance agent for Medicare enrollment — health insurance distribution is classified under Insurance Distribution & Operations."
+  },
+  {
+    "slug": "medisearch",
+    "l1": "Personal AI",
+    "l2": "Health & Wellbeing",
+    "l3": "Personal Health, Fitness & Wellness",
+    "confidence": 0.68,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "MediSearch gives individuals direct answers to medical questions from trustworthy sources — a consumer-facing medical search engine rather than a clinical tool sold to providers."
+  },
+  {
+    "slug": "medium-biosciences",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Drug Discovery & Biological R&D",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Medium Biosciences uses AI and protein design to create experimentally validated affinity reagents (molecular tools) — a life sciences R&D product in the AI-driven biological discovery space."
+  },
+  {
+    "slug": "melder",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Meetings, Documents & Collaboration",
+    "confidence": 0.80,
+    "adjacent": "Horizontal Work > Business Operations > Finance, Accounting & Procurement",
+    "rationale": "Melder is an Excel add-in bringing AI formulas and document analysis into spreadsheets — a document/data productivity tool for knowledge workers, with a secondary finance use case."
+  },
+  {
+    "slug": "mem0",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Retrieval, Memory & Knowledge",
+    "confidence": 0.97,
+    "adjacent": null,
+    "rationale": "Mem0 is an intelligent memory layer for AI assistants and agents, enabling personalized AI interactions — a canonical retrieval and memory infrastructure product for AI builders."
+  },
+  {
+    "slug": "memora-health",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Memora Health digitizes and automates complex care workflows for healthcare organizations, making them simple for patients — a care coordination and patient engagement platform for health systems."
+  },
+  {
+    "slug": "mendral",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "DevOps, SRE & IT Operations",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Mendral is an AI DevOps Engineer that autonomously handles CI failures, observes, diagnoses, and acts — a direct SRE/DevOps automation tool."
+  },
+  {
+    "slug": "menten-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Drug Discovery & Biological R&D",
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Menten AI designs peptide and protein therapeutics using quantum computing and machine learning — a computational drug design company squarely in life sciences R&D."
+  },
+  {
+    "slug": "mentra",
+    "l1": "Embodied AI",
+    "l2": "Robotics Platforms",
+    "l3": "General Robotics & Enabling Hardware",
+    "confidence": 0.68,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Mentra builds the open-source operating system for smart glasses hardware — an enabling platform layer for AI-powered wearable hardware, sitting at the intersection of Embodied AI platforms and Enabling AI software."
+  },
+  {
+    "slug": "mentum",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Mentum is an AI assistant for procurement and strategic sourcing, helping teams streamline supplier selection and sourcing workflows — a cross-industry procurement tool."
+  },
+  {
+    "slug": "menza",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Search, Research & Analytics",
+    "confidence": 0.80,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Retail & E-commerce Operations",
+    "rationale": "Menza is an AI data analyst for consumer brands that connects all data sources for business intelligence — a cross-functional analytics tool, though it focuses on CPG/retail brands."
+  },
+  {
+    "slug": "mercator",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Search, Research & Analytics",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Mercator is an AI-assisted data analytics platform for writing faster and smarter SQL — a business intelligence and data analytics tool for data teams."
+  },
+  {
+    "slug": "mercoa",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.70,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Mercoa is an AI agent for billpay platforms to drive virtual card volume from AP customers — financial payments infrastructure for fintech platforms, sitting in payments/banking vertical."
+  },
+  {
+    "slug": "mercura",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Logistics, Supply Chain & Fleet",
+    "confidence": 0.72,
+    "adjacent": "Vertical Intelligence > Built World > Construction & Field Operations",
+    "rationale": "Mercura automates quotes and orders for distributors and manufacturers in the construction supply chain — a supply chain automation tool for construction industry distribution."
+  },
+  {
+    "slug": "meridian-industries",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Search, Research & Analytics",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Meridian's Index product is a modern business intelligence platform for data teams and analysts to rapidly create and share insights — a horizontal BI/analytics tool."
+  },
+  {
+    "slug": "merlin-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Construction & Field Operations",
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Merlin AI is an AI-powered ERP specifically for construction companies, providing a unified platform for construction operations — a construction vertical software product."
+  },
+  {
+    "slug": "mesh-2",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Mesh eliminates accrual spreadsheets for faster month-end close for mid-to-enterprise finance teams — a core accounting automation product."
+  },
+  {
+    "slug": "mesmer",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Business Operations > Enterprise Agents & AI Coworkers",
+    "rationale": "Mesmer is an operating system for agentic engineering teams, accelerating software development through AI — primarily a software development productivity platform for engineering teams."
+  },
+  {
+    "slug": "metal",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Search, Research & Analytics",
+    "rationale": "Metal is an AI context platform for private capital firms, providing knowledge and context infrastructure for investment professionals — a vertical intelligence tool specific to private equity/venture capital."
+  },
+  {
+    "slug": "metal-2",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.68,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Metal (metal-2) is an AI OS for founders navigating venture fundraising — specifically serving the startup-to-VC fundraising process, which is a financial services workflow, though it could also be seen as general business operations."
+  },
+  {
+    "slug": "meteor",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Browser & Computer-Use Infrastructure",
+    "confidence": 0.88,
+    "adjacent": "Personal AI > Assist & Discover > Personal Assistants & Search",
+    "rationale": "Meteor is an AI-native browser (Chrome alternative) designed to let AI agents do work autonomously — execution infrastructure for browser-based AI agent operations."
+  },
+  {
+    "slug": "meticulate",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Meticulate is an AI-native sales platform making it easy for B2B sales teams to send stellar outbound messaging at scale — a direct sales prospecting and outbound tool."
+  },
+  {
+    "slug": "metis",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.88,
+    "adjacent": "Enabling AI > Deploy & Control > Evaluation, Observability & FinOps",
+    "rationale": "Metis builds infrastructure enabling AI agents to reliably perform complex tasks in production — an agent reliability and orchestration infrastructure company."
+  },
+  {
+    "slug": "metorial",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Business Operations > Enterprise Agents & AI Coworkers",
+    "rationale": "Metorial provides agentic infrastructure giving every employee, agent, and AI client a unified place to connect tools and skills with governance — an agent orchestration/coordination infrastructure platform."
+  },
+  {
+    "slug": "metoro",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "DevOps, SRE & IT Operations",
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Metoro is an AI SRE for Kubernetes teams, providing autonomous root cause analysis and automatic fix PRs — a core SRE/DevOps operations tool."
+  },
+  {
+    "slug": "metreecs",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Retail & E-commerce Operations",
+    "confidence": 0.92,
+    "adjacent": null,
+    "rationale": "Metreecs provides AI-powered demand forecasting for retailers to plan, buy, and allocate products — a core retail operations intelligence tool."
+  },
+  {
+    "slug": "metriport",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.72,
+    "adjacent": "Enabling AI > Data & Context > Data Pipelines & Transformation",
+    "rationale": "Metriport provides real-time access to medical data for 300M+ US individuals via open-source infrastructure — a healthcare data platform that is specific enough to healthcare data flows to sit in the healthcare vertical rather than generic data pipelines."
+  },
+  {
+    "slug": "mica-ai",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Pipelines & Transformation",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Mica AI agents replace data ops teams fixing bad or missing data in pipelines — a data quality and transformation automation product for the AI data infrastructure layer."
+  },
+  {
+    "slug": "micsi",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Clinical Care, Diagnostics & Documentation",
+    "confidence": 0.97,
+    "adjacent": null,
+    "rationale": "MICSI introduces AI software that doubles MRI resolution and halves scan time — a direct clinical medical imaging diagnostic tool for imaging centers."
+  },
+  {
+    "slug": "middleware",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.90,
+    "adjacent": "Horizontal Work > Software Engineering & IT > DevOps, SRE & IT Operations",
+    "rationale": "Middleware is a full-stack cloud observability platform for dev and ops teams to debug issues faster — a production monitoring and observability tool, primarily serving AI/cloud workloads."
+  },
+  {
+    "slug": "midplane",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "AI Security, Safety & Governance",
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Midplane is a safety layer protecting databases from AI coding agents (like Cursor and Claude) making incorrect modifications — an AI-specific security and governance tool for agentic systems."
+  },
+  {
+    "slug": "midrender",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Content, Design & Media Production",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Revenue > Marketing, Advertising & Growth",
+    "rationale": "Midrender is a visual editor for creating motion graphics and product launch videos powered by AI — a professional content production tool for marketing teams."
+  },
+  {
+    "slug": "midship",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Legal, Compliance & Risk",
+    "confidence": 0.88,
+    "adjacent": "Horizontal Work > Business Operations > Finance, Accounting & Procurement",
+    "rationale": "Midship rebuilds internal audit and SOX (Sarbanes-Oxley) testing with AI agents — a compliance and regulatory audit automation tool."
+  },
+  {
+    "slug": "milk-video",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Milk Video is a video marketing platform for creating short-form marketing videos and video testimonials — a marketing content tool for marketers."
+  },
+  {
+    "slug": "milky-way-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Retail & E-commerce Operations",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Milky Way AI helps CPG brands understand product display, pricing, and competitive positioning across millions of stores globally — a retail intelligence platform for consumer goods brands."
+  },
+  {
+    "slug": "million",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.72,
+    "adjacent": "Enabling AI > Deploy & Control > AI Security, Safety & Governance",
+    "rationale": "Million provides tools for agent verification — testing and confirming that AI agent code and outputs actually work correctly — an evaluation/quality assurance product for the agentic AI layer."
+  },
+  {
+    "slug": "milo",
+    "l1": "Personal AI",
+    "l2": "Manage Life",
+    "l3": "Personal Finance, Shopping & Home",
+    "confidence": 0.85,
+    "adjacent": "Personal AI > Assist & Discover > Personal Assistants & Search",
+    "rationale": "Milo is a Family AI copilot helping busy parents tackle the daily details and invisible load of family life — a consumer life management tool, though it spans multiple personal AI sub-functions."
+  }
+]

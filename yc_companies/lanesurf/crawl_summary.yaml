@@ -1,0 +1,58 @@
+slug: lanesurf
+name: Lanesurf
+website: https://www.lanesurf.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.lanesurf.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.lanesurf.com/index.html
+    route: /index.html
+    file: index.html.md
+    status: success
+    images_saved: 0
+  - url: https://apps.lanesurf.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://feeds.lanesurf.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://feeds.lanesurf.com/service/tms-production-integration
+    route: /service/tms-production-integration
+    file: service/tms-production-integration.md
+    status: success
+    images_saved: 0
+  - url: https://feeds.lanesurf.com/service/erp-integrated-solutions
+    route: /service/erp-integrated-solutions
+    file: service/erp-integrated-solutions.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.lanesurf.com/assets/Logo09-Cpbfa_Zr.png
+    file: 01_Logo09-Cpbfa_Zr.png
+  - url: https://www.lanesurf.com/assets/Logo09-Cpbfa_Zr.png
+    file: 02_Logo09-Cpbfa_Zr.png
+  - url: https://www.lanesurf.com/assets/Logo09-Cpbfa_Zr.png
+    file: 03_Logo09-Cpbfa_Zr.png
+  - url: https://www.lanesurf.com/assets/Asset-1.1-6-1-yWczDe6F.png
+    file: 04_Asset-1_1-6-1-yWczDe6F.png
+  - url: https://www.lanesurf.com/assets/Asset-1.2-2-1-ncH50euE.png
+    file: 05_Asset-1_2-2-1-ncH50euE.png
+  - url: https://www.lanesurf.com/assets/Image-14-1-BUjYyn2v.png
+    file: 06_Image-14-1-BUjYyn2v.png
+  - url: https://www.lanesurf.com/assets/right-bottom-BAtRUPy6.png
+    file: 07_right-bottom-BAtRUPy6.png
+  - url: https://www.lanesurf.com/assets/left-top-Mivt2oDt.png
+    file: 08_left-top-Mivt2oDt.png

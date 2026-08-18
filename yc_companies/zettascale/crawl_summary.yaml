@@ -1,0 +1,37 @@
+slug: zettascale
+name: Zettascale
+website: https://zscc.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://zscc.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://zscc.ai/zetta
+    route: /zetta
+    file: zetta.md
+    status: success
+    images_saved: 0
+  - url: https://zscc.ai/the-final-frontier
+    route: /the-final-frontier
+    file: the-final-frontier.md
+    status: success
+    images_saved: 0
+  - url: https://zscc.ai/grasshopper
+    route: /grasshopper
+    file: grasshopper.md
+    status: success
+    images_saved: 0
+  - url: https://zscc.ai/posts
+    route: /posts
+    file: posts.md
+    status: success
+    images_saved: 0
+images: []

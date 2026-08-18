@@ -1,0 +1,58 @@
+slug: dots-2
+name: Dots 💸
+website: https://usedots.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://usedots.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://usedots.com/platform/comprehensive-security/
+    route: /platform/comprehensive-security/
+    file: platform/comprehensive-security.md
+    status: success
+    images_saved: 0
+  - url: https://usedots.com/pricing/
+    route: /pricing/
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://usedots.com/platform/payouts/
+    route: /platform/payouts/
+    file: platform/payouts.md
+    status: success
+    images_saved: 0
+  - url: https://usedots.com/platform/onboard/
+    route: /platform/onboard/
+    file: platform/onboard.md
+    status: success
+    images_saved: 0
+  - url: https://usedots.com/platform/tax/
+    route: /platform/tax/
+    file: platform/tax.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://usedots.com/_astro/blue-pink4.BBhoc9kG_2b08rR.webp
+    file: 01_blue-pink4_BBhoc9kG_2b08rR.webp
+  - url: https://usedots.com/_astro/blue-pink2.6VbWJpEd_1AiSaN.webp
+    file: 02_blue-pink2_6VbWJpEd_1AiSaN.webp
+  - url: https://usedots.com/_astro/blue-pink1.BKfWKePH_2nxQA9.webp
+    file: 03_blue-pink1_BKfWKePH_2nxQA9.webp
+  - url: https://usedots.com/_astro/blue-pink3.DR8L5A9D_ZFzDDm.webp
+    file: 04_blue-pink3_DR8L5A9D_ZFzDDm.webp
+  - url: https://usedots.com/_astro/blue-pink1.BKfWKePH_2nxQA9.webp
+    file: 05_blue-pink1_BKfWKePH_2nxQA9.webp
+  - url: https://usedots.com/_astro/customer-support.BLmnvyUb_Z20ND0c.webp
+    file: 06_customer-support_BLmnvyUb_Z20ND0c.webp
+  - url: https://usedots.com/_astro/transactions-dashboard.CKf4m9A2_1qeJWU.webp
+    file: 07_transactions-dashboard_CKf4m9A2_1qeJ.webp
+  - url: https://usedots.com/_astro/tipalti.fNJWpFTR.webp
+    file: 08_tipalti_fNJWpFTR.webp

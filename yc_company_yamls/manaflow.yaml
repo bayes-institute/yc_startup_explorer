@@ -1,0 +1,66 @@
+slug: manaflow
+name: Manaflow
+url: https://www.ycombinator.com/companies/manaflow
+tagline: Open source applied AI lab building next-gen devtools
+description: Manaflow is an open-source applied AI lab building AI dev tools. We're the creators of cmux, the open source terminal for coding agents.
+batch: S24
+batch_name: Summer 2024
+status: Active
+year_founded: 2024
+team_size: 3
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Artificial Intelligence
+  - Developer Tools
+  - Open Source
+market_industries:
+  primary: AI
+  secondary: null
+  segment:
+    l1: Enabling AI
+    l2: Build & Orchestrate
+    l3: AI App Builders & APIs
+    confidence: 0.75
+    adjacent: Horizontal Work > Software Engineering & IT > Coding, Build & Documentation
+    rationale: Manaflow is an open-source applied AI lab building developer tools (including the cmux terminal multiplexer), targeting AI application builders — an enabling-layer dev tooling company.
+tags: null
+links:
+  website: https://www.cmux.com
+  linkedin: https://www.linkedin.com/company/manaflow-ai
+  twitter: https://x.com/manaflowai
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/manaflow
+  github: https://github.com/manaflow-ai/cmux
+founders:
+  - name: Austin Wang
+    role: Founder
+    bio: |-
+      Building cmux, the open source terminal built for coding agents.
+      Co-founder & CEO @ Manaflow / Physics @ Yale / Prev @ NASA JPL, Chess.com
+    twitter: https://x.com/austinywang
+    linkedin: https://www.linkedin.com/in/austinwang115/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/782676cba6b43bd804a55747bbfa4dbd0b710295.jpg
+  - name: Lawrence Chen
+    role: Founder
+    bio: |-
+      Building cmux.com, the open source terminal built for coding agents
+      Co-founder of Manaflow / prev. Minion AI / Berkeley '24
+    twitter: https://x.com/lawrencecchen
+    linkedin: https://www.linkedin.com/in/lawrencecchen/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/983aa7cd00c0de514791fbb01a7830670d86f7e0.jpg
+news: []
+launches:
+  - title: 'cmux: the open source terminal built for coding agents'
+    url: https://www.ycombinator.com/launches/PbB-cmux-the-open-source-terminal-built-for-coding-agents
+    date: null
+  - title: Manaflow - Build and manage your dream AI operations team
+    url: https://www.ycombinator.com/launches/LPF-manaflow-build-and-manage-your-dream-ai-operations-team
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 29719
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/f240894ee1866a817f8d66f9ed82314520294cbf.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

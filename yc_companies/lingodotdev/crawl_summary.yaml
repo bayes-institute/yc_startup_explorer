@@ -1,0 +1,58 @@
+slug: lingodotdev
+name: Lingo.dev
+website: https://lingo.dev
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://lingo.dev
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://lingo.dev/en/pricing
+    route: /en/pricing
+    file: en/pricing.md
+    status: success
+    images_saved: 0
+  - url: https://lingo.dev/en/demo
+    route: /en/demo
+    file: en/demo.md
+    status: success
+    images_saved: 0
+  - url: https://lingo.dev/en/customers
+    route: /en/customers
+    file: en/customers.md
+    status: success
+    images_saved: 0
+  - url: https://lingo.dev/en/customers/cal-com
+    route: /en/customers/cal-com
+    file: en/customers/cal-com.md
+    status: success
+    images_saved: 0
+  - url: https://lingo.dev/en/customers/papermark
+    route: /en/customers/papermark
+    file: en/customers/papermark.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://lingo.dev/logos/solana-dark.svg
+    file: 01_solana-dark.svg
+  - url: https://lingo.dev/logos/solana-dark.svg
+    file: 02_solana-dark.svg
+  - url: https://lingo.dev/badges/initialized-capital.png
+    file: 03_initialized-capital.png
+  - url: https://lingo.dev/logos/supabase-dark.svg
+    file: 04_supabase-dark.svg
+  - url: https://lingo.dev/logos/edyoucated-dark.svg
+    file: 05_edyoucated-dark.svg
+  - url: https://lingo.dev/logos/edyoucated-dark.svg
+    file: 06_edyoucated-dark.svg
+  - url: https://lingo.dev/logos/freenet-dark.svg
+    file: 07_freenet-dark.svg
+  - url: https://lingo.dev/logos/freenet-dark.svg
+    file: 08_freenet-dark.svg

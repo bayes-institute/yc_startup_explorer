@@ -1,0 +1,42 @@
+slug: artos
+name: Artos
+website: https://www.artosai.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.artosai.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.artosai.com/feature/generative-ai-integrations
+    route: /feature/generative-ai-integrations
+    file: feature/generative-ai-integrations.md
+    status: success
+    images_saved: 0
+  - url: https://www.artosai.com/book-demo
+    route: /book-demo
+    file: book-demo.md
+    status: success
+    images_saved: 0
+  - url: https://www.artosai.com/feature/generative-ai-medical-writing-ai-document-drafting
+    route: /feature/generative-ai-medical-writing-ai-document-drafting
+    file: feature/generative-ai-medical-writing-ai-document-drafting.md
+    status: success
+    images_saved: 0
+  - url: https://www.artosai.com/feature/generative-ai-medical-writing-custom-ai-templates
+    route: /feature/generative-ai-medical-writing-custom-ai-templates
+    file: feature/generative-ai-medical-writing-custom-ai-templates.md
+    status: success
+    images_saved: 0
+  - url: https://www.artosai.com/feature/generative-ai-medical-writing-document-section-regeneration
+    route: /feature/generative-ai-medical-writing-document-section-regeneration
+    file: feature/generative-ai-medical-writing-document-section-regeneration.md
+    status: success
+    images_saved: 0
+images: []

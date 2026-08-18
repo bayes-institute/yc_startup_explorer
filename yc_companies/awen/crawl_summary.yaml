@@ -1,0 +1,56 @@
+slug: awen
+name: awen
+website: https://www.awen.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 7
+skipped: null
+error: null
+pages:
+  - url: https://www.awen.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 2
+  - url: https://www.awen.ai/solutions/video-production
+    route: /solutions/video-production
+    file: solutions/video-production.md
+    status: success
+    images_saved: 1
+  - url: https://www.awen.ai/fr/solutions/video-production
+    route: /fr/solutions/video-production
+    file: fr/solutions/video-production.md
+    status: success
+    images_saved: 1
+  - url: https://www.awen.ai/es/solutions/video-production
+    route: /es/solutions/video-production
+    file: es/solutions/video-production.md
+    status: success
+    images_saved: 1
+  - url: https://www.awen.ai/it/solutions/video-production
+    route: /it/solutions/video-production
+    file: it/solutions/video-production.md
+    status: success
+    images_saved: 1
+  - url: https://www.awen.ai/ko/solutions/video-production
+    route: /ko/solutions/video-production
+    file: ko/solutions/video-production.md
+    status: success
+    images_saved: 1
+images:
+  - url: https://www.awen.ai/logos/kering.svg?dpl=dpl_DLMaA71oP3csFmf4PVre4x4c7XYb
+    file: 01_kering.svg
+  - url: https://www.awen.ai/landing/ycombinator.svg?dpl=dpl_DLMaA71oP3csFmf4PVre4x4c7XYb
+    file: 02_ycombinator.svg
+  - url: https://www.awen.ai/landing/ycombinator.svg?dpl=dpl_DLMaA71oP3csFmf4PVre4x4c7XYb
+    file: 03_ycombinator.svg
+  - url: https://www.awen.ai/landing/ycombinator.svg?dpl=dpl_DLMaA71oP3csFmf4PVre4x4c7XYb
+    file: 04_ycombinator.svg
+  - url: https://www.awen.ai/landing/ycombinator.svg?dpl=dpl_DLMaA71oP3csFmf4PVre4x4c7XYb
+    file: 05_ycombinator.svg
+  - url: https://www.awen.ai/landing/ycombinator.svg?dpl=dpl_DLMaA71oP3csFmf4PVre4x4c7XYb
+    file: 06_ycombinator.svg
+  - url: https://www.awen.ai/landing/ycombinator.svg?dpl=dpl_DLMaA71oP3csFmf4PVre4x4c7XYb
+    file: 07_ycombinator.svg

@@ -1,0 +1,58 @@
+slug: pyroscope
+name: Pyroscope
+url: https://www.ycombinator.com/companies/pyroscope
+tagline: Open source continuous profiling software to debug performance issues
+description: Pyroscope is an open source continuous profiling platform. With just a few lines of code it will help you debug performance issues and find bottlenecks in your code.
+batch: W21
+batch_name: Winter 2021
+status: Acquired
+year_founded: 2021
+team_size: 5
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Developer Tools
+  - SaaS
+  - Open Source
+  - Kubernetes
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: Observability, Reliability & DevOps Operations
+    confidence: 0.93
+    rationale: Pyroscope is open source continuous profiling software for debugging application performance — a classic observability and reliability tooling product for SRE and DevOps teams.
+tags: null
+links:
+  website: https://pyroscope.io/
+  linkedin: https://www.linkedin.com/company/71331109
+  twitter: https://twitter.com/pyroscopeio
+  facebook: null
+  crunchbase: null
+  github: https://github.com/pyroscope-io
+founders:
+  - name: Ryan Perry
+    role: Founder
+    bio: Co-founder of Pyroscope, open source continuous profiling platform. Previously worked at Sensor Tower and Lion Studios (Applovin) in Software engineering, PM, and Data Engineering roles
+    twitter: null
+    linkedin: https://www.linkedin.com/in/ryanaperry/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/621a28afa99bbd5dd56cf8bcc45e8046f8f71423.jpg
+  - name: Dmitry Filimonov
+    role: Founder
+    bio: Co-founder of Pyroscope, open source continuous profiling platform. Previously Engineering Team Lead at Sensor Tower.
+    twitter: https://twitter.com/dmi3f
+    linkedin: https://www.linkedin.com/in/dmitry-filimonov-82b26145/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ba35b6f848bb1af10aeb58e68a1f5487caa5a868.jpg
+news:
+  - title: Grafana acquires Pyroscope and merges it with its Phlare continuous profiling database | TechCrunch
+    url: https://techcrunch.com/2023/03/15/grafana-acquires-pyroscope-and-merges-it-with-its-phlare-continuous-profiling-database/
+    date: Mar 15, 2023
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 23229
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/247a74da94904c06b274f1d233ed28b07bb00ee7.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

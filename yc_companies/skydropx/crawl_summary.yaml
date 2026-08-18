@@ -1,0 +1,39 @@
+slug: skydropx
+name: SkydropX
+website: http://skydropx.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://skydropx.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+images:
+  - url: >-
+      https://www.skydropx.com/wp-content/webp-express/webp-images/doc-root/wp-content/uploads/2026/03/icono-api-skydropx-nav-bar-1-1024x1024.png.webp
+    file: 01_icono-api-skydropx-nav-bar-1-1024x10.webp
+  - url: https://www.skydropx.com/wp-content/uploads/2026/07/Plugin-carritode-compras-1024x908.webp
+    file: 02_Plugin-carritode-compras-1024x908.webp
+  - url: >-
+      https://www.skydropx.com/wp-content/webp-express/webp-images/doc-root/wp-content/uploads/2026/03/37-Mejora-la-gestion-de-tus-envios-1024x683.png.webp
+    file: 03_37-Mejora-la-gestion-de-tus-envios-1.webp
+  - url: >-
+      https://www.skydropx.com/wp-content/webp-express/webp-images/doc-root/wp-content/uploads/2026/03/3-Rastreo-1-1024x683.png.webp
+    file: 04_3-Rastreo-1-1024x683_png.webp
+  - url: https://www.skydropx.com/wp-content/uploads/2026/07/skydropx-hero-e1783361175603.webp
+    file: 05_skydropx-hero-e1783361175603.webp
+  - url: >-
+      https://www.skydropx.com/wp-content/webp-express/webp-images/doc-root/wp-content/uploads/2026/03/personalizacion-rastreo-asset-enterprise.png.webp
+    file: 06_personalizacion-rastreo-asset-enterp.webp
+  - url: >-
+      https://www.skydropx.com/wp-content/webp-express/webp-images/doc-root/wp-content/uploads/2026/03/automatizaciones-asset-enterprise.png.webp
+    file: 07_automatizaciones-asset-enterprise_pn.webp
+  - url: >-
+      https://www.skydropx.com/wp-content/webp-express/webp-images/doc-root/wp-content/uploads/2026/04/img-gestion-sencilla-skydropx-enterprise.png.webp
+    file: 08_img-gestion-sencilla-skydropx-enterp.webp

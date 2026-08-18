@@ -1,0 +1,56 @@
+slug: risely-ai
+name: Risely AI
+website: https://www.risely.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.risely.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.risely.ai/case-studies
+    route: /case-studies
+    file: case-studies.md
+    status: success
+    images_saved: 0
+  - url: https://trust.risely.ai/overview
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://trust.risely.ai/overvi"
+  - url: https://www.risely.ai/case-studies/arizona
+    route: /case-studies/arizona
+    file: case-studies/arizona.md
+    status: success
+    images_saved: 0
+  - url: https://www.risely.ai/case-studies/nsad
+    route: /case-studies/nsad
+    file: case-studies/nsad.md
+    status: success
+    images_saved: 0
+  - url: https://www.risely.ai/case-studies/westmont
+    route: /case-studies/westmont
+    file: case-studies/westmont.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.risely.ai/images/hero-video-poster.jpg
+    file: 01_hero-video-poster.jpg
+  - url: https://www.risely.ai/icons/nsad-logo.png?v=4
+    file: 02_nsad-logo.png
+  - url: https://www.risely.ai/icons/nsad-logo.png?v=4
+    file: 03_nsad-logo.png
+  - url: https://www.risely.ai/icons/nsad-logo.png?v=4
+    file: 04_nsad-logo.png
+  - url: https://www.risely.ai/icons/nsad-logo.png?v=4
+    file: 05_nsad-logo.png
+  - url: https://www.risely.ai/icons/nsad-logo.png?v=4
+    file: 06_nsad-logo.png
+  - url: https://www.risely.ai/icons/nsad-logo.png?v=4
+    file: 07_nsad-logo.png
+  - url: https://www.risely.ai/icons/arizona-logo.png?v=2
+    file: 08_arizona-logo.png

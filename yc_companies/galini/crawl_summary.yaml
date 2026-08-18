@@ -1,0 +1,33 @@
+slug: galini
+name: Galini
+website: https://www.galini.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.galini.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+images:
+  - url: https://www.galini.ai/logos/ct-lockup.webp
+    file: 01_ct-lockup.webp
+  - url: https://www.galini.ai/logos/mckinsey.png
+    file: 02_mckinsey.png
+  - url: https://www.galini.ai/logos/morgan-stanley.png
+    file: 03_morgan-stanley.png
+  - url: https://www.galini.ai/logos/bridgewater.png
+    file: 04_bridgewater.png
+  - url: https://www.galini.ai/yc-logo.png
+    file: 05_yc-logo.png
+  - url: https://www.galini.ai/logos/wharton-logo.svg
+    file: 06_wharton-logo.svg
+  - url: https://www.galini.ai/logos/wharton-logo.svg
+    file: 07_wharton-logo.svg
+  - url: https://www.galini.ai/logos/gc-wordmark.svg
+    file: 08_gc-wordmark.svg

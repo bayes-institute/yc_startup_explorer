@@ -1,0 +1,42 @@
+slug: vetnio
+name: Vetnio
+website: https://vetnio.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://vetnio.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://vetnio.com/product
+    route: /product
+    file: product.md
+    status: success
+    images_saved: 0
+  - url: https://vetnio.com/datasecurity
+    route: /datasecurity
+    file: datasecurity.md
+    status: success
+    images_saved: 0
+  - url: https://vetnio.com/demo
+    route: /demo
+    file: demo.md
+    status: success
+    images_saved: 0
+  - url: https://vetnio.com/news
+    route: /news
+    file: news.md
+    status: success
+    images_saved: 0
+  - url: https://vetnio.com/news/nykopingsveterinarerna-customer-story
+    route: /news/nykopingsveterinarerna-customer-story
+    file: news/nykopingsveterinarerna-customer-story.md
+    status: success
+    images_saved: 0
+images: []

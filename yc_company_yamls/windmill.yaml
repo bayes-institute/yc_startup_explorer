@@ -1,0 +1,58 @@
+slug: windmill
+name: Windmill
+url: https://www.ycombinator.com/companies/windmill
+tagline: Open-source platform to turn scripts into internal apps & workflows
+description: "Windmill is an open-source developer platform that turns scripts into workflows, internal tools, and full-stack apps.\r\n\r\nWrite scripts in Python, TypeScript, Go, Bash, Rust, SQL - Windmill auto-generates UIs from their parameters, handles dependencies, credentials, permissions, and scheduling so you focus on business logic, not infra.\r\n                                                                                     \r\nOpen-source alternative to Airflow, Temporal, Retool and n8n. Chain scripts into flows with branching, parallelism, retries. Build dashboards with the app builder. Trigger via cron, webhook, or UI. All-in-one runtime, editor, secret manager, and OAuth platform - enterprise-ready out of the box.\r\n                                                                                                                            \r\nStack: Rust / TypeScript + Svelte / PostgreSQL. Self-hostable, easy to deploy, built for performance and DX."
+batch: S22
+batch_name: Summer 2022
+status: Active
+year_founded: 2022
+team_size: 7
+location: Paris, France
+city: Paris
+country: FR
+industries:
+  - Developer Tools
+  - SaaS
+  - B2B
+  - Workflow Automation
+  - Open Source
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Business Operations & Productivity Software
+    l2: No-Code, Low-Code & Internal Tools Platforms
+    confidence: 0.88
+    adjacent: Developer Platform & Infrastructure > Build, Test & Developer Experience
+    rationale: Windmill turns scripts into internal apps and workflows without requiring production-grade engineering, serving operations teams who need internal tooling — a fit for the no-code/internal tools platform category.
+tags: null
+links:
+  website: https://windmill.dev
+  linkedin: https://www.linkedin.com/company/windmill-dev
+  twitter: https://x.com/WindmillDev
+  facebook: null
+  crunchbase: null
+  github: https://github.com/windmill-labs/windmill
+founders:
+  - name: Ruben Fiszel
+    role: Founder
+    bio: Ruben was top of his class MSc in CS at EPFL, did research on compilers from Scala to Hardware at Stanford, built the first open-source library for reinforcement learning for Java, , built distributed systems at scale at Palantir and ran the engineering team at a Multi-Party Computation startup. He is now building Windmill, an  open-source alternative to Retool, Pipedream, Airplane that contains the infra to run it and that you can deploy at scale.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/rubenfiszel/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c8fbc73c8ea02cf3ca30ba2ae9aa7e3ab94e9df6.jpg
+news: []
+launches:
+  - title: 'Windmill: Turn scripts into internal apps and workflows'
+    url: https://www.ycombinator.com/launches/Gye-windmill-turn-scripts-into-internal-apps-and-workflows
+    date: null
+job_postings_count: 4
+meta:
+  company_id: 26793
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/65ba001ab4d9a51e57b2d599e1b3c910c0a39b01.png
+  primary_group_partner:
+    id: 5628
+    full_name: Nicolas Dessaigne
+    avatar_thumb_url: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2827f95ab4f63f6fc0195211105d03de01ff1381.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAQC4NIECAPGTSIRXZ%2F20260809%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20260809T070920Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjELf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJHMEUCICVz6un0Toqf3PXsLf3ycxGLUW3tzbofJbUQYQ%2BRcoRVAiEA0oUE1SsVjP04e69LY1FhkPayuTzq1zpmeK6GQPefp%2Bcq7gMIgP%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgwwMDYyMDE4MTEwNzIiDHor81MrfYOLbr1U0irCA3kehlRFqVuKAU0RmR8tDV0cj6%2FHfvByUjQq0r%2Brt33qvEWWH0GU1ZBphOUoNVWGF6h8xzJ0KnOadOfgzJNi27eAWD0uw9eUm9jVKxUhfMHde%2FA83llNmidcDiow2%2B8QgYFG50umgoRqUEvmSPKwz8bsqRx3f3ywThxYVY6TuyRZJgk0VFNAfOZSiodbxayKYF%2F7ydSfs7z8XWJtNfrvTD2O%2BIENIkIJ1FKm9Mz5g9nig92ke2P%2B%2Fn%2FXVOlgxegkoxFEdfq%2BUIHM49ZkIRTROyHQPAVFWFJY6%2Fvc%2Fk8frw2%2B8NHhXDmudgMe6zmuE2euiC9yaaM8i37U8fHQS8lbxdhbbYFqI8HRRhcBEa%2B5s7PUM%2F2%2F64ZL8Hcb6i6FnKWVDIO%2F4l07FzvGNS9NlTFnIR7Z0bUa5sq62PGLNjRWoo5LVhquHlJdzs838z5k8Cm%2FvfSgqK%2F7eb8xj3FmzDNQyBswp6RF3s2jRdqkAPgQd6suLilxUYCw8sxuZD5z4qi%2F8hyI2uqsJQGIPAn5bQ9KpjY%2FP10c0QRhAoCKRWctRgGaY%2BVZ7tvA3GR2NO2hTDeXIOjnlSePXC0lyQAaARc5dtwplzCEzeDTBjqlAXQpZBOEjmniR1H7HmmDXakTWsdlywgrZbQJ%2BzLArkH7BZviy6BIXNNL9%2BM6lYN4xFHfgWLhbK3ctYrtfEx%2FBpuUb9zJhBbmOOC1R7YyqwUv0xa4LRlmOjcvy1cG2gEab%2BEaNuTbe25uLm6DjTyHlQ0s4RS83658uey0OdpNtjk2dWWOydUveiYKHMcVNLMlXcWTnfghKO1RY5%2FMG0PW9BTLmWgv%2Bg%3D%3D&X-Amz-SignedHeaders=host&X-Amz-Signature=2eb99bcd5a7dceab21e14e4dbd47fe29519f35d15d8259d65b60ba35e1831876
+    url: https://www.ycombinator.com/people/nicolas-dessaigne
+  scraped_at: '2026-08-09'

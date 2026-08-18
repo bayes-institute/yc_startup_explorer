@@ -1,0 +1,58 @@
+slug: unsiloed-ai
+name: Unsiloed AI
+website: https://www.unsiloed.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.unsiloed.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.unsiloed.ai/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 2
+  - url: https://www.unsiloed.ai/blog/unsiloed-ai-achieves-1-rank-on-olmocr-bench-2
+    route: /blog/unsiloed-ai-achieves-1-rank-on-olmocr-bench-2
+    file: blog/unsiloed-ai-achieves-1-rank-on-olmocr-bench-2.md
+    status: success
+    images_saved: 5
+  - url: https://www.unsiloed.ai/playground
+    route: /playground
+    file: playground.md
+    status: success
+    images_saved: 1
+  - url: https://www.unsiloed.ai/book-demo
+    route: /book-demo
+    file: book-demo.md
+    status: success
+    images_saved: 0
+  - url: https://www.unsiloed.ai/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.unsiloed.ai/unsiloedai.png
+    file: 01_unsiloedai.png
+  - url: https://www.unsiloed.ai/unsiloedai.png
+    file: 02_unsiloedai.png
+  - url: https://www.unsiloed.ai/illustrations/benchmark/olm-benchmark.svg
+    file: 03_olm-benchmark.svg
+  - url: https://www.unsiloed.ai/blog-assets/unsiloed-vs-unstract-olmocr-bench/cover-olmocr-unsiloed-vs-unstract.png
+    file: 04_cover-olmocr-unsiloed-vs-unstract.png
+  - url: https://www.unsiloed.ai/illustrations/benchmark/olm-benchmark.svg
+    file: 05_olm-benchmark.svg
+  - url: https://www.unsiloed.ai/blog-assets/unsiloed-ai-achieves-1-rank-on-olmocr-bench-2/olmocr_category_breakdown.png
+    file: 06_olmocr_category_breakdown.png
+  - url: https://www.unsiloed.ai/blog-assets/unsiloed-ai-achieves-1-rank-on-olmocr-bench-2/olmocr_llm_judge_corrected.png
+    file: 07_olmocr_llm_judge_corrected.png
+  - url: https://www.unsiloed.ai/examples/example1.png
+    file: 08_example1.png

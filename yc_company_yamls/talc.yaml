@@ -1,0 +1,58 @@
+slug: talc
+name: Talc
+url: https://www.ycombinator.com/companies/talc
+tagline: Event extraction for Medical Researchers
+description: Talc helps hospitals pull events and data out of messy EHRs.
+batch: S23
+batch_name: Summer 2023
+status: Active
+year_founded: 2023
+team_size: 3
+location: Seattle, WA
+city: Seattle
+country: US
+industries:
+  - Artificial Intelligence
+market_industries:
+  primary: AI
+  secondary: Healthcare
+  segment:
+    l1: Vertical Intelligence
+    l2: Healthcare Delivery
+    l3: Clinical Care, Diagnostics & Documentation
+    confidence: 0.8
+    adjacent: Vertical Intelligence > Healthcare Delivery > Administration, RCM & Patient Access
+    rationale: Talc extracts clinical events and data from messy EHRs for medical researchers and hospitals — clinical data extraction for care and research fits Clinical Care & Documentation, with RCM as a close second.
+tags: null
+links:
+  website: https://talc.ai
+  linkedin: https://www.linkedin.com/company/talc-ai/
+  twitter: null
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Matt Lee
+    role: Founder
+    bio: |-
+      Ex-Airbnb, Ex-FB SWE.
+
+      At Facebook I worked on Election Integrity, using graph algorithms to detect coordinated activity, from foreign election interference to terrorist propaganda.
+
+      At Airbnb I worked on moonshots that will (maybe) ship late 2023.
+
+      When I'm not working you can catch me snowboarding or climbing!
+    twitter: null
+    linkedin: https://linkedin.com/in/mattllee
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5e17e7344f2e6be40a57248a2ad39aa63755dcd9.jpg
+news: []
+launches:
+  - title: 'Talc: Debugger for your LLMs'
+    url: https://www.ycombinator.com/launches/J3c-talc-debugger-for-your-llms
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 28826
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/c40e7adcc07e4afaf4ca793746aeb4e609ac24b0.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

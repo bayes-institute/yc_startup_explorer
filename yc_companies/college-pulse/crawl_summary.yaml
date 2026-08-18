@@ -1,0 +1,51 @@
+slug: college-pulse
+name: College Pulse
+website: https://collegepulse.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 4
+skipped: null
+error: null
+pages:
+  - url: https://collegepulse.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://collegepulse.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 4
+  - url: https://collegepulse.com/methodology
+    route: /methodology
+    file: methodology.md
+    status: success
+    images_saved: 0
+  - url: https://collegepulse.com/blog/page/1
+    route: /blog/page/1
+    file: blog/page/1.md
+    status: success
+    images_saved: 0
+  - url: https://collegepulse.com/blog/featured/page/1
+    route: /blog/featured/page/1
+    file: blog/featured/page/1.md
+    status: success
+    images_saved: 0
+  - url: >-
+      https://collegepulse.com/blog/voice-of-the-hybrid-learner-how-students-view-online-learning-in-the-residential-college-experience
+    route: /blog/voice-of-the-hybrid-learner-how-students-view-online-learning-in-the-residential-college-experience
+    file: blog/voice-of-the-hybrid-learner-how-students-view-online-learning-in-the-residential-college-experience.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://collegepulse.com/images/about/2.jpeg
+    file: 01_2.jpeg
+  - url: https://collegepulse.com/images/about/1.jpeg
+    file: 02_1.jpeg
+  - url: https://collegepulse.com/images/about/3.png
+    file: 03_3.png
+  - url: https://collegepulse.com/images/about/4.jpg
+    file: 04_4.jpg

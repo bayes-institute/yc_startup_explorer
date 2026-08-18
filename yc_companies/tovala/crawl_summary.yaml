@@ -1,0 +1,42 @@
+slug: tovala
+name: Tovala
+website: http://www.tovala.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: http://www.tovala.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.tovala.com/#pricing
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.tovala.com/faq
+    route: /faq
+    file: faq.md
+    status: success
+    images_saved: 0
+  - url: https://www.tovala.com/faq/how-is-tovala-different-from-other-meal-kits
+    route: /faq/how-is-tovala-different-from-other-meal-kits
+    file: faq/how-is-tovala-different-from-other-meal-kits.md
+    status: success
+    images_saved: 0
+  - url: https://www.tovala.com/faq/how-does-tovala-work
+    route: /faq/how-does-tovala-work
+    file: faq/how-does-tovala-work.md
+    status: success
+    images_saved: 0
+  - url: https://www.tovala.com/faq/how-much-does-tovala-cost
+    route: /faq/how-much-does-tovala-cost
+    file: faq/how-much-does-tovala-cost.md
+    status: success
+    images_saved: 0
+images: []

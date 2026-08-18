@@ -1,0 +1,49 @@
+slug: simperium
+name: Simperium
+url: https://www.ycombinator.com/companies/simperium
+tagline: Simplenote (simplenote.com) and the Simperium platform for syncing…
+description: |-
+  Simperium is a Y Combinator-funded company that builds a platform for syncing content among people and their devices.
+
+  They released Simplenote as a showcase of this platform.
+batch: S10
+batch_name: Summer 2010
+status: Acquired
+year_founded: null
+team_size: 2
+location: San Francisco
+city: San Francisco
+country: US
+industries: null
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: Databases, Storage & Data Engineering Infrastructure
+    confidence: 0.65
+    adjacent: Developer Platform & Infrastructure > APIs, Integration & Communication Infrastructure
+    rationale: Simperium is a platform for syncing content in real-time across people and devices, serving as data synchronization infrastructure for developers building collaborative applications. Real-time sync infrastructure is closest to Databases, Storage & Data Engineering Infrastructure.
+tags: null
+links:
+  website: http://simperium.com
+  linkedin: null
+  twitter: null
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/simperium
+  github: null
+founders:
+  - name: Fred Cheng
+    role: Founder
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/fred-cheng-955b7554/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/28d8732e1b921dcef6e6cba5891249789ecc7e82.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 182
+  small_logo_url: null
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

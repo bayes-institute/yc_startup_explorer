@@ -1,0 +1,58 @@
+slug: blockscope
+name: Blockscope
+website: https://www.blockscope.co/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.blockscope.co/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.blockscope.co/products/tracer
+    route: /products/tracer
+    file: products/tracer.md
+    status: success
+    images_saved: 0
+  - url: https://www.blockscope.co/products/transaction-decoder
+    route: /products/transaction-decoder
+    file: products/transaction-decoder.md
+    status: success
+    images_saved: 0
+  - url: https://www.blockscope.co/products/wallet-profiler
+    route: /products/wallet-profiler
+    file: products/wallet-profiler.md
+    status: success
+    images_saved: 0
+  - url: https://www.blockscope.co/products/block-breakdown
+    route: /products/block-breakdown
+    file: products/block-breakdown.md
+    status: success
+    images_saved: 0
+  - url: https://www.blockscope.co/products/watchtower
+    route: /products/watchtower
+    file: products/watchtower.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.blockscope.co/static/media/cookies.94ca501cfc07124ee1463fdf82861913.svg
+    file: 01_cookies_94ca501cfc07124ee1463fdf8286.svg
+  - url: https://www.blockscope.co/static/media/soc2_t1.ef4ccbc67876671e3b22.png
+    file: 02_soc2_t1_ef4ccbc67876671e3b22.png
+  - url: https://www.blockscope.co/static/media/gCCLogo.78fd7b219e68dd05411128f274a06419.svg
+    file: 03_gCCLogo_78fd7b219e68dd05411128f274a0.svg
+  - url: https://www.blockscope.co/static/media/FTLogo.edf6f466e4fd505ef8c2.png
+    file: 04_FTLogo_edf6f466e4fd505ef8c2.png
+  - url: https://www.blockscope.co/static/media/entity-interaction.d2a0122e33666187cae5ab3f82db474a.svg
+    file: 05_entity-interaction_d2a0122e33666187c.svg
+  - url: https://www.blockscope.co/static/media/tracer.8daff40b722fd6527c3ffbf9872f9b6c.svg
+    file: 06_tracer_8daff40b722fd6527c3ffbf9872f9.svg
+  - url: https://www.blockscope.co/static/media/transaction-decoder.64f110486f0d1b07b1f3205909caff2c.svg
+    file: 07_transaction-decoder_64f110486f0d1b07.svg
+  - url: https://www.blockscope.co/static/media/wallet-profiler.434ef96e80c04b384fc8fe865ffd5950.svg
+    file: 08_wallet-profiler_434ef96e80c04b384fc8.svg

@@ -1,0 +1,58 @@
+slug: aidy
+name: Aidy
+website: https://www.aidyhq.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.aidyhq.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.aidyhq.com/learn
+    route: /learn
+    file: learn.md
+    status: success
+    images_saved: 0
+  - url: https://www.aidyhq.com/partners/pharma-patient-services
+    route: /partners/pharma-patient-services
+    file: partners/pharma-patient-services.md
+    status: success
+    images_saved: 0
+  - url: https://www.aidyhq.com/partners/medical-affairs
+    route: /partners/medical-affairs
+    file: partners/medical-affairs.md
+    status: success
+    images_saved: 0
+  - url: https://www.aidyhq.com/partners/specialty-pharmacies
+    route: /partners/specialty-pharmacies
+    file: partners/specialty-pharmacies.md
+    status: success
+    images_saved: 0
+  - url: https://www.aidyhq.com/partners/gi-providers
+    route: /partners/gi-providers
+    file: partners/gi-providers.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.aidyhq.com/screenshots/sms_text.png
+    file: 01_sms_text.png
+  - url: https://www.aidyhq.com/screenshots/insights_page.PNG
+    file: 02_insights_page.png
+  - url: https://www.aidyhq.com/app-store-badge.svg
+    file: 03_app-store-badge.svg
+  - url: https://www.aidyhq.com/app-store-badge.svg
+    file: 04_app-store-badge.svg
+  - url: https://www.aidyhq.com/screenshots/log_page.png
+    file: 05_log_page.png
+  - url: https://www.aidyhq.com/screenshots/symptoms.PNG
+    file: 06_symptoms.png
+  - url: https://www.aidyhq.com/screenshots/stool.png
+    file: 07_stool.png
+  - url: https://www.aidyhq.com/screenshots/food_scan.png
+    file: 08_food_scan.png

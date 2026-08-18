@@ -1,0 +1,42 @@
+slug: benson
+name: Benson
+website: https://www.meetbenson.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.meetbenson.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://meetbenson.com/#how-it-works
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://meetbenson.com/blog/how-to-start-investing/
+    route: /blog/how-to-start-investing/
+    file: blog/how-to-start-investing.md
+    status: success
+    images_saved: 0
+  - url: https://meetbenson.com/blog/how-much-money-to-start-investing/
+    route: /blog/how-much-money-to-start-investing/
+    file: blog/how-much-money-to-start-investing.md
+    status: success
+    images_saved: 0
+  - url: https://meetbenson.com/blog/how-often-should-you-invest/
+    route: /blog/how-often-should-you-invest/
+    file: blog/how-often-should-you-invest.md
+    status: success
+    images_saved: 0
+  - url: https://meetbenson.com/blog/how-to-research-a-stock/
+    route: /blog/how-to-research-a-stock/
+    file: blog/how-to-research-a-stock.md
+    status: success
+    images_saved: 0
+images: []

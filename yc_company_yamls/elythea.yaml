@@ -1,0 +1,54 @@
+slug: elythea
+name: Elythea
+url: https://www.ycombinator.com/companies/elythea
+tagline: 'ML to predict and prevent pregnancy complications '
+description: "Over 80% of maternal mortalities were preventable with earlier intervention. Currently, doctors miss >50% of moms who have life-threatening complications and wait until labor to start doing manual risk assessments, at which point it's too late.\r\n\r\nElythea's proprietary ML models catch life-threatening obstetric complications (like postpartum hemorrhage, preeclampsia/eclampsia, emergency c-section, preterm labor, and more) as soon as the first visit. We automatically analyze relevant demographic and clinical risk factors, flag high-risk patients, and provide evidence-based interventions, giving doctors months in advance to intervene and prevent complications from ever happening.\r\n\r\nOur global clinical studies have shown that we can catch 3x more complications than clinical judgment 10x sooner. "
+batch: S23
+batch_name: Summer 2023
+status: Active
+year_founded: 2023
+team_size: 2
+location: San Diego, CA
+city: San Diego
+country: US
+industries:
+  - Health Tech
+  - Digital Health
+  - Women's Health
+  - AI
+  - ML
+market_industries:
+  primary: AI
+  secondary: Healthcare
+  segment:
+    l1: Vertical Intelligence
+    l2: Healthcare Delivery
+    l3: Clinical Care, Diagnostics & Documentation
+    confidence: 0.88
+    rationale: Elythea uses ML to predict and prevent pregnancy complications, enabling earlier intervention to reduce the 80%+ preventable maternal mortalities. This is clinical AI for predictive diagnostics in maternal healthcare.
+tags: null
+links:
+  website: https://elythea.org/
+  linkedin: https://www.linkedin.com/company/elythea/
+  twitter: null
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/elythea
+  github: null
+founders:
+  - name: Reetam Ganguli
+    role: Founder
+    bio: Got into Med school at Brown at 17, was studying to be an OBGYN, and dropped out to do Elythea. 1st authored 20+ publications, including multiple Nature journals. Previously founded and scaled a medical education organization across 30+ countries.
+    twitter: https://twitter.com/ReetamGanguli
+    linkedin: https://linkedin.com/in/reetamganguli
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d4d58e1c64c1467a1d228bf705923115214b09e4.jpg
+news: []
+launches:
+  - title: 'Elythea: Preventing maternal mortality with ML'
+    url: https://www.ycombinator.com/launches/JH6-elythea-preventing-maternal-mortality-with-ml
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 29046
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/bd032cddcdb63dd5b12b5be82827d23e79135094.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

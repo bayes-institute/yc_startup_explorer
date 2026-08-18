@@ -1,0 +1,54 @@
+slug: veritus
+name: Veritus
+website: https://www.veritus.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 4
+pages_failed: 2
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.veritus.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://veritus.com/case-studies/splash-financial
+    route: /case-studies/splash-financial
+    file: case-studies/splash-financial.md
+    status: success
+    images_saved: 4
+  - url: https://veritus.com/whitepapers/virtual-agents-customer-acquisition
+    route: /whitepapers/virtual-agents-customer-acquisition
+    file: whitepapers/virtual-agents-customer-acquisition.md
+    status: success
+    images_saved: 0
+  - url: https://veritus.com/whitepapers/awa-collections-case-study
+    route: /whitepapers/awa-collections-case-study
+    file: whitepapers/awa-collections-case-study.md
+    status: success
+    images_saved: 3
+  - url: https://veritus.com/whitepapers/splash-financial-case-study/splash-financial-case-study.pdf
+    status: failed
+    error: "page.goto: Download is starting\nCall log:\n\e[2m  - navigating to \"https://veritus.com/whitepapers/spl"
+  - url: https://veritus.com/whitepapers/awa-case-study/veritus-awa-case-study.pdf
+    status: failed
+    error: "page.goto: Download is starting\nCall log:\n\e[2m  - navigating to \"https://veritus.com/whitepapers/awa"
+images:
+  - url: https://veritus.com/_astro/tangerine-square-tile.C9A6HV8X.jpg
+    file: 01_tangerine-square-tile_C9A6HV8X.jpg
+  - url: https://veritus.com/_astro/agent-sofia.PgAOyUn7_Z1B7r7Y.webp
+    file: 02_agent-sofia_PgAOyUn7_Z1B7r7Y.webp
+  - url: https://veritus.com/_astro/splash-financial-case-study-cover.XDyEST06_Z2nDzRe.webp
+    file: 03_splash-financial-case-study-cover_XD.webp
+  - url: https://veritus.com/brand/clients/splash-logo.svg
+    file: 04_splash-logo.svg
+  - url: https://veritus.com/brand/clients/splash-logo.svg
+    file: 05_splash-logo.svg
+  - url: https://veritus.com/_astro/whitepaper-awa-case-study-cover.BKID1fQz_1gpsXI.webp
+    file: 06_whitepaper-awa-case-study-cover_BKID.webp
+  - url: https://veritus.com/_astro/logo.D6TCmu-b.svg
+    file: 07_logo_D6TCmu-b.svg
+  - url: https://veritus.com/_astro/logo.D6TCmu-b.svg
+    file: 08_logo_D6TCmu-b.svg

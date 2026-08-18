@@ -1,0 +1,42 @@
+slug: bootloop
+name: BootLoop
+website: https://bootloop.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://bootloop.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://bootloop.ai/products/develop
+    route: /products/develop
+    file: products/develop.md
+    status: success
+    images_saved: 0
+  - url: https://bootloop.ai/products/test
+    route: /products/test
+    file: products/test.md
+    status: success
+    images_saved: 0
+  - url: https://bootloop.ai/company
+    route: /company
+    file: company.md
+    status: success
+    images_saved: 0
+  - url: https://bootloop.ai/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://bootloop.ai/blog/why-your-ai-coding-assistant-cant-write-firmware
+    route: /blog/why-your-ai-coding-assistant-cant-write-firmware
+    file: blog/why-your-ai-coding-assistant-cant-write-firmware.md
+    status: success
+    images_saved: 0
+images: []

@@ -1,0 +1,58 @@
+slug: decentro
+name: Decentro
+website: https://decentro.tech
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 5
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://decentro.tech
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://decentro.tech/products/recurring-payments
+    status: failed
+    error: |-
+      page.evaluate: TypeError: Cannot read properties of undefined (reading 'trim')
+          at eval (eval at 
+  - url: https://decentro.tech/products/ledgers
+    status: failed
+    error: |-
+      page.evaluate: TypeError: Cannot read properties of undefined (reading 'trim')
+          at eval (eval at 
+  - url: https://decentro.tech/products/upi-payment-gateway
+    status: failed
+    error: |-
+      page.evaluate: TypeError: Cannot read properties of undefined (reading 'trim')
+          at eval (eval at 
+  - url: https://decentro.tech/products/instant-payouts
+    status: failed
+    error: |-
+      page.evaluate: TypeError: Cannot read properties of undefined (reading 'trim')
+          at eval (eval at 
+  - url: https://decentro.tech/products/settlr-split-payment-gateway
+    status: failed
+    error: |-
+      page.evaluate: TypeError: Cannot read properties of undefined (reading 'trim')
+          at eval (eval at 
+images:
+  - url: https://decentro.tech/images/bg-banners/lines-bg-why-decentro.svg
+    file: 01_lines-bg-why-decentro.svg
+  - url: https://decentro.tech/images/home/banner-bg-D.svg
+    file: 02_banner-bg-D.svg
+  - url: https://decentro.tech/images/bg-banners/lines-bg-header.svg
+    file: 03_lines-bg-header.svg
+  - url: https://decentro.tech/images/website-banner.svg
+    file: 04_website-banner.svg
+  - url: https://decentro.tech/images/home/book-demo-banner.svg
+    file: 05_book-demo-banner.svg
+  - url: https://decentro.tech/images/clients/au-logo.svg
+    file: 06_au-logo.svg
+  - url: https://decentro.tech/images/clients/au-logo.svg
+    file: 07_au-logo.svg
+  - url: https://decentro.tech/images/testimonials/freo.svg
+    file: 08_freo.svg

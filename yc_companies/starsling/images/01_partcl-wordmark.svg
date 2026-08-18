@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 130 56" width="130" height="56" role="img" aria-label="Partcl wordmark">
+  <!-- Left-aligned (text-anchor="start", x=0) with the viewBox cropped to the
+       visible ink so the mark sits flush-left wherever it's rendered (the hero
+       wordmark, the homepage trust row). A centered text in a wide box left a
+       ~15% dead gap on the left. The 130-wide box keeps a safe right margin for
+       monospace width variation across platforms (SF Mono / Menlo / Consolas).
+       Baked to #fff so the `dark:invert-0 invert` pattern works: white on dark,
+       flipped to black in light mode (currentColor doesn't inherit through <img>). -->
+  <text x="0" y="38" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" font-weight="500" fill="#ffffff" letter-spacing="0.02em">par.tcl</text>
+</svg>

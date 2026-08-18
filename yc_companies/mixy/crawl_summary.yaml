@@ -1,0 +1,26 @@
+slug: mixy
+name: Mixy
+website: https://usemixy.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 2
+pages_failed: 0
+images_downloaded: 2
+skipped: null
+error: null
+pages:
+  - url: https://usemixy.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 2
+  - url: https://usemixy.com/tos
+    route: /tos
+    file: tos.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://usemixy.com/images/logo-ac84777f1f29d3b31a8e026b44c841f9.png?vsn=d
+    file: 01_logo-ac84777f1f29d3b31a8e026b44c841f.png
+  - url: https://usemixy.com/images/logomark-ea33135dcded98338cf7a78ded168fd5.svg?vsn=d
+    file: 02_logomark-ea33135dcded98338cf7a78ded1.svg

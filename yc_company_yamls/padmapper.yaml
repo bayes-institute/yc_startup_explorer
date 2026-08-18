@@ -1,0 +1,51 @@
+slug: padmapper
+name: PadMapper
+url: https://www.ycombinator.com/companies/padmapper
+tagline: Map-based apartment search.
+description: |-
+  PadMapper is a location-based apartment rental search engine with real-time filtering.
+
+  PadMapper's entire browsing interface is taken up by a full-screen map, and listings are loaded as the user moves around the map. Zooming into the map loads more listings in that area, zooming out broadens the search. Listings are filtered out or allowed back into the results as filter sliders are moved.
+
+  Apartment listings from hundreds of sites are included, including Craigslist, Apartments.com, ForRent.com, and Oodle.
+batch: S10
+batch_name: Summer 2010
+status: Acquired
+year_founded: null
+team_size: 2
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Marketplace
+  - Real Estate
+market_industries:
+  primary: Commerce & Marketplaces
+  secondary: Real Estate & Construction
+  segment:
+    l1: Real Estate, Space & Mobility Marketplaces
+    confidence: 0.85
+    rationale: Rental property listing marketplace (mentioned in taxonomy).
+tags: null
+links:
+  website: http://padmapper.com
+  linkedin: null
+  twitter: null
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/padmapper
+  github: null
+founders:
+  - name: Eric DeMenthon
+    role: Founder/PadMapper, Inc
+    bio: Cofounder of PadMapper (S10), acquired by Zumper. Currently finetuning language models, and exploring other areas of deep learning and reinforcement learning. Occasional angel investor.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/ericdementhon/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4cb76cbf3a7de38955db7ef1bd885012d3799f96.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 186
+  small_logo_url: null
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

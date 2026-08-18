@@ -1,0 +1,58 @@
+slug: ozone
+name: Ozone
+url: https://www.ycombinator.com/companies/ozone
+tagline: Figma for video
+description: Ozone is the world’s first collaborative video editor in the cloud. We are making the world a more creative place by building the next generation of creative tools.
+batch: W22
+batch_name: Winter 2022
+status: Inactive
+year_founded: 2021
+team_size: 8
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Productivity
+  - Collaboration
+  - Design Tools
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Vertical & Industry-Specific Software
+    l2: Scientific, Media & Specialized Domain Software
+    confidence: 0.75
+    adjacent: Business Operations & Productivity Software > Collaboration, Productivity & Knowledge Management
+    rationale: Ozone is a cloud-based collaborative video editor ('Figma for video'), targeting creative/media production workflows. Video editing is a specialized media domain tool with industry-specific workflows.
+tags: null
+links:
+  website: https://ozone.pro
+  linkedin: https://www.linkedin.com/company/ozoneapp
+  twitter: null
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/ozone-40f6
+  github: null
+founders:
+  - name: Max von Wolff
+    role: Founder
+    bio: |-
+      Hey, I’m Max! 👋🏻
+
+      I’ve dropped out of my undergraduate degree at MIT to build Ozone, the world’s first cloud-powered video editor. I’m passionate about filmmaking, cloud tech and space.
+    twitter: https://twitter.com/maxvwolff
+    linkedin: https://www.linkedin.com/in/maxvwolff/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7d2e35b166c0cc13ef0bcfd5c71b438e02dfa3b3.jpg
+news:
+  - title: Ozone raises $7.1M to scale its AI-powered collaborative video editor in the cloud | TechCrunch
+    url: https://techcrunch.com/2023/11/08/ozone-raises-7-1m-to-scale-its-ai-powered-collaborative-video-editor/
+    date: Nov 08, 2023
+launches:
+  - title: 'Ozone: The fastest way to edit videos with AI!'
+    url: https://www.ycombinator.com/launches/LG9-ozone-the-fastest-way-to-edit-videos-with-ai
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 25472
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/91e83d954beb45df9be14abf04cf2403d8a8572c.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

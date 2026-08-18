@@ -1,0 +1,62 @@
+slug: perl-street
+name: Perl Street
+website: https://perlstreet.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://perlstreet.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.perlstreet.com/platform
+    route: /platform
+    file: platform.md
+    status: success
+    images_saved: 0
+  - url: https://www.perlstreet.com/customers
+    route: /customers
+    file: customers.md
+    status: success
+    images_saved: 0
+  - url: https://www.perlstreet.com/about-us
+    route: /about-us
+    file: about-us.md
+    status: success
+    images_saved: 0
+  - url: https://www.perlstreet.com/post/evolving-toward-a-truly-ai-native-financial-platform
+    route: /post/evolving-toward-a-truly-ai-native-financial-platform
+    file: post/evolving-toward-a-truly-ai-native-financial-platform.md
+    status: success
+    images_saved: 0
+  - url: >-
+      https://www.perlstreet.com/post/parker-white-unety-integration-with-perl-street-is-transforming-sustainable-finance
+    route: /post/parker-white-unety-integration-with-perl-street-is-transforming-sustainable-finance
+    file: post/parker-white-unety-integration-with-perl-street-is-transforming-sustainable-finance.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/662a66c859b2f2a361e095a1/6645e3382db9a8c455799374_Group%20309%20(2).webp
+    file: 01_6645e3382db9a8c455799374_Group_20309.webp
+  - url: https://cdn.prod.website-files.com/662a66c859b2f2a361e095a1/663d09e59bfd05426b614e4e_Picture1.webp
+    file: 02_663d09e59bfd05426b614e4e_Picture1.webp
+  - url: >-
+      https://cdn.prod.website-files.com/662a66c859b2f2a361e095a1/663d060c514ed9b031e94ad1_Perl%20Street%20Group%20779.webp
+    file: 03_663d060c514ed9b031e94ad1_Perl_20Stre.webp
+  - url: https://cdn.prod.website-files.com/662a66c859b2f2a361e095a1/662a6d9293e86ddf144c8503_Homepage-Banner-original.webp
+    file: 04_662a6d9293e86ddf144c8503_Homepage-Ba.webp
+  - url: >-
+      https://cdn.prod.website-files.com/662a66c859b2f2a361e095a1/662ba34f1b27688f7163c223_Homepage-Tesla-Banner-2000x955-1.webp
+    file: 05_662ba34f1b27688f7163c223_Homepage-Te.webp
+  - url: >-
+      https://cdn.prod.website-files.com/662a66c859b2f2a361e095a1/662a6fff5f4756b5bd17e04b_miqg80g316zwuloe2ufg-800x800.webp
+    file: 06_662a6fff5f4756b5bd17e04b_miqg80g316z.webp
+  - url: https://cdn.prod.website-files.com/662a66c859b2f2a361e095a1/662a6ff53a84f1128a327f9d_Allume-800x449.webp
+    file: 07_662a6ff53a84f1128a327f9d_Allume-800x.webp
+  - url: https://cdn.prod.website-files.com/662a66c859b2f2a361e095a1/662ba286aecb2584d3af9852_solar-panels-2200x451-1.webp
+    file: 08_662ba286aecb2584d3af9852_solar-panel.webp

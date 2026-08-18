@@ -1,0 +1,37 @@
+slug: integrated-reasoning
+name: Integrated Reasoning
+website: https://integrated-reasoning.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 2
+pages_failed: 3
+images_downloaded: 3
+skipped: null
+error: null
+pages:
+  - url: https://integrated-reasoning.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 2
+  - url: https://integrated-reasoning.com/irx-honu/
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://integrated-reasoning.c"
+  - url: https://integrated-reasoning.com/company/
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://integrated-reasoning.c"
+  - url: https://integrated-reasoning.com/news/
+    route: /news/
+    file: news.md
+    status: success
+    images_saved: 1
+  - url: https://integrated-reasoning.com/news/smallertalk/
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://integrated-reasoning.c"
+images:
+  - url: https://cdn.sanity.io/images/vf9pp78d/production/fc8ac280167b4e21340bf1aff036c3115016c2c9-64x32.svg
+    file: 01_fc8ac280167b4e21340bf1aff036c3115016.svg
+  - url: https://cdn.sanity.io/images/vf9pp78d/production/57e73df0eb4880e64984c2d1cf96d91ebebf88a9-64x32.svg
+    file: 02_57e73df0eb4880e64984c2d1cf96d91ebebf.svg
+  - url: https://cdn.sanity.io/images/vf9pp78d/production/5db71299f22d6e581b92437b9ffc6c91c26cc053-2720x1280.png?w=1920
+    file: 03_5db71299f22d6e581b92437b9ffc6c91c26c.png

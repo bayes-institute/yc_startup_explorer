@@ -1,0 +1,58 @@
+slug: gpt
+name: Nexus
+website: https://agent.nexus
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://agent.nexus
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://agent.nexus/blog/nexus-raises-4-3m-seed-shipping-cue
+    route: /blog/nexus-raises-4-3m-seed-shipping-cue
+    file: blog/nexus-raises-4-3m-seed-shipping-cue.md
+    status: success
+    images_saved: 0
+  - url: https://agent.nexus/blog/how-to-deploy-enterprise-ai-without-consultants
+    route: /blog/how-to-deploy-enterprise-ai-without-consultants
+    file: blog/how-to-deploy-enterprise-ai-without-consultants.md
+    status: success
+    images_saved: 0
+  - url: https://agent.nexus/blog/how-to-transform-customer-experience-ai
+    route: /blog/how-to-transform-customer-experience-ai
+    file: blog/how-to-transform-customer-experience-ai.md
+    status: success
+    images_saved: 0
+  - url: https://agent.nexus/blog/how-to-scale-enterprise-content-ai
+    route: /blog/how-to-scale-enterprise-content-ai
+    file: blog/how-to-scale-enterprise-content-ai.md
+    status: success
+    images_saved: 0
+  - url: https://agent.nexus/blog/how-to-scale-ai-automation-enterprise
+    route: /blog/how-to-scale-ai-automation-enterprise
+    file: blog/how-to-scale-ai-automation-enterprise.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://agent.nexus/customers/tom-orange.jpg
+    file: 01_tom-orange.jpg
+  - url: https://agent.nexus/customers/extra.png
+    file: 02_extra.png
+  - url: https://agent.nexus/customers/telesign.svg
+    file: 03_telesign.svg
+  - url: https://agent.nexus/customers/telesign.svg
+    file: 04_telesign.svg
+  - url: https://agent.nexus/customers/orange.svg
+    file: 05_orange.svg
+  - url: https://agent.nexus/customers/orange.svg
+    file: 06_orange.svg
+  - url: https://agent.nexus/customers/orange.svg
+    file: 07_orange.svg
+  - url: https://agent.nexus/customers/waterland.svg?v=2
+    file: 08_waterland.svg

@@ -1,0 +1,82 @@
+slug: doola
+name: doola
+url: https://www.ycombinator.com/companies/doola
+tagline: Business-in-a-Box™ for LLCs
+description: 'doola is a “Business-in-a-Box” for creators. We take care of everything creators need to form an LLC, set up their bank account, accept payments, and manage ongoing compliance and tax filings. We realized how difficult it was to set up the full stack of software and accounts you need to get a business off the ground. This is the same problem faced by online businesses, who begin their business as a side hustle, and just want to focus on growing their business, not annoying administrative work. That’s why we built doola: to take care of it all. Today, people on every continent have launched companies with doola. (HQ: New York)'
+batch: S20
+batch_name: Summer 2020
+status: Active
+year_founded: 2020
+team_size: 43
+location: New York City, NY
+city: New York City
+country: US
+industries:
+  - Fintech
+  - SaaS
+market_industries:
+  primary: Financial Services
+  secondary: Software
+  segment:
+    l1: Personal Finance & Tax
+    l2: Tax Filing & Compliance
+    confidence: 0.55
+    adjacent: Business Finance & Treasury > Financial Planning & Analysis (FP&A)
+    rationale: Doola is a 'Business-in-a-Box' combining LLC formation, banking, payments, and ongoing tax/compliance filing; while multi-product, the tax and compliance filings are the recurrent financial service, and the solo/creator-business focus aligns it more with personal/SMB tax compliance than enterprise business finance.
+tags: null
+links:
+  website: https://www.doola.com/
+  linkedin: https://www.linkedin.com/company/doolaHQ
+  twitter: https://twitter.com/doolaHQ
+  facebook: https://www.facebook.com/doolaHQ
+  crunchbase: https://www.crunchbase.com/organization/doola
+  github: null
+founders:
+  - name: Arjun Mahadevan
+    role: Founder
+    bio: 'CEO @doolaHQ (YC S20) | Helping 1M people start their dream biz with doola.com (a “business-in-a-box” for LLCs) | Slowly turning into my alter ego: Mr. LLC 🇺🇸'
+    twitter: https://www.twitter.com/arjunmahadevan
+    linkedin: https://www.linkedin.com/in/mahadevanarjun/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/bbe8b6eaafbda2393adfc2476e44cd869ca1e0de.jpg
+news:
+  - title: Doola nurses new capital for its ‘business in a box’ tool targeting global founders • TechCrunch
+    url: https://techcrunch.com/2022/11/08/doola-nurses-new-capital-for-its-business-in-a-box-tool-targeting-global-founders/
+    date: Nov 08, 2022
+  - title: The New Doola Company Formation API Could Help Manage An Influx of U.S. LLC, DAO LLC, and C Corp Incorporations
+    url: https://www.ibtimes.com/new-doola-company-formation-api-could-help-manage-influx-us-llc-dao-llc-c-corp-3488864
+    date: Apr 28, 2022
+  - title: Doola raises $3M to help global founders launch an LLC in the US – TechCrunch
+    url: https://techcrunch.com/2021/11/15/doola-raises-3m-to-help-global-entrepreneurs-launch-an-llc-in-the-u-s/
+    date: Nov 15, 2021
+launches:
+  - title: doola MCP + API for US LLC Formation
+    url: https://www.ycombinator.com/launches/QAU-doola-mcp-api-for-us-llc-formation
+    date: null
+  - title: 'doola: AI Co-Founder'
+    url: https://www.ycombinator.com/launches/OHp-doola-ai-co-founder
+    date: null
+  - title: 'doola: Business-in-a-Box™ for E-Commerce'
+    url: https://www.ycombinator.com/launches/NCg-doola-business-in-a-box-for-e-commerce
+    date: null
+  - title: doola White Label Bookkeeping and Tax API
+    url: https://www.ycombinator.com/launches/LyF-doola-white-label-bookkeeping-and-tax-api
+    date: null
+  - title: 💸 doola Money - Start an LLC, store $USD, and move money globally in minutes
+    url: https://www.ycombinator.com/launches/KOH-doola-money-start-an-llc-store-usd-and-move-money-globally-in-minutes
+    date: null
+  - title: doola Company Formation API 🔮
+    url: https://www.ycombinator.com/launches/HWm-doola-company-formation-api
+    date: null
+  - title: doola Banking
+    url: https://www.ycombinator.com/launches/HSU-doola-banking
+    date: null
+job_postings_count: 9
+meta:
+  company_id: 21903
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/ef8a47a4ac0a3c3a1af8da2743a4bee6aa5bb8fb.png
+  primary_group_partner:
+    id: 5630
+    full_name: Aaron Epstein
+    avatar_thumb_url: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/335da14a6701470d7ff708d8aff388f06d9f6984.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAQC4NIECAPGTSIRXZ%2F20260809%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20260809T071057Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjELf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJHMEUCICVz6un0Toqf3PXsLf3ycxGLUW3tzbofJbUQYQ%2BRcoRVAiEA0oUE1SsVjP04e69LY1FhkPayuTzq1zpmeK6GQPefp%2Bcq7gMIgP%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgwwMDYyMDE4MTEwNzIiDHor81MrfYOLbr1U0irCA3kehlRFqVuKAU0RmR8tDV0cj6%2FHfvByUjQq0r%2Brt33qvEWWH0GU1ZBphOUoNVWGF6h8xzJ0KnOadOfgzJNi27eAWD0uw9eUm9jVKxUhfMHde%2FA83llNmidcDiow2%2B8QgYFG50umgoRqUEvmSPKwz8bsqRx3f3ywThxYVY6TuyRZJgk0VFNAfOZSiodbxayKYF%2F7ydSfs7z8XWJtNfrvTD2O%2BIENIkIJ1FKm9Mz5g9nig92ke2P%2B%2Fn%2FXVOlgxegkoxFEdfq%2BUIHM49ZkIRTROyHQPAVFWFJY6%2Fvc%2Fk8frw2%2B8NHhXDmudgMe6zmuE2euiC9yaaM8i37U8fHQS8lbxdhbbYFqI8HRRhcBEa%2B5s7PUM%2F2%2F64ZL8Hcb6i6FnKWVDIO%2F4l07FzvGNS9NlTFnIR7Z0bUa5sq62PGLNjRWoo5LVhquHlJdzs838z5k8Cm%2FvfSgqK%2F7eb8xj3FmzDNQyBswp6RF3s2jRdqkAPgQd6suLilxUYCw8sxuZD5z4qi%2F8hyI2uqsJQGIPAn5bQ9KpjY%2FP10c0QRhAoCKRWctRgGaY%2BVZ7tvA3GR2NO2hTDeXIOjnlSePXC0lyQAaARc5dtwplzCEzeDTBjqlAXQpZBOEjmniR1H7HmmDXakTWsdlywgrZbQJ%2BzLArkH7BZviy6BIXNNL9%2BM6lYN4xFHfgWLhbK3ctYrtfEx%2FBpuUb9zJhBbmOOC1R7YyqwUv0xa4LRlmOjcvy1cG2gEab%2BEaNuTbe25uLm6DjTyHlQ0s4RS83658uey0OdpNtjk2dWWOydUveiYKHMcVNLMlXcWTnfghKO1RY5%2FMG0PW9BTLmWgv%2Bg%3D%3D&X-Amz-SignedHeaders=host&X-Amz-Signature=bb7e1085d388980c7dd8aeada83e064635a289e0d030c7f2dd32a5cbd690a91b
+    url: https://www.ycombinator.com/people/aaron-epstein
+  scraped_at: '2026-08-09'

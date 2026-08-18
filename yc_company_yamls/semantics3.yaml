@@ -1,0 +1,53 @@
+slug: semantics3
+name: Semantics3
+url: https://www.ycombinator.com/companies/semantics3
+tagline: Data and AI platform for Ecommerce & Cross-Border Logistics
+description: "Our products:\r\n- Data APIs/Feeds (Retail feeds, UPC lookups, Keyword search)\r\n- AI APIs (Categorization, Attribute extraction/NER, Matching)\r\n- Dashboards (Analytics reports, Price monitoring)\r\n\r\nWe offer enterprise solutions for:\r\n- E-commerce Marketplaces (catalog generation & enrichment, seller on-boarding)\r\n- Logistics (HTS/tariff classification, attribute enrichment)\r\n- Brands (market share & trend reports, price monitoring)"
+batch: W13
+batch_name: Winter 2013
+status: Acquired
+year_founded: 2012
+team_size: 25
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Artificial Intelligence
+  - Logistics
+  - E-commerce
+market_industries:
+  primary: AI
+  secondary: Commerce & Marketplaces
+  segment:
+    l1: Vertical Intelligence
+    l2: Movement & Commerce
+    l3: Retail & E-commerce Operations
+    confidence: 0.72
+    adjacent: Vertical Intelligence > Movement & Commerce > Logistics, Supply Chain & Fleet
+    rationale: Semantics3 provides data APIs and AI for ecommerce and cross-border logistics, with core products including retail feeds, UPC lookups, and product catalog data specifically for e-commerce operators. The primary buyer is an e-commerce or logistics company, placing it in the retail/commerce vertical.
+tags: null
+links:
+  website: http://www.semantics3.com
+  linkedin: null
+  twitter: null
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/semantics3
+  github: null
+founders:
+  - name: Sivamani Varun
+    role: Founder/CEO
+    bio: |-
+      Founder of Keygraph, creators of Shannon (https://github.com/KeygraphHQ/shannon), the open source AI pentester.
+
+      Prior that led engineering for the HRIS suite at Lattice (W16) and before that was founder of Semantics3 (W13), which eventually got acquired by Hearst Media.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/netvarun
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/b14ce1e19d58d239fee0a303bcbae869dcd33119.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 511
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/5307a5e46c396120f6ef685a303ed74085ff242c.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

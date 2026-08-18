@@ -1,0 +1,50 @@
+slug: directed-edge
+name: Directed Edge
+url: https://www.ycombinator.com/companies/directed-edge
+tagline: Product recommendations.
+description: Directed Edge delivers Amazon-like "People who bought this also bought..." and "We think you'd also like"-style recommendations to other sites, using existing data being collected such as purchase or click histories. Recommendations are served in real-time via a REST API, with language bindings in several programming languages to make integration easy.
+batch: S09
+batch_name: Summer 2009
+status: Active
+year_founded: null
+team_size: 2
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Artificial Intelligence
+  - Machine Learning
+  - Recommendation System
+market_industries:
+  primary: AI
+  secondary: null
+  segment:
+    l1: Vertical Intelligence
+    l2: Movement & Commerce
+    l3: Retail & E-commerce Operations
+    confidence: 0.8
+    adjacent: Enabling AI > Build & Orchestrate > AI App Builders & APIs
+    rationale: Directed Edge delivers Amazon-style product recommendation APIs to e-commerce sites, directly supporting merchandising and conversion workflows. While it is delivered as an API, the value proposition is retail intelligence rather than a general-purpose developer tool.
+tags: null
+links:
+  website: http://directededge.com
+  linkedin: null
+  twitter: null
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/directed-edge
+  github: https://github.com/directededge
+founders:
+  - name: Scott Wheeler
+    role: Founder
+    bio: null
+    twitter: null
+    linkedin: null
+    avatar: /avatars/thumb/missing.png
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 245
+  small_logo_url: null
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

@@ -1,0 +1,56 @@
+slug: blitz
+name: Blitz
+website: https://www.blitznocode.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 6
+skipped: null
+error: null
+pages:
+  - url: https://www.blitznocode.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 4
+  - url: https://www.blitznocode.com/solutions
+    route: /solutions
+    file: solutions.md
+    status: success
+    images_saved: 0
+  - url: https://www.blitznocode.com/faq
+    route: /faq
+    file: faq.md
+    status: success
+    images_saved: 0
+  - url: https://www.blitznocode.com/company
+    route: /company
+    file: company.md
+    status: success
+    images_saved: 0
+  - url: https://www.blitznocode.com/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 1
+  - url: >-
+      https://www.blitznocode.com/blog/how-to-build-a-saas-backend-without-coding-the-complete-guide-for-product-managers
+    route: /blog/how-to-build-a-saas-backend-without-coding-the-complete-guide-for-product-managers
+    file: blog/how-to-build-a-saas-backend-without-coding-the-complete-guide-for-product-managers.md
+    status: success
+    images_saved: 1
+images:
+  - url: https://cdn.prod.website-files.com/6172b37d28ea19091991f9a4/6247219c346a73d3d6feca04_icon-1_black.svg
+    file: 01_6247219c346a73d3d6feca04_icon-1_blac.svg
+  - url: https://cdn.prod.website-files.com/6172b37d28ea19091991f9a4/6247219c234864c8c1fb412b_icon-4_black.svg
+    file: 02_6247219c234864c8c1fb412b_icon-4_blac.svg
+  - url: https://cdn.prod.website-files.com/6172b37d28ea19091991f9a4/6247219c5cf06e9dd5d57927_icon-3_black.svg
+    file: 03_6247219c5cf06e9dd5d57927_icon-3_blac.svg
+  - url: https://cdn.prod.website-files.com/6172b37d28ea19091991f9a4/6247219c9e494e80cea120f8_icon-6_black.svg
+    file: 04_6247219c9e494e80cea120f8_icon-6_blac.svg
+  - url: https://cdn.prod.website-files.com/6172b37d28ea19769791f9ec/68af091c476f9c989662dcff_Agathe%20Mayer.webp
+    file: 05_68af091c476f9c989662dcff_Agathe_20Ma.webp
+  - url: >-
+      https://cdn.prod.website-files.com/6172b37d28ea19769791f9ec/697ddc442f9fcb4232f91e10_SaaS%20backend%20without%20code.jpg
+    file: 06_697ddc442f9fcb4232f91e10_SaaS_20back.jpg

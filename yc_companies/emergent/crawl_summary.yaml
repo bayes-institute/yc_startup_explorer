@@ -1,0 +1,58 @@
+slug: emergent
+name: Emergent
+website: https://emergent.sh
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://emergent.sh
+    route: /
+    file: index.md
+    status: success
+    images_saved: 6
+  - url: https://emergent.sh/solutions/product-managers
+    route: /solutions/product-managers
+    file: solutions/product-managers.md
+    status: success
+    images_saved: 2
+  - url: https://emergent.sh/enterprise
+    route: /enterprise
+    file: enterprise.md
+    status: success
+    images_saved: 0
+  - url: https://emergent.sh/integrations
+    route: /integrations
+    file: integrations.md
+    status: success
+    images_saved: 0
+  - url: https://emergent.sh/solutions/smb-owners
+    route: /solutions/smb-owners
+    file: solutions/smb-owners.md
+    status: success
+    images_saved: 0
+  - url: https://emergent.sh/solutions/it-agencies
+    route: /solutions/it-agencies
+    file: solutions/it-agencies.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://assets.emergent.sh/assets/landing-page/landing-bg-light.png
+    file: 01_landing-bg-light.png
+  - url: https://assets.emergent.sh/assets/landing-light.png
+    file: 02_landing-light.png
+  - url: https://app.emergent.sh/landing/landing-hero-e-light.gif
+    file: 03_landing-hero-e-light.gif
+  - url: https://assets.emergent.sh/assets/emergent-logo-new.svg
+    file: 04_emergent-logo-new.svg
+  - url: https://assets.emergent.sh/assets/Landing-Hero-E.gif
+    file: 05_Landing-Hero-E.gif
+  - url: https://assets.emergent.sh/assets/Google.svg
+    file: 06_Google.svg
+  - url: https://cdn.prod.website-files.com/6a0edf12ef1a8562ed56d806/6a195ce15e63b99a00ed3672_testimonial-icon.svg
+    file: 07_6a195ce15e63b99a00ed3672_testimonial.svg
+  - url: https://cdn.prod.website-files.com/6a0edf12ef1a8562ed56d806/6a197ad14db75713361ae388_checkbox.svg
+    file: 08_6a197ad14db75713361ae388_checkbox.svg

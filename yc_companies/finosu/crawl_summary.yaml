@@ -1,0 +1,45 @@
+slug: finosu
+name: Finosu
+website: https://www.finosu.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 0
+images_downloaded: 4
+skipped: null
+error: null
+pages:
+  - url: https://www.finosu.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://consumer.finosu.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 3
+  - url: https://consumer.finosu.com/faq
+    route: /faq
+    file: faq.md
+    status: success
+    images_saved: 0
+  - url: https://app.finosu.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://consumer.finosu.com/state-notices
+    route: /state-notices
+    file: state-notices.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.finosu.com/images/section-7/safety-accountability.svg?dpl=dpl_ESGZaNPNvCdEZtYhxaibX7d31vWk
+    file: 01_safety-accountability.svg
+  - url: https://consumer.finosu.com/purpleblue-gradient.jpg
+    file: 02_purpleblue-gradient.jpg
+  - url: https://consumer.finosu.com/purpleblue-gradient.jpg
+    file: 03_purpleblue-gradient.jpg
+  - url: https://consumer.finosu.com/purpleblue-gradient.jpg
+    file: 04_purpleblue-gradient.jpg

@@ -1,0 +1,49 @@
+slug: wepay
+name: WePay
+url: https://www.ycombinator.com/companies/wepay
+tagline: Payments for platform businesses.
+description: WePay is a multi-party payments API for SMB SaaS, POS Platforms, and Online Marketplaces. It was acquired by JPMorgan Chase in 2018.
+batch: S09
+batch_name: Summer 2009
+status: Acquired
+year_founded: 2008
+team_size: 400
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Fintech
+market_industries:
+  primary: Financial Services
+  secondary: null
+  segment:
+    l1: Payments & Money Movement
+    l2: Merchant Acceptance & Payment Processing
+    confidence: 0.95
+    rationale: WePay is a payments platform for platform businesses, explicitly listed in the taxonomy examples for Merchant Acceptance & Payment Processing. It enables platform companies to accept and settle payments on behalf of their sellers.
+tags: null
+links:
+  website: http://wepay.com
+  linkedin: null
+  twitter: null
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/wepay
+  github: null
+founders:
+  - name: Bill Clerico
+    role: Founder/CEO
+    bio: Founder & Managing Partner at Convective Capital - we invest in solutions to wildfire and climate change. Founder & former CEO at WePay.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/billclerico
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/fef71a72ea1aa8c90159348ae8bbba2f4fd3353e.jpg
+news:
+  - title: Chase closes WePay acquisition, a deal valued up to $400M • TechCrunch
+    url: https://techcrunch.com/2017/12/04/chase-closes-wepay-acquisition-a-deal-valued-up-to-400m/
+    date: Dec 04, 2017
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 244
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/5bafed02435325734c5fec395dabe88c19ce051c.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

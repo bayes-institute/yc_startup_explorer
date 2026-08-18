@@ -1,0 +1,722 @@
+[
+  {
+    "slug": "alice-tech",
+    "l1": "Personal AI",
+    "l2": "Learn & Advance",
+    "l3": "Learning, Tutoring & Career",
+    "confidence": 0.80,
+    "adjacent": "Vertical Intelligence > Education & Training > Institutional Learning & Teaching",
+    "rationale": "Alice is an AI-powered exam prep and personalized learning tool used by individual college students to prepare for tests, matching the Personal AI consumer tutoring profile. The self-reported $20k MRR and student-facing product confirm a direct-to-consumer positioning rather than institutional B2B."
+  },
+  {
+    "slug": "alinea",
+    "l1": "Personal AI",
+    "l2": "Manage Life",
+    "l3": "Personal Finance, Shopping & Home",
+    "confidence": 0.75,
+    "adjacent": "Vertical Intelligence > Financial Services & Insurance > Banking, Lending, Payments & Investing",
+    "rationale": "Alinea is a consumer investing app that automates portfolio decisions for new individual investors, squarely targeting personal finance needs. The product is marketed directly to retail users rather than financial institutions or wealth managers."
+  },
+  {
+    "slug": "alkali",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Construction & Field Operations",
+    "confidence": 0.82,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Manufacturing, Quality & Maintenance",
+    "rationale": "Alkali builds steel estimation tools specifically for construction projects, serving the highly specialized cost-estimation workflow in the construction industry. The buyer is a construction estimator or contractor, not a generic finance or operations function."
+  },
+  {
+    "slug": "alkera-ai",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.68,
+    "adjacent": "Enabling AI > Data & Context > Data Pipelines & Transformation",
+    "rationale": "Alkera is a data engineering and data science agent that operates in IDEs and CLIs, helping technical teams do trusted agentic data work across Snowflake, dbt, and similar tools. While it touches data pipelines, the primary buyer is a data engineer or analyst who treats it as a coding/data-work copilot."
+  },
+  {
+    "slug": "alloovium",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Construction & Field Operations",
+    "confidence": 0.85,
+    "adjacent": "Vertical Intelligence > Built World > Real Estate, Architecture & Property",
+    "rationale": "Alloovium is a document intelligence platform for construction that reads contracts, specs, drawings, and compliance records to produce audit-ready answers and actions for construction teams. It is purpose-built for construction workflows and would lose most of its value outside that industry."
+  },
+  {
+    "slug": "allowance",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "AI Security, Safety & Governance",
+    "confidence": 0.68,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Allowance provides scoped, one-time payment credentials with spending limits and merchant restrictions specifically for AI agents, acting as a spend-control governance layer for agentic purchasing. The direct customer is a developer or AI product team building agentic workflows, fitting the AI security/governance infrastructure profile."
+  },
+  {
+    "slug": "alloy",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.65,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Content, Design & Media Production",
+    "rationale": "Alloy is an AI prototyping tool that turns Figma designs and wireframes into interactive prototypes and connects to codebases to push changes to production, targeting product managers and engineering teams. The core value proposition—accelerating the design-to-code workflow—places it within the software engineering tooling category."
+  },
+  {
+    "slug": "allsome-fulfillment",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Logistics, Supply Chain & Fleet",
+    "confidence": 0.55,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Retail & E-commerce Operations",
+    "rationale": "AllSome is a fulfillment-as-a-service platform for Southeast Asian e-commerce sellers, operating in logistics and supply chain for commerce. AI signals are minimal in the description, but the logistics/fulfillment positioning places it in this vertical segment."
+  },
+  {
+    "slug": "allure-systems",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Retail & E-commerce Operations",
+    "confidence": 0.72,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Content, Design & Media Production",
+    "rationale": "Allure Systems uses generative AI to produce photorealistic apparel images on diverse models for e-commerce brands, specifically targeting retail merchandising and product photography workflows. While it produces creative content, the buyer is a fashion retailer and the value driver is e-commerce conversion, not general-purpose creative production."
+  },
+  {
+    "slug": "allus-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Industrial & Natural World",
+    "l3": "Manufacturing, Quality & Maintenance",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Models & Training > Foundation & Domain Models",
+    "rationale": "Allus builds a next-generation vision foundation model purpose-built for manufacturing, enabling factories to see and understand production in real time. The explicit focus on factory intelligence and production visibility places it firmly in manufacturing AI."
+  },
+  {
+    "slug": "almanac",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Enterprise Agents & AI Coworkers",
+    "confidence": 0.75,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Meetings, Documents & Collaboration",
+    "rationale": "Almanac is an AI agent that synthesizes a company's Gmail, calendar, CRM, GitHub, meeting notes, and docs into a self-updating wiki and then executes real tasks (using a browser, terminal, and connected accounts) on behalf of employees—the definition of a broad-purpose AI digital coworker. The multi-function autonomous assistant profile fits Enterprise Agents & AI Coworkers over any single collaboration or search product."
+  },
+  {
+    "slug": "almond-2",
+    "l1": "Embodied AI",
+    "l2": "Robotics Platforms",
+    "l3": "General Robotics & Enabling Hardware",
+    "confidence": 0.85,
+    "adjacent": "Embodied AI > Industrial Autonomy > Industrial, Warehouse & Field Robots",
+    "rationale": "Almond builds Axol, a general-purpose dual-arm robot designed for physical AI tasks, positioning itself as a hardware platform for embodied AI applications. The product is a general robotic platform rather than a domain-specific deployed robot, fitting the Robotics Platforms enabling-hardware category."
+  },
+  {
+    "slug": "alpha-research",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Search, Research & Analytics",
+    "confidence": 0.72,
+    "adjacent": "Enabling AI > Data & Context > Retrieval, Memory & Knowledge",
+    "rationale": "Alpha Research builds open-source agentic knowledge bases that help knowledge workers find evidence and test hypotheses 100x faster across large document corpora. The primary buyer is a knowledge worker or researcher, not an AI builder, placing it in horizontal search and research tooling."
+  },
+  {
+    "slug": "alpha-vantage",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.68,
+    "adjacent": "Enabling AI > Data & Context > Data Pipelines & Transformation",
+    "rationale": "Alpha Vantage provides financial market data APIs covering stocks, ETFs, commodities, forex, and crypto specifically for financial analysis and trading workflows. While it has an API/developer interface, the primary buyers are financial professionals and fintechs requiring market data, anchoring it in financial services vertical intelligence."
+  },
+  {
+    "slug": "alphawatch-ai",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.68,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Search, Research & Analytics",
+    "rationale": "Alphawatch AI's Rolo product maps professional relationships and helps founders, investors, and sales reps discover intro paths and warm connections—primarily a sales prospecting and relationship intelligence tool. The explicit mention of finding intro paths for high-ACV enterprise sales aligns it with the revenue and prospecting category."
+  },
+  {
+    "slug": "alter",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "AI Security, Safety & Governance",
+    "confidence": 0.90,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Alter is a zero-trust identity and access-control platform built specifically for AI agents, verifying every tool call at the parameter level with fine-grained authorization, least-privilege execution, and full audit trails. This is purpose-built AI security and governance infrastructure sold to AI builders."
+  },
+  {
+    "slug": "altur",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.75,
+    "adjacent": "Enabling AI > Build & Orchestrate > Voice & Speech Infrastructure",
+    "rationale": "Altur builds voice AI agents specifically for debt collection workflows in the financial services industry, serving creditors and collection agencies. The vertical focus on debt collection and the industry-specific distribution make it a financial services play rather than a general voice infrastructure product."
+  },
+  {
+    "slug": "aluna",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Acquisition & Labeling",
+    "confidence": 0.82,
+    "adjacent": "Vertical Intelligence > Life Sciences > Drug Discovery & Biological R&D",
+    "rationale": "Aluna works with health organizations to build curated datasets and evaluations for health AI, currently focused on oncology—squarely the data curation and labeling for AI model development. The buyer is an AI/ML team building health AI models, not a clinical care provider."
+  },
+  {
+    "slug": "ambient-ai",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Legal, Compliance & Risk",
+    "confidence": 0.55,
+    "adjacent": "Vertical Intelligence > Public Sector > Defense, Aerospace & Public Safety",
+    "rationale": "Ambient.ai applies computer vision AI to enterprise physical security operations, helping corporate security teams prevent security incidents before they happen. While it has a public-safety character, the buyer is a corporate enterprise security leader, placing it in enterprise risk management rather than government/defense procurement."
+  },
+  {
+    "slug": "amboras",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Retail & E-commerce Operations",
+    "confidence": 0.80,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Amboras is an autonomous e-commerce platform that builds Shopify stores, continuously optimizes them, and operates the full e-commerce operation autonomously—specifically targeting retail and online commerce operators. The retail operations focus and Shopify positioning anchor it in e-commerce vertical intelligence."
+  },
+  {
+    "slug": "ambral",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Customer Support & Success",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Revenue > Sales & Prospecting",
+    "rationale": "Ambral provides AI for account management and customer success teams, synthesizing customer signals to drive expansions, prevent churn, and autonomously take next-best actions—classic customer success and account health tooling. The buyer is a VP of Customer Success or account management leader across industries."
+  },
+  {
+    "slug": "amika",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.65,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Amika provides cloud sandboxes for AI coding agents (Claude Code, Codex) that understand codebases, run autonomously, and ship PRs with live previews, targeted at software engineering teams. While it has infrastructure characteristics, the buyer is an engineering team using it to accelerate software development, placing it in coding tools."
+  },
+  {
+    "slug": "aminoanalytica",
+    "l1": "Vertical Intelligence",
+    "l2": "Public Sector",
+    "l3": "Defense, Aerospace & Public Safety",
+    "confidence": 0.65,
+    "adjacent": "Vertical Intelligence > Life Sciences > Labs, Trials & Biomanufacturing",
+    "rationale": "AminoAnalytica designs rapid point-of-care molecular diagnostics for emerging biological threats with a biodefense mission, serving national security and public health preparedness markets. The biodefense mission and threat-response positioning align it with defense and public safety AI over general life sciences R&D."
+  },
+  {
+    "slug": "amorphic-labs",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Content, Design & Media Production",
+    "rationale": "Amorphic Labs builds agents that create personalized product demo videos for tailored outbound sales, qualifying inbound, and call follow-ups—a sales prospecting and outreach automation tool. The primary use case is driving pipeline and sales meetings rather than general content production."
+  },
+  {
+    "slug": "amulet",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Pipelines & Transformation",
+    "confidence": 0.68,
+    "adjacent": "Enabling AI > Compute & Silicon > Cloud, GPU & Distributed Compute",
+    "rationale": "Amulet is a high-performance filesystem for AI agent workloads that provides isolated writable workspaces, snapshotting, versioning, and fast data access from cloud storage for AI research labs and cloud agent providers. The core value is data access infrastructure for AI builders, most closely aligned with data pipeline and transformation tooling."
+  },
+  {
+    "slug": "anakin",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Pipelines & Transformation",
+    "confidence": 0.75,
+    "adjacent": "Enabling AI > Data & Context > Data Acquisition & Labeling",
+    "rationale": "Anakin provides a single API that collects and transforms website data into clean, structured, self-healing APIs for AI agents and data teams at scale—web data extraction and pipeline infrastructure sold to AI builders. The focus on deterministic data delivery and self-healing pipelines places it in data pipeline tooling."
+  },
+  {
+    "slug": "anana",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Restaurants, Hospitality & Travel",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Revenue > Customer Support & Success",
+    "rationale": "Anana is an agentic platform for hotel groups and management companies covering revenue, sales, and operations workflows—purpose-built for hospitality and directly integrated with hotel systems. The buyer is a hotel revenue or operations manager, not a generic enterprise operator."
+  },
+  {
+    "slug": "anara",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Search, Research & Analytics",
+    "confidence": 0.75,
+    "adjacent": "Personal AI > Learn & Advance > Learning, Tutoring & Career",
+    "rationale": "Anara helps researchers at universities and research companies find, understand, and write scientific documents together, with 3M users and enterprise adoption at research-led companies. The broad research-productivity positioning across institutions makes it a horizontal knowledge-work research tool."
+  },
+  {
+    "slug": "andco",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Legal, Compliance & Risk",
+    "confidence": 0.82,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Administration, RCM & Patient Access",
+    "rationale": "Andco builds agents that retrieve and synthesize police reports, insurance claims, and medical records needed to build personal injury cases for law firms—legal document retrieval automation for litigation teams. The buyer is a law firm or legal team, placing it squarely in legal workflow AI."
+  },
+  {
+    "slug": "andi",
+    "l1": "Personal AI",
+    "l2": "Assist & Discover",
+    "l3": "Personal Assistants & Search",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Search, Research & Analytics",
+    "rationale": "Andi is a consumer-facing AI search engine that provides factually correct answers through a conversational interface, is ad-free, privacy-focused, and positions itself as a smart friend for everyday queries. The direct-to-consumer search experience with no enterprise sales motion confirms Personal AI."
+  },
+  {
+    "slug": "andon-labs",
+    "l1": "Enabling AI",
+    "l2": "Models & Training",
+    "l3": "AI Research & Reasoning Systems",
+    "confidence": 0.62,
+    "adjacent": "Enabling AI > Deploy & Control > AI Security, Safety & Governance",
+    "rationale": "Andon Labs conducts AI control research and builds Safe Autonomous Organizations, bridging AI safety research with real-world deployment of autonomous systems—a research and reasoning systems company focused on autonomous AI control. The core output is research and novel autonomous system deployments rather than traditional safety tooling."
+  },
+  {
+    "slug": "andromeda-surgical",
+    "l1": "Embodied AI",
+    "l2": "Medical & Care Robotics",
+    "l3": "Medical, Surgical & Care Robots",
+    "confidence": 0.92,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "Andromeda Surgical builds AI-powered autonomous surgical robots that make surgery cognitively easier, with a first indication in prostate enucleation—a physical robot system requiring hardware certification and clinical deployment. The inseparability of the physical robot from the AI autonomy firmly places it in medical and care robotics."
+  },
+  {
+    "slug": "andy-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Clinical Care, Diagnostics & Documentation",
+    "confidence": 0.88,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Administration, RCM & Patient Access",
+    "rationale": "Andy completes clinical documentation for home health nurses during visits, automating chart completion to improve nurse productivity and billing timeliness—a clinician-facing documentation tool deeply integrated with home health workflows. The product would have little value outside the healthcare delivery context."
+  },
+  {
+    "slug": "anglera",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Retail & E-commerce Operations",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Anglera provides AI agents for e-commerce companies to onboard, enrich, and manage product data—reducing manual product catalog work from 15 minutes to 5 seconds for online retailers. The product is purpose-built for e-commerce merchandising and catalog management workflows."
+  },
+  {
+    "slug": "angstrom-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Drug Discovery & Biological R&D",
+    "confidence": 0.88,
+    "adjacent": "Vertical Intelligence > Life Sciences > Labs, Trials & Biomanufacturing",
+    "rationale": "Ångström AI builds generative AI molecular simulations to substitute wet-lab experiments in pre-clinical drug development, enabling biotech and pharma clients to verify drug candidate efficacy and safety computationally. The product is deeply integrated with drug development pipelines and requires deep computational chemistry expertise."
+  },
+  {
+    "slug": "anima",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.75,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "Anima combines online consultation with care team productivity tools in a real-time multiplayer dashboard, enabling clinics to deliver care plans within 24 hours—a patient access and care coordination platform for healthcare organizations. The operational workflow focus places it in administration and patient access over pure clinical documentation."
+  },
+  {
+    "slug": "anima-app",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Content, Design & Media Production",
+    "rationale": "Anima App converts Figma designs to production-ready code, enabling design and product teams to ship prototypes and handoff clean developer code without manual coding. With 1.5M installs and a focus on the design-to-code workflow, it is a developer productivity and coding tool."
+  },
+  {
+    "slug": "ankr-health",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.78,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "Ankr Health uses generative AI to replicate clinic staff functions (front desk, medical assistants, scribes), allowing doctors to spin up virtual clinics on demand and generating significant new revenue per clinic. The platform automates patient access, scheduling, and administrative workflows rather than clinical decision support."
+  },
+  {
+    "slug": "anthrogen",
+    "l1": "Enabling AI",
+    "l2": "Models & Training",
+    "l3": "Foundation & Domain Models",
+    "confidence": 0.72,
+    "adjacent": "Vertical Intelligence > Life Sciences > Drug Discovery & Biological R&D",
+    "rationale": "Anthrogen trains massive AI foundation models on protein sequences and structures, with the model itself as the commercial product accessed by life sciences customers for protein generation and optimization. The primary output is a domain-specific foundation model rather than an application built on top of such models."
+  },
+  {
+    "slug": "antigen",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Testing, Quality & App Security",
+    "confidence": 0.75,
+    "adjacent": "Horizontal Work > Business Operations > Legal, Compliance & Risk",
+    "rationale": "Antigen provides continuous offensive security through nightly automated red-teaming, vulnerability exploitation, and monthly human assessments for enterprise attack surfaces—an application security and continuous testing product. The automated penetration testing workflow places it in software testing and app security."
+  },
+  {
+    "slug": "anto-biosciences",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Drug Discovery & Biological R&D",
+    "confidence": 0.75,
+    "adjacent": "Enabling AI > Models & Training > Foundation & Domain Models",
+    "rationale": "Anto Biosciences builds a foundation model for microbial communities to predict drug toxicity and efficacy across diverse populations, helping pharma companies fix drugs that fail due to gut microbiome variability. The commercial application is drug discovery and development, even though the technology is a domain foundation model."
+  },
+  {
+    "slug": "anythingllm",
+    "l1": "Personal AI",
+    "l2": "Assist & Discover",
+    "l3": "Personal Assistants & Search",
+    "confidence": 0.65,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "AnythingLLM is an all-in-one on-device AI application for everyday people to run local AI models practically, marketed directly to individual consumers with 56K GitHub stars. While it has open-source developer appeal, the primary positioning is an end-user application for individuals rather than infrastructure for builders."
+  },
+  {
+    "slug": "apply-design",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Real Estate, Architecture & Property",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Content, Design & Media Production",
+    "rationale": "Apply Design is an AI virtual staging app for real estate professionals that transforms vacant property images into furnished photorealistic photos, staging over 10,000 properties monthly. The buyer is a real estate agent or property professional, and the product has deep integration with the property sales workflow."
+  },
+  {
+    "slug": "approxima",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.82,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Approxima deploys AI coding agents that scope work, write code, validate fixes end-to-end in sandbox environments, and merge to production—a software engineering automation tool for development teams. The buyer is an engineering lead seeking to automate routine maintenance and incremental updates."
+  },
+  {
+    "slug": "apten",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.80,
+    "adjacent": "Horizontal Work > Revenue > Customer Support & Success",
+    "rationale": "Apten is an omnichannel AI agent that engages and nurtures leads across SMS, voice, email, and webchat, helping enterprises in consumer services convert more leads. The explicit lead engagement and nurturing function places it firmly in sales and prospecting automation."
+  },
+  {
+    "slug": "aqua",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.75,
+    "adjacent": "Personal AI > Manage Life > Personal Finance, Shopping & Home",
+    "rationale": "Aqua is an AI-native alternative investment platform that automates the management of private assets—targeting asset managers and investors managing alternative portfolios. The professional investment management context and alternative asset class focus situate it in financial services vertical intelligence."
+  },
+  {
+    "slug": "aqua-voice",
+    "l1": "Personal AI",
+    "l2": "Create & Produce",
+    "l3": "Personal Creation & Productivity",
+    "confidence": 0.62,
+    "adjacent": "Enabling AI > Build & Orchestrate > Voice & Speech Infrastructure",
+    "rationale": "Aqua Voice is a fast AI dictation tool that lets individual users speak into any text field on their device, enabling 4x faster writing in Cursor, Gmail, Slack, or terminal. The consumer productivity positioning and individual user focus make it a personal creation tool, though it has infrastructure-like characteristics."
+  },
+  {
+    "slug": "aquarium-learning",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Acquisition & Labeling",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Deploy & Control > Evaluation, Observability & FinOps",
+    "rationale": "Aquarium Learning provides tooling for ML teams to find anomalies and failure patterns in training datasets and fix them by editing or adding data—a dataset quality and curation platform for AI/ML builders. The direct customer is an ML engineer improving model performance through data improvement."
+  },
+  {
+    "slug": "aquashield",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Real Estate, Architecture & Property",
+    "confidence": 0.72,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Manufacturing, Quality & Maintenance",
+    "rationale": "AquaShield provides AI water leak detection to protect large real estate portfolios against water damage losses, serving property managers and real estate portfolio owners. The product is designed for building and property infrastructure monitoring rather than general industrial predictive maintenance."
+  },
+  {
+    "slug": "ara",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Ara is a cloud coding agent that acts as an autonomous software engineer for software teams, watching work in progress, planning next steps, and executing coding tasks with persistent memory and reusable skills. The buyer is an engineering team using it to accelerate software development."
+  },
+  {
+    "slug": "aragorn-ai",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "HR, Recruiting & Workforce",
+    "confidence": 0.80,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Aragorn AI builds an HR data integration layer and personalized agentic HR analysts for People Ops teams, solving the painful problem of fragmented HR data to enable AI-powered HR workflows. The buyer is an HR or People Ops leader across any industry."
+  },
+  {
+    "slug": "arc-prize-foundation",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.70,
+    "adjacent": "Enabling AI > Models & Training > AI Research & Reasoning Systems",
+    "rationale": "ARC Prize builds AI benchmarks (ARC-AGI) used by OpenAI, Anthropic, Google DeepMind, and xAI to measure general intelligence, providing evaluation infrastructure that guides AI research and development. While it has a research mission, the primary product output is benchmark and evaluation tooling for AI builders."
+  },
+  {
+    "slug": "arcane",
+    "l1": "Personal AI",
+    "l2": "Play & Experience",
+    "l3": "Games & Entertainment",
+    "confidence": 0.55,
+    "adjacent": "Vertical Intelligence > Media & Entertainment > Gaming & Sports Industry Tools",
+    "rationale": "Based on the YAML, Arcane was an AI-powered games platform (per co-founder bio), operating in generative AI for interactive entertainment before being acquired. With minimal public information, the games platform positioning supports a Personal AI entertainment classification."
+  },
+  {
+    "slug": "archal",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.78,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Archal verifies that AI agents take the right actions (sending emails, modifying code repos, calling external APIs) and opens fix PRs when they don't—an agent quality and evaluation loop tool for AI builders. The core function is observing and correcting agent behavior in production."
+  },
+  {
+    "slug": "archer",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Acquisition & Labeling",
+    "confidence": 0.55,
+    "adjacent": "Vertical Intelligence > Financial Services & Insurance > Banking, Lending, Payments & Investing",
+    "rationale": "Archer builds global payouts, stablecoin banking, and yield infrastructure specifically for companies running AI data marketplaces and the contributors supplying training data to frontier AI labs. While the product is financial infrastructure, the exclusive focus on the AI data supply chain ecosystem situates it within the enabling AI data layer."
+  },
+  {
+    "slug": "archil",
+    "l1": "Enabling AI",
+    "l2": "Compute & Silicon",
+    "l3": "Cloud, GPU & Distributed Compute",
+    "confidence": 0.65,
+    "adjacent": "Enabling AI > Data & Context > Data Pipelines & Transformation",
+    "rationale": "Archil transforms S3 buckets into a 30x faster local disk, providing high-performance shared storage with snapshotting and versioning for AI/ML researchers and analytics teams. The storage acceleration focus for AI training and analytics workloads aligns most closely with cloud and distributed compute infrastructure."
+  },
+  {
+    "slug": "archilabs",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Real Estate, Architecture & Property",
+    "confidence": 0.80,
+    "adjacent": "Vertical Intelligence > Built World > Construction & Field Operations",
+    "rationale": "ArchiLabs builds AI CAD tools for architects and engineers covering production homebuilding, modular housing, MEP, and fire suppression—vertically specialized for the AEC (Architecture, Engineering, Construction) design workflow. The primary buyer is an architect or structural engineer rather than a general software user."
+  },
+  {
+    "slug": "arcimus",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "HR, Recruiting & Workforce",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Revenue > Sales & Prospecting",
+    "rationale": "Arcimus curates and delivers a stream of pre-filtered engineering candidates to founders and recruiting teams using real engineering judgment—a recruiting and talent sourcing tool for technical hiring. The core value is candidate qualification and delivery, placing it in HR and recruiting."
+  },
+  {
+    "slug": "arctic-health",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Business Operations > Legal, Compliance & Risk",
+    "rationale": "Arctic Health automates the full credentialing and payer contracting workflow for healthcare organizations—collecting provider data, submitting to payers, and monitoring ongoing compliance—a highly specialized healthcare administrative process. The buyer is a healthcare organization administrator, and the product is worthless outside the health system context."
+  },
+  {
+    "slug": "arden",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Legal, Compliance & Risk",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Business Operations > Finance, Accounting & Procurement",
+    "rationale": "Arden is an AI-native internal audit platform that automates SOX testing, pulls evidence from the tech stack, tests controls end-to-end, and produces audit-ready workpapers—a compliance and risk workflow automation product required by all public companies. The buyer is an internal audit or compliance leader across industries."
+  },
+  {
+    "slug": "ardent",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.72,
+    "adjacent": "Enabling AI > Data & Context > Data Pipelines & Transformation",
+    "rationale": "Ardent creates database sandboxes that allow AI agents to clone any Postgres database in 6 seconds so agents can safely test their work before production—infrastructure enabling agents to operate with database access. The core use case is making agents safer and more reliable, fitting agent orchestration infrastructure."
+  },
+  {
+    "slug": "ardis-ai",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Retrieval, Memory & Knowledge",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Search, Research & Analytics",
+    "rationale": "Ardis AI extracts information from unstructured text and builds searchable knowledge graphs that can answer complex multi-document questions with evidence—a retrieval and knowledge structuring infrastructure tool. The buyer is a developer or data team building search and knowledge retrieval systems."
+  },
+  {
+    "slug": "arga-labs",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.82,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Arga Labs builds real-world sandbox environments to test AI agents and agent-facing software against replicas of external services, enabling teams to surface edge cases and observe agent behavior before production. This is evaluation and testing infrastructure for AI agent developers."
+  },
+  {
+    "slug": "argil",
+    "l1": "Personal AI",
+    "l2": "Create & Produce",
+    "l3": "Personal Creation & Productivity",
+    "confidence": 0.75,
+    "adjacent": "Vertical Intelligence > Media & Entertainment > Media, Creator & Entertainment Operations",
+    "rationale": "Argil enables users to generate videos with their AI clone for social media content creation—a consumer-facing AI video tool for individual creators targeting TikTok, Instagram, and YouTube. The YAML confirms industries include Social Media and Consumer Services, supporting a personal creation classification."
+  },
+  {
+    "slug": "argon-ai-inc",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Drug Discovery & Biological R&D",
+    "confidence": 0.80,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Search, Research & Analytics",
+    "rationale": "Argon AI lets biopharma and life sciences professionals execute complex data-driven workflows in natural language—covering clinical trials, competitive landscapes, and treatment data—specifically designed for pharma intelligence. The buyer is a biopharma analyst, medical affairs professional, or R&D strategist."
+  },
+  {
+    "slug": "argovox",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Build & Orchestrate > Voice & Speech Infrastructure",
+    "rationale": "Argovox uses voice AI agents to automate patient billing and collections for healthcare providers, directly targeting the revenue cycle management process in healthcare. The product addresses a specific healthcare RCM workflow and would have no value outside the healthcare billing context."
+  },
+  {
+    "slug": "ariglad",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Customer Support & Success",
+    "confidence": 0.80,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Meetings, Documents & Collaboration",
+    "rationale": "Ariglad integrates with support channels and release notes to automatically maintain and update knowledge bases—a support operations tool that keeps helpdesk knowledge current as products evolve. The primary buyer is a customer support or success operations team."
+  },
+  {
+    "slug": "arini",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.85,
+    "adjacent": "Movement & Commerce > Restaurants, Hospitality & Travel",
+    "rationale": "Arini is an AI-powered patient engagement suite for dental practices that manages inbound calls, texts, and appointment bookings—addressing the 20–30% of missed calls that represent lost revenue for dental groups. The product is specialized for dental administration and patient access workflows."
+  },
+  {
+    "slug": "armature",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.80,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Armature provides product analytics and automated evaluation infrastructure for AI agents and MCP-based products, capturing what users ask, how agents think, and where workflows break—observability and evaluation tooling for AI product teams. The buyer is a developer building conversational or agentic products."
+  },
+  {
+    "slug": "armilla-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Insurance Distribution & Operations",
+    "confidence": 0.72,
+    "adjacent": "Enabling AI > Deploy & Control > AI Security, Safety & Governance",
+    "rationale": "Armilla AI is a Lloyd's Coverholder MGA that sells liability insurance policies specifically covering AI-related risks—errors, hallucinations, regulatory violations—for generative AI and agent deployments. The primary product is an insurance policy that is underwritten and distributed by a regulated insurance entity."
+  },
+  {
+    "slug": "arnata",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Logistics, Supply Chain & Fleet",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Arnata builds AI workers specifically for the logistics industry, confirmed by the YAML industries listing Logistics and Supply Chain and the founder's 15+ years of logistics experience. The industry-specific AI worker focus situates it in the logistics vertical intelligence segment."
+  },
+  {
+    "slug": "arpeggio-bio",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Drug Discovery & Biological R&D",
+    "confidence": 0.88,
+    "adjacent": "Vertical Intelligence > Life Sciences > Labs, Trials & Biomanufacturing",
+    "rationale": "Arpeggio Bio develops drugs targeting transcription factors using AI and high-throughput RNA-sequencing, with validated partnerships at J&J and FORMA and a Phase I clinical program—a drug discovery company whose AI platform is core to therapeutic development. The company operates as an AI-native biotech with a pharma R&D mission."
+  },
+  {
+    "slug": "artemis-search",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Retrieval, Memory & Knowledge",
+    "confidence": 0.78,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Artemis Search provides a vector database search technology that uses deep-learning models to reason about intent-matching rather than textual similarity—search infrastructure for developers building retrieval systems. The product is enabling-layer search technology rather than an end-user search application."
+  },
+  {
+    "slug": "artifact-2",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.72,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Manufacturing, Quality & Maintenance",
+    "rationale": "Artifact is a collaborative AI-native IDE for hardware engineers covering the full engineering lifecycle from design through sustainment, with AI-generated and traceable artifacts. While hardware-specific, it is fundamentally a developer tool for engineering teams and competes with other IDE and documentation tools."
+  },
+  {
+    "slug": "artificial-societies",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Search, Research & Analytics",
+    "confidence": 0.70,
+    "adjacent": "Horizontal Work > Revenue > Marketing, Advertising & Growth",
+    "rationale": "Artificial Societies builds networks of AI agents that simulate audience opinions to help F100 enterprises test how major decisions shift the opinions of customers, investors, and regulators—an AI-powered market research and decision-support tool. The buyer is a strategy, research, or marketing leader at a large enterprise."
+  },
+  {
+    "slug": "artillery",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Testing, Quality & App Security",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Software Engineering & IT > DevOps, SRE & IT Operations",
+    "rationale": "Artillery is a complete production quality platform providing AI-powered E2E testing, scalable load testing, and synthetic production monitoring checks for engineering teams. The focus on software QA, performance testing, and reliability places it directly in the testing and quality segment."
+  },
+  {
+    "slug": "artisan",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.90,
+    "adjacent": "Horizontal Work > Revenue > Customer Support & Success",
+    "rationale": "Artisan is the leading AI BDR (business development representative) that finds and researches leads, writes personalized outreach, runs dialer steps, handles replies, and books meetings—a complete AI sales team for enterprise revenue functions. Over 90% of customers run Ava fully autonomously, confirming deep sales process integration."
+  },
+  {
+    "slug": "arva-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Fraud, Identity & Financial Compliance",
+    "confidence": 0.90,
+    "adjacent": "Vertical Intelligence > Financial Services & Insurance > Banking, Lending, Payments & Investing",
+    "rationale": "Arva AI replaces human compliance analysts at banks and fintechs with AI agents that automate AML screening, KYB/KYC onboarding, and transaction monitoring alerts—purpose-built financial crime compliance automation. The regulatory compliance and identity verification focus maps directly to the Fraud, Identity & Financial Compliance segment."
+  },
+  {
+    "slug": "asendia-ai",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "HR, Recruiting & Workforce",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Revenue > Sales & Prospecting",
+    "rationale": "Asendia AI replaces top-of-funnel recruiters at staffing agencies by cloning each agency's best recruiter knowledge base and running sourcing, screening, and submittal workflows across phone, SMS, WhatsApp, and email. The buyer is a staffing agency leader, and the core product is recruiting automation."
+  },
+  {
+    "slug": "asha-health",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.70,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "Asha Health helps medical practices become AI-native using self-learning generative AI for healthcare, serving clinics and medical practices broadly. With minimal description detail, the medical practice orientation suggests administrative and operational AI for care delivery organizations."
+  }
+]

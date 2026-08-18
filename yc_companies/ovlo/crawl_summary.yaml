@@ -1,0 +1,25 @@
+slug: ovlo
+name: Ovlo
+website: https://ovlo.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 0
+images_downloaded: 4
+skipped: null
+error: null
+pages:
+  - url: https://ovlo.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 4
+images:
+  - url: https://ovlo.ai/logo.png
+    file: 01_logo.png
+  - url: https://ovlo.ai/logo.png
+    file: 02_logo.png
+  - url: https://ovlo.ai/amer.jpg
+    file: 03_amer.jpg
+  - url: https://ovlo.ai/andrew.jpg
+    file: 04_andrew.jpg

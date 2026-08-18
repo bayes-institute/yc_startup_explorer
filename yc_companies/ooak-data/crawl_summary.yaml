@@ -1,0 +1,42 @@
+slug: ooak-data
+name: Ooak Data
+website: https://ooakdata.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://ooakdata.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://ooakdata.com/research
+    route: /research
+    file: research.md
+    status: success
+    images_saved: 0
+  - url: https://ooakdata.com/research/why-synthetic-benchmarks-are-holding-ai-back
+    route: /research/why-synthetic-benchmarks-are-holding-ai-back
+    file: research/why-synthetic-benchmarks-are-holding-ai-back.md
+    status: success
+    images_saved: 0
+  - url: https://ooakdata.com/research/from-sandbox-to-production
+    route: /research/from-sandbox-to-production
+    file: research/from-sandbox-to-production.md
+    status: success
+    images_saved: 0
+  - url: https://ooakdata.com/partner
+    route: /partner
+    file: partner.md
+    status: success
+    images_saved: 0
+  - url: https://ooakdata.com/research/the-data-problem-in-agentic-ai
+    route: /research/the-data-problem-in-agentic-ai
+    file: research/the-data-problem-in-agentic-ai.md
+    status: success
+    images_saved: 0
+images: []

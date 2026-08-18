@@ -1,0 +1,58 @@
+slug: hiloop
+name: hiloop
+website: https://hiloop.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://hiloop.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://hiloop.ai/security
+    route: /security
+    file: security.md
+    status: success
+    images_saved: 0
+  - url: https://hiloop.ai/.well-known/security.txt
+    route: /.well-known/security.txt
+    file: .well-known/security.txt.md
+    status: success
+    images_saved: 0
+  - url: https://hiloop.ai/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 7
+  - url: https://hiloop.ai/blog/we-dont-know-how-to-run-autoresearch
+    route: /blog/we-dont-know-how-to-run-autoresearch
+    file: blog/we-dont-know-how-to-run-autoresearch.md
+    status: success
+    images_saved: 0
+  - url: https://hiloop.ai/blog/why-were-building-hiloop
+    route: /blog/why-were-building-hiloop
+    file: blog/why-were-building-hiloop.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://hiloop.ai/logos/erdosmiller.png
+    file: 01_erdosmiller.png
+  - url: https://assets.hiloop.ai/authors/karan.jpg
+    file: 02_karan.jpg
+  - url: https://assets.hiloop.ai/authors/thomas.jpg
+    file: 03_thomas.jpg
+  - url: https://assets.hiloop.ai/authors/karan.jpg
+    file: 04_karan.jpg
+  - url: https://assets.hiloop.ai/authors/thomas.jpg
+    file: 05_thomas.jpg
+  - url: https://assets.hiloop.ai/authors/thomas.jpg
+    file: 06_thomas.jpg
+  - url: https://assets.hiloop.ai/authors/thomas.jpg
+    file: 07_thomas.jpg
+  - url: https://assets.hiloop.ai/authors/karan.jpg
+    file: 08_karan.jpg

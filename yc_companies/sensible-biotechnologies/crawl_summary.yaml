@@ -1,0 +1,44 @@
+slug: sensible-biotechnologies
+name: Sensible Biotechnologies
+website: https://sensible.bio
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 2
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://sensible.bio
+    route: /
+    file: index.md
+    status: success
+    images_saved: 5
+  - url: https://www.sensible.bio/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 3
+images:
+  - url: >-
+      https://cdn.prod.website-files.com/680fa045c7b0acd2a3c6bf99/684979737dd80bcd4c52e149_01-Nvidia-White-Horizontal-Logo.wine.svg
+    file: 01_684979737dd80bcd4c52e149_01-Nvidia-W.svg
+  - url: >-
+      https://cdn.prod.website-files.com/680fa045c7b0acd2a3c6bf99/682df6a4bbf8a8a1755242a3_Sensible%20Brand%20Venture%20Capital.png
+    file: 02_682df6a4bbf8a8a1755242a3_Sensible_20.png
+  - url: >-
+      https://cdn.prod.website-files.com/680fa045c7b0acd2a3c6bf99/682cb00e6efca33222ebfc7d_Sensible%20Brand%20Endpoints%20News%20Logo.png
+    file: 03_682cb00e6efca33222ebfc7d_Sensible_20.png
+  - url: https://cdn.prod.website-files.com/680fa045c7b0acd2a3c6bf99/681235f8a34a9091a02d9754_logo_white.svg
+    file: 04_681235f8a34a9091a02d9754_logo_white.svg
+  - url: https://cdn.prod.website-files.com/680fa045c7b0acd2a3c6bf99/682cb00ed62ddbfa16a3d19f_TedX%20Logo.png
+    file: 05_682cb00ed62ddbfa16a3d19f_TedX_20Logo.png
+  - url: >-
+      https://cdn.prod.website-files.com/680fa045c7b0acd2a3c6bf99/684979737dd80bcd4c52e149_01-Nvidia-White-Horizontal-Logo.wine.svg
+    file: 06_684979737dd80bcd4c52e149_01-Nvidia-W.svg
+  - url: >-
+      https://cdn.prod.website-files.com/680fa045c7b0acd2a3c6bf99/682df6a4bbf8a8a1755242a3_Sensible%20Brand%20Venture%20Capital.png
+    file: 07_682df6a4bbf8a8a1755242a3_Sensible_20.png
+  - url: >-
+      https://cdn.prod.website-files.com/680fa045c7b0acd2a3c6bf99/682cb00e6efca33222ebfc7d_Sensible%20Brand%20Endpoints%20News%20Logo.png
+    file: 08_682cb00e6efca33222ebfc7d_Sensible_20.png

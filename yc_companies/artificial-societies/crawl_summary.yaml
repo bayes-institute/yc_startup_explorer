@@ -1,0 +1,54 @@
+slug: artificial-societies
+name: Artificial Societies
+website: https://societies.io
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 4
+pages_failed: 2
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://societies.io
+    route: /
+    file: index.md
+    status: success
+    images_saved: 7
+  - url: https://societies.io/case-studies/teneo
+    route: /case-studies/teneo
+    file: case-studies/teneo.md
+    status: success
+    images_saved: 1
+  - url: https://societies.io/faq
+    route: /faq
+    file: faq.md
+    status: success
+    images_saved: 0
+  - url: https://radiant.societies.io/
+    status: failed
+    error: 'page.evaluate: Execution context was destroyed, most likely because of a navigation'
+  - url: https://societies.io/eval
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://societies.io/eval\", wa"
+  - url: https://trust.societies.io/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://societies.io/assets/ucl_light-vLpsOyz3.png
+    file: 01_ucl_light-vLpsOyz3.png
+  - url: https://societies.io/assets/harvard_light-CJ-Is7wy.png
+    file: 02_harvard_light-CJ-Is7wy.png
+  - url: https://societies.io/assets/oxford_light-A5RE8B5p.png
+    file: 03_oxford_light-A5RE8B5p.png
+  - url: https://societies.io/assets/erasmus_light-Fi534A9-.png
+    file: 04_erasmus_light-Fi534A9-.png
+  - url: https://societies.io/assets/cambridge_light-D0hnX2vj.png
+    file: 05_cambridge_light-D0hnX2vj.png
+  - url: https://societies.io/assets/stanford_light-CCMLbJ5o.png
+    file: 06_stanford_light-CCMLbJ5o.png
+  - url: https://societies.io/assets/teneo-logo-light-DLRv00GF.png
+    file: 07_teneo-logo-light-DLRv00GF.png
+  - url: https://societies.io/assets/DC_light-90-SC48D.png
+    file: 08_DC_light-90-SC48D.png

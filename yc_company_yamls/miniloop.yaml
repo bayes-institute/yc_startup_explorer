@@ -1,0 +1,64 @@
+slug: miniloop
+name: Miniloop
+url: https://www.ycombinator.com/companies/miniloop
+tagline: AI workflow engine for reliable systems
+description: Miniloop is a workflow engine for building reliable AI systems. It turns one-off prompts into structured, reusable workflows with enforced context, typed outputs, and safe re-runs, making AI dependable in production environments.
+batch: S21
+batch_name: Summer 2021
+status: Active
+year_founded: 2020
+team_size: 2
+location: New York City, NY
+city: New York City
+country: US
+industries:
+  - AI
+  - AI Assistant
+market_industries:
+  primary: AI
+  secondary: null
+  segment:
+    l1: Enabling AI
+    l2: Build & Orchestrate
+    l3: AI App Builders & APIs
+    confidence: 0.7
+    adjacent: Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration
+    rationale: Miniloop is a workflow engine that turns one-shot AI prompts into structured, reusable workflows with enforced context and typed outputs, helping developers build reliable AI systems; it is an SDK-level tooling layer rather than a full agent orchestration runtime.
+tags: null
+links:
+  website: https://miniloop.ai
+  linkedin: https://www.linkedin.com/company/miniloop-ai
+  twitter: https://x.com/miniloop_ai
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/invezo
+  github: null
+founders:
+  - name: Emmett Miller
+    role: Founder
+    bio: I want to make the world a better place with innovative tools :)
+    twitter: null
+    linkedin: https://www.linkedin.com/in/emmettmiller/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/abea7ca276177d664c0139cff3b0231ec155623c.jpg
+  - name: Wyatt Miller
+    role: Founder
+    bio: co-founder
+    twitter: null
+    linkedin: https://www.linkedin.com/in/wyattmiller14/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/03357fb2d085ba18eb46ed9851aeeb99af3a9cb9.jpg
+  - name: Leo Schottenstein
+    role: Founder
+    bio: University of Southern California & Growth @ Skio
+    twitter: https://twitter.com/leoschotteth
+    linkedin: https://www.linkedin.com/in/leo-schottenstein-0513/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c4a1ab4a75cf6428c3b1d08288b8890bbd2fca6b.jpg
+news: []
+launches:
+  - title: Miniloop — AI GTM teammates for startups
+    url: https://www.ycombinator.com/launches/Q7z-miniloop-ai-gtm-teammates-for-startups
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 24395
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/aeed5cd44236d1a01c6e9a140c5fea1bd7489cac.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

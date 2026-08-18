@@ -1,0 +1,42 @@
+slug: careforce
+name: Careforce
+website: https://careforce.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://careforce.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://careforce.ai/integrations
+    route: /integrations
+    file: integrations.md
+    status: success
+    images_saved: 0
+  - url: https://careforce.ai/angelica
+    route: /angelica
+    file: angelica.md
+    status: success
+    images_saved: 0
+  - url: https://careforce.ai/david
+    route: /david
+    file: david.md
+    status: success
+    images_saved: 0
+  - url: https://careforce.ai/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://careforce.ai/collection/ai-transforming-healthcare-operations
+    route: /collection/ai-transforming-healthcare-operations
+    file: collection/ai-transforming-healthcare-operations.md
+    status: success
+    images_saved: 0
+images: []

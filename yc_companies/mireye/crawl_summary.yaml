@@ -1,0 +1,56 @@
+slug: mireye
+name: Mireye
+website: https://www.mireye.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 7
+skipped: null
+error: null
+pages:
+  - url: https://www.mireye.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 7
+  - url: https://www.mireye.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.mireye.com/integrate
+    route: /integrate
+    file: integrate.md
+    status: success
+    images_saved: 0
+  - url: https://www.mireye.com/compare
+    route: /compare
+    file: compare.md
+    status: success
+    images_saved: 0
+  - url: https://www.mireye.com/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://www.mireye.com/templates
+    route: /templates
+    file: templates.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.mireye.com/use-cases/04.webp
+    file: 01_04.webp
+  - url: https://www.mireye.com/use-cases/08.webp
+    file: 02_08.webp
+  - url: https://www.mireye.com/yc.svg
+    file: 03_yc.svg
+  - url: https://www.mireye.com/use-cases/03.webp
+    file: 04_03.webp
+  - url: https://www.mireye.com/use-cases/01.webp
+    file: 05_01.webp
+  - url: https://www.mireye.com/use-cases/05.webp
+    file: 06_05.webp
+  - url: https://www.mireye.com/use-cases/06.webp
+    file: 07_06.webp

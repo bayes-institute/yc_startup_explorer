@@ -1,0 +1,58 @@
+slug: sanifu
+name: Sanifu
+website: https://sanifu.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://sanifu.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://sanifu.ai/customer-story/kenchic
+    route: /customer-story/kenchic
+    file: customer-story/kenchic.md
+    status: success
+    images_saved: 0
+  - url: https://sanifu.ai/customer-story/pwani
+    route: /customer-story/pwani
+    file: customer-story/pwani.md
+    status: success
+    images_saved: 0
+  - url: https://sanifu.ai/product
+    route: /product
+    file: product.md
+    status: success
+    images_saved: 0
+  - url: https://sanifu.ai/how-it-works
+    route: /how-it-works
+    file: how-it-works.md
+    status: success
+    images_saved: 0
+  - url: https://sanifu.ai/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://sanifu.ai/assets/kenchic_poultry-DVfIdU2f.webp
+    file: 01_kenchic_poultry-DVfIdU2f.webp
+  - url: https://sanifu.ai/assets/peak_accounting-CXoF5oxw.webp
+    file: 02_peak_accounting-CXoF5oxw.webp
+  - url: https://sanifu.ai/assets/pwani_oil_bottles_2-BpxYA9yg.webp
+    file: 03_pwani_oil_bottles_2-BpxYA9yg.webp
+  - url: https://sanifu.ai/assets/kartasi_stationery-Jxv3TlnM.webp
+    file: 04_kartasi_stationery-Jxv3TlnM.webp
+  - url: https://sanifu.ai/assets/testimonial_bg_2_finance-Cmem31Sd.jpg
+    file: 05_testimonial_bg_2_finance-Cmem31Sd.jpg
+  - url: https://sanifu.ai/assets/testimonial_bg_1_supply-DqJiiUxk.jpg
+    file: 06_testimonial_bg_1_supply-DqJiiUxk.jpg
+  - url: https://sanifu.ai/assets/idk4A_g_4A_1772537726730_1772537742541-Dd2HOZ4_.png
+    file: 07_idk4A_g_4A_1772537726730_17725377425.png
+  - url: https://sanifu.ai/assets/logo%20(1)_1751618016270-CDGpoaQo.png
+    file: 08_logo_20_1__1751618016270-CDGpoaQo.png

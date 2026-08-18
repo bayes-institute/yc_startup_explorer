@@ -1,0 +1,65 @@
+slug: robocurve
+name: Robocurve
+url: https://www.ycombinator.com/companies/robocurve
+tagline: Evaluating robots in the real world.
+description: "Robocurve builds open-source tools and independent benchmarks to measure how well robots can do real-world jobs. Instead of relying on unverified demo videos from frontier labs, we score their models on reproducible benchmarks that anyone can trust.\r\n\r\nToday there are no well-run, standardized robotics benchmarks. Labs evaluate in-house, and no independent group has stepped in to run continuous benchmarking as a service. The result is that no one actually knows how good anyone else is, or where the real frontier sits.\r\n\r\nGood benchmarks require operating and maintaining physical hardware and real-world setups. Simulation only goes so far, since models that look strong in sim can show large performance gaps once deployed in the real world. Building real-world benchmarks means coordinating job-domain experts, evals engineering, and hands-on robotics all at once.\r\n\r\nFrontier labs are targeting general-purpose robotics by 2028, yet the field of robotics evals barely exists. Whoever builds the trusted measure of robot capability becomes the reference everyone relies on. We combine backgrounds in AI evals and robotics to build and grow this field as fast as possible. We already shipped v1 of our open-source framework, Inspect Robots, and ran our first pilot scoring a frontier model on a real robot."
+batch: S26
+batch_name: Summer 2026
+status: Active
+year_founded: 2026
+team_size: 2
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Hard Tech
+  - Hardware
+  - Robotics
+  - Open Source
+  - AI
+market_industries:
+  primary: AI
+  secondary: Manufacturing
+  segment:
+    l1: Enabling AI
+    l2: Deploy & Control
+    l3: Evaluation, Observability & FinOps
+    confidence: 0.72
+    adjacent: Embodied AI > Robotics Platforms > General Robotics & Enabling Hardware
+    rationale: Robocurve builds open-source benchmarking and evaluation tools to measure robot performance on real-world tasks — an evaluation-layer product whose customer is a robotics developer or researcher, not an end operator.
+tags: null
+links:
+  website: https://robocurve.org
+  linkedin: https://www.linkedin.com/company/robocurve/
+  twitter: https://x.com/robocurve
+  facebook: null
+  crunchbase: null
+  github: https://github.com/robocurve
+founders:
+  - name: Jay Chooi
+    role: Founder
+    bio: Founder and CEO of Robocurve. MA Statistics and BA CS/Math from Harvard. Jay builds evals of frontier AI and forecasts its progress. Previously Research Fellow at MATS, researcher at the UK AI Security Institute, and top contributor to Inspect Evals, the UK government's AI eval framework. Published at ACM EC, ICML, ACL, and EMNLP. Called the 2024 election correctly in all 50 states. Won a Rhodes Scholarship. Gold medal at the International Olympiad on Astronomy and Astrophysics.
+    twitter: https://x.com/chooi_jeq
+    linkedin: https://www.linkedin.com/in/jeqcho/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5df96d3283ec234b3a09c35933b2582a7ef1a067.jpg
+  - name: Aris Zhu
+    role: Founder
+    bio: 'Founder and CTO of Robocurve. Studied CS & Physics at Harvard. Aris builds robotics systems and AI agents across research and production. At Amazon AGI Labs, her test-time scaling research improved the NovaAct browser agent on WebVoyager. At Yondu Robotics (YC W24), she architected the navigation stack and fleet management system for humanoid robots. At Amazon Robotics she deployed a vision model to edge devices in production. She co-authored a paper in IEEE Robotics and Automation Letters. '
+    twitter: null
+    linkedin: https://www.linkedin.com/in/aris-zhu/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ec5dff819e670183fd4c7568d25fc3c3c519e6f2.jpg
+news: []
+launches:
+  - title: 'Robocurve: Real-World Evaluations of AI and Robots'
+    url: https://www.ycombinator.com/launches/RpY-robocurve-real-world-evaluations-of-ai-and-robots
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 33349
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/d6e8c861f1402c351c96ee862b0de398b987e645.png
+  primary_group_partner:
+    id: 224910
+    full_name: Ankit Gupta
+    avatar_thumb_url: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/de1b1c749a204f8c8a286b8cebed321ae1aa8e55.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAQC4NIECAG3CEPRIB%2F20260809%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20260809T071249Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjELf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJHMEUCIGtpCqn9WpmDzu9BJ8jEK%2FiY88Zyltfa%2Bay1McnC1nm1AiEAkEwJeoxsMUJ%2FnbInGREANdg%2Fsq0pckLGVGZwnEHwC3Mq7gMIgP%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgwwMDYyMDE4MTEwNzIiDKqEb1etZH5f%2Fw6whSrCA%2BAihWWOzwgUy0DDRaCeMAwFUIJ5J3PZ%2F2NTBhd2MNP5FvwLLCbjIZJQjuLAO7g%2B2KCySc9OLJJLLfFvZuHt2IdDdSEIvq3daY17jvmV4IVdP0P7zNWGIXntEd1L2cOqw66raY2btji%2FfLzDT9PgpZaKRvj8urR9fnB1zmZ3XqYBrHqgCh7TcEEYCmY5cPDsaFQP5vC0wtLlkRHmH5xhKsK%2Fu0KNn90VHRLTnfyIGzGjNcclD0Bpz%2F2Kj6lTG%2Bq%2BGG%2FVMopGwMM5RaZOk9p%2FH1tg28bDXF%2By5m3Yn0az%2FHOLRUmtP12Naq1oWvAP%2BcTko4k4ExHwgvK8E3xSeqBM2TNmmR0MBSxNHPzPNlAou08Suf4Y7toIwwyqYaOkp2LhCvweiTHeVg3BCeuR0sCdTfXrH0mrunuu0MTVL1CnQ2unG3ku9JT2uiPrODa%2FN%2BfEZ9bFFQddA%2F2AhceEhdAYTaY5s99mgIWuYDISXbUthXaCbV4O4fZXqEdVkI%2BD%2FfnQ8TifW%2BmPnh1%2B8fFGLW7LSYk4W69qZTcg0RVxzykJbnAHzl%2B%2B9fTcldCkiyZEuGt5uHguvGI1J%2F65EIufbhXcGqeiXDC1z%2BDTBjqlAefB18RhA%2FDCioyEBamT%2FHWUKh0O%2BXW6a2vJGESc0J2gY716k57wOxRiFTd%2FxoohFg%2FIakX3%2FTbgBAFy9j7Za5rVYZ6X%2FUFVqOyAjuPdez5D0wmjQPAJG4QdYiGxgE0FUtNbqHuqqd%2FkRFQsUUdw57KKgBM%2F7yaV8usyfK3loVvxEyMnlpmWi38ebOjYY%2F1%2FTnZg%2Bm%2B5BR0GudFeLIBCj1m19cR08Q%3D%3D&X-Amz-SignedHeaders=host&X-Amz-Signature=9ae7a505d7a6bcba97eb2aabaaeb617d9e3fee8b9c54298d25028ad33fa2507c
+    url: https://www.ycombinator.com/people/ankit-gupta
+  scraped_at: '2026-08-09'

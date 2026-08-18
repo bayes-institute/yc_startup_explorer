@@ -1,0 +1,58 @@
+slug: prelim
+name: Prelim
+website: https://prelim.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://prelim.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://prelim.com/solutions/in-branch
+    route: /solutions/in-branch
+    file: solutions/in-branch.md
+    status: success
+    images_saved: 0
+  - url: https://prelim.com/solutions/online
+    route: /solutions/online
+    file: solutions/online.md
+    status: success
+    images_saved: 0
+  - url: https://prelim.com/solutions/maintenance
+    route: /solutions/maintenance
+    file: solutions/maintenance.md
+    status: success
+    images_saved: 0
+  - url: https://prelim.com/customers
+    route: /customers
+    file: customers.md
+    status: success
+    images_saved: 0
+  - url: https://prelim.com/customers/how-northeast-community-federal-credit-union-scaled-growth-without-losing-its-mission
+    route: /customers/how-northeast-community-federal-credit-union-scaled-growth-without-losing-its-mission
+    file: customers/how-northeast-community-federal-credit-union-scaled-growth-without-losing-its-mission.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://prelim.com/assets/app_analytics-DomIQA5I.svg
+    file: 01_app_analytics-DomIQA5I.svg
+  - url: https://prelim.com/assets/app_int-DsVuHODl.svg
+    file: 02_app_int-DsVuHODl.svg
+  - url: https://prelim.com/assets/app_reports-CMocF71Z.svg
+    file: 03_app_reports-CMocF71Z.svg
+  - url: https://prelim.com/assets/testimonial_stellar-D_5_aMHv.svg
+    file: 04_testimonial_stellar-D_5_aMHv.svg
+  - url: https://prelim.com/assets/banc_of_california_logo-C9ci9S-J.svg
+    file: 05_banc_of_california_logo-C9ci9S-J.svg
+  - url: https://prelim.com/assets/city_national_bank_logo-D1LS2P_a.svg
+    file: 06_city_national_bank_logo-D1LS2P_a.svg
+  - url: https://prelim.com/assets/customer_bank_logo-DpxIiGSZ.svg
+    file: 07_customer_bank_logo-DpxIiGSZ.svg
+  - url: https://prelim.com/assets/first_bank_logo-Cv0cXhqv.svg
+    file: 08_first_bank_logo-Cv0cXhqv.svg

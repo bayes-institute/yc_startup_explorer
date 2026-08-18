@@ -1,0 +1,58 @@
+slug: relationship-hero
+name: Relationship Hero
+website: https://relationshiphero.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://relationshiphero.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://relationshiphero.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://relationshiphero.com/coaches
+    route: /coaches
+    file: coaches.md
+    status: success
+    images_saved: 0
+  - url: https://relationshiphero.com/reviews
+    route: /reviews
+    file: reviews.md
+    status: success
+    images_saved: 0
+  - url: https://relationshiphero.com/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://relationshiphero.com/blog/why-stability-is-missing-piece-in-most-relationships-and-how
+    route: /blog/why-stability-is-missing-piece-in-most-relationships-and-how
+    file: blog/why-stability-is-missing-piece-in-most-relationships-and-how.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://relationshiphero.com/images/home21/herobg.jpg
+    file: 01_herobg.jpg
+  - url: https://relationshiphero.com/images/coachFacesTransparent.webp
+    file: 02_coachFacesTransparent.webp
+  - url: https://relationshiphero.com/images/relhero/logo.webp
+    file: 03_logo.webp
+  - url: https://relationshiphero.com/images/pr/businessInsiderBlack.webp
+    file: 04_businessInsiderBlack.webp
+  - url: https://relationshiphero.com/images/hamburger2.png
+    file: 05_hamburger2.png
+  - url: https://relationshiphero.com/images/pr/nyTimesBlack.webp
+    file: 06_nyTimesBlack.webp
+  - url: https://relationshiphero.com/images/pr/bbcNewsBlack.webp
+    file: 07_bbcNewsBlack.webp
+  - url: https://relationshiphero.com/images/pr/mashableBlack.webp
+    file: 08_mashableBlack.webp

@@ -1,0 +1,97 @@
+slug: blaxel
+name: Blaxel
+url: https://www.ycombinator.com/companies/blaxel
+tagline: The perpetual sandbox platform
+description: "Blaxel is the perpetual sandbox platform for AI agents that need to run code fast.\r\n\r\nUnlike traditional sandboxes that expire or suffer from cold starts, our sandboxes automatically scale to zero after 1s of inactivity and resume in under 25ms with full memory state preserved — allowing you to keep millions of secure sandboxes on standby indefinitely.\r\n\r\nWe also co-locate your agent logic alongside these sandboxes to eliminate network overhead, delivering near-instant latency for end users."
+batch: P25
+batch_name: Spring 2025
+status: Active
+year_founded: 2024
+team_size: 8
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Artificial Intelligence
+  - Developer Tools
+  - Cloud Computing
+  - Infrastructure
+market_industries:
+  primary: AI
+  secondary: null
+  segment:
+    l1: Enabling AI
+    l2: Build & Orchestrate
+    l3: Browser & Computer-Use Infrastructure
+    confidence: 0.78
+    adjacent: Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration
+    rationale: Blaxel provides perpetual sandbox environments for AI agents to run code fast, with isolated workspaces, fast mounting, and snapshot capabilities. The sandbox/execution-environment focus aligns with computer-use infrastructure for agents operating in software environments.
+tags: null
+links:
+  website: https://blaxel.ai
+  linkedin: https://www.linkedin.com/company/blaxel-ai
+  twitter: https://x.com/blaxelAI
+  facebook: null
+  crunchbase: null
+  github: https://github.com/blaxel-ai
+founders:
+  - name: Paul Sinaï
+    role: CEO & Co-Founder
+    bio: Co-founder & CEO @ Blaxel - I'm a repeat entrepreneur; I founded two startups and sold the last one to the largest European cloud provider to become their analytics products suite. Currently, I'm working on an exciting project at Blaxel, where my team and I are focused on building the next generation of cloud for AI Agents. From the Infrastructure to the UX, we are redesigning the entire stack for the Agentic world.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/paul-sinai
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c42fc1b535157da171db617f8def74e699966dd2.jpg
+  - name: Thomas Crochet
+    role: Founder
+    bio: Building the front-end for AI agents @Beamlit
+    twitter: null
+    linkedin: https://www.linkedin.com/in/crochetthomas
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a0a1ca4b41ffd1abedd20db8fbdc48393c0f7eec.jpg
+  - name: Charles Drappier
+    role: Founder
+    bio: |-
+      I'm a Co-founder & Developer at Blaxel, the AWS for AI Agents.
+      I have 15 years of experience building cloud infrastructure products with a successful exit.
+      At Blaxel, we provide AI builders with the infrastructure they need to develop and scale intelligent agents efficiently.
+      I'm focused on creating the essential technology backbone for the next generation of AI applications.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/charles-drappier-48017962/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/dcb8f7bffdf5d4ddfc22287d07f8e56740bae7a4.jpg
+  - name: Mathis Joffre
+    role: Founder
+    bio: I’m the co-founder and engineering lead at Blaxel, where I’m building the infrastructure layer for AI agents. My background spans cloud systems, microVMs, and distributed compute — from designing next-gen architectures at OVHcloud and developing tooling across large-scale network environments. I’m focused on creating an AI-native platform that makes deploying and scaling agentic applications simple, reliable, and accessible to every developer.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/mathis-joffre-30992712a/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a994928802dcdb5bf5e7448208abba1a2fd22f19.jpg
+  - name: Nicolas Lecomte
+    role: Founder
+    bio: Building Blaxel, the cloud for your AI agents.
+    twitter: https://x.com/NicolasLec91112
+    linkedin: https://www.linkedin.com/in/nicolas-lecomte-080317153/?locale=en_US
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9d694e23f02fde3fc03c7bf36a07a04b5e434e7e.jpg
+  - name: Christophe Ploujoux
+    role: Founder
+    bio: |-
+      Addict software developper, with 8 years of experience at ForePaaS, where I contributed to launch a PaaS for Data and AI projects, I developed a deep understanding of building scalable platforms that empower innovation. 
+      This experience inspired me to create Blaxel, an end-to-end platform for AI agents, aimed at simplifying the development, deployment and management of AI solutions for businesses. My passion lies in bridging complex technology with real-world applications, making advanced AI
+    twitter: null
+    linkedin: https://www.linkedin.com/in/christophe-ploujoux/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2fe3f4c8556189c150ab20e02a118d320c492d1a.jpg
+news:
+  - title: Blaxel raises $7.3M seed round to build 'AWS for AI agents' after processing billions of agent requests | VentureBeat
+    url: https://venturebeat.com/ai/blaxel-raises-7-3m-seed-round-to-build-aws-for-ai-agents-after-processing-billions-of-agent-requests/
+    date: Jul 17, 2025
+launches:
+  - title: Blaxel — AWS for AI agents
+    url: https://www.ycombinator.com/launches/Neo-blaxel-aws-for-ai-agents
+    date: null
+job_postings_count: 4
+meta:
+  company_id: 30366
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/60e390e449209c3c990c56045efeb692cf4ce77a.png
+  primary_group_partner:
+    id: 5628
+    full_name: Nicolas Dessaigne
+    avatar_thumb_url: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2827f95ab4f63f6fc0195211105d03de01ff1381.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAQC4NIECAHPQS6WIA%2F20260809%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20260809T071619Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjELf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJHMEUCIQDckyYWGxEgoTzYR1nSK0wTDX%2B%2F02RwblySFfnU4EsjtQIgUbbRfoCM%2FX%2FSnLmJie%2FPnPzG94n6w%2FVh7c9e1uIi2Scq7gMIgP%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgwwMDYyMDE4MTEwNzIiDGRhhkDUo%2F9fPmtkDyrCA0KKhsNwA%2BjqiC%2FhV%2B%2B%2F9h1yk1GOXYxp%2FS%2FrVFLatuFPlCl3JsqBffFpZVh3sA3Dda4rkSb6VTYmyb6Y72fxt1Xq5aI72lLtNRVIsYGTE%2BOUbFvXKXRKpJ2d8L0h2njOKZEEeUONZEDhPQwVozmwbyPLxCXPisnQ%2BpFUcJINuN1FZWhbGGe90Qa%2F8RsFlFsTIrXRKDFMzK4pBYOElNZ%2BEygU0pd5ose4twgdgyvWswjKsyMjmmuLh50cNKCY8%2Bq%2Fdzzk6jJVJgr%2BcnxIiUFMU6kCpIYIghg136DKIjJxQUrgiq0i1OqwRY4nGHlqgYUWRUFsS2dyXESLCuZSJf9VvJSU%2FZux9jxpilgmOeRbgaSDWv0VRnPOlVNZblKLYppXNcLHCqKz0DtEOuZE%2BzGveUU%2FF1jL%2BSyRUp0Vxu2rFfpGt2ed3MpScSw%2BjrkBXFdZ5sml%2FVdo%2Fvn%2BlCPVvrBoeJQghY7I0rDmNQlUtjOLZ0GF8MBXIBYqNHVM0RcjnC3oA%2BDs9%2F9QTwaFL0mhu9%2BduJDk%2BBqdTW5Lx%2FAoFs12HBAJ71Fe0cGzKiP1ibNpvB%2BJQAesUqyEGM1aslqr1l%2BsnHbU2DC9zuDTBjqlAT9k3ds9WQrjNXgEEGWGk2oh6Aa8EmElAnnRCglfV9axWqma5g%2FgdBDl6dhIEhutX0KfxrgWsGgdbFNZv4xQleK6rATDJ44AYb7GGKIRp6Lcx%2BMddcnxlFUDUaZ1DHAvvgTmVqIZ3bx04CZtGHTko15uaUm2fflVIHzNWY7hwDkh4LGLqkV2aGYw4464kiHjHP8q5j2pJ9YTiV%2BML%2FgFAlSv%2BCVErA%3D%3D&X-Amz-SignedHeaders=host&X-Amz-Signature=3f3f87a6944f4150d3036b4fbf8327e19b5617dda71d6c3ebc8cdb31411a4ead
+    url: https://www.ycombinator.com/people/nicolas-dessaigne
+  scraped_at: '2026-08-09'

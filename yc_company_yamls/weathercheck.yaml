@@ -1,0 +1,54 @@
+slug: weathercheck
+name: WeatherCheck
+url: https://www.ycombinator.com/companies/weathercheck
+tagline: WeatherCheck monitors properties for hail damage so that insurance…
+description: WeatherChecks application tells anyone when severe hail is about to strike and when it has in fact impacted a property. Using state of the science technologies we compute and analyze geo-weather data faster than every weather company globally. This allows companies, insurance companies specifically to gain dynamic insight into their overall exposure and enabling them to respond more quickly and efficiently to disaster.
+batch: W19
+batch_name: Winter 2019
+status: Active
+year_founded: null
+team_size: 10
+location: Louisville, KY
+city: Louisville
+country: US
+industries:
+  - Weather
+  - Insurance
+market_industries:
+  primary: Financial Services
+  secondary: Energy & Climate
+  segment:
+    l1: Insurance
+    l2: Insurtech Infrastructure & Claims
+    confidence: 0.75
+    adjacent: Insurance > Consumer & Personal Lines Insurance
+    rationale: WeatherCheck monitors properties for hail damage and provides this intelligence to insurance companies — a B2B data and infrastructure service that powers the insurance value chain without underwriting risk directly. The taxonomy white-spaces section cites WeatherCheck as a signal for climate and parametric insurance infrastructure.
+tags: null
+links:
+  website: https://www.weathercheck.co/
+  linkedin: null
+  twitter: https://www.twitter.com/weathercheckco/
+  facebook: https://www.facebook.com/weathercheckco/
+  crunchbase: https://www.crunchbase.com/organization/weathercheck
+  github: https://github.com/WeatherCheck
+founders:
+  - name: Jermaine Watkins
+    role: Founder
+    bio: I am a seasoned CTO with 20+ years of experience in creating complex, web-based applications, and e-commerce applications. Proven ability to lead software development teams. Strong understanding of AI, machine learning, server-less, and distributed systems.
+    twitter: https://twitter.com/jwatkinsky
+    linkedin: https://linkedin.com/in/jermainewatkins
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9772ab26018ec671b12846a0867018e496e4dd52.jpg
+  - name: Demetrius Gray
+    role: Founder
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/demetriusgray/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/7900f1a97f657824de5fba1368548f0932808d87.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 11993
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/e62bc5fb389686bebb7f80182d62fc3aa5b06354.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

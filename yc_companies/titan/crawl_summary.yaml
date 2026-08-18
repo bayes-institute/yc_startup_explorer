@@ -1,0 +1,58 @@
+slug: titan
+name: Titan
+website: http://www.titan.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://www.titan.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.titan.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.titan.com/#main-content
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.titan.com/offerings
+    route: /offerings
+    file: offerings.md
+    status: success
+    images_saved: 0
+  - url: https://www.titan.com/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://www.titan.com/blog/trust-estate-strategy-how-to-protect-and-transfer-wealth-efficiently
+    route: /blog/trust-estate-strategy-how-to-protect-and-transfer-wealth-efficiently
+    file: blog/trust-estate-strategy-how-to-protect-and-transfer-wealth-efficiently.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/68ef4e884c8ceec3926e7306/698f9a6a7d2f4d3c865f7cfa_action-allison.webp
+    file: 01_698f9a6a7d2f4d3c865f7cfa_action-alli.webp
+  - url: https://cdn.prod.website-files.com/68ef4e884c8ceec3926e731f/6995f83631a639ff1d14b0c7_Jack-%20Web.jpg
+    file: 02_6995f83631a639ff1d14b0c7_Jack-_20Web.jpg
+  - url: https://cdn.prod.website-files.com/68ef4e884c8ceec3926e731f/6995f89031a639ff1d14c57a_Sofia%20-%20Web.jpg
+    file: 03_6995f89031a639ff1d14c57a_Sofia_20-_2.jpg
+  - url: https://cdn.prod.website-files.com/68ef4e884c8ceec3926e731f/6995f8fc3be01da5d73df592_Allison-%20Web.jpg
+    file: 04_6995f8fc3be01da5d73df592_Allison-_20.jpg
+  - url: https://cdn.prod.website-files.com/68ef4e884c8ceec3926e7306/6a582298882f5257cab2806d_image_1.webp
+    file: 05_6a582298882f5257cab2806d_image_1.webp
+  - url: https://cdn.prod.website-files.com/68ef4e884c8ceec3926e731f/6995f8841bf716d20eb6eb42_Gio%20-%20Web.jpg
+    file: 06_6995f8841bf716d20eb6eb42_Gio_20-_20W.jpg
+  - url: https://cdn.prod.website-files.com/68ef4e884c8ceec3926e7306/698f8f6c79ea6d2ce03282f1_logos.svg
+    file: 07_698f8f6c79ea6d2ce03282f1_logos.svg
+  - url: https://cdn.prod.website-files.com/68ef4e884c8ceec3926e7306/6a2b3b525f947822bc884ee7_Web-Anthropic-Case.webp
+    file: 08_6a2b3b525f947822bc884ee7_Web-Anthrop.webp

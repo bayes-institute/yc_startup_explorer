@@ -1,0 +1,56 @@
+slug: phiar
+name: Phiar
+url: https://www.ycombinator.com/companies/phiar
+tagline: We are developing a revolutionary AI-powered augmented reality…
+description: "At Phiar, we are building the first AI-powered AR navigation driving software solution that runs on a smartphone and in-vehicle displays, utilizing our ultra-lightweight road understanding AI that runs completely at-the-edge, in real-time, all on just a smartphone-level compute.\r\n\r\nOur mission is to enhance driving safety, facilitate more intuitive wayfinding, and connect drivers with their surrounding environments."
+batch: S18
+batch_name: Summer 2018
+status: Acquired
+year_founded: 2017
+team_size: 12
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Artificial Intelligence
+  - Machine Learning
+  - Augmented Reality
+market_industries:
+  primary: AI
+  secondary: Media & Entertainment
+  segment:
+    l1: Vertical Intelligence
+    l2: Movement & Commerce
+    l3: Automotive & Mobility Services
+    confidence: 0.65
+    adjacent: Embodied AI > Autonomous Mobility > Vehicles, Drones & Navigation
+    rationale: Phiar develops AI-powered AR navigation software for driving, running on smartphones and in-vehicle displays. It is a software application enhancing the driving experience rather than an autonomous physical machine, placing it in mobility services.
+tags: null
+links:
+  website: https://www.phiar.net
+  linkedin: https://www.linkedin.com/company/phiar/
+  twitter: https://twitter.com/PhiarUp
+  facebook: https://www.facebook.com/phiartechnologies/
+  crunchbase: https://www.crunchbase.com/organization/phiar-technologies-inc
+  github: null
+founders:
+  - name: Chen-Ping Yu
+    role: Founder/CEO
+    bio: Dr. Chen-Ping Yu is the co-founder and CEO of Phiar, with over 10 years of cutting-edge research and innovations in computer vision, machine learning, and AI. He was previously a postdoctoral research fellow at Harvard University, and received his PhD in Computer Science from Stony Brook University. He is the recipient of numerous honors and fellowships, including National Science Foundation, and his AI research has appeared in top-tier venues such as ICCV, ECCV, NeurIPS, and PNAS.
+    twitter: https://twitter.com/yuchenping
+    linkedin: https://www.linkedin.com/in/chenpingyu/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9074fa05d083e54d17bd2b3b048cae6b33578696.jpg
+news:
+  - title: Google acquires Taiwanese-founded AI startup Phiar, strengthening their ambition for the automotive business | Meet Global
+    url: https://meet-global.bnext.com.tw/articles/view/47794
+    date: Dec 20, 2022
+  - title: Phiar Technologies Secures $12 Million Series A and Names Google Head of Android Automotive Platforms as CEO
+    url: https://finance.yahoo.com/news/phiar-technologies-secures-12-million-140100621.html
+    date: Sep 29, 2021
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 1888
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/bb16323014c9e8250a467c58cc43f377d1919cf9.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

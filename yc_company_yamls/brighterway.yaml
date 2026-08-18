@@ -1,0 +1,58 @@
+slug: brighterway
+name: Brighterway
+url: https://www.ycombinator.com/companies/brighterway
+tagline: Streamlining the medical record review process in workers comp
+description: "At Brighterway, we use AI to speed up the medical record review process in the Workers' Compensation Industry. Physicians and claims handlers spend hours reviewing thousands of pages of medical documents– our technology highlights the information that is most relevant to a doctor's specialty or a given injury, streamlining their review process and saving them time.\r\n\r\nBrighterway structures and deduplicates disorganized medical records (PDFs) and extracts the content that is medically relevant and related to a given claim, so they can focus on what matters most."
+batch: S24
+batch_name: Summer 2024
+status: Active
+year_founded: null
+team_size: 14
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Artificial Intelligence
+  - Health Tech
+  - Healthcare
+  - LegalTech
+  - AI
+market_industries:
+  primary: AI
+  secondary: Healthcare
+  segment:
+    l1: Vertical Intelligence
+    l2: Financial Services & Insurance
+    l3: Insurance Distribution & Operations
+    confidence: 0.82
+    adjacent: Vertical Intelligence > Healthcare Delivery > Administration, RCM & Patient Access
+    rationale: Brighterway uses AI to speed up medical record review specifically for workers' compensation insurance claims processing. Workers' comp is an insurance product, making this an insurance operations workflow rather than general healthcare administration.
+tags: null
+links:
+  website: https://www.brighterway.ai/
+  linkedin: null
+  twitter: null
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Walker Wells
+    role: Founder
+    bio: Before Brighterway, Walker studied Statistics and Data Science at Yale University. He has also previously led a team of interns on a data science project focused on tracking user engagement and feature impressions at another startup. Fun fact? He solo-backpacked for 5 months at the ripe age of 18.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/walker-wells-8a85b1198/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6238a25c95f5923a46009e52536e8b4337865b6f.jpg
+  - name: Jason Apostol
+    role: Founder
+    bio: Reviewing medical records with AI. Previously studied Computer Science at Yale.
+    twitter: null
+    linkedin: https://linkedin.com/in/jason-apostol-063039a5
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f2a4228b1212ebf8c19ce3b71ea456523aca2f1c.jpg
+news: []
+launches: []
+job_postings_count: 3
+meta:
+  company_id: 29775
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/4c3ccc32c3cef12a79c45aceb7aa532c954f0602.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

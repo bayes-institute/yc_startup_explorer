@@ -1,0 +1,722 @@
+[
+  {
+    "slug": "meitre",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Hospitality, Food & Retail Operations",
+    "l3": null,
+    "confidence": 0.93,
+    "adjacent": "Revenue & Customer Engagement Software > CRM, Sales Intelligence & Deal Execution",
+    "rationale": "Meitre is an online reservations and revenue management platform built specifically for the world's top restaurants, encoding hospitality-native workflows. The product directly competes with OpenTable and other restaurant-specific reservation systems."
+  },
+  {
+    "slug": "meldium",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Security, Identity & Access Infrastructure",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Business Operations & Productivity Software > HR, People Operations & Workforce Management",
+    "rationale": "Meldium provides password and identity management for teams, connecting employees to SaaS apps — a classic identity/access infrastructure primitive. It was acquired by LogMeIn, confirming its security/identity positioning."
+  },
+  {
+    "slug": "memamp",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.62,
+    "adjacent": "Developer Platform & Infrastructure > Build, Test & Developer Experience",
+    "rationale": "Memamp is described as a 'better desktop search solution,' which fits productivity and knowledge management for workers. Very limited information makes confident classification difficult."
+  },
+  {
+    "slug": "memberstack",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Security, Identity & Access Infrastructure",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Business Operations & Productivity Software > No-Code, Low-Code & Internal Tools Platforms",
+    "rationale": "Memberstack provides membership and authentication infrastructure for Webflow and WordPress sites, acting as an identity/access primitive for developers and site builders. Its core product is user auth and access gating rather than workflow automation."
+  },
+  {
+    "slug": "memfault",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Observability, Reliability & DevOps Operations",
+    "l3": null,
+    "confidence": 0.87,
+    "adjacent": "Developer Platform & Infrastructure > Build, Test & Developer Experience",
+    "rationale": "Memfault is an IoT reliability platform for debugging, monitoring, and OTA updates — functionally equivalent to observability/monitoring tools (Datadog, Sentry) but applied to embedded/IoT devices. Buyers are firmware engineering and DevOps teams."
+  },
+  {
+    "slug": "memo",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.76,
+    "adjacent": "Revenue & Customer Engagement Software > Events, Community & Lifecycle Engagement",
+    "rationale": "Memo is a communication and focus tool for knowledge workers, aiming to reduce distraction and help people prioritize work. It fits squarely in the collaboration and productivity category."
+  },
+  {
+    "slug": "memoir",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Marketing Automation, Email & Growth",
+    "l3": null,
+    "confidence": 0.83,
+    "adjacent": "Business Operations & Productivity Software > Collaboration, Productivity & Knowledge Management",
+    "rationale": "Memoir turns product shipments (GitHub, Linear, Slack) into marketing material, automating the content production side of go-to-market. The primary buyer is a marketing team seeking to convert engineering output into campaigns."
+  },
+  {
+    "slug": "memory-store",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.63,
+    "adjacent": "Developer Platform & Infrastructure > APIs, Integration & Communication Infrastructure",
+    "rationale": "Memory Store provides a shared 'company brain' that aggregates meetings, AI sessions, and chats into persistent team knowledge — closest to knowledge management. However, its focus on AI agent memory also gives it a plausible developer infrastructure angle."
+  },
+  {
+    "slug": "mergent",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "APIs, Integration & Communication Infrastructure",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": "Developer Platform & Infrastructure > Cloud, Hosting & Deployment Infrastructure",
+    "rationale": "Mergent is a task scheduling API and background job queue for developers — a classic developer infrastructure primitive. It enables reliable async task execution via API, closely related to messaging/webhook infrastructure."
+  },
+  {
+    "slug": "merrymint",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.66,
+    "adjacent": "Revenue & Customer Engagement Software > Events, Community & Lifecycle Engagement",
+    "rationale": "MerryMint helps teams discover and book virtual activities for remote team building, sitting at the intersection of team collaboration and employee engagement. The adjacent events/community segment is plausible given the virtual experience booking focus."
+  },
+  {
+    "slug": "mesh",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "HR, People Operations & Workforce Management",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": "Business Operations & Productivity Software > Collaboration, Productivity & Knowledge Management",
+    "rationale": "Mesh is a performance management platform covering goals, feedback, and employee development — a core HR/people operations product. The buyer is HR and people teams, not revenue or engineering teams."
+  },
+  {
+    "slug": "metalware",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Security, Identity & Access Infrastructure",
+    "l3": null,
+    "confidence": 0.87,
+    "adjacent": "Vertical & Industry-Specific Software > Healthcare, Life Sciences & Regulated Industries",
+    "rationale": "Metalware develops firmware cybersecurity solutions for critical infrastructure, protecting industrial systems at the software security layer. Its product is an infrastructure security primitive sold to engineering and security teams."
+  },
+  {
+    "slug": "metamanagement",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Cloud, Hosting & Deployment Infrastructure",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": "Developer Platform & Infrastructure > APIs, Integration & Communication Infrastructure",
+    "rationale": "Metamanagement helps SaaS companies deploy software into customer environments, which is a deployment and environment management problem for engineering teams. This fits cloud/deployment infrastructure closer than integration middleware."
+  },
+  {
+    "slug": "metapacket",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Security, Identity & Access Infrastructure",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": "Developer Platform & Infrastructure > Observability, Reliability & DevOps Operations",
+    "rationale": "Metapacket is a web gateway proxy that detects and prevents malware exfiltration — a network security infrastructure product. It operates at the infrastructure security layer, protecting applications from data exfiltration attacks."
+  },
+  {
+    "slug": "metaplane",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Data Quality, Governance & Pipeline Operations",
+    "l3": null,
+    "confidence": 0.93,
+    "adjacent": "Developer Platform & Infrastructure > Observability, Reliability & DevOps Operations",
+    "rationale": "Metaplane is a data observability platform that monitors data quality and pipeline reliability for modern data teams — the canonical definition of this L2 segment. It competes directly with Monte Carlo and Great Expectations."
+  },
+  {
+    "slug": "method-financial",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Fintech & Financial Services Infrastructure",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": "Developer Platform & Infrastructure > APIs, Integration & Communication Infrastructure",
+    "rationale": "Method Financial provides connectivity to consumer credit and liability accounts via API, requiring financial regulatory context and data assets native to financial services. While API-based, the domain moat (consumer liability data) puts it in fintech infrastructure."
+  },
+  {
+    "slug": "meticulous",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.93,
+    "adjacent": "Developer Platform & Infrastructure > Observability, Reliability & DevOps Operations",
+    "rationale": "Meticulous provides automated end-to-end UI testing with zero test maintenance — squarely in the test automation space within the software development lifecycle. The buyer is a developer or QA engineer."
+  },
+  {
+    "slug": "metofico",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Healthcare, Life Sciences & Regulated Industries",
+    "l3": null,
+    "confidence": 0.76,
+    "adjacent": "Data Analytics & Intelligence Software > Business Intelligence & Self-Service Analytics",
+    "rationale": "Metofico offers no-code data analysis tailored specifically for life sciences research, encoding domain-specific workflows for lab scientists. Its vertical specificity to life sciences places it above general-purpose BI tools."
+  },
+  {
+    "slug": "mezmo",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Observability, Reliability & DevOps Operations",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": "Data Analytics & Intelligence Software > Data Quality, Governance & Pipeline Operations",
+    "rationale": "Mezmo (formerly LogDNA) is a log management and observability platform for engineering teams — one of the clearest examples of the Observability/Reliability L2 segment. Buyers are SRE and DevOps teams managing production systems."
+  },
+  {
+    "slug": "mightyquiz",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Events, Community & Lifecycle Engagement",
+    "l3": null,
+    "confidence": 0.52,
+    "adjacent": "Business Operations & Productivity Software > Collaboration, Productivity & Knowledge Management",
+    "rationale": "MightyQuiz is a user-generated quiz platform, most plausibly a community/engagement tool. Very limited description makes confident classification impossible; the events/community segment is the least-bad fit."
+  },
+  {
+    "slug": "mindmesh",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Business Operations & Productivity Software > No-Code, Low-Code & Internal Tools Platforms",
+    "rationale": "Mindmesh is a virtual desk that centralizes work, notes, todos, and meetings for knowledge workers — a classic productivity and collaboration tool. Its focus on individual and team focus management places it in this segment."
+  },
+  {
+    "slug": "mineralsoft",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Real Estate, Construction & Field Operations",
+    "l3": null,
+    "confidence": 0.67,
+    "adjacent": "Vertical & Industry-Specific Software > Scientific, Media & Specialized Domain Software",
+    "rationale": "MineralSoft manages mineral rights and royalty management for oil & gas assets — a specialized land/asset operations domain adjacent to real estate and field operations. No taxonomy segment perfectly captures oil & gas, but the real estate/field operations segment is the closest fit given the land asset management focus."
+  },
+  {
+    "slug": "minicor",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "APIs, Integration & Communication Infrastructure",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": "Business Operations & Productivity Software > No-Code, Low-Code & Internal Tools Platforms",
+    "rationale": "Minicor connects AI applications to legacy desktop apps that lack APIs through scalable Windows desktop automation, acting as an integration infrastructure layer for developers. The primary buyer is an engineering team seeking programmatic access to legacy systems."
+  },
+  {
+    "slug": "minro",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Customer Support, Success & Onboarding",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Data Analytics & Intelligence Software > Product & Digital Analytics",
+    "rationale": "Minro helps companies identify churn risk and stay close to users at scale — a customer success management tool focused on retention. The buyer is a customer success or account management team."
+  },
+  {
+    "slug": "mintlify",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Business Operations & Productivity Software > Collaboration, Productivity & Knowledge Management",
+    "rationale": "Mintlify is an intelligent documentation platform for creating and maintaining developer and product docs, fitting within the developer experience segment. Its focus on docs-for-humans-and-AI makes it a developer experience tool more than a general knowledge management system."
+  },
+  {
+    "slug": "miru-ml",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Cloud, Hosting & Deployment Infrastructure",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Developer Platform & Infrastructure > Build, Test & Developer Experience",
+    "rationale": "Miru provides configuration management, versioning, and deployment for robotics teams — analogous to infrastructure deployment tooling applied to robot configurations. The buyer is a robotics engineering team managing device deployments."
+  },
+  {
+    "slug": "mixpanel",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Product & Digital Analytics",
+    "l3": null,
+    "confidence": 0.97,
+    "adjacent": "Data Analytics & Intelligence Software > Business Intelligence & Self-Service Analytics",
+    "rationale": "Mixpanel is the archetypal event analytics platform for product teams, measuring user behavior, conversion, and retention in digital products. It is one of the defining companies in the Product & Digital Analytics segment."
+  },
+  {
+    "slug": "mixrank",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Marketing, Revenue & Attribution Analytics",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": "Revenue & Customer Engagement Software > CRM, Sales Intelligence & Deal Execution",
+    "rationale": "MixRank processes petabytes of web crawl data to produce data products for sales, marketing, finance, and recruiting intelligence. Its primary value is the data insight rather than workflow automation, placing it in analytics over CRM."
+  },
+  {
+    "slug": "momo-medical",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Healthcare, Life Sciences & Regulated Industries",
+    "l3": null,
+    "confidence": 0.93,
+    "adjacent": "Developer Platform & Infrastructure > Observability, Reliability & DevOps Operations",
+    "rationale": "Momo Medical deploys IoT bed sensors in nursing homes to improve nurse efficiency and patient monitoring — a healthcare-specific clinical operations product. The domain is deeply embedded in nursing home care workflows and regulations."
+  },
+  {
+    "slug": "monosi",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Data Quality, Governance & Pipeline Operations",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": "Developer Platform & Infrastructure > Observability, Reliability & DevOps Operations",
+    "rationale": "Monosi is an open-source data observability platform ensuring data reliability — a direct competitor to Metaplane and Monte Carlo in the data quality/governance segment. The buyer is a data engineering team."
+  },
+  {
+    "slug": "moonrepo",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.93,
+    "adjacent": "Developer Platform & Infrastructure > Cloud, Hosting & Deployment Infrastructure",
+    "rationale": "moonrepo is an open-source build tool for monorepos that reduces build, test, and deploy times — a core developer experience tool in the SDLC. It competes with Turborepo, Nx, and Bazel."
+  },
+  {
+    "slug": "moving-parts",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Developer Platform & Infrastructure > Cloud, Hosting & Deployment Infrastructure",
+    "rationale": "Moving Parts is an iOS UI component library for developers and designers — a developer tooling product that sits in the design-to-build phase of the SDLC. The buyer is an iOS engineer or mobile development team."
+  },
+  {
+    "slug": "movinglake",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Databases, Storage & Data Engineering Infrastructure",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Data Analytics & Intelligence Software > Data Quality, Governance & Pipeline Operations",
+    "rationale": "MovingLake is a real-time data connector platform (Fivetran for event-driven architectures), enabling companies to replicate and stream data between systems. The buyer is a data engineer, and the product is pipeline infrastructure."
+  },
+  {
+    "slug": "mozart-data",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Databases, Storage & Data Engineering Infrastructure",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Data Analytics & Intelligence Software > Data Quality, Governance & Pipeline Operations",
+    "rationale": "Mozart Data provides an out-of-the-box modern data stack — consolidating ETL, transformation, and warehousing into one product. While it enables analytics, its core product is the data engineering infrastructure layer bought by technical teams."
+  },
+  {
+    "slug": "muddy",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Revenue & Customer Engagement Software > Events, Community & Lifecycle Engagement",
+    "rationale": "Muddy is a multiplayer browser for teams to work together in real-time, combining browsing with collaboration features. It is a team productivity and collaboration tool aimed at knowledge workers."
+  },
+  {
+    "slug": "mux",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "APIs, Integration & Communication Infrastructure",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Vertical & Industry-Specific Software > Scientific, Media & Specialized Domain Software",
+    "rationale": "Mux is an API-first video infrastructure platform for developers — providing streaming, encoding, and analytics as developer APIs. The buyer is a developer or engineering team building video into their product."
+  },
+  {
+    "slug": "names-and-faces",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "HR, People Operations & Workforce Management",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": "Business Operations & Productivity Software > Collaboration, Productivity & Knowledge Management",
+    "rationale": "Names & Faces builds visual organizational directories — a people operations tool that helps employees navigate company structure. The buyer is HR or IT teams managing the employee experience."
+  },
+  {
+    "slug": "nango",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "APIs, Integration & Communication Infrastructure",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": "Business Operations & Productivity Software > No-Code, Low-Code & Internal Tools Platforms",
+    "rationale": "Nango is a unified integration API platform that lets SaaS developers ship integrations with hundreds of external services through a single developer-facing API. It is a canonical embedded integration infrastructure product."
+  },
+  {
+    "slug": "nano-technologies",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "HR, People Operations & Workforce Management",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Vertical & Industry-Specific Software > Fintech & Financial Services Infrastructure",
+    "rationale": "Nano Technologies is a daily payroll app for workers in retail and manufacturing, enabling earned-wage access — primarily a payroll/compensation tool for HR teams. The earned-wage access mechanism has fintech characteristics but the buyer is an employer."
+  },
+  {
+    "slug": "narrator",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Data Quality, Governance & Pipeline Operations",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": "Data Analytics & Intelligence Software > Business Intelligence & Self-Service Analytics",
+    "rationale": "Narrator prepares data using the Activity Schema standard to enable flexible analytics, functioning as a data modeling and pipeline operations platform. While it enables BI, its core product is the data preparation layer for data engineering teams."
+  },
+  {
+    "slug": "natero",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Customer Support, Success & Onboarding",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": "Data Analytics & Intelligence Software > Business Intelligence & Self-Service Analytics",
+    "rationale": "Natero is a data-driven customer success platform for B2B SaaS, helping CSMs reduce churn and manage accounts — a classic customer success management product. The buyer is a customer success or account management team."
+  },
+  {
+    "slug": "neosync",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Databases, Storage & Data Engineering Infrastructure",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Data Analytics & Intelligence Software > Data Quality, Governance & Pipeline Operations",
+    "rationale": "Neosync is an open-source platform for data anonymization and synthetic data generation, syncing anonymized data across environments — a developer-facing data infrastructure tool. Engineers use it to safely populate test and staging environments."
+  },
+  {
+    "slug": "nestybox",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Cloud, Hosting & Deployment Infrastructure",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": "Developer Platform & Infrastructure > Build, Test & Developer Experience",
+    "rationale": "Nestybox enables Linux containers to function like VMs, enhancing container isolation and security in cloud deployments — a container platform infrastructure tool for DevOps teams."
+  },
+  {
+    "slug": "netbeez",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Observability, Reliability & DevOps Operations",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": "Business Operations & Productivity Software > Collaboration, Productivity & Knowledge Management",
+    "rationale": "NetBeez is a Digital Experience Monitoring platform that monitors network performance from the end-user perspective for IT teams — a network observability product for SRE and IT operations."
+  },
+  {
+    "slug": "netmaker",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Cloud, Hosting & Deployment Infrastructure",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Developer Platform & Infrastructure > Security, Identity & Access Infrastructure",
+    "rationale": "Netmaker is an open-source virtual networking platform based on WireGuard for distributed systems and Kubernetes — a network infrastructure tool for DevOps and platform engineering teams. The adjacent security segment is plausible given VPN/encryption characteristics."
+  },
+  {
+    "slug": "newcraft",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "APIs, Integration & Communication Infrastructure",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": "Business Operations & Productivity Software > HR, People Operations & Workforce Management",
+    "rationale": "NewCraft is a universal API for HR and payroll systems (Workday, ADP, Paycor), enabling developers to connect applications to employee platforms — a developer-facing integration infrastructure product."
+  },
+  {
+    "slug": "next-caller",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Security, Identity & Access Infrastructure",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": "Revenue & Customer Engagement Software > Customer Support, Success & Onboarding",
+    "rationale": "Next Caller provides real-time call verification technology to create positive customer experiences and prevent fraud — a caller identity verification infrastructure product. The fraud detection and identity verification use cases place it in security/identity infrastructure."
+  },
+  {
+    "slug": "nextop",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Cloud, Hosting & Deployment Infrastructure",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Developer Platform & Infrastructure > APIs, Integration & Communication Infrastructure",
+    "rationale": "Nextop is a mobile CDN that optimizes network paths between mobile apps and backends — network delivery infrastructure for developer teams building mobile applications."
+  },
+  {
+    "slug": "niles",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": "Revenue & Customer Engagement Software > Customer Support, Success & Onboarding",
+    "rationale": "Niles is a real-time knowledge assistant living in Slack that turns conversations and documents into team knowledge — a canonical knowledge management and team productivity product."
+  },
+  {
+    "slug": "nimblerx",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Healthcare, Life Sciences & Regulated Industries",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": "Revenue & Customer Engagement Software > Customer Support, Success & Onboarding",
+    "rationale": "NimbleRx is an on-demand prescription delivery platform operating within the highly regulated pharmacy sector — a healthcare-specific vertical product. Prescription fulfillment requires pharmacy licensing and healthcare-native integrations."
+  },
+  {
+    "slug": "ninite",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Cloud, Hosting & Deployment Infrastructure",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Developer Platform & Infrastructure > Build, Test & Developer Experience",
+    "rationale": "Ninite provides third-party app patching and deployment for Windows environments — an IT deployment and software distribution tool for IT operations teams. The deployment and patching focus fits the cloud/hosting/deployment infrastructure segment."
+  },
+  {
+    "slug": "noloco",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "No-Code, Low-Code & Internal Tools Platforms",
+    "l3": null,
+    "confidence": 0.93,
+    "adjacent": "Business Operations & Productivity Software > Collaboration, Productivity & Knowledge Management",
+    "rationale": "Noloco lets operations teams build custom business apps using native data and logic without writing code — a direct competitor to Retool, Stacker, and similar no-code internal tools builders. The taxonomy explicitly identifies Noloco as a crowded-area company."
+  },
+  {
+    "slug": "notifo",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "APIs, Integration & Communication Infrastructure",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Revenue & Customer Engagement Software > Marketing Automation, Email & Growth",
+    "rationale": "Notifo is a mobile notification platform that enables websites and services to create mobile push notifications via API — a developer-facing communication infrastructure product."
+  },
+  {
+    "slug": "nototo",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.82,
+    "adjacent": "Business Operations & Productivity Software > No-Code, Low-Code & Internal Tools Platforms",
+    "rationale": "Nototo is a spatial workspace that lets users organize all information on one map — a knowledge management and productivity tool for individuals and teams."
+  },
+  {
+    "slug": "noya-software",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Business Operations & Productivity Software > No-Code, Low-Code & Internal Tools Platforms",
+    "rationale": "Noya is a product design tool enabling non-designers to create UI designs — a developer and product workflow tool in the build phase of the SDLC. It competes with Figma and similar design tools used by product teams."
+  },
+  {
+    "slug": "nudgepad",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": "Developer Platform & Infrastructure > Cloud, Hosting & Deployment Infrastructure",
+    "rationale": "NudgePad is a browser-based IDE for prototyping that hosts custom applications — a developer experience tool for rapid prototyping in the browser. It was acquired by Microsoft, confirming its developer tooling positioning."
+  },
+  {
+    "slug": "nullstone",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Cloud, Hosting & Deployment Infrastructure",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": "Developer Platform & Infrastructure > Build, Test & Developer Experience",
+    "rationale": "Nullstone is a cloud application deployment and management platform enabling developer self-service — a PaaS/internal developer platform product for DevOps teams. It directly enables developer self-service cloud deployments."
+  },
+  {
+    "slug": "numero",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Government, Nonprofit & Social Impact",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": "Revenue & Customer Engagement Software > Marketing Automation, Email & Growth",
+    "rationale": "Numero builds modern fundraising software specifically for political campaigns and nonprofits — a domain-specific product whose design, compliance, and buyer identity are native to the political/nonprofit sector."
+  },
+  {
+    "slug": "observa",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Security, Identity & Access Infrastructure",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Developer Platform & Infrastructure > Observability, Reliability & DevOps Operations",
+    "rationale": "Observa catches accidental database exposures before attackers do — a data security and exposure detection product for engineering and security teams. Database exposure prevention is a security infrastructure primitive."
+  },
+  {
+    "slug": "odigos-technologies-inc",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Observability, Reliability & DevOps Operations",
+    "l3": null,
+    "confidence": 0.93,
+    "adjacent": "Developer Platform & Infrastructure > Security, Identity & Access Infrastructure",
+    "rationale": "Odigos leverages eBPF to automatically instrument distributed systems with OpenTelemetry traces — a canonical observability infrastructure product for SRE and DevOps teams. OpenTelemetry is the industry standard for distributed tracing."
+  },
+  {
+    "slug": "officely",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "HR, People Operations & Workforce Management",
+    "l3": null,
+    "confidence": 0.78,
+    "adjacent": "Business Operations & Productivity Software > Collaboration, Productivity & Knowledge Management",
+    "rationale": "Officely manages hybrid workspace data — desk bookings, badge swipes, WiFi logins — to help companies optimize office usage, a people operations and workplace management function. The buyer is an HR or facilities team."
+  },
+  {
+    "slug": "ohlife",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": "Revenue & Customer Engagement Software > Marketing Automation, Email & Growth",
+    "rationale": "OhLife is a personal journaling product that sends daily email prompts — a productivity and personal knowledge management tool. The adjacent marketing segment is plausible given the email-driven engagement mechanic."
+  },
+  {
+    "slug": "okay",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Business Intelligence & Self-Service Analytics",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": "Developer Platform & Infrastructure > Observability, Reliability & DevOps Operations",
+    "rationale": "Okay provides dashboards and actionable insights for high-performing engineering teams — an analytics product for engineering managers tracking team performance. The adjacent observability segment is plausible given the engineering team focus."
+  },
+  {
+    "slug": "okteto",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": "Developer Platform & Infrastructure > Cloud, Hosting & Deployment Infrastructure",
+    "rationale": "Okteto provides one-click cloud development environments for engineering teams — a developer experience product that accelerates the inner development loop. While it runs in the cloud, the primary value is the development experience rather than production deployment."
+  },
+  {
+    "slug": "olaclick",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Hospitality, Food & Retail Operations",
+    "l3": null,
+    "confidence": 0.92,
+    "adjacent": "Revenue & Customer Engagement Software > Marketing Automation, Email & Growth",
+    "rationale": "OlaClick is a restaurant solution combining e-commerce via WhatsApp, POS, and CRM/marketing for mass-market restaurants in Latin America — a hospitality-native product suite. The buyer is a restaurant owner and the product encodes restaurant-specific workflows."
+  },
+  {
+    "slug": "omniref",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Business Operations & Productivity Software > Collaboration, Productivity & Knowledge Management",
+    "rationale": "Omniref is a community-powered code reference and documentation platform for developers — a developer experience tool supporting code discovery and learning. The buyer is an individual developer seeking code-level documentation."
+  },
+  {
+    "slug": "omnistrate",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Cloud, Hosting & Deployment Infrastructure",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": "Developer Platform & Infrastructure > Build, Test & Developer Experience",
+    "rationale": "Omnistrate transforms any software (Docker image) into a multi-cloud SaaS product — a platform-as-a-service that handles deployment, scaling, and multi-tenancy. The buyer is a software company engineering team seeking to productize their offering."
+  },
+  {
+    "slug": "onboard-io",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Customer Support, Success & Onboarding",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": "Business Operations & Productivity Software > No-Code, Low-Code & Internal Tools Platforms",
+    "rationale": "Onboard.io automates and streamlines the customer onboarding and implementation process — a canonical customer success and onboarding product for B2B SaaS companies. The buyer is a customer success or implementation team."
+  },
+  {
+    "slug": "onegraph",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "APIs, Integration & Communication Infrastructure",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": "Developer Platform & Infrastructure > Build, Test & Developer Experience",
+    "rationale": "OneGraph is a GraphQL API gateway connecting Twitter, GitHub, Stripe, Salesforce, and more — a developer-facing API integration infrastructure product. It was acquired by Netlify, confirming its developer infrastructure positioning."
+  },
+  {
+    "slug": "onesignal",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Marketing Automation, Email & Growth",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Developer Platform & Infrastructure > APIs, Integration & Communication Infrastructure",
+    "rationale": "OneSignal is the leading omnichannel customer engagement platform powering personalized push notifications, email, and SMS for marketers. While it has developer APIs, the primary buyer and value proposition is marketing team customer engagement."
+  },
+  {
+    "slug": "onetool",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "HR, People Operations & Workforce Management",
+    "l3": null,
+    "confidence": 0.63,
+    "adjacent": "Developer Platform & Infrastructure > Security, Identity & Access Infrastructure",
+    "rationale": "Onetool is an app store for business SaaS providing unified invoicing, user management, and SSO — an IT and access management tool closest to HR/people ops for managing employee software access. The adjacent identity infrastructure segment is plausible."
+  },
+  {
+    "slug": "onward",
+    "l1": "Revenue & Customer Engagement Software",
+    "l2": "Sales Enablement, Coaching & Revenue Intelligence",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Business Operations & Productivity Software > Collaboration, Productivity & Knowledge Management",
+    "rationale": "Onward automates meeting follow-ups, CRM updates, and ticket creation — a conversational intelligence and revenue operations tool. Streamlining CRM hygiene from meetings places it squarely in revenue intelligence."
+  },
+  {
+    "slug": "openbase",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.88,
+    "adjacent": "Business Operations & Productivity Software > Collaboration, Productivity & Knowledge Management",
+    "rationale": "Openbase was a platform for developers to discover and choose open-source libraries — a developer experience tool in the build phase. It helps engineers make better technology choices during development."
+  },
+  {
+    "slug": "openphone",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Collaboration, Productivity & Knowledge Management",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Revenue & Customer Engagement Software > Customer Support, Success & Onboarding",
+    "rationale": "OpenPhone is a modern business phone system for teams with calling, messaging, and CRM-like features — primarily a team communication and collaboration tool. The adjacent customer support segment is plausible given its use in customer-facing communications."
+  },
+  {
+    "slug": "openspec",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Business Operations & Productivity Software > Collaboration, Productivity & Knowledge Management",
+    "rationale": "OpenSpec is an open-source spec-driven framework helping developers plan complex features — a developer productivity tool for the design and planning phase of the SDLC."
+  },
+  {
+    "slug": "openunit",
+    "l1": "Vertical & Industry-Specific Software",
+    "l2": "Real Estate, Construction & Field Operations",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Vertical & Industry-Specific Software > Hospitality, Food & Retail Operations",
+    "rationale": "OpenUnit is an all-in-one platform for managing self-storage facilities — a property management product native to a specific real estate sub-sector. Self-storage operations require specialized unit management, billing, and access control workflows."
+  },
+  {
+    "slug": "openwork",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Build, Test & Developer Experience",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": "Business Operations & Productivity Software > No-Code, Low-Code & Internal Tools Platforms",
+    "rationale": "OpenWork is a desktop app for connecting to AI skills, MCPs, and agents — a developer-facing tool for building and running AI agent workflows. Its open-source nature and MCP integration focus make it more developer tooling than no-code automation."
+  },
+  {
+    "slug": "operand",
+    "l1": "Data Analytics & Intelligence Software",
+    "l2": "Business Intelligence & Self-Service Analytics",
+    "l3": null,
+    "confidence": 0.63,
+    "adjacent": "Business Operations & Productivity Software > No-Code, Low-Code & Internal Tools Platforms",
+    "rationale": "Operand's launch ('An AI to Kill McKinsey') positions it as a business intelligence and analytical reasoning platform replacing management consulting workflows. With no product description available, BI/self-service analytics is the best fit given the consulting-replacement framing."
+  },
+  {
+    "slug": "opsolutely",
+    "l1": "Developer Platform & Infrastructure",
+    "l2": "Cloud, Hosting & Deployment Infrastructure",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Developer Platform & Infrastructure > Build, Test & Developer Experience",
+    "rationale": "Opsolutely provides automated deployment tooling for software teams — a continuous deployment infrastructure product. The buyer is an engineering team seeking to ship software more reliably and frequently."
+  },
+  {
+    "slug": "optery",
+    "l1": "Business Operations & Productivity Software",
+    "l2": "Legal, Compliance & Document Automation",
+    "l3": null,
+    "confidence": 0.72,
+    "adjacent": "Developer Platform & Infrastructure > Security, Identity & Access Infrastructure",
+    "rationale": "Optery is automated opt-out software that removes private information from data brokers for individuals, families, and businesses — a privacy compliance tool. Its focus on regulatory compliance (GDPR, CCPA opt-outs) places it in legal/compliance automation."
+  }
+]

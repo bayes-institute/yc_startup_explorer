@@ -1,0 +1,60 @@
+slug: pipebio
+name: PipeBio
+url: https://www.ycombinator.com/companies/pipebio
+tagline: PipeBio is a SaaS bioinformatics platform to develop antibody drugs.
+description: "Pipe|bio is the bioinformatics cloud for antibody / peptide screening & drug development.\r\n\r\nWe enable scientists to analyze and manage massive amounts of DNA sequencing data themselves without the need for bioinformaticians or programmers. The software is highly visual and enables you to overlay and filter information from different sources across your organization; be it assay data, sequence data or other process metadata. Insights from past results can be used to guide new experiments and they get better as you upload more and more data. Team leads get oversight and these capabilities combined empower organizations to find better drugs, faster.\r\n\r\nWe believe that science moves faster when scientists can curate and analyse their own data."
+batch: W21
+batch_name: Winter 2021
+status: Acquired
+year_founded: 2020
+team_size: 10
+location: Aarhus, Denmark
+city: Aarhus
+country: DK
+industries:
+  - AI-powered Drug Discovery
+  - Machine Learning
+  - SaaS
+market_industries:
+  primary: AI
+  secondary: Healthcare
+  segment:
+    l1: Vertical Intelligence
+    l2: Life Sciences
+    l3: Drug Discovery & Biological R&D
+    confidence: 0.88
+    adjacent: Vertical Intelligence > Life Sciences > Labs, Trials & Biomanufacturing
+    rationale: PipeBio is a bioinformatics SaaS for antibody and peptide screening and drug development, enabling scientists to analyze massive DNA sequencing datasets. The product requires life-science-specific domain knowledge.
+tags: null
+links:
+  website: https://pipebio.com
+  linkedin: https://www.linkedin.com/company/pipebio/
+  twitter: https://twitter.com/pipe_bio
+  facebook: https://www.facebook.com/pipebio
+  crunchbase: null
+  github: https://github.com/pipebio
+founders:
+  - name: Owen Bodley
+    role: Founder
+    bio: CoFounder of PipeBio together with Jannick. Having a mechanical engineering background working in software engineering for the past ~7 years primarily in the field of Bioinformatics and specifically antibody drug discovery.
+    twitter: https://twitter.com/obodley
+    linkedin: https://www.linkedin.com/in/owen-bodley/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/b0635eb6418a20405e84d3b817bba17df52c89b7.jpg
+  - name: Jannick Bendtsen
+    role: Founder
+    bio: |-
+      More than 15 years of experience in commercial bioinformatics companies. 
+      Strong scientific background in molecular biology and bioinformatics and have been in several senior management positions. 
+
+      Enjoys running!
+    twitter: https://twitter.com/jannickbendtsen
+    linkedin: https://www.linkedin.com/in/jannickbendtsen/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f55b11438d2222585e651c682d32a7719af9958f.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 23610
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/b6fb87df991642ec6fcea487e6c1e54683c1319f.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

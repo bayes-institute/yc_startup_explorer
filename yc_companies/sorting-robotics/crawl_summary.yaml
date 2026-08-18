@@ -1,0 +1,66 @@
+slug: sorting-robotics
+name: Sorting Robotics
+website: https://www.sortingrobotics.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.sortingrobotics.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.sortingrobotics.com/products/wavepak
+    route: /products/wavepak
+    file: products/wavepak.md
+    status: success
+    images_saved: 0
+  - url: https://www.sortingrobotics.com/products/jiko
+    route: /products/jiko
+    file: products/jiko.md
+    status: success
+    images_saved: 0
+  - url: https://www.sortingrobotics.com/products/phillup
+    route: /products/phillup
+    file: products/phillup.md
+    status: success
+    images_saved: 0
+  - url: https://www.sortingrobotics.com/products/stardust
+    route: /products/stardust
+    file: products/stardust.md
+    status: success
+    images_saved: 0
+  - url: https://www.sortingrobotics.com/products/telti
+    route: /products/telti
+    file: products/telti.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://cdn.sanity.io/images/ag2kz0zr/production/2d973197cc2ecbc178ef9e3c6f0b383ff032bc4d-485x326.png?h=72&fm=png&fit=max
+    file: 01_2d973197cc2ecbc178ef9e3c6f0b383ff032.png
+  - url: >-
+      https://cdn.sanity.io/images/ag2kz0zr/production/5381dfa9762a68b0f4f54c53a2b568daa4262ad1-536x536.png?h=72&fm=png&fit=max
+    file: 02_5381dfa9762a68b0f4f54c53a2b568daa426.png
+  - url: >-
+      https://cdn.sanity.io/images/ag2kz0zr/production/b0a74a6b40474f7e9ae841ba452c0f90c9ae4f73-613x167.png?h=72&fm=png&fit=max
+    file: 03_b0a74a6b40474f7e9ae841ba452c0f90c9ae.png
+  - url: >-
+      https://cdn.sanity.io/images/ag2kz0zr/production/f3f6cfd2471d0f9f2bfcd9f5b7d0fd84612071bb-640x94.png?h=72&fm=png&fit=max
+    file: 04_f3f6cfd2471d0f9f2bfcd9f5b7d0fd846120.png
+  - url: >-
+      https://cdn.sanity.io/images/ag2kz0zr/production/3c5af5741a4a5b178ddb03a1f8f57412689281a4-502x255.png?h=72&fm=png&fit=max
+    file: 05_3c5af5741a4a5b178ddb03a1f8f574126892.png
+  - url: >-
+      https://cdn.sanity.io/images/ag2kz0zr/production/1477ab7962d3e9c297ec717e99f6a495a5c673f2-640x232.png?h=72&fm=png&fit=max
+    file: 06_1477ab7962d3e9c297ec717e99f6a495a5c6.png
+  - url: >-
+      https://cdn.sanity.io/images/ag2kz0zr/production/a4110996baac24eddb19c98803c023e756d24ea2-317x104.png?h=72&fm=png&fit=max
+    file: 07_a4110996baac24eddb19c98803c023e756d2.png
+  - url: >-
+      https://cdn.sanity.io/images/ag2kz0zr/production/0c4eaf2ad3cb47684e395ea0c59bc41c99342ac8-496x170.png?h=72&fm=png&fit=max
+    file: 08_0c4eaf2ad3cb47684e395ea0c59bc41c9934.png

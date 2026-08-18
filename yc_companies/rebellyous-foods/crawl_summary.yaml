@@ -1,0 +1,58 @@
+slug: rebellyous-foods
+name: Rebellyous Foods
+website: https://rebellyous.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://rebellyous.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.rebellyous.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.rebellyous.com/#
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.rebellyous.com/schools
+    route: /schools
+    file: schools.md
+    status: success
+    images_saved: 0
+  - url: https://www.rebellyous.com/K12recipes
+    route: /K12recipes
+    file: K12recipes.md
+    status: success
+    images_saved: 0
+  - url: https://www.rebellyous.com/foodservice
+    route: /foodservice
+    file: foodservice.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://irp.cdn-website.com/1fbfff65/dms3rep/multi/opt/SpicyTenders2-2304w.jpg
+    file: 01_SpicyTenders2-2304w.jpg
+  - url: https://irp.cdn-website.com/1fbfff65/dms3rep/multi/opt/SpicyNuggets2-2304w.jpg
+    file: 02_SpicyNuggets2-2304w.jpg
+  - url: https://irp.cdn-website.com/1fbfff65/dms3rep/multi/opt/SpicyTenders2-2304w.jpg
+    file: 03_SpicyTenders2-2304w.jpg
+  - url: https://irp.cdn-website.com/1fbfff65/dms3rep/multi/opt/PopcornBanner-a0adb5f7-9901bc25-2304w.jpg
+    file: 04_PopcornBanner-a0adb5f7-9901bc25-2304.jpg
+  - url: https://irp.cdn-website.com/1fbfff65/dms3rep/multi/opt/PopcornBanner-a0adb5f7-9901bc25-2304w.jpg
+    file: 05_PopcornBanner-a0adb5f7-9901bc25-2304.jpg
+  - url: https://irp.cdn-website.com/1fbfff65/dms3rep/multi/opt/smile-1920w.png
+    file: 06_smile-1920w.png
+  - url: https://irp.cdn-website.com/1fbfff65/dms3rep/multi/opt/Rebellyous-Patty-Picnic-2-9bb12a31-684w.png
+    file: 07_Rebellyous-Patty-Picnic-2-9bb12a31-6.png
+  - url: https://irp.cdn-website.com/1fbfff65/dms3rep/multi/opt/nugget_3-517w.png
+    file: 08_nugget_3-517w.png

@@ -1,0 +1,48 @@
+slug: utilityscore
+name: UtilityScore (formerly Pando)
+url: https://www.ycombinator.com/companies/utilityscore
+tagline: API that estimates utility costs for 100M+ homes.
+description: 'API that estimates utility costs for 100M+ homes. Helps real estate sites, building industry suppliers, solar companies, and lenders target, engage, and convert more customers. '
+batch: S16
+batch_name: Summer 2016
+status: Inactive
+year_founded: null
+team_size: 6
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Real Estate
+  - API
+market_industries:
+  primary: Software
+  secondary: Real Estate & Construction
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: APIs, Integration & Communication Infrastructure
+    confidence: 0.65
+    adjacent: Vertical & Industry-Specific Software > Real Estate, Construction & Field Operations
+    rationale: UtilityScore provides an API that estimates utility costs for homes, serving as a data delivery API primitive for real estate and energy applications. Its developer-facing API model fits infrastructure, though the underlying data is real estate-specific.
+tags: null
+links:
+  website: null
+  linkedin: null
+  twitter: null
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/utilityscore
+  github: null
+founders:
+  - name: Brian Gitt
+    role: Founder/CEO
+    bio: Brian leads business development at Oklo (YC S14), a company delivering reliable, low-cost, clean energy through advanced nuclear power plants. Brian has founded and led multiple clean energy organizations, including UtilityScore (YC S16) software startup that estimated utility costs and savings for 100M+ homes. He has also served as CEO of a clean energy consulting firm and led business development at Reach Labs (YC S15) a hard tech wireless power company.
+    twitter: https://x.com/BrianGitt
+    linkedin: https://www.linkedin.com/in/brian-gitt-41467611
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/e6b7e95662fb26b091d79f57c7c691311d829caa.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 1432
+  small_logo_url: null
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

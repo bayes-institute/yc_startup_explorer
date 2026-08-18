@@ -1,0 +1,66 @@
+slug: wagetap
+name: Wagetap
+website: https://www.wagetap.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.wagetap.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.wagetap.com/about/
+    route: /about/
+    file: about.md
+    status: success
+    images_saved: 8
+  - url: https://www.wagetap.com/faq/
+    route: /faq/
+    file: faq.md
+    status: success
+    images_saved: 0
+  - url: https://www.wagetap.com/openbanking-faq/
+    route: /openbanking-faq/
+    file: openbanking-faq.md
+    status: success
+    images_saved: 0
+  - url: https://www.wagetap.com/wage-advance/
+    route: /wage-advance/
+    file: wage-advance.md
+    status: success
+    images_saved: 0
+  - url: https://www.wagetap.com/bill-split/
+    route: /bill-split/
+    file: bill-split.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://images.ctfassets.net/wcb795y0lojc/6CUKNLcozO0FLa8ZFQ2Bjz/2b6c01042b8965c9e31878a77858a8b9/Group_1000003979.png?w=800&h=551&q=100&fm=png
+    file: 01_Group_1000003979.png
+  - url: >-
+      https://images.ctfassets.net/wcb795y0lojc/2EbeMGzvKQaxM14aeq63w4/40fe0277eb8fceba2d1e5009f4d296b3/Group_1000003876__1_.png?w=640&h=608&q=100&fm=png
+    file: 02_Group_1000003876__1_.png
+  - url: >-
+      https://images.ctfassets.net/wcb795y0lojc/1TTPCN0h7vVbPJi99DZXlY/2d47c20934a732d3f20df6a4688f6554/Group_1000003708.png?w=640&h=583&q=100&fm=png
+    file: 03_Group_1000003708.png
+  - url: >-
+      https://images.ctfassets.net/wcb795y0lojc/2OwDqp5Hqn73D8R3v6qLI3/9a5c06268304c6858ab675b8c9c0201b/Group_1000003918.png?w=640&h=535&q=100&fm=png
+    file: 04_Group_1000003918.png
+  - url: >-
+      https://images.ctfassets.net/wcb795y0lojc/5qPvbyS9nClUz1wpA8cnTp/17f0985ec23aaa06905c2b30bb7ad4a5/Group_1000003552.png?w=396&h=506&q=100&fm=png
+    file: 05_Group_1000003552.png
+  - url: >-
+      https://images.ctfassets.net/wcb795y0lojc/19H6HkRVPJgssa4l6Bib08/db2b2d49ca18da35aee8e5efef57a1bf/app-store-badge-new.png?w=235&h=79&q=100&fm=png
+    file: 06_app-store-badge-new.png
+  - url: >-
+      https://images.ctfassets.net/wcb795y0lojc/SS7KhqQufdaqWsUukIUg0/22ed8e6d69a43aa46da145d74b50e2a9/google-store-badge-new.png?w=235&h=79&q=100&fm=png
+    file: 07_google-store-badge-new.png
+  - url: >-
+      https://images.ctfassets.net/wcb795y0lojc/2gknT8dgBKOUh64ypfoGYp/5e60baafc51580892836fa38ac0a9784/browser-badge.png?w=235&h=79&q=100&fm=png
+    file: 08_browser-badge.png

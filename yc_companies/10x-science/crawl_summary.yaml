@@ -1,0 +1,18 @@
+slug: 10x-science
+name: 10x Science
+website: https://10xscience.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 1
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://10xscience.com/
+    route: /
+    file: index.md
+    status: success
+    source: stealth
+    snapshotUrl: null
+images: []

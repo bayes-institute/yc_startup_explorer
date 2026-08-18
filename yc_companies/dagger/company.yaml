@@ -1,0 +1,49 @@
+slug: dagger
+name: Dagger
+url: https://www.ycombinator.com/companies/dagger
+tagline: Develop your CI/CD pipelines as code and run them anywhere
+description: >-
+  Dagger is a programmable CI/CD engine that runs your pipelines in containers. Develop your pipelines as code, in the
+  same programming language as your application. Choose your SDK and start coding! Dagger executes your pipelines
+  entirely as standard OCI containers. This has several benefits: - Instant local testing - Portability: the same
+  pipeline can run on your local machine, a CI runner, a dedicated server, or any container hosting service. - Superior
+  caching: every operation is cached by default, and caching works the same everywhere - Compatibility with the Docker
+  ecosystem: if it runs in a container, you can add it to your pipeline. - Cross-language instrumentation: teams can use
+  each other's tools without learning each other's language.
+batch: W19
+batch_name: Winter 2019
+status: Active
+year_founded: 2018
+team_size: 22
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Developer Tools
+  - DevSecOps
+tags: null
+links:
+  website: https://dagger.io
+  linkedin: https://www.linkedin.com/company/dagger-io/
+  twitter: https://twitter.com/dagger_io
+  facebook: null
+  crunchbase: null
+  github: https://github.com/dagger
+founders:
+  - name: Solomon Hykes
+    role: Founder
+    bio: null
+    twitter: https://twitter.com/solomonstre
+    linkedin: https://www.linkedin.com/in/solomonhykes/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/dd48f736b371509f4d7b3deccfa9f600e9c1c1fa.jpg
+news:
+  - title: Docker founder launches Dagger, a new DevOps platform – TechCrunch
+    url: https://techcrunch.com/2022/03/30/docker-founder-launches-dagger-a-new-devops-platform/?tpcc=tcplustwitter
+    date: Mar 30, 2022
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 12093
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/a64005bed7a505fdb8ec6767c1f1c599ebf660ca.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

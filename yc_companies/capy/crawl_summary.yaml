@@ -1,0 +1,58 @@
+slug: capy
+name: Capy
+website: https://capy.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://capy.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://capy.ai/use-cases#automated-pr-reviews
+    route: /use-cases
+    file: use-cases.md
+    status: success
+    images_saved: 0
+  - url: https://capy.ai/enterprise
+    route: /enterprise
+    file: enterprise.md
+    status: success
+    images_saved: 0
+  - url: https://capy.ai/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://capy.ai/integrations/slack
+    route: /integrations/slack
+    file: integrations/slack.md
+    status: success
+    images_saved: 0
+  - url: https://capy.ai/security
+    route: /security
+    file: security.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://capy.ai/_marketing/images/homepage/hero/manga-bg.webp
+    file: 01_manga-bg.webp
+  - url: https://capy.ai/_marketing/images/homepage/logos/exa.svg
+    file: 02_exa.svg
+  - url: https://capy.ai/_marketing/images/homepage/logos/exa.svg
+    file: 03_exa.svg
+  - url: https://capy.ai/_marketing/images/homepage/logos/exa.svg
+    file: 04_exa.svg
+  - url: https://capy.ai/_marketing/images/homepage/logos/exa.svg
+    file: 05_exa.svg
+  - url: https://capy.ai/_marketing/images/homepage/logos/exa.svg
+    file: 06_exa.svg
+  - url: https://capy.ai/_marketing/images/homepage/logos/exa.svg
+    file: 07_exa.svg
+  - url: https://capy.ai/_marketing/images/homepage/logos/exa.svg
+    file: 08_exa.svg

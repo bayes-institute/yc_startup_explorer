@@ -1,0 +1,25 @@
+slug: entropy
+name: Entropy
+website: https://www.withentropy.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 2
+pages_failed: 1
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.withentropy.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://withentropy.ai/#valuable-feature
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://trust.withentropy.ai/
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://trust.withentropy.ai/\""
+images: []

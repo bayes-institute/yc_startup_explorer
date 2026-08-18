@@ -1,0 +1,58 @@
+slug: marqvision
+name: MarqVision
+website: https://www.marqvision.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.marqvision.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.marqvision.com/brand-protection/industry/natural-health-products
+    route: /brand-protection/industry/natural-health-products
+    file: brand-protection/industry/natural-health-products.md
+    status: success
+    images_saved: 0
+  - url: https://www.marqvision.com/customers/home
+    route: /customers/home
+    file: customers/home.md
+    status: success
+    images_saved: 0
+  - url: https://www.marqvision.com/about-us
+    route: /about-us
+    file: about-us.md
+    status: success
+    images_saved: 0
+  - url: https://www.marqvision.com/request-demo
+    route: /request-demo
+    file: request-demo.md
+    status: success
+    images_saved: 0
+  - url: https://www.marqvision.com/content-protection/customers/class101
+    route: /content-protection/customers/class101
+    file: content-protection/customers/class101.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/5e51f2cd33d368869635e146/68b955f0ee757ee8c557a5cf_home3-hero_mobile-img.webp
+    file: 01_68b955f0ee757ee8c557a5cf_home3-hero_.webp
+  - url: https://cdn.prod.website-files.com/5e51f2cd33d368869635e146/68af3c617b496e0c72d718ba_bg-herox1.webp
+    file: 02_68af3c617b496e0c72d718ba_bg-herox1.webp
+  - url: https://cdn.prod.website-files.com/5e51f2cd33d368869635e146/68af3c617b496e0c72d718ba_bg-herox1.webp
+    file: 03_68af3c617b496e0c72d718ba_bg-herox1.webp
+  - url: https://cdn.prod.website-files.com/5e51f2cd33d368869635e146/68d4f79d4d0b31341fd30c0c_hero-bg2-mv.webp
+    file: 04_68d4f79d4d0b31341fd30c0c_hero-bg2-mv.webp
+  - url: https://cdn.prod.website-files.com/5e51f2cd33d368869635e146/68f0bce24e1381c4e4246a9a_home-risk_img-bp.webp
+    file: 05_68f0bce24e1381c4e4246a9a_home-risk_i.webp
+  - url: https://cdn.prod.website-files.com/5e51f2cd33d368869635e146/68daeec0b4a3841f65c06aea_home3-risk_uns-img%20(1).webp
+    file: 06_68daeec0b4a3841f65c06aea_home3-risk_.webp
+  - url: https://cdn.prod.website-files.com/5e51f2cd33d368869635e146/68f0bce24e1381c4e4246a9a_home-risk_img-bp.webp
+    file: 07_68f0bce24e1381c4e4246a9a_home-risk_i.webp
+  - url: https://cdn.prod.website-files.com/5e51f2cd33d368869635e146/68daeec0b4a3841f65c06aea_home3-risk_uns-img%20(1).webp
+    file: 08_68daeec0b4a3841f65c06aea_home3-risk_.webp

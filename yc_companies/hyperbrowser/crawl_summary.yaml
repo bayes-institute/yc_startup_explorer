@@ -1,0 +1,58 @@
+slug: hyperbrowser
+name: Hyperbrowser
+website: https://hyperbrowser.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 6
+skipped: null
+error: null
+pages:
+  - url: https://hyperbrowser.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://www.hyperbrowser.ai/pricing
+    status: failed
+    error: |-
+      page.evaluate: TypeError: Cannot read properties of undefined (reading 'trim')
+          at eval (eval at 
+  - url: https://www.hyperbrowser.ai/security
+    route: /security
+    file: security.md
+    status: success
+    images_saved: 0
+  - url: https://www.hyperbrowser.ai/#main-content
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://www.hyperbrowser.ai/docs
+    route: /docs
+    file: docs.md
+    status: success
+    images_saved: 4
+  - url: https://app.hyperbrowser.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.hyperbrowser.ai/hyperbrowser%20(white).svg?dpl=dpl_APyHdnrtYS7Ynr3Bqd2QEea8PT4c
+    file: 01_hyperbrowser_20_white_.svg
+  - url: https://www.hyperbrowser.ai/hyperbrowser%20(white).svg?dpl=dpl_APyHdnrtYS7Ynr3Bqd2QEea8PT4c
+    file: 02_hyperbrowser_20_white_.svg
+  - url: >-
+      https://mintcdn.com/s2labs/MO-rZQ07j1zLQuXF/images/browser-sessions-home.png?fit=max&auto=format&n=MO-rZQ07j1zLQuXF&q=85&s=c9162a372ca02c1b2591d2f4fcfd297a
+    file: 03_browser-sessions-home.png
+  - url: >-
+      https://mintcdn.com/s2labs/MO-rZQ07j1zLQuXF/images/web-scraping-home.png?fit=max&auto=format&n=MO-rZQ07j1zLQuXF&q=85&s=f5819d585741e4e53a45498e1160fa6e
+    file: 04_web-scraping-home.png
+  - url: >-
+      https://mintcdn.com/s2labs/MO-rZQ07j1zLQuXF/images/ai-agents-home.png?fit=max&auto=format&n=MO-rZQ07j1zLQuXF&q=85&s=cd170187fc92c30dac6acff219853141
+    file: 05_ai-agents-home.png
+  - url: >-
+      https://mintcdn.com/s2labs/zKpTDqzfkiUOx-RW/images/hyperbrowser-text-light.svg?fit=max&auto=format&n=zKpTDqzfkiUOx-RW&q=85&s=b81a420dcf5ea2b0287beaf98a1d3446
+    file: 06_hyperbrowser-text-light.svg

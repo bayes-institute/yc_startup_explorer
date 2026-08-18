@@ -1,0 +1,68 @@
+slug: enveloop
+name: Enveloop
+url: https://www.ycombinator.com/companies/enveloop
+tagline: Design and send messages from your app with a simple API.
+description: 'A developer-focused message builder and API that makes it easy to send emails and texts from your app using one simple implementation. We’re doing for mailer libraries what Prisma does for ORMs. '
+batch: W20
+batch_name: Winter 2020
+status: Inactive
+year_founded: 2021
+team_size: 5
+location: Birmingham, AL
+city: Birmingham
+country: US
+industries:
+  - Developer Tools
+  - SaaS
+  - B2B
+  - Messaging
+  - Analytics
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: APIs, Integration & Communication Infrastructure
+    confidence: 0.9
+    rationale: Enveloop is a developer-focused email and SMS API that simplifies sending transactional messages from applications, directly competing with SendGrid and Mailgun as communication infrastructure for engineering teams.
+tags: null
+links:
+  website: http://www.enveloop.com
+  linkedin: https://www.linkedin.com/company/enveloop/
+  twitter: https://twitter.com/enveloophq
+  facebook: https://www.facebook.com/enveloophq
+  crunchbase: null
+  github: null
+founders:
+  - name: Chris Winslett
+    role: Founder
+    bio: |-
+      Generalist. Early utility player for startups. Capable of maturing a section of the company until a specialist can be justified - tech, product, sales, and marketing.
+
+      I enjoy being a cheerleader. 
+    twitter: https://twitter.com/winsletts
+    linkedin: https://www.linkedin.com/in/winslett/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/4a985f8da2ff938fe955cc2793847b7d2e66bbde.jpg
+  - name: Jason McCay
+    role: Founder
+    bio: null
+    twitter: https://twitter.com/jasonmccay
+    linkedin: https://www.linkedin.com/in/jasonmccay/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/ee95ee3bf8dec76533deb2a683effa77835a3e58.jpg
+  - name: Ben Wyrosdick
+    role: Founder
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/bwyrosdick/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/bf47f4b4e25ec569495b37e8627ddcfc1e7bfb03.jpg
+news: []
+launches:
+  - title: Enveloop - Build and send messages with a single API.
+    url: https://www.ycombinator.com/launches/HaI-enveloop-build-and-send-messages-with-a-single-api
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 13096
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/d66b70377a1145619cac5a7e482214e104c46e92.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

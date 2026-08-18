@@ -1,0 +1,42 @@
+slug: zaplar
+name: Zaplar
+website: https://zaplar.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://zaplar.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://zaplar.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://zaplar.com/blog/zaplar-accepted-into-y-combinator
+    route: /blog/zaplar-accepted-into-y-combinator
+    file: blog/zaplar-accepted-into-y-combinator.md
+    status: success
+    images_saved: 0
+  - url: https://zaplar.com/blog/why-the-need-for-automated-hotel-systems
+    route: /blog/why-the-need-for-automated-hotel-systems
+    file: blog/why-the-need-for-automated-hotel-systems.md
+    status: success
+    images_saved: 0
+  - url: https://zaplar.com/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://zaplar.com/services/property-management-system
+    route: /services/property-management-system
+    file: services/property-management-system.md
+    status: success
+    images_saved: 0
+images: []

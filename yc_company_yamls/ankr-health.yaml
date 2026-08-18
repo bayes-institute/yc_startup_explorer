@@ -1,0 +1,58 @@
+slug: ankr-health
+name: Ankr Health
+url: https://www.ycombinator.com/companies/ankr-health
+tagline: 'Virtualizing brick-mortar infrastructures of clinics w/ generative AI '
+description: "Adoption of Telehealth 1.0 has dropped to <5% because it's inefficient and unintelligent. Ankr uses generative AI to recreate functions of clinic staff including front desk, medical assistants and scribe. This allows Doctors to \"spin-up\" virtual clinics on-demand, anytime, anywhere. \r\n\r\nAn average clinic using Ankr generates $1M in new revenue/year.  We integrate with all top EHRs and work with all types of clinics in mid- to large-sized healthcare organizations."
+batch: W22
+batch_name: Winter 2022
+status: Active
+year_founded: 2022
+team_size: 30
+location: Houston, TX
+city: Houston
+country: US
+industries:
+  - Generative AI
+  - Telehealth
+  - B2B
+  - Digital Health
+  - Telemedicine
+market_industries:
+  primary: AI
+  secondary: Healthcare
+  segment:
+    l1: Vertical Intelligence
+    l2: Healthcare Delivery
+    l3: Administration, RCM & Patient Access
+    confidence: 0.78
+    adjacent: Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation
+    rationale: Ankr Health uses generative AI to replicate clinic staff functions (front desk, medical assistants, scribes), allowing doctors to spin up virtual clinics on demand and generating significant new revenue per clinic. The platform automates patient access, scheduling, and administrative workflows rather than clinical decision support.
+tags: null
+links:
+  website: https://ankr.us
+  linkedin: https://www.linkedin.com/company/ankr-us/
+  twitter: https://twitter.com/Ankr_us
+  facebook: https://www.facebook.com/ankr.live/
+  crunchbase: null
+  github: null
+founders:
+  - name: Arpit Rao
+    role: Founder
+    bio: Award-winning oncologist who has led large research projects and multiple FDA approvals for cancer drugs. He founded Ankr after his patient nearly died from a preventable brain bleed because they forgot to monitor their blood pressure at home.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/arpit-rao
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/941d16bf9058ff61d56bf3d10ae08cb4d90234d4.jpg
+  - name: Shivani Rao
+    role: Founder
+    bio: 'An operations mastermind who ran $135 million ARR subspecialty clinics and led telehealth deployment in a top 20 health system before joining Ankr. '
+    twitter: null
+    linkedin: https://www.linkedin.com/in/shivani-brahambhatt/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/fd02af16e190430cecc6aed479c03771921edc04.jpg
+news: []
+launches: []
+job_postings_count: 10
+meta:
+  company_id: 25512
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/738a0e8e9247989b32b94788e51091aaba9b1e5b.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

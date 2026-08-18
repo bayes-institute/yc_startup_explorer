@@ -1,0 +1,50 @@
+slug: traversal-networks
+name: Traversal Networks
+url: https://www.ycombinator.com/companies/traversal-networks
+tagline: 'Enterprise Threat Detection: Tuning, Triage, and Analysis by Experts.'
+description: |-
+  Traversal Networks develops a new form of Network Intrusion Detection System designed to catch unknown threats. The Lateral Threat Detector appliances are easily installed on your corporate network. These analyst-assisted sensors learn traffic patterns on each of your network segments and detect lateral exploitation, backdoors, bots, malware, and network reconnaissance.
+
+  The Traversal Networks operate on four different platforms: learn, reputation, machine learning and search.
+
+  Traversal Networks has developed heuristics using a corpus of live network data combined with expertise in botnet detection to help filter traffic. Additionally, Traversal Networks uses IP and DNS reputation across all its deployed devices to detect new threats.
+
+  The Lateral Threat Detector appliances utilize reinforcement learning to continually enhance filtering performance on each network segment, and submit prefix-preserving anonymized data to our cloud making it available to be quickly searched in real time.
+
+  The Traversal Cloud Analysis platform was designed to enable its security analysts to quickly pivot on anomalous traffic seen across its network and classify it as malicious or benign.
+batch: S15
+batch_name: Summer 2015
+status: Inactive
+year_founded: null
+team_size: 1
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Cybersecurity
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: Security, Identity & Access Infrastructure
+    confidence: 0.85
+    adjacent: Developer Platform & Infrastructure > Observability, Reliability & DevOps Operations
+    rationale: Traversal Networks provides enterprise threat detection including tuning, triage, and expert analysis, sold to security teams as infrastructure for identifying and responding to threats.
+tags: null
+links:
+  website: http://traversalnetworks.com
+  linkedin: null
+  twitter: null
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/traversal-networks
+  github: null
+founders: []
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 940
+  small_logo_url: null
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

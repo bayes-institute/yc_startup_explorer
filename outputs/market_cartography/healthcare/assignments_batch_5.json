@@ -1,0 +1,308 @@
+[
+  {
+    "slug": "urodev-medical",
+    "l1": "Diagnostics & Medical Devices",
+    "l2": "Medical Devices: Interventional, Implantable & Surgical",
+    "l3": "Urology, Orthopedics & Specialty Devices",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Connected medical device (catheter) designed specifically for spinal cord injury patients managing neurogenic bladder and urinary incontinence; sits clearly in specialty urology devices."
+  },
+  {
+    "slug": "v-flow-medical-inc",
+    "l1": "Diagnostics & Medical Devices",
+    "l2": "Medical Devices: Interventional, Implantable & Surgical",
+    "l3": "Urology, Orthopedics & Specialty Devices",
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Physical medical devices targeting chronic pelvic pain, a specialty gynecological/urological condition; product-focused intervention device."
+  },
+  {
+    "slug": "valink-therapeutics",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "Therapeutics Pipeline",
+    "l3": "Oncology & Immuno-Oncology",
+    "confidence": 0.88,
+    "adjacent": null,
+    "rationale": "Develops cancer therapeutics using novel bispecific antibody-drug conjugate approach; explicitly targeting solid tumors with immunotherapy mechanism."
+  },
+  {
+    "slug": "veera-health",
+    "l1": "Care Delivery & Telehealth",
+    "l2": "Specialty Telehealth & Virtual Clinics",
+    "l3": "Chronic Disease & Specialty Condition Clinics",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Virtual clinic delivering specialized PCOS management combining evidence-backed therapy, coaching, and specialist support; condition-specific telehealth model."
+  },
+  {
+    "slug": "velorum-therapeutics",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "Therapeutics Pipeline",
+    "l3": "Neurology, Rare Disease & Metabolic Disorders",
+    "confidence": 0.65,
+    "adjacent": "Life Sciences > Therapeutics Pipeline > Immunology, Autoimmune & Inflammation",
+    "rationale": "Small molecule drug targeting heme biology; therapeutic area unclear from tagline but likely metabolic or rare disease; could plausibly address autoimmune conditions."
+  },
+  {
+    "slug": "vena-medical",
+    "l1": "Diagnostics & Medical Devices",
+    "l2": "Medical Devices: Interventional, Implantable & Surgical",
+    "l3": "Surgical Tools, Endoscopy & Tissue Repair",
+    "confidence": 0.78,
+    "adjacent": null,
+    "rationale": "Micro-camera technology for neuro-interventional surgery; enables visualization during catheter-based surgical procedures, fitting surgical instrumentation category."
+  },
+  {
+    "slug": "vena-vitals",
+    "l1": "Diagnostics & Medical Devices",
+    "l2": "Wearables, Sensors & Remote Monitoring Hardware",
+    "l3": "Continuous Physiological Monitoring",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Clinical-grade wearable sticker for continuous blood pressure monitoring; designed for accuracy in operating room environments, enabling real-time physiological data."
+  },
+  {
+    "slug": "verano-health",
+    "l1": "Care Delivery & Telehealth",
+    "l2": "Specialty Telehealth & Virtual Clinics",
+    "l3": "Chronic Disease & Specialty Condition Clinics",
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "SMS-based telehealth platform delivering diabetes management coaching to Medicaid patients; condition-specific virtual clinic model for chronic disease."
+  },
+  {
+    "slug": "verifiable",
+    "l1": "Health IT & Operations",
+    "l2": "Healthcare Data Infrastructure & APIs",
+    "l3": "Interoperability, Medical Records & Data Exchange",
+    "confidence": 0.70,
+    "adjacent": "Health IT > Revenue Cycle Management & Billing",
+    "rationale": "API for healthcare compliance suggests data exchange and interoperability layer; likely supports compliance workflows across organizations."
+  },
+  {
+    "slug": "verse-therapy",
+    "l1": "Care Delivery & Telehealth",
+    "l2": "Specialty Telehealth & Virtual Clinics",
+    "l3": "Chronic Disease & Specialty Condition Clinics",
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "Platform connecting speech-language pathologists (SLPs) with patients for speech therapy delivery; specialty care delivery enabling distributed practitioners."
+  },
+  {
+    "slug": "vetpronto",
+    "l1": null,
+    "l2": null,
+    "l3": null,
+    "confidence": 0.0,
+    "adjacent": null,
+    "rationale": "Not a healthcare company; veterinary house call service for pets. Not covered in human healthcare taxonomy."
+  },
+  {
+    "slug": "viosera-therapeutics",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "Therapeutics Pipeline",
+    "l3": "Oncology & Immuno-Oncology",
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "Cancer therapeutics company (ResistanceBio) focused on solving drug resistance in tumors; fits oncology therapeutic pipeline."
+  },
+  {
+    "slug": "vitable-health",
+    "l1": "Care Delivery & Telehealth",
+    "l2": "Primary, Urgent & Multispecialty Care",
+    "l3": "Virtual & In-Person Primary Care",
+    "confidence": 0.72,
+    "adjacent": "Health Insurance & Benefits > Health Insurance Products & Plan Design > Employer & SMB Health Insurance",
+    "rationale": "Offers direct primary care bundled with ICHRA benefits to startups; hybrid delivery (virtual + insurance), placed in care delivery though insurance crossover exists."
+  },
+  {
+    "slug": "vitalize",
+    "l1": "Health IT & Operations",
+    "l2": "Workforce Management, Scheduling & Staffing",
+    "l3": "Clinical Workforce Scheduling & Optimization",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Staffing and scheduling optimization software for health systems; solves labor utilization problems through analytics and automation for clinical teams."
+  },
+  {
+    "slug": "vitau",
+    "l1": "Pharmaceutical Services & Drug Access",
+    "l2": "Digital Pharmacy & Prescription Fulfillment",
+    "l3": "Consumer Digital Pharmacies",
+    "confidence": 0.78,
+    "adjacent": null,
+    "rationale": "Subscription pharmacy model delivering medications for chronic disease in Latin America; direct-to-consumer pharmacy service with insurance integration."
+  },
+  {
+    "slug": "volt-health",
+    "l1": "Diagnostics & Medical Devices",
+    "l2": "Medical Devices: Interventional, Implantable & Surgical",
+    "l3": "Urology, Orthopedics & Specialty Devices",
+    "confidence": 0.68,
+    "adjacent": "Diagnostics & Medical Devices > Wearables, Sensors & Remote Monitoring Hardware",
+    "rationale": "Electrostimulation wearable for incontinence and other conditions; could fit wearables if non-invasive, but description emphasizes device implant/insertion approach."
+  },
+  {
+    "slug": "volumetric",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "Drug Discovery Platforms & Tools",
+    "l3": "Lab Automation & Biomanufacturing",
+    "confidence": 0.75,
+    "adjacent": "Life Sciences > Genomics, Gene Therapy & Cell Engineering > Cell Therapy & Cellular Reprogramming",
+    "rationale": "3D tissue engineering platform used by biotech for cell production and drug screening; serves as enabling tool for life sciences R&D and manufacturing."
+  },
+  {
+    "slug": "voyage-biomedical",
+    "l1": "Diagnostics & Medical Devices",
+    "l2": "Medical Devices: Interventional, Implantable & Surgical",
+    "l3": "Cardiovascular & Neurological Devices",
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Cooling-based intervention device for stroke patients; neurological therapeutic device administered during acute care event, preventing brain damage."
+  },
+  {
+    "slug": "watsi",
+    "l1": "Health Insurance & Benefits",
+    "l2": "Benefits Administration & Health Plan Navigation",
+    "l3": "Health Plan Navigation & Enrollment",
+    "confidence": 0.65,
+    "adjacent": "Pharmaceutical Services > Medication Access, Adherence & Affordability",
+    "rationale": "Crowdfunding platform for medical coverage; bridges financing gap for healthcare, fits benefits/access layer though non-traditional insurance model."
+  },
+  {
+    "slug": "wink-health",
+    "l1": "Care Delivery & Telehealth",
+    "l2": "Specialty Telehealth & Virtual Clinics",
+    "l3": "Chronic Disease & Specialty Condition Clinics",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Digital telehealth clinic for sleep apnea diagnosis and treatment; condition-specific virtual care delivery with physician consultation and home-based device."
+  },
+  {
+    "slug": "women-com",
+    "l1": null,
+    "l2": null,
+    "l3": null,
+    "confidence": 0.0,
+    "adjacent": null,
+    "rationale": "Not a healthcare company; appears to be fashion/lifestyle social platform. Likely miscategorized in corpus as healthcare. No valid taxonomy placement."
+  },
+  {
+    "slug": "wyndly",
+    "l1": "Care Delivery & Telehealth",
+    "l2": "Specialty Telehealth & Virtual Clinics",
+    "l3": "Chronic Disease & Specialty Condition Clinics",
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Telehealth platform providing personalized allergy treatment plans and diagnosis; condition-specific virtual clinic for chronic allergy management."
+  },
+  {
+    "slug": "x-zell",
+    "l1": "Diagnostics & Medical Devices",
+    "l2": "In Vitro Diagnostics & Genetic Testing",
+    "l3": "Liquid Biopsy & Cancer Diagnostics",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Rare cell detection platform for circulating tumor cells and abnormal cells; blood-based diagnostic technology for cancer detection and monitoring."
+  },
+  {
+    "slug": "xgenomes",
+    "l1": "Diagnostics & Medical Devices",
+    "l2": "Medical Imaging & Visualization",
+    "l3": "Imaging Hardware & Point-of-Care Imaging",
+    "confidence": 0.52,
+    "adjacent": "Life Sciences > Genomics, Gene Therapy & Cell Engineering > Genomics Tools, Sequencing & Bioinformatics",
+    "rationale": "DNA sequencing technology with novel biochemistry and hardware; could fit as sequencing tool (bioinformatics) or imaging hardware, genuinely borderline classification."
+  },
+  {
+    "slug": "yemaachi-biotechnology",
+    "l1": "Diagnostics & Medical Devices",
+    "l2": "In Vitro Diagnostics & Genetic Testing",
+    "l3": "Liquid Biopsy & Cancer Diagnostics",
+    "confidence": 0.76,
+    "adjacent": null,
+    "rationale": "Cancer diagnostics using genomic sequencing of African populations; collects samples and develops precision cancer tests, fitting liquid biopsy category."
+  },
+  {
+    "slug": "yourchoice-therapeutics",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "Therapeutics Pipeline",
+    "l3": "Immunology, Autoimmune & Inflammation",
+    "confidence": 0.58,
+    "adjacent": "Pharmaceutical Services > Drug Delivery Technologies & Novel Formulations",
+    "rationale": "Developing non-hormonal contraceptive drugs; could fit reproductive health therapeutics (not explicitly listed) or novel delivery, borderline placement."
+  },
+  {
+    "slug": "zbiotics",
+    "l1": "Consumer Health & Wellness",
+    "l2": "Nutraceuticals, Supplements & Consumer Biotech",
+    "l3": "Engineered Probiotics & Functional Biologics",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Genetically engineered probiotics sold directly to consumers for health benefits; synthetic biology-based consumer nutraceutical product."
+  },
+  {
+    "slug": "zealth",
+    "l1": "Care Delivery & Telehealth",
+    "l2": "Home Care, Senior & Post-Acute Services",
+    "l3": "Home Health & In-Home Care Delivery",
+    "confidence": 0.72,
+    "adjacent": "Health IT > Patient Engagement & Care Coordination",
+    "rationale": "Remote monitoring software for cancer patients post-discharge; enables distributed care delivery at home, supporting post-acute recovery monitoring."
+  },
+  {
+    "slug": "zeit-medical",
+    "l1": "Diagnostics & Medical Devices",
+    "l2": "Wearables, Sensors & Remote Monitoring Hardware",
+    "l3": "Continuous Physiological Monitoring",
+    "confidence": 0.78,
+    "adjacent": null,
+    "rationale": "AI-powered wearable headband for real-time stroke detection; continuous monitoring device with clinical-grade alerting for neurological events."
+  },
+  {
+    "slug": "zenamins",
+    "l1": "Consumer Health & Wellness",
+    "l2": "Nutraceuticals, Supplements & Consumer Biotech",
+    "l3": "Personalized Supplements & Vitamins",
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Personalized vitamin and supplement subscription service for consumers; direct-to-consumer nutraceutical product with personalization layer."
+  },
+  {
+    "slug": "zenflow",
+    "l1": "Diagnostics & Medical Devices",
+    "l2": "Medical Devices: Interventional, Implantable & Surgical",
+    "l3": "Urology, Orthopedics & Specialty Devices",
+    "confidence": 0.82,
+    "adjacent": null,
+    "rationale": "Medical device for benign prostatic hyperplasia (BPH) treatment; minimally invasive urological intervention device for men."
+  },
+  {
+    "slug": "zergo",
+    "l1": "Diagnostics & Medical Devices",
+    "l2": "In Vitro Diagnostics & Genetic Testing",
+    "l3": "Genetic, Prenatal & Reproductive Testing",
+    "confidence": 0.80,
+    "adjacent": "Consumer Health & Wellness > At-Home Testing & Self-Monitoring > Hormonal, Fertility & Reproductive Testing",
+    "rationale": "At-home urine test for fertility/ovulation tracking; reproductive health diagnostic, fits both clinical and consumer wellness tiers."
+  },
+  {
+    "slug": "zoios",
+    "l1": null,
+    "l2": null,
+    "l3": null,
+    "confidence": 0.0,
+    "adjacent": null,
+    "rationale": "Not a healthcare company; HR and culture platform for startups focused on organizational development. No valid healthcare taxonomy placement."
+  },
+  {
+    "slug": "zpredicta",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "Drug Discovery Platforms & Tools",
+    "l3": "Lab Automation & Biomanufacturing",
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "3D cell culture platform for drug testing and preclinical validation; enabling tool for biotech R&D, used to screen and validate candidate therapeutics."
+  }
+]

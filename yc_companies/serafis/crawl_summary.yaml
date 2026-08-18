@@ -1,0 +1,53 @@
+slug: serafis
+name: Serafis
+website: https://serafis.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://serafis.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 6
+  - url: https://www.serafis.ai/product
+    route: /product
+    file: product.md
+    status: success
+    images_saved: 0
+  - url: https://www.serafis.ai/solutions
+    route: /solutions
+    file: solutions.md
+    status: success
+    images_saved: 0
+  - url: https://www.serafis.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 2
+  - url: https://www.serafis.ai/data
+    route: /data
+    file: data.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.serafis.ai/_astro/ribbit.89Ij9sD7_ZFM9MI.webp?dpl=dpl_43sYoRf9NDRjghemi9Ei5ZcsDsaP
+    file: 01_ribbit_89Ij9sD7_ZFM9MI.webp
+  - url: https://www.serafis.ai/_astro/nasa.jLPU0mF5_ZV32Q7.webp?dpl=dpl_43sYoRf9NDRjghemi9Ei5ZcsDsaP
+    file: 02_nasa_jLPU0mF5_ZV32Q7.webp
+  - url: https://www.serafis.ai/_astro/addepar.B-RH9HR7_Z1dKxB5.webp?dpl=dpl_43sYoRf9NDRjghemi9Ei5ZcsDsaP
+    file: 03_addepar_B-RH9HR7_Z1dKxB5.webp
+  - url: https://www.serafis.ai/_astro/Y_Combinator.GDPK0_T4_1xYIl9.webp?dpl=dpl_43sYoRf9NDRjghemi9Ei5ZcsDsaP
+    file: 04_Y_Combinator_GDPK0_T4_1xYIl9.webp
+  - url: https://www.serafis.ai/_astro/airbnb.kRpLYRNF_Z1I33j1.webp?dpl=dpl_43sYoRf9NDRjghemi9Ei5ZcsDsaP
+    file: 05_airbnb_kRpLYRNF_Z1I33j1.webp
+  - url: https://www.serafis.ai/_astro/google.C8cnCK6K_31HyE.webp?dpl=dpl_43sYoRf9NDRjghemi9Ei5ZcsDsaP
+    file: 06_google_C8cnCK6K_31HyE.webp
+  - url: https://www.serafis.ai/_astro/airbnb.kRpLYRNF_Z1I33j1.webp?dpl=dpl_43sYoRf9NDRjghemi9Ei5ZcsDsaP
+    file: 07_airbnb_kRpLYRNF_Z1I33j1.webp
+  - url: https://www.serafis.ai/_astro/Y_Combinator.GDPK0_T4_1xYIl9.webp?dpl=dpl_43sYoRf9NDRjghemi9Ei5ZcsDsaP
+    file: 08_Y_Combinator_GDPK0_T4_1xYIl9.webp

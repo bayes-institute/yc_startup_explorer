@@ -1,0 +1,36 @@
+slug: filadd
+name: Filadd
+website: https://filadd.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 2
+pages_failed: 0
+images_downloaded: 7
+skipped: null
+error: null
+pages:
+  - url: https://filadd.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://filadd.com/filadd-main-landing/about-us
+    route: /filadd-main-landing/about-us
+    file: filadd-main-landing/about-us.md
+    status: success
+    images_saved: 6
+images:
+  - url: https://filadd.com/filadd-main-landing/assets/hero-students-BdrfPeii.png
+    file: 01_hero-students-BdrfPeii.png
+  - url: https://filadd.com/filadd-main-landing/assets/filadd-logo-DCKVhYSH.png
+    file: 02_filadd-logo-DCKVhYSH.png
+  - url: https://filadd.com/filadd-main-landing/assets/filadd-logo-DCKVhYSH.png
+    file: 03_filadd-logo-DCKVhYSH.png
+  - url: https://filadd.com/filadd-main-landing/assets/team-india-DDzM3J2l.jpg
+    file: 04_team-india-DDzM3J2l.jpg
+  - url: https://filadd.com/filadd-main-landing/assets/founders-CJ4GmwJd.png
+    file: 05_founders-CJ4GmwJd.png
+  - url: https://filadd.com/filadd-main-landing/assets/team-early-CVkpqATw.png
+    file: 06_team-early-CVkpqATw.png
+  - url: https://filadd.com/filadd-main-landing/assets/yc-team-YMux40Iw.jpg
+    file: 07_yc-team-YMux40Iw.jpg

@@ -1,0 +1,52 @@
+slug: decisional-ai
+name: Decisional AI
+website: https://www.decisional.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 6
+skipped: null
+error: null
+pages:
+  - url: https://www.decisional.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.decisional.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 6
+  - url: https://www.decisional.com/templates?tab=integrations
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.decisional.com/tem"
+  - url: https://www.decisional.com/industries/roofing
+    route: /industries/roofing
+    file: industries/roofing.md
+    status: success
+    images_saved: 0
+  - url: https://www.decisional.com/industries/mechanical
+    route: /industries/mechanical
+    file: industries/mechanical.md
+    status: success
+    images_saved: 0
+  - url: https://www.decisional.com/industries/dealerships
+    route: /industries/dealerships
+    file: industries/dealerships.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.decisional.com/dec_word.svg
+    file: 01_dec_word.svg
+  - url: https://www.decisional.com/decisional_black.svg
+    file: 02_decisional_black.svg
+  - url: https://www.decisional.com/decisional_black.svg
+    file: 03_decisional_black.svg
+  - url: https://www.decisional.com/decisional_black.svg
+    file: 04_decisional_black.svg
+  - url: https://www.decisional.com/dec_word.svg
+    file: 05_dec_word.svg
+  - url: https://www.decisional.com/dec_word.svg
+    file: 07_dec_word.svg

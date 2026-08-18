@@ -1,0 +1,52 @@
+slug: lua-global-inc
+name: Lua Global Inc
+website: https://heylua.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 5
+skipped: null
+error: null
+pages:
+  - url: https://heylua.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 5
+  - url: https://heylua.ai/select-use-case/
+    route: /select-use-case/
+    file: select-use-case.md
+    status: success
+    images_saved: 0
+  - url: https://docs.heylua.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://docs.heylua.ai/overview/features
+    route: /overview/features
+    file: overview/features.md
+    status: success
+    images_saved: 0
+  - url: https://docs.heylua.ai/demos/overview
+    route: /demos/overview
+    file: demos/overview.md
+    status: success
+    images_saved: 0
+  - url: https://docs.heylua.ai/cli/features-command
+    route: /cli/features-command
+    file: cli/features-command.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://heylua.ai/lua-img-1.webp
+    file: 01_lua-img-1.webp
+  - url: https://heylua.ai/lua-img-2.webp
+    file: 02_lua-img-2.webp
+  - url: https://heylua.ai/lua-img-3.webp
+    file: 03_lua-img-3.webp
+  - url: https://heylua.ai/lua-img-4.webp
+    file: 04_lua-img-4.webp
+  - url: https://heylua.ai/lua-mock-glow.webp
+    file: 05_lua-mock-glow.webp

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 600" width="880" height="600" font-family="Helvetica, Arial, sans-serif"><defs><marker id="aAccent" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M 0 0 L 10 5 L 0 10 z" fill="#C8553D"/></marker><marker id="aAxis" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="4.5" markerHeight="4.5" orient="auto-start-reverse" markerUnits="strokeWidth"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1F1D1B"/></marker></defs>
+<rect x="0" y="0" width="880" height="600" fill="#FFFBF0"/>
+<rect x="476.0" y="84.0" width="300.0" height="220.0" fill="#E3AA9E" opacity="0.26"/>
+<line x1="476.0" y1="84.0" x2="476.0" y2="524.0" stroke="#9A958C" stroke-width="1.0" stroke-dasharray="4 5" stroke-opacity="0.6"/>
+<line x1="176.0" y1="304.0" x2="776.0" y2="304.0" stroke="#9A958C" stroke-width="1.0" stroke-dasharray="4 5" stroke-opacity="0.6"/>
+<line x1="176.0" y1="524.0" x2="806.0" y2="524.0" stroke="#1F1D1B" stroke-width="2.6" marker-end="url(#aAxis)"/>
+<line x1="176.0" y1="524.0" x2="176.0" y2="54.0" stroke="#1F1D1B" stroke-width="2.6" marker-end="url(#aAxis)"/>
+<text x="476.0" y="586" font-size="19" fill="#1F1D1B" font-weight="700" text-anchor="middle">Novelty</text>
+<g transform="translate(114,304.0) rotate(-90)"><text x="0" y="0" font-size="19" fill="#1F1D1B" font-weight="700" text-anchor="middle">Grounded in data</text></g>
+<text x="326.0" y="194.0" font-size="21" fill="#6B6760" font-weight="600" text-anchor="middle">Incremental advance</text>
+<text x="626.0" y="194.0" font-size="21" fill="#C8553D" font-weight="700" text-anchor="middle">High-impact science</text>
+<text x="326.0" y="414.0" font-size="21" fill="#6B6760" font-weight="600" text-anchor="middle">Trivial</text>
+<text x="626.0" y="414.0" font-size="21" fill="#6B6760" font-weight="600" text-anchor="middle">Hallucination</text>
+<path d="M 380.0 396.4 C 488.0 392.0, 596.0 348.0, 626.0 253.4" fill="none" stroke="#C8553D" stroke-width="2.1" marker-end="url(#aAccent)"/>
+<rect x="364.0" y="333.2" width="176.0" height="25.0" fill="#FCFBF8" rx="2" ry="2" stroke="#E5E1D8" stroke-width="1.0"/>
+<text x="452.0" y="350.2" font-size="15" fill="#C8553D" font-weight="700" text-anchor="middle">Ground LLMs in data</text>
+</svg>

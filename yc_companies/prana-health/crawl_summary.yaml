@@ -1,0 +1,42 @@
+slug: prana-health
+name: Prana
+website: https://pranadoc.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://pranadoc.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.pranadoc.com/faq
+    route: /faq
+    file: faq.md
+    status: success
+    images_saved: 0
+  - url: https://www.pranadoc.com/ai-doctor
+    route: /ai-doctor
+    file: ai-doctor.md
+    status: success
+    images_saved: 0
+  - url: https://www.pranadoc.com/services
+    route: /services
+    file: services.md
+    status: success
+    images_saved: 0
+  - url: https://www.pranadoc.com/telehealth
+    route: /telehealth
+    file: telehealth.md
+    status: success
+    images_saved: 0
+  - url: https://www.pranadoc.com/conditions
+    route: /conditions
+    file: conditions.md
+    status: success
+    images_saved: 0
+images: []

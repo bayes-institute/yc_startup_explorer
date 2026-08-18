@@ -1,0 +1,57 @@
+slug: keyri
+name: Keyri
+url: https://www.ycombinator.com/companies/keyri
+tagline: Secure fraud prevention and authentication platform for developers
+description: "Keyri helps companies implement simple, secure anti-fraud and authentication solutions to delight users and keep bad actors off their platform. Keyri's mobile application and browser fingerprinting suite ties user identities to trusted devices, preventing fraudulent activity such as account opening, account takeovers, bot attacks, and referral/promo abuse. Keyri is able to establish an immutable device fingerprint for every device, alerting companies of any suspicious devices during sign up, log in, or subsequent authentication events.\r\n\r\nKeyri also offers a passwordless authentication suite that leverages Passkeys, WebAuthn, and QR codes to enable biometric authentication on all platforms and devices, providing a seamless user experience, strengthening multi-factor account security, and reducing reliance on other tedious and unsecure authentication methods."
+batch: S21
+batch_name: Summer 2021
+status: Acquired
+year_founded: 2021
+team_size: 5
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - SaaS
+  - B2B
+  - Security
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: Security, Identity & Access Infrastructure
+    confidence: 0.88
+    rationale: Keyri helps companies implement anti-fraud and authentication solutions as developer-facing security infrastructure, directly mapping to Security, Identity & Access Infrastructure.
+tags: null
+links:
+  website: https://keyri.com/
+  linkedin: https://www.linkedin.com/company/keyri-auth
+  twitter: https://twitter.com/KeyriAuth
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/keyri
+  github: null
+founders:
+  - name: Zain Azeem
+    role: Founder
+    bio: Founder of Keyri (S21), an identity and security company. Exited to Signifyd, currently leading several anti-fraud analytics and engineering efforts there. Playing with drones, lasers, and local AI in my spare time. Previously worked in investment banking.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/zain-azeem/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/24299256722f10a5cfa0d45f40d01bb4ca229864.jpg
+  - name: Saif Malik
+    role: Founder
+    bio: Saif has 14 years of experience in technology and finance globally, including over 10 years in strategic advisory focused on cybersecurity and infrastructure software. Prior to GCA, Saif built and ran multiple startups, and currently is an active investor and advisor to a number of companies in the security and fintech space. Saif received his BSc in Electrical Engineering, BA in Economics, and BA in Applied Mathematics from the University of Pennsylvania.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/saif-malik-929b961a
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/99c7e3c71606548ba03fa9033cf32d1a147a3ef8.jpg
+news: []
+launches:
+  - title: 'Keyri: QR login'
+    url: https://www.ycombinator.com/launches/HFw-keyri-qr-login
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 24207
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/9d204b37489e1bf0407fdab24bd4c6ec609fffd5.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

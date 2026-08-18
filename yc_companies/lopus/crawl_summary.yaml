@@ -1,0 +1,42 @@
+slug: lopus
+name: Lopus
+website: https://lopus.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://lopus.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://lopus.ai/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://lopus.ai/faqs
+    route: /faqs
+    file: faqs.md
+    status: success
+    images_saved: 0
+  - url: https://lopus.ai/team
+    route: /team
+    file: team.md
+    status: success
+    images_saved: 0
+  - url: https://lopus.ai/blogs
+    route: /blogs
+    file: blogs.md
+    status: success
+    images_saved: 0
+  - url: https://lopus.ai/blogs/customer-acquisition-vs-retention
+    route: /blogs/customer-acquisition-vs-retention
+    file: blogs/customer-acquisition-vs-retention.md
+    status: success
+    images_saved: 0
+images: []

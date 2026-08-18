@@ -1,0 +1,50 @@
+slug: textpayme
+name: TextPayMe
+url: https://www.ycombinator.com/companies/textpayme
+tagline: null
+description: |-
+  Founded in 2005, TextPayMe is an SMS payment service that lets you send money to other people using cell phone text messaging. TextPayMe lets you send money to anyone else in the US with an SMS-capable cell phone, and while phone carriers may charge for the actual text message sent/received, sending and receiving money is free while TextPayMe remains in Beta.
+
+  In July 2006, the TextPayMe team started working for Amazon and, as of 2011, the site redirects to an Amazon's mobile payment website. There was no press release related to this event but it's assumed the company was acquired.
+
+  Sending and receiving payments through TextPayMe is easy: simply write a text message to SMS@TextPayMe.com with "pay amount phonenumber" in the body (i.e. to send $5 to 123-456-7890, text "pay 5 1234567890"). The service is secure as well, as each payment needs to be confirmed by a user-created PIN. To fund your transactions, TextPayMe lets you add money directly from your bank account and now also lets you link your credit card as well. Currently, the maximum amount that can be sent or received per month is $500.
+batch: S05
+batch_name: Summer 2005
+status: Acquired
+year_founded: null
+team_size: 11
+location: Seattle, WA
+city: Seattle
+country: US
+industries: null
+market_industries:
+  primary: Financial Services
+  secondary: null
+  segment:
+    l1: Payments & Money Movement
+    l2: Merchant Acceptance & Payment Processing
+    confidence: 0.72
+    rationale: TextPayMe was an SMS-based payment service enabling money transfers between individuals and payments to merchants via text messaging — a mobile payments product that predates smartphone apps. The merchant payments and P2P transfer functionality maps best to merchant acceptance and payment processing.
+tags: null
+links:
+  website: http://textpayme.com
+  linkedin: null
+  twitter: null
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/textpayme
+  github: null
+founders:
+  - name: Phil Yuen
+    role: Founder/CEO
+    bio: Phil is part of the YC 06 batch, TextPayMe founder, a mobile payment system which was eventually acquired by Amazon and became Amazon Payments. Now working on an anti COVID-19 Air Filtration device.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/philipyuen/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f2ab9e110ab7700004fe7a883ee3c60cab811191.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 374
+  small_logo_url: null
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

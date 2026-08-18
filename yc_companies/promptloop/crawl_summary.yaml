@@ -1,0 +1,50 @@
+slug: promptloop
+name: PromptLoop
+website: https://www.promptloop.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 4
+skipped: null
+error: null
+pages:
+  - url: https://www.promptloop.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.promptloop.com/customers
+    route: /customers
+    file: customers.md
+    status: success
+    images_saved: 0
+  - url: https://www.promptloop.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 2
+  - url: https://www.promptloop.com/demo
+    route: /demo
+    file: demo.md
+    status: success
+    images_saved: 2
+  - url: https://www.promptloop.com/demo/a40bedc2-73c4-4a56-8a7d-3f60b9e859b3
+    route: /demo/a40bedc2-73c4-4a56-8a7d-3f60b9e859b3
+    file: demo/a40bedc2-73c4-4a56-8a7d-3f60b9e859b3.md
+    status: success
+    images_saved: 0
+  - url: https://www.promptloop.com/demo/fabd364a-35ce-4181-a28f-6b73a4c0b8ef
+    route: /demo/fabd364a-35ce-4181-a28f-6b73a4c0b8ef
+    file: demo/fabd364a-35ce-4181-a28f-6b73a4c0b8ef.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.promptloop.com/_next/static/media/CenterOak_logo.fc843c1a.svg
+    file: 01_CenterOak_logo_fc843c1a.svg
+  - url: https://www.promptloop.com/_next/static/media/CenterOak_logo.fc843c1a.svg
+    file: 02_CenterOak_logo_fc843c1a.svg
+  - url: https://www.promptloop.com/_next/static/media/CenterOak_logo.fc843c1a.svg
+    file: 03_CenterOak_logo_fc843c1a.svg
+  - url: https://www.promptloop.com/_next/static/media/CenterOak_logo.fc843c1a.svg
+    file: 04_CenterOak_logo_fc843c1a.svg

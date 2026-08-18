@@ -1,0 +1,58 @@
+slug: humane-genomics
+name: Humane Genomics
+website: https://humanegenomics.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://humanegenomics.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://humanegenomics.com/about.php
+    route: /about.php
+    file: about.php.md
+    status: success
+    images_saved: 0
+  - url: https://humanegenomics.com/news/our-platform/
+    route: /news/our-platform/
+    file: news/our-platform.md
+    status: success
+    images_saved: 1
+  - url: https://humanegenomics.com/team.php
+    route: /team.php
+    file: team.php.md
+    status: success
+    images_saved: 7
+  - url: https://humanegenomics.com/news/
+    route: /news/
+    file: news.md
+    status: success
+    images_saved: 0
+  - url: https://humanegenomics.com/news/showcasing-data-on-our-oncolytic-viral-therapy-at-aacr-2025/
+    route: /news/showcasing-data-on-our-oncolytic-viral-therapy-at-aacr-2025/
+    file: news/showcasing-data-on-our-oncolytic-viral-therapy-at-aacr-2025.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://humanegenomics.com/news/wp-content/uploads/2020/01/DNA_CADm.png
+    file: 01_DNA_CADm.png
+  - url: https://humanegenomics.com/img/team/peter_weijmarshausen.jpg
+    file: 02_peter_weijmarshausen.jpg
+  - url: https://humanegenomics.com/img/team/chad_moles.jpg
+    file: 03_chad_moles.jpg
+  - url: https://humanegenomics.com/img/team/andrew_hessel.jpg
+    file: 04_andrew_hessel.jpg
+  - url: https://humanegenomics.com/img/team/michael_whitt.jpg
+    file: 05_michael_whitt.jpg
+  - url: https://humanegenomics.com/img/team/bruce_smith.jpg
+    file: 06_bruce_smith.jpg
+  - url: https://humanegenomics.com/img/team/pedro_tetteroo.jpg
+    file: 07_pedro_tetteroo.jpg
+  - url: https://humanegenomics.com/img/team/manal_r2.png
+    file: 08_manal_r2.png

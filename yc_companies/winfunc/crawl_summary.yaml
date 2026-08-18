@@ -1,0 +1,58 @@
+slug: winfunc
+name: winfunc
+website: https://winfunc.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://winfunc.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://winfunc.com/products/scanner/pr-security
+    route: /products/scanner/pr-security
+    file: products/scanner/pr-security.md
+    status: success
+    images_saved: 0
+  - url: https://winfunc.com/products/scanner/ci-integration
+    route: /products/scanner/ci-integration
+    file: products/scanner/ci-integration.md
+    status: success
+    images_saved: 0
+  - url: https://winfunc.com/features
+    route: /features
+    file: features.md
+    status: success
+    images_saved: 0
+  - url: https://winfunc.com/solutions/application-security
+    route: /solutions/application-security
+    file: solutions/application-security.md
+    status: success
+    images_saved: 0
+  - url: https://winfunc.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://winfunc.com/integrations/windsurf.svg
+    file: 01_windsurf.svg
+  - url: https://winfunc.com/logos/better-auth.svg
+    file: 02_better-auth.svg
+  - url: https://winfunc.com/logos/better-auth.svg
+    file: 03_better-auth.svg
+  - url: https://winfunc.com/logos/better-auth.svg
+    file: 04_better-auth.svg
+  - url: https://winfunc.com/logos/better-auth.svg
+    file: 05_better-auth.svg
+  - url: https://winfunc.com/integrations/cursor.svg
+    file: 06_cursor.svg
+  - url: https://winfunc.com/logos/anthropic.svg
+    file: 07_anthropic.svg
+  - url: https://winfunc.com/logos/nvidia.svg
+    file: 08_nvidia.svg

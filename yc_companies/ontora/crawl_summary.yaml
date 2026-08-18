@@ -1,0 +1,26 @@
+slug: ontora
+name: Ontora
+website: https://ontora.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 2
+pages_failed: 0
+images_downloaded: 2
+skipped: null
+error: null
+pages:
+  - url: https://ontora.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 2
+  - url: https://ontora.com/imprint
+    route: /imprint
+    file: imprint.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://ontora.com/logos/Ontora%20Logo%20Typo.svg?dpl=dpl_4ucenASTdNLz1Kt15fkaXM4uWeZY
+    file: 01_Ontora_20Logo_20Typo.svg
+  - url: https://ontora.com/logos/Y%20Combinator.svg?dpl=dpl_4ucenASTdNLz1Kt15fkaXM4uWeZY
+    file: 02_Y_20Combinator.svg

@@ -1,0 +1,78 @@
+slug: rtcanary
+name: RTCanary
+url: https://www.ycombinator.com/companies/rtcanary
+tagline: We are a monitoring and analytics plugin for all video chat platforms.
+description: WebRTC is the reason we’ve stayed connected and productive during the COVID era, powering most of the browser-based video communications platforms you use every day (Google Meet, Facebook Messenger, etc.). But when a call gets dropped or the audio cuts out, it’s hard for the video developers to understand why it happened. This is a major problem for new players in the video chat industry that lose customers because of call quality issues; customers should be able to use video platforms with the features they want without having to sacrifice call quality.
+batch: S20
+batch_name: Summer 2020
+status: Inactive
+year_founded: 2020
+team_size: null
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - SaaS
+  - Analytics
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: Observability, Reliability & DevOps Operations
+    confidence: 0.7
+    adjacent: Data Analytics & Intelligence Software > Product & Digital Analytics
+    rationale: RTCanary is a monitoring and analytics plugin for video chat platforms (WebRTC), providing real-time quality monitoring for SRE and engineering teams managing video infrastructure reliability.
+tags: null
+links:
+  website: https://www.RTCanary.com
+  linkedin: https://www.linkedin.com/company/rtcanary
+  twitter: https://twitter.com/RTCanary
+  facebook: https://www.facebook.com/RTCanary
+  crunchbase: null
+  github: null
+founders:
+  - name: David Albers
+    role: Founder
+    bio: |
+      CEO @ Postered & RTCanary
+      UCSD Grad '19
+      Ex NCAA Division 1 water polo player
+      Ex Amazon Logistics Manager
+    twitter: https://twitter.com/BDavidAlbers
+    linkedin: https://www.linkedin.com/in/david-albers-352152133/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/b9a4872e3aaa4c878215dbdb3e055b19ba215f93.jpg
+  - name: Ayan Bandyopadhyay
+    role: Founder
+    bio: Founder @ Finic (YC W23). Caltech class of 2020, former software engineer at Robinhood.
+    twitter: https://twitter.com/ayanicband
+    linkedin: https://www.linkedin.com/in/ayan-bandyopadhyay-9a45b1103/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/84f47331f39f9e66682b24a2dc6262c3ce44ca15.jpg
+  - name: Michael Rupprecht
+    role: Founder
+    bio: I am a math major at Caltech with an interest in solving problems generally. I'm a cofounder of Postered, Inc., where we're developing an iOS app focusing on an AR experience for buying eyewear, but my past professional experience has been mainly in the financial industry, with some teaching jobs as well. My "hobby interests" include education/pedagogy (mainly in math), learning about cultures, urban development and rail infrastructure, law, and history.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/mkrupprecht/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c2fb1909c267a329a1c889d36c421ce12cfc9a31.jpg
+  - name: Kapil Sinha
+    role: Founder
+    bio: |-
+      Hi, I'm a Caltech 2020 alum, where I majored in Computer Science. I have worked as an employee at options market-makers in Chicago, big tech in the Pacific Northwest, and a tech startup in the Bay Area - I am a big fan of startup culture and California weather :)
+      I especially enjoy a combination of backend development and product management.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/kapil-sinha
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/95c0eefcae99c34ea93ccf7b73f3d943d67f90bb.jpg
+  - name: Bradley Justice
+    role: Founder
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/bradley-justice-568519195/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/cea2750d8ec0bb0f6870e8610b095c2404f1847b.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 21810
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/4ec97b498b05dee7edfc68e0372c6de558aa1e3c.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

@@ -1,0 +1,59 @@
+slug: firstwork
+name: FirstWork
+website: https://firstwork.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://firstwork.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.firstwork.com/about-us
+    route: /about-us
+    file: about-us.md
+    status: success
+    images_saved: 0
+  - url: https://www.firstwork.com/book-demo
+    route: /book-demo
+    file: book-demo.md
+    status: success
+    images_saved: 0
+  - url: https://www.firstwork.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.firstwork.com/document-agent
+    route: /document-agent
+    file: document-agent.md
+    status: success
+    images_saved: 0
+  - url: https://www.firstwork.com/browser-agent
+    route: /browser-agent
+    file: browser-agent.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/6796b5259725187acc1c4160/6a3d0ba7653fba1eba7f6b29_Frame%20(4).svg
+    file: 01_6a3d0ba7653fba1eba7f6b29_Frame_20_4_.svg
+  - url: https://cdn.prod.website-files.com/6796b5259725187acc1c4160/6a3d0ba7653fba1eba7f6b29_Frame%20(4).svg
+    file: 02_6a3d0ba7653fba1eba7f6b29_Frame_20_4_.svg
+  - url: https://cdn.prod.website-files.com/6796b5259725187acc1c4160/6a37b09033e1d1fe52d89c17_image%2020.svg
+    file: 03_6a37b09033e1d1fe52d89c17_image_2020.svg
+  - url: https://cdn.prod.website-files.com/6796b5259725187acc1c4160/6a37b0504cd0bca6dfb53ecb_image%2022.svg
+    file: 04_6a37b0504cd0bca6dfb53ecb_image_2022.svg
+  - url: >-
+      https://cdn.prod.website-files.com/6796b5259725187acc1c4160/6a37b22e942693b8bf25886e_Screenshot%202026-06-15%20at%202.00.23%E2%80%AFPM%201.svg
+    file: 05_6a37b22e942693b8bf25886e_Screenshot_.svg
+  - url: https://cdn.prod.website-files.com/6796b5259725187acc1c4160/6a37b0085ecae46706fc6eca_image%2021.svg
+    file: 06_6a37b0085ecae46706fc6eca_image_2021.svg
+  - url: https://cdn.prod.website-files.com/6796b5259725187acc1c4160/6a37b0faf7734eba5cc48d2c_image%2028.svg
+    file: 07_6a37b0faf7734eba5cc48d2c_image_2028.svg
+  - url: https://cdn.prod.website-files.com/6796b5259725187acc1c4160/6a5dc964734f0e053eca8c72_AdobeStock_437278860%202.png
+    file: 08_6a5dc964734f0e053eca8c72_AdobeStock_.png

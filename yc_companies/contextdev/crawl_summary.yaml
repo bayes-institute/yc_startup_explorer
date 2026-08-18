@@ -1,0 +1,58 @@
+slug: contextdev
+name: Context.dev
+website: https://context.dev
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://context.dev
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.context.dev/use-cases/logo-link
+    route: /use-cases/logo-link
+    file: use-cases/logo-link.md
+    status: success
+    images_saved: 0
+  - url: https://www.context.dev/use-cases/power-llms-with-web-context
+    route: /use-cases/power-llms-with-web-context
+    file: use-cases/power-llms-with-web-context.md
+    status: success
+    images_saved: 0
+  - url: https://www.context.dev/use-cases/power-generative-ai
+    route: /use-cases/power-generative-ai
+    file: use-cases/power-generative-ai.md
+    status: success
+    images_saved: 0
+  - url: https://www.context.dev/use-cases/monitor-website-changes
+    route: /use-cases/monitor-website-changes
+    file: use-cases/monitor-website-changes.md
+    status: success
+    images_saved: 0
+  - url: https://www.context.dev/use-cases/personalized-onboarding
+    route: /use-cases/personalized-onboarding
+    file: use-cases/personalized-onboarding.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.context.dev/customer-logos/super.svg?dpl=dpl_dmmYRmLvECpV84qQtzjrPVbzYw1N
+    file: 01_super.svg
+  - url: https://www.context.dev/customer-logos/mintlify.svg?dpl=dpl_dmmYRmLvECpV84qQtzjrPVbzYw1N
+    file: 02_mintlify.svg
+  - url: https://www.context.dev/customer-logos/chatwoot.svg?dpl=dpl_dmmYRmLvECpV84qQtzjrPVbzYw1N
+    file: 03_chatwoot.svg
+  - url: https://www.context.dev/customer-logos/similarweb.svg?dpl=dpl_dmmYRmLvECpV84qQtzjrPVbzYw1N
+    file: 04_similarweb.svg
+  - url: https://www.context.dev/customer-logos/docsbot.svg?dpl=dpl_dmmYRmLvECpV84qQtzjrPVbzYw1N
+    file: 05_docsbot.svg
+  - url: https://www.context.dev/customer-logos/vizzy.svg?dpl=dpl_dmmYRmLvECpV84qQtzjrPVbzYw1N
+    file: 06_vizzy.svg
+  - url: https://www.context.dev/customer-logos/compai.svg?dpl=dpl_dmmYRmLvECpV84qQtzjrPVbzYw1N
+    file: 07_compai.svg
+  - url: https://www.context.dev/customer-logos/ion-design.svg?dpl=dpl_dmmYRmLvECpV84qQtzjrPVbzYw1N
+    file: 08_ion-design.svg

@@ -1,0 +1,32 @@
+slug: demand-curve
+name: Demand Curve
+website: https://www.demandcurve.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 5
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.demandcurve.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.demandcurve.com/about
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.demandcurve.com/ab"
+  - url: https://www.demandcurve.com/story-systems
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.demandcurve.com/st"
+  - url: https://www.demandcurve.com/frontier
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.demandcurve.com/fr"
+  - url: https://www.demandcurve.com/paid-marketing
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.demandcurve.com/pa"
+  - url: https://www.demandcurve.com/ai-search
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.demandcurve.com/ai"
+images: []

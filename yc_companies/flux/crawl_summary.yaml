@@ -1,0 +1,36 @@
+slug: flux
+name: Flux
+website: http://paywithflux.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://paywithflux.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+images:
+  - url: >-
+      https://cdn.prod.website-files.com/67c794bb34e144ab6deec8dc/67e45396a99c70e94b9dc604_WhatsApp%20Image%202025-03-26%20at%2012.24.40.jpeg
+    file: 01_67e45396a99c70e94b9dc604_WhatsApp_20.jpeg
+  - url: >-
+      https://cdn.prod.website-files.com/67c794bb34e144ab6deec8dc/67e453b7d004c2796f4dc716_WhatsApp%20Image%202025-03-26%20at%2012.24.40%20(1).jpeg
+    file: 02_67e453b7d004c2796f4dc716_WhatsApp_20.jpeg
+  - url: >-
+      https://cdn.prod.website-files.com/67c794bb34e144ab6deec8dc/67e46f071ac017557b97fc26_WhatsApp%20Image%202025-03-26%20at%2015.14.17.jpeg
+    file: 03_67e46f071ac017557b97fc26_WhatsApp_20.jpeg
+  - url: https://cdn.prod.website-files.com/630e5e39701f4d0ef18dfed8/6311286446c11a79fd108155_bg-fluxweb.png
+    file: 04_6311286446c11a79fd108155_bg-fluxweb.png
+  - url: https://cdn.prod.website-files.com/630e5e39701f4d0ef18dfed8/6a64f17ba192bceea9d9707f_cajera-AI-2026.png
+    file: 05_6a64f17ba192bceea9d9707f_cajera-AI-2.png
+  - url: https://cdn.prod.website-files.com/630e5e39701f4d0ef18dfed8/6a64e63e6c56029a59829431_partners-Q22026.png
+    file: 06_6a64e63e6c56029a59829431_partners-Q2.png
+  - url: https://cdn.prod.website-files.com/630e5e39701f4d0ef18dfed8/6a64e7d1cbd374327435f0a4_partners2026.png
+    file: 07_6a64e7d1cbd374327435f0a4_partners202.png
+  - url: https://cdn.prod.website-files.com/630e5e39701f4d0ef18dfed8/63110bd598e7481d7bd7dc14_img-registro.png
+    file: 08_63110bd598e7481d7bd7dc14_img-registr.png

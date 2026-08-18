@@ -1,0 +1,37 @@
+slug: hestus-inc
+name: Hestus, Inc.
+website: https://www.hestus.co
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.hestus.co
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.hestus.co/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://www.hestus.co/examples
+    route: /examples
+    file: examples.md
+    status: success
+    images_saved: 0
+  - url: https://www.hestus.co/releasenotes
+    route: /releasenotes
+    file: releasenotes.md
+    status: success
+    images_saved: 0
+  - url: https://www.hestus.co/team
+    route: /team
+    file: team.md
+    status: success
+    images_saved: 0
+images: []

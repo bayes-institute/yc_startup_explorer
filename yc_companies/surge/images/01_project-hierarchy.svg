@@ -1,0 +1,37 @@
+<svg width="800" height="476" viewBox="0 0 800 476" fill="none" xmlns="http://www.w3.org/2000/svg" aria-labelledby="title desc">
+  <title>Surge hierarchy</title>
+  <desc id="desc">A project contains accounts, and accounts contain users.</desc>
+
+  <rect x="0.5" y="0.5" width="799" height="475" rx="12" fill="#F8FAFC" stroke="#E2E8F0"/>
+  <text x="40" y="48" fill="#111827" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="24" font-weight="700">Surge hierarchy</text>
+  <text x="40" y="76" fill="#64748B" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="15">A project owns accounts. Each account can contain users for embedded components.</text>
+
+  
+  <rect x="40" y="108" width="720" height="88" rx="10" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <rect x="64" y="132" width="96" height="40" rx="20" fill="#EDE9FE"/>
+  <text x="112" y="158" fill="#5B21B6" text-anchor="middle" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="700">Project</text>
+  <text x="184" y="143" fill="#111827" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" font-weight="700">Your company or product</text>
+  <text x="184" y="168" fill="#64748B" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14">API keys, billing, webhooks, and settings live here.</text>
+
+  
+  <path d="M400 196V224" stroke="#94A3B8" stroke-width="2" stroke-linecap="round"/>
+  <path d="M400 224L393 216M400 224L407 216" stroke="#94A3B8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  
+  <rect x="40" y="224" width="720" height="92" rx="10" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <rect x="64" y="250" width="96" height="40" rx="20" fill="#DCFCE7"/>
+  <text x="112" y="276" fill="#166534" text-anchor="middle" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="700">Account</text>
+  <text x="184" y="260" fill="#111827" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" font-weight="700">Messaging brand</text>
+  <text x="184" y="286" fill="#64748B" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14">Campaigns, numbers, contacts, and messages live here.</text>
+
+  
+  <path d="M400 316V344" stroke="#94A3B8" stroke-width="2" stroke-linecap="round"/>
+  <path d="M400 344L393 336M400 344L407 336" stroke="#94A3B8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  
+  <rect x="40" y="344" width="720" height="92" rx="10" fill="#FFFFFF" stroke="#CBD5E1"/>
+  <rect x="64" y="370" width="96" height="40" rx="20" fill="#E0F2FE"/>
+  <text x="112" y="396" fill="#075985" text-anchor="middle" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="700">User</text>
+  <text x="184" y="380" fill="#111827" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" font-weight="700">Embedded UI actor</text>
+  <text x="184" y="406" fill="#64748B" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="14">A person inside an account using Surge UI.</text>
+</svg>

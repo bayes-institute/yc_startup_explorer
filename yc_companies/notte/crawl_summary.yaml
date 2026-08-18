@@ -1,0 +1,58 @@
+slug: notte
+name: Notte
+website: https://www.notte.cc/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.notte.cc/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://docs.notte.cc/features/sessions/live-view
+    route: /features/sessions/live-view
+    file: features/sessions/live-view.md
+    status: success
+    images_saved: 0
+  - url: https://docs.notte.cc/features/sessions/captcha-solving
+    route: /features/sessions/captcha-solving
+    file: features/sessions/captcha-solving.md
+    status: success
+    images_saved: 0
+  - url: https://docs.notte.cc/features/sessions/proxies
+    route: /features/sessions/proxies
+    file: features/sessions/proxies.md
+    status: success
+    images_saved: 0
+  - url: https://docs.notte.cc/features/sessions/browser-profiles
+    route: /features/sessions/browser-profiles
+    file: features/sessions/browser-profiles.md
+    status: success
+    images_saved: 0
+  - url: https://docs.notte.cc/features/sessions/lifecycle
+    route: /features/sessions/lifecycle
+    file: features/sessions/lifecycle.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.notte.cc/images/logos/partners/dianahr_logo.png
+    file: 01_dianahr_logo.png
+  - url: https://www.notte.cc/images/logos/partners/dianahr_logo.png
+    file: 02_dianahr_logo.png
+  - url: https://www.notte.cc/images/logos/partners/dianahr_logo.png
+    file: 03_dianahr_logo.png
+  - url: https://www.notte.cc/images/logos/partners/dianahr_logo.png
+    file: 04_dianahr_logo.png
+  - url: https://www.notte.cc/images/logos/partners/dianahr_logo.png
+    file: 05_dianahr_logo.png
+  - url: https://www.notte.cc/images/logos/partners/fingerprint_logo.svg
+    file: 06_fingerprint_logo.svg
+  - url: https://www.notte.cc/images/logos/partners/fingerprint_logo.svg
+    file: 07_fingerprint_logo.svg
+  - url: https://www.notte.cc/images/logos/partners/fingerprint_logo.svg
+    file: 08_fingerprint_logo.svg

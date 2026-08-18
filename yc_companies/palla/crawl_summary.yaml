@@ -1,0 +1,58 @@
+slug: palla
+name: Palla
+website: https://www.palla.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.palla.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 7
+  - url: https://www.palla.com/use-cases#enterprise
+    route: /use-cases
+    file: use-cases.md
+    status: success
+    images_saved: 0
+  - url: https://www.palla.com/products#history
+    route: /products
+    file: products.md
+    status: success
+    images_saved: 0
+  - url: https://www.palla.com/nequi-story
+    route: /nequi-story
+    file: nequi-story.md
+    status: success
+    images_saved: 0
+  - url: https://www.palla.com/resources
+    route: /resources
+    file: resources.md
+    status: success
+    images_saved: 1
+  - url: https://www.palla.com/zinli-story
+    route: /zinli-story
+    file: zinli-story.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.palla.com/v4/assets/partners/pichincha.png
+    file: 01_pichincha.png
+  - url: https://www.palla.com/v4/assets/partners/heybanco.png
+    file: 02_heybanco.png
+  - url: https://www.palla.com/v4/assets/partners/nequi.png
+    file: 03_nequi.png
+  - url: https://www.palla.com/v4/assets/partners/afirme.png
+    file: 04_afirme.png
+  - url: https://www.palla.com/v4/assets/palla-logo-white.svg
+    file: 05_palla-logo-white.svg
+  - url: https://www.palla.com/v4/assets/palla-logo-white.svg
+    file: 06_palla-logo-white.svg
+  - url: https://www.palla.com/v4/assets/partners/albo.png
+    file: 07_albo.png
+  - url: https://www.palla.com/v4/assets/partners/zinli-logo.svg
+    file: 08_zinli-logo.svg

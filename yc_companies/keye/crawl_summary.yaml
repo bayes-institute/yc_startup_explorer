@@ -1,0 +1,59 @@
+slug: keye
+name: Keye
+website: https://www.keye.co
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.keye.co
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.keye.co/diligence-platform
+    route: /diligence-platform
+    file: diligence-platform.md
+    status: success
+    images_saved: 0
+  - url: https://www.keye.co/company
+    route: /company
+    file: company.md
+    status: success
+    images_saved: 0
+  - url: https://www.keye.co/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://www.keye.co/post/finance-use-cases-for-ai-today
+    route: /post/finance-use-cases-for-ai-today
+    file: post/finance-use-cases-for-ai-today.md
+    status: success
+    images_saved: 0
+  - url: https://www.keye.co/post/keye-we-built-the-diligence-platform-we-wish-we-had
+    route: /post/keye-we-built-the-diligence-platform-we-wish-we-had
+    file: post/keye-we-built-the-diligence-platform-we-wish-we-had.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://cdn.prod.website-files.com/656dedb745265caf68ffa8ed/691f8a5892f18470ba1f9ea8_e2ee68f514d5403b7a150e4173b97a2d_SOC%202%20type%202.webp
+    file: 01_691f8a5892f18470ba1f9ea8_e2ee68f514d.webp
+  - url: https://cdn.prod.website-files.com/656dedb745265caf68ffa8ed/656e16b902ef3699df1f0a6c_White%20logo%20(4)%20(2).png
+    file: 02_656e16b902ef3699df1f0a6c_White_20log.png
+  - url: https://cdn.prod.website-files.com/656dedb745265caf68ffa8ed/6887aadfe4f6baa8163f12b7_Checkbox.svg
+    file: 03_6887aadfe4f6baa8163f12b7_Checkbox.svg
+  - url: https://cdn.prod.website-files.com/656dedb745265caf68ffa8ed/6887aadfe4f6baa8163f12b7_Checkbox.svg
+    file: 04_6887aadfe4f6baa8163f12b7_Checkbox.svg
+  - url: https://cdn.prod.website-files.com/656dedb745265caf68ffa8ed/6887aadfe4f6baa8163f12b7_Checkbox.svg
+    file: 05_6887aadfe4f6baa8163f12b7_Checkbox.svg
+  - url: https://cdn.prod.website-files.com/656dedb745265caf68ffa8ed/6887aadfe4f6baa8163f12b7_Checkbox.svg
+    file: 06_6887aadfe4f6baa8163f12b7_Checkbox.svg
+  - url: https://cdn.prod.website-files.com/656dedb745265caf68ffa8ed/687a134871c76069c1cb8521_KEYIcon.svg
+    file: 07_687a134871c76069c1cb8521_KEYIcon.svg
+  - url: https://cdn.prod.website-files.com/656dedb745265caf68ffa8ed/688109c5765e0f0579dbbe91_LEFT.svg
+    file: 08_688109c5765e0f0579dbbe91_LEFT.svg

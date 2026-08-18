@@ -1,0 +1,40 @@
+slug: zavo
+name: Zavo
+website: https://zavopay.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://zavopay.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://zavopay.com/about-us
+    route: /about-us
+    file: about-us.md
+    status: success
+    images_saved: 0
+  - url: https://zavopay.com/get-started
+    route: /get-started
+    file: get-started.md
+    status: success
+    images_saved: 0
+  - url: https://zavopay.com/point-of-sale
+    route: /point-of-sale
+    file: point-of-sale.md
+    status: success
+    images_saved: 0
+  - url: https://zavopay.com/network
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://zavopay.com/network\", "
+  - url: https://zavopay.com/payments
+    route: /payments
+    file: payments.md
+    status: success
+    images_saved: 0
+images: []

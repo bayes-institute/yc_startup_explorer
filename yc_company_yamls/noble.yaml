@@ -1,0 +1,62 @@
+slug: noble
+name: Noble
+url: https://www.ycombinator.com/companies/noble
+tagline: 'Risk decisioning platform '
+description: "Noble helps companies quickly assess the creditworthiness of their customers and monitor it over time. We do this by providing the modular components needed to quickly build a complete credit-underwriting infrastructure.\r\n"
+batch: W21
+batch_name: Winter 2021
+status: Inactive
+year_founded: 2021
+team_size: 12
+location: Tel Aviv-Yafo, Israel
+city: Tel Aviv-Yafo
+country: IL
+industries:
+  - Fintech
+  - SaaS
+market_industries:
+  primary: Financial Services
+  secondary: Software
+  segment:
+    l1: Financial Infrastructure & Developer Tools
+    l2: Lending & Credit Infrastructure
+    confidence: 0.85
+    adjacent: Financial Infrastructure & Developer Tools > Identity, KYC/AML & Compliance
+    rationale: Noble provides a modular credit-underwriting and risk decisioning platform sold as infrastructure to companies extending credit — a pure lending infrastructure play without taking credit risk. The creditworthiness assessment function creates proximity to KYC/identity.
+tags: null
+links:
+  website: https://benoble.io/
+  linkedin: https://www.linkedin.com/company/noble-team/
+  twitter: https://twitter.com/BeNobleHQ
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Tomer Biger
+    role: Founder
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/tomer-biger-194a9ba3/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/dafa446f5e533ac0a73e406dd0a028ea2466bbf5.jpg
+  - name: Moran Mishan
+    role: Founder
+    bio: |-
+      "Those who say it can't be done are usually interrupted by others doing it."
+      -James Baldwin
+      An experienced software engineer, with strong motivation and capabilities for getting the job done quickly and efficiently.
+
+      #Coding#Surfing#Kids#Family#Hacking#Beer#sea#Gym#tech
+    twitter: null
+    linkedin: https://www.linkedin.com/in/moran-mishan-9389b640/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d14cd3925cf31115ddd72e52a82fed7284b7a13c.jpg
+news:
+  - title: Noble aims to help companies extend lines of credit to customers
+    url: https://techcrunch.com/2022/09/21/noble-emerges-from-stealth-to-help-companies-extend-lines-of-credit-to-their-customers/
+    date: Sep 21, 2022
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 22975
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/b8a0b353d8305ff47c82386cea196a9a9e2bda64.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

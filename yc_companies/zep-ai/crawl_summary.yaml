@@ -1,0 +1,58 @@
+slug: zep-ai
+name: Zep AI
+website: https://www.getzep.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.getzep.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.getzep.com/product/agent-memory/
+    route: /product/agent-memory/
+    file: product/agent-memory.md
+    status: success
+    images_saved: 0
+  - url: https://www.getzep.com/platform/context-lake/
+    route: /platform/context-lake/
+    file: platform/context-lake.md
+    status: success
+    images_saved: 0
+  - url: https://www.getzep.com/platform/context-graph-engine/
+    route: /platform/context-graph-engine/
+    file: platform/context-graph-engine.md
+    status: success
+    images_saved: 0
+  - url: https://www.getzep.com/platform/graphiti/
+    route: /platform/graphiti/
+    file: platform/graphiti.md
+    status: success
+    images_saved: 0
+  - url: https://www.getzep.com/enterprise/
+    route: /enterprise/
+    file: enterprise.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.getzep.com/customers/samsung.svg
+    file: 01_samsung.svg
+  - url: https://www.getzep.com/customers/samsung.svg
+    file: 02_samsung.svg
+  - url: https://www.getzep.com/customers/agi_inc.svg
+    file: 03_agi_inc.svg
+  - url: https://www.getzep.com/customers/agi_inc.svg
+    file: 04_agi_inc.svg
+  - url: https://www.getzep.com/zep-logo-lockup-daisy-bush-rgb.svg
+    file: 05_zep-logo-lockup-daisy-bush-rgb.svg
+  - url: https://www.getzep.com/customers/quorum.svg
+    file: 06_quorum.svg
+  - url: https://www.getzep.com/customers/quorum.svg
+    file: 07_quorum.svg
+  - url: https://www.getzep.com/customers/zscaler.svg
+    file: 08_zscaler.svg

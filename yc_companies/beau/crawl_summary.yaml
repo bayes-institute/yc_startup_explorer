@@ -1,0 +1,36 @@
+slug: beau
+name: Beau
+website: https://beau.to
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://beau.to
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://beau.to/request-demo
+    status: failed
+    error: "page.goto: Timeout 22000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://beau.to/request-demo\","
+images:
+  - url: https://cdn.prod.website-files.com/682df61c983d64a279648032/682df61c983d64a27964807a_gradient-map-2.webp
+    file: 01_682df61c983d64a27964807a_gradient-ma.webp
+  - url: https://cdn.prod.website-files.com/682df61c983d64a279648032/682df61c983d64a27964807a_gradient-map-2.webp
+    file: 02_682df61c983d64a27964807a_gradient-ma.webp
+  - url: https://cdn.prod.website-files.com/682df61c983d64a279648032/682df61c983d64a27964807b_gradient-map-1.webp
+    file: 03_682df61c983d64a27964807b_gradient-ma.webp
+  - url: https://cdn.prod.website-files.com/682df61c983d64a279648032/682df61c983d64a27964807b_gradient-map-1.webp
+    file: 04_682df61c983d64a27964807b_gradient-ma.webp
+  - url: https://cdn.prod.website-files.com/682df61c983d64a279648032/682df61c983d64a27964807b_gradient-map-1.webp
+    file: 05_682df61c983d64a27964807b_gradient-ma.webp
+  - url: https://cdn.prod.website-files.com/682df61c983d64a279648032/682df61c983d64a27964807b_gradient-map-1.webp
+    file: 06_682df61c983d64a27964807b_gradient-ma.webp
+  - url: https://cdn.prod.website-files.com/682df61c983d64a279648032/682df61c983d64a27964807b_gradient-map-1.webp
+    file: 07_682df61c983d64a27964807b_gradient-ma.webp
+  - url: https://cdn.prod.website-files.com/682df61c983d64a279648032/682df61c983d64a27964807b_gradient-map-1.webp
+    file: 08_682df61c983d64a27964807b_gradient-ma.webp

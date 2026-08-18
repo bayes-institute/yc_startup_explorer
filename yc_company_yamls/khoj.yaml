@@ -1,0 +1,64 @@
+slug: khoj
+name: Khoj
+url: https://www.ycombinator.com/companies/khoj
+tagline: AI for humans
+description: Khoj is an applied artificial intelligence company. We're a tiny team of hackers doing applied research and building safe, useful ai software for humans.
+batch: S23
+batch_name: Summer 2023
+status: Active
+year_founded: 2023
+team_size: 2
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Generative AI
+  - Consumer
+  - Productivity
+  - Open Source
+  - AI Assistant
+market_industries:
+  primary: AI
+  secondary: Consumer Services
+  segment:
+    l1: Personal AI
+    l2: Assist & Discover
+    l3: Personal Assistants & Search
+    confidence: 0.73
+    adjacent: Enabling AI > Build & Orchestrate > AI App Builders & APIs
+    rationale: Khoj is an open-source, consumer- and prosumer-oriented AI assistant (tagged as Consumer, AI Assistant, Productivity) that helps individuals with research and daily tasks. Despite the vague tagline, its YC classification as Consumer and open-source positioning align with Personal AI.
+tags: null
+links:
+  website: https://khoj.dev/
+  linkedin: https://www.linkedin.com/company/khoj-ai/
+  twitter: https://twitter.com/khoj_ai
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/khoj
+  github: https://github.com/khoj-ai/
+founders:
+  - name: Debanjum Singh Solanky
+    role: Founder
+    bio: 'Previously worked on personal AIs at Cortana (aka Viva Insights) and scaled it from 0 to 20M daily active users at Microsoft. Building open-source tools & communities since a decade. '
+    twitter: https://twitter.com/debanjum
+    linkedin: https://linkedin.com/in/debanjum
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/c8c7f7ff3ce0aef83925bd08571aa6e8a9e12e7e.jpg
+  - name: Saba Imran
+    role: Founder
+    bio: Helping people get answers to their questions.
+    twitter: https://twitter.com/sabaimran_go
+    linkedin: https://linkedin.com/in/sabaimran
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/fdd1d5d87a3f56dd5aa4b711af6c072271d33ccc.jpg
+news:
+  - title: 'Show HN: Khoj - Chat Offline with your Second Brain using Llama 2 | Hacker News'
+    url: https://news.ycombinator.com/item?id=36933452
+    date: Jul 30, 2023
+launches:
+  - title: Khoj - Your superhuman companion
+    url: https://www.ycombinator.com/launches/JG4-khoj-your-superhuman-companion
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 28978
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/34c0b5b2907cbf1aeb1fbc4283f0011a8b58c86b.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

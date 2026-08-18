@@ -1,0 +1,15 @@
+slug: saudara-ai
+name: Saudara AI
+website: https://saudara.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 0
+pages_failed: 1
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://saudara.ai
+    status: failed
+    error: 'page.evaluate: Execution context was destroyed, most likely because of a navigation'
+images: []

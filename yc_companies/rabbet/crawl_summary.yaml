@@ -1,0 +1,59 @@
+slug: rabbet
+name: Rabbet
+website: http://rabbet.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://rabbet.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://rabbet.com/developers/product-overview
+    route: /developers/product-overview
+    file: developers/product-overview.md
+    status: success
+    images_saved: 0
+  - url: https://rabbet.com/lenders/product-overview
+    route: /lenders/product-overview
+    file: lenders/product-overview.md
+    status: success
+    images_saved: 0
+  - url: https://rabbet.com/features/construction-document-management-software
+    route: /features/construction-document-management-software
+    file: features/construction-document-management-software.md
+    status: success
+    images_saved: 0
+  - url: https://rabbet.com/features/construction-draw-packaging-software
+    route: /features/construction-draw-packaging-software
+    file: features/construction-draw-packaging-software.md
+    status: success
+    images_saved: 0
+  - url: https://rabbet.com/features/team-collaboration
+    route: /features/team-collaboration
+    file: features/team-collaboration.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://cdn.prod.website-files.com/679b71850706204b0b01c1bb/6a19d2183afd7d09b5f3a3c2_Customer%20Connect%202026%20Thumbnail.png
+    file: 01_6a19d2183afd7d09b5f3a3c2_Customer_20.png
+  - url: https://cdn.prod.website-files.com/679b71850706204b0b01c1bb/69ef7e2db7afc8eb07c6dcc3_Thumbnail%20-%20Blog.png
+    file: 02_69ef7e2db7afc8eb07c6dcc3_Thumbnail_2.png
+  - url: https://cdn.prod.website-files.com/679b71850706204b0b01c1bb/69382fb95daa19d7898fd7d2_Blog%20thumbnail.png
+    file: 03_69382fb95daa19d7898fd7d2_Blog_20thum.png
+  - url: https://cdn.prod.website-files.com/679b71850706204b0b01c1bb/69653edfb53bd3a45328e975_2149445127.svg
+    file: 04_69653edfb53bd3a45328e975_2149445127.svg
+  - url: https://cdn.prod.website-files.com/679b71850706204b0b01c1bb/69653eac7010cf3f0e8a67fa_1192.svg
+    file: 05_69653eac7010cf3f0e8a67fa_1192.svg
+  - url: https://cdn.prod.website-files.com/679b71850706204b0b01c1bb/69653e920bdc902a6346c018_25397.svg
+    file: 06_69653e920bdc902a6346c018_25397.svg
+  - url: https://cdn.prod.website-files.com/679b71850706204b0b01c1bb/69653ef3b094e27b09415bab_45610.svg
+    file: 07_69653ef3b094e27b09415bab_45610.svg
+  - url: https://cdn.prod.website-files.com/679a24d3cdfe55aba47fdde7/679a7ccadc650ae62ff89fd4_Logo%20White.svg
+    file: 08_679a7ccadc650ae62ff89fd4_Logo_20Whit.svg

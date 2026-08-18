@@ -1,0 +1,57 @@
+slug: infinite
+name: Infinite
+website: https://infinite.dev
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 7
+skipped: null
+error: null
+pages:
+  - url: https://infinite.dev
+    route: /
+    file: index.md
+    status: success
+    images_saved: 3
+  - url: https://infinite.dev/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 1
+  - url: https://infinite.dev/book-a-demo
+    route: /book-a-demo
+    file: book-a-demo.md
+    status: success
+    images_saved: 1
+  - url: https://infinite.dev/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 1
+  - url: https://docs.infinite.dev/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 1
+  - url: https://status.infinite.dev/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://framerusercontent.com/assets/k5uy1PuhyefXtx8a98JHX7OsOk.svg
+    file: 01_k5uy1PuhyefXtx8a98JHX7OsOk.svg
+  - url: https://framerusercontent.com/assets/k5uy1PuhyefXtx8a98JHX7OsOk.svg
+    file: 02_k5uy1PuhyefXtx8a98JHX7OsOk.svg
+  - url: https://framerusercontent.com/assets/k5uy1PuhyefXtx8a98JHX7OsOk.svg
+    file: 03_k5uy1PuhyefXtx8a98JHX7OsOk.svg
+  - url: https://framerusercontent.com/assets/k5uy1PuhyefXtx8a98JHX7OsOk.svg
+    file: 04_k5uy1PuhyefXtx8a98JHX7OsOk.svg
+  - url: https://framerusercontent.com/assets/k5uy1PuhyefXtx8a98JHX7OsOk.svg
+    file: 05_k5uy1PuhyefXtx8a98JHX7OsOk.svg
+  - url: https://framerusercontent.com/assets/k5uy1PuhyefXtx8a98JHX7OsOk.svg
+    file: 06_k5uy1PuhyefXtx8a98JHX7OsOk.svg
+  - url: >-
+      https://mintcdn.com/infinite/I_Oqp02AoGla4W3c/public/logo/no-bg.svg?fit=max&auto=format&n=I_Oqp02AoGla4W3c&q=85&s=5867fce0eaa105ec71924867cd05e61c
+    file: 07_no-bg.svg

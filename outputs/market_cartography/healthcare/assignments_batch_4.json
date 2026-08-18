@@ -1,0 +1,722 @@
+[
+  {
+    "slug": "reliance-health",
+    "l1": "Health Insurance & Benefits",
+    "l2": "Health Insurance Products & Plan Design",
+    "l3": "Emerging Market & International Health Insurance",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Affordable healthcare insurance and telemedicine for emerging markets"
+  },
+  {
+    "slug": "reprosent",
+    "l1": "Health IT & Operations",
+    "l2": "Patient Engagement & Care Coordination",
+    "l3": "Patient Messaging, Engagement & Navigation",
+    "confidence": 0.75,
+    "adjacent": "Care Delivery > Specialty Telehealth > Mental & Behavioral Health",
+    "rationale": "Patient-driven system that activates patient data and triage"
+  },
+  {
+    "slug": "reschedule-med",
+    "l1": "Health IT & Operations",
+    "l2": "Workforce Management, Scheduling & Staffing",
+    "l3": "Clinical Workforce Scheduling & Optimization",
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "Residency program scheduling and logistics management"
+  },
+  {
+    "slug": "reshape-biotech",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "Drug Discovery Platforms & Tools",
+    "l3": "Lab Automation & Biomanufacturing",
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "Lab robots for microbiological tasks automation"
+  },
+  {
+    "slug": "rev-genomics",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "Drug Discovery Platforms & Tools",
+    "l3": "Proteomics, Synthetic Biology & Platform Reagents",
+    "confidence": 0.7,
+    "adjacent": null,
+    "rationale": "Plant biotechnology for crop improvement (tangential to healthcare focus)"
+  },
+  {
+    "slug": "revercare",
+    "l1": "Care Delivery & Telehealth",
+    "l2": "Home Care, Senior & Post-Acute Services",
+    "l3": "Senior Care & Aging Services",
+    "confidence": 0.75,
+    "adjacent": "Health Insurance & Benefits > Benefits Administration",
+    "rationale": "Care concierge for elderly population"
+  },
+  {
+    "slug": "reviving-mind",
+    "l1": "Care Delivery & Telehealth",
+    "l2": "Home Care, Senior & Post-Acute Services",
+    "l3": "Senior Care & Aging Services",
+    "confidence": 0.75,
+    "adjacent": "Care Delivery > Specialty Telehealth > Mental & Behavioral Health",
+    "rationale": "Addressing loneliness and isolation for seniors with chronic illness"
+  },
+  {
+    "slug": "ribbon-health",
+    "l1": "Health IT & Operations",
+    "l2": "Healthcare Data Infrastructure & APIs",
+    "l3": "Interoperability, Medical Records & Data Exchange",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Healthcare data API for provider directories and referral management"
+  },
+  {
+    "slug": "ridealong",
+    "l1": "Health IT & Operations",
+    "l2": "Patient Engagement & Care Coordination",
+    "l3": "Patient Messaging, Engagement & Navigation",
+    "confidence": 0.7,
+    "adjacent": null,
+    "rationale": "De-escalation info and service referral for mental health crisis"
+  },
+  {
+    "slug": "rigetti-computing",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "Drug Discovery Platforms & Tools",
+    "l3": "Computational Drug Discovery & AI Platforms",
+    "confidence": 0.6,
+    "adjacent": null,
+    "rationale": "Quantum computing platform (indirect healthcare application)"
+  },
+  {
+    "slug": "rigplenish",
+    "l1": "Health IT & Operations",
+    "l2": "Hospital Operations & Administrative Software",
+    "l3": "Hospital Logistics & Asset Management",
+    "confidence": 0.65,
+    "adjacent": null,
+    "rationale": "Ambulance paperwork and communication post-run"
+  },
+  {
+    "slug": "rinse",
+    "l1": "Care Delivery & Telehealth",
+    "l2": "Primary, Urgent & Multispecialty Care",
+    "l3": "Virtual & In-Person Primary Care",
+    "confidence": 0.75,
+    "adjacent": "Diagnostics & Medical Devices > In Vitro Diagnostics",
+    "rationale": "Primary care for dental (niche specialty)"
+  },
+  {
+    "slug": "rosebud-biosciences",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "Drug Discovery Platforms & Tools",
+    "l3": "Lab Automation & Biomanufacturing",
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "Organoid screening platform for drug discovery"
+  },
+  {
+    "slug": "ruma-care",
+    "l1": "Pharmaceutical Services & Drug Access",
+    "l2": "Medication Access, Adherence & Affordability",
+    "l3": "Prior Authorization & Reimbursement Navigation",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Prior auth and copay assistance for infusion clinics"
+  },
+  {
+    "slug": "ruta-health",
+    "l1": "Care Delivery & Telehealth",
+    "l2": "Specialty Telehealth & Virtual Clinics",
+    "l3": "Mental & Behavioral Health Care Delivery",
+    "confidence": 0.65,
+    "adjacent": null,
+    "rationale": "Async personalized health education from licensed doctors"
+  },
+  {
+    "slug": "ruth-health",
+    "l1": "Care Delivery & Telehealth",
+    "l2": "Specialty Telehealth & Virtual Clinics",
+    "l3": "Women's, Reproductive & Sexual Health",
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "Postpartum recovery training via telehealth for pelvic floor health"
+  },
+  {
+    "slug": "sage-care",
+    "l1": "Care Delivery & Telehealth",
+    "l2": "Home Care, Senior & Post-Acute Services",
+    "l3": "Home Health & In-Home Care Delivery",
+    "confidence": 0.7,
+    "adjacent": null,
+    "rationale": "Home care services for elderly"
+  },
+  {
+    "slug": "samos-insurance",
+    "l1": "Health Insurance & Benefits",
+    "l2": "Health Insurance Products & Plan Design",
+    "l3": "Employer & SMB Health Insurance",
+    "confidence": 0.65,
+    "adjacent": null,
+    "rationale": "Accidental death insurance for surgery patients"
+  },
+  {
+    "slug": "sample",
+    "l1": "Health IT & Operations",
+    "l2": "Clinical Systems: EHR, Practice Management & Documentation",
+    "l3": "EHR & Practice Management Platforms",
+    "confidence": 0.7,
+    "adjacent": null,
+    "rationale": "Clinical operations copilots for healthcare systems"
+  },
+  {
+    "slug": "sanitation-and-health-rights-in-india-shri",
+    "l1": "Consumer Health & Wellness",
+    "l2": "At-Home Testing & Self-Monitoring",
+    "l3": "General Wellness & Environmental Testing",
+    "confidence": 0.5,
+    "adjacent": "Health Insurance & Benefits",
+    "rationale": "Toilet/sanitation innovation (borderline healthcare)"
+  },
+  {
+    "slug": "sanvivo",
+    "l1": "Pharmaceutical Services & Drug Access",
+    "l2": "Digital Pharmacy & Prescription Fulfillment",
+    "l3": "Consumer Digital Pharmacies",
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "Online pharmacy platform for Europe"
+  },
+  {
+    "slug": "savein",
+    "l1": "Health Insurance & Benefits",
+    "l2": "Benefits Administration & Health Plan Navigation",
+    "l3": "Health Plan Navigation & Enrollment",
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "Healthcare affordability and financing for India"
+  },
+  {
+    "slug": "sayana",
+    "l1": "Consumer Health & Wellness",
+    "l2": "Mental & Behavioral Wellness Apps",
+    "l3": "Addiction & Behavioral Change Apps",
+    "confidence": 0.7,
+    "adjacent": "Care Delivery > Specialty Telehealth > Mental & Behavioral Health",
+    "rationale": "Mental wellness app with emotion tracking"
+  },
+  {
+    "slug": "scanwell-health",
+    "l1": "Diagnostics & Medical Devices",
+    "l2": "Wearables, Sensors & Remote Monitoring Hardware",
+    "l3": "At-Home Diagnostic Devices & Test Kits",
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "Smartphone-based at-home diagnostic testing"
+  },
+  {
+    "slug": "scheduling-wizard",
+    "l1": "Health IT & Operations",
+    "l2": "Workforce Management, Scheduling & Staffing",
+    "l3": "Clinical Workforce Scheduling & Optimization",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "AI-driven physician scheduling and hospital operations"
+  },
+  {
+    "slug": "science-exchange",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "Life Sciences Services & CRO",
+    "l3": "Clinical Trials Operations & Data",
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "R&D outsourcing marketplace for life sciences"
+  },
+  {
+    "slug": "scout-2",
+    "l1": "Diagnostics & Medical Devices",
+    "l2": "Wearables, Sensors & Remote Monitoring Hardware",
+    "l3": "At-Home Diagnostic Devices & Test Kits",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "At-home health testing platform with low cost"
+  },
+  {
+    "slug": "selera-medical",
+    "l1": "Diagnostics & Medical Devices",
+    "l2": "Medical Devices: Interventional, Implantable & Surgical",
+    "l3": "Cardiovascular & Neurological Devices",
+    "confidence": 0.7,
+    "adjacent": null,
+    "rationale": "Device-based fluid management for heart failure"
+  },
+  {
+    "slug": "selia",
+    "l1": "Care Delivery & Telehealth",
+    "l2": "Specialty Telehealth & Virtual Clinics",
+    "l3": "Mental & Behavioral Health Care Delivery",
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "Online therapy platform for Spanish-speaking market"
+  },
+  {
+    "slug": "sensible-biotechnologies",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "RNA & Nucleic Acid Technologies",
+    "l3": "mRNA Therapeutics & Manufacturing",
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "mRNA manufacturing improvement for stability"
+  },
+  {
+    "slug": "sequence-bio",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "Therapeutics Pipeline",
+    "l3": "Oncology & Immuno-Oncology",
+    "confidence": 0.7,
+    "adjacent": null,
+    "rationale": "Drug discovery using Newfoundland genetic founder effect"
+  },
+  {
+    "slug": "serinus-biosciences",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "Therapeutics Pipeline",
+    "l3": "Oncology & Immuno-Oncology",
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "AI platform for cancer combination therapy design"
+  },
+  {
+    "slug": "serna-bio",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "RNA & Nucleic Acid Technologies",
+    "l3": "Small Molecule RNA Modulators & Gene Silencing",
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "Small molecules for RNA modulation"
+  },
+  {
+    "slug": "sfa-therapeutics-inc",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "Therapeutics Pipeline",
+    "l3": "Immunology, Autoimmune & Inflammation",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Oral drugs regulating immune system for autoimmune"
+  },
+  {
+    "slug": "shasqi",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "Therapeutics Pipeline",
+    "l3": "Oncology & Immuno-Oncology",
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "Cancer therapeutics using click chemistry activation"
+  },
+  {
+    "slug": "shield-bio",
+    "l1": "Diagnostics & Medical Devices",
+    "l2": "In Vitro Diagnostics & Genetic Testing",
+    "l3": "Infectious Disease, Microbiome & POC Diagnostics",
+    "confidence": 0.7,
+    "adjacent": null,
+    "rationale": "Nanopore sequencing for rapid disease diagnosis"
+  },
+  {
+    "slug": "shimmer",
+    "l1": "Care Delivery & Telehealth",
+    "l2": "Pediatric & Specialized Population Care",
+    "l3": "Pediatric Mental Health & Behavioral Care",
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "ADHD coaching app for executive function"
+  },
+  {
+    "slug": "sigma-genetics",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "Genomics, Gene Therapy & Cell Engineering",
+    "l3": "Gene Therapy & Delivery Vectors",
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "Magnetic field DNA/RNA delivery platform"
+  },
+  {
+    "slug": "signatur-biosciences",
+    "l1": "Diagnostics & Medical Devices",
+    "l2": "In Vitro Diagnostics & Genetic Testing",
+    "l3": "Liquid Biopsy & Cancer Diagnostics",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Breast cancer prognosis tests for hospital labs"
+  },
+  {
+    "slug": "simple-strips",
+    "l1": "Diagnostics & Medical Devices",
+    "l2": "Wearables, Sensors & Remote Monitoring Hardware",
+    "l3": "At-Home Diagnostic Devices & Test Kits",
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "Smartphone-based blood glucose testing"
+  },
+  {
+    "slug": "simplyinsured",
+    "l1": "Health Insurance & Benefits",
+    "l2": "Health Insurance Products & Plan Design",
+    "l3": "Employer & SMB Health Insurance",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "100% online health insurance for small businesses"
+  },
+  {
+    "slug": "sirka",
+    "l1": "Consumer Health & Wellness",
+    "l2": "Fitness, Nutrition & Longevity",
+    "l3": "Nutrition, Weight & Chronic Lifestyle Management",
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "Nutrition coaching for chronic disease management"
+  },
+  {
+    "slug": "sirum",
+    "l1": "Pharmaceutical Services & Drug Access",
+    "l2": "Medication Access, Adherence & Affordability",
+    "l3": "Drug Donation & Access Programs",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Prescription drug donation platform for access"
+  },
+  {
+    "slug": "sixfold-bioscience",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "RNA & Nucleic Acid Technologies",
+    "l3": "mRNA Therapeutics & Manufacturing",
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "Drug delivery systems for RNA therapeutics"
+  },
+  {
+    "slug": "sleep-reset",
+    "l1": "Care Delivery & Telehealth",
+    "l2": "Specialty Telehealth & Virtual Clinics",
+    "l3": "Chronic Disease & Specialty Condition Clinics",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Digital sleep clinic for all sleep conditions"
+  },
+  {
+    "slug": "slingshot",
+    "l1": "Health Insurance & Benefits",
+    "l2": "Value-Based Care, Analytics & Cost Containment",
+    "l3": "Medical Cost Containment & Claims Auditing",
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "AI for medical record analysis and claim auditing"
+  },
+  {
+    "slug": "spire-health",
+    "l1": "Diagnostics & Medical Devices",
+    "l2": "Wearables, Sensors & Remote Monitoring Hardware",
+    "l3": "Continuous Physiological Monitoring",
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "Respiratory monitoring sensors for chronic disease"
+  },
+  {
+    "slug": "spot-health",
+    "l1": "Diagnostics & Medical Devices",
+    "l2": "Wearables, Sensors & Remote Monitoring Hardware",
+    "l3": "At-Home Diagnostic Devices & Test Kits",
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "At-home diagnostics as service platform"
+  },
+  {
+    "slug": "springwit",
+    "l1": "Care Delivery & Telehealth",
+    "l2": "Specialty Telehealth & Virtual Clinics",
+    "l3": "Mental & Behavioral Health Care Delivery",
+    "confidence": 0.65,
+    "adjacent": null,
+    "rationale": "Brain health and awareness platform"
+  },
+  {
+    "slug": "stepful",
+    "l1": "Health IT & Operations",
+    "l2": "Workforce Management, Scheduling & Staffing",
+    "l3": "Healthcare Workforce Training & Education",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Training for healthcare jobs"
+  },
+  {
+    "slug": "stitch-health",
+    "l1": "Health IT & Operations",
+    "l2": "Patient Engagement & Care Coordination",
+    "l3": "Patient Messaging, Engagement & Navigation",
+    "confidence": 0.7,
+    "adjacent": null,
+    "rationale": "Care coordination and collaboration tools"
+  },
+  {
+    "slug": "stoic",
+    "l1": "Consumer Health & Wellness",
+    "l2": "Mental & Behavioral Wellness Apps",
+    "l3": "Meditation, Mindfulness & Sleep Apps",
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "Mental health app for understanding mood drivers"
+  },
+  {
+    "slug": "sunflower",
+    "l1": "Care Delivery & Telehealth",
+    "l2": "Specialty Telehealth & Virtual Clinics",
+    "l3": "Mental & Behavioral Health Care Delivery",
+    "confidence": 0.8,
+    "adjacent": "Consumer Health & Wellness > Mental & Behavioral Wellness Apps",
+    "rationale": "AI-driven addiction recovery app with telemedicine"
+  },
+  {
+    "slug": "synapticure",
+    "l1": "Care Delivery & Telehealth",
+    "l2": "Specialty Telehealth & Virtual Clinics",
+    "l3": "Chronic Disease & Specialty Condition Clinics",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Virtual clinic for neurodegenerative diseases"
+  },
+  {
+    "slug": "synsorybio",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "Therapeutics Pipeline",
+    "l3": "Oncology & Immuno-Oncology",
+    "confidence": 0.7,
+    "adjacent": null,
+    "rationale": "Conditional protein therapeutics for cancer/autoimmune"
+  },
+  {
+    "slug": "syrona-health",
+    "l1": "Health Insurance & Benefits",
+    "l2": "Benefits Administration & Health Plan Navigation",
+    "l3": "Specialty Benefits Platforms",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Employee benefit for reproductive and hormone health"
+  },
+  {
+    "slug": "taiga",
+    "l1": "Health IT & Operations",
+    "l2": "Revenue Cycle Management & Billing",
+    "l3": "Medical Coding & Claims Automation",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Autonomous medical billing with AI"
+  },
+  {
+    "slug": "talus-bio",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "Drug Discovery Platforms & Tools",
+    "l3": "Computational Drug Discovery & AI Platforms",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "AI platform for discovering drugs on DNA regulome"
+  },
+  {
+    "slug": "tambua-health",
+    "l1": "Diagnostics & Medical Devices",
+    "l2": "In Vitro Diagnostics & Genetic Testing",
+    "l3": "Infectious Disease, Microbiome & POC Diagnostics",
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "Bloodless blood diagnostic app"
+  },
+  {
+    "slug": "tarebio",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "Therapeutics Pipeline",
+    "l3": "Oncology & Immuno-Oncology",
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "Personalized cancer vaccine platform"
+  },
+  {
+    "slug": "taxa-biotechnologies",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "Drug Discovery Platforms & Tools",
+    "l3": "Proteomics, Synthetic Biology & Platform Reagents",
+    "confidence": 0.7,
+    "adjacent": null,
+    "rationale": "Plant genetic engineering platform (ag biotech)"
+  },
+  {
+    "slug": "teevox",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": null,
+    "l3": null,
+    "confidence": 0.2,
+    "adjacent": null,
+    "rationale": "Remote control app (NOT healthcare)"
+  },
+  {
+    "slug": "tennr",
+    "l1": "Health IT & Operations",
+    "l2": "Clinical Systems: EHR, Practice Management & Documentation",
+    "l3": "Clinical Communication & Workflow Tools",
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "Provider-to-provider referral workflow automation"
+  },
+  {
+    "slug": "terapify",
+    "l1": "Care Delivery & Telehealth",
+    "l2": "Specialty Telehealth & Virtual Clinics",
+    "l3": "Mental & Behavioral Health Care Delivery",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Online therapy platform for Spanish-speaking market"
+  },
+  {
+    "slug": "terra-api",
+    "l1": "Health IT & Operations",
+    "l2": "Healthcare Data Infrastructure & APIs",
+    "l3": "Interoperability, Medical Records & Data Exchange",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "API for health data access from wearables and apps"
+  },
+  {
+    "slug": "the-synthesis-company",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "Life Sciences Services & CRO",
+    "l3": "Regulatory Affairs & Clinical Documentation",
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "Scientific evidence synthesis for pharma companies"
+  },
+  {
+    "slug": "therify",
+    "l1": "Care Delivery & Telehealth",
+    "l2": "Specialty Telehealth & Virtual Clinics",
+    "l3": "Mental & Behavioral Health Care Delivery",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Culturally responsive mental health benefit"
+  },
+  {
+    "slug": "tingles",
+    "l1": "Consumer Health & Wellness",
+    "l2": "Mental & Behavioral Wellness Apps",
+    "l3": "Meditation, Mindfulness & Sleep Apps",
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "ASMR video platform for relaxation and sleep"
+  },
+  {
+    "slug": "torpedo-therapeutics",
+    "l1": "Diagnostics & Medical Devices",
+    "l2": "Medical Devices: Interventional, Implantable & Surgical",
+    "l3": "Cardiovascular & Neurological Devices",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Implantable neuromodulation devices for DBS"
+  },
+  {
+    "slug": "tradewind-bioscience",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "Therapeutics Pipeline",
+    "l3": "Oncology & Immuno-Oncology",
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "Multi-faceted attack antibody for ovarian cancer"
+  },
+  {
+    "slug": "transcriptic",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "Drug Discovery Platforms & Tools",
+    "l3": "Lab Automation & Biomanufacturing",
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "Cloud robotics lab for life science research"
+  },
+  {
+    "slug": "trestle-biotherapeutics",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "Genomics, Gene Therapy & Cell Engineering",
+    "l3": "Cell Therapy & Cellular Reprogramming",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Bioengineered tissue for kidney failure"
+  },
+  {
+    "slug": "trexo-robotics",
+    "l1": "Diagnostics & Medical Devices",
+    "l2": "Medical Devices: Interventional, Implantable & Surgical",
+    "l3": "Urology, Orthopedics & Specialty Devices",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Exoskeletons for mobility assistance"
+  },
+  {
+    "slug": "truepill",
+    "l1": "Pharmaceutical Services & Drug Access",
+    "l2": "Digital Pharmacy & Prescription Fulfillment",
+    "l3": "Pharmacy-as-a-Service & B2B Fulfillment",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "API-connected healthcare infrastructure for prescribing"
+  },
+  {
+    "slug": "tuli-health",
+    "l1": "Diagnostics & Medical Devices",
+    "l2": "In Vitro Diagnostics & Genetic Testing",
+    "l3": "Infectious Disease, Microbiome & POC Diagnostics",
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "Diagnostic testing network in UK pharmacies"
+  },
+  {
+    "slug": "tuva-health",
+    "l1": "Health IT & Operations",
+    "l2": "Healthcare Data Infrastructure & APIs",
+    "l3": "Healthcare Data Cleaning, Analytics & Provider Data",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Data transformation and quality tools for healthcare"
+  },
+  {
+    "slug": "tybr-health",
+    "l1": "Diagnostics & Medical Devices",
+    "l2": "Medical Devices: Interventional, Implantable & Surgical",
+    "l3": "Surgical Tools, Endoscopy & Tissue Repair",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Hydrogel to prevent post-surgical scarring"
+  },
+  {
+    "slug": "uncommon-therapeutics",
+    "l1": "Life Sciences & Biotechnology",
+    "l2": "Therapeutics Pipeline",
+    "l3": "Neurology, Rare Disease & Metabolic Disorders",
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Disease-focused biotech for rare genetic disease"
+  },
+  {
+    "slug": "unima",
+    "l1": "Diagnostics & Medical Devices",
+    "l2": "In Vitro Diagnostics & Genetic Testing",
+    "l3": "Infectious Disease, Microbiome & POC Diagnostics",
+    "confidence": 0.8,
+    "adjacent": null,
+    "rationale": "Fast low-cost disease diagnostics with surveillance"
+  },
+  {
+    "slug": "untether-labs",
+    "l1": "Health IT & Operations",
+    "l2": "Workforce Management, Scheduling & Staffing",
+    "l3": "Clinical Workforce Scheduling & Optimization",
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "Scheduling software for digital health clinics"
+  }
+]

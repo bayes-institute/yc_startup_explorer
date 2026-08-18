@@ -1,0 +1,59 @@
+slug: subsets
+name: Subsets
+website: https://www.subsets.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.subsets.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.subsets.com/customer-stories
+    route: /customer-stories
+    file: customer-stories.md
+    status: success
+    images_saved: 0
+  - url: https://www.subsets.com/customer-stories/how-matas-increased-retention-by-29-with-subsets
+    route: /customer-stories/how-matas-increased-retention-by-29-with-subsets
+    file: customer-stories/how-matas-increased-retention-by-29-with-subsets.md
+    status: success
+    images_saved: 0
+  - url: https://www.subsets.com/customer-stories/how-dailymail-boosted-30-day-engagement-by-14-percent-with-subsets
+    route: /customer-stories/how-dailymail-boosted-30-day-engagement-by-14-percent-with-subsets
+    file: customer-stories/how-dailymail-boosted-30-day-engagement-by-14-percent-with-subsets.md
+    status: success
+    images_saved: 0
+  - url: https://www.subsets.com/customer-stories/how-dailymail-increased-clv-by-32-with-subsets
+    route: /customer-stories/how-dailymail-increased-clv-by-32-with-subsets
+    file: customer-stories/how-dailymail-increased-clv-by-32-with-subsets.md
+    status: success
+    images_saved: 0
+  - url: https://www.subsets.com/integrations
+    route: /integrations
+    file: integrations.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/64b30317605b77f6259aa80f/68fb8e2d4422229a15ee4d5f_Content%20Container%20(3).png
+    file: 01_68fb8e2d4422229a15ee4d5f_Content_20C.png
+  - url: https://cdn.prod.website-files.com/64b30317605b77f6259aa80f/67ef0af86ba2f64b02879d88_Group%20228%20(1).png
+    file: 02_67ef0af86ba2f64b02879d88_Group_20228.png
+  - url: https://cdn.prod.website-files.com/64b30317605b77f6259aa80f/676efce7058ff5f9a4e15e47_Discover.svg
+    file: 03_676efce7058ff5f9a4e15e47_Discover.svg
+  - url: https://cdn.prod.website-files.com/64b30317605b77f6259aa80f/67eecaa1762419a2fa8db260_Workflow%20illustration.png
+    file: 04_67eecaa1762419a2fa8db260_Workflow_20.png
+  - url: >-
+      https://cdn.prod.website-files.com/64b30317605b77f6259aa80f/679065c6c7855ce9877d674f_Experiment%20across%20your%20tools%20and%20channels.png
+    file: 05_679065c6c7855ce9877d674f_Experiment_.png
+  - url: https://cdn.prod.website-files.com/64b30317605b77f6259aa80f/68cd255623caa0a031a3b84c_Logo%20Container-4.png
+    file: 06_68cd255623caa0a031a3b84c_Logo_20Cont.png
+  - url: https://cdn.prod.website-files.com/64b30317605b77f6259aa80f/68cd255690ffef49a7183671_Logo%20Container-6.png
+    file: 07_68cd255690ffef49a7183671_Logo_20Cont.png
+  - url: https://cdn.prod.website-files.com/64b30317605b77f6259aa80f/68c0154b0b7aec4ebc5cfeda_Logo%20Container.png
+    file: 08_68c0154b0b7aec4ebc5cfeda_Logo_20Cont.png

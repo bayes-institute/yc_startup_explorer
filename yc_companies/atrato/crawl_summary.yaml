@@ -1,0 +1,66 @@
+slug: atrato
+name: Atrato
+website: https://www.atratopago.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.atratopago.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.atratopago.com/clientes
+    route: /clientes
+    file: clientes.md
+    status: success
+    images_saved: 0
+  - url: https://www.atratopago.com/comercios
+    route: /comercios
+    file: comercios.md
+    status: success
+    images_saved: 0
+  - url: https://www.atratopago.com/industria-muebles
+    route: /industria-muebles
+    file: industria-muebles.md
+    status: success
+    images_saved: 0
+  - url: https://www.atratopago.com/industria-salud
+    route: /industria-salud
+    file: industria-salud.md
+    status: success
+    images_saved: 0
+  - url: https://www.atratopago.com/industria-movilidad
+    route: /industria-movilidad
+    file: industria-movilidad.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://cdn.prod.website-files.com/67362aed9f87cf893a476ebc/6914c112b72ae46f70a7f23e_Atrato_landing_banner_2%20(1).webp
+    file: 01_6914c112b72ae46f70a7f23e_Atrato_land.webp
+  - url: >-
+      https://cdn.prod.website-files.com/67362aed9f87cf893a476ebc/6914c112b72ae46f70a7f23e_Atrato_landing_banner_2%20(1).webp
+    file: 02_6914c112b72ae46f70a7f23e_Atrato_land.webp
+  - url: >-
+      https://cdn.prod.website-files.com/67362aed9f87cf893a476ebc/69bd892a0d8db4183f5af957_190326_Atrato_landing_banner_3c%20(1).webp
+    file: 03_69bd892a0d8db4183f5af957_190326_Atra.webp
+  - url: >-
+      https://cdn.prod.website-files.com/67362aed9f87cf893a476ebc/6914bf836573b57af0cd84e4_Atrato_landing_banner_CTA_3.2MB%20(1).gif
+    file: 04_6914bf836573b57af0cd84e4_Atrato_land.gif
+  - url: >-
+      https://cdn.prod.website-files.com/67362aed9f87cf893a476ebc/6914bf3a7a75a1664892ed18_Atrato_landing_banner_clientes.jpg
+    file: 05_6914bf3a7a75a1664892ed18_Atrato_land.jpg
+  - url: >-
+      https://cdn.prod.website-files.com/67362aed9f87cf893a476ebc/6914c1c4d553bb4c87929157_Atrato_landing_banner_comercios%20(1).webp
+    file: 06_6914c1c4d553bb4c87929157_Atrato_land.webp
+  - url: >-
+      https://cdn.prod.website-files.com/67362aed9f87cf893a476ebc/693c425c7298e9c97182ddb4_Atrato_KitFinanciero2026_banner_a.webp
+    file: 07_693c425c7298e9c97182ddb4_Atrato_KitF.webp
+  - url: >-
+      https://cdn.prod.website-files.com/67362aed9f87cf893a476ebc/6914c0b908a3893b88ac88ea_Atrato_landing_banner_3%20(1)%20(1).webp
+    file: 08_6914c0b908a3893b88ac88ea_Atrato_land.webp

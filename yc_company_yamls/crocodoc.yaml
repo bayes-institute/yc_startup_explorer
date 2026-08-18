@@ -1,0 +1,69 @@
+slug: crocodoc
+name: Crocodoc
+url: https://www.ycombinator.com/companies/crocodoc
+tagline: Embed PDFs, PowerPoints, and other documents into web and mobile apps
+description: "Crocodoc developed the world's most advanced web-based document viewing and collaboration technology for Microsoft Office and PDF files, built on open standards such as HTML5 and CSS3.\r\n\r\nWhether viewing a document, adding comments to a presentation, highlighting an e-textbook, or filling out a form, we make it easy for companies to create amazing experiences for their users with technology that is secure, scalable, and trusted by top brands in the consumer and enterprise space.\r\n\r\nEvery month users upload millions of documents to Crocodoc, whose customers include top brands such as Dropbox, Yammer, LinkedIn, SAP, and Edmodo.\r\n\r\nCrocodoc was founded in 2007 and is funded by Y Combinator, SV Angel, 500 Startups, and top angel investors including Joshua Schachter, Paul Buchheit, Steve Chen, and Shan Sinha."
+batch: W10
+batch_name: Winter 2010
+status: Acquired
+year_founded: 2007
+team_size: null
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Documents
+  - SaaS
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: APIs, Integration & Communication Infrastructure
+    confidence: 0.72
+    adjacent: Business Operations & Productivity Software > Legal, Compliance & Document Automation
+    rationale: Crocodoc provides document viewing and collaboration technology as an embeddable API for web and mobile apps (HTML5 viewer for PDFs, Office files). As a developer-facing document rendering API, it fits the APIs and integration infrastructure category.
+tags: null
+links:
+  website: https://crocodoc.com
+  linkedin: http://www.linkedin.com/company/crocodoc
+  twitter: https://twitter.com/crocodoc
+  facebook: http://www.facebook.com/crocodocapp
+  crunchbase: https://www.crunchbase.com/organization/crocodoc
+  github: null
+founders:
+  - name: Ryan Damico
+    role: Founder/CEO
+    bio: Co-founder & CEO of Crocodoc (W10, acquired). Senior product leader @ Box, Wayfair, Meta, and Stripe. Currently taking on part-time and fractional product work while incubating ideas for my next startup.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/ryandamico
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9aeb6a208caaa618b273731a4e10d40e99425428.jpg
+  - name: Peter Lai
+    role: Founder
+    bio: |
+      - MIT '08 (EECS & Cognitive Science)
+      - Crocodoc (W10)
+      - Emburse (W16)
+    twitter: https://twitter.com/peterjlai
+    linkedin: https://www.linkedin.com/in/peterjlai
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/9492ee49e2566f5e2721054164c4c82d5b3a9174.jpg
+  - name: Matt Long
+    role: Founder
+    bio: My career has been very YC-centric. At Crocodoc (W10), I focused on building our infrastructure and designing/maintaining the document conversion API; what would today be described as 50% backend engineer and 50% devops. Crocodoc was acquired by Box in May 2013 where I stayed working on mostly the same stuff for about 2 years. After that, I was Tech Lead of their infrastructure engineering team at PlanGrid (W12) for a while. Now I'm on the software team at YC itself which has been an great fun!!
+    twitter: https://twitter.com/mateolargo
+    linkedin: https://www.linkedin.com/in/mateolargo/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/19b59296fc02422e5ea272fe61184933d57782de.jpg
+  - name: Bennett Rogers
+    role: Founder
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/bennett-rogers-2774b3b/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/6b18d18ae3cd269ad880fc24d85a6b50b57dac92.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 215
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/934b28e2d4367fc33767785a5a2414ea7c0783b5.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

@@ -1,0 +1,58 @@
+slug: argument-computer-corporation
+name: Argument Computer Corporation
+website: https://argument.xyz
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://argument.xyz
+    route: /
+    file: index.md
+    status: success
+    images_saved: 3
+  - url: https://argument.xyz/mission
+    route: /mission
+    file: mission.md
+    status: success
+    images_saved: 0
+  - url: https://argument.xyz/team
+    route: /team
+    file: team.md
+    status: success
+    images_saved: 0
+  - url: https://argument.xyz/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 5
+  - url: https://argument.xyz/blog/riscv-good-bad/
+    route: /blog/riscv-good-bad/
+    file: blog/riscv-good-bad.md
+    status: success
+    images_saved: 0
+  - url: https://argument.xyz/blog/lookup-part-2/
+    route: /blog/lookup-part-2/
+    file: blog/lookup-part-2.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://argument.xyz/.netlify/images?url=_astro%2Fhomepage-hero.FIinww9x.jpg
+    file: 01_images.jpg
+  - url: https://argument.xyz/.netlify/images?url=_astro%2Fhomepage-stars-bg.Ds4cCCU1.jpg
+    file: 02_images.jpg
+  - url: https://argument.xyz/.netlify/images?url=_astro%2Fhomepage-peek.6eyvHfJg.jpg
+    file: 03_images.jpg
+  - url: https://argument.xyz/.netlify/images?url=_astro%2Fblog-riscv-good-bad.D4t9-g8d.jpg
+    file: 04_images.jpg
+  - url: https://argument.xyz/.netlify/images?url=_astro%2Fblog-fpo7.B7SemLg3.jpg
+    file: 05_images.jpg
+  - url: https://argument.xyz/.netlify/images?url=_astro%2Fblog-perf-2024.BE0OEVy2.jpg
+    file: 06_images.jpg
+  - url: https://argument.xyz/.netlify/images?url=_astro%2Fblog-fpo6.Cb3iLXmV.jpg
+    file: 07_images.jpg
+  - url: https://argument.xyz/.netlify/images?url=_astro%2Fblog-linera.Cx_J6Xu9.jpg
+    file: 08_images.jpg

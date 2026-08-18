@@ -1,0 +1,85 @@
+slug: clidey
+name: Clidey
+url: https://www.ycombinator.com/companies/clidey
+tagline: Turn scattered data into one platform for decision-making
+description: "WhoDB is an open-source platform for modeling organizations and running decisions on top of their data.\r\n\r\nIt lets teams define their core entities (customers, accounts, assets, workflows), the relationships between them, and the rules and objectives that govern how decisions should be made. WhoDB continuously ingests operational data and keeps this model up to date in real time.\r\n\r\nInstead of building dashboards, writing ad-hoc queries, or maintaining scattered business logic, teams express decisions declaratively—what should happen, under what conditions, and with what constraints. WhoDB evaluates those decisions automatically as data changes and produces actions, recommendations, or state updates.\r\n\r\nEverything is transparent and inspectable: data models, decision logic, and outcomes are fully auditable and can be extended in code."
+batch: P25
+batch_name: Spring 2025
+status: Active
+year_founded: 2025
+team_size: 5
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Developer Tools
+  - SaaS
+  - B2B
+  - AI
+market_industries:
+  primary: AI
+  secondary: null
+  segment:
+    l1: Horizontal Work
+    l2: Knowledge & Creation
+    l3: Search, Research & Analytics
+    confidence: 0.7
+    adjacent: Horizontal Work > Business Operations > General Workflow & Back Office
+    rationale: Clidey (WhoDB) is a platform for modeling organizations and running decisions on top of their data, letting teams define entities, relationships, and rules for real-time decision intelligence — a data-driven decision-support and analytics tool.
+tags: null
+links:
+  website: https://clidey.com
+  linkedin: https://www.linkedin.com/company/clidey
+  twitter: https://x.com/clideyofficial
+  facebook: null
+  crunchbase: null
+  github: https://github.com/clidey/
+founders:
+  - name: Hemang Kandwal
+    role: Founder
+    bio: |-
+      He previously worked at Palantir and financial firms. Developed over 20 proof of concepts with many chosen for awards by BlackRock, J.P. Morgan, Craneware, and ARM.
+
+      Building Clidey.
+    twitter: http://x.com/hemangkandwal
+    linkedin: https://linkedin.com/in/hemangkandwal
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/a7ce41fa41b9779ac48050b969004fea675927c6.jpg
+  - name: Anguel Hristozov
+    role: Founder
+    bio: |-
+      Anguel has been solving tough problems for a long time. From fixing and managing his high school's laptop fleet to developing financial software with the goal of preventing another 2008 financial crisis, he's no stranger to experimentation, failure, and learning.
+
+      Beyond code, he's dedicated to enriching his local community by organizing meetups, mentoring students, and continuously exploring new technologies and ideas.
+    twitter: https://x.com/anguel_hh
+    linkedin: https://linkedin.com/in/ahristozov
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/2f4b1d44df3b9b106626fe488916b31ebf698a06.jpg
+news:
+  - title: 'From Cloud IDE to DevOps: The Clidey Journey'
+    url: https://podcasts.apple.com/us/podcast/32-peaking-with-anguel-hristozov-from-cloud-ide-to/id1804479570?i=1000720655588
+    date: Aug 05, 2025
+  - title: The European startups that made it to Y Combinator’s spring batch | Sifted
+    url: https://sifted.eu/articles/y-combinator-spring-2025
+    date: Jun 23, 2025
+  - title: 'Clidey 2025 Company Profile: Valuation, Funding & Investors | PitchBook'
+    url: https://pitchbook.com/profiles/company/773945-20#research
+    date: Jun 15, 2025
+  - title: Clidey X TBPN  - YouTube
+    url: https://www.youtube.com/watch?v=_lveZrvY2Jw&t=5441s
+    date: Jun 11, 2025
+  - title: Can Clidey Become the Stripe Docs of Internal Developer Tools?
+    url: https://hiretop.com/blog4/clidey-automated-developer-documentation-docucod/
+    date: Jun 03, 2025
+launches:
+  - title: Docucod 🐟 Automatically generate and maintain your project documentation
+    url: https://www.ycombinator.com/launches/NZc-docucod-automatically-generate-and-maintain-your-project-documentation
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 30468
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/eaee1ea603a9cd9e2411a3a9821c8820cdfb0f90.png
+  primary_group_partner:
+    id: 184915
+    full_name: Diana Hu
+    avatar_thumb_url: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/f7251ed6e9c7de72125ed28fc969afb4c7bc34cc.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAQC4NIECAEOBVLX4F%2F20260809%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20260809T071612Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjELf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJHMEUCIQDRB4ZG9WFqCaSDXZzal9%2FDB59rM52tXyR2pxZJ%2BHz9zQIgUyOcKzIFib2GF4MQjf%2FlIWWctsRPNWul81NsbuzqfzUq7gMIgP%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgwwMDYyMDE4MTEwNzIiDNvp7Iy6P%2BXJgpwz0CrCA53tUYickR58f24rxVqLbPqknJUWQQzHvWNw5RTEbbpoZqUCEue0a2QkyXOb6v5wYTK1R1Y4bjUcbf19eyHt669%2FJD%2BFlbEk%2FCFmTavF%2FxqzizlgZX413j4dt5HjwU7kQQ0nDoc%2B%2BRfSwFteh6WiWBxkVP74PlWqXHY8TaAoQiL0aozsLeLY8bRMg8XFWjlSAjF5bJFhT99U4qJk1otwhT%2FP%2B4OllAk%2BfWTFLcHABOj4KnJ3Ox83KHJxlet86A3jGvCQdrzQGLD3eYoomsc13LJBhbDQ12zdwGhbRZqZWd33VRP5V1czqNb1TyJIsR5wNuEB7TXXLI%2Bx0h2VDZLXZOZa7hjUOwAkYaI4BemYtmoZRPAvTZzOxeFjcbZ7Oh7%2BWgIim4In%2Bzkc6pxiSs4Kqwogo4dHH%2FGmoyMjPvTvTAkBfslsJbmJVyRer5le8IjKgW%2B0VxbimAx6LLynTri%2Bb4XK11j%2B0BzfOOn0B278k4mT0E155IfH08v8KB609qqbsA9nfrmbg3%2F4blukdG8p36wINFLcXXMxuOAkAqTepPd3ZOiLXga9g8J%2FodszfBEli35G5aAu9JqgAhkGpQ1cT57NejC7zuDTBjqlAVHA5ZGNNariEyjS%2B8KwbuckeKMgqkzDQSWen6X1maB6yql7pmEnnuesArZ0aEd7ibbztTOSO85FfmlNn0xSiqiJ4wkzOUmESfOctpr6mqxcM3n8kxDhTB3du6pL3lpa5Sm2IA8O8P5fQe2615H9PUH7kh05t4UeJFGI9IskJek%2FQ8ZqnC6Exyy%2FLONTFHexMB06161Er%2F8UN%2FR7EsvtygbRGi12pA%3D%3D&X-Amz-SignedHeaders=host&X-Amz-Signature=a81bb793997cc57c79a55c46f09f834f6591b4c18766f9839196dbe12da48bdc
+    url: https://www.ycombinator.com/people/diana-hu
+  scraped_at: '2026-08-09'

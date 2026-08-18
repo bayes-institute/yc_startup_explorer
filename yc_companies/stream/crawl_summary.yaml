@@ -1,0 +1,60 @@
+slug: stream
+name: Stream
+website: http://www.stream.claims
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://www.stream.claims
+    route: /
+    file: index.md
+    status: success
+    images_saved: 3
+  - url: https://www.stream.claims/#product
+    route: /
+    file: index.md
+    status: success
+    images_saved: 3
+  - url: https://www.stream.claims/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 2
+  - url: https://www.stream.claims/post/the-build-buy-boomerang-lessons-from-the-front-lines-of-enterprise-ai
+    route: /post/the-build-buy-boomerang-lessons-from-the-front-lines-of-enterprise-ai
+    file: post/the-build-buy-boomerang-lessons-from-the-front-lines-of-enterprise-ai.md
+    status: success
+    images_saved: 0
+  - url: https://trust.stream.claims/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.stream.claims/post/the-hidden-complexity-of-document-splitting
+    route: /post/the-hidden-complexity-of-document-splitting
+    file: post/the-hidden-complexity-of-document-splitting.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://cdn.prod.website-files.com/69bdd19f61134b180a2bdb37/69d67d71856c1fe8083c0729_InsurtechVanguards-BLUE-500.png
+    file: 01_69d67d71856c1fe8083c0729_InsurtechVa.png
+  - url: https://cdn.prod.website-files.com/69bdd19f61134b180a2bdb37/69c06e650ff3fb98f6c1a04f_integ%2003.svg
+    file: 02_69c06e650ff3fb98f6c1a04f_integ_2003.svg
+  - url: https://cdn.prod.website-files.com/69bdd19f61134b180a2bdb37/69c06e652e7e4c306b50ecb1_integ%2002.svg
+    file: 03_69c06e652e7e4c306b50ecb1_integ_2002.svg
+  - url: >-
+      https://cdn.prod.website-files.com/69bdd19f61134b180a2bdb37/69d67d71856c1fe8083c0729_InsurtechVanguards-BLUE-500.png
+    file: 04_69d67d71856c1fe8083c0729_InsurtechVa.png
+  - url: https://cdn.prod.website-files.com/69bdd19f61134b180a2bdb37/69c06e650ff3fb98f6c1a04f_integ%2003.svg
+    file: 05_69c06e650ff3fb98f6c1a04f_integ_2003.svg
+  - url: https://cdn.prod.website-files.com/69bdd19f61134b180a2bdb37/69c06e652e7e4c306b50ecb1_integ%2002.svg
+    file: 06_69c06e652e7e4c306b50ecb1_integ_2002.svg
+  - url: https://cdn.prod.website-files.com/69c2e8439960aa362b3f17af/69e9018a99523fdf44c8a26a_boomerang-stream.png
+    file: 07_69e9018a99523fdf44c8a26a_boomerang-s.png
+  - url: https://cdn.prod.website-files.com/69c2e8439960aa362b3f17af/69eef874011a8d4035b25976_Blog%20posts%20assets.png
+    file: 08_69eef874011a8d4035b25976_Blog_20post.png

@@ -1,0 +1,72 @@
+# Abalone Bio — VC Analyst Investment Memo
+
+**YC Batch:** W20 | **Location:** San Francisco, CA | **Category:** Drug Discovery / Synthetic Biology / ML
+**Team:** 2 co-founders (Richard Yu, Gustavo Pesce) + 14 employees | **Founded:** 2018 | **Website:** https://www.abalonebio.com
+**Data Confidence:** Medium — YC profile has specific financial metrics ($3M revenue, $125M downstream partnership value, $7M grants, 3 pharma partnerships); website confirms platform philosophy; no public news coverage available
+
+---
+
+## Industry Reality and Underlying Pain
+
+Antibody drug discovery has historically been dominated by a fundamental methodological bias: the industry is optimized for finding molecules that bind to or inhibit a target protein, not molecules that activate it. This bias has deep structural roots. The classical ELISA-based screening workflow measures binding affinity between an antibody and an antigen — a relatively straightforward biochemical assay that can be run at scale. Functional assays that measure whether an antibody actually activates a cellular receptor (agonism) are far more complex, cell-based, and sensitive to noise. The industry defaulted to what it could measure at scale, which meant that activating antibodies — agonists — were systematically underexplored even when activation was the therapeutically relevant mechanism.
+
+The consequence is a large and growing unmet medical need. G-protein coupled receptors (GPCRs) are the largest family of drug targets in the human genome, with roughly 800 members, and are involved in virtually every major disease area: metabolic disease, cardiovascular, neurological, and inflammatory conditions. Yet only 8 GPCRs have ever been successfully drugged by biotech with antibodies. The reason is precisely that GPCR biology often requires activation — agonism — rather than inhibition, and the tools for discovering agonist antibodies at scale did not exist. GLP-1 receptor agonists (semaglutide, tirzepatide) are the most commercially successful drug class of the 2020s, with Novo Nordisk and Eli Lilly combined market caps exceeding $1 trillion. The GI side effects that cause 25% of GLP-1 patients to discontinue within one year are directly attributable to receptor biology — specifically, activation occurring in the gut rather than exclusively in the pancreas and brain. A cell-type-specific agonist antibody that avoids GI side effects while preserving metabolic benefit is potentially worth tens of billions of dollars.
+
+Abalone Bio's claim that they have "developed antibody agonists for 2 out of the 8 G-protein coupled receptors ever drugged by biotech" is, if accurate, a remarkable statement about the platform's effectiveness — it implies they have successfully navigated a problem that has defeated most of the industry's attempts.
+
+## Why This Problem Deserves a Company Now
+
+The enabling technology that makes Abalone Bio's approach viable is the convergence of three advances: high-throughput cell-based assaying at unprecedented scale, ML/AI models capable of learning structure-activity relationships from large functional datasets, and cloud computing infrastructure to process and analyze the resulting data. Traditional high-throughput screening for antibodies could measure 10,000–100,000 molecules in a campaign. Abalone Bio's engineered cell assay system measures 100 million antibodies per experiment — a 100x+ throughput advantage that changes the ML equation fundamentally. Machine learning for antibody discovery is only as good as the training data, and functional activity data (rather than structural or binding data) is the scarce resource that determines whether ML can learn to predict therapeutic relevance rather than just binding affinity.
+
+This is the right moment because the obesity and metabolic disease market has demonstrated both the scale of patient need and the willingness of payers to cover expensive biologics. The GLP-1 success has primed pharma and biotech to invest heavily in second-generation metabolic disease therapeutics that address the limitations of current agents. A company with a validated platform for GPCR agonist discovery is entering a market where buyers are actively looking for exactly what it offers.
+
+## What Customers Did Before
+
+Pharmaceutical and biotech companies attempting to develop GPCR agonist antibodies before Abalone Bio faced two unappealing options. They could attempt to run functional cell-based assays internally, which requires specialized cellular engineering expertise, is throughput-limited, and produces small datasets insufficient to train ML models. The typical internal functional screening campaign might identify 10–50 functional hits from a library of 100,000 antibodies — a hit rate too low and a dataset too small for meaningful ML application. Alternatively, companies could pursue small molecule agonists for GPCRs (as is done with GLP-1 peptide drugs), but small molecule agonists for complex receptors frequently suffer from poor selectivity and dose-dependent toxicity.
+
+The prior art in antibody ML (AbSci, Generate Biomedicines) focuses predominantly on antibody design for binding and inhibition — the same structural-binding bias that has characterized the field for decades. Abalone Bio's differentiation is specifically in the activity measurement layer: by generating 100 million functional data points per experiment rather than relying on structural prediction, they train ML models on the feature that actually matters for drug efficacy, not a proxy for it.
+
+## Product Mechanics
+
+Abalone Bio's platform operates in two integrated stages. In the discovery stage, they use engineered cell lines designed to report on the functional activity of antibodies — specifically, whether a given antibody activates a GPCR receptor at the cellular level, not just whether it physically binds to the protein. These engineered cells are exposed to massive antibody libraries (100 million antibodies per experiment), and fluorescent or luminescent reporters in the cells allow the platform to sort and identify functionally active molecules at a scale impossible with traditional plate-based assays. This functional measurement dataset — large-scale, high-quality activity data — is the key proprietary asset that feeds the ML layer.
+
+In the optimization stage, the proprietary ML models (trained on those functional activity datasets) learn the relationship between antibody sequence/structure and functional activity for specific GPCR targets. This allows the platform to generate optimized antibody candidates predicted to be functional — moving from rare discovery hits toward engineered leads with improved potency, selectivity, and developability. The platform is positioned as applicable to any GPCR target, with obesity and metabolic disease as the first therapeutic focus. Three pharmaceutical partnerships ($3M in revenue, $125M in potential downstream milestone value) validate that the platform is generating outputs that external R&D organizations are willing to pay for — the strongest form of technical validation at the preclinical stage.
+
+## Key Wedge and Differentiation
+
+Abalone Bio's differentiation rests on a single but profound insight: measuring function rather than structure at scale. Most competitors in the antibody ML space generate structural predictions and then assume binding implies activity. Abalone Bio generates activity measurements directly, which eliminates the translation gap between "this antibody binds" and "this antibody activates the receptor in a therapeutically relevant way." This produces two compounding advantages: first, they discover rare functional hits that competitors miss entirely because those hits do not have obvious structural features predictable by binding-trained models; second, their ML models are trained on a better target variable (activity, not binding), making predictions more therapeutically relevant.
+
+The $7M in non-dilutive grant funding is a meaningful signal of external scientific validation — NIH and other funders conducting peer review of the underlying science. Grant funding in biotechnology is competitive and expert-evaluated; $7M in grants to a 14-person company indicates the scientific credibility of the platform is well-recognized in the academic and government science community, not just commercial biotech.
+
+## Customer Profile
+
+Abalone Bio's customers are pharmaceutical and large biotech R&D organizations (inference). The buyer is a business development executive or R&D partnership lead; the user is the medicinal chemistry or biologics discovery team. Evaluation criteria include demonstrated activity data quality, hit novelty, IP freedom to operate, and downstream milestone structure. The B2B model is platform licensing plus milestone payments — a standard pharma partnership structure where the platform company receives upfront research fees plus success-based milestones as programs advance through clinical stages.
+
+## Business Model and Pricing
+
+Abalone Bio operates as a platform company with two revenue streams: research collaboration fees (upfront payments for applying the platform to specific partner targets) and downstream milestones (payments when partner programs achieve IND filing, clinical milestones, or commercialization). The $3M in current revenue and $125M in potential downstream milestone value across 3 partnerships is a classic early-stage biotech partnership portfolio: modest near-term revenue with substantial option value contingent on clinical success. The $7M in grants is non-dilutive capital that has partially funded platform development without equity cost. Long-term, the highest-value path is developing proprietary programs internally — owning the drug rather than licensing the discovery technology — but this requires significantly more capital than partnership revenue alone can provide.
+
+## Competitive Landscape
+
+The antibody discovery AI space is crowded with well-funded companies, but most compete on structural prediction rather than functional measurement. Generate Biomedicines (raised $370M) focuses on protein design including antibodies but uses structural generative AI. AbSci (public) combines cell-based expression with AI but has not demonstrated the functional assay scale Abalone Bio claims. In the GPCR agonist antibody space specifically, no publicly disclosed competitor claims the same 100-million-antibody functional measurement throughput. Larger pharma companies (AstraZeneca, Pfizer, Genentech) have internal GPCR antibody programs but use conventional screening followed by structure-based optimization — they are potential partners rather than competitors. The competitive risk is not from current startups but from large platforms developing functional assay capabilities over time.
+
+## Expansion Path
+
+The most natural expansion from the current platform is into additional GPCR targets beyond the initial obesity/metabolic disease focus. Neurological GPCRs (pain receptors, mood receptors) represent a second major frontier where agonist biology is critical and existing tools have failed. Cardiovascular GPCRs are a third category with significant unmet need. Beyond GPCRs, the functional assay platform is theoretically applicable to any receptor class where activation is the therapeutic mechanism — ion channels and cytokine receptors being the most proximate extensions. The long-term value creation opportunity is building an internal drug pipeline: rather than licensing the platform to pharma partners, retaining rights to programs and taking them through clinical development either independently or with a partner at a later stage.
+
+## What Is Missing from Public Data
+
+Specific GPCR targets being pursued beyond the obesity/metabolic disease focus are not disclosed. The identity of the three pharma partners is not public. Milestone payment structures and probability-weighted value estimates are not available. Clinical or preclinical stage of any internal programs is not disclosed. Whether the company has raised additional equity capital beyond YC participation is not public (no Crunchbase entry, no news coverage). The ML model architecture and how it processes functional data is not described publicly. Founder Gustavo Pesce's bio is blank in the YC profile, providing no information about his background or role.
+
+## Founder Interview Questions
+
+1. You claim antibody agonists for 2 of the 8 GPCRs ever drugged by biotech — which GPCRs are these, and are the resulting molecules in a pharma partner's pipeline or in Abalone Bio's own pipeline?
+2. The 100-million-antibody-per-experiment throughput is a central claim — what does the quality of the functional data look like at that scale, and how do you handle false positives from cell-based assays at high throughput?
+3. Your three pharma partnerships represent $3M in revenue against $125M in potential milestones — what percentage of those milestones do you realistically expect to receive, and over what timeline?
+4. GLP-1 side effect reduction is your lead therapeutic focus — what specifically does a cell-type-specific GPCR agonist look like mechanistically, and what evidence do you have from your platform that cell-type specificity is achievable with antibodies?
+5. Your ML models are trained on functional activity data — how large is your proprietary functional dataset today, and at what dataset size did you observe meaningful ML predictive accuracy?
+6. What is the most technically challenging GPCR target you have attempted and failed on, and what did that failure teach you about the limits of the platform?
+7. The grant funding ($7M) is a significant portion of your capital history — what non-dilutive funding opportunities remain, and what is your current runway and burn rate?
+8. Are you developing any wholly owned internal programs, and if so, what is your strategy for financing clinical development — additional equity rounds, partnership at IND, or out-licensing?
+9. The biotech platform company model has historically struggled commercially — what is your view on the right balance between platform licensing and internal programs, and at what milestone does your strategy shift toward internal development?
+10. Richard Yu has deep biotech experience going back to 2008 — what is Gustavo Pesce's background, and how do the two founders divide scientific and business responsibilities?

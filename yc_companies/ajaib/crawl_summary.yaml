@@ -1,0 +1,42 @@
+slug: ajaib
+name: Ajaib
+website: https://www.ajaib.co.id/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.ajaib.co.id/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://ajaib.co.id/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://ajaib.co.id/biaya
+    route: /biaya
+    file: biaya.md
+    status: success
+    images_saved: 0
+  - url: https://ajaib.co.id/belajar
+    route: /belajar
+    file: belajar.md
+    status: success
+    images_saved: 0
+  - url: https://ajaib.co.id/belajar/30-features
+    route: /belajar/30-features
+    file: belajar/30-features.md
+    status: success
+    images_saved: 0
+  - url: https://ajaib.co.id/belajar/30-features/day-trading
+    route: /belajar/30-features/day-trading
+    file: belajar/30-features/day-trading.md
+    status: success
+    images_saved: 0
+images: []

@@ -1,0 +1,44 @@
+slug: camfer
+name: camfer
+website: https://www.camfer.dev/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 1
+skipped: null
+error: null
+pages:
+  - url: https://www.camfer.dev/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://camfer.dev/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://camfer.dev/blog/
+    route: /blog/
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://camfer.dev/blog/the-story-so-far/
+    route: /blog/the-story-so-far/
+    file: blog/the-story-so-far.md
+    status: success
+    images_saved: 0
+  - url: https://camfer.dev/blog/flare/
+    route: /blog/flare/
+    file: blog/flare.md
+    status: success
+    images_saved: 1
+  - url: https://camfer.dev/blog/our-problems/
+    route: /blog/our-problems/
+    file: blog/our-problems.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://camfer.dev/images/blog/flare/flare.png
+    file: 01_flare.png

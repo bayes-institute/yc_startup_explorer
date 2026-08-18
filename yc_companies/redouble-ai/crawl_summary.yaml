@@ -1,0 +1,54 @@
+slug: redouble-ai
+name: Redouble AI
+website: https://redouble.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 4
+pages_failed: 2
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://redouble.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://redouble.ai/platform
+    route: /platform
+    file: platform.md
+    status: success
+    images_saved: 1
+  - url: https://redouble.ai/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 4
+  - url: https://redouble.ai/solutions#biopharma
+    route: /solutions
+    file: solutions.md
+    status: success
+    images_saved: 3
+  - url: https://redouble.ai/implementation
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://redouble.ai/implementa"
+  - url: https://trust.redouble.ai/
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://trust.redouble.ai/\", w"
+images:
+  - url: https://redouble.ai/images/image_observability.png
+    file: 01_image_observability.png
+  - url: https://redouble.ai/images/img_andrey.png
+    file: 02_img_andrey.png
+  - url: https://redouble.ai/images/img_martin.png
+    file: 03_img_martin.png
+  - url: https://redouble.ai/images/img_james.png
+    file: 04_img_james.png
+  - url: https://redouble.ai/images/img_christian.png
+    file: 05_img_christian.png
+  - url: https://redouble.ai/images/img_biopharma.png
+    file: 06_img_biopharma.png
+  - url: https://redouble.ai/images/img_insurance.png
+    file: 07_img_insurance.png
+  - url: https://redouble.ai/images/img_vcpe.png
+    file: 08_img_vcpe.png

@@ -1,0 +1,40 @@
+slug: circular
+name: Circular
+website: https://www.nowcircular.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.nowcircular.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.nowcircular.com/about
+    status: failed
+    error: "page.goto: Timeout 22000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.nowcircular.com/ab"
+images:
+  - url: https://cdn.prod.website-files.com/622e2a9ca955ec864400395e/66f642ea3af4b2116ba4ff06_iStock-1301081654.jpg
+    file: 01_66f642ea3af4b2116ba4ff06_iStock-1301.jpg
+  - url: https://cdn.prod.website-files.com/622e2a9ca955ec864400395e/649977a308c30ea4bc448106_what%20we%20do.jpeg
+    file: 02_649977a308c30ea4bc448106_what_20we_2.jpeg
+  - url: >-
+      https://cdn.prod.website-files.com/622e2a9ca955ec864400395e/64957d7b65a257fb517de818_Header%20-%20Left%20-%20Big%202.svg
+    file: 03_64957d7b65a257fb517de818_Header_20-_.svg
+  - url: https://cdn.prod.website-files.com/622e2a9ca955ec864400395e/6499779dc5eecec5b3908bc0_Y%20Combinator.svg
+    file: 04_6499779dc5eecec5b3908bc0_Y_20Combina.svg
+  - url: https://cdn.prod.website-files.com/64917b54837ffd907592ffa6/6491999ebe71c59abe169f61_circular%20color%20logo.svg
+    file: 05_6491999ebe71c59abe169f61_circular_20.svg
+  - url: >-
+      https://cdn.prod.website-files.com/622e2a9ca955ec864400395e/64957d7b65a257fb517de817_Icon%20Chevron%20-%20Right.svg
+    file: 06_64957d7b65a257fb517de817_Icon_20Chev.svg
+  - url: >-
+      https://cdn.prod.website-files.com/622e2a9ca955ec864400395e/64957d7b65a257fb517de817_Icon%20Chevron%20-%20Right.svg
+    file: 07_64957d7b65a257fb517de817_Icon_20Chev.svg
+  - url: >-
+      https://cdn.prod.website-files.com/622e2a9ca955ec864400395e/64957d7b65a257fb517de817_Icon%20Chevron%20-%20Right.svg
+    file: 08_64957d7b65a257fb517de817_Icon_20Chev.svg

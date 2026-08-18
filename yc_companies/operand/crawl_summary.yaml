@@ -1,0 +1,56 @@
+slug: operand
+name: Operand
+website: https://www.operand.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.operand.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 3
+  - url: https://www.operand.com/diligence
+    route: /diligence
+    file: diligence.md
+    status: success
+    images_saved: 1
+  - url: https://www.operand.com/value-creation
+    route: /value-creation
+    file: value-creation.md
+    status: success
+    images_saved: 1
+  - url: https://www.operand.com/research
+    route: /research
+    file: research.md
+    status: success
+    images_saved: 3
+  - url: https://www.operand.com/resources/why-consulting-firms-are-up-for-disruption-by-ai
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.operand.com/resour"
+  - url: https://www.operand.com/resources/competitor-pricing-for-today-s-fast-moving-markets
+    route: /resources/competitor-pricing-for-today-s-fast-moving-markets
+    file: resources/competitor-pricing-for-today-s-fast-moving-markets.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.operand.com/images/paintings/ml-section.jpg
+    file: 01_ml-section.jpg
+  - url: https://www.operand.com/images/paintings/resource-muse.jpg
+    file: 02_resource-muse.jpg
+  - url: https://www.operand.com/images/paintings/market-intelligence.jpg
+    file: 04_market-intelligence.jpg
+  - url: https://www.operand.com/images/paintings/resource-landscape.jpg
+    file: 04_resource-landscape.jpg
+  - url: https://www.operand.com/images/paintings/deployment.webp
+    file: 05_deployment.webp
+  - url: https://www.operand.com/images/paintings/resource-fountain.jpg
+    file: 06_resource-fountain.jpg
+  - url: https://www.operand.com/images/paintings/ml-section.jpg
+    file: 07_ml-section.jpg
+  - url: https://www.operand.com/images/paintings/resource-muse.jpg
+    file: 08_resource-muse.jpg

@@ -1,0 +1,722 @@
+[
+  {
+    "slug": "riveter",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Pipelines & Transformation",
+    "confidence": 0.72,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Riveter provides a single API for end-to-end web data extraction, searching, scraping, and structuring — sold to developers building AI pipelines. The core value is data throughput and transformation for AI workloads, not a finished application."
+  },
+  {
+    "slug": "rivia-ai",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Revenue > Sales & Prospecting",
+    "rationale": "Rivia.ai lets marketing, sales, and demand generation teams create and distribute interactive product demos — a core marketing and GTM content format. The buyer is a functional marketer or demand-gen lead, not an industry specialist."
+  },
+  {
+    "slug": "riviera",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Restaurants, Hospitality & Travel",
+    "confidence": 0.88,
+    "adjacent": "Horizontal Work > Revenue > Customer Support & Success",
+    "rationale": "Riviera builds AI employees (starting with a phone receptionist) specifically for hotels, requiring deep integration with hospitality workflows and operations. The buyer is a hotel operator, placing this clearly in the hospitality vertical."
+  },
+  {
+    "slug": "roame",
+    "l1": "Personal AI",
+    "l2": "Manage Life",
+    "l3": "Personal Finance, Shopping & Home",
+    "confidence": 0.80,
+    "adjacent": "Personal AI > Assist & Discover > Personal Assistants & Search",
+    "rationale": "Roame is a consumer flight search engine for redeeming credit card points and miles, directly serving individual travelers managing travel-related finances and bookings. The end user pays or benefits directly, not an organization."
+  },
+  {
+    "slug": "roark",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.82,
+    "adjacent": "Enabling AI > Build & Orchestrate > Voice & Speech Infrastructure",
+    "rationale": "Roark is an evaluation and monitoring platform specifically for voice AI agents — helping teams test, observe quality, and improve reliability. The buyer is an AI builder or product team, not an end-user of voice AI."
+  },
+  {
+    "slug": "robby",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Construction & Field Operations",
+    "confidence": 0.68,
+    "adjacent": "Horizontal Work > Revenue > Sales & Prospecting",
+    "rationale": "Robby targets home services businesses (plumbers, HVAC, etc.) with AI agents for revenue growth and customer re-engagement — a field-service-coordination vertical that the taxonomy explicitly includes. The tool would lose most of its value outside the trades."
+  },
+  {
+    "slug": "robocurve",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.72,
+    "adjacent": "Embodied AI > Robotics Platforms > General Robotics & Enabling Hardware",
+    "rationale": "Robocurve builds open-source benchmarking and evaluation tools to measure robot performance on real-world tasks — an evaluation-layer product whose customer is a robotics developer or researcher, not an end operator."
+  },
+  {
+    "slug": "roboflow",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Acquisition & Labeling",
+    "confidence": 0.88,
+    "adjacent": "Enabling AI > Data & Context > Synthetic & Multimodal Data",
+    "rationale": "Roboflow provides developer tooling for collecting, annotating, and managing computer vision datasets, then training and deploying vision models — a clear data-and-labeling infrastructure product for AI builders."
+  },
+  {
+    "slug": "rocketable",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Enterprise Agents & AI Coworkers",
+    "confidence": 0.52,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Rocketable acquires existing software products and replaces human operational roles with AI workers — the core value proposition is AI-powered staffing of business functions across multiple acquired companies. Classification is uncertain because the holding-company model is atypical."
+  },
+  {
+    "slug": "rocketsdr",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.90,
+    "adjacent": "Horizontal Work > Revenue > Marketing, Advertising & Growth",
+    "rationale": "RocketSDR automates the full top-of-funnel sales outreach process — research, outreach, and follow-up — as a dedicated AI SDR platform sold to sales teams across industries."
+  },
+  {
+    "slug": "roe",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Fraud, Identity & Financial Compliance",
+    "confidence": 0.80,
+    "adjacent": "Horizontal Work > Business Operations > Legal, Compliance & Risk",
+    "rationale": "ROE AI solves risk and compliance problems specifically for the financial industry, requiring financial-regulatory expertise and financial-industry distribution that would not transfer to other sectors."
+  },
+  {
+    "slug": "roforco",
+    "l1": "Personal AI",
+    "l2": "Play & Experience",
+    "l3": "Games & Entertainment",
+    "confidence": 0.82,
+    "adjacent": "Vertical Intelligence > Media & Entertainment > Gaming & Sports Industry Tools",
+    "rationale": "Roforco is a consumer game studio building viral AI-powered games on Roblox with over 100 million plays — a B2C entertainment product with individual consumers as the primary beneficiaries."
+  },
+  {
+    "slug": "roger-2",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.88,
+    "adjacent": "Horizontal Work > Business Operations > Enterprise Agents & AI Coworkers",
+    "rationale": "Roger is an AI SDR that automates outbound sales outreach and 24/7 follow-up — a pure sales prospecting and automation product sold to commercial teams across industries."
+  },
+  {
+    "slug": "rollstack-2",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Meetings, Documents & Collaboration",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Search, Research & Analytics",
+    "rationale": "Rollstack automates the generation of data-driven slide decks and business documents — a document creation and collaboration tool for knowledge workers that works across industries and functions."
+  },
+  {
+    "slug": "ronanrx-inc",
+    "l1": "Personal AI",
+    "l2": "Health & Wellbeing",
+    "l3": "Personal Health, Fitness & Wellness",
+    "confidence": 0.68,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "RonanRX personalizes GLP-1 and peptide treatments for individuals using labs, wearables, and medical history — marketed as a personal health optimization tool accessed directly by consumers, though it operates in a medically adjacent space."
+  },
+  {
+    "slug": "roomplays",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Marketing, Advertising & Growth",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Content, Design & Media Production",
+    "rationale": "Criya AI / Roomplays builds GTM assets (content, collateral) in seconds from company data — a marketing content generation tool for sales and marketing teams across any industry."
+  },
+  {
+    "slug": "rootly",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "DevOps, SRE & IT Operations",
+    "confidence": 0.90,
+    "adjacent": "Enabling AI > Deploy & Control > Evaluation, Observability & FinOps",
+    "rationale": "Rootly is an AI-native on-call and incident management platform for engineering and SRE teams — a standard DevOps/reliability product used by technology companies to manage incidents and operations."
+  },
+  {
+    "slug": "rosebud-ai",
+    "l1": "Personal AI",
+    "l2": "Create & Produce",
+    "l3": "Personal Creation & Productivity",
+    "confidence": 0.80,
+    "adjacent": "Personal AI > Play & Experience > Games & Entertainment",
+    "rationale": "Rosebud lets anyone create games without coding skills — a consumer-facing creation tool that empowers individuals to make game content without professional development expertise."
+  },
+  {
+    "slug": "ross-intelligence",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Legal, Compliance & Risk",
+    "confidence": 0.88,
+    "adjacent": "Vertical Intelligence > Public Sector > Government & Public Administration",
+    "rationale": "ROSS is an AI-powered legal research platform, fitting squarely into the legal workflow category — a tool for attorneys and legal teams that works across industries, not specific to a single vertical."
+  },
+  {
+    "slug": "rote",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Insurance Distribution & Operations",
+    "confidence": 0.70,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Automotive & Mobility Services",
+    "rationale": "Rote handles the insurance negotiation lifecycle for auto body shops — the core workflow is claims adjudication and negotiation with insurers, placing it primarily in insurance operations rather than automotive retail, though the buyer is automotive."
+  },
+  {
+    "slug": "roundabout-technologies",
+    "l1": "Vertical Intelligence",
+    "l2": "Public Sector",
+    "l3": "Government & Public Administration",
+    "confidence": 0.68,
+    "adjacent": "Embodied AI > Industrial Autonomy > Industrial, Warehouse & Field Robots",
+    "rationale": "Roundabout makes AI-powered traffic lights sold to city governments to reduce pedestrian deaths and improve traffic flow — civic infrastructure AI where the buyer is a public agency, though the physical-hardware dimension creates Embodied AI adjacency."
+  },
+  {
+    "slug": "routine",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Meetings, Documents & Collaboration",
+    "confidence": 0.75,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Routine is an all-in-one workspace combining task management, calendar, and communication for individuals and teams — a collaboration and productivity tool that applies to any industry or function."
+  },
+  {
+    "slug": "rove",
+    "l1": "Personal AI",
+    "l2": "Manage Life",
+    "l3": "Personal Finance, Shopping & Home",
+    "confidence": 0.80,
+    "adjacent": "Personal AI > Assist & Discover > Personal Assistants & Search",
+    "rationale": "Rove is a consumer product for earning and redeeming a universal airline mile across dozens of airlines — a personal finance and lifestyle optimization tool for individual travelers, not a B2B product."
+  },
+  {
+    "slug": "rovi-health",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.75,
+    "adjacent": "Horizontal Work > Business Operations > HR, Recruiting & Workforce",
+    "rationale": "Rovi delivers AI healthcare concierge services to employees via text, helping employers reduce healthcare spend through better patient navigation and access — a patient-access and care-navigation function within employer healthcare benefits."
+  },
+  {
+    "slug": "rovr",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "DevOps, SRE & IT Operations",
+    "confidence": 0.70,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Rovr automates engineering workflow operations — intake, triage, routing, and cross-team coordination — functioning as an AI operations layer for engineering organizations across industries."
+  },
+  {
+    "slug": "rowboat-labs",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Enterprise Agents & AI Coworkers",
+    "confidence": 0.80,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Meetings, Documents & Collaboration",
+    "rationale": "Rowboat is an open-source AI coworker that handles email, meetings, projects, and people while building a personal knowledge graph — a broad-purpose AI digital worker for general enterprise knowledge work."
+  },
+  {
+    "slug": "rowflow",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "General Workflow & Back Office",
+    "confidence": 0.72,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "RowFlow replaces web forms with AI conversations over text and Slack for any business use case — a cross-functional workflow automation tool that serves generic data collection needs across industries."
+  },
+  {
+    "slug": "rownd",
+    "l1": "Embodied AI",
+    "l2": "Defense & Space Autonomy",
+    "l3": "Defense, Aerospace & Space Systems",
+    "confidence": 0.88,
+    "adjacent": "Embodied AI > Autonomous Mobility > Vehicles, Drones & Navigation",
+    "rationale": "Rownd AI builds fully autonomous drones with on-board edge intelligence and satellite communication for defense applications at the global edge — physical autonomous systems purpose-built for defense missions."
+  },
+  {
+    "slug": "roxels",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Customer Support & Success",
+    "confidence": 0.72,
+    "adjacent": "Enabling AI > Build & Orchestrate > Voice & Speech Infrastructure",
+    "rationale": "Roxels is a vision-enabled voice agent that handles onboarding and complex customer flows at scale, providing founder-level assistance to end users — a customer support and success automation product for business operators."
+  },
+  {
+    "slug": "rthm",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Clinical Care, Diagnostics & Documentation",
+    "confidence": 0.82,
+    "adjacent": "Personal AI > Health & Wellbeing > Personal Health, Fitness & Wellness",
+    "rationale": "RTHM is a self-learning digital clinic for complex patients with chronic illness, integrating multiple clinical data sources — a clinically focused care platform requiring medical expertise and healthcare-system integration."
+  },
+  {
+    "slug": "rubber-ducky-labs",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Retail & E-commerce Operations",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Revenue > Marketing, Advertising & Growth",
+    "rationale": "Rubber Ducky Labs helps e-commerce teams improve product discovery through better metadata — a retail-specific AI product for merchandising and catalog management that would lose most of its value outside e-commerce."
+  },
+  {
+    "slug": "rubbrband",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Content, Design & Media Production",
+    "confidence": 0.78,
+    "adjacent": "Vertical Intelligence > Media & Entertainment > Media, Creator & Entertainment Operations",
+    "rationale": "Rubbrband is a creative agency producing high-quality video advertisements for brands — a professional content production service serving marketing functions across industries, not specific to a single vertical."
+  },
+  {
+    "slug": "rubric-ai",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.80,
+    "adjacent": "Enabling AI > Models & Training > AI Research & Reasoning Systems",
+    "rationale": "Rubric AI is described as reasoning and verification infrastructure for AI — providing the tooling to validate and verify AI outputs and reasoning, which is core evaluation and quality infrastructure for AI builders."
+  },
+  {
+    "slug": "rudus",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Construction & Field Operations",
+    "confidence": 0.92,
+    "adjacent": "Horizontal Work > Business Operations > Finance, Accounting & Procurement",
+    "rationale": "Rudus is an AI-powered takeoff and estimation platform specifically for concrete contractors — construction-industry tooling deeply tied to industry-specific workflows, pricing data, and contractor sales motion."
+  },
+  {
+    "slug": "rulebase",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Customer Support & Success",
+    "confidence": 0.70,
+    "adjacent": "Horizontal Work > Business Operations > Legal, Compliance & Risk",
+    "rationale": "Rulebase runs AI customer operations for regulated industries with a QA layer reviewing every interaction — while it serves regulated industries, the core function is customer-operations automation that applies across financial, healthcare, and other regulated buyers."
+  },
+  {
+    "slug": "runanywhere",
+    "l1": "Enabling AI",
+    "l2": "Compute & Silicon",
+    "l3": "Edge & Specialized Compute",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Deploy & Control > Inference, Serving & MLOps",
+    "rationale": "RunAnywhere is infrastructure for shipping and running on-device AI at scale across heterogeneous device classes — a clear edge-compute platform for AI builders who need to deploy models outside the cloud."
+  },
+  {
+    "slug": "runharbor",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Labs, Trials & Biomanufacturing",
+    "confidence": 0.90,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Harbor is an AI-native CRO (contract research organization) for clinical trial operations — a life-science vertical product requiring deep regulatory knowledge of clinical trial management, FDA processes, and trial protocols."
+  },
+  {
+    "slug": "runlocal-ai",
+    "l1": "Enabling AI",
+    "l2": "Compute & Silicon",
+    "l3": "Edge & Specialized Compute",
+    "confidence": 0.82,
+    "adjacent": "Enabling AI > Models & Training > Training, Fine-tuning & Optimization",
+    "rationale": "RunLocal specializes AI agents to optimize models for embedded edge compute platforms like NVIDIA Jetson/Orin — an edge-deployment infrastructure tool for hardware engineers and AI teams targeting on-device inference."
+  },
+  {
+    "slug": "runtime",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "Agent Frameworks & Orchestration",
+    "confidence": 0.75,
+    "adjacent": "Horizontal Work > Software Engineering & IT > Coding, Build & Documentation",
+    "rationale": "Runtime gives engineering teams control and visibility over coding agents running across their organization — an agent orchestration and governance layer for deploying and managing coding agents internally."
+  },
+  {
+    "slug": "ryse",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Real Estate, Architecture & Property",
+    "confidence": 0.78,
+    "adjacent": "Vertical Intelligence > Financial Services & Insurance > Banking, Lending, Payments & Investing",
+    "rationale": "Ryse is a secondary marketplace for real estate leases, connecting investors and operators trading lease positions — a property-transaction platform requiring real estate domain knowledge and specialized distribution."
+  },
+  {
+    "slug": "saatvy",
+    "l1": "Personal AI",
+    "l2": "Health & Wellbeing",
+    "l3": "Personal Health, Fitness & Wellness",
+    "confidence": 0.85,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "Saatvy is a personalized, consumer-facing wellness platform for managing chronic conditions like gut and sleep disorders — a direct-to-consumer health application where individuals are the primary beneficiaries."
+  },
+  {
+    "slug": "safebeat",
+    "l1": "Personal AI",
+    "l2": "Health & Wellbeing",
+    "l3": "Personal Health, Fitness & Wellness",
+    "confidence": 0.62,
+    "adjacent": "Vertical Intelligence > Healthcare Delivery > Clinical Care, Diagnostics & Documentation",
+    "rationale": "SafeBeat guides cardiac therapeutics directly from a user's phone, suggesting a consumer-facing cardiac health management application; however, the clinical nature of therapeutic guidance creates meaningful ambiguity with healthcare delivery."
+  },
+  {
+    "slug": "safer-management",
+    "l1": "Vertical Intelligence",
+    "l2": "Education & Training",
+    "l3": "Institutional Learning & Teaching",
+    "confidence": 0.82,
+    "adjacent": "Vertical Intelligence > Public Sector > Government & Public Administration",
+    "rationale": "Safer Management sells attendance tracking software to public school districts and colleges — a product specifically for educational institutions requiring compliance with federal funding attendance rules."
+  },
+  {
+    "slug": "safetykit",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Legal, Compliance & Risk",
+    "confidence": 0.75,
+    "adjacent": "Enabling AI > Deploy & Control > AI Security, Safety & Governance",
+    "rationale": "SafetyKit's AI agents handle risk, compliance, and content safety for big tech and finance companies — a cross-industry compliance automation product that fits legal and compliance workflows even though it has AI safety dimensions."
+  },
+  {
+    "slug": "saga-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.90,
+    "adjacent": "Enabling AI > Build & Orchestrate > Voice & Speech Infrastructure",
+    "rationale": "Saga AI deploys voice agents for healthcare practices, ACOs, and health systems to handle scheduling and patient intake — a healthcare-operations product deeply embedded in the patient-access and administrative workflows of health systems."
+  },
+  {
+    "slug": "sagaland",
+    "l1": "Personal AI",
+    "l2": "Play & Experience",
+    "l3": "Games & Entertainment",
+    "confidence": 0.62,
+    "adjacent": "Vertical Intelligence > Media & Entertainment > Media, Creator & Entertainment Operations",
+    "rationale": "Sagaland is described as an AI entertainment platform — with limited information available, the most plausible classification is consumer entertainment, though the distinction between a consumer product and a professional media platform is uncertain."
+  },
+  {
+    "slug": "sage-ai",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Search, Research & Analytics",
+    "rationale": "Sage is a self-generating, self-maintaining knowledge base for codebases with built-in chat — a developer documentation and code-understanding tool that accelerates engineering expertise and onboarding."
+  },
+  {
+    "slug": "sagecare",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Administration, RCM & Patient Access",
+    "confidence": 0.88,
+    "adjacent": "Horizontal Work > Revenue > Customer Support & Success",
+    "rationale": "Sagecare is a HIPAA-compliant AI platform automating home care agency client-intake and operations — a healthcare-specific administrative automation product requiring clinical compliance and home-care industry distribution."
+  },
+  {
+    "slug": "salarybox",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Finance, Accounting & Procurement",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Business Operations > HR, Recruiting & Workforce",
+    "rationale": "Salarybox is a payroll application for small businesses in India — a finance and HR back-office product for SMBs that applies across industries, not specific to one sector."
+  },
+  {
+    "slug": "salesgraph",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.90,
+    "adjacent": "Horizontal Work > Business Operations > Enterprise Agents & AI Coworkers",
+    "rationale": "Salesgraph builds proactive revenue agents that automate account executive work between calls using a dynamic context graph — a sophisticated sales automation product for enterprise commercial teams."
+  },
+  {
+    "slug": "salespatriot",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Logistics, Supply Chain & Fleet",
+    "confidence": 0.68,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "SalesPatriot builds a back-office operating system for distributors and OEMs, automating sales and supply chain workflows — the distributor/OEM focus on supply chain and order management is industry-specific enough to fall in logistics and supply chain."
+  },
+  {
+    "slug": "salessift",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.90,
+    "adjacent": "Horizontal Work > Revenue > Marketing, Advertising & Growth",
+    "rationale": "SalesSift is an intelligent lead-sourcing platform using ML to surface and recommend leads — a focused sales prospecting tool for revenue teams across industries."
+  },
+  {
+    "slug": "saleswhale",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Sales & Prospecting",
+    "confidence": 0.90,
+    "adjacent": "Horizontal Work > Revenue > Customer Support & Success",
+    "rationale": "Saleswhale is an AI Sales Assistant that automates lead qualification via two-way email conversations — a classic sales-prospecting automation product that works across industries and buyer types."
+  },
+  {
+    "slug": "salient",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.85,
+    "adjacent": "Vertical Intelligence > Movement & Commerce > Automotive & Mobility Services",
+    "rationale": "Salient is an AI servicing platform for auto lenders specifically, automating lender workflows in collections and servicing — a lending-industry product requiring financial-services compliance and lender-specific distribution."
+  },
+  {
+    "slug": "salus",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "AI Security, Safety & Governance",
+    "confidence": 0.90,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Salus provides guardrails that validate AI agent actions before execution — a safety and governance layer preventing unauthorized or incorrect agent actions, directly serving AI builders who deploy autonomous agents."
+  },
+  {
+    "slug": "salvy",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "General Workflow & Back Office",
+    "confidence": 0.50,
+    "adjacent": null,
+    "rationale": "Salvy is a mobile carrier for businesses in Brazil — it appears in the AI corpus but is primarily a telecom product; the best available taxonomy fit is general business operations given the B2B SMB nature of the product."
+  },
+  {
+    "slug": "sameday",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Construction & Field Operations",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Revenue > Sales & Prospecting",
+    "rationale": "Sameday is the AI workforce for the trades (HVAC, plumbing, electrical), automating sales and revenue-critical customer interactions for home services and field-service contractors — a trades-specific vertical where the product depends on industry knowledge."
+  },
+  {
+    "slug": "samora-ai",
+    "l1": "Horizontal Work",
+    "l2": "Revenue",
+    "l3": "Customer Support & Success",
+    "confidence": 0.72,
+    "adjacent": "Enabling AI > Build & Orchestrate > Voice & Speech Infrastructure",
+    "rationale": "Samora runs multilingual voice operations for organizations with high-volume calling needs — the buyer is a business operations or customer success leader, and the product delivers customer interaction outcomes rather than voice infrastructure APIs."
+  },
+  {
+    "slug": "sandra-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Automotive & Mobility Services",
+    "confidence": 0.92,
+    "adjacent": "Horizontal Work > Revenue > Customer Support & Success",
+    "rationale": "Sandra AI builds an AI operating system specifically for car dealerships, replacing legacy dealer management software with AI-native tools — a deeply vertical product where dealership-specific workflows, inventory, and finance are central."
+  },
+  {
+    "slug": "sanifu",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "General Workflow & Back Office",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Business Operations > Finance, Accounting & Procurement",
+    "rationale": "Sanifu automates repetitive spreadsheet work for finance, marketing, operations, and revenue teams — a cross-functional workflow automation product without a single-industry focus."
+  },
+  {
+    "slug": "saphira-ai",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "AI Security, Safety & Governance",
+    "confidence": 0.72,
+    "adjacent": "Embodied AI > Robotics Platforms > General Robotics & Enabling Hardware",
+    "rationale": "Saphira is the enablement layer for physical AI safety certification, helping hardware products (industrial robots, autonomous systems) get safety certified and reach market faster — a governance and compliance infrastructure product for AI builders."
+  },
+  {
+    "slug": "sapling-ai",
+    "l1": "Enabling AI",
+    "l2": "Build & Orchestrate",
+    "l3": "AI App Builders & APIs",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Revenue > Customer Support & Success",
+    "rationale": "Sapling offers APIs and SDKs that help businesses integrate language models into their applications, including messaging assistance tools — a developer-facing platform for building AI-powered applications without starting from the model layer."
+  },
+  {
+    "slug": "sarus",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Pipelines & Transformation",
+    "confidence": 0.75,
+    "adjacent": "Enabling AI > Deploy & Control > AI Security, Safety & Governance",
+    "rationale": "Sarus solves privacy-preserving data access for analytics and ML, enabling organizations to use personal data without direct exposure — a data infrastructure product for AI teams needing compliant data pipelines."
+  },
+  {
+    "slug": "saturn",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Business Operations > Legal, Compliance & Risk",
+    "rationale": "Saturn builds compliance and back-office workflows for wealth managers — a financial-services-specific operating system that requires regulatory knowledge of wealth management, investment advisory rules, and client reporting."
+  },
+  {
+    "slug": "saudara-ai",
+    "l1": "Vertical Intelligence",
+    "l2": "Movement & Commerce",
+    "l3": "Logistics, Supply Chain & Fleet",
+    "confidence": 0.80,
+    "adjacent": "Vertical Intelligence > Industrial & Natural World > Manufacturing, Quality & Maintenance",
+    "rationale": "Saudara AI is an AI sourcing broker connecting US brands with vetted overseas factories — a supply chain intelligence product requiring expertise in global manufacturing sourcing, supplier vetting, and import logistics."
+  },
+  {
+    "slug": "savant",
+    "l1": "Horizontal Work",
+    "l2": "Business Operations",
+    "l3": "Enterprise Agents & AI Coworkers",
+    "confidence": 0.78,
+    "adjacent": "Horizontal Work > Knowledge & Creation > Search, Research & Analytics",
+    "rationale": "Savant is positioned as the company brain for AI-native enterprises — plugging into existing tools, capturing institutional knowledge, and enabling AI-powered work across business functions as a broad-purpose AI coworker platform."
+  },
+  {
+    "slug": "sazabi",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "DevOps, SRE & IT Operations",
+    "confidence": 0.80,
+    "adjacent": "Enabling AI > Deploy & Control > Evaluation, Observability & FinOps",
+    "rationale": "Sazabi is an AI-native observability platform for fast-moving engineering teams — an infrastructure monitoring and reliability product for software engineering organizations, distinct from AI-system-specific observability."
+  },
+  {
+    "slug": "sbx-robotics",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Synthetic & Multimodal Data",
+    "confidence": 0.90,
+    "adjacent": "Embodied AI > Robotics Platforms > General Robotics & Enabling Hardware",
+    "rationale": "SBX Robotics generates synthetic visual training data for robot vision using simulation — a pure synthetic data product for AI model development, serving robotics teams who need vision training datasets."
+  },
+  {
+    "slug": "scalar-field",
+    "l1": "Vertical Intelligence",
+    "l2": "Financial Services & Insurance",
+    "l3": "Banking, Lending, Payments & Investing",
+    "confidence": 0.88,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Scalar Field is building an agentic trading desk for capital markets — a financial trading product requiring deep market microstructure knowledge, regulatory compliance, and specialized distribution to trading firms."
+  },
+  {
+    "slug": "scale-ai",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Acquisition & Labeling",
+    "confidence": 0.92,
+    "adjacent": "Enabling AI > Data & Context > Data Pipelines & Transformation",
+    "rationale": "Scale AI is the canonical data-labeling and data infrastructure platform for AI development, providing human-in-the-loop annotation, evaluation, and data operations at scale for AI teams across industries."
+  },
+  {
+    "slug": "scanbase",
+    "l1": "Vertical Intelligence",
+    "l2": "Healthcare Delivery",
+    "l3": "Clinical Care, Diagnostics & Documentation",
+    "confidence": 0.78,
+    "adjacent": "Enabling AI > Build & Orchestrate > AI App Builders & APIs",
+    "rationale": "Scanbase provides an API that converts photos of rapid diagnostic tests into clinical results for medical companies — while API-shaped, the buyer is a medical company and the product value is diagnostic interpretation requiring healthcare expertise."
+  },
+  {
+    "slug": "scape",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Meetings, Documents & Collaboration",
+    "confidence": 0.82,
+    "adjacent": "Horizontal Work > Business Operations > General Workflow & Back Office",
+    "rationale": "Scape is an intelligent email inbox for professionals who spend most of their day in email — a cross-industry knowledge-worker productivity tool for inbox management and communication."
+  },
+  {
+    "slug": "schemeflow",
+    "l1": "Vertical Intelligence",
+    "l2": "Built World",
+    "l3": "Construction & Field Operations",
+    "confidence": 0.85,
+    "adjacent": "Vertical Intelligence > Public Sector > Government & Public Administration",
+    "rationale": "SchemeFlow generates technical reports for engineering and environmental review in construction projects — a construction-specific document automation product tied to permitting and regulatory review workflows."
+  },
+  {
+    "slug": "sciloop",
+    "l1": "Enabling AI",
+    "l2": "Data & Context",
+    "l3": "Data Acquisition & Labeling",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Models & Training > AI Research & Reasoning Systems",
+    "rationale": "Sciloop creates expert-level STEM reasoning problems that frontier models cannot solve, selling the data to AI labs for training — a specialized data labeling and feedback pipeline for improving model reasoning capabilities."
+  },
+  {
+    "slug": "scispot-io",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Labs, Trials & Biomanufacturing",
+    "confidence": 0.85,
+    "adjacent": "Enabling AI > Data & Context > Data Pipelines & Transformation",
+    "rationale": "Scispot is a customizable data infrastructure and tech stack specifically for biotech companies — a laboratory data and operations platform requiring life-science domain expertise and regulatory-aware data management."
+  },
+  {
+    "slug": "scoop",
+    "l1": "Vertical Intelligence",
+    "l2": "Life Sciences",
+    "l3": "Labs, Trials & Biomanufacturing",
+    "confidence": 0.90,
+    "adjacent": "Horizontal Work > Business Operations > Legal, Compliance & Risk",
+    "rationale": "Scoop builds AI agents that automate regulatory submissions for life sciences and speed up drug trials through document consolidation and prep — a deeply vertical product requiring FDA regulatory expertise and clinical trial knowledge."
+  },
+  {
+    "slug": "scope",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Evaluation, Observability & FinOps",
+    "confidence": 0.72,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Scope helps software companies measure and improve how AI agents discover and use their products — an observability and optimization layer for AI agent interactions, serving AI builders who need to understand agentic traffic."
+  },
+  {
+    "slug": "scopeai",
+    "l1": "Horizontal Work",
+    "l2": "Knowledge & Creation",
+    "l3": "Search, Research & Analytics",
+    "confidence": 0.75,
+    "adjacent": "Horizontal Work > Revenue > Customer Support & Success",
+    "rationale": "ScopeAI extracts insights from customer service conversations and communicates them to product and operations teams — a business intelligence and analytics tool that surfaces actionable signals from unstructured customer data."
+  },
+  {
+    "slug": "scott-ai",
+    "l1": "Horizontal Work",
+    "l2": "Software Engineering & IT",
+    "l3": "Coding, Build & Documentation",
+    "confidence": 0.80,
+    "adjacent": "Enabling AI > Build & Orchestrate > Agent Frameworks & Orchestration",
+    "rationale": "Scott AI is the planning layer for engineering teams using coding agents — it resolves alignment on what to build before agents write code, making it a software development planning and coordination tool for engineering teams."
+  },
+  {
+    "slug": "scout",
+    "l1": "Enabling AI",
+    "l2": "Deploy & Control",
+    "l3": "Inference, Serving & MLOps",
+    "confidence": 0.85,
+    "adjacent": "Horizontal Work > Software Engineering & IT > DevOps, SRE & IT Operations",
+    "rationale": "Scout provides CI/CD pipelines for ML teams — a machine learning operations product for deploying and validating ML models in production, serving AI builders who need streamlined model deployment workflows."
+  }
+]

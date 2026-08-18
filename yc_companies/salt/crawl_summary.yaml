@@ -1,0 +1,62 @@
+slug: salt
+name: SALT
+website: https://salt.pe
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://salt.pe
+    route: /
+    file: index.md
+    status: success
+    images_saved: 2
+  - url: https://www.salt.pe/faq
+    route: /faq
+    file: faq.md
+    status: success
+    images_saved: 0
+  - url: https://www.salt.pe/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 2
+  - url: https://www.salt.pe/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 4
+  - url: https://app.salt.pe/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.salt.pe/remittance
+    route: /remittance
+    file: remittance.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.salt.pe/_next/static/media/world-map.c79cb71a.svg?imwidth=1200
+    file: 01_world-map_c79cb71a.svg
+  - url: https://www.salt.pe/_next/static/media/ir-product-feature.8d702d6e.svg?imwidth=640
+    file: 02_ir-product-feature_8d702d6e.svg
+  - url: https://www.salt.pe/_next/static/media/world-map.c79cb71a.svg?imwidth=1200
+    file: 03_world-map_c79cb71a.svg
+  - url: https://www.salt.pe/_next/static/media/ir-product-feature.8d702d6e.svg?imwidth=640
+    file: 04_ir-product-feature_8d702d6e.svg
+  - url: >-
+      https://assets.superblog.ai/site_cuid_ckunzpgt125001pphuz4n48xp/images/what-is-gift-city-why-is-it-important-1718964064134-compressed.jpg
+    file: 05_what-is-gift-city-why-is-it-importan.jpg
+  - url: >-
+      https://assets.superblog.ai/site_cuid_ckunzpgt125001pphuz4n48xp/images/best-payment-gateways-in-india-1721649713318-compressed.jpg
+    file: 06_best-payment-gateways-in-india-17216.jpg
+  - url: >-
+      https://assets.superblog.ai/site_cuid_ckunzpgt125001pphuz4n48xp/images/5-reasons-to-use-salt-over-skydo-1719832553663-compressed.jpg
+    file: 07_5-reasons-to-use-salt-over-skydo-171.jpg
+  - url: >-
+      https://assets.superblog.ai/site_cuid_ckunzpgt125001pphuz4n48xp/images/tax-benefits-for-startups-1717498082543-compressed.jpg
+    file: 08_tax-benefits-for-startups-1717498082.jpg

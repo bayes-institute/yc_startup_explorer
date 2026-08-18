@@ -1,0 +1,58 @@
+slug: ekho
+name: Ekho
+website: https://www.ekho.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.ekho.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.ekho.com/case-studies/how-eurocycle-found-the-holy-grail-of-dealer-tech
+    route: /case-studies/how-eurocycle-found-the-holy-grail-of-dealer-tech
+    file: case-studies/how-eurocycle-found-the-holy-grail-of-dealer-tech.md
+    status: success
+    images_saved: 0
+  - url: https://www.ekho.com/use-case/dealership
+    route: /use-case/dealership
+    file: use-case/dealership.md
+    status: success
+    images_saved: 0
+  - url: https://www.ekho.com/use-case/dealer-group
+    route: /use-case/dealer-group
+    file: use-case/dealer-group.md
+    status: success
+    images_saved: 0
+  - url: https://www.ekho.com/use-case/oem-with-dealer-network
+    route: /use-case/oem-with-dealer-network
+    file: use-case/oem-with-dealer-network.md
+    status: success
+    images_saved: 0
+  - url: https://www.ekho.com/use-case/new-entrant-oem
+    route: /use-case/new-entrant-oem
+    file: use-case/new-entrant-oem.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.ekho.com/images/site/showcase-overlay-1.webp
+    file: 01_showcase-overlay-1.webp
+  - url: https://www.ekho.com/images/site/showcase-overlay-3.webp
+    file: 02_showcase-overlay-3.webp
+  - url: https://www.ekho.com/images/site/showcase-fg-sales-agent-auto.webp
+    file: 03_showcase-fg-sales-agent-auto.webp
+  - url: https://www.ekho.com/images/site/showcase-fg-tx-engine-auto.webp
+    file: 04_showcase-fg-tx-engine-auto.webp
+  - url: https://cdn.prod.website-files.com/68115553be6d044495b80221/698d5db909447a4226f36dc5_clovis.jpeg
+    file: 05_698d5db909447a4226f36dc5_clovis.jpeg
+  - url: https://cdn.prod.website-files.com/68115553be6d044495b80221/698d5db909447a4226f36dc5_clovis.jpeg
+    file: 06_698d5db909447a4226f36dc5_clovis.jpeg
+  - url: https://www.ekho.com/images/site/showcase-overlay-2.webp
+    file: 07_showcase-overlay-2.webp
+  - url: https://www.ekho.com/images/site/showcase-fg-website.webp
+    file: 08_showcase-fg-website.webp

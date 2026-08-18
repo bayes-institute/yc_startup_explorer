@@ -1,0 +1,57 @@
+slug: onegraph
+name: OneGraph
+url: https://www.ycombinator.com/companies/onegraph
+tagline: GraphQL API to connect all of the internet's APIs. Join us at Netlify!
+description: Connect Twitter, GitHub, Stripe, Salesforce, and more through the power of GraphQL. Acquired by Netlify in Q4 2021.
+batch: S18
+batch_name: Summer 2018
+status: Acquired
+year_founded: 2018
+team_size: 2
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - API
+  - GraphQL
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: APIs, Integration & Communication Infrastructure
+    confidence: 0.95
+    adjacent: Developer Platform & Infrastructure > Build, Test & Developer Experience
+    rationale: OneGraph is a GraphQL API gateway connecting Twitter, GitHub, Stripe, Salesforce, and more — a developer-facing API integration infrastructure product. It was acquired by Netlify, confirming its developer infrastructure positioning.
+tags: null
+links:
+  website: https://www.onegraph.com/
+  linkedin: https://linkedin.com/company/onegraph
+  twitter: https://twitter.com/onegraph
+  facebook: null
+  crunchbase: https://www.crunchbase.com/organization/onegraph
+  github: null
+founders:
+  - name: Sean Grove
+    role: Founder
+    bio: |-
+      Sean Grove builds systems that turn human intent into reliable software. At OpenAI he spent years in post‑training and alignment reasoning, helping develop model‑spec infrastructure and deliberative‑alignment techniques. He founded OneGraph (acquired by Netlify), was Principal Architect at Netlify, and now builds Linzumi.
+
+      Sean enjoys writing about himself in the third person. Sean hungry. Sean work hard.
+    twitter: https://x.com/sgrove
+    linkedin: https://www.linkedin.com/in/segrove/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/191f665e0d237b1ec833317705481175705c4b40.jpg
+  - name: Daniel Woelfel
+    role: Founder
+    bio: null
+    twitter: https://twitter.com/danielwoelfel
+    linkedin: https://linkedin.com/in/danielwoelfel
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/beac2fb5c7b8410c82c15eac74e5a15bea537203.jpg
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 1947
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/c737e9605e8441d79e97c3ae6c5b221915e552c9.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

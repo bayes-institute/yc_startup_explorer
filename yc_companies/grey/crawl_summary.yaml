@@ -1,0 +1,60 @@
+slug: grey
+name: Grey
+website: https://grey.co
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://grey.co
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://grey.co/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://grey.co/discover/travelers-and-tourists
+    route: /discover/travelers-and-tourists
+    file: discover/travelers-and-tourists.md
+    status: success
+    images_saved: 0
+  - url: https://grey.co/ar-dz/about
+    route: /ar-dz/about
+    file: ar-dz/about.md
+    status: success
+    images_saved: 0
+  - url: https://grey.co/fr-dz/about
+    route: /fr-dz/about
+    file: fr-dz/about.md
+    status: success
+    images_saved: 0
+  - url: https://grey.co/ar-eg/about
+    route: /ar-eg/about
+    file: ar-eg/about.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/6360022338a81bd6fdbb1145/6563c15e45db91a91be0603b_secion1%20curve.svg
+    file: 01_6563c15e45db91a91be0603b_secion1_20c.svg
+  - url: https://cdn.prod.website-files.com/6360022338a81bd6fdbb1145/6563c15e45db91a91be0605b_csr%20image.webp
+    file: 02_6563c15e45db91a91be0605b_csr_20image.webp
+  - url: https://cdn.prod.website-files.com/6360022338a81bd6fdbb1145/6563c15e45db91a91be0602e_zero.svg
+    file: 03_6563c15e45db91a91be0602e_zero.svg
+  - url: >-
+      https://cdn.prod.website-files.com/6360022338a81bd6fdbb1145/6563c15e45db91a91be06020_Grey%20Logo%20Lockup%20White%201.svg
+    file: 04_6563c15e45db91a91be06020_Grey_20Logo.svg
+  - url: >-
+      https://cdn.prod.website-files.com/6360022338a81bd6fdbb1145/6563c15e45db91a91be06020_Grey%20Logo%20Lockup%20White%201.svg
+    file: 05_6563c15e45db91a91be06020_Grey_20Logo.svg
+  - url: https://cdn.prod.website-files.com/6360022338a81bd6fdbb1145/69cbf863355f4ad2cb429a0a_global.svg
+    file: 06_69cbf863355f4ad2cb429a0a_global.svg
+  - url: https://cdn.prod.website-files.com/6360022338a81bd6fdbb1145/67981c6ae2863ff2fa0357d2_algeria.svg
+    file: 07_67981c6ae2863ff2fa0357d2_algeria.svg
+  - url: https://cdn.prod.website-files.com/6360022338a81bd6fdbb1145/668ea860c897c304f17f1c5a_Flags-1.svg
+    file: 08_668ea860c897c304f17f1c5a_Flags-1.svg

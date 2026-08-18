@@ -1,0 +1,66 @@
+slug: faire
+name: Faire
+website: https://www.faire.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.faire.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.faire.com/category/New%20Products
+    route: /category/New%20Products
+    file: category/New%20Products.md
+    status: success
+    images_saved: 0
+  - url: https://www.faire.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.faire.com/point-of-sale/about
+    route: /point-of-sale/about
+    file: point-of-sale/about.md
+    status: success
+    images_saved: 0
+  - url: https://www.faire.com/how-faire-works
+    route: /how-faire-works
+    file: how-faire-works.md
+    status: success
+    images_saved: 0
+  - url: https://www.faire.com/blog/
+    route: /blog/
+    file: blog.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://cdn.faire.com/fastly/7253458b1cde21d4c723066f9fc33b3b5bf15650e8befdf5604129e034b2f2d5.jpeg?dpr=1&format=jpg&height=311
+    file: 01_7253458b1cde21d4c723066f9fc33b3b5bf1.jpeg
+  - url: >-
+      https://cdn.faire.com/fastly/6164de963744276c4705cbd6565be56a2297c90095bc81fbfc76919d8f822409.jpeg?dpr=1&fit=crop&format=jpg&height=273&width=213
+    file: 02_6164de963744276c4705cbd6565be56a2297.jpeg
+  - url: >-
+      https://cdn.faire.com/fastly/58fce8ff194e74fd185edc31f044f0bfb416f16ea85e1d6a4c3bd84068a6bf75.jpeg?dpr=1&fit=crop&format=jpg&height=225&width=341
+    file: 03_58fce8ff194e74fd185edc31f044f0bfb416.jpeg
+  - url: >-
+      https://cdn.faire.com/fastly/00324922ee4a1346a5e6739a2f286ee6319eb1188824a5b88b36e8af809743c4.jpeg?dpr=1&fit=crop&format=jpg&height=330&width=290
+    file: 04_00324922ee4a1346a5e6739a2f286ee6319e.jpeg
+  - url: >-
+      https://cdn.faire.com/fastly/27686648d8c695643ca84d99338393449cee6a15d63bae15a4e05feebf1b8e27.jpeg?dpr=1&fit=crop&format=jpg&height=232&width=207
+    file: 05_27686648d8c695643ca84d99338393449cee.jpeg
+  - url: >-
+      https://cdn.faire.com/fastly/0e9e5b359c25391f9d7da05d372204d5f6e39d6012507099361c367c58093222.jpeg?dpr=1&fit=crop&format=jpg&height=273&width=213
+    file: 06_0e9e5b359c25391f9d7da05d372204d5f6e3.jpeg
+  - url: >-
+      https://cdn.faire.com/fastly/a3284f817f630875e07ed30327c66c52a563be9078e0ba629ba2e7bfab34bb92.jpeg?dpr=1&fit=crop&format=jpg&height=225&width=341
+    file: 07_a3284f817f630875e07ed30327c66c52a563.jpeg
+  - url: >-
+      https://cdn.faire.com/fastly/6204b797860c97373150a31dd40f6ebd0eaa2f41ad6a5db46c0fbb3e28aa2116.jpeg?dpr=1&fit=crop&format=jpg&height=330&width=290
+    file: 08_6204b797860c97373150a31dd40f6ebd0eaa.jpeg

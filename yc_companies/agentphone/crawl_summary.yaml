@@ -1,0 +1,58 @@
+slug: agentphone
+name: AgentPhone
+website: https://agentphone.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://agentphone.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://agentphone.ai/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://docs.agentphone.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://docs.agentphone.ai/integrations/connect-your-ai
+    route: /integrations/connect-your-ai
+    file: integrations/connect-your-ai.md
+    status: success
+    images_saved: 0
+  - url: https://docs.agentphone.ai/integrations/replit
+    route: /integrations/replit
+    file: integrations/replit.md
+    status: success
+    images_saved: 0
+  - url: https://docs.agentphone.ai/integrations/sim
+    route: /integrations/sim
+    file: integrations/sim.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://agentphone.ai/logo.png
+    file: 01_logo.png
+  - url: https://agentphone.ai/landing/trust/vercel.svg
+    file: 02_vercel.svg
+  - url: https://agentphone.ai/landing/trust/stripe.png
+    file: 03_stripe.png
+  - url: https://agentphone.ai/landing/trust/replit.png
+    file: 04_replit.png
+  - url: https://agentphone.ai/landing/trust/yc.png
+    file: 05_yc.png
+  - url: https://agentphone.ai/landing/brand/logomark.svg
+    file: 06_logomark.svg
+  - url: https://agentphone.ai/landing/hero/v2/glow-cluster.svg
+    file: 07_glow-cluster.svg
+  - url: https://agentphone.ai/landing/hero/v2/grid-line.svg
+    file: 08_grid-line.svg

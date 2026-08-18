@@ -1,0 +1,53 @@
+slug: actiondesk
+name: Actiondesk
+url: https://www.ycombinator.com/companies/actiondesk
+tagline: Access all your live data in one place
+description: As easy and flexible as a spreadsheet, as powerful as a BI tool
+batch: S19
+batch_name: Summer 2019
+status: Acquired
+year_founded: 2019
+team_size: 4
+location: New York City, NY
+city: New York City
+country: US
+industries:
+  - SaaS
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Data Analytics & Intelligence Software
+    l2: Business Intelligence & Self-Service Analytics
+    confidence: 0.85
+    adjacent: Business Operations & Productivity Software > No-Code, Low-Code & Internal Tools Platforms
+    rationale: Actiondesk positions as 'as easy as a spreadsheet, as powerful as a BI tool' for accessing live data in one place — a self-service analytics product for business users requiring no SQL depth.
+tags: null
+links:
+  website: https://www.actiondesk.io/
+  linkedin: https://www.linkedin.com/company/actiondesk
+  twitter: https://twitter.com/actiondesk
+  facebook: null
+  crunchbase: null
+  github: https://github.com/actiondesk
+founders:
+  - name: Jonathan Parisot
+    role: Founder
+    bio: Started Actiondesk (acquired by Datadog), now product leader at Datadog
+    twitter: https://twitter.com/JoParisot/
+    linkedin: https://www.linkedin.com/in/jonathan-parisot-10054625/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5e193df4161da5ac91ae7ffa2b2046381ebc75bc.jpg
+news:
+  - title: Datadog acquires Actiondesk | Datadog
+    url: https://www.datadoghq.com/blog/datadog-acquires-actiondesk/
+    date: Nov 12, 2023
+  - title: Actiondesk is a spreadsheet tool that works with live data – TechCrunch
+    url: https://techcrunch.com/2022/05/24/actiondesk-is-a-spreadsheet-tool-that-works-with-live-data/
+    date: May 24, 2022
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 12591
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/8171503f94fc45c98131f13274f03eda1037db64.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

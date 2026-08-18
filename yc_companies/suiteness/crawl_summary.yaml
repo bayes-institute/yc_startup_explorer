@@ -1,0 +1,40 @@
+slug: suiteness
+name: Suiteness
+website: https://www.suiteness.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.suiteness.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.suiteness.com/about_us
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.suiteness.com/abou"
+  - url: https://www.suiteness.com/best_price_guarantee
+    route: /best_price_guarantee
+    file: best_price_guarantee.md
+    status: success
+    images_saved: 0
+  - url: https://www.suiteness.com/suites
+    route: /suites
+    file: suites.md
+    status: success
+    images_saved: 0
+  - url: https://www.suiteness.com/suites/united-states/nevada/las-vegas
+    route: /suites/united-states/nevada/las-vegas
+    file: suites/united-states/nevada/las-vegas.md
+    status: success
+    images_saved: 0
+  - url: https://www.suiteness.com/suites/united-states/nevada/las-vegas/features/Accessible
+    route: /suites/united-states/nevada/las-vegas/features/Accessible
+    file: suites/united-states/nevada/las-vegas/features/Accessible.md
+    status: success
+    images_saved: 0
+images: []

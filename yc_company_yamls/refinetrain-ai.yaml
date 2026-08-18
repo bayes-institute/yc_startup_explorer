@@ -1,0 +1,44 @@
+slug: refinetrain-ai
+name: RefineTrain AI
+url: https://www.ycombinator.com/companies/refinetrain-ai
+tagline: AI agents rewriting & optimising your internal documentation for LLMs
+description: "We rewrite and optimise your internal documentation for AI, giving it deep enterprise context. This unlocks substantially better LLM results across all AI workflows.\r\n\r\nPROBLEM:\r\n--------------\r\n• AI teams struggle with LLM accuracy building AI workflows and agents because of messy, conflicting, fragmented internal knowledge.\r\n• Internal knowledge conflicts, uses undefined jargon and rely on unstated company assumptions & context.\r\n• LLMs are like Day 0 fresh hires – they can’t understand this documentation properly without someone explaining context to them.\r\n• Furthermore, vector search suffers from poorer retrieval accuracy when company context and terms are not present in a knowledge article\r\n\r\nWHAT WE DO\r\n-------------------\r\n• Clean & De-Conflict: Our AI agents read every doc, resolve contradictions, and builds content relationships.\r\n\r\n• Context Distillation: Our AI agents read & compare related docs, distills context and rewrites an LLM-optimised version of your internal documentation. Optional human-approval ensures 100% confidence in the output.\r\n\r\nTHE OUTCOME\r\n----------------------\r\n• Agents and chatbots that actually understand your enterprise context.\r\n• Retrieval that delivers precise, policy-aligned answers on the first try.\r\n• A living knowledge base that stays synchronized with every new doc revision.\r\n"
+batch: W22
+batch_name: Winter 2022
+status: Active
+year_founded: 2021
+team_size: 4
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - Artificial Intelligence
+  - B2B
+  - AI
+market_industries:
+  primary: AI
+  secondary: null
+  segment:
+    l1: Enabling AI
+    l2: Data & Context
+    l3: Data Pipelines & Transformation
+    confidence: 0.78
+    adjacent: Enabling AI > Models & Training > Training, Fine-tuning & Optimization
+    rationale: RefineTrain AI rewrites and optimises internal documentation for LLMs, creating AI-ready enterprise context — a data preparation and transformation product that feeds the AI stack rather than being an end-user application.
+tags: null
+links:
+  website: https://www.refinetrain.ai/
+  linkedin: https://www.linkedin.com/company/refinetrain
+  twitter: null
+  facebook: null
+  crunchbase: null
+  github: null
+founders: []
+news: []
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 25645
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/03071ce3a07e973ab68f83899cdb6582b849d58e.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

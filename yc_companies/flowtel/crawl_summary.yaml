@@ -1,0 +1,44 @@
+slug: flowtel
+name: Flowtel
+website: https://flowtel.ai
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 1
+skipped: null
+error: null
+pages:
+  - url: https://flowtel.ai
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.flowtel.ai/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 1
+  - url: https://www.flowtel.ai/book-demo
+    route: /book-demo
+    file: book-demo.md
+    status: success
+    images_saved: 0
+  - url: https://www.flowtel.ai/security
+    route: /security
+    file: security.md
+    status: success
+    images_saved: 0
+  - url: https://www.flowtel.ai/#main-content
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.flowtel.ai/forward-deployed
+    route: /forward-deployed
+    file: forward-deployed.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.flowtel.ai/Y_Combinator_logo_text_wordmark.png
+    file: 01_Y_Combinator_logo_text_wordmark.png

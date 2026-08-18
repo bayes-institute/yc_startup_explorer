@@ -1,0 +1,40 @@
+slug: conveo
+name: Conveo
+website: https://conveo.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://conveo.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://conveo.ai/use-cases/usage-experiences
+    route: /use-cases/usage-experiences
+    file: use-cases/usage-experiences.md
+    status: success
+    images_saved: 0
+  - url: https://conveo.ai/use-cases/brand-positioning-equity-insight
+    route: /use-cases/brand-positioning-equity-insight
+    file: use-cases/brand-positioning-equity-insight.md
+    status: success
+    images_saved: 0
+  - url: https://conveo.ai/use-cases/concept-creative-optimization
+    route: /use-cases/concept-creative-optimization
+    file: use-cases/concept-creative-optimization.md
+    status: success
+    images_saved: 0
+  - url: https://conveo.ai/use-cases/consumer-behavior
+    route: /use-cases/consumer-behavior
+    file: use-cases/consumer-behavior.md
+    status: success
+    images_saved: 0
+  - url: http://storylines.conveo.ai/
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"http://storylines.conveo.ai/\","
+images: []

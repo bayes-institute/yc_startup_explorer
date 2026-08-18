@@ -1,0 +1,60 @@
+slug: atlas
+name: Atlas
+website: https://atlas.kitchen
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://atlas.kitchen
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://atlas.kitchen/full-service-restaurants
+    route: /full-service-restaurants
+    file: full-service-restaurants.md
+    status: success
+    images_saved: 0
+  - url: https://atlas.kitchen/cafes-casual-restaurants
+    route: /cafes-casual-restaurants
+    file: cafes-casual-restaurants.md
+    status: success
+    images_saved: 0
+  - url: https://atlas.kitchen/quick-service-restaurants
+    route: /quick-service-restaurants
+    file: quick-service-restaurants.md
+    status: success
+    images_saved: 0
+  - url: https://atlas.kitchen/ghost-kitchens
+    route: /ghost-kitchens
+    file: ghost-kitchens.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://cdn.ploy.ai/98dc0839-9ad2-4448-8855-09adfc75be80/user/2b4d4b9d-slurp-66422791ba248bebd792f6d4-bottom-20hero-20image13-20may.webp
+    file: 01_2b4d4b9d-slurp-66422791ba248bebd792f.webp
+  - url: >-
+      https://cdn.ploy.ai/98dc0839-9ad2-4448-8855-09adfc75be80/user/aef1170e-slurp-69afb52782239e006250d2f7-top-20hero-20image-2010-20mar-20-1-.webp
+    file: 02_aef1170e-slurp-69afb52782239e006250d.webp
+  - url: https://cdn.prod.website-files.com/662630642b31a27be39b6066/662a2d2a28d7e784012470de_Rings.svg
+    file: 03_662a2d2a28d7e784012470de_Rings.svg
+  - url: >-
+      https://cdn.ploy.ai/98dc0839-9ad2-4448-8855-09adfc75be80/user/a5aa2c8c-slurp-664f0792a9dbf660c7f88a39-product-20imageatlas-20online-20mobile.webp
+    file: 04_a5aa2c8c-slurp-664f0792a9dbf660c7f88.webp
+  - url: >-
+      https://cdn.ploy.ai/98dc0839-9ad2-4448-8855-09adfc75be80/user/067062a3-slurp-6642de85101e7f33e05e803a-product-20image.webp
+    file: 05_067062a3-slurp-6642de85101e7f33e05e8.webp
+  - url: >-
+      https://cdn.ploy.ai/98dc0839-9ad2-4448-8855-09adfc75be80/user/7dc76f19-slurp-6642de859bda8a518f97c449-product-20image-5.webp
+    file: 06_7dc76f19-slurp-6642de859bda8a518f97c.webp
+  - url: >-
+      https://cdn.ploy.ai/98dc0839-9ad2-4448-8855-09adfc75be80/user/5cf00f00-slurp-6642e17820527bfc208e599b-product-20imagekiosk2.webp
+    file: 07_5cf00f00-slurp-6642e17820527bfc208e5.webp
+  - url: >-
+      https://cdn.ploy.ai/98dc0839-9ad2-4448-8855-09adfc75be80/user/aa89a511-slurp-6642de85bdc4a9d3c273d806-product-20image-1.webp
+    file: 08_aa89a511-slurp-6642de85bdc4a9d3c273d.webp

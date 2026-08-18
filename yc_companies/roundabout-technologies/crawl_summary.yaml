@@ -1,0 +1,56 @@
+slug: roundabout-technologies
+name: Roundabout Technologies
+website: https://roundabout.tech
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://roundabout.tech
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.roundabout.tech/san-anselmo-case-study
+    route: /san-anselmo-case-study
+    file: san-anselmo-case-study.md
+    status: success
+    images_saved: 0
+  - url: https://www.roundabout.tech/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.roundabout.tech/improve-safety
+    route: /improve-safety
+    file: improve-safety.md
+    status: success
+    images_saved: 0
+  - url: https://www.roundabout.tech/reduce-congestion
+    route: /reduce-congestion
+    file: reduce-congestion.md
+    status: success
+    images_saved: 0
+  - url: https://www.roundabout.tech/parametrix-hub-post-project-evaluation.pdf
+    status: failed
+    error: "page.goto: Download is starting\nCall log:\n\e[2m  - navigating to \"https://www.roundabout.tech/paramet"
+images:
+  - url: https://www.roundabout.tech/images/scott-schneider-quote-bg.webp
+    file: 01_scott-schneider-quote-bg.webp
+  - url: https://www.roundabout.tech/images/scott-schneider-quote-bg.webp
+    file: 02_scott-schneider-quote-bg.webp
+  - url: https://www.roundabout.tech/images/dashboard-vehicles.webp
+    file: 03_dashboard-vehicles.webp
+  - url: https://www.roundabout.tech/images/dashboard-delay-los.webp
+    file: 04_dashboard-delay-los.webp
+  - url: https://www.roundabout.tech/images/dashboard-safety.webp
+    file: 05_dashboard-safety.webp
+  - url: https://www.roundabout.tech/static/media/framer-01.11f3e2348794142bcaf1.webp
+    file: 06_framer-01_11f3e2348794142bcaf1.webp
+  - url: https://www.roundabout.tech/static/media/framer-02.9301b4faccaf412cb0c9.webp
+    file: 07_framer-02_9301b4faccaf412cb0c9.webp
+  - url: https://www.roundabout.tech/static/media/framer-03.f521831791731c7df13f.webp
+    file: 08_framer-03_f521831791731c7df13f.webp

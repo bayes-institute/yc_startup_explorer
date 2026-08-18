@@ -1,0 +1,43 @@
+slug: nectome
+name: Nectome
+website: https://nectome.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 2
+pages_failed: 3
+images_downloaded: 6
+skipped: null
+error: null
+pages:
+  - url: https://nectome.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 5
+  - url: https://nectome.com/research
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://nectome.com/research\","
+  - url: https://articles.nectome.com/archive
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://articles.nectome.com/a"
+  - url: https://nectome.com/our-process.html
+    route: /our-process.html
+    file: our-process.html.md
+    status: success
+    images_saved: 1
+  - url: https://nectome.com/index.html
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://nectome.com/index.html"
+images:
+  - url: https://nectome.com/images/sunset_background_still.webp
+    file: 01_sunset_background_still.webp
+  - url: https://nectome.com/images/couple_with_dog.webp
+    file: 02_couple_with_dog.webp
+  - url: https://nectome.com/images/brainsample.webp
+    file: 03_brainsample.webp
+  - url: https://nectome.com/images/nectome-logo.svg
+    file: 04_nectome-logo.svg
+  - url: https://nectome.com/images/nectome-logo.svg
+    file: 05_nectome-logo.svg
+  - url: https://nectome.com/images/whitematter.jpg
+    file: 06_whitematter.jpg

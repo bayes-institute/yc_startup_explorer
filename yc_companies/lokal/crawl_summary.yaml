@@ -1,0 +1,34 @@
+slug: lokal
+name: Lokal
+website: https://www.getlokalapp.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.getlokalapp.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+images:
+  - url: https://cdn.prod.website-files.com/68d0d8ab4e4fc8f255a1ea6c/68ef6658cbbddd1230ea976c_Lokal.webp
+    file: 01_68ef6658cbbddd1230ea976c_Lokal.webp
+  - url: https://cdn.prod.website-files.com/68d0d8ab4e4fc8f255a1ea6c/68ef66a28536ee39cd9830fb_agrilokal.webp
+    file: 02_68ef66a28536ee39cd9830fb_agrilokal.webp
+  - url: https://cdn.prod.website-files.com/68d0d8ab4e4fc8f255a1ea6c/68d25ee90dc9ca0e3ff6eabc_Lokal-matrimony.webp
+    file: 03_68d25ee90dc9ca0e3ff6eabc_Lokal-matri.webp
+  - url: https://cdn.prod.website-files.com/68d0d8ab4e4fc8f255a1ea6c/68ef9fd60f5e51e66455f307_Eaze.webp
+    file: 04_68ef9fd60f5e51e66455f307_Eaze.webp
+  - url: https://cdn.prod.website-files.com/68d0d8ab4e4fc8f255a1ea6c/68d25ee965a862a1272e2160_Group%202147227537.webp
+    file: 05_68d25ee965a862a1272e2160_Group_20214.webp
+  - url: https://cdn.prod.website-files.com/68d0d8ab4e4fc8f255a1ea6c/68d25ee879204c705e839160_Dostt.webp
+    file: 06_68d25ee879204c705e839160_Dostt.webp
+  - url: >-
+      https://cdn.prod.website-files.com/68d0d8ab4e4fc8f255a1ea6c/68ef696cd29d8d2ba242f9e5_f38f6e856a0bcf8101f4647069a1e8f4_sahi-jobs.webp
+    file: 07_68ef696cd29d8d2ba242f9e5_f38f6e856a0.webp
+  - url: https://cdn.prod.website-files.com/68d0d8ab4e4fc8f255a1ea6c/68efa0ba74d57db7c166de01_lokal-jobs.webp
+    file: 08_68efa0ba74d57db7c166de01_lokal-jobs.webp

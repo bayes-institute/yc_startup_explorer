@@ -1,0 +1,56 @@
+slug: openroll
+name: Openroll
+website: https://www.openroll.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.openroll.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.openroll.com/blog
+    status: failed
+    error: "page.goto: Timeout 10000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.openroll.com/blog\""
+  - url: https://www.openroll.com/blog/notion
+    route: /blog/notion
+    file: blog/notion.md
+    status: success
+    images_saved: 0
+  - url: https://www.openroll.com/blog/flock-safety
+    route: /blog/flock-safety
+    file: blog/flock-safety.md
+    status: success
+    images_saved: 0
+  - url: https://www.openroll.com/blog/viaplay-group
+    route: /blog/viaplay-group
+    file: blog/viaplay-group.md
+    status: success
+    images_saved: 0
+  - url: https://www.openroll.com/blog/shrm26
+    route: /blog/shrm26
+    file: blog/shrm26.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.openroll.com/logos/logo-banner.webp
+    file: 01_logo-banner.webp
+  - url: https://www.openroll.com/use-cases/headcount.webp
+    file: 02_headcount.webp
+  - url: https://www.openroll.com/product-pillars/faster-answers.webp
+    file: 03_faster-answers.webp
+  - url: https://www.openroll.com/product-pillars/less-repetition.webp
+    file: 04_less-repetition.webp
+  - url: https://www.openroll.com/product-pillars/clearer-insights.webp
+    file: 05_clearer-insights.webp
+  - url: https://www.openroll.com/product-pillars/full-context.webp
+    file: 06_full-context.webp
+  - url: https://www.openroll.com/openroll-logo.webp
+    file: 07_openroll-logo.webp
+  - url: https://www.openroll.com/openroll-logo.webp
+    file: 08_openroll-logo.webp

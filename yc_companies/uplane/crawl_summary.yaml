@@ -1,0 +1,42 @@
+slug: uplane
+name: Uplane
+website: https://uplane.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://uplane.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://uplane.com/why-us
+    route: /why-us
+    file: why-us.md
+    status: success
+    images_saved: 0
+  - url: https://uplane.com/about-us
+    route: /about-us
+    file: about-us.md
+    status: success
+    images_saved: 0
+  - url: https://uplane.com/product
+    route: /product
+    file: product.md
+    status: success
+    images_saved: 0
+  - url: https://uplane.com/enterprise-software
+    route: /enterprise-software
+    file: enterprise-software.md
+    status: success
+    images_saved: 0
+  - url: https://uplane.com/blogs
+    route: /blogs
+    file: blogs.md
+    status: success
+    images_saved: 0
+images: []

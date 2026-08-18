@@ -1,0 +1,67 @@
+<svg role="img" aria-labelledby="fig-speed-title fig-speed-desc" style="width:100%;min-width:43rem;height:auto;display:block;user-select:none;-webkit-user-select:none" viewBox="0 -14 790 549" xmlns="http://www.w3.org/2000/svg">
+  <title id="fig-speed-title">Decode speed versus intelligence</title>
+  <desc id="fig-speed-desc">Apple M4 Mac mini decode throughput is plotted on the horizontal axis from zero to 230 tokens/s, with the average of LCBv6, AIME 2026, HMMT 2026, and GPQA-D on the vertical axis from zero to ninety. Maple-Preview uses its dense 4-bit output head for the 169.6 tokens/s speed measurement and benchmark score of 78.72. Maple-Preview with FlashHead reaches 218 tokens/s with a benchmark score of 77.7225. Ternary Bonsai 27B (Qwen3.6 27B) is also ternary; every other measured speed comparison is a 4-bit configuration. The manually shaped guide has a maximum of 85 and is neither a best-fit nor point-interpolating curve; both Maple points, Ternary Bonsai, and LFM2-24B-A2B are excluded, with dashed sections outside the measured range.</desc>
+
+  <rect y="-14" width="790" height="549" fill="#F6F5F0"/>
+  <text x="50" y="24" style="font:500 17px 'Inter Tight','Inter',-apple-system,BlinkMacSystemFont,sans-serif;fill:#2F2D2A;letter-spacing:-.025em">Speed–quality frontier</text>
+
+  <g>
+    <g fill="none" stroke="#C0BCB4" stroke-width=".8">
+      <path d="M105 455H740"/><path d="M105 363.222H740"/><path d="M105 271.444H740"/><path d="M105 179.667H740"/><path d="M105 87.889H740"/><path d="M105 42H740"/>
+      <path d="M105 42V455"/><path d="M243.043 42V455"/><path d="M381.087 42V455"/><path d="M519.13 42V455"/><path d="M657.174 42V455"/><path d="M740 42V455"/>
+    </g>
+    <path d="M105 455H740" fill="none" stroke="#7D7972" stroke-width="1.1"/>
+    <g style="font:10px 'JetBrains Mono',ui-monospace,monospace;fill:#4F4C48;text-anchor:end">
+      <text x="97" y="458">0</text><text x="97" y="366.222">20</text><text x="97" y="274.444">40</text><text x="97" y="182.667">60</text><text x="97" y="90.889">80</text><text x="97" y="45">90</text>
+    </g>
+    <g style="font:10px 'JetBrains Mono',ui-monospace,monospace;fill:#4F4C48;text-anchor:middle">
+      <text x="105" y="473">0</text><text x="243.043" y="473">50</text><text x="381.087" y="473">100</text><text x="519.13" y="473">150</text><text x="657.174" y="473">200</text><text x="740" y="473">230</text>
+    </g>
+    <g style="fill:#353330;text-anchor:middle">
+      <text x="422.5" y="506" style="font:500 12px 'Inter',-apple-system,BlinkMacSystemFont,sans-serif">Decode throughput (tokens/s)</text>
+      <text x="422.5" y="521" style="font:500 8px 'JetBrains Mono',ui-monospace,monospace;fill:#66625C">(Mac mini M4)</text>
+    </g>
+    <g transform="translate(18 248.5) rotate(-90)" style="fill:#353330;text-anchor:middle">
+      <text y="-4" style="font:500 12px 'Inter',-apple-system,BlinkMacSystemFont,sans-serif">Average performance</text>
+      <text y="9" style="font:500 7.5px 'JetBrains Mono',ui-monospace,monospace;fill:#66625C">(LCBv6, AIME26, HMMT26, GPQA-D)</text>
+    </g>
+
+    <defs>
+      <clipPath id="frontier-measured-range">
+        <rect x="231.724" y="0" width="271.669" height="455"/>
+      </clipPath>
+    </defs>
+    <path d="M105 64.944C260 64.944 515 315 570.012 455"
+          fill="none" stroke="#303030" stroke-width="1.5" stroke-dasharray="3 3" stroke-linecap="round" opacity=".55"/>
+    <path d="M105 64.944C260 64.944 515 315 570.012 455"
+          fill="none" stroke="#303030" stroke-width="2.1" stroke-linecap="round" clip-path="url(#frontier-measured-range)"/>
+
+    <g fill="#303030" stroke="#F6F5F0" stroke-width="1.4">
+      <circle cx="288.048" cy="329.437" r="4.6"/>
+      <circle cx="231.731" cy="105.051" r="4.6"/>
+      <circle cx="436.304" cy="263.116" r="4.6"/>
+      <circle cx="503.394" cy="351.245" r="4.6"/>
+      <circle cx="203.011" cy="263.988" r="4.6"/>
+      <circle cx="288.233" cy="298.978" r="4.6"/>
+    </g>
+    <circle cx="141.167" cy="101.037" r="4.8" fill="#303030" stroke="#F6F5F0" stroke-width="1.4"/>
+
+    <line x1="573.243" y1="93.763" x2="706.957" y2="98.340" stroke="#E5484D" stroke-width="1.5"/>
+    <circle cx="573.243" cy="93.763" r="4.8" fill="#E5484D" stroke="#F6F5F0" stroke-width="1.2"/>
+    <circle cx="706.957" cy="98.340" r="4.8" fill="#E5484D" stroke="#F6F5F0" stroke-width="1.2"/>
+
+    <g style="font:10.5px 'Inter',-apple-system,BlinkMacSystemFont,sans-serif;fill:#303030">
+      <text x="288.048" y="346">LFM2-24B-A2B</text>
+      <text x="248" y="95">GPT-OSS-20B</text>
+      <text x="136.367" y="118"><tspan>Ternary Bonsai 27B</tspan><tspan x="136.367" dy="9">(Qwen3.6 27B)</tspan></text>
+      <text x="426" y="278" text-anchor="end">LFM2.5-8B-A1B</text>
+      <text x="514" y="344">LFM2.5-1.2B</text>
+      <text x="213" y="268">Gemma 4 E4B</text>
+      <text x="298" y="303">Gemma 4 E2B</text>
+    </g>
+
+    <text x="572" y="70" style="font:600 11px 'Inter',-apple-system,BlinkMacSystemFont,sans-serif;fill:#C93443">Maple-Preview</text>
+    <text x="698" y="75" text-anchor="middle" style="font:600 10.5px 'Inter',-apple-system,BlinkMacSystemFont,sans-serif;fill:#C93443"><tspan x="698">Maple-Preview</tspan><tspan x="698" dy="11">(Flash)</tspan></text>
+
+  </g>
+</svg>

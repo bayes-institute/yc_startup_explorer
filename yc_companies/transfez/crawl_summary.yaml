@@ -1,0 +1,58 @@
+slug: transfez
+name: Transfez
+website: https://www.itsjack.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.itsjack.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.itsjack.com/use-cases/global-remittance
+    route: /use-cases/global-remittance
+    file: use-cases/global-remittance.md
+    status: success
+    images_saved: 0
+  - url: https://www.itsjack.com/use-cases/payment-companies
+    route: /use-cases/payment-companies
+    file: use-cases/payment-companies.md
+    status: success
+    images_saved: 0
+  - url: https://www.itsjack.com/use-cases/smb
+    route: /use-cases/smb
+    file: use-cases/smb.md
+    status: success
+    images_saved: 0
+  - url: https://www.itsjack.com/api-solutions/api-disbursement
+    route: /api-solutions/api-disbursement
+    file: api-solutions/api-disbursement.md
+    status: success
+    images_saved: 0
+  - url: https://www.itsjack.com/api-solutions/api-fx-disburse
+    route: /api-solutions/api-fx-disburse
+    file: api-solutions/api-fx-disburse.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.itsjack.com/logo-client/jejak-imani.svg
+    file: 01_jejak-imani.svg
+  - url: https://www.itsjack.com/logo-client/jejak-imani.svg
+    file: 02_jejak-imani.svg
+  - url: https://www.itsjack.com/logo-client/holika-holika.svg
+    file: 03_holika-holika.svg
+  - url: https://www.itsjack.com/logo-client/holika-holika.svg
+    file: 04_holika-holika.svg
+  - url: https://www.itsjack.com/logo-client/from-island.svg
+    file: 05_from-island.svg
+  - url: https://www.itsjack.com/logo-client/from-island.svg
+    file: 06_from-island.svg
+  - url: https://www.itsjack.com/logo-client/adhimix-pci.svg
+    file: 07_adhimix-pci.svg
+  - url: https://www.itsjack.com/logo-client/adhimix-pci.svg
+    file: 08_adhimix-pci.svg

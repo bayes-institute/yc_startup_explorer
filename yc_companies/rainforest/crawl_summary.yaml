@@ -1,0 +1,15 @@
+slug: rainforest
+name: Rainforest
+website: https://www.rainforestqa.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 0
+pages_failed: 1
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.rainforestqa.com
+    status: failed
+    error: "page.goto: net::ERR_TOO_MANY_REDIRECTS at https://www.rainforestqa.com/\nCall log:\n\e[2m  - navigating"
+images: []

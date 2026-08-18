@@ -1,0 +1,58 @@
+slug: origami-2
+name: Origami
+website: https://origami.chat/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://origami.chat/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://origami.chat/use-cases
+    route: /use-cases
+    file: use-cases.md
+    status: success
+    images_saved: 0
+  - url: https://origami.chat/products/ai-research-agents
+    route: /products/ai-research-agents
+    file: products/ai-research-agents.md
+    status: success
+    images_saved: 0
+  - url: https://origami.chat/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://origami.chat/products/lead-generation
+    route: /products/lead-generation
+    file: products/lead-generation.md
+    status: success
+    images_saved: 0
+  - url: https://origami.chat/products/local-business
+    route: /products/local-business
+    file: products/local-business.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://origami.chat/SalesforcePROD.svg
+    file: 01_SalesforcePROD.svg
+  - url: https://origami.chat/SalesforcePROD.svg
+    file: 02_SalesforcePROD.svg
+  - url: https://origami.chat/GooglePROD.svg
+    file: 03_GooglePROD.svg
+  - url: https://origami.chat/GooglePROD.svg
+    file: 04_GooglePROD.svg
+  - url: https://origami.chat/data-sources/providers/google-maps.svg
+    file: 05_google-maps.svg
+  - url: https://origami.chat/product-hunt-top-post-badge.svg
+    file: 06_product-hunt-top-post-badge.svg
+  - url: https://origami.chat/SimAIPROD.svg
+    file: 07_SimAIPROD.svg
+  - url: https://origami.chat/RedesignPROD.svg
+    file: 08_RedesignPROD.svg

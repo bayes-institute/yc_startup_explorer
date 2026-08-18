@@ -1,0 +1,58 @@
+slug: iotflows-inc
+name: IoTFlows Inc
+website: https://www.iotflows.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.iotflows.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 7
+  - url: https://www.iotflows.com/products/beamtracker/pricing
+    route: /products/beamtracker/pricing
+    file: products/beamtracker/pricing.md
+    status: success
+    images_saved: 1
+  - url: https://www.iotflows.com/products/senseai/pricing
+    route: /products/senseai/pricing
+    file: products/senseai/pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.iotflows.com/products/senseai-embedded/pricing
+    route: /products/senseai-embedded/pricing
+    file: products/senseai-embedded/pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.iotflows.com/products/beamtracker
+    route: /products/beamtracker
+    file: products/beamtracker.md
+    status: success
+    images_saved: 0
+  - url: https://www.iotflows.com/products/senseai
+    route: /products/senseai
+    file: products/senseai.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.iotflows.com/images/home-page/health-page-overview-dark.png
+    file: 01_health-page-overview-dark.png
+  - url: https://www.iotflows.com/images/beamtracker/renders/beamtracker_double_sideR.webp
+    file: 02_beamtracker_double_sideR.webp
+  - url: https://www.iotflows.com/images/features/track_machines_screen_white.webp
+    file: 03_track_machines_screen_white.webp
+  - url: https://www.iotflows.com/images/IoTFlowsLogoWhiteFont.png
+    file: 04_IoTFlowsLogoWhiteFont.png
+  - url: https://www.iotflows.com/images/IoTFlowsLogoBlackFont.png
+    file: 05_IoTFlowsLogoBlackFont.png
+  - url: https://www.iotflows.com/images/SenseAi/doubleAngledSenseAi.webp
+    file: 06_doubleAngledSenseAi.webp
+  - url: https://www.iotflows.com/images/senseAiEmbedded/embedded_double.webp
+    file: 07_embedded_double.webp
+  - url: https://www.iotflows.com/images/IoTFlowsLogoBlackFont.png
+    file: 08_IoTFlowsLogoBlackFont.png

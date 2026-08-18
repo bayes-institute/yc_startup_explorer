@@ -1,0 +1,64 @@
+slug: miru-ml
+name: Miru
+website: https://www.mirurobotics.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.mirurobotics.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 5
+  - url: https://www.mirurobotics.com/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 2
+  - url: >-
+      https://www.mirurobotics.com/blog/5-lessons-for-building-robotics-products-customers-come-back-to-with-nick-akiona-principal-engineer-architect-at-aescape
+    route: >-
+      /blog/5-lessons-for-building-robotics-products-customers-come-back-to-with-nick-akiona-principal-engineer-architect-at-aescape
+    file: >-
+      blog/5-lessons-for-building-robotics-products-customers-come-back-to-with-nick-akiona-principal-engineer-architect-at-aescape.md
+    status: success
+    images_saved: 1
+  - url: >-
+      https://www.mirurobotics.com/blog/the-make-or-break-function-in-robotics-matthew-leitch-senior-director-of-product-ops-pickle-robot-scaling-robotics-episode-13
+    route: >-
+      /blog/the-make-or-break-function-in-robotics-matthew-leitch-senior-director-of-product-ops-pickle-robot-scaling-robotics-episode-13
+    file: >-
+      blog/the-make-or-break-function-in-robotics-matthew-leitch-senior-director-of-product-ops-pickle-robot-scaling-robotics-episode-13.md
+    status: success
+    images_saved: 0
+  - url: https://www.mirurobotics.com/blog?category=featured
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://docs.mirurobotics.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.mirurobotics.com/assets/logo-DJXmLm5y.svg
+    file: 01_logo-DJXmLm5y.svg
+  - url: https://www.mirurobotics.com/assets/logo-DJXmLm5y.svg
+    file: 02_logo-DJXmLm5y.svg
+  - url: https://www.mirurobotics.com/assets/pickle-robot-logo-deby4M_3.png
+    file: 03_pickle-robot-logo-deby4M_3.png
+  - url: https://www.mirurobotics.com/assets/general-catalyst-logo-Bww5aRp2.svg
+    file: 04_general-catalyst-logo-Bww5aRp2.svg
+  - url: https://www.mirurobotics.com/assets/neil-macintyre-WSut4p-t.png
+    file: 05_neil-macintyre-WSut4p-t.png
+  - url: https://www.mirurobotics.com/assets/logo-DJXmLm5y.svg
+    file: 06_logo-DJXmLm5y.svg
+  - url: https://www.mirurobotics.com/assets/logo-DJXmLm5y.svg
+    file: 07_logo-DJXmLm5y.svg
+  - url: https://www.mirurobotics.com/assets/logo-DJXmLm5y.svg
+    file: 08_logo-DJXmLm5y.svg

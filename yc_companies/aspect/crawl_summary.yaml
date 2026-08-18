@@ -1,0 +1,33 @@
+slug: aspect
+name: Aspect
+website: https://aspect.app
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://aspect.app
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+images:
+  - url: https://forsale.spaceship-cdn.com/static/latest/4.latest/assets/fonts/regular-tick.svg
+    file: 01_regular-tick.svg
+  - url: https://forsale.spaceship-cdn.com/static/latest/4.latest/assets/fonts/regular-tick.svg
+    file: 02_regular-tick.svg
+  - url: https://forsale.spaceship-cdn.com/static/latest/4.latest/assets/fonts/regular-tick.svg
+    file: 03_regular-tick.svg
+  - url: https://forsale.spaceship-cdn.com/static/latest/4.latest/assets/fonts/alert-info-filled.svg
+    file: 04_alert-info-filled.svg
+  - url: https://forsale.spaceship-cdn.com/static/latest/4.latest/assets/fonts/visa-grayscale.svg
+    file: 05_visa-grayscale.svg
+  - url: https://forsale.spaceship-cdn.com/static/latest/4.latest/assets/fonts/mastercard-grayscale.svg
+    file: 06_mastercard-grayscale.svg
+  - url: https://forsale.spaceship-cdn.com/static/latest/4.latest/assets/fonts/american-express-grayscale.svg
+    file: 07_american-express-grayscale.svg
+  - url: https://forsale.spaceship-cdn.com/static/latest/4.latest/assets/fonts/discover-grayscale.svg
+    file: 08_discover-grayscale.svg

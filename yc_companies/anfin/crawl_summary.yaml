@@ -1,0 +1,58 @@
+slug: anfin
+name: Anfin
+website: https://anfin.vn/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://anfin.vn/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 2
+  - url: https://anfin.vn/san-pham-co-phieu/
+    route: /san-pham-co-phieu/
+    file: san-pham-co-phieu.md
+    status: success
+    images_saved: 4
+  - url: https://anfin.vn/gioi-thieu-ve-anfin
+    route: /gioi-thieu-ve-anfin
+    file: gioi-thieu-ve-anfin.md
+    status: success
+    images_saved: 2
+  - url: https://anfin.vn/app/market/
+    route: /app/market/
+    file: app/market.md
+    status: success
+    images_saved: 0
+  - url: https://hanghoa.anfin.vn/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://hanghoa.anfin.vn/giao-dich-demo/
+    route: /giao-dich-demo/
+    file: giao-dich-demo.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://anfin.vn/landing-page/iPhone16.webp
+    file: 01_iPhone16.webp
+  - url: https://anfin.vn/landing-page/iPhone15.webp
+    file: 02_iPhone15.webp
+  - url: https://anfin.vn/landing-page/iPhone16.webp
+    file: 03_iPhone16.webp
+  - url: https://anfin.vn/landing-page/iPhone15.webp
+    file: 04_iPhone15.webp
+  - url: https://anfin.vn/landing-page/AppStore.svg
+    file: 05_AppStore.svg
+  - url: https://anfin.vn/landing-page/GooglePlay.svg
+    file: 06_GooglePlay.svg
+  - url: https://anfin.vn/landing-page/iPhone16.webp
+    file: 07_iPhone16.webp
+  - url: https://anfin.vn/landing-page/iPhone15.webp
+    file: 08_iPhone15.webp

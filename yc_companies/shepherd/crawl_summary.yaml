@@ -1,0 +1,60 @@
+slug: shepherd
+name: Shepherd
+website: https://shepherdinsurance.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://shepherdinsurance.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.shepherdinsurance.com/products
+    route: /products
+    file: products.md
+    status: success
+    images_saved: 0
+  - url: https://www.shepherdinsurance.com/products/primary-casualty
+    route: /products/primary-casualty
+    file: products/primary-casualty.md
+    status: success
+    images_saved: 0
+  - url: https://www.shepherdinsurance.com/products/excess-casualty
+    route: /products/excess-casualty
+    file: products/excess-casualty.md
+    status: success
+    images_saved: 0
+  - url: https://www.shepherdinsurance.com/products/builders-risk
+    route: /products/builders-risk
+    file: products/builders-risk.md
+    status: success
+    images_saved: 0
+  - url: https://www.shepherdinsurance.com/case-studies/tailored-builders-risk-solution-for-site-roadway-project-in-wa
+    route: /case-studies/tailored-builders-risk-solution-for-site-roadway-project-in-wa
+    file: case-studies/tailored-builders-risk-solution-for-site-roadway-project-in-wa.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/6941fd8f651ca29cd5bc3597/69610f8e01715e065592a3a5_Rectangle%20191.webp
+    file: 01_69610f8e01715e065592a3a5_Rectangle_2.webp
+  - url: https://cdn.prod.website-files.com/6941fd8f651ca29cd5bc3597/695acdd5ec64ef30d0795208_Rectangle%2062.webp
+    file: 02_695acdd5ec64ef30d0795208_Rectangle_2.webp
+  - url: https://cdn.prod.website-files.com/6941fd8f651ca29cd5bc3597/69611033b8a3f81c4c8dc954_Rectangle%2084.webp
+    file: 03_69611033b8a3f81c4c8dc954_Rectangle_2.webp
+  - url: https://cdn.prod.website-files.com/6941fd8f651ca29cd5bc3597/69611033a32faf015d487b68_Rectangle%20269.webp
+    file: 04_69611033a32faf015d487b68_Rectangle_2.webp
+  - url: https://cdn.prod.website-files.com/6941fd8f651ca29cd5bc3597/69611033e71fcc4ed2a3ab81_Rectangle%20272.webp
+    file: 05_69611033e71fcc4ed2a3ab81_Rectangle_2.webp
+  - url: https://cdn.prod.website-files.com/6941fd8f651ca29cd5bc3597/69611033a5e7dcd7b19d41f1_Rectangle%20273.webp
+    file: 06_69611033a5e7dcd7b19d41f1_Rectangle_2.webp
+  - url: >-
+      https://cdn.prod.website-files.com/6941fd8f651ca29cd5bc3597/696fcef56a3dcace0c796868_Speed%20that%20keeps%20pace.gif
+    file: 07_696fcef56a3dcace0c796868_Speed_20tha.gif
+  - url: >-
+      https://cdn.prod.website-files.com/6941fd8f651ca29cd5bc3597/696fcef568e96e22921af758_Intelligence%20that%20rewards.gif
+    file: 08_696fcef568e96e22921af758_Intelligenc.gif

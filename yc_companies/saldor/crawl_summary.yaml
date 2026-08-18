@@ -1,0 +1,21 @@
+slug: saldor
+name: Saldor
+website: https://saldor.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 0
+images_downloaded: 2
+skipped: null
+error: null
+pages:
+  - url: https://saldor.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 2
+images:
+  - url: https://saldor.com/assets/saldor-wordmark-tight.png
+    file: 01_saldor-wordmark-tight.png
+  - url: https://saldor.com/assets/saldor-wordmark-tight.png
+    file: 02_saldor-wordmark-tight.png

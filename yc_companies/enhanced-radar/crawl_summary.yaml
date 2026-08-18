@@ -1,0 +1,63 @@
+slug: enhanced-radar
+name: Enhanced Radar
+website: https://www.enhancedradar.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.enhancedradar.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 4
+  - url: https://www.enhancedradar.com/enhanced-radar-raises-7-million-to-accelerate-growth
+    route: /enhanced-radar-raises-7-million-to-accelerate-growth
+    file: enhanced-radar-raises-7-million-to-accelerate-growth.md
+    status: success
+    images_saved: 4
+  - url: https://www.enhancedradar.com/runway-incursions
+    route: /runway-incursions
+    file: runway-incursions.md
+    status: success
+    images_saved: 0
+  - url: https://www.enhancedradar.com/y4
+    route: /y4
+    file: y4.md
+    status: success
+    images_saved: 0
+  - url: https://www.enhancedradar.com/join-enhanced-radar
+    route: /join-enhanced-radar
+    file: join-enhanced-radar.md
+    status: success
+    images_saved: 0
+  - url: https://runway.enhancedradar.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://cdn.prod.website-files.com/6934b910caa2e944e7d44c93/6934b910caa2e944e7d44c9f_Vector%20142%20(Stroke)%20(1).svg
+    file: 01_6934b910caa2e944e7d44c9f_Vector_2014.svg
+  - url: >-
+      https://cdn.prod.website-files.com/6934b910caa2e944e7d44c93/6934b910caa2e944e7d44c9f_Vector%20142%20(Stroke)%20(1).svg
+    file: 02_6934b910caa2e944e7d44c9f_Vector_2014.svg
+  - url: >-
+      https://cdn.prod.website-files.com/6934b910caa2e944e7d44c93/6934b910caa2e944e7d44c9f_Vector%20142%20(Stroke)%20(1).svg
+    file: 03_6934b910caa2e944e7d44c9f_Vector_2014.svg
+  - url: >-
+      https://cdn.prod.website-files.com/6934b910caa2e944e7d44c93/6934b910caa2e944e7d44c9f_Vector%20142%20(Stroke)%20(1).svg
+    file: 04_6934b910caa2e944e7d44c9f_Vector_2014.svg
+  - url: >-
+      https://cdn.prod.website-files.com/6934b910caa2e944e7d44c93/69feb17fad1c309e1d9ed6c9_spacecadet-text-logo%201%20%5BVectorized%5D.svg
+    file: 05_69feb17fad1c309e1d9ed6c9_spacecadet-.svg
+  - url: https://cdn.prod.website-files.com/6934b910caa2e944e7d44c93/69feb17f57618276d6f44b43_Logo.svg-1.svg
+    file: 06_69feb17f57618276d6f44b43_Logo_svg-1.svg
+  - url: https://cdn.prod.website-files.com/6934b910caa2e944e7d44c93/69feb17f7ec7ecc8f896d678_y_combinator_logo.svg.svg
+    file: 07_69feb17f7ec7ecc8f896d678_y_combinato.svg
+  - url: https://cdn.prod.website-files.com/6934b910caa2e944e7d44c93/69feb17f50b54d21b1f93f89_Page-1.svg
+    file: 08_69feb17f50b54d21b1f93f89_Page-1.svg

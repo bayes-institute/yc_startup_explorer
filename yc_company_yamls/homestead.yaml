@@ -1,0 +1,61 @@
+slug: homestead
+name: Homestead
+url: https://www.ycombinator.com/companies/homestead
+tagline: Homestead is a real estate development platform for homeowners
+description: 'Homestead enables homeowners to become their own real estate developer. We''re empowering homeowners, allowing them to take advantage of California''s new $6T regulatory opportunity: SB9. SB9 allows homeowners to split their lots in half, build a new unit, and sell it on the open market. Use our website to see if a property qualifies for our services.'
+batch: W20
+batch_name: Winter 2020
+status: Inactive
+year_founded: 2020
+team_size: 14
+location: Los Angeles, CA
+city: Los Angeles
+country: US
+industries:
+  - FinOps
+  - Marketplace
+  - Proptech
+market_industries:
+  primary: Real Estate & Construction
+  secondary: Commerce & Marketplaces
+  segment:
+    l1: Real Estate Transaction & Marketplace
+    l2: Residential Purchase & Sales
+    confidence: 0.78
+    adjacent: Construction Technology > Physical Construction & Delivery
+    rationale: Platform enabling homeowners to develop and split lots (SB9 in California). Facilitates property sales/development transactions; matches buyer with opportunity.
+tags: null
+links:
+  website: https://www.myhomestead.com/
+  linkedin: https://www.linkedin.com/company/homesteadfutures/
+  twitter: null
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Samuel Schneider
+    role: Founder
+    bio: I want to build cool things—ideally, people will want them.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/samuelrschneider/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/85c451564568bb44cd96a8b71833233d7edaac5b.jpg
+  - name: Sean Phillips
+    role: Founder
+    bio: null
+    twitter: null
+    linkedin: https://www.linkedin.com/in/sean-m-phillips/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/dfaf69a102a720b50eb826df5e7e1bcb038ceb1d.jpg
+news:
+  - title: This New Company Wants to Help Homeowners Turn Their Unused Spaces Into Rentable ADUs - Dwell
+    url: https://www.dwell.com/article/homestead-adu-conversion-company-los-angeles-7654bc63
+    date: Dec 27, 2021
+  - title: This New Company Wants to Help Homeowners Turn Their Unused Spaces Into Rentable ADUs - Dwell
+    url: https://www.dwell.com/article/homestead-adu-conversion-company-los-angeles-7654bc63
+    date: Jun 16, 2021
+launches: []
+job_postings_count: 0
+meta:
+  company_id: 13166
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/0550d8ea74722eb5cd34da132bd5a603a99c8fbf.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

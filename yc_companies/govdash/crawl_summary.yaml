@@ -1,0 +1,71 @@
+slug: govdash
+name: GovDash
+website: https://govdash.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 7
+pages_failed: 0
+images_downloaded: 8
+error: null
+pages:
+  - url: https://govdash.com/
+    route: /
+    file: index.md
+    status: success
+    images: 8
+  - url: >-
+      https://www.govdash.com/blog/how-onezero-solutions-cut-time-to-pink-team-drafts-by-50-and-centralized-capture-with-govdash?
+    route: /blog/how-onezero-solutions-cut-time-to-pink-team-drafts-by-50-and-centralized-capture-with-govdash
+    file: blog/how-onezero-solutions-cut-time-to-pink-team-drafts-by-50-and-centralized-capture-with-govdash.md
+    status: success
+    images: 0
+  - url: https://www.govdash.com/blog/how-aqe-solutions-found-hidden-opportunities-worth-millions?
+    route: /blog/how-aqe-solutions-found-hidden-opportunities-worth-millions
+    file: blog/how-aqe-solutions-found-hidden-opportunities-worth-millions.md
+    status: success
+    images: 0
+  - url: https://www.govdash.com/platform?
+    route: /platform
+    file: platform.md
+    status: success
+    images: 0
+  - url: https://www.govdash.com/markets/enterprise?
+    route: /markets/enterprise
+    file: markets/enterprise.md
+    status: success
+    images: 0
+  - url: https://www.govdash.com/customer-stories?
+    route: /customer-stories
+    file: customer-stories.md
+    status: success
+    images: 0
+  - url: https://www.govdash.com/blog/how-gap-solutions-tripled-its-pipeline-and-unified-bd-operations-with-govdash?
+    route: /blog/how-gap-solutions-tripled-its-pipeline-and-unified-bd-operations-with-govdash
+    file: blog/how-gap-solutions-tripled-its-pipeline-and-unified-bd-operations-with-govdash.md
+    status: success
+    images: 0
+images:
+  - url: https://www.govdash.com/logos/endurion.webp
+    file: 01_endurion.webp
+    alt: Endurion
+  - url: https://www.govdash.com/logos/endurion.webp
+    file: 02_endurion.webp
+    alt: Endurion
+  - url: https://www.govdash.com/logos/endurion.webp
+    file: 03_endurion.webp
+    alt: Endurion
+  - url: https://www.govdash.com/logos/Endurion_Spanned_white.webp
+    file: 04_Endurion_Spanned_white.webp
+    alt: Endurion
+  - url: https://www.govdash.com/logos/aurex.webp
+    file: 05_aurex.webp
+    alt: Aurex
+  - url: https://www.govdash.com/logos/JANUSLogoRebrand-white.webp
+    file: 06_JANUSLogoRebrand-white.webp
+    alt: JANUS
+  - url: https://www.govdash.com/logos/Endurion_Spanned_white.webp
+    file: 07_Endurion_Spanned_white.webp
+    alt: Endurion
+  - url: https://www.govdash.com/logos/aurex.webp
+    file: 08_aurex.webp
+    alt: Aurex

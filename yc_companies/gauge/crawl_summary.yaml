@@ -1,0 +1,59 @@
+slug: gauge
+name: Gauge
+website: https://withgauge.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://withgauge.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.withgauge.com/features/prompt-tracking/
+    route: /features/prompt-tracking/
+    file: features/prompt-tracking.md
+    status: success
+    images_saved: 0
+  - url: https://www.withgauge.com/features/action-center/
+    route: /features/action-center/
+    file: features/action-center.md
+    status: success
+    images_saved: 0
+  - url: https://www.withgauge.com/features/content-engine/
+    route: /features/content-engine/
+    file: features/content-engine.md
+    status: success
+    images_saved: 0
+  - url: https://www.withgauge.com/features/chatgpt-ads/
+    route: /features/chatgpt-ads/
+    file: features/chatgpt-ads.md
+    status: success
+    images_saved: 0
+  - url: https://www.withgauge.com/features/ask-gauge/
+    route: /features/ask-gauge/
+    file: features/ask-gauge.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://www.withgauge.com/assets/692561c9449d06759bc7e337/69259ce5a9a9acddb5f985e6_e755dc89e253007552d1140d5629c04f_AI%20SEARCHING.webp
+    file: 01_69259ce5a9a9acddb5f985e6_e755dc89e25.webp
+  - url: https://www.withgauge.com/assets/692561c9449d06759bc7e337/6925baf811a123f964a9f354_BG.svg
+    file: 02_6925baf811a123f964a9f354_BG.svg
+  - url: https://www.withgauge.com/assets/692561c9449d06759bc7e337/692595f829954647a4ed19a5_Hero%20Graphic.webp
+    file: 03_692595f829954647a4ed19a5_Hero_20Grap.webp
+  - url: https://www.withgauge.com/assets/692561c9449d06759bc7e337/693a06ddd454ce93bc86f01c_ava_logo.svg
+    file: 04_693a06ddd454ce93bc86f01c_ava_logo.svg
+  - url: https://www.withgauge.com/assets/692561c9449d06759bc7e337/693a06ddd454ce93bc86f01c_ava_logo.svg
+    file: 05_693a06ddd454ce93bc86f01c_ava_logo.svg
+  - url: https://www.withgauge.com/assets/logos/resend-wordmark.svg
+    file: 06_resend-wordmark.svg
+  - url: https://www.withgauge.com/assets/logos/resend-wordmark.svg
+    file: 07_resend-wordmark.svg
+  - url: https://www.withgauge.com/assets/692561c9449d06759bc7e337/692596164f9438b81d0f9581_Hero%20BG%20(1).svg
+    file: 08_692596164f9438b81d0f9581_Hero_20BG_2.svg

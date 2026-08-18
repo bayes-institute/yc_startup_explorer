@@ -1,0 +1,62 @@
+slug: heroic-labs
+name: Heroic Labs
+website: http://heroiclabs.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://heroiclabs.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://heroiclabs.com/pricing/
+    route: /pricing/
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://heroiclabs.com/customers/
+    route: /customers/
+    file: customers.md
+    status: success
+    images_saved: 0
+  - url: https://heroiclabs.com/categories/case-studies/
+    route: /categories/case-studies/
+    file: categories/case-studies.md
+    status: success
+    images_saved: 0
+  - url: https://heroiclabs.com/about/
+    route: /about/
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://heroiclabs.com/blog/kwalee-case-study/
+    route: /blog/kwalee-case-study/
+    file: blog/kwalee-case-study.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://heroiclabs.com/images/posts/2026/pixel-flow-homepage-feature_hu9462381921922526124.webp
+    file: 01_pixel-flow-homepage-feature_hu946238.webp
+  - url: https://heroiclabs.com/images/common/asteroids.svg
+    file: 02_asteroids.svg
+  - url: https://heroiclabs.com/images/common/asteroids2.svg
+    file: 03_asteroids2.svg
+  - url: https://heroiclabs.com/images/common/asteroids2.svg
+    file: 04_asteroids2.svg
+  - url: >-
+      https://heroiclabs.com/images/pages/index/logos/zynga-white.f493069e198478006c8f6df6f73f543d22f2f04106058fa70ff58852d6d814bd.svg
+    file: 05_zynga-white_f493069e198478006c8f6df6.svg
+  - url: >-
+      https://heroiclabs.com/images/pages/index/logos/zynga-white.f493069e198478006c8f6df6f73f543d22f2f04106058fa70ff58852d6d814bd.svg
+    file: 06_zynga-white_f493069e198478006c8f6df6.svg
+  - url: >-
+      https://heroiclabs.com/images/pages/index/logos/paradox-white.1f4a6cd4effb15acf5cdb71b1662f28138b76545ec2dcb1e9aca91e34d5ebb05.svg
+    file: 07_paradox-white_1f4a6cd4effb15acf5cdb7.svg
+  - url: >-
+      https://heroiclabs.com/images/pages/index/logos/paradox-white.1f4a6cd4effb15acf5cdb71b1662f28138b76545ec2dcb1e9aca91e34d5ebb05.svg
+    file: 08_paradox-white_1f4a6cd4effb15acf5cdb7.svg

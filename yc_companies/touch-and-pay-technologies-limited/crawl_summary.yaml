@@ -1,0 +1,42 @@
+slug: touch-and-pay-technologies-limited
+name: Touch and Pay Technologies Limited
+website: https://touchandpay.me/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://touchandpay.me/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://touchandpay.me/use-cases
+    route: /use-cases
+    file: use-cases.md
+    status: success
+    images_saved: 0
+  - url: https://touchandpay.me/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://touchandpay.me/information_security_policy
+    route: /information_security_policy
+    file: information_security_policy.md
+    status: success
+    images_saved: 0
+  - url: https://touchandpay.me/faqs
+    route: /faqs
+    file: faqs.md
+    status: success
+    images_saved: 0
+  - url: https://touchandpay.me/coming-soon
+    route: /coming-soon
+    file: coming-soon.md
+    status: success
+    images_saved: 0
+images: []

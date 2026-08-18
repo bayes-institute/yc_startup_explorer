@@ -1,0 +1,60 @@
+slug: ochre-bio
+name: Ochre Bio
+website: https://www.ochre-bio.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.ochre-bio.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.ochre-bio.com/news/
+    route: /news/
+    file: news.md
+    status: success
+    images_saved: 0
+  - url: https://www.ochre-bio.com/ideas
+    route: /ideas
+    file: ideas.md
+    status: success
+    images_saved: 0
+  - url: >-
+      https://www.ochre-bio.com/2025/11/18/ochre-bio-completes-human-liver-functional-genomics-and-single-cell-datasets-in-partnership-with-gsk/
+    route: /2025/11/18/ochre-bio-completes-human-liver-functional-genomics-and-single-cell-datasets-in-partnership-with-gsk/
+    file: 2025/11/18/ochre-bio-completes-human-liver-functional-genomics-and-single-cell-datasets-in-partnership-with-gsk.md
+    status: success
+    images_saved: 0
+  - url: >-
+      https://www.ochre-bio.com/2025/07/21/biotech-start-up-ochre-bio-relocates-to-alexandria-center-for-life-science-new-york-city/
+    route: /2025/07/21/biotech-start-up-ochre-bio-relocates-to-alexandria-center-for-life-science-new-york-city/
+    file: 2025/07/21/biotech-start-up-ochre-bio-relocates-to-alexandria-center-for-life-science-new-york-city.md
+    status: success
+    images_saved: 0
+  - url: https://www.ochre-bio.com/2025/06/30/dr-quin-wills-appointed-as-ochre-bio-ceo/
+    route: /2025/06/30/dr-quin-wills-appointed-as-ochre-bio-ceo/
+    file: 2025/06/30/dr-quin-wills-appointed-as-ochre-bio-ceo.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.ochre-bio.com/wp-content/uploads/2024/09/rna-1536x1157.jpg
+    file: 01_rna-1536x1157.jpg
+  - url: https://www.ochre-bio.com/wp-content/uploads/2025/10/liver-data-aura-optimised.png
+    file: 02_liver-data-aura-optimised.png
+  - url: https://www.ochre-bio.com/wp-content/uploads/2024/09/discovery-1-scaled.jpg
+    file: 03_discovery-1-scaled.jpg
+  - url: https://www.ochre-bio.com/wp-content/uploads/2024/09/validation-1024x768.jpg
+    file: 04_validation-1024x768.jpg
+  - url: https://www.ochre-bio.com/wp-content/uploads/2022/03/Group-18-1024x633.png
+    file: 05_Group-18-1024x633.png
+  - url: https://www.ochre-bio.com/wp-content/uploads/2024/09/Boehringer_Ingelheim_Logo_RGB_Accent_Green.png
+    file: 06_Boehringer_Ingelheim_Logo_RGB_Accent.png
+  - url: https://www.ochre-bio.com/wp-content/uploads/2024/09/Boehringer_Ingelheim_Logo_RGB_Accent_Green.png
+    file: 07_Boehringer_Ingelheim_Logo_RGB_Accent.png
+  - url: https://www.ochre-bio.com/wp-content/uploads/2024/09/Boehringer_Ingelheim_Logo_RGB_Accent_Green.png
+    file: 08_Boehringer_Ingelheim_Logo_RGB_Accent.png

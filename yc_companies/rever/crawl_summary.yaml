@@ -1,0 +1,60 @@
+slug: rever
+name: REVER
+website: https://itsrever.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://itsrever.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.itsrever.com/en/platform
+    route: /en/platform
+    file: en/platform.md
+    status: success
+    images_saved: 0
+  - url: https://www.itsrever.com/en/solutions
+    route: /en/solutions
+    file: en/solutions.md
+    status: success
+    images_saved: 0
+  - url: https://www.itsrever.com/en/eu-withdrawal-button-solution-for-e-commerce
+    route: /en/eu-withdrawal-button-solution-for-e-commerce
+    file: en/eu-withdrawal-button-solution-for-e-commerce.md
+    status: success
+    images_saved: 0
+  - url: https://www.itsrever.com/en/integrations
+    route: /en/integrations
+    file: en/integrations.md
+    status: success
+    images_saved: 0
+  - url: https://www.itsrever.com/en/faq
+    route: /en/faq
+    file: en/faq.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/65f815c0d8922a9e40d7a3dc/66436a0f7bc211807c7a90bd_exchange-slide-bg.png
+    file: 01_66436a0f7bc211807c7a90bd_exchange-sl.png
+  - url: https://cdn.prod.website-files.com/65f815c0d8922a9e40d7a3dc/6639fe2adb08f71fc139b5fe_home-logistic.png
+    file: 02_6639fe2adb08f71fc139b5fe_home-logist.png
+  - url: https://cdn.prod.website-files.com/65f815c0d8922a9e40d7a3dc/66436a0f0fc36def9ba68588_intelligence-slide-bg.png
+    file: 03_66436a0f0fc36def9ba68588_intelligenc.png
+  - url: https://cdn.prod.website-files.com/65f815c0d8922a9e40d7a3dc/662f6b9082b5edd3dc0aa54c_home-services-2.png
+    file: 04_662f6b9082b5edd3dc0aa54c_home-servic.png
+  - url: https://cdn.prod.website-files.com/65f815c0d8922a9e40d7a3dc/66598d193c1c61c97cf6ebc7_UI%20Base.webp
+    file: 05_66598d193c1c61c97cf6ebc7_UI_20Base.webp
+  - url: https://cdn.prod.website-files.com/660fbd98690f16ba15773938/667294cdf936c463ae5a7983_hoffxrever-_1_.webp
+    file: 06_667294cdf936c463ae5a7983_hoffxrever-.webp
+  - url: >-
+      https://cdn.prod.website-files.com/660fbd98690f16ba15773938/663c8088d93676191684b7a0_TwoJeys%20rebranding%20001.webp
+    file: 07_663c8088d93676191684b7a0_TwoJeys_20r.webp
+  - url: >-
+      https://cdn.prod.website-files.com/660fbd98690f16ba15773938/663c83283bd46a7e28d512cf_441498389_822367573248301_5507633714305684644_n.jpg
+    file: 08_663c83283bd46a7e28d512cf_441498389_8.jpg

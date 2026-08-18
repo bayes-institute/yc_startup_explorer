@@ -1,0 +1,63 @@
+slug: coasts
+name: Coasts
+url: https://www.ycombinator.com/companies/coasts
+tagline: Localhost service isolation and orchestration for git worktrees
+description: A Coast (containerized host) is a local development runtime. Coasts let you run multiple isolated environments for the same project on one machine. As AI coding agents increasingly work in parallel across git worktrees, developers hit painful conflicts — clashing ports, duplicated databases, and fragile per-branch setup. Coasts solve this by giving each worktree its own fully isolated runtime, so multiple agents can build and test side by side without stepping on each other.
+batch: F25
+batch_name: Fall 2025
+status: Active
+year_founded: 2025
+team_size: 2
+location: null
+city: null
+country: null
+industries:
+  - Developer Tools
+  - B2B
+  - Productivity
+  - Design
+  - Web Development
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: Build, Test & Developer Experience
+    confidence: 0.88
+    rationale: Coasts provides isolated local development runtimes for git worktrees, enabling multiple AI agents to build and test in parallel without conflicts. Local development environment tooling is squarely in the Build, Test & Developer Experience category.
+tags: null
+links:
+  website: https://coasts.dev
+  linkedin: null
+  twitter: null
+  facebook: null
+  crunchbase: null
+  github: https://github.com/jsx-tool/jsx-tool
+founders:
+  - name: Jamie Sunderland
+    role: Founder/CEO
+    bio: Second time YC founder. Former YC Product Engineer (I made the YC investor CRM). I like weird front end things a lot. In a former life I started Cheqout (YC W21), a QR-based ordering platform that grew to over 250 restaurants and $30M GMV during the pandemic. Before that I was a developer on Airbnb's China Risk Team.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/jamesrainersunderland/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/55279d50203a8586e095775e92bc00711db83999.jpg
+  - name: Dan Hyman
+    role: Founder/CTO
+    bio: Senior Engineer and Cloud/AWS expert with experience leading teams building enterprise applications and infrastructure.  In a past life, I was a chef at a James Beard award winning restaurant.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/dan-hyman-dev/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/66c337a2349066c317e58730f0b8c9dec3f3a10b.jpg
+news: []
+launches:
+  - title: 'JSX Tool: In-Browser React IDE'
+    url: https://www.ycombinator.com/launches/OnI-jsx-tool-in-browser-react-ide
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 31022
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/14423e406f790420f115f8958c1af6eb85b97201.png
+  primary_group_partner:
+    id: 26554
+    full_name: Pete Koomen
+    avatar_thumb_url: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/3d98aabb1d9a488e5d57065f24566172400a946c.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=ASIAQC4NIECAPGTSIRXZ%2F20260809%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20260809T071442Z&X-Amz-Expires=3600&X-Amz-Security-Token=IQoJb3JpZ2luX2VjELf%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FwEaCXVzLXdlc3QtMiJHMEUCICVz6un0Toqf3PXsLf3ycxGLUW3tzbofJbUQYQ%2BRcoRVAiEA0oUE1SsVjP04e69LY1FhkPayuTzq1zpmeK6GQPefp%2Bcq7gMIgP%2F%2F%2F%2F%2F%2F%2F%2F%2F%2FARAAGgwwMDYyMDE4MTEwNzIiDHor81MrfYOLbr1U0irCA3kehlRFqVuKAU0RmR8tDV0cj6%2FHfvByUjQq0r%2Brt33qvEWWH0GU1ZBphOUoNVWGF6h8xzJ0KnOadOfgzJNi27eAWD0uw9eUm9jVKxUhfMHde%2FA83llNmidcDiow2%2B8QgYFG50umgoRqUEvmSPKwz8bsqRx3f3ywThxYVY6TuyRZJgk0VFNAfOZSiodbxayKYF%2F7ydSfs7z8XWJtNfrvTD2O%2BIENIkIJ1FKm9Mz5g9nig92ke2P%2B%2Fn%2FXVOlgxegkoxFEdfq%2BUIHM49ZkIRTROyHQPAVFWFJY6%2Fvc%2Fk8frw2%2B8NHhXDmudgMe6zmuE2euiC9yaaM8i37U8fHQS8lbxdhbbYFqI8HRRhcBEa%2B5s7PUM%2F2%2F64ZL8Hcb6i6FnKWVDIO%2F4l07FzvGNS9NlTFnIR7Z0bUa5sq62PGLNjRWoo5LVhquHlJdzs838z5k8Cm%2FvfSgqK%2F7eb8xj3FmzDNQyBswp6RF3s2jRdqkAPgQd6suLilxUYCw8sxuZD5z4qi%2F8hyI2uqsJQGIPAn5bQ9KpjY%2FP10c0QRhAoCKRWctRgGaY%2BVZ7tvA3GR2NO2hTDeXIOjnlSePXC0lyQAaARc5dtwplzCEzeDTBjqlAXQpZBOEjmniR1H7HmmDXakTWsdlywgrZbQJ%2BzLArkH7BZviy6BIXNNL9%2BM6lYN4xFHfgWLhbK3ctYrtfEx%2FBpuUb9zJhBbmOOC1R7YyqwUv0xa4LRlmOjcvy1cG2gEab%2BEaNuTbe25uLm6DjTyHlQ0s4RS83658uey0OdpNtjk2dWWOydUveiYKHMcVNLMlXcWTnfghKO1RY5%2FMG0PW9BTLmWgv%2Bg%3D%3D&X-Amz-SignedHeaders=host&X-Amz-Signature=515ebed3ef539b276216388a2c01ff571099d3ab6bd3cfd2f64a54f449577f86
+    url: https://www.ycombinator.com/people/pete-koomen
+  scraped_at: '2026-08-09'

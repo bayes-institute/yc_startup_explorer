@@ -1,0 +1,42 @@
+slug: copycat
+name: CopyCat
+website: https://runcopycat.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://runcopycat.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.runcopycat.com/#security
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.runcopycat.com/case-studies
+    route: /case-studies
+    file: case-studies.md
+    status: success
+    images_saved: 0
+  - url: https://www.runcopycat.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.runcopycat.com/case-studies/commercial-agency-doubles-output
+    route: /case-studies/commercial-agency-doubles-output
+    file: case-studies/commercial-agency-doubles-output.md
+    status: success
+    images_saved: 0
+  - url: https://www.runcopycat.com/case-studies/benefits-workbooks-in-ten-minutes
+    route: /case-studies/benefits-workbooks-in-ten-minutes
+    file: case-studies/benefits-workbooks-in-ten-minutes.md
+    status: success
+    images_saved: 0
+images: []

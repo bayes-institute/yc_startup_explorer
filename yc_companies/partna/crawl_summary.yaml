@@ -1,0 +1,58 @@
+slug: partna
+name: Partna
+website: https://getpartna.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://getpartna.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 2
+  - url: https://www.getpartna.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 6
+  - url: https://www.getpartna.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.getpartna.com/coverage
+    route: /coverage
+    file: coverage.md
+    status: success
+    images_saved: 0
+  - url: https://www.getpartna.com/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://docs.getpartna.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.getpartna.com/logos/minipay-color.svg?dpl=dpl_CBGdbMZVsYRFySsWRj2swgDjhqb3
+    file: 01_minipay-color.svg
+  - url: https://www.getpartna.com/logos/onramp-color.svg?dpl=dpl_CBGdbMZVsYRFySsWRj2swgDjhqb3
+    file: 02_onramp-color.svg
+  - url: https://www.getpartna.com/logos/yellow-card.svg?dpl=dpl_CBGdbMZVsYRFySsWRj2swgDjhqb3
+    file: 03_yellow-card.svg
+  - url: https://www.getpartna.com/logos/andela.svg?dpl=dpl_CBGdbMZVsYRFySsWRj2swgDjhqb3
+    file: 04_andela.svg
+  - url: https://www.getpartna.com/logos/interswitch.svg?dpl=dpl_CBGdbMZVsYRFySsWRj2swgDjhqb3
+    file: 05_interswitch.svg
+  - url: https://www.getpartna.com/logos/moniepoint.svg?dpl=dpl_CBGdbMZVsYRFySsWRj2swgDjhqb3
+    file: 06_moniepoint.svg
+  - url: https://www.getpartna.com/logos/yc.svg?dpl=dpl_CBGdbMZVsYRFySsWRj2swgDjhqb3
+    file: 07_yc.svg
+  - url: https://www.getpartna.com/logos/binance.svg?dpl=dpl_CBGdbMZVsYRFySsWRj2swgDjhqb3
+    file: 08_binance.svg

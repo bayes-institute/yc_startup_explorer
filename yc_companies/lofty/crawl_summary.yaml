@@ -1,0 +1,58 @@
+slug: lofty
+name: Lofty
+website: https://www.lofty.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.lofty.ai/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.lofty.ai/how-it-works
+    route: /how-it-works
+    file: how-it-works.md
+    status: success
+    images_saved: 0
+  - url: https://www.lofty.ai/marketplace
+    route: /marketplace
+    file: marketplace.md
+    status: success
+    images_saved: 0
+  - url: https://www.lofty.ai/team
+    route: /team
+    file: team.md
+    status: success
+    images_saved: 0
+  - url: https://www.lofty.ai/list-your-property
+    route: /list-your-property
+    file: list-your-property.md
+    status: success
+    images_saved: 0
+  - url: https://www.lofty.ai/real-estate-investing/how-to-pull-equity-out-of-rental-property
+    route: /real-estate-investing/how-to-pull-equity-out-of-rental-property
+    file: real-estate-investing/how-to-pull-equity-out-of-rental-property.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.lofty.ai/static/landing/hero-hearn.webp
+    file: 01_hero-hearn.webp
+  - url: https://www.lofty.ai/assets/feature-step1-CXmJMAES.webp
+    file: 02_feature-step1-CXmJMAES.webp
+  - url: https://www.lofty.ai/assets/feature-step2-PFvlfUsn.webp
+    file: 03_feature-step2-PFvlfUsn.webp
+  - url: https://www.lofty.ai/assets/feature-step3-C2AlrmHd.webp
+    file: 04_feature-step3-C2AlrmHd.webp
+  - url: https://images.lofty.ai/images/01J1ZRN9EZVYA08NMNVHT2BPC1/01JK78G5F00ZVVBANM5ZTM3Q6M.webp
+    file: 05_01JK78G5F00ZVVBANM5ZTM3Q6M.webp
+  - url: https://images.lofty.ai/images/01HZAJS22825QK60XJYVQBT52G/01HZJNXHYCEM8D9W7WV0GSVN5J.webp
+    file: 06_01HZJNXHYCEM8D9W7WV0GSVN5J.webp
+  - url: https://images.lofty.ai/images/01JWM9CKG1PV7XH2AJTBKQVFX8/01KPCJ6JCZX2VXZ51T8FFQ34X6.webp
+    file: 07_01KPCJ6JCZX2VXZ51T8FFQ34X6.webp
+  - url: https://www.lofty.ai/assets/why-lofty-1-BGoUNB3G.webp
+    file: 08_why-lofty-1-BGoUNB3G.webp

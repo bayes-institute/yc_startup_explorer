@@ -1,0 +1,62 @@
+slug: archform
+name: ArchForm
+website: http://archform.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: http://archform.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.archform.com/enterprise
+    route: /enterprise
+    file: enterprise.md
+    status: success
+    images_saved: 0
+  - url: https://www.archform.com/blog-posts/launching-v2-3
+    route: /blog-posts/launching-v2-3
+    file: blog-posts/launching-v2-3.md
+    status: success
+    images_saved: 0
+  - url: https://www.archform.com/#
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.archform.com/software
+    route: /software
+    file: software.md
+    status: success
+    images_saved: 0
+  - url: https://www.archform.com/in-office
+    route: /in-office
+    file: in-office.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://cdn.prod.website-files.com/641e5a348be4f22f69167e71/65a8e4e8c72a2bb75fcc61b4_Dashboard%20unbundled%20UI.webp
+    file: 01_65a8e4e8c72a2bb75fcc61b4_Dashboard_2.webp
+  - url: https://cdn.prod.website-files.com/641e5a348be4f22f69167e71/659b81310e31c608e6b47fad_Frame%203971.webp
+    file: 02_659b81310e31c608e6b47fad_Frame_20397.webp
+  - url: https://cdn.prod.website-files.com/641e5a348be4f22f69167e71/659b81310e31c608e6b47fad_Frame%203971.webp
+    file: 03_659b81310e31c608e6b47fad_Frame_20397.webp
+  - url: https://cdn.prod.website-files.com/641e5a348be4f22f69167e71/642537370aee52b5046bf469_1V7A68492.webp
+    file: 04_642537370aee52b5046bf469_1V7A68492.webp
+  - url: >-
+      https://cdn.prod.website-files.com/641e5a348be4f22f69167e71/65a8d3aabf251cf092c128f1_A001_06220425_S044%20corrected%20aspect%20ratio.webp
+    file: 05_65a8d3aabf251cf092c128f1_A001_062204.webp
+  - url: >-
+      https://cdn.prod.website-files.com/641e5a348be4f22f69167e71/65a8e9859a96b4844b231ebb_idb%20rendering%201%20(2)%20colored.webp
+    file: 06_65a8e9859a96b4844b231ebb_idb_20rende.webp
+  - url: https://cdn.prod.website-files.com/641e5a348be4f22f69167e71/6425401c97e0b1bc54372995_2E0A3896%20v3%20copy%202.webp
+    file: 07_6425401c97e0b1bc54372995_2E0A3896_20.webp
+  - url: >-
+      https://cdn.prod.website-files.com/641e5a348be4f22f69167e71/642542a909463550b6cacc0e_ArchForm%20Wordmark%20-%20Colorful%2032.svg
+    file: 08_642542a909463550b6cacc0e_ArchForm_20.svg

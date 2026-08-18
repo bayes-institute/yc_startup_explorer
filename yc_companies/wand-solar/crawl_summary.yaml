@@ -1,0 +1,60 @@
+slug: wand-solar
+name: Wand Solar
+website: https://www.wandsolar.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.wandsolar.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.wandsolar.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.wandsolar.com/blog/we-stand-with-the-californian-solar-industry
+    route: /blog/we-stand-with-the-californian-solar-industry
+    file: blog/we-stand-with-the-californian-solar-industry.md
+    status: success
+    images_saved: 0
+  - url: https://www.wandsolar.com/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+  - url: https://www.wandsolar.com/blog/tenant-billing-made-easy-wand-solar-solutions
+    route: /blog/tenant-billing-made-easy-wand-solar-solutions
+    file: blog/tenant-billing-made-easy-wand-solar-solutions.md
+    status: success
+    images_saved: 0
+  - url: https://www.wandsolar.com/real-estate
+    route: /real-estate
+    file: real-estate.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://cdn.prod.website-files.com/64cfc72dab6afe5269f5e2f8/653e6b9a33c8ccff6d0c08d5_81aNyQFYsSL._AC_UF1000%2C1000_QL80_.jpg
+    file: 01_653e6b9a33c8ccff6d0c08d5_81aNyQFYsSL.jpg
+  - url: >-
+      https://cdn.prod.website-files.com/64cfc72dab6afe5269f5e2f8/664b1a3f31cbc6b02feaf9a1_2.-Ease-Build-Logo-Full-version-White-background.webp
+    file: 02_664b1a3f31cbc6b02feaf9a1_2_-Ease-Bui.webp
+  - url: https://cdn.prod.website-files.com/64cfc72dab6afe5269f5e2f8/65ce0b8939dc5b5eeb110798_background.webp
+    file: 03_65ce0b8939dc5b5eeb110798_background.webp
+  - url: https://cdn.prod.website-files.com/64cfc72dab6afe5269f5e2f8/64d211109981e155b3b31563_energy.gif
+    file: 04_64d211109981e155b3b31563_energy.gif
+  - url: https://cdn.prod.website-files.com/64cfc72dab6afe5269f5e2f8/64d2135f0481cf93b4c87573_deal.gif
+    file: 05_64d2135f0481cf93b4c87573_deal.gif
+  - url: https://cdn.prod.website-files.com/64cfc72dab6afe5269f5e2f8/65ce0facb0011dc1f9a3598a_LOGOWAND%20DARK.webp
+    file: 06_65ce0facb0011dc1f9a3598a_LOGOWAND_20.webp
+  - url: https://cdn.prod.website-files.com/64cfc72dab6afe5269f5e2f8/666975ae067b83dff6a14605_1.png
+    file: 07_666975ae067b83dff6a14605_1.png
+  - url: https://cdn.prod.website-files.com/64cfc72dab6afe5269f5e2f8/666975ae067b83dff6a14605_1.png
+    file: 08_666975ae067b83dff6a14605_1.png

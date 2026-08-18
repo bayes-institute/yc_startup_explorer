@@ -1,0 +1,58 @@
+slug: subimage
+name: SubImage
+website: https://subimage.io
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://subimage.io
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.subimage.io/features/attack-path-analysis/
+    route: /features/attack-path-analysis/
+    file: features/attack-path-analysis.md
+    status: success
+    images_saved: 0
+  - url: https://www.subimage.io/features/cspm/
+    route: /features/cspm/
+    file: features/cspm.md
+    status: success
+    images_saved: 0
+  - url: https://www.subimage.io/features/ai-asset-inventory/
+    route: /features/ai-asset-inventory/
+    file: features/ai-asset-inventory.md
+    status: success
+    images_saved: 0
+  - url: https://www.subimage.io/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.subimage.io/about/
+    route: /about/
+    file: about.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.subimage.io/logo-white.svg
+    file: 01_logo-white.svg
+  - url: https://www.subimage.io/competitors/cartography.svg
+    file: 02_cartography.svg
+  - url: https://www.subimage.io/logo.svg
+    file: 03_logo.svg
+  - url: https://www.subimage.io/logo.svg
+    file: 04_logo.svg
+  - url: https://www.subimage.io/logo-text.svg
+    file: 05_logo-text.svg
+  - url: https://www.subimage.io/logos/yc.svg
+    file: 06_yc.svg
+  - url: https://www.subimage.io/logos/veriff.svg
+    file: 07_veriff.svg
+  - url: https://www.subimage.io/logos/neo4j.svg
+    file: 08_neo4j.svg

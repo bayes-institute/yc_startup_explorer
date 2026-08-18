@@ -1,0 +1,42 @@
+slug: human-behavior
+name: Human Behavior
+website: https://www.humanbehavior.co/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://www.humanbehavior.co/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.humanbehavior.co/product
+    route: /product
+    file: product.md
+    status: success
+    images_saved: 0
+  - url: https://www.humanbehavior.co/enterprise
+    route: /enterprise
+    file: enterprise.md
+    status: success
+    images_saved: 0
+  - url: https://www.humanbehavior.co/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.humanbehavior.co/demo
+    route: /demo
+    file: demo.md
+    status: success
+    images_saved: 0
+  - url: https://www.humanbehavior.co/case-studies
+    route: /case-studies
+    file: case-studies.md
+    status: success
+    images_saved: 0
+images: []

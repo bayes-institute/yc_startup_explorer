@@ -1,0 +1,33 @@
+slug: atomarine
+name: Atomarine
+website: https://atomarine.co
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 1
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://atomarine.co
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+images:
+  - url: https://atomarine.co/assets/renders/campus.webp
+    file: 01_campus.webp
+  - url: https://atomarine.co/assets/renders/expanding_campus/campus_1.webp
+    file: 02_campus_1.webp
+  - url: https://atomarine.co/assets/renders/campus.webp
+    file: 03_campus.webp
+  - url: https://atomarine.co/assets/renders/compute-atoll.webp
+    file: 04_compute-atoll.webp
+  - url: https://atomarine.co/assets/renders/lng_carrier.jpg
+    file: 05_lng_carrier.jpg
+  - url: https://atomarine.co/assets/renders/power-vessel.webp
+    file: 06_power-vessel.webp
+  - url: https://atomarine.co/assets/logos/lockup-horizontal-reverse.svg
+    file: 07_lockup-horizontal-reverse.svg
+  - url: https://atomarine.co/assets/logos/partners/ycombinator.svg
+    file: 08_ycombinator.svg

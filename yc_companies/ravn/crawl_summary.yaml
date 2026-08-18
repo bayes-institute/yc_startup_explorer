@@ -1,0 +1,44 @@
+slug: ravn
+name: Ravn
+website: https://ravn.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 1
+skipped: null
+error: null
+pages:
+  - url: https://ravn.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.ravn.com/work/how-we-feel
+    route: /work/how-we-feel
+    file: work/how-we-feel.md
+    status: success
+    images_saved: 0
+  - url: https://www.ravn.com/ai-engineering/ai-product-engineer
+    route: /ai-engineering/ai-product-engineer
+    file: ai-engineering/ai-product-engineer.md
+    status: success
+    images_saved: 0
+  - url: https://www.ravn.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.ravn.com/ai-engineering
+    route: /ai-engineering
+    file: ai-engineering.md
+    status: success
+    images_saved: 0
+  - url: https://www.ravn.com/ai-transformation
+    route: /ai-transformation
+    file: ai-transformation.md
+    status: success
+    images_saved: 1
+images:
+  - url: https://ravn-landing.cdn.prismic.io/ravn-landing/GZdC4EK2K3PBDIZ5_nebula2.svg
+    file: 01_GZdC4EK2K3PBDIZ5_nebula2.svg

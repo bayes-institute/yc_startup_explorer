@@ -1,0 +1,33 @@
+slug: revoy
+name: Revoy
+website: https://www.revoy.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 2
+pages_failed: 0
+images_downloaded: 4
+error: null
+pages:
+  - url: https://www.revoy.com
+    route: /
+    file: index.md
+    status: success
+    images: 1
+  - url: https://www.revoy.com/join-the-team
+    route: /join-the-team
+    file: join-the-team.md
+    status: success
+    images: 3
+images:
+  - url: https://cdn.prod.website-files.com/6a3dac7c6b1bbf7f79cad5bb/6a3dac7c6b1bbf7f79cad5d0_Black-logo.svg
+    file: 01_6a3dac7c6b1bbf7f79cad5d0_Black-logo.svg
+    alt: ''
+  - url: https://cdn.prod.website-files.com/6a3dac7c6b1bbf7f79cad5bb/6a3dac7c6b1bbf7f79cad5d0_Black-logo.svg
+    file: 02_6a3dac7c6b1bbf7f79cad5d0_Black-logo.svg
+    alt: ''
+  - url: https://cdn.prod.website-files.com/6a3dac7c6b1bbf7f79cad5bb/6a3dac7c6b1bbf7f79cad5ed_stripes-blue.svg
+    file: 03_6a3dac7c6b1bbf7f79cad5ed_stripes-blue.svg
+    alt: ''
+  - url: https://cdn.prod.website-files.com/6a3dac7c6b1bbf7f79cad5bb/6a3dac7c6b1bbf7f79cad61f_primary-logo.png
+    file: 04_6a3dac7c6b1bbf7f79cad61f_primary-logo.png
+    alt: ''

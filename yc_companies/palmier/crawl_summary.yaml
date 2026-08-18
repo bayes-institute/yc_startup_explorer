@@ -1,0 +1,58 @@
+slug: palmier
+name: Palmier
+website: https://www.palmier.io
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://www.palmier.io
+    route: /
+    file: index.md
+    status: success
+    images_saved: 3
+  - url: https://www.palmier.io/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.palmier.io/demo
+    route: /demo
+    file: demo.md
+    status: success
+    images_saved: 0
+  - url: https://www.palmier.io/work
+    route: /work
+    file: work.md
+    status: success
+    images_saved: 5
+  - url: https://www.palmier.io/docs
+    route: /docs
+    file: docs.md
+    status: success
+    images_saved: 0
+  - url: https://www.palmier.io/blog
+    route: /blog
+    file: blog.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://www.palmier.io/posters/palmier-web-video.jpg
+    file: 01_palmier-web-video.jpg
+  - url: https://www.palmier.io/posters/palmier-ai-demo.jpg
+    file: 02_palmier-ai-demo.jpg
+  - url: https://www.palmier.io/posters/mcp-demo.jpg
+    file: 03_mcp-demo.jpg
+  - url: https://www.palmier.io/work/showcase/posters/kinro.jpg
+    file: 04_kinro.jpg
+  - url: https://www.palmier.io/work/showcase/posters/kinect.jpg
+    file: 05_kinect.jpg
+  - url: https://www.palmier.io/work/showcase/posters/respan.jpg
+    file: 06_respan.jpg
+  - url: https://www.palmier.io/work/showcase/posters/tsunami.jpg
+    file: 07_tsunami.jpg
+  - url: https://www.palmier.io/work/showcase/posters/palmier-pro-launch.jpg
+    file: 08_palmier-pro-launch.jpg

@@ -1,0 +1,60 @@
+slug: arintra
+name: Arintra
+website: https://arintra.com
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://arintra.com
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: >-
+      https://www.arintra.com/resources/case-study/medfirst-finds-its-easy-button-with-arintra-over-6-revenue-uplift-stronger-compliance-and-reduced-provider-burden-in-one-solution
+    status: failed
+    error: "page.goto: Timeout 22000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.arintra.com/resour"
+  - url: https://www.arintra.com/product/arintra
+    route: /product/arintra
+    file: product/arintra.md
+    status: success
+    images_saved: 0
+  - url: https://www.arintra.com/product/configure
+    route: /product/configure
+    file: product/configure.md
+    status: success
+    images_saved: 0
+  - url: https://www.arintra.com/product/implement
+    route: /product/implement
+    file: product/implement.md
+    status: success
+    images_saved: 0
+  - url: https://www.arintra.com/resources/case-studies
+    route: /resources/case-studies
+    file: resources/case-studies.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/654b2d530601810c247fdd5d/6899bb6536919faea418704a_Group%2052983923.webp
+    file: 01_6899bb6536919faea418704a_Group_20529.webp
+  - url: https://cdn.prod.website-files.com/654b2d530601810c247fdd5d/68d1510f83d34bed6f17c74a_URL%20link%20Preview.webp
+    file: 02_68d1510f83d34bed6f17c74a_URL_20link_.webp
+  - url: https://cdn.prod.website-files.com/654b2d530601810c247fdd5d/6899bc2d02122cd899057e2c_Group%2052983924.webp
+    file: 03_6899bc2d02122cd899057e2c_Group_20529.webp
+  - url: >-
+      https://cdn.prod.website-files.com/654b2d530601810c247fdd5d/6899bcf450c2b7675ba478d9_Case%20study%20mockup%203%202.webp
+    file: 04_6899bcf450c2b7675ba478d9_Case_20stud.webp
+  - url: >-
+      https://cdn.prod.website-files.com/654b2d530601810c247fdd5d/6899bf8fceef2b490e7ced15_Case%20study%20mockup%203%202%20(2).webp
+    file: 05_6899bf8fceef2b490e7ced15_Case_20stud.webp
+  - url: >-
+      https://cdn.prod.website-files.com/654b2d530601810c247fdd5d/680f83fb6c936e4b6ffd4807_Case%20study%20mockup%202%20(1).webp
+    file: 06_680f83fb6c936e4b6ffd4807_Case_20stud.webp
+  - url: https://cdn.prod.website-files.com/654b2d530601810c247fdd5d/67d2c3b83eb39e45915f0a20_Ellipse%202014.webp
+    file: 07_67d2c3b83eb39e45915f0a20_Ellipse_202.webp
+  - url: https://cdn.prod.website-files.com/655b254727bb0b39f65ae03e/68999c52a0824c0e0b1b9269_Rectangle%2024434.webp
+    file: 08_68999c52a0824c0e0b1b9269_Rectangle_2.webp

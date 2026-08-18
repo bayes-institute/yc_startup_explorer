@@ -1,0 +1,70 @@
+slug: eventual
+name: Eventual
+website: https://www.daft.ai/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 7
+pages_failed: 0
+images_downloaded: 8
+error: null
+pages:
+  - url: https://www.daft.ai/
+    route: /
+    file: index.md
+    status: success
+    images: 8
+  - url: https://www.daft.ai/demo
+    route: /demo
+    file: demo.md
+    status: success
+    images: 0
+  - url: https://www.daft.ai/blog/how-essential-ai-built-essential-web-v1-with-daft
+    route: /blog/how-essential-ai-built-essential-web-v1-with-daft
+    file: blog/how-essential-ai-built-essential-web-v1-with-daft.md
+    status: success
+    images: 0
+  - url: https://docs.daft.ai/en/stable/
+    route: /en/stable/
+    file: en/stable.md
+    status: success
+    images: 0
+  - url: https://docs.daft.ai/en/stable/use-case/checkpointing/
+    route: /en/stable/use-case/checkpointing/
+    file: en/stable/use-case/checkpointing.md
+    status: success
+    images: 0
+  - url: https://docs.daft.ai/en/stable/contributing/overview/
+    route: /en/stable/contributing/overview/
+    file: en/stable/contributing/overview.md
+    status: success
+    images: 0
+  - url: https://docs.daft.ai/en/stable/use-case/batch-inference/
+    route: /en/stable/use-case/batch-inference/
+    file: en/stable/use-case/batch-inference.md
+    status: success
+    images: 0
+images:
+  - url: https://www.daft.ai/companies/amazon.svg
+    file: 01_amazon.svg
+    alt: Amazon logo
+  - url: https://www.daft.ai/companies/essential.svg
+    file: 02_essential.svg
+    alt: Essential logo
+  - url: https://www.daft.ai/companies/togetherai.svg
+    file: 03_togetherai.svg
+    alt: TogetherAI logo
+  - url: https://www.daft.ai/companies/bytedance.svg
+    file: 04_bytedance.svg
+    alt: Bytedance logo
+  - url: https://www.daft.ai/companies/anthropic.svg
+    file: 05_anthropic.svg
+    alt: Testimonial 1
+  - url: https://www.daft.ai/companies/amazon.svg
+    file: 06_amazon.svg
+    alt: Testimonial 2
+  - url: https://www.daft.ai/companies/essential.svg
+    file: 07_essential.svg
+    alt: Testimonial 3
+  - url: https://www.daft.ai/companies/togetherai.svg
+    file: 08_togetherai.svg
+    alt: Testimonial 4

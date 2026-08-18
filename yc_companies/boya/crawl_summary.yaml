@@ -1,0 +1,58 @@
+slug: boya
+name: Boya
+website: https://boyahq.com/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://boyahq.com/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 8
+  - url: https://www.boyahq.com/about
+    route: /about
+    file: about.md
+    status: success
+    images_saved: 0
+  - url: https://www.boyahq.com/pricing
+    route: /pricing
+    file: pricing.md
+    status: success
+    images_saved: 0
+  - url: https://www.boyahq.com/book-a-demo
+    route: /book-a-demo
+    file: book-a-demo.md
+    status: success
+    images_saved: 0
+  - url: https://www.boyahq.com/blog/why-every-business-should-consider-virtual-corporate-cards
+    route: /blog/why-every-business-should-consider-virtual-corporate-cards
+    file: blog/why-every-business-should-consider-virtual-corporate-cards.md
+    status: success
+    images_saved: 0
+  - url: https://www.boyahq.com/blog/the-role-of-virtual-cards-in-boosting-business-productivity
+    route: /blog/the-role-of-virtual-cards-in-boosting-business-productivity
+    file: blog/the-role-of-virtual-cards-in-boosting-business-productivity.md
+    status: success
+    images_saved: 0
+images:
+  - url: https://cdn.prod.website-files.com/65e0b2fd3c7dc8ff59476b54/65e6e44dda098717eb55188f_hero%20graphic.webp
+    file: 01_65e6e44dda098717eb55188f_hero_20grap.webp
+  - url: https://cdn.prod.website-files.com/65e0b2fd3c7dc8ff59476b54/65e81ece6707844774625947_control%20cards.webp
+    file: 02_65e81ece6707844774625947_control_20c.webp
+  - url: https://cdn.prod.website-files.com/65e0b2fd3c7dc8ff59476b54/65e81ecd23e4c06d635d7fd4_expenses.webp
+    file: 03_65e81ecd23e4c06d635d7fd4_expenses.webp
+  - url: https://cdn.prod.website-files.com/65e0b2fd3c7dc8ff59476b54/65e81ecd3add4168961c7c21_save%20time.webp
+    file: 04_65e81ecd3add4168961c7c21_save_20time.webp
+  - url: https://cdn.prod.website-files.com/65e0b2fd3c7dc8ff59476b54/65e81ecdbf539bf8b15926b7_streamline.webp
+    file: 05_65e81ecdbf539bf8b15926b7_streamline.webp
+  - url: https://cdn.prod.website-files.com/65e0b2fd3c7dc8ff59476b54/65e81ecd8cac0b57abd7b653_5x%20faster.webp
+    file: 06_65e81ecd8cac0b57abd7b653_5x_20faster.webp
+  - url: https://cdn.prod.website-files.com/65e0b2fd3c7dc8ff59476b54/65e81ecd6357fb7d95488f5c_sync.webp
+    file: 07_65e81ecd6357fb7d95488f5c_sync.webp
+  - url: https://cdn.prod.website-files.com/65e0b2fd3c7dc8ff59476b54/65e825439e0ec5a2f9ed5050_doreen.webp
+    file: 08_65e825439e0ec5a2f9ed5050_doreen.webp

@@ -1,0 +1,85 @@
+slug: uplink
+name: UpLink
+url: https://www.ycombinator.com/companies/uplink
+tagline: Document Collection Software for Accountants, Auditors, and Lawyers
+description: "UpLink's founding team worked as auditors and software engineers at PwC where they saw firsthand how difficult it was to collect thousands of documents from clients.\r\n\r\nAlex Maher and Alex Grant met working on PwC’s big data analytics platform, scaling it from 0 to 20k users globally. Brady and Nick met while studying CS at a top 5 public university, but still insist they were self-taught. They were, by far, the top developers on Alex Maher’s team before starting UpLink. Together they ran Dycom's field systems segment, supporting 15k users.\r\n"
+batch: S22
+batch_name: Summer 2022
+status: Acquired
+year_founded: 2021
+team_size: 4
+location: Palm Beach Gardens, FL
+city: Palm Beach Gardens
+country: US
+industries:
+  - Documents
+  - SaaS
+  - B2B
+  - Productivity
+  - Collaboration
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Business Operations & Productivity Software
+    l2: Legal, Compliance & Document Automation
+    confidence: 0.85
+    adjacent: Business Operations & Productivity Software > Finance, Accounting & Procurement Software
+    rationale: Uplink provides document collection software for accountants, auditors, and lawyers, automating the secure gathering of client documents — a legal and compliance workflow tool.
+tags: null
+links:
+  website: https://www.uplinkapp.io
+  linkedin: https://www.linkedin.com/company/uplinkapp
+  twitter: null
+  facebook: null
+  crunchbase: null
+  github: null
+founders:
+  - name: Alexander Maher
+    role: Founder
+    bio: |-
+      Alex started his career at a Big 4 Accounting firm as a CPA doing mostly IT audits. After teaching himself to code, he switched into an internal role at the firm managing software development teams. 
+
+      He left the accounting world in 2018 to become the Director of Software Development at a publicly traded telcom construction company. He worked there 4 years before leaving to start UpLink in May of 2022.
+
+      Alex lives in Florida with his wife, Laura, and their two sons, Brooks (6) and Jack (2).
+    twitter: null
+    linkedin: https://www.linkedin.com/in/maher-alex/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/0f04399733a06aa4accd291a026bf4ef66b0d15c.jpg
+  - name: Alexander Grant
+    role: Founder
+    bio: Alex is a strong technical leader with a passion for software development. He specializes in the end-to-end software delivery cycle, from writing scalable and understandable code to complete full-stack automated testing. Highlights of his career thus far include scaling a data acquisition platform from a dozen users in the US to 20k users globally over the course of 2 years.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/alexgrant14
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/11e9e5a7a376140cbb7bd31122d0f4c9460f75ad.jpg
+  - name: Brady Ochse
+    role: Founder
+    bio: |-
+      Brady has always been obsessed with figuring out how things work, and his curiosity led him to computers. When he discovered the magic of making a machine do something with just words, he found a lifelong passion.
+
+      That passion turned into disillusion when at a large company, but Brady realized software could be great with more emphasis on quality, the user, and thoughtful decision making. So, he left the corporate world to join people who share his love for building something truly great.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/brady-ochse
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/d6774d94bcda9b5475b1cf4b41163a273a75eaa1.jpg
+  - name: Nicholas Yarmesch
+    role: Founder
+    bio: |-
+      Ever since he can remember, Nick has been interested in technology. His idea of fun includes reading technical manuals for microcontrollers and reverse engineering the barcodes on Nespresso capsules.
+
+      In college, he built the hardware and developed the software to retrofit his 2002 Lexus with a secure receiver that unlocked his car when he approached wearing his Apple Watch.
+
+      You’re most likely to run into Nick in his blue Cayman on the trip between his house and Starbucks.
+    twitter: null
+    linkedin: https://www.linkedin.com/in/nick-yarmesch
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/3700dc941c229df7e49eb70ffd4b245fe2497aa8.jpg
+news: []
+launches:
+  - title: UpLink 📄 Manage Document Requests at Scale
+    url: https://www.ycombinator.com/launches/Gf8-uplink-manage-document-requests-at-scale
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 27153
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/2ea767a408cc57b55584c2042808e466cf2c64d6.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

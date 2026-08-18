@@ -1,0 +1,60 @@
+slug: netmaker
+name: Netmaker
+website: https://netmaker.io
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 5
+pages_failed: 1
+images_downloaded: 8
+skipped: null
+error: null
+pages:
+  - url: https://netmaker.io
+    route: /
+    file: index.md
+    status: success
+    images_saved: 2
+  - url: https://www.netmaker.io/features/egress
+    status: failed
+    error: "page.goto: Timeout 22000ms exceeded.\nCall log:\n\e[2m  - navigating to \"https://www.netmaker.io/featur"
+  - url: https://www.netmaker.io/features/mesh
+    route: /features/mesh
+    file: features/mesh.md
+    status: success
+    images_saved: 6
+  - url: https://www.netmaker.io/features/remote-access
+    route: /features/remote-access
+    file: features/remote-access.md
+    status: success
+    images_saved: 0
+  - url: https://www.netmaker.io/features/relay
+    route: /features/relay
+    file: features/relay.md
+    status: success
+    images_saved: 0
+  - url: https://www.netmaker.io/features/acls
+    route: /features/acls
+    file: features/acls.md
+    status: success
+    images_saved: 0
+images:
+  - url: >-
+      https://cdn.prod.website-files.com/64149f8bba6c1301c5e75001/6915faccc97e07e62dd46feb_Y-Combinator_id-5KfjQKW_0-1.svg
+    file: 01_6915faccc97e07e62dd46feb_Y-Combinato.svg
+  - url: https://cdn.prod.website-files.com/64149f8bba6c1301c5e75001/697b2ec76d92ce4c840a3c3b_product-hero.png
+    file: 02_697b2ec76d92ce4c840a3c3b_product-her.png
+  - url: >-
+      https://cdn.prod.website-files.com/64149f8bba6c1301c5e75001/661ea0ba161ca2d262ea4003_1XqSsbE6p_gQzj52T4ObFHMu1H6S5zZpq2SzL9dF5mdFSXxNqqQkKANAuD-bzOnZy0UICKko5WJOa0I1RMQUsLdYAsg6-CnBXU5Ktruz9ntkKJ93NibRVujZwuxZKCi_xOUKQXusHayri3rbG9YoZYs.webp
+    file: 03_661ea0ba161ca2d262ea4003_1XqSsbE6p_g.webp
+  - url: https://cdn.prod.website-files.com/64149f8bba6c1301c5e75001/661ea430abdd0a51ed5c139a_mesh-vpn.webp
+    file: 04_661ea430abdd0a51ed5c139a_mesh-vpn.webp
+  - url: https://cdn.prod.website-files.com/64149f8bba6c1301c5e75001/661eb0eaa77d39249dd24798_meshvpn.webp
+    file: 05_661eb0eaa77d39249dd24798_meshvpn.webp
+  - url: >-
+      https://cdn.prod.website-files.com/64149f8bba6c1301c5e75001/661ea099ce1a6ef712e40c2d_PaeGdmZ0aQuOsxeq3w3Y5Toqi8LwPbTm_JmyVaJQ8AjAy2XXDZPpwiUHJ05OEqqHnFVwB5ImF_EJBFuSNX0xH1G1u19wi29Ex0AjG7RA59YVp_cX8XVbmCgpZo_8_vU81qOJgzpqgQX4Z_yoOvaY8bQ.webp
+    file: 06_661ea099ce1a6ef712e40c2d_PaeGdmZ0aQu.webp
+  - url: >-
+      https://cdn.prod.website-files.com/64149f8bba6c1301c5e75001/661ea0994b241a81b31d99d9_NvOSFVpsZp-mqMHUHM_3n18mINZLunCcgZidN1HUzW6RKIc9KkwOgs2jClxEe3LO2wDMQJM9Iwq3Lqub-8OviepIUDxpwzMJeWzNLOujWcOpRn13D8txa1pDznDG_Q4myBNmaTnRNLE-j1N1CZoxCbk.webp
+    file: 07_661ea0994b241a81b31d99d9_NvOSFVpsZp-.webp
+  - url: https://cdn.prod.website-files.com/64149f8bba6c1301c5e75001/6418257b6c79a803e4c59454_Main.webp
+    file: 08_6418257b6c79a803e4c59454_Main.webp

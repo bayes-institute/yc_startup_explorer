@@ -1,0 +1,722 @@
+[
+  {
+    "slug": "inai",
+    "l1": "Payments & Money Movement",
+    "l2": "Merchant Acceptance & Payment Processing",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Global payments integration platform for merchants accepting multiple payment methods and gateways."
+  },
+  {
+    "slug": "incandor",
+    "l1": "Financial Infrastructure & Developer Tools",
+    "l2": "Identity, KYC/AML & Compliance",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Banking & Accounts",
+    "rationale": "Behavioral intelligence for anti-fraud detection on banking and fintech platforms using user behavior patterns."
+  },
+  {
+    "slug": "increase",
+    "l1": "Financial Infrastructure & Developer Tools",
+    "l2": "Banking-as-a-Service & Embedded Finance",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "API-first banking infrastructure for technology companies to embed financial capabilities."
+  },
+  {
+    "slug": "infer",
+    "l1": "Insurance",
+    "l2": "Insurtech Infrastructure & Claims",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Operating system platform for insurance agencies to manage workflows and operations."
+  },
+  {
+    "slug": "infina",
+    "l1": "Investing & Wealth Management",
+    "l2": "Retail Brokerage & Self-Directed Trading",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Multi-asset wealth management and investing platform (stocks, mutual funds, fixed-income) for Vietnamese retail investors."
+  },
+  {
+    "slug": "infinia",
+    "l1": "Payments & Money Movement",
+    "l2": "Stablecoin & Alternative Payment Rails",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Crypto & Digital Assets",
+    "rationale": "Bridges stablecoins with local payment rails in emerging markets for programmatic money movement."
+  },
+  {
+    "slug": "infinite",
+    "l1": "Payments & Money Movement",
+    "l2": "Stablecoin & Alternative Payment Rails",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Stablecoin payment processor providing APIs for instant global B2B money movement."
+  },
+  {
+    "slug": "infinity",
+    "l1": "Banking & Accounts",
+    "l2": "Business & SMB Neobanks",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Payments & Money Movement",
+    "rationale": "Cross-border business banking and payments platform for Indian SMBs and startups with multi-currency accounts."
+  },
+  {
+    "slug": "innov8",
+    "l1": "Business Finance & Treasury",
+    "l2": "Corporate Spend & Expense Management",
+    "l3": null,
+    "confidence": 0.35,
+    "adjacent": null,
+    "rationale": "Coworking and workspace provider — peripheral to financial services; included in corpus for fintech adjacency only."
+  },
+  {
+    "slug": "instakin",
+    "l1": "Banking & Accounts",
+    "l2": "Niche & Demographic-Specific Banking",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Payments & Money Movement",
+    "rationale": "Financial platform designed for migrant families in America for cross-border financial needs."
+  },
+  {
+    "slug": "instavest",
+    "l1": "Investing & Wealth Management",
+    "l2": "Retail Brokerage & Self-Directed Trading",
+    "l3": null,
+    "confidence": 0.70,
+    "adjacent": null,
+    "rationale": "Social investing platform where users can follow and invest alongside other investors' trades."
+  },
+  {
+    "slug": "interprime",
+    "l1": "Business Finance & Treasury",
+    "l2": "Treasury & Cash Management",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Cash management platform for startups and companies to keep corporate cash safe and earning returns."
+  },
+  {
+    "slug": "invopop",
+    "l1": "Financial Infrastructure & Developer Tools",
+    "l2": "Identity, KYC/AML & Compliance",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "API for global companies to manage electronic invoicing and tax compliance across multiple jurisdictions."
+  },
+  {
+    "slug": "ivella",
+    "l1": "Banking & Accounts",
+    "l2": "Consumer Neobanks & Digital Banking",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": null,
+    "rationale": "Neobank with specialized products designed for couples with joint and individual account options."
+  },
+  {
+    "slug": "jabu",
+    "l1": "Banking & Accounts",
+    "l2": "Mobile Money & Agency Banking",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Payments & Money Movement",
+    "rationale": "B2B payments and digital wallet solutions transforming Africa's cash-dominated economy."
+  },
+  {
+    "slug": "jeeves",
+    "l1": "Business Finance & Treasury",
+    "l2": "Corporate Spend & Expense Management",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": "Banking & Accounts",
+    "rationale": "All-in-one corporate spend and expense management platform with cards, transfers, and multi-currency support for global startups."
+  },
+  {
+    "slug": "jenfi",
+    "l1": "Lending & Credit",
+    "l2": "SMB & Trade Finance",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Revenue-based financing for digital businesses in Asia providing non-dilutive growth capital."
+  },
+  {
+    "slug": "joe",
+    "l1": "Lending & Credit",
+    "l2": "Consumer Lending & BNPL",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Buy-now-pay-later app in Europe allowing installment purchases on any store without merchant integration."
+  },
+  {
+    "slug": "jumpstart",
+    "l1": "Banking & Accounts",
+    "l2": "Business & SMB Neobanks",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "International business bank account and multi-currency wallet for global founders (Novel brand)."
+  },
+  {
+    "slug": "kaizen",
+    "l1": "Financial Infrastructure & Developer Tools",
+    "l2": "Identity, KYC/AML & Compliance",
+    "l3": null,
+    "confidence": 0.60,
+    "adjacent": null,
+    "rationale": "Browser automation for legacy financial services portals — peripheral to core fintech but relevant for infrastructure automation."
+  },
+  {
+    "slug": "kalshi",
+    "l1": "Investing & Wealth Management",
+    "l2": "Prediction Markets & Derivatives",
+    "l3": null,
+    "confidence": 0.95,
+    "adjacent": null,
+    "rationale": "Federally regulated exchange for trading event contracts and outcomes on everyday knowledge."
+  },
+  {
+    "slug": "kapital-bank",
+    "l1": "Banking & Accounts",
+    "l2": "Business & SMB Neobanks",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Data-driven neobank for SMBs in LatAm offering multi-currency accounts, spend management, and credit."
+  },
+  {
+    "slug": "karat-financial",
+    "l1": "Banking & Accounts",
+    "l2": "Niche & Demographic-Specific Banking",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Personal Finance",
+    "rationale": "Banking and financial services platform tailored specifically for digital creators and content creators."
+  },
+  {
+    "slug": "karbon-card",
+    "l1": "Business Finance & Treasury",
+    "l2": "Corporate Spend & Expense Management",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Banking & Accounts",
+    "rationale": "Corporate card and spend management platform with vendor payments and forex services for Indian startups."
+  },
+  {
+    "slug": "karsa",
+    "l1": "Banking & Accounts",
+    "l2": "Consumer Neobanks & Digital Banking",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Crypto & Digital Assets",
+    "rationale": "Stablecoin-native neobank for emerging markets allowing users to hold USD stablecoins and spend via Visa."
+  },
+  {
+    "slug": "kash",
+    "l1": "Payments & Money Movement",
+    "l2": "Merchant Acceptance & Payment Processing",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Direct bank payment processor bypassing traditional card networks to reduce merchant fees."
+  },
+  {
+    "slug": "kashin",
+    "l1": "Lending & Credit",
+    "l2": "Consumer Lending & BNPL",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Credit platform for emerging economy micro-merchants in LatAm using proprietary AI underwriting."
+  },
+  {
+    "slug": "khatabook",
+    "l1": "Lending & Credit",
+    "l2": "SMB & Trade Finance",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Banking & Accounts",
+    "rationale": "Digital ledger platform for small businesses with integrated financial services including lending access."
+  },
+  {
+    "slug": "kickpay",
+    "l1": "Lending & Credit",
+    "l2": "SMB & Trade Finance",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Working capital financing platform for e-commerce companies to finance inventory after sale."
+  },
+  {
+    "slug": "kicksend",
+    "l1": "Personal Finance & Tax",
+    "l2": "Personal Finance Management & Budgeting",
+    "l3": null,
+    "confidence": 0.40,
+    "adjacent": null,
+    "rationale": "Photo printing and sharing app with payment and virtual currency elements — minimal fintech substance."
+  },
+  {
+    "slug": "kinro",
+    "l1": "Insurance",
+    "l2": "Commercial & Specialty Insurance",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Insurtech Infrastructure & Claims",
+    "rationale": "Autonomous insurance brokerage using AI agents to serve SMBs and replace traditional broker workflows."
+  },
+  {
+    "slug": "kinside",
+    "l1": "Business Finance & Treasury",
+    "l2": "Corporate Spend & Expense Management",
+    "l3": null,
+    "confidence": 0.60,
+    "adjacent": null,
+    "rationale": "Bookings and payments platform for care economy (childcare) — peripheral fintech, focuses on B2B payments."
+  },
+  {
+    "slug": "kodo",
+    "l1": "Business Finance & Treasury",
+    "l2": "Corporate Spend & Expense Management",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Corporate card and spend management platform for Indian startups."
+  },
+  {
+    "slug": "kontigo",
+    "l1": "Banking & Accounts",
+    "l2": "Consumer Neobanks & Digital Banking",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Payments & Money Movement",
+    "rationale": "USDC stablecoin neobank for Latinos in US and Latin America with peer-to-peer onramp."
+  },
+  {
+    "slug": "kosh",
+    "l1": "Lending & Credit",
+    "l2": "Consumer Lending & BNPL",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Digital lending platform in India using joint liability group model for blue-collar workers."
+  },
+  {
+    "slug": "koshex",
+    "l1": "Investing & Wealth Management",
+    "l2": "Robo-Advisory & Managed Portfolios",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Automated wealth management and investment platform (Wealthfront for India) for millennials."
+  },
+  {
+    "slug": "koywe",
+    "l1": "Payments & Money Movement",
+    "l2": "Stablecoin & Alternative Payment Rails",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Crypto & Digital Assets",
+    "rationale": "Crypto on/off-ramp payment APIs for remittances, USD wallets, and investments in LatAm."
+  },
+  {
+    "slug": "krab",
+    "l1": "Lending & Credit",
+    "l2": "SMB & Trade Finance",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Lending platform for trucking companies in India using consent APIs to create credit profiles."
+  },
+  {
+    "slug": "kredi",
+    "l1": "Lending & Credit",
+    "l2": "Real Estate & Mortgage Finance",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Mortgage lending platform (Rocket Mortgage for LatAm) streamlining real estate loan origination."
+  },
+  {
+    "slug": "laminate",
+    "l1": "Financial Infrastructure & Developer Tools",
+    "l2": "Open Banking & Financial Data APIs",
+    "l3": null,
+    "confidence": 0.65,
+    "adjacent": null,
+    "rationale": "Financial data or fintech infrastructure company — limited public information available."
+  },
+  {
+    "slug": "landed",
+    "l1": "Lending & Credit",
+    "l2": "Real Estate & Mortgage Finance",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Shared appreciation down payment financing for homeownership, typically offered through employers."
+  },
+  {
+    "slug": "launcher-labs",
+    "l1": "Crypto & Digital Assets",
+    "l2": "Web3 Financial Infrastructure & Security",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Crypto Exchanges & Trading Platforms",
+    "rationale": "Consumer crypto apps including project launch platform and NFT marketplace built on blockchain."
+  },
+  {
+    "slug": "laurence",
+    "l1": "Business Finance & Treasury",
+    "l2": "Financial Planning & Analysis",
+    "l3": null,
+    "confidence": 0.50,
+    "adjacent": null,
+    "rationale": "Advertising optimization tool using hedge fund trading logic — tangential to financial services."
+  },
+  {
+    "slug": "leaky",
+    "l1": "Personal Finance & Tax",
+    "l2": "Financial Education & Comparison",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Insurance comparison tool helping consumers compare prices and quality scores across providers."
+  },
+  {
+    "slug": "ledger-investing",
+    "l1": "Insurance",
+    "l2": "Commercial & Specialty Insurance",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Investing & Wealth Management",
+    "rationale": "Marketplace for insurance securitization connecting insurers with institutional investors in insurance risk."
+  },
+  {
+    "slug": "legalist",
+    "l1": "Investing & Wealth Management",
+    "l2": "Alternative & Private Market Investing",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Investment firm specializing in alternative investments in legal and regulatory risk sectors."
+  },
+  {
+    "slug": "lemfi",
+    "l1": "Payments & Money Movement",
+    "l2": "Cross-Border Payments & Remittances",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Cross-border financial services for people living and working across borders, targeting diaspora."
+  },
+  {
+    "slug": "lenco",
+    "l1": "Banking & Accounts",
+    "l2": "Business & SMB Neobanks",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Pan-African multi-currency digital bank for SMBs offering payments, vendor settlement, and working capital."
+  },
+  {
+    "slug": "lendedu",
+    "l1": "Personal Finance & Tax",
+    "l2": "Financial Education & Comparison",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Personal finance marketplace comparing consumer lending, credit cards, banking, and insurance products."
+  },
+  {
+    "slug": "lendflow",
+    "l1": "Financial Infrastructure & Developer Tools",
+    "l2": "Lending & Credit Infrastructure",
+    "l3": null,
+    "confidence": 0.90,
+    "adjacent": null,
+    "rationale": "Embedded lending infrastructure allowing software companies to offer lending to their users."
+  },
+  {
+    "slug": "lendsnap",
+    "l1": "Financial Infrastructure & Developer Tools",
+    "l2": "Lending & Credit Infrastructure",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Lending & Credit",
+    "rationale": "Digital mortgage automation platform extracting and analyzing borrower documents for lenders."
+  },
+  {
+    "slug": "lendtable",
+    "l1": "Lending & Credit",
+    "l2": "Earned Wage Access & Salary Finance",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Wage advance/cash advance platform helping employees access employer 401k match and ESPP funds."
+  },
+  {
+    "slug": "lendup",
+    "l1": "Lending & Credit",
+    "l2": "Consumer Lending & BNPL",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Banking & Accounts",
+    "rationale": "Consumer credit and savings platform focused on responsible lending and financial health improvement."
+  },
+  {
+    "slug": "lenk",
+    "l1": "Financial Infrastructure & Developer Tools",
+    "l2": "Lending & Credit Infrastructure",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Next-gen loan origination platform for financial institutions in LatAm automating the full loan lifecycle."
+  },
+  {
+    "slug": "letter",
+    "l1": "Banking & Accounts",
+    "l2": "Niche & Demographic-Specific Banking",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Investing & Wealth Management",
+    "rationale": "Exclusive banking platform for high-net-worth individuals with family wealth tools and access to investments."
+  },
+  {
+    "slug": "level",
+    "l1": "Financial Infrastructure & Developer Tools",
+    "l2": "Lending & Credit Infrastructure",
+    "l3": null,
+    "confidence": 0.75,
+    "adjacent": "Lending & Credit",
+    "rationale": "Capital provision for lending startups through loan purchasing with performance-based access expansion."
+  },
+  {
+    "slug": "levo",
+    "l1": "Business Finance & Treasury",
+    "l2": "Treasury & Cash Management",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Regulated treasury management platform for SMBs and startups to optimize idle cash in LatAm."
+  },
+  {
+    "slug": "levro",
+    "l1": "Business Finance & Treasury",
+    "l2": "Treasury & Cash Management",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Banking & Accounts",
+    "rationale": "Multicurrency account and international payments platform for businesses with low-cost FX and reconciliation."
+  },
+  {
+    "slug": "listia",
+    "l1": "Personal Finance & Tax",
+    "l2": "Financial Education & Comparison",
+    "l3": null,
+    "confidence": 0.40,
+    "adjacent": null,
+    "rationale": "Mobile marketplace for trading used goods with credit-based payment system — minimal fintech substance."
+  },
+  {
+    "slug": "littio",
+    "l1": "Banking & Accounts",
+    "l2": "Consumer Neobanks & Digital Banking",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Neobank solving currency devaluation for Latin Americans with dollar-denominated savings and Mastercard."
+  },
+  {
+    "slug": "lofty",
+    "l1": "Investing & Wealth Management",
+    "l2": "Alternative & Private Market Investing",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Real estate fractional ownership marketplace allowing retail investors to buy real estate for as little as $50."
+  },
+  {
+    "slug": "long-term-stock-exchange",
+    "l1": "Investing & Wealth Management",
+    "l2": "Retail Brokerage & Self-Directed Trading",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "SEC-regulated securities exchange designed for long-term investors and value-creation companies."
+  },
+  {
+    "slug": "look-after-my-bills",
+    "l1": "Personal Finance & Tax",
+    "l2": "Personal Finance Management & Budgeting",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": null,
+    "rationale": "Auto-switching service optimizing consumer utility bills annually for better rates."
+  },
+  {
+    "slug": "lootrush",
+    "l1": "Banking & Accounts",
+    "l2": "Niche & Demographic-Specific Banking",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Payments & Money Movement",
+    "rationale": "Global operating account designed for people earning in one country, living in another, accessing assets globally."
+  },
+  {
+    "slug": "lotuspay",
+    "l1": "Payments & Money Movement",
+    "l2": "Payout & Disbursement Infrastructure",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Recurring payments solution for Indian businesses collecting payments via paperless NACH bank debits."
+  },
+  {
+    "slug": "luable",
+    "l1": "Banking & Accounts",
+    "l2": "Business & SMB Neobanks",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Bank deposits marketplace in LatAm connecting retail users with banks seeking faster, cheaper funding."
+  },
+  {
+    "slug": "lucible",
+    "l1": "Banking & Accounts",
+    "l2": "Consumer Neobanks & Digital Banking",
+    "l3": null,
+    "confidence": 0.80,
+    "adjacent": "Investing & Wealth Management",
+    "rationale": "Combined checking and investment account using real-time loans against investments for spending."
+  },
+  {
+    "slug": "lucite",
+    "l1": "Insurance",
+    "l2": "Insurtech Infrastructure & Claims",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "AI-native platform automating complex broker workflows through document analysis and insight generation."
+  },
+  {
+    "slug": "lyra",
+    "l1": "Crypto & Digital Assets",
+    "l2": "Wallets & Self-Custody",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Payments & Money Movement",
+    "rationale": "Crypto-native virtual card provider allowing users to fund cards with cryptocurrency for online spending."
+  },
+  {
+    "slug": "magic-2",
+    "l1": "Payments & Money Movement",
+    "l2": "Merchant Acceptance & Payment Processing",
+    "l3": null,
+    "confidence": 0.60,
+    "adjacent": null,
+    "rationale": "Pay-by-bank payments platform (unclear status) — limited information on business model."
+  },
+  {
+    "slug": "magna",
+    "l1": "Crypto & Digital Assets",
+    "l2": "Web3 Financial Infrastructure & Security",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Token vesting and DeFi investment management platform (Carta for Web3) with on-chain institutional custody."
+  },
+  {
+    "slug": "mahaana-wealth",
+    "l1": "Investing & Wealth Management",
+    "l2": "Robo-Advisory & Managed Portfolios",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Licensed digital wealth manager in Pakistan providing robo-advisory and retirement fund/ETF creation."
+  },
+  {
+    "slug": "malga",
+    "l1": "Payments & Money Movement",
+    "l2": "Merchant Acceptance & Payment Processing",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Payment aggregation API allowing merchants to accept payments through multiple providers without code changes."
+  },
+  {
+    "slug": "marketfeed",
+    "l1": "Personal Finance & Tax",
+    "l2": "Financial Education & Comparison",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Financial education platform helping Indians understand and improve their money management."
+  },
+  {
+    "slug": "marketforce",
+    "l1": "Banking & Accounts",
+    "l2": "Mobile Money & Agency Banking",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": "Payments & Money Movement",
+    "rationale": "SuperApp for African merchants enabling inventory ordering, digital payments, wallet services, and agent banking."
+  },
+  {
+    "slug": "maroo",
+    "l1": "Business Finance & Treasury",
+    "l2": "Corporate Spend & Expense Management",
+    "l3": null,
+    "confidence": 0.40,
+    "adjacent": null,
+    "rationale": "CRM tool for creatives — peripheral to financial services, minimal fintech substance."
+  },
+  {
+    "slug": "mattermark",
+    "l1": "Financial Infrastructure & Developer Tools",
+    "l2": "Open Banking & Financial Data APIs",
+    "l3": null,
+    "confidence": 0.60,
+    "adjacent": null,
+    "rationale": "Big data platform for startup research and deal-making intelligence — adjacent to financial data infrastructure."
+  },
+  {
+    "slug": "medpiper-technologies-inc",
+    "l1": "Insurance",
+    "l2": "Consumer & Personal Lines Insurance",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Parametric travel insurance platform (OrbitCover) with instant auto-settling payouts for flight delays."
+  },
+  {
+    "slug": "mendel",
+    "l1": "Business Finance & Treasury",
+    "l2": "Corporate Spend & Expense Management",
+    "l3": null,
+    "confidence": 0.85,
+    "adjacent": null,
+    "rationale": "Employee expense and spend management workflows keeping finance teams in control."
+  },
+  {
+    "slug": "meru-com",
+    "l1": "Business Finance & Treasury",
+    "l2": "Corporate Spend & Expense Management",
+    "l3": null,
+    "confidence": 0.35,
+    "adjacent": null,
+    "rationale": "Automotive aftermarket supply chain optimization for mechanics in LatAm — minimal fintech substance."
+  }
+]

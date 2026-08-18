@@ -1,0 +1,67 @@
+slug: mozart-data
+name: Mozart Data
+url: https://www.ycombinator.com/companies/mozart-data
+tagline: The easiest way to set up a modern data stack
+description: Mozart Data provides an out-of-the-box modern data stack that empowers anyone to easily consolidate, organize, and prepare their data for analysis. Spin up a data stack that’s built on a best-in-class data warehouse and ETL tool in hours, without any engineering. You can finally spend more time on generating insights and less time wrangling your data.
+batch: S20
+batch_name: Summer 2020
+status: Active
+year_founded: 2020
+team_size: 24
+location: San Francisco
+city: San Francisco
+country: US
+industries:
+  - SaaS
+  - B2B
+  - Data Engineering
+market_industries:
+  primary: Software
+  secondary: null
+  segment:
+    l1: Developer Platform & Infrastructure
+    l2: Databases, Storage & Data Engineering Infrastructure
+    confidence: 0.8
+    adjacent: Data Analytics & Intelligence Software > Data Quality, Governance & Pipeline Operations
+    rationale: Mozart Data provides an out-of-the-box modern data stack — consolidating ETL, transformation, and warehousing into one product. While it enables analytics, its core product is the data engineering infrastructure layer bought by technical teams.
+tags: null
+links:
+  website: http://www.mozartdata.com
+  linkedin: https://www.linkedin.com/company/mozartdata/
+  twitter: https://www.twitter.com/MozartData
+  facebook: https://www.facebook.com/Mozart-Data-113166930331547
+  crunchbase: null
+  github: null
+founders:
+  - name: Peter Fishman
+    role: Founder
+    bio: Dan and I are working on data tools for SMBs, the types of modern data stacks that we've built at multiple high growth startups.  I've been running data and data-adjacent teams in the Valley for over a decade at startups from a variety of industries including gaming, social, HR/benefits, real estate, and cannabis.  Dan and I have been friends for 20 years and we previously co-founded a hot sauce company, Bacon Hot Sauce, 10 years ago selling hundreds of thousands of bottles.
+    twitter: https://twitter.com/peterfishman
+    linkedin: http://www.linkedin.com/in/petefishman
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/21ad9c20af8a6cb1617cba3299bd550f1c3d26a6.jpg
+  - name: Dan Silberman
+    role: Founder
+    bio: I am a product-oriented software engineer, with a focus on UX, data-engineering and data science. I've founded and worked at numerous startups, from consumer to fintech to healthcare.
+    twitter: https://twitter.com/dansilberman
+    linkedin: https://www.linkedin.com/in/dansilberman23/
+    avatar: https://bookface-images.s3.us-west-2.amazonaws.com/avatars/5c64a754da95394d8008b4c9c43a7ec011499ad3.jpg
+news:
+  - title: Mozart Data announces free tier to encourage smaller businesses to get on platform | TechCrunch
+    url: https://techcrunch.com/2023/04/05/mozart-data-announces-free-tier-to-encourage-smaller-businesses-to-get-on-platform/
+    date: Apr 05, 2023
+  - title: Mozart Data raises $15M to help startups spin up a data stack – TechCrunch
+    url: https://techcrunch.com/2022/04/27/mozart-data-raises-15m-to-help-startups-spin-up-a-data-stack/
+    date: Apr 27, 2022
+launches:
+  - title: Mozart Data for BigQuery
+    url: https://www.ycombinator.com/launches/L2t-mozart-data-for-bigquery
+    date: null
+  - title: Mozart Data Sonata - we set up and maintain world-class data infrastructure (ELT & Warehousing) for FREE
+    url: https://www.ycombinator.com/launches/IDX-mozart-data-sonata-we-set-up-and-maintain-world-class-data-infrastructure-elt-warehousing-for-free
+    date: null
+job_postings_count: 0
+meta:
+  company_id: 22248
+  small_logo_url: https://bookface-images.s3.amazonaws.com/small_logos/26b12777ded0ad248c87b09da978d09a244dcff3.png
+  primary_group_partner: null
+  scraped_at: '2026-08-09'

@@ -1,0 +1,42 @@
+slug: cubic
+name: cubic
+website: https://cubic.dev/
+status: Active
+crawled_at: '2026-08-09'
+pages_visited: 6
+pages_failed: 0
+images_downloaded: 0
+skipped: null
+error: null
+pages:
+  - url: https://cubic.dev/
+    route: /
+    file: index.md
+    status: success
+    images_saved: 0
+  - url: https://www.cubic.dev/pricing-plans
+    route: /pricing-plans
+    file: pricing-plans.md
+    status: success
+    images_saved: 0
+  - url: https://www.cubic.dev/customers
+    route: /customers
+    file: customers.md
+    status: success
+    images_saved: 0
+  - url: https://www.cubic.dev/enterprise
+    route: /enterprise
+    file: enterprise.md
+    status: success
+    images_saved: 0
+  - url: https://www.cubic.dev/demo
+    route: /demo
+    file: demo.md
+    status: success
+    images_saved: 0
+  - url: https://www.cubic.dev/customers/cartography
+    route: /customers/cartography
+    file: customers/cartography.md
+    status: success
+    images_saved: 0
+images: []
