@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { Company } from '../types'
+import { FOUNDER_FIT_SHORT_LABELS, FOUNDER_FIT_STYLES, founderFitVerdict } from '../lib/founderFit'
 
 interface Props {
   company: Company
@@ -9,6 +10,7 @@ interface Props {
   compared: boolean
   onSave: () => void
   onCompare: () => void
+  onFounderFit: () => void
   peerCount?: number
 }
 
@@ -32,10 +34,11 @@ function statusDot(status: string | null) {
   return 'bg-slate-400'
 }
 
-export default function CompanyCard({ company, selected, onClick, saved, compared, onSave, onCompare, peerCount }: Props) {
+export default function CompanyCard({ company, selected, onClick, saved, compared, onSave, onCompare, onFounderFit, peerCount }: Props) {
   const batchColor = company.batch ? BATCH_COLORS[company.batch[0]] ?? 'border-slate-200 bg-slate-50 text-slate-600' : ''
   const segment = company.market_industries.segment
   const path = [segment?.l1, segment?.l2, segment?.l3].filter(Boolean).join(' / ')
+  const founderFit = founderFitVerdict(company)
 
   return (
     <article className={`group rounded-xl border bg-white transition-all ${selected ? 'border-orange-400 ring-1 ring-orange-200' : 'border-slate-200 hover:border-slate-300 hover:shadow-sm'}`}>
@@ -67,7 +70,7 @@ export default function CompanyCard({ company, selected, onClick, saved, compare
         </div>
       </button>
 
-      <div className="flex items-center border-t border-slate-100 px-2 py-1.5">
+      <div className="flex flex-wrap items-center gap-y-1 border-t border-slate-100 px-2 py-1.5">
         <button onClick={onSave} className={`flex items-center gap-1.5 rounded-md px-2 py-1.5 text-[11px] font-medium ${saved ? 'bg-orange-50 text-orange-700' : 'text-slate-400 hover:bg-slate-50 hover:text-slate-700'}`} aria-label={saved ? `Remove ${company.name} from saved companies` : `Save ${company.name}`}>
           <svg className="h-3.5 w-3.5" viewBox="0 0 24 24" fill={saved ? 'currentColor' : 'none'} stroke="currentColor"><path d="M6 4.75A1.75 1.75 0 017.75 3h8.5A1.75 1.75 0 0118 4.75V21l-6-3.5L6 21V4.75z" strokeWidth="1.7" strokeLinejoin="round" /></svg>
           {saved ? 'Saved' : 'Save'}
@@ -75,6 +78,10 @@ export default function CompanyCard({ company, selected, onClick, saved, compare
         <button onClick={onCompare} className={`ml-1 flex items-center gap-1.5 rounded-md px-2 py-1.5 text-[11px] font-medium ${compared ? 'bg-slate-100 text-slate-900' : 'text-slate-400 hover:bg-slate-50 hover:text-slate-700'}`} aria-label={compared ? `Remove ${company.name} from comparison` : `Compare ${company.name}`}>
           <svg className="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M7 4v16M17 4v16M4 7h6M14 17h6" strokeWidth="1.7" strokeLinecap="round" /></svg>
           {compared ? 'Added' : 'Compare'}
+        </button>
+        <button onClick={onFounderFit} className={`ml-1 flex items-center gap-1.5 rounded-md px-2 py-1.5 text-[11px] font-medium ${FOUNDER_FIT_STYLES[founderFit]}`} aria-label={`Open founder fit for ${company.name}`}>
+          <svg className="h-3.5 w-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M12 4l2.4 4.9 5.4.8-3.9 3.8.9 5.4L12 16.4 7.2 18.9l.9-5.4-3.9-3.8 5.4-.8L12 4z" strokeWidth="1.6" strokeLinejoin="round" /></svg>
+          {FOUNDER_FIT_SHORT_LABELS[founderFit]}
         </button>
         <span className="ml-auto px-2 text-[10px] text-slate-300 group-hover:text-slate-400">Open details</span>
       </div>

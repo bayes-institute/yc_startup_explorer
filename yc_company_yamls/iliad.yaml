@@ -26,6 +26,95 @@ market_industries:
     confidence: 0.72
     adjacent: Personal AI > Create & Produce > Personal Creation & Productivity
     rationale: Iliad creates a procedural material engine and editor for adjustable 3D materials with AI agents, running in the browser for easy readability and editing. Procedural materials are primarily used in game development and VFX/3D animation production, placing it in Gaming & Sports Industry Tools.
+founder_fit:
+  assessment_version: problem_founder_fit_v1
+  verdict: maybe
+  fit_score: 54
+  confidence: medium
+  one_line_reason: >-
+    Iliad is a conditional fit: the AI and systems work is relevant, but regulatory burden appears manageable
+    if the product remains a workflow/decision-support layer.. You should only pursue this kind of company
+    with a narrow paid wedge, clear ROI proof and the right domain access.
+  founder_profile_lens:
+    archetype: Technical AI/ML, statistics, product, education and enterprise-consulting founder based in Mumbai/Pune
+    evaluation_lens: >-
+      Asset-light, software-first, consulting-to-product path with early B2B revenue, measurable ROI,
+      India-first or India-sellable entry, and low-to-medium regulatory burden
+    location_constraint: Founder is based in Mumbai/Pune and prefers India-first or India-sellable opportunities.
+    cashflow_constraint: Founder needs early revenue and cannot support a long burn before leaving MSCI.
+  company_problem:
+    yc_status: Active
+    ai_market_segment:
+      l1: Vertical Intelligence
+      l2: Media & Entertainment
+      l3: Gaming & Sports Industry Tools
+    problem_summary: >-
+      Iliad is building a procedural material engine and editor that runs in the browser and is easily
+      readable and editable by agents.
+    likely_buyer: game studios, sports organizations, esports operators and media teams
+    india_entry_read: >-
+      Weak India-first fit; the natural buyer or market access is likely outside the founder location
+      advantage.
+  fit_dimensions:
+    ai_ml_leverage: medium
+    systems_thinking_leverage: medium
+    enterprise_buyer_fit: high
+    india_market_fit: low
+    consulting_first_feasibility: medium
+    early_revenue_potential: medium
+    software_first_feasibility: high
+    regulatory_burden: low
+    capital_intensity: low
+    domain_expertise_required: low
+    procurement_complexity: medium
+    distribution_difficulty: high
+  positive_signals:
+    - >-
+      Vertical Intelligence > Media & Entertainment > Gaming & Sports Industry Tools is a vertical workflow
+      category; your AI/ML and systems background is technically relevant.
+    - >-
+      A services-led entry is possible if the scope is narrowed to a specific production workflow with an
+      urgent buyer.
+    - ROI may be provable, but the sales motion likely needs tighter qualification and a very narrow pilot.
+    - The natural buyer or deployment context is weakly aligned with an India-first start.
+  risk_flags:
+    - Regulatory burden appears manageable if the product remains a workflow/decision-support layer.
+    - Capital intensity appears low enough for a technical founder to begin with software and services.
+    - Domain expertise requirements look learnable through customer discovery and focused pilots.
+    - >-
+      Competitive noise and enterprise adoption friction still matter; differentiation must be tied to a
+      costly workflow.
+  conservative_reasoning: >-
+    Scored conservatively using your profile: positives came from vertical operational workflow with possible
+    India relevance, while penalties came from consumer distribution and monetization risk. The verdict favors
+    opportunities that can become paid workflow automation before becoming a product.
+  suggested_wedge:
+    india_first_wedge: Only consider B2B analytics, tooling or operations workflows with paying teams, not consumer games.
+    service_to_product_path: >-
+      Begin with consulting, workflow diagnosis and a paid pilot; convert repeated implementation patterns
+      into reusable software modules and then a narrower SaaS product.
+    first_90_day_validation: >-
+      Interview 15-25 target buyers, sell 2-3 paid pilots, measure time/cost/quality improvement, and only
+      then build repeatable product surface area.
+    roi_hypothesis: ROI is possible but often less urgent than finance, support or operations automation.
+  decision_gate:
+    pursue_if:
+      - You can sell a paid pilot before building a full platform.
+      - The buyer has a painful workflow with measurable ROI in weeks or a few months.
+      - >-
+        The solution stays software-first and does not require licenses, heavy compliance approvals or large
+        upfront capital.
+    avoid_if:
+      - The buyer treats AI as a demo rather than an urgent budgeted workflow fix.
+      - Procurement cannot be bridged with paid consulting or a narrow pilot.
+      - >-
+        The work drifts into regulated decisions, custom services with no repeatability, or capital-heavy
+        deployment.
+    partner_needed:
+      required: false
+      reason: >-
+        No mandatory licensed-domain partner is apparent if the first wedge remains a narrow B2B workflow
+        automation problem.
 tags: null
 links:
   website: https://iliad.ai

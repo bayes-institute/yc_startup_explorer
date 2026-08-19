@@ -5,11 +5,13 @@ import CompanyCard from './components/CompanyCard'
 import CompanyDetail from './components/CompanyDetail'
 import ComparePanel from './components/ComparePanel'
 import FilterSidebar from './components/FilterSidebar'
+import FounderFitDetail from './components/FounderFitDetail'
 import MarketOverview from './components/MarketOverview'
+import { founderFitScore, founderFitVerdict } from './lib/founderFit'
 import { analyticsFor, companyMatchesScope, groupByLevel, percent, scopeLabel, scopePath } from './lib/market'
 
 type WorkspaceView = 'landscape' | 'companies' | 'saved'
-type SortMode = 'relevance' | 'newest' | 'crowding' | 'name' | 'team'
+type SortMode = 'relevance' | 'newest' | 'crowding' | 'name' | 'team' | 'founderFit' | 'founderRisk'
 
 const PAGE_SIZE = 36
 const EMPTY_SCOPE: MarketScope = { industry: null, l1: null, l2: null, l3: null }
@@ -19,6 +21,7 @@ const emptyFilters = (): ActiveFilters => ({
   statuses: new Set(),
   countries: new Set(),
   teamSize: null,
+  founderFit: new Set(),
 })
 
 function matchesTeamSize(size: number | null, bucket: string | null): boolean {
@@ -55,6 +58,7 @@ export default function App() {
   const [sortMode, setSortMode] = useState<SortMode>('newest')
   const [page, setPage] = useState(1)
   const [selectedSlug, setSelectedSlug] = useState<string | null>(null)
+  const [fitSlug, setFitSlug] = useState<string | null>(null)
   const [filterOpen, setFilterOpen] = useState(false)
   const [saved, setSaved] = useState<string[]>(readSaved)
   const [compare, setCompare] = useState<string[]>([])
@@ -121,11 +125,18 @@ export default function App() {
     if (filters.statuses.size) result = result.filter(company => company.status && filters.statuses.has(company.status))
     if (filters.countries.size) result = result.filter(company => company.country && filters.countries.has(company.country))
     if (filters.teamSize) result = result.filter(company => matchesTeamSize(company.team_size, filters.teamSize))
+    if (filters.founderFit.size) result = result.filter(company => filters.founderFit.has(founderFitVerdict(company)))
 
     if (!(query.trim().length >= 2 && sortMode === 'relevance')) {
       result.sort((a, b) => {
         if (sortMode === 'name') return a.name.localeCompare(b.name)
         if (sortMode === 'team') return (b.team_size ?? -1) - (a.team_size ?? -1)
+        if (sortMode === 'founderFit') return founderFitScore(b) - founderFitScore(a) || a.name.localeCompare(b.name)
+        if (sortMode === 'founderRisk') {
+          const aScore = founderFitScore(a)
+          const bScore = founderFitScore(b)
+          return (aScore < 0 ? 101 : aScore) - (bScore < 0 ? 101 : bScore) || a.name.localeCompare(b.name)
+        }
         if (sortMode === 'crowding') {
           const aKey = a.market_industries.segment?.l3 || a.market_industries.segment?.l2 || a.market_industries.segment?.l1 || 'Unclassified'
           const bKey = b.market_industries.segment?.l3 || b.market_industries.segment?.l2 || b.market_industries.segment?.l1 || 'Unclassified'
@@ -139,8 +150,9 @@ export default function App() {
 
   const visible = filtered.slice(0, page * PAGE_SIZE)
   const selectedCompany = selectedSlug ? companies.find(company => company.slug === selectedSlug) ?? null : null
+  const fitCompany = fitSlug ? companies.find(company => company.slug === fitSlug) ?? null : null
   const compareCompanies = compare.map(slug => companies.find(company => company.slug === slug)).filter((company): company is Company => Boolean(company))
-  const activeFilterCount = filters.batches.size + filters.statuses.size + filters.countries.size + (filters.teamSize ? 1 : 0)
+  const activeFilterCount = filters.batches.size + filters.statuses.size + filters.countries.size + filters.founderFit.size + (filters.teamSize ? 1 : 0)
 
   const setIndustry = (industry: string | null) => {
     setScope({ industry, l1: null, l2: null, l3: null })
@@ -194,9 +206,9 @@ export default function App() {
 
   const exportSaved = () => {
     const rows = companies.filter(company => saved.includes(company.slug))
-    const header = ['Company', 'Tagline', 'Status', 'Batch', 'Industry', 'L1', 'L2', 'L3', 'Website']
-    const escape = (value: string | null | undefined) => `"${String(value ?? '').replace(/"/g, '""')}"`
-    const csv = [header, ...rows.map(company => [company.name, company.tagline, company.status, company.batch, company.market_industries.primary, company.market_industries.segment?.l1, company.market_industries.segment?.l2, company.market_industries.segment?.l3, company.website])]
+    const header = ['Company', 'Tagline', 'Status', 'Batch', 'Industry', 'L1', 'L2', 'L3', 'Founder fit', 'Fit score', 'Website']
+    const escape = (value: string | number | null | undefined) => `"${String(value ?? '').replace(/"/g, '""')}"`
+    const csv = [header, ...rows.map(company => [company.name, company.tagline, company.status, company.batch, company.market_industries.primary, company.market_industries.segment?.l1, company.market_industries.segment?.l2, company.market_industries.segment?.l3, founderFitVerdict(company), company.founder_fit?.fit_score, company.website])]
       .map(row => row.map(escape).join(','))
       .join('\n')
     const url = URL.createObjectURL(new Blob([csv], { type: 'text/csv' }))
@@ -288,6 +300,8 @@ export default function App() {
                 <select value={sortMode} onChange={event => setSortMode(event.target.value as SortMode)} className="rounded-lg border border-slate-200 bg-white px-2 py-1.5 text-xs text-slate-600 outline-none">
                   {query && <option value="relevance">Best match</option>}
                   <option value="newest">Newest batch</option>
+                  <option value="founderFit">Founder fit: best first</option>
+                  <option value="founderRisk">Founder fit: riskiest first</option>
                   <option value="crowding">Most crowded cluster</option>
                   <option value="name">Company name</option>
                   <option value="team">Largest team</option>
@@ -338,7 +352,7 @@ export default function App() {
                 <div className="grid gap-3 sm:grid-cols-2 xl:grid-cols-3 2xl:grid-cols-4">
                   {visible.map(company => {
                     const clusterKey = company.market_industries.segment?.l3 || company.market_industries.segment?.l2 || company.market_industries.segment?.l1 || 'Unclassified'
-                    return <CompanyCard key={company.slug} company={company} selected={company.slug === selectedSlug} saved={saved.includes(company.slug)} compared={compare.includes(company.slug)} peerCount={clusterCounts.get(clusterKey)} onClick={() => openCompany(company.slug)} onSave={() => toggleSaved(company.slug)} onCompare={() => toggleCompare(company.slug)} />
+                    return <CompanyCard key={company.slug} company={company} selected={company.slug === selectedSlug} saved={saved.includes(company.slug)} compared={compare.includes(company.slug)} peerCount={clusterCounts.get(clusterKey)} onClick={() => openCompany(company.slug)} onSave={() => toggleSaved(company.slug)} onCompare={() => toggleCompare(company.slug)} onFounderFit={() => setFitSlug(company.slug)} />
                   })}
                 </div>
               </>
@@ -374,6 +388,8 @@ export default function App() {
           </aside>
         </div>
       )}
+
+      {fitCompany && <FounderFitDetail company={fitCompany} onClose={() => setFitSlug(null)} />}
 
       {compareCompanies.length > 0 && !compareOpen && (
         <div className="fixed bottom-4 left-1/2 z-40 flex max-w-[calc(100vw-2rem)] -translate-x-1/2 items-center gap-3 rounded-xl border border-slate-700 bg-slate-900 px-3 py-2.5 text-white shadow-xl">

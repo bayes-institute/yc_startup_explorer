@@ -25,6 +25,102 @@ market_industries:
     l3: Real Estate, Architecture & Property
     confidence: 0.85
     rationale: Clau is a real estate super app for Mexico combining a marketplace, broker CRM, mortgage brokerage, and the leading residential real estate data layer — entirely focused on the real estate vertical.
+founder_fit:
+  assessment_version: problem_founder_fit_v1
+  verdict: maybe
+  fit_score: 64
+  confidence: medium
+  one_line_reason: >-
+    Clau is a conditional fit: the AI and systems work is relevant, but some regulated-domain trust is needed,
+    so scope must stay on workflow automation and avoid licensed decisions.. You should only pursue this kind
+    of company with a narrow paid wedge, clear ROI proof and the right domain access.
+  founder_profile_lens:
+    archetype: Technical AI/ML, statistics, product, education and enterprise-consulting founder based in Mumbai/Pune
+    evaluation_lens: >-
+      Asset-light, software-first, consulting-to-product path with early B2B revenue, measurable ROI,
+      India-first or India-sellable entry, and low-to-medium regulatory burden
+    location_constraint: Founder is based in Mumbai/Pune and prefers India-first or India-sellable opportunities.
+    cashflow_constraint: Founder needs early revenue and cannot support a long burn before leaving MSCI.
+  company_problem:
+    yc_status: Active
+    ai_market_segment:
+      l1: Vertical Intelligence
+      l2: Built World
+      l3: Real Estate, Architecture & Property
+    problem_summary: >-
+      We are the real estate super app for Mexico combining a marketplace with over 20,000 properties, a crm
+      for brokers, financial services including a mortgage brokerage, renovations and the leading data layer
+      for residen...
+    likely_buyer: real-estate operators, property managers, architects, brokers and facilities teams
+    india_entry_read: >-
+      Possible from India, but the first wedge must be chosen carefully and validated with reachable local or
+      remote B2B buyers.
+  fit_dimensions:
+    ai_ml_leverage: medium
+    systems_thinking_leverage: medium
+    enterprise_buyer_fit: high
+    india_market_fit: medium
+    consulting_first_feasibility: medium
+    early_revenue_potential: medium
+    software_first_feasibility: high
+    regulatory_burden: medium
+    capital_intensity: low
+    domain_expertise_required: medium
+    procurement_complexity: high
+    distribution_difficulty: high
+  positive_signals:
+    - >-
+      Vertical Intelligence > Built World > Real Estate, Architecture & Property is a vertical workflow
+      category; your AI/ML and systems background is technically relevant.
+    - >-
+      A services-led entry is possible if the scope is narrowed to a specific production workflow with an
+      urgent buyer.
+    - ROI may be provable, but the sales motion likely needs tighter qualification and a very narrow pilot.
+    - >-
+      India entry is plausible but not automatic; the wedge must be chosen around local buyers, not only US
+      startup demand.
+  risk_flags:
+    - >-
+      Some regulated-domain trust is needed, so scope must stay on workflow automation and avoid licensed
+      decisions.
+    - Capital intensity appears low enough for a technical founder to begin with software and services.
+    - A domain partner, advisor or design-customer champion would materially reduce execution risk.
+    - >-
+      Procurement and trust cycles may be slow, so this is risky unless there is paid consulting revenue
+      during validation.
+  conservative_reasoning: >-
+    Scored conservatively using your profile: positives came from vertical operational workflow with possible
+    India relevance, while penalties came from financial regulation and trust burden. The verdict favors
+    opportunities that can become paid workflow automation before becoming a product.
+  suggested_wedge:
+    india_first_wedge: >-
+      Pick document-heavy property operations, leasing, due diligence or portfolio analytics before touching
+      regulated transactions.
+    service_to_product_path: >-
+      Begin with consulting, workflow diagnosis and a paid pilot; convert repeated implementation patterns
+      into reusable software modules and then a narrower SaaS product.
+    first_90_day_validation: >-
+      Interview 15-25 target buyers, sell 2-3 paid pilots, measure time/cost/quality improvement, and only
+      then build repeatable product surface area.
+    roi_hypothesis: ROI is plausible through faster analysis, better tenant operations and reduced manual document review.
+  decision_gate:
+    pursue_if:
+      - You can sell a paid pilot before building a full platform.
+      - The buyer has a painful workflow with measurable ROI in weeks or a few months.
+      - >-
+        The solution stays software-first and does not require licenses, heavy compliance approvals or large
+        upfront capital.
+    avoid_if:
+      - The buyer treats AI as a demo rather than an urgent budgeted workflow fix.
+      - Procurement cannot be bridged with paid consulting or a narrow pilot.
+      - >-
+        The work drifts into regulated decisions, custom services with no repeatability, or capital-heavy
+        deployment.
+    partner_needed:
+      required: false
+      reason: >-
+        No mandatory licensed-domain partner is apparent if the first wedge remains a narrow B2B workflow
+        automation problem.
 tags: null
 links:
   website: https://clau.com

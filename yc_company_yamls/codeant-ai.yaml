@@ -23,6 +23,100 @@ market_industries:
     confidence: 0.82
     adjacent: Enabling AI > Deploy & Control > AI Security, Safety & Governance
     rationale: CodeAnt AI is a continuous offensive and defensive security platform that attacks systems like a real adversary and then helps build targeted defenses — an autonomous security testing and application security product.
+founder_fit:
+  assessment_version: problem_founder_fit_v1
+  verdict: definitely_no
+  fit_score: 55
+  confidence: high
+  one_line_reason: >-
+    CodeAnt AI is a poor direct fit for your stated constraints. Even if the market is attractive, the
+    category carries too much regulation, domain specialization, capital intensity, geography mismatch or
+    consumer-distribution risk for a Mumbai/Pune-based, early-revenue, asset-light start.
+  founder_profile_lens:
+    archetype: Technical AI/ML, statistics, product, education and enterprise-consulting founder based in Mumbai/Pune
+    evaluation_lens: >-
+      Asset-light, software-first, consulting-to-product path with early B2B revenue, measurable ROI,
+      India-first or India-sellable entry, and low-to-medium regulatory burden
+    location_constraint: Founder is based in Mumbai/Pune and prefers India-first or India-sellable opportunities.
+    cashflow_constraint: Founder needs early revenue and cannot support a long burn before leaving MSCI.
+  company_problem:
+    yc_status: Active
+    ai_market_segment:
+      l1: Horizontal Work
+      l2: Software Engineering & IT
+      l3: Testing, Quality & App Security
+    problem_summary: >-
+      CodeAnt AI attacks your systems the way a real adversary would, then it walks back into your code and
+      helps you build the defenses exactly where the attack got through.
+    likely_buyer: engineering, QA, AppSec, DevOps and platform teams
+    india_entry_read: >-
+      Weak India-first fit; the natural buyer or market access is likely outside the founder location
+      advantage.
+  fit_dimensions:
+    ai_ml_leverage: medium
+    systems_thinking_leverage: medium
+    enterprise_buyer_fit: medium
+    india_market_fit: low
+    consulting_first_feasibility: high
+    early_revenue_potential: low
+    software_first_feasibility: high
+    regulatory_burden: high
+    capital_intensity: low
+    domain_expertise_required: high
+    procurement_complexity: high
+    distribution_difficulty: high
+  positive_signals:
+    - >-
+      Horizontal Work > Software Engineering & IT > Testing, Quality & App Security is a cross-industry
+      software workflow; your AI/ML and systems background is technically relevant.
+    - >-
+      The first version can plausibly be sold as a paid diagnostic, automation pilot or productized service
+      before a full SaaS build.
+    - Fast revenue is unlikely unless the idea is reframed away from the core category.
+    - The natural buyer or deployment context is weakly aligned with an India-first start.
+  risk_flags:
+    - >-
+      High regulatory, safety, procurement or eligibility burden conflicts with your stated preference to
+      avoid license-heavy markets.
+    - Capital intensity appears low enough for a technical founder to begin with software and services.
+    - >-
+      The category needs deep specialist credibility beyond AI/ML, making a strong domain cofounder or partner
+      mandatory.
+    - >-
+      Procurement and trust cycles may be slow, so this is risky unless there is paid consulting revenue
+      during validation.
+  conservative_reasoning: >-
+    Scored conservatively using your profile: positives came from horizontal B2B workflow surface,
+    buyer/workflow aligns with enterprise consulting-led delivery, while penalties came from defense/aerospace
+    restriction and trust barrier. The verdict favors opportunities that can become paid workflow automation
+    before becoming a product.
+  suggested_wedge:
+    india_first_wedge: >-
+      No recommended direct wedge. If you revisit it, stay adjacent to software tooling and avoid the
+      regulated/capital-heavy core of Testing, Quality & App Security.
+    service_to_product_path: >-
+      Do not start with the full YC-company-style problem. Only consider a paid software-services layer for
+      customers who already own the regulated, hardware or domain-heavy burden.
+    first_90_day_validation: >-
+      Validate only if you can find 3-5 paying design partners without licenses, heavy capital or specialist
+      approvals; otherwise reject quickly.
+    roi_hypothesis: Clear ROI through fewer escaped defects, faster releases and reduced manual QA or triage time.
+  decision_gate:
+    pursue_if:
+      - A strong domain partner owns the regulated, clinical, hardware or public-sector credibility gap.
+      - The first paid project is pure software with no heavy capital commitment.
+      - A reachable India or remote B2B buyer can pay before a long product build.
+    avoid_if:
+      - >-
+        The core product requires clinical, biological, defense, hardware, public-sector or other licensed
+        expertise from day one.
+      - Revenue depends on long procurement or research validation before any services income.
+      - The first market is mainly US-government, defense, consumer-only or capital-heavy infrastructure.
+    partner_needed:
+      required: true
+      reason: >-
+        A domain partner or senior design-customer champion is needed to cover trust, workflow nuance,
+        compliance and buyer access.
 tags: null
 links:
   website: https://codeant.ai/

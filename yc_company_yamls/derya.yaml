@@ -26,6 +26,98 @@ market_industries:
     l3: Logistics, Supply Chain & Fleet
     confidence: 0.9
     rationale: Derya is an AI-native logistics office handling booking, coordination, and freight financing for startups through enterprises — a comprehensive logistics operations and supply chain outsourcing platform.
+founder_fit:
+  assessment_version: problem_founder_fit_v1
+  verdict: maybe
+  fit_score: 68
+  confidence: medium
+  one_line_reason: >-
+    Derya is a conditional fit: the AI and systems work is relevant, but some regulated-domain trust is
+    needed, so scope must stay on workflow automation and avoid licensed decisions.. You should only pursue
+    this kind of company with a narrow paid wedge, clear ROI proof and the right domain access.
+  founder_profile_lens:
+    archetype: Technical AI/ML, statistics, product, education and enterprise-consulting founder based in Mumbai/Pune
+    evaluation_lens: >-
+      Asset-light, software-first, consulting-to-product path with early B2B revenue, measurable ROI,
+      India-first or India-sellable entry, and low-to-medium regulatory burden
+    location_constraint: Founder is based in Mumbai/Pune and prefers India-first or India-sellable opportunities.
+    cashflow_constraint: Founder needs early revenue and cannot support a long burn before leaving MSCI.
+  company_problem:
+    yc_status: Active
+    ai_market_segment:
+      l1: Vertical Intelligence
+      l2: Movement & Commerce
+      l3: Logistics, Supply Chain & Fleet
+    problem_summary: >-
+      Derya is the AI-native logistics office: the one-stop shop that startups, SMEs, and enterprises
+      outsource their entire logistics function to, from booking and coordination through to financing the
+      freight itself.
+    likely_buyer: logistics companies, manufacturers, distributors, fleet operators and supply-chain teams
+    india_entry_read: Strong India-first possibility if positioned around urgent operational ROI.
+  fit_dimensions:
+    ai_ml_leverage: medium
+    systems_thinking_leverage: high
+    enterprise_buyer_fit: high
+    india_market_fit: high
+    consulting_first_feasibility: high
+    early_revenue_potential: medium
+    software_first_feasibility: medium
+    regulatory_burden: medium
+    capital_intensity: medium
+    domain_expertise_required: medium
+    procurement_complexity: high
+    distribution_difficulty: high
+  positive_signals:
+    - >-
+      Vertical Intelligence > Movement & Commerce > Logistics, Supply Chain & Fleet is a vertical workflow
+      category; your AI/ML and systems background is technically relevant.
+    - >-
+      The first version can plausibly be sold as a paid diagnostic, automation pilot or productized service
+      before a full SaaS build.
+    - ROI may be provable, but the sales motion likely needs tighter qualification and a very narrow pilot.
+    - Mumbai/Pune and broader India should have reachable buyers with similar operating pain.
+  risk_flags:
+    - >-
+      Some regulated-domain trust is needed, so scope must stay on workflow automation and avoid licensed
+      decisions.
+    - Some deployment or domain complexity may slow implementation even if the product is mostly software.
+    - A domain partner, advisor or design-customer champion would materially reduce execution risk.
+    - >-
+      Procurement and trust cycles may be slow, so this is risky unless there is paid consulting revenue
+      during validation.
+  conservative_reasoning: >-
+    Scored conservatively using your profile: positives came from vertical operational workflow with possible
+    India relevance, while penalties came from financial regulation and trust burden. The verdict favors
+    opportunities that can become paid workflow automation before becoming a product.
+  suggested_wedge:
+    india_first_wedge: >-
+      Begin with route, dispatch, document, exception or ETA workflows where software can improve operations
+      without owning assets.
+    service_to_product_path: >-
+      Begin with consulting, workflow diagnosis and a paid pilot; convert repeated implementation patterns
+      into reusable software modules and then a narrower SaaS product.
+    first_90_day_validation: >-
+      Interview 15-25 target buyers, sell 2-3 paid pilots, measure time/cost/quality improvement, and only
+      then build repeatable product surface area.
+    roi_hypothesis: ROI is tangible through fewer delays, better utilization and reduced manual coordination.
+  decision_gate:
+    pursue_if:
+      - You can sell a paid pilot before building a full platform.
+      - The buyer has a painful workflow with measurable ROI in weeks or a few months.
+      - >-
+        The solution stays software-first and does not require licenses, heavy compliance approvals or large
+        upfront capital.
+    avoid_if:
+      - The buyer treats AI as a demo rather than an urgent budgeted workflow fix.
+      - Procurement cannot be bridged with paid consulting or a narrow pilot.
+      - >-
+        The work drifts into regulated decisions, custom services with no repeatability, or capital-heavy
+        deployment.
+    partner_needed:
+      required: false
+      reason: >-
+        No mandatory licensed-domain partner is apparent if the first wedge remains a narrow B2B workflow
+        automation problem.
 tags: null
 links:
   website: http://usederya.com

@@ -1,5 +1,6 @@
 import { ReactNode, useMemo, useState } from 'react'
-import { ActiveFilters, Company } from '../types'
+import { ActiveFilters, Company, FounderFitVerdict } from '../types'
+import { FOUNDER_FIT_LABELS, FOUNDER_FIT_ORDER, founderFitVerdict } from '../lib/founderFit'
 
 interface Props {
   companies: Company[]
@@ -43,25 +44,31 @@ const TEAM_SIZE_OPTIONS = [
 ]
 
 export default function FilterSidebar({ companies, filters, onChange }: Props) {
-  const { batches, statuses, countries } = useMemo(() => {
+  const { batches, statuses, countries, founderFits } = useMemo(() => {
     const batchMap = new Map<string, number>()
     const statusMap = new Map<string, number>()
     const countryMap = new Map<string, number>()
+    const founderFitMap = new Map<FounderFitVerdict, number>()
 
     for (const company of companies) {
       if (company.batch) batchMap.set(company.batch, (batchMap.get(company.batch) ?? 0) + 1)
       if (company.status) statusMap.set(company.status, (statusMap.get(company.status) ?? 0) + 1)
       if (company.country) countryMap.set(company.country, (countryMap.get(company.country) ?? 0) + 1)
+      const verdict = founderFitVerdict(company)
+      founderFitMap.set(verdict, (founderFitMap.get(verdict) ?? 0) + 1)
     }
 
     return {
       batches: [...batchMap.entries()].sort((a, b) => parseBatchScore(b[0]) - parseBatchScore(a[0])),
       statuses: [...statusMap.entries()].sort((a, b) => b[1] - a[1]),
       countries: [...countryMap.entries()].sort((a, b) => b[1] - a[1]).slice(0, 30),
+      founderFits: FOUNDER_FIT_ORDER
+        .map(verdict => [verdict, founderFitMap.get(verdict) ?? 0] as [FounderFitVerdict, number])
+        .filter(([, count]) => count > 0),
     }
   }, [companies])
 
-  function toggleSet(set: Set<string>, value: string): Set<string> {
+  function toggleSet<T extends string>(set: Set<T>, value: T): Set<T> {
     const next = new Set(set)
     next.has(value) ? next.delete(value) : next.add(value)
     return next
@@ -75,6 +82,17 @@ export default function FilterSidebar({ companies, filters, onChange }: Props) {
       </div>
       <Section title="Status">
         {statuses.map(([status, count]) => <CheckboxItem key={status} label={status} count={count} checked={filters.statuses.has(status)} onChange={() => onChange('statuses', toggleSet(filters.statuses, status))} />)}
+      </Section>
+      <Section title="Founder fit">
+        {founderFits.map(([verdict, count]) => (
+          <CheckboxItem
+            key={verdict}
+            label={FOUNDER_FIT_LABELS[verdict]}
+            count={count}
+            checked={filters.founderFit.has(verdict)}
+            onChange={() => onChange('founderFit', toggleSet(filters.founderFit, verdict))}
+          />
+        ))}
       </Section>
       <Section title="YC batch" defaultOpen={false}>
         <div className="max-h-56 overflow-y-auto">

@@ -85,6 +85,7 @@ for (const fileName of yamlFiles) {
         }))
       : [],
     has_analysis: hasAnalysis,
+    founder_fit: data.founder_fit && typeof data.founder_fit === 'object' ? data.founder_fit : null,
   });
 }
 

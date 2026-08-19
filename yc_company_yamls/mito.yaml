@@ -27,6 +27,100 @@ market_industries:
     confidence: 0.82
     adjacent: Horizontal Work > Knowledge & Creation > Search, Research & Analytics
     rationale: Mito is an AI-enabled IDE designed specifically for data scientists and analysts to automate reports and accelerate data work without relying on engineering resources, functioning as a coding assistant for the data workflow.
+founder_fit:
+  assessment_version: problem_founder_fit_v1
+  verdict: definitely_yes
+  fit_score: 91
+  confidence: high
+  one_line_reason: >-
+    Mito maps to a strong founder-fit pattern: Coding, Build & Documentation has a software-first B2B
+    workflow, measurable ROI, and a plausible consulting-to-product entry from India. The main risks are
+    execution, focus and buyer access rather than a fundamental mismatch with your profile.
+  founder_profile_lens:
+    archetype: Technical AI/ML, statistics, product, education and enterprise-consulting founder based in Mumbai/Pune
+    evaluation_lens: >-
+      Asset-light, software-first, consulting-to-product path with early B2B revenue, measurable ROI,
+      India-first or India-sellable entry, and low-to-medium regulatory burden
+    location_constraint: Founder is based in Mumbai/Pune and prefers India-first or India-sellable opportunities.
+    cashflow_constraint: Founder needs early revenue and cannot support a long burn before leaving MSCI.
+  company_problem:
+    yc_status: Active
+    ai_market_segment:
+      l1: Horizontal Work
+      l2: Software Engineering & IT
+      l3: Coding, Build & Documentation
+    problem_summary: Mito is Cursor for data science.
+    likely_buyer: engineering leaders, developer-platform teams, agencies and software teams
+    india_entry_read: >-
+      Possible from India, but the first wedge must be chosen carefully and validated with reachable local or
+      remote B2B buyers.
+  fit_dimensions:
+    ai_ml_leverage: high
+    systems_thinking_leverage: high
+    enterprise_buyer_fit: high
+    india_market_fit: medium
+    consulting_first_feasibility: high
+    early_revenue_potential: high
+    software_first_feasibility: high
+    regulatory_burden: low
+    capital_intensity: low
+    domain_expertise_required: low
+    procurement_complexity: medium
+    distribution_difficulty: medium
+  positive_signals:
+    - >-
+      Horizontal Work > Software Engineering & IT > Coding, Build & Documentation is a cross-industry software
+      workflow; your AI/ML and systems background is technically relevant.
+    - >-
+      The first version can plausibly be sold as a paid diagnostic, automation pilot or productized service
+      before a full SaaS build.
+    - >-
+      The buyer should be able to see measurable ROI quickly, which fits your need for revenue before leaving
+      MSCI.
+    - >-
+      India entry is plausible but not automatic; the wedge must be chosen around local buyers, not only US
+      startup demand.
+  risk_flags:
+    - Regulatory burden appears manageable if the product remains a workflow/decision-support layer.
+    - Capital intensity appears low enough for a technical founder to begin with software and services.
+    - Domain expertise requirements look learnable through customer discovery and focused pilots.
+    - >-
+      Competitive noise and enterprise adoption friction still matter; differentiation must be tied to a
+      costly workflow.
+  conservative_reasoning: >-
+    Scored conservatively using your profile: positives came from horizontal B2B workflow surface,
+    buyer/workflow aligns with enterprise consulting-led delivery, while penalties came from normal enterprise
+    execution risk. The verdict favors opportunities that can become paid workflow automation before becoming
+    a product.
+  suggested_wedge:
+    india_first_wedge: >-
+      Offer codebase-specific automation, internal tool generation or documentation modernization for Indian
+      engineering teams.
+    service_to_product_path: >-
+      Begin with consulting, workflow diagnosis and a paid pilot; convert repeated implementation patterns
+      into reusable software modules and then a narrower SaaS product.
+    first_90_day_validation: >-
+      Interview 15-25 target buyers, sell 2-3 paid pilots, measure time/cost/quality improvement, and only
+      then build repeatable product surface area.
+    roi_hypothesis: ROI can be measured by reduced engineering hours, faster delivery and better maintainability.
+  decision_gate:
+    pursue_if:
+      - You can sell a paid pilot before building a full platform.
+      - The buyer has a painful workflow with measurable ROI in weeks or a few months.
+      - >-
+        The solution stays software-first and does not require licenses, heavy compliance approvals or large
+        upfront capital.
+    avoid_if:
+      - The buyer treats AI as a demo rather than an urgent budgeted workflow fix.
+      - Procurement cannot be bridged with paid consulting or a narrow pilot.
+      - >-
+        The work drifts into regulated decisions, custom services with no repeatability, or capital-heavy
+        deployment.
+    partner_needed:
+      required: false
+      reason: >-
+        No mandatory licensed-domain partner is apparent if the first wedge remains a narrow B2B workflow
+        automation problem.
 tags: null
 links:
   website: http://trymito.io
